@@ -1,155 +1,155 @@
 {
   "land": "DE",
-  "opgehaald": "2026-11-17",
+  "opgehaald": "2026-12-07",
   "bron": "© OpenStreetMap-bijdragers, ODbL; aangevuld met officiële bronnen en open bronnen (zie 'bronnen', licentieteksten in licenties/) en eigen, nagekeken gegevens",
   "lagen": {
     "ziekenhuizen": {
       "naam": "Ziekenhuizen",
-      "aantal": 2334,
-      "bytes": 592344,
-      "osm": 2334,
+      "aantal": 2337,
+      "bytes": 593252,
+      "osm": 2337,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 2334,
+      "osm_ruw": 2337,
       "open_bron": 0,
-      "bevestigd": 1667,
+      "bevestigd": 1669,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "medisch": {
       "naam": "Medische posten",
-      "aantal": 43293,
-      "bytes": 12087890,
-      "osm": 42904,
+      "aantal": 43433,
+      "bytes": 12131056,
+      "osm": 43047,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 42904,
-      "open_bron": 389,
-      "bevestigd": 6056,
+      "osm_ruw": 43047,
+      "open_bron": 386,
+      "bevestigd": 6070,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "politie": {
       "naam": "Politie",
-      "aantal": 3876,
-      "bytes": 915716,
-      "osm": 3865,
+      "aantal": 3883,
+      "bytes": 917131,
+      "osm": 3872,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 3865,
+      "osm_ruw": 3872,
       "open_bron": 11,
-      "bevestigd": 1554,
+      "bevestigd": 1553,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "brandweer": {
       "naam": "Brandweer",
-      "aantal": 29206,
-      "bytes": 6640035,
-      "osm": 29183,
+      "aantal": 29223,
+      "bytes": 6646390,
+      "osm": 29200,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 29183,
+      "osm_ruw": 29200,
       "open_bron": 23,
-      "bevestigd": 9712,
+      "bevestigd": 9713,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "apotheken": {
       "naam": "Apotheken",
-      "aantal": 17336,
-      "bytes": 4992599,
-      "osm": 17092,
+      "aantal": 17328,
+      "bytes": 4992197,
+      "osm": 17084,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 17092,
+      "osm_ruw": 17084,
       "open_bron": 244,
-      "bevestigd": 13287,
+      "bevestigd": 13280,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "aed": {
       "naam": "AED's",
-      "aantal": 21508,
-      "bytes": 4203308,
-      "osm": 21508,
+      "aantal": 21932,
+      "bytes": 4287504,
+      "osm": 21932,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 21508,
+      "osm_ruw": 21932,
       "open_bron": 0,
       "bevestigd": 0,
       "bronnen": [],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "drinkwater": {
       "naam": "Drinkwater",
-      "aantal": 9900,
-      "bytes": 1755949,
-      "osm": 9899,
+      "aantal": 9912,
+      "bytes": 1758216,
+      "osm": 9911,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 9899,
+      "osm_ruw": 9911,
       "open_bron": 1,
       "bevestigd": 24,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "overheid": {
       "naam": "Gemeentehuizen",
-      "aantal": 8710,
-      "bytes": 2160527,
-      "osm": 8710,
+      "aantal": 8717,
+      "bytes": 2163684,
+      "osm": 8717,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 8710,
+      "osm_ruw": 8717,
       "open_bron": 0,
-      "bevestigd": 2418,
+      "bevestigd": 2420,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "dierenarts": {
       "naam": "Dierenartsen",
-      "aantal": 7128,
-      "bytes": 2133006,
-      "osm": 5419,
+      "aantal": 7140,
+      "bytes": 2136748,
+      "osm": 5434,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 5419,
-      "open_bron": 1709,
-      "bevestigd": 5526,
+      "osm_ruw": 5434,
+      "open_bron": 1706,
+      "bevestigd": 5530,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-07",
       "register_bevestigt": 0
     },
     "schuilplekken": {
       "naam": "Mogelijke schuilplekken",
-      "aantal": 50199,
-      "bytes": 11086496,
-      "opgehaald": "2026-11-17"
+      "aantal": 50329,
+      "bytes": 11115416,
+      "opgehaald": "2026-12-07"
     },
     "nucleair": {
       "naam": "Nucleaire sites en zones",
@@ -159,7 +159,7 @@
       "bron": "data/landen/de.json"
     }
   },
-  "osm_opgehaald": "2026-11-17",
+  "osm_opgehaald": "2026-12-07",
   "bronnen": {
     "eu-overture-places": {
       "naam": "Overture Maps Places (Meta, Microsoft, Foursquare, BrightQuery, AllThePlaces en andere)",
@@ -169,7 +169,7 @@
       "url": "https://docs.overturemaps.org/guides/places/",
       "licenties": "licenties/",
       "datum": "2026-11-18",
-      "opgehaald": "2026-11-20",
+      "opgehaald": "2026-12-07",
       "release": "2026-11-18.0"
     }
   }
