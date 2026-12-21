@@ -1,6 +1,6 @@
 {
   "land": "BE",
-  "opgehaald": "2026-11-17",
+  "opgehaald": "2026-12-21",
   "bron": "© OpenStreetMap-bijdragers, ODbL; aangevuld met officiële bronnen en open bronnen (zie 'bronnen', licentieteksten in licenties/) en eigen, nagekeken gegevens",
   "lagen": {
     "nucleair": {
@@ -12,94 +12,94 @@
     },
     "ziekenhuizen": {
       "naam": "Ziekenhuizen",
-      "aantal": 293,
-      "bytes": 87138,
-      "osm": 152,
+      "aantal": 289,
+      "bytes": 86215,
+      "osm": 148,
       "officieel": 141,
       "nagekeken": 0,
-      "osm_ruw": 264,
+      "osm_ruw": 259,
       "open_bron": 0,
-      "bevestigd": 234,
+      "bevestigd": 235,
       "bronnen": [
         "be-vl-zorg-poi",
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "medisch": {
       "naam": "Medische posten",
-      "aantal": 3148,
-      "bytes": 751721,
-      "osm": 3049,
+      "aantal": 3154,
+      "bytes": 750628,
+      "osm": 3075,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 3049,
-      "open_bron": 99,
-      "bevestigd": 1196,
+      "osm_ruw": 3075,
+      "open_bron": 79,
+      "bevestigd": 1182,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "politie": {
       "naam": "Politie",
-      "aantal": 713,
-      "bytes": 167530,
-      "osm": 695,
+      "aantal": 715,
+      "bytes": 169381,
+      "osm": 696,
       "officieel": 17,
       "nagekeken": 0,
-      "osm_ruw": 706,
-      "open_bron": 1,
-      "bevestigd": 285,
+      "osm_ruw": 707,
+      "open_bron": 2,
+      "bevestigd": 319,
       "bronnen": [
         "be-bxl-stad-politiekantoren",
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "brandweer": {
       "naam": "Brandweer",
       "aantal": 330,
-      "bytes": 80596,
+      "bytes": 80944,
       "osm": 330,
       "officieel": 0,
       "nagekeken": 0,
       "osm_ruw": 330,
       "open_bron": 0,
-      "bevestigd": 220,
+      "bevestigd": 235,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "apotheken": {
       "naam": "Apotheken",
-      "aantal": 3970,
-      "bytes": 1025479,
-      "osm": 3564,
+      "aantal": 3988,
+      "bytes": 1032634,
+      "osm": 3577,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 3564,
-      "open_bron": 406,
-      "bevestigd": 3214,
+      "osm_ruw": 3577,
+      "open_bron": 411,
+      "bevestigd": 3276,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "aed": {
       "naam": "AED's",
-      "aantal": 5782,
-      "bytes": 1111752,
-      "osm": 5693,
+      "aantal": 5827,
+      "bytes": 1120827,
+      "osm": 5738,
       "officieel": 89,
       "nagekeken": 0,
-      "osm_ruw": 5699,
+      "osm_ruw": 5744,
       "open_bron": 0,
       "bevestigd": 0,
       "bronnen": [
@@ -107,17 +107,17 @@
         "be-verviers-aed",
         "be-villers-aed"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "drinkwater": {
       "naam": "Drinkwater",
-      "aantal": 1228,
-      "bytes": 236115,
-      "osm": 1102,
+      "aantal": 1235,
+      "bytes": 237355,
+      "osm": 1109,
       "officieel": 126,
       "nagekeken": 0,
-      "osm_ruw": 1167,
+      "osm_ruw": 1174,
       "open_bron": 0,
       "bevestigd": 0,
       "bronnen": [
@@ -128,50 +128,50 @@
         "be-nmbs-drinkwater",
         "be-tournai-fontaines"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "overheid": {
       "naam": "Gemeentehuizen",
-      "aantal": 776,
-      "bytes": 194233,
-      "osm": 776,
+      "aantal": 777,
+      "bytes": 194332,
+      "osm": 777,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 776,
+      "osm_ruw": 777,
       "open_bron": 0,
-      "bevestigd": 395,
+      "bevestigd": 394,
       "bronnen": [
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
+      "verrijkt": "2026-12-21",
       "register_bevestigt": 0
     },
     "dierenarts": {
       "naam": "Dierenartsen",
-      "aantal": 1501,
-      "bytes": 454694,
-      "osm": 846,
+      "aantal": 1560,
+      "bytes": 474913,
+      "osm": 848,
       "officieel": 0,
       "nagekeken": 0,
-      "osm_ruw": 846,
-      "open_bron": 655,
-      "bevestigd": 1234,
+      "osm_ruw": 848,
+      "open_bron": 712,
+      "bevestigd": 1281,
       "bronnen": [
         "be-vl-vkbo-dierenartsen",
         "eu-overture-places"
       ],
-      "verrijkt": "2026-11-20",
-      "register_bevestigt": 474
+      "verrijkt": "2026-12-21",
+      "register_bevestigt": 485
     },
     "schuilplekken": {
       "naam": "Mogelijke schuilplekken",
-      "aantal": 6907,
-      "bytes": 1449229,
-      "opgehaald": "2026-11-17"
+      "aantal": 6905,
+      "bytes": 1449910,
+      "opgehaald": "2026-12-21"
     }
   },
-  "osm_opgehaald": "2026-11-17",
+  "osm_opgehaald": "2026-12-21",
   "bronnen": {
     "be-bosa-best-adressen": {
       "naam": "BOSA: BeST-adressen (openaddress-be)",
@@ -179,8 +179,8 @@
       "eigenaar": "FOD BOSA",
       "licentie": "CC BY 4.0",
       "url": "https://opendata.bosa.be/",
-      "datum": "2026-11-18",
-      "opgehaald": "2026-11-20"
+      "datum": "2026-12-21",
+      "opgehaald": "2026-12-21"
     },
     "be-bru-vivaqua-drinkwater": {
       "naam": "Vivaqua: drinkwatertappunten beheerd door het gewest",
@@ -189,7 +189,7 @@
       "licentie": "CC BY 4.0",
       "url": "https://opendata.brussels.be/explore/dataset/bornes-d-eau-potable-gerees-par-la-region-drinkwatertappunten-beheerd-door-het-gewest-vivaqua/",
       "datum": "2026-06-19",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-bxl-stad-aed": {
       "naam": "Stad Brussel: defibrillatoren geplaatst door de stad",
@@ -198,7 +198,7 @@
       "licentie": "CC0 1.0",
       "url": "https://opendata.brussels.be/explore/dataset/defibrillateurs-installes-par-la-ville-de-bruxelles/",
       "datum": "2026-09-03",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-bxl-stad-drinkwater": {
       "naam": "Stad Brussel: drinkwaterfonteinen",
@@ -206,8 +206,8 @@
       "eigenaar": "Stad Brussel (open data)",
       "licentie": "CC0 1.0",
       "url": "https://opendata.brussels.be/explore/dataset/fontaines-d-eau-potable-gerees-par-la-ville-de-bruxelles/",
-      "datum": "2026-11-18",
-      "opgehaald": "2026-11-20"
+      "datum": "2026-12-21",
+      "opgehaald": "2026-12-21"
     },
     "be-bxl-stad-politiekantoren": {
       "naam": "Stad Brussel: politiekantoren",
@@ -216,7 +216,7 @@
       "licentie": "CC BY 4.0",
       "url": "https://opendata.brussels.be/explore/dataset/bruxelles_bureaux_de_police/",
       "datum": "2026-09-11",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-gent-drinkwaterplekken": {
       "naam": "Stad Gent: drinkwaterplekken",
@@ -225,7 +225,7 @@
       "licentie": "Modellicentie gratis hergebruik",
       "url": "https://data.stad.gent/explore/dataset/drinkwaterplekken-gent/",
       "datum": "2025-12-18",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-huy-eau-potable": {
       "naam": "Ville de Huy: points d'eau potable",
@@ -234,7 +234,7 @@
       "licentie": "CC BY (versie niet vermeld)",
       "url": "https://www.odwb.be/explore/dataset/points-eau-potable0/",
       "datum": "2026-07-22",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-nmbs-drinkwater": {
       "naam": "NMBS: gratis drinkwatertappunten in stations (Brussel)",
@@ -243,7 +243,7 @@
       "licentie": "CC BY 4.0",
       "url": "https://opendata.brussels.be/explore/dataset/bornes-eau-potable-gratuite-des-gares-sncb-gratis-drinkwatertappunten-van-nmbs-stations/",
       "datum": "2026-07-09",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-tournai-fontaines": {
       "naam": "Ville de Tournai: fontaines à eau potable",
@@ -252,7 +252,7 @@
       "licentie": "CC BY (versie niet vermeld)",
       "url": "https://www.odwb.be/explore/dataset/tournai-fontaines-a-eau-potable/",
       "datum": "2025-07-10",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-verviers-aed": {
       "naam": "Ville de Verviers: défibrillateurs",
@@ -260,8 +260,8 @@
       "eigenaar": "Ville de Verviers, via ODWB",
       "licentie": "CC BY (versie niet vermeld)",
       "url": "https://www.odwb.be/explore/dataset/defibrillateurs-verviers/",
-      "datum": "2023-02-02",
-      "opgehaald": "2026-11-20"
+      "datum": "2026-12-14",
+      "opgehaald": "2026-12-21"
     },
     "be-villers-aed": {
       "naam": "Villers-la-Ville: défibrillateurs",
@@ -270,7 +270,7 @@
       "licentie": "CC BY (versie niet vermeld)",
       "url": "https://www.odwb.be/explore/dataset/defibrillateurs-vlv-schema-based/",
       "datum": "2026-10-29",
-      "opgehaald": "2026-11-20"
+      "opgehaald": "2026-12-21"
     },
     "be-vl-vkbo-dierenartsen": {
       "naam": "VKBO: ondernemingen en vestigingen met NACE 75.000 (veterinaire diensten)",
@@ -278,8 +278,8 @@
       "eigenaar": "Digitaal Vlaanderen (Vlaamse Kruispuntbank voor Ondernemingen, uit de KBO)",
       "licentie": "Modellicentie gratis hergebruik",
       "url": "https://www.vlaanderen.be/datavindplaats/catalogus/vkbo",
-      "datum": "2026-11-18",
-      "opgehaald": "2026-11-20"
+      "datum": "2026-12-21",
+      "opgehaald": "2026-12-21"
     },
     "be-vl-zorg-poi": {
       "naam": "Departement Zorg: zorgvoorzieningen (POI-service)",
@@ -287,8 +287,8 @@
       "eigenaar": "Departement Zorg (Vlaamse overheid)",
       "licentie": "Modellicentie gratis hergebruik v1.0, 'Bron: VAZG'",
       "url": "https://www.vlaanderen.be/datavindplaats/catalogus/zorgvoorzieningen-erkend-door-het-agentschap-opgroeien-via-poi-service",
-      "datum": "2026-11-03",
-      "opgehaald": "2026-11-20"
+      "datum": "2026-12-01",
+      "opgehaald": "2026-12-21"
     },
     "eu-overture-places": {
       "naam": "Overture Maps Places (Meta, Microsoft, Foursquare, BrightQuery, AllThePlaces en andere)",
@@ -297,9 +297,9 @@
       "licentie": "CDLA-Permissive-2.0; Foursquare: Apache-2.0; AllThePlaces: CC0-1.0",
       "url": "https://docs.overturemaps.org/guides/places/",
       "licenties": "licenties/",
-      "datum": "2026-11-18",
-      "opgehaald": "2026-11-20",
-      "release": "2026-11-18.0"
+      "datum": "2026-12-16",
+      "opgehaald": "2026-12-21",
+      "release": "2026-12-16.0"
     }
   }
 }
