@@ -50,7 +50,8 @@ export async function maakPaneel(vraag: string, stukken: Stuk[], ids: string[], 
     vat.onclick = async () => {
       vat.disabled = true;
       status.textContent = t.bezig;
-      const o = await vatSamen(vraag, stukken, taal).catch(() => null);
+      const o = await vatSamen(vraag, stukken, taal).catch((e) => { console.error(e); return null; });
+      if (o && !o.goed) console.info(`Samenvatting geweigerd: ${o.reden}`);
       status.textContent = '';
       if (!o?.goed) { inhoud.replaceChildren(el('p', {}, t.geen)); return; }
       const zinnen = o.zinnen.flatMap((z) => [z.tekst, ...z.bronnen.flatMap((n) => [' ', el('a', { href: `#${ids[n - 1]}` }, `(${t.bron(n)})`)]), ' ']);
