@@ -163,7 +163,8 @@ self.addEventListener('fetch', (event) => {
       if (request.mode === 'navigate') {
         // De offline-pagina in de taal van de gevraagde pagina.
         const taal = /^\/(fr|de|en)\//.exec(url.pathname)?.[1];
-        const offline = await zoekInCaches(new Request(taal ? `/${taal}/app/offline/` : '/app/offline/'));
+        // Staat die taal niet op het toestel, dan de Nederlandse: die is er altijd.
+        const offline = (taal && (await zoekInCaches(new Request(`/${taal}/app/offline/`)))) || (await zoekInCaches(new Request('/app/offline/')));
         if (offline) return offline;
       }
       throw fout;
