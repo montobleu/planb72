@@ -413,7 +413,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-bfr",
@@ -429,7 +429,23 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-helse",
+    "naam": "Helsenorge: Identifying poisonous umbellifers",
+    "eigenaar": "Giftinformasjonen / Helsenorge",
+    "url": "https://www.helsenorge.no/en/poison-information/planter-og-bar-a-a/identifying-poisonous-umbellifers-in-norway",
+    "soort": "pagina",
+    "land": "NO",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-eco-grote-brandnetel",
@@ -544,6 +560,54 @@
     "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-eco-gevlekte-scheerling",
+    "naam": "Ecopedia: Gevlekte scheerling",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/gevlekte-scheerling",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-waterscheerling",
+    "naam": "Ecopedia: Waterscheerling",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/waterscheerling",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-dodemansvingers",
+    "naam": "Ecopedia: Dodemansvingers",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/dodemansvingers",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-eco-wolfskers",
     "naam": "Ecopedia: Wolfskers",
     "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
@@ -557,7 +621,23 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-doornappel",
+    "naam": "Ecopedia: Doornappel",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/doornappel",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-eco-lelietje-van-dalen",
@@ -589,7 +669,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-eco-gevlekte-aronskelk",
@@ -606,6 +686,54 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-hondspeterselie",
+    "naam": "Ecopedia: Hondspeterselie",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/hondspeterselie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-reuzenberenklauw",
+    "naam": "Ecopedia: Reuzenberenklauw",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/reuzenberenklauw",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-agpad",
+    "naam": "Antigifcentrum: Brochure Paddenstoelen",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-echino",
@@ -781,6 +909,38 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-rouen",
+    "naam": "Université de Rouen: Amanita virosa",
+    "eigenaar": "Université de Rouen (Smart Champi)",
+    "url": "https://smartchampi.univ-rouen.fr/sites/smartchampi.univ-rouen.fr/files/atoms/files/amanita_virosa_juin2021.pdf",
+    "soort": "pdf",
+    "land": "FR",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-ivntaxus",
+    "naam": "IVN Natuureducatie: Taxus",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/58/2022/09/2022_2e_mnd_februari_taxus.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
   }
 ]
