@@ -7,7 +7,7 @@ import ThemaKnop from '../components/ThemaKnop.astro';
 import Landkeuze from '../components/Landkeuze.astro';
 import Zoekknop from '../components/Zoekknop.astro';
 import { soortVanPad } from '../i18n/zoeken';
-import { TALEN, pad, type Taal } from '../i18n/talen';
+import { BRONTAAL, TALEN, alleenBrontaal, pad, type Taal } from '../i18n/talen';
 import { APP } from '../i18n/app';
 interface Props {
   taal: Taal;
@@ -36,7 +36,7 @@ const tabs = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  {doorverwijzen && (
+  {doorverwijzen && !alleenBrontaal(pagina) && (
     <script is:inline>
       // Een taal die in de instellingen gekozen werd, geldt op dit toestel voor de hele app.
       // Uitzondering: ?origineel toont bewust de Nederlandse brontekst.
@@ -59,7 +59,7 @@ const tabs = [
   <Statistiek />
   <link rel="apple-touch-icon" href="/icons/icoon-192.png" />
   <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  {TALEN.map((l) => <link rel="alternate" hreflang={l} href={new URL(pad(l, pagina), basis).href} />)}
+  {TALEN.filter((l) => l === BRONTAAL || !alleenBrontaal(pagina)).map((l) => <link rel="alternate" hreflang={l} href={new URL(pad(l, pagina), basis).href} />)}
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   <slot name="head" />

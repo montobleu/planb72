@@ -11,9 +11,12 @@ export const TAALNAMEN: Record<Taal, string> = { nl: 'Nederlands', fr: 'Françai
 export const VERTAALSTATUS: Record<Taal, 'bron' | 'na te lezen'> = { nl: 'bron', fr: 'na te lezen', de: 'na te lezen', en: 'na te lezen' };
 
 /** Pad in een andere taal: '/over/' -> '/fr/over/'. */
+/** Pagina's die alleen in de brontaal bestaan: links in elke taal gaan naar die ene versie. */
+export const alleenBrontaal = (p: string) => /^\/app\/route\//.test(p);
+
 export function pad(taal: Taal, p: string) {
   const zonder = p.replace(/^\/(fr|de|en)(?=\/)/, '');
-  return taal === BRONTAAL ? zonder : `/${taal}${zonder}`;
+  return alleenBrontaal(zonder) || taal === BRONTAAL ? zonder : `/${taal}${zonder}`;
 }
 
 export function taalUitPad(p: string): Taal {
