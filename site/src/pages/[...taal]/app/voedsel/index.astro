@@ -1,0 +1,145 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import '../../../../styles/hulpmiddel.css';
+import { VOEDSEL } from '../../../../i18n/tools/voedsel';
+import { GEMEEN } from '../../../../i18n/tools/gemeen';
+import { GROEPEN, PLAATSEN, PRODUCTEN, type Groep } from '../../../../lib/voedselplan';
+import { LOCALE, taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = VOEDSEL[taal];
+const n = (x: number) => x.toLocaleString(LOCALE[taal]);
+const gesorteerd = [...PRODUCTEN].sort((a, b) => t.producten[a[0]].localeCompare(t.producten[b[0]], taal));
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <form id="wie">
+    <h2>{t.wie}</h2>
+    <ul class="regels personen">
+      {(Object.keys(GROEPEN) as Groep[]).map((g) => (
+        <li><label class="vul" for={`g-${g}`}>{t.groepen[g]}{GROEPEN[g] > 0 && <span class="klein">{t.perDag(n(GROEPEN[g]))}</span>}</label><input id={`g-${g}`} data-groep={g} type="number" min="0" max="50" value={g === 'j18' ? 2 : 0} inputmode="numeric" /></li>
+      ))}
+    </ul>
+    <p class="klein" id="zuigeling-noot" hidden>{t.zuigelingNoot}</p>
+    <div class="veldenrij">
+      <div><label for="wijze">{t.wijze}</label><select id="wijze"><option value="leeftijd">{t.wijzen.leeftijd}</option><option value="plan">{t.wijzen.plan}</option></select></div>
+      <div><label for="doel">{t.doel}</label><input id="doel" type="number" min="1" max="365" value="14" inputmode="numeric" /></div>
+    </div>
+  </form>
+
+  <h2>{t.voorraad}</h2>
+  <form id="erbij" class="kaart-blok">
+    <div class="veldenrij">
+      <div><label for="product">{t.product}</label><select id="product">{gesorteerd.map(([id, , kcal, , , pak]) => <option value={id} data-gram={pak}>{t.producten[id]} ({kcal} kcal)</option>)}<option value="eigen" data-gram="500">{t.eigen}</option></select></div>
+      <div><label for="gram">{t.gram}</label><input id="gram" type="number" min="1" max="1000000" value="500" inputmode="numeric" required /></div>
+    </div>
+    <div class="veldenrij" id="eigen" hidden>
+      <div><label for="eigen-naam">{t.eigenNaam}</label><input id="eigen-naam" type="text" maxlength="60" autocomplete="off" /></div>
+      <div><label for="eigen-kcal">{t.eigenKcal}</label><input id="eigen-kcal" type="number" min="0" max="900" value="200" inputmode="numeric" /></div>
+    </div>
+    <div class="veldenrij"><div><label for="plaats">{t.plaats}</label><select id="plaats">{PLAATSEN.map((p) => <option value={p}>{t.plaatsen[p]}</option>)}</select></div></div>
+    <div class="knoppen dicht"><button class="knop hoofd">{t.toevoegen}</button><button class="knop" type="button" id="voorbeeld">{t.voorbeeld}</button></div>
+  </form>
+  <ul id="voorraad" class="regels"></ul>
+  <div class="knoppen dicht"><button class="knop gevaar" type="button" id="leeg" hidden>{t.leegmaken}</button></div>
+
+  <h2>{t.uitkomst}</h2>
+  <div id="uitkomst" class="kaart-blok" aria-live="polite"></div>
+  <div id="eerst"></div>
+  <ul class="klein">{t.noten.map((x) => <li>{x}</li>)}</ul>
+  <details><summary>{GEMEEN[taal].rekenvoorbeeld}</summary><p>{t.formule}</p></details>
+  <GidsLinks taal={taal} ids={['noodvoorraad', 'voedsel-zonder-stroom', 'water']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf',
+    'https://emergency.unhcr.org/sites/default/files/2024-05/SphereFS%2BN.pdf',
+    'https://fdc.nal.usda.gov/',
+    'https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit',
+    'https://www.ready.gov/food',
+  ]} />
+</App>
+<style is:global>
+  .personen label { margin: 0; font-weight: 400; }
+  .personen label .klein { display: block; }
+  #eerst li strong { font-weight: 600; }
+  details > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--link); }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { locale } from '../../../../i18n/klant';
+  import { $, el, teksten } from '../../../../lib/toolhulp';
+  import { VOEDSEL } from '../../../../i18n/tools/voedsel';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+  import { bereken, kcalVan, plaatsVan, PRODUCTEN, PLAATSEN, type Gezin, type Groep, type Lijn, type Plaats, type ProductId, type Rekenwijze } from '../../../../lib/voedselplan';
+
+  const t = teksten(VOEDSEL);
+  const g = teksten(GEMEEN);
+  const veld = (i: string) => $<HTMLInputElement>(i);
+  const groepen = [...document.querySelectorAll<HTMLInputElement>('[data-groep]')];
+  const n = (x: number, d = 0) => x.toLocaleString(locale(), { maximumFractionDigits: d });
+  const dagen = (d: number) => g.dagen(n(d >= 10 ? Math.floor(d) : Math.floor(d * 10) / 10, 1));
+
+  const bewaard = lees<{ gezin?: Gezin; voorraad?: Lijn[]; doel?: number; wijze?: Rekenwijze }>('voedsel', {});
+  let voorraad: Lijn[] = (Array.isArray(bewaard.voorraad) ? bewaard.voorraad : []).filter((l) => l.product === 'eigen' || PRODUCTEN.some((p) => p[0] === l.product));
+  if (bewaard.gezin) groepen.forEach((v) => (v.value = String(bewaard.gezin![v.dataset.groep as Groep] ?? 0)));
+  if (bewaard.doel) veld('doel').value = String(bewaard.doel);
+  if (bewaard.wijze) veld('wijze').value = bewaard.wijze;
+  const naam = (l: Lijn) => (l.product === 'eigen' ? l.naam || t.eigen : t.producten[l.product]);
+
+  function reken() {
+    const gezin: Gezin = Object.fromEntries(groepen.map((v) => [v.dataset.groep, Math.min(50, Math.max(0, Math.floor(v.valueAsNumber) || 0))]));
+    const doel = Math.min(365, Math.max(1, Math.floor(veld('doel').valueAsNumber) || 1));
+    const wijze = veld('wijze').value as Rekenwijze;
+    bewaar('voedsel', { gezin, voorraad, doel, wijze });
+    $('zuigeling-noot').hidden = !gezin.zuigeling;
+    const r = bereken(gezin, voorraad, doel, wijze);
+    const uit = $('uitkomst');
+    if (!r.perDag) { uit.replaceChildren(el('p', {}, t.geenPersoon)); $('eerst').replaceChildren(); return; }
+    uit.replaceChildren(
+      el('p', { class: 'uitkomst-groot' }, t.genoeg(dagen(r.dagen))),
+      el('p', {}, r.tekort > 0 ? t.tekort(doel, n(Math.ceil(r.tekort / 10) * 10), n(r.tekort / 3680, 1), n(r.tekort / 6070, 1)) : t.ruim(doel)),
+      el('p', { class: 'klein' }, `${t.nodig(n(r.perDag))} ${t.aanwezig(n(Math.round(r.totaal)))} ${t.koud(dagen(r.dagenKoud))}`));
+    $('eerst').replaceChildren(...(r.volgorde.length ? [el('h2', {}, t.eerst), el('ol', {}, ...r.volgorde.map((x) =>
+      el('li', {}, el('strong', {}, `${t.plaatsen[x.plaats]} (${t.goedVoor(dagen(x.dagen))})`), `: ${x.lijnen.map(naam).join(', ')}. `, el('span', { class: 'klein' }, t.eerstUitleg[x.plaats]))))] : []));
+  }
+
+  function lijst() {
+    $('leeg').hidden = !voorraad.length;
+    $('voorraad').replaceChildren(...(voorraad.length ? voorraad.map((l) => {
+      const kcal = el('span', { class: 'klein' }, '');
+      const zet = () => (kcal.textContent = `${t.plaatsen[plaatsVan(l)]}, ${n(Math.round(kcalVan(l)))} kcal`);
+      zet();
+      return el('li', {}, el('span', { class: 'vul' }, naam(l), el('br'), kcal),
+        el('input', { type: 'number', min: '0', max: '1000000', value: String(l.gram), inputMode: 'numeric', 'aria-label': t.gramVan(naam(l)), oninput: (e: Event) => { l.gram = Math.min(1e6, Math.max(0, (e.target as HTMLInputElement).valueAsNumber || 0)); zet(); reken(); } }), 'g',
+        el('button', { class: 'knop klein-knop', type: 'button', 'aria-label': g.verwijder(naam(l)), onclick: () => { voorraad = voorraad.filter((x) => x !== l); lijst(); reken(); } }, g.verwijderen));
+    }) : [el('li', { class: 'klein' }, t.leeg)]));
+  }
+  function voegToe(l: Lijn) {
+    const al = voorraad.find((x) => x.product === l.product && l.product !== 'eigen' && plaatsVan(x) === plaatsVan(l));
+    if (al) al.gram += l.gram; else voorraad.push(l);
+  }
+
+  const product = $<HTMLSelectElement>('product');
+  function kiesProduct() {
+    veld('gram').value = product.selectedOptions[0].dataset.gram!;
+    $('eigen').hidden = product.value !== 'eigen';
+    veld('plaats').value = PRODUCTEN.find((p) => p[0] === product.value)?.[3] ?? PLAATSEN.at(-1)!;
+  }
+  product.addEventListener('change', kiesProduct);
+  $('erbij').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const eigen = product.value === 'eigen';
+    voegToe({ product: product.value as ProductId | 'eigen', gram: Math.min(1e6, Math.max(1, veld('gram').valueAsNumber || 0)), plaats: veld('plaats').value as Plaats, ...(eigen ? { naam: veld('eigen-naam').value.trim(), kcal100: Math.min(900, Math.max(0, veld('eigen-kcal').valueAsNumber || 0)) } : {}) });
+    lijst(); reken();
+  });
+  $('voorbeeld').addEventListener('click', () => {
+    for (const [p, gram] of [['rijst', 2000], ['pasta', 2000], ['havermout', 1000], ['knackebrod', 500], ['bonen', 2400], ['kikkererwten', 1060], ['tonijnOlie', 660], ['tomaten', 1600], ['perziken', 1600], ['noten', 600], ['pindakaas', 350], ['confituur', 450], ['olie', 900], ['melk', 4000], ['chocolade', 400]] as [ProductId, number][]) voegToe({ product: p, gram });
+    lijst(); reken();
+  });
+  $('leeg').addEventListener('click', () => { if (!confirm(t.leegVraag)) return; voorraad = []; lijst(); reken(); });
+  $('wie').addEventListener('input', reken);
+  $('wie').addEventListener('submit', (e) => e.preventDefault());
+  kiesProduct(); lijst(); reken();
+</script>

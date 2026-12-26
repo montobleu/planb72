@@ -1,0 +1,169 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import '../../../../styles/hulpmiddel.css';
+import { ENERGIE } from '../../../../i18n/tools/energie';
+import { GEMEEN } from '../../../../i18n/tools/gemeen';
+import { ACCUS, TOESTELLEN, ZONNEPLEKKEN, type AccuSoort } from '../../../../lib/energieplan';
+import { LOCALE, taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = ENERGIE[taal];
+const maanden = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2026, i, 15)).toLocaleDateString(LOCALE[taal], { month: 'long', timeZone: 'UTC' }));
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <h2>{t.uitkomst}</h2>
+  <div id="uitkomst" class="kaart-blok" aria-live="polite"></div>
+
+  <h2>{t.toestellen}</h2>
+  <ul id="toestellen" class="regels"></ul>
+  <form id="toestel-erbij" class="erbij">
+    <label for="toestel">{t.erbij}</label>
+    <div><select id="toestel">{TOESTELLEN.map(([id, w]) => <option value={id}>{t.toestel[id]} ({w} W)</option>)}<option value="eigen">{t.eigen}</option></select><button class="knop hoofd">{GEMEEN[taal].toevoegen}</button></div>
+  </form>
+  <p class="klein">{t.wattNoot}</p>
+
+  <h2>{t.bronnen}</h2>
+  <ul id="accus" class="regels"></ul>
+  <form id="accu-erbij" class="erbij">
+    <label for="accu">{t.bronErbij}</label>
+    <div><select id="accu">{(Object.keys(ACCUS) as AccuSoort[]).map((a) => <option value={a}>{t.accu[a]}</option>)}</select><button class="knop hoofd">{GEMEEN[taal].toevoegen}</button></div>
+  </form>
+  <p class="klein" id="auto-noot" hidden>{t.autoNoot}</p>
+
+  <h2>{t.zon}</h2>
+  <form id="zon" class="kaart-blok">
+    <div class="veldenrij">
+      <div><label for="piek">{t.piek}</label><input id="piek" type="number" min="0" max="20000" value="0" inputmode="numeric" aria-describedby="piek-hulp" /></div>
+      <div><label for="plek">{t.waar}</label><select id="plek">{ZONNEPLEKKEN.map((p) => <option value={p}>{t.plek[p]}</option>)}</select></div>
+      <div><label for="maand">{t.maand}</label><select id="maand">{maanden.map((m, i) => <option value={i + 1}>{m}</option>)}</select></div>
+    </div>
+    <p class="klein" id="piek-hulp">{t.geenZon}</p>
+    <p id="zondag" role="status"></p>
+    <div id="zonjaar"></div>
+    <p class="klein">{t.zonNoot}</p>
+  </form>
+
+  <h2>{t.generator}</h2>
+  <form id="generator" class="kaart-blok">
+    <div class="veldenrij">
+      <div><label for="gliter">{t.liter}</label><input id="gliter" type="number" min="0" max="1000" step="any" value="0" inputmode="decimal" /></div>
+      <div><label for="gverbruik">{t.verbruik}</label><input id="gverbruik" type="number" min="0" max="50" step="any" value="0.5" inputmode="decimal" /></div>
+    </div>
+    <p id="gduur" role="status"></p>
+    <p class="klein">{t.generatorNoot}</p>
+  </form>
+  <p>{t.medisch}</p>
+  <details><summary>{GEMEEN[taal].rekenvoorbeeld}</summary><ul>{t.formules.map((f) => <li>{f}</li>)}</ul></details>
+  <GidsLinks taal={taal} ids={['licht-en-energie', 'voedsel-zonder-stroom', 'medicatie-en-zorg']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://power.larc.nasa.gov/',
+    'https://www.ready.gov/power-outages',
+    'https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17',
+  ]} />
+</App>
+<style is:global>
+  .erbij > div { display: flex; gap: 8px; flex-wrap: wrap; }
+  .erbij select { flex: 1 1 14rem; inline-size: auto; }
+  .invul { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+  .invul label { margin: 0; font-size: 0.875rem; font-weight: 400; color: var(--tekst-2); }
+  .invul input { inline-size: 5.75rem; display: block; color: var(--tekst); }
+  .invul input[data-breed] { inline-size: 7rem; }
+  details > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--link); }
+  .maandbalken { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 10px; align-items: center; font-size: 0.9rem; max-width: 34rem; }
+  .maandbalken i { display: block; block-size: 12px; background: var(--merk); min-inline-size: 1px; }
+  .maandbalken b { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { locale } from '../../../../i18n/klant';
+  import { $, el, teksten } from '../../../../lib/toolhulp';
+  import { ENERGIE } from '../../../../i18n/tools/energie';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+  import { bereken, bruikbaar, nominaal, perDag, zonPerDag, zonuren, generatorUren, EENHEID, TOESTELLEN, ZONNEPLEKKEN, type Accu, type AccuSoort, type Toestel, type ToestelId, type Zonneplek } from '../../../../lib/energieplan';
+
+  type Rij = Toestel & { id: ToestelId | 'eigen'; naam?: string };
+  const t = teksten(ENERGIE);
+  const g = teksten(GEMEEN);
+  const veld = (i: string) => $<HTMLInputElement>(i);
+  const n = (x: number, d = 0) => x.toLocaleString(locale(), { maximumFractionDigits: d });
+  const STANDAARD: Record<AccuSoort, number> = { powerbank: 20000, auto: 60, agm: 100, lifepo4: 100, station: 500, aa: 2000 };
+
+  const b = lees<{ toestellen?: Rij[]; accus?: Accu[]; piek?: number; plek?: Zonneplek; maand?: number; liter?: number; verbruik?: number }>('energie', {});
+  const uitLijst = (id: ToestelId): Rij => { const r = TOESTELLEN.find((x) => x[0] === id)!; return { id, watt: r[1], uren: r[2], aantal: 1 }; };
+  let toestellen: Rij[] = Array.isArray(b.toestellen) ? b.toestellen.filter((x) => x.id === 'eigen' || TOESTELLEN.some((r) => r[0] === x.id)) : [uitLijst('gsm'), uitLijst('radio'), uitLijst('ledlamp')];
+  let accus: Accu[] = Array.isArray(b.accus) ? b.accus.filter((a) => a.soort in EENHEID) : [{ soort: 'powerbank', capaciteit: 20000, aantal: 1 }];
+  veld('piek').value = String(b.piek ?? 0);
+  if (b.plek && ZONNEPLEKKEN.includes(b.plek)) veld('plek').value = b.plek;
+  veld('maand').value = String(b.maand ?? new Date().getMonth() + 1);
+  veld('gliter').value = String(b.liter ?? 0);
+  veld('gverbruik').value = String(b.verbruik ?? 0.5);
+
+  const naam = (x: Rij) => (x.id === 'eigen' ? x.naam || t.eigen : t.toestel[x.id]);
+  const getal = (e: Event, max: number) => Math.min(max, Math.max(0, (e.target as HTMLInputElement).valueAsNumber || 0));
+  const invoer = (label: string, waarde: number, max: number, zet: (x: number) => void, breed = false) =>
+    el('label', {}, label, el('input', { type: 'number', min: '0', max: String(max), step: 'any', value: String(waarde), inputMode: 'decimal', 'data-breed': breed, oninput: (e: Event) => { zet(getal(e, max)); reken(); } }));
+  const weg = (wat: string, doe: () => void) => el('button', { class: 'knop klein-knop', type: 'button', 'aria-label': g.verwijder(wat), onclick: () => { doe(); teken(); } }, g.verwijderen);
+
+  function teken() {
+    $('toestellen').replaceChildren(...(toestellen.length ? toestellen.map((x) => el('li', {},
+      x.id === 'eigen' ? el('input', { type: 'text', maxLength: 40, class: 'vul', value: x.naam ?? '', placeholder: t.eigen, 'aria-label': t.naam, oninput: (e: Event) => { x.naam = (e.target as HTMLInputElement).value; reken(); } }) : el('span', { class: 'vul' }, naam(x)),
+      el('div', { class: 'invul' }, invoer(t.watt, x.watt, 20000, (v) => (x.watt = v)), invoer(t.uren, x.uren, 24, (v) => (x.uren = v)), invoer(t.aantal, x.aantal, 100, (v) => (x.aantal = v)), weg(naam(x), () => (toestellen = toestellen.filter((y) => y !== x))))))
+      : [el('li', { class: 'klein' }, t.geenToestel)]));
+    $('accus').replaceChildren(...(accus.length ? accus.map((a) => {
+      const uit = el('span', { class: 'klein' });
+      const zet = () => (uit.textContent = t.bruikbaar(n(bruikbaar(a)), n(nominaal(a))));
+      zet();
+      return el('li', {}, el('span', { class: 'vul' }, t.accu[a.soort], el('br'), uit),
+        el('div', { class: 'invul' }, invoer(t.capaciteit(EENHEID[a.soort]), a.capaciteit, 1e6, (v) => { a.capaciteit = v; zet(); }, true), invoer(t.aantal, a.aantal, 100, (v) => { a.aantal = v; zet(); }), weg(t.accu[a.soort], () => (accus = accus.filter((y) => y !== a)))));
+    }) : [el('li', { class: 'klein' }, t.geenBron)]));
+    reken();
+  }
+  const duur = (d: number) => (d < 2 ? t.uur(n(Math.floor(d * 24))) : g.dagen(n(d >= 10 ? Math.floor(d) : Math.floor(d * 10) / 10, 1)));
+
+  function reken() {
+    const piek = Math.max(0, veld('piek').valueAsNumber || 0);
+    const plek = veld('plek').value as Zonneplek;
+    const maand = Number(veld('maand').value);
+    const liter = veld('gliter').valueAsNumber || 0;
+    const verbruik = veld('gverbruik').valueAsNumber || 0;
+    bewaar('energie', { toestellen, accus, piek, plek, maand, liter, verbruik });
+    $('auto-noot').hidden = !accus.some((a) => a.soort === 'auto');
+    const zon = zonPerDag(piek, plek, maand);
+    const r = bereken(toestellen, accus, zon);
+    $('zondag').textContent = piek ? t.zonDag(n(zon), n(zonuren(plek, maand), 1)) : '';
+    if (piek) {
+      const alle = Array.from({ length: 12 }, (_, i) => zonPerDag(piek, plek, i + 1));
+      const top = Math.max(...alle);
+      $('zonjaar').replaceChildren(el('h3', {}, `${t.jaar} (${t.perDag})`), el('div', { class: 'maandbalken' }, ...alle.flatMap((w, i) => [el('span', {}, veld('maand').querySelectorAll('option')[i].textContent!), el('i', { style: `inline-size:${(w / top) * 100}%`, 'aria-hidden': 'true' }), el('b', {}, n(w))])));
+    } else $('zonjaar').replaceChildren();
+    $('gduur').textContent = liter > 0 && verbruik > 0 ? t.draait(n(generatorUren(liter, verbruik), 1)) : '';
+    const kop = r.dagen === null ? t.niets : r.dagen === Infinity ? t.eindeloos : r.voorraad <= 0 && !zon ? t.geenStroom : t.genoeg(duur(r.dagen));
+    const zwaar = [...toestellen].sort((x, y) => perDag(y) - perDag(x))[0];
+    const totaalWatt = toestellen.reduce((s, x) => s + x.watt * x.aantal, 0);
+    $('uitkomst').replaceChildren(...[
+      el('p', { class: 'uitkomst-groot' }, kop),
+      r.verbruik > 0 && el('p', {}, [t.nodig(n(r.verbruik)), t.voorraad(n(r.voorraad)), zon ? t.zonOp(n(zon)) : ''].filter(Boolean).join(' ')),
+      r.verbruik > 0 && zon > 0 && el('p', {}, t.zonder(duur(r.voorraad / r.verbruik))),
+      toestellen.length > 1 && r.verbruik > 0 && el('p', { class: 'klein' }, t.grootste(naam(zwaar), n((perDag(zwaar) / r.verbruik) * 100))),
+      totaalWatt >= 100 && el('p', { class: 'klein' }, t.piekNoot(n(totaalWatt))),
+    ].filter((x): x is HTMLParagraphElement => x !== false));
+  }
+  $('toestel-erbij').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const id = $<HTMLSelectElement>('toestel').value as ToestelId | 'eigen';
+    toestellen.push(id === 'eigen' ? { id, naam: '', watt: 10, uren: 1, aantal: 1 } : uitLijst(id));
+    teken();
+  });
+  $('accu-erbij').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const soort = $<HTMLSelectElement>('accu').value as AccuSoort;
+    accus.push({ soort, capaciteit: STANDAARD[soort], aantal: soort === 'aa' ? 4 : 1 });
+    teken();
+  });
+  for (const f of ['zon', 'generator']) { $(f).addEventListener('input', reken); $(f).addEventListener('submit', (e) => e.preventDefault()); }
+  teken();
+</script>
