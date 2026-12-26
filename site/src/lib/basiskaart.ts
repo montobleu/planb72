@@ -11,6 +11,7 @@ import { pakketLagen, smaakVan } from './kaartstijl';
 import { overzicht, opToestel, kiesZichtbaar, type Kaartpakket } from './kaarten';
 import { gekozenLanden } from './landkeuze';
 import { getekendSchema, volgWijzigingen } from './kleurschema';
+import { klant, pakketTekst } from '../i18n/klant';
 
 export type Basiskaart = {
   stijl: maplibregl.StyleSpecification;
@@ -59,11 +60,12 @@ export async function basiskaart(taal = 'nl'): Promise<Basiskaart> {
     };
     basislagen.push(...pakketLagen(p.id, licht, taal));
   }
+  const tekst = klant().kaart;
   const melding =
     zichtbaar.length === 0
-      ? 'Geen kaart op dit toestel. Download een kaartpakket via Instellingen.'
+      ? tekst.geenKaart
       : !navigator.onLine
-        ? `Offline: ${zichtbaar.map((p) => p.naam).join(', ')}.`
+        ? tekst.offline(zichtbaar.map((p) => pakketTekst(p)[0]).join(', '))
         : '';
   return {
     stijl: {
@@ -90,8 +92,7 @@ export function herlaadBijKleurwissel() {
 /** Uitleg bij een kaartfout: een onbereikbaar online pakket is geen probleem als er een lokale kaart is. */
 export function kaartfoutTekst(fout: unknown, lokaal: number) {
   const netwerk = /fetch|network|load/i.test(String((fout as Error)?.message ?? ''));
-  if (!netwerk) return 'De kaart kon niet volledig geladen worden.';
-  return lokaal
-    ? 'Geen verbinding met de server: de kaart op dit toestel wordt gebruikt.'
-    : 'Geen verbinding en geen kaart op dit toestel. Download een kaartpakket via Instellingen.';
+  const tekst = klant().kaart;
+  if (!netwerk) return tekst.onvolledig;
+  return lokaal ? tekst.serverWeg : tekst.niets;
 }

@@ -65,7 +65,7 @@ function taalVan(file) {
   return TALEN.includes(t) ? t : 'nl';
 }
 
-const appPad = (taal, pad) => (taal === 'nl' || pad.startsWith('/app/route/') ? pad : `/${taal}${pad}`);
+const appPad = (taal, pad) => (taal === 'nl' ? pad : `/${taal}${pad}`);
 
 /** Tekst zonder links, koppen, verwijsnummers en code, voor de herkenning per sectie. */
 function leesbareTekst(n) {

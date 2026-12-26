@@ -17,7 +17,9 @@ regio als routepakket gedownload, net als de kaartpakketten.
 | `site/src/lib/routepakketten.ts` | download naar OPFS (hergebruikt `bewaarBestand` uit `kaarten.ts`) |
 | `site/src/lib/basiskaart.ts` | gedeelde basiskaart (stapeling van kaartpakketten) |
 | `site/src/components/RoutePakketten.astro` | downloaden en verwijderen in Instellingen |
-| `site/src/pages/app/route/index.astro` | de pagina |
+| `site/src/pages/[...taal]/app/route/index.astro` | de pagina, in vier talen (`/app/route/`, `/fr/app/route/`, ...) |
+| `site/src/i18n/tools/route.ts` | teksten van de pagina |
+| `site/src/i18n/tools/route-aanwijzingen.ts` | aanwijzingen, soorten plaatsen en foutmeldingen van de Web Worker |
 
 ## Keuzes
 
@@ -114,4 +116,3 @@ Dat is niet op een echt toestel gemeten.
 - Pontveren (`route=ferry`) en de voetgangers- en fietstunnels als aparte vervoerswijze.
 - Buurlanden: `REGIOS` in `routegraaf.py` uitbreiden met de extracten van die landen.
 - De kaartpagina (`/app/kaart/`) kan dezelfde basiskaartmodule (`lib/basiskaart.ts`) gebruiken.
-- Teksten naar `i18n` zodra de meertalige app is samengevoegd.
