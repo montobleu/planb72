@@ -93,7 +93,7 @@
     "eigenaar": "European Resuscitation Council Guidelines 2025",
     "url": "https://doi.org/10.1016/j.resuscitation.2025.110752",
     "land": "INT",
-    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken, 20-diabetes-te-lage-of-te-hoge-suiker. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken, 20-diabetes-te-lage-of-te-hoge-suiker, 22-astma-en-benauwdheid, 25-borst-en-buikletsel. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pagina",
@@ -125,7 +125,7 @@
     "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
     "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval, 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
   },
   {
     "soort": "pagina",
@@ -157,7 +157,7 @@
     "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
     "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker, 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
   },
   {
     "soort": "pagina",
@@ -270,5 +270,277 @@
     "url": "https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/",
     "land": "BE",
     "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-astma",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Astma en COPD",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kortadem",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Kortademigheid",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-hyper",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hyperventilatie",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kroep",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Valse kroep",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-stress",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Stress",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-uitdroging",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Uitdroging",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-dd",
+    "naam": "WHO: Diarrhoeal disease",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-msf",
+    "naam": "Médecins Sans Frontières: WHO rehydration plan in patients with diarrhoea",
+    "eigenaar": "Médecins Sans Frontières",
+    "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-braken",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Braken",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-orsl",
+    "naam": "WHO (Eastern Mediterranean): Oral rehydration solution",
+    "eigenaar": "WHO (Eastern Mediterranean)",
+    "url": "https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-koorts",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-sepsis",
+    "naam": "Gezondheid en Wetenschap: Sepsis",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/sepsis",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-meningitis",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hersenvliesontsteking",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-klaplong",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Klaplong",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-buikwonde",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Buikwonde",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-schot",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Schotwonde",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-bloedneus",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Bloedneus",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
   }
 ]
