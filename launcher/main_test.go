@@ -214,3 +214,5 @@ func TestPoortFallback(t *testing.T) {
 		t.Error("gemelde poort klopt niet met de listener")
 	}
 }
+
+func netIP(s string) net.IP { return net.ParseIP(s) }
