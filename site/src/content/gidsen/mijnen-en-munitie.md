@@ -47,7 +47,7 @@ Bron: [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to
 
 ## Oude munitie in België
 
-De ontmijningsdienst van Defensie, DOVO, krijgt gemiddeld ongeveer 10 oproepen per dag en haalt elk jaar meer dan 200 ton munitie op. De meeste stukken komen uit de twee wereldoorlogen. Je vindt ze vooral in de Westhoek, maar ze duiken overal op waar gegraven, geploegd of gebaggerd wordt.
+De meeste stukken komen uit de twee wereldoorlogen. Je vindt ze vooral in de Westhoek, maar ze duiken overal op waar gegraven, geploegd of gebaggerd wordt.
 
 **Hoe het eruitziet.** Een roestige cilinder of kegel, een bol, een klomp met aarde en roest, soms niet te onderscheiden van een oude buis of steen. Twijfel je, behandel het dan als munitie.
 
@@ -70,6 +70,8 @@ De ontmijningsdienst van Defensie, DOVO, krijgt gemiddeld ongeveer 10 oproepen p
 6. Laat iemand op veilige afstand voorbijgangers tegenhouden tot de politie er is.
 
 **Lukt bellen niet:** ga naar het politiekantoor of de brandweerkazerne en geef de plaats door. Zie Noodnummers in de app.
+
+**Komt er dagenlang niemand:** laat het liggen, blijf weg en hou kinderen en dieren binnen of ver uit de buurt. Schrijf de plaats op papier en zeg het tegen alle buren.
 
 **Heb je het toch aangeraakt en lekte het:** ga weg, trek de buitenste kleren uit zonder ze over je gezicht te halen, spoel huid en ogen lang met veel water en zoek medische hulp, ook zonder klachten. Zeg er meteen bij dat het om munitie gaat. Meer over gevaarlijke stoffen staat op de kaart [Chemische wolk](/app/wat-nu/chemisch/).
 
@@ -178,11 +180,3 @@ Kinderen zijn nieuwsgierig en zien een blinkend voorwerp als speelgoed. Oefen de
 - Spreek af waar wel en niet gespeeld mag worden. Verlaten gebouwen, bossen en velden horen daar niet bij in een gebied waar gevochten is.
 
 Bron: [UNICEF: kinderen en mijnveiligheid](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checklist
-
-- [ ] Iedereen in huis kent de regels: niet naderen, niet aanraken, melden.
-- [ ] De kinderen hebben het geoefend.
-- [ ] Ik weet dat de politie DOVO oproept.
-- [ ] Bij graafwerken in een oud oorlogsgebied weten alle werkers wat ze doen bij een vondst.
-- [ ] In een gebied waar gevochten is, blijf ik op gebruikte verharde wegen.

@@ -1,197 +1,152 @@
 ---
-titel: Nuage chimique
+titel: "Nuage chimique"
 volgorde: 10
-kort: "Accident impliquant des substances dangereuses dans une entreprise ou pendant un transport. Les autorités demandent, via la radio, des voitures à haut-parleurs ou BE-Alert, de vous mettre à l'abri."
+kort: "Un nuage toxique se répand après un accident dans une usine, un train, un bateau ou un camion. Vous entrez, vous rendez une pièce étanche et vous ne sortez que lorsque l'air est de nouveau sûr."
 stappen:
-  - "Entrez immédiatement dans le bâtiment le plus proche et restez-y."
-  - "Fermez les fenêtres et les portes. Arrêtez la ventilation, la climatisation et les autres systèmes qui font entrer l'air extérieur."
-  - "Installez-vous dans une pièce centrale, loin des fenêtres et des portes extérieures."
-  - "N'allez pas chercher les enfants à l'école ou à la garderie. On s'y occupe d'eux."
-  - "Écoutez la radio, à piles ou à manivelle si le courant est coupé, et soyez attentif aux voitures à haut-parleurs de la police. Si le réseau fonctionne, suivez aussi BE-Alert et les sites web officiels. N'appelez pas pour demander des informations. N'appelez le 112 qu'en cas d'urgence."
-  - "Si vous avez été en contact avec une substance suspecte : retirez vos vêtements de dessus, mettez-les dans un sac poubelle et prenez une douche."
-  - "Restez à l'intérieur jusqu'à ce que les autorités annoncent que c'est sûr. N'évacuez que si les autorités le demandent."
+  - "Entrez immédiatement dans le bâtiment le plus proche. Si vous êtes dehors, éloignez-vous perpendiculairement au vent et respirez à travers un linge."
+  - "Fermez les fenêtres, les portes et les grilles des châssis. Coupez la ventilation, la climatisation, la hotte et le chauffage."
+  - "Installez-vous dans une pièce intérieure au rez-de-chaussée ou plus haut, loin des fenêtres. Pas à la cave."
+  - "Bouchez les fentes avec des serviettes mouillées, du film plastique et du ruban adhésif. N'allumez rien."
+  - "Si vous avez été en contact avec la substance, retirez vos vêtements, mettez-les dans un sac-poubelle et lavez-vous à l'eau et au savon. D'abord les mains, puis le visage et les cheveux."
+  - "Écoutez une radio à piles ou à manivelle et soyez attentif aux voitures de police avec haut-parleur. Laissez les enfants à l'école ou à la crèche."
+  - "Restez à l'intérieur jusqu'à ce que les autorités disent que c'est sûr. Si le gaz vient de votre propre bâtiment, sortez tout de suite."
 niet:
-  - "N'allez pas regarder et ne sortez pas pour aller chercher quelqu'un."
-  - "N'évacuez pas de votre propre initiative."
+  - "N'allez pas regarder et ne sortez pas pour chercher quelqu'un."
+  - "Ne vous abritez pas à la cave ni dans un autre endroit bas."
+  - "N'évacuez pas de votre propre initiative, sauf si le gaz se trouve dans votre propre bâtiment."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Centre de crise National : rejet de substances chimiques"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques
-  - naam: "Centre de crise National : incident dans une installation Seveso"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-installation-seveso
-  - naam: "Centre de crise National : se mettre à l'abri"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri
-  - naam: "Centre de crise National : évacuer"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer
-  - naam: "BE-Alert : alerté où que vous soyez"
-    url: https://www.be-alert.be/fr/comment-serez-vous-alerte/alerte-ou-que-vous-soyez
-  - naam: "Seveso.be : entreprises Seveso"
-    url: https://www.seveso.be/fr/entreprises-seveso
+  - naam: "Centre de crise National : Rejet de substances chimiques"
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques"
   - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588"
+  - naam: "BBK: Die unterschiedlichen Gefahrstoffe"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
   - naam: "BBK: Verhalten im Freien oder im Auto bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588
-  - naam: "Bezirksamt Pankow (Berlin): Schutz suchen in Gefahrensituationen"
-    url: https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588"
+  - naam: "Ready.gov: Chemicals and hazardous materials incidents"
+    url: "https://www.ready.gov/hazmat"
+  - naam: "CDC: How to shelter in place in a chemical emergency"
+    url: "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
+  - naam: "FEMA: How long to remain in a shelter-in-place room"
+    url: "https://www.fema.gov/faq/how-long-remain-shelter-place-room"
   - naam: "Ready.gov: Chemical Emergencies"
-    url: https://www.ready.gov/chemical
+    url: "https://www.ready.gov/chemical"
   - naam: "Centre Antipoisons"
-    url: https://www.centreantipoisons.be/app/uploads/2026/06/Prevenir-lintoxication-au-monoxyde-de-carbone.pdf
-  - naam: "Centre de crise National : l'information pendant une situation d'urgence"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence
-  - naam: "Centre de crise National : brochure Préparés ensemble"
-    url: https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf
+    url: "https://www.centreantipoisons.be/app/uploads/2026/06/Prevenir-lintoxication-au-monoxyde-de-carbone.pdf"
   - naam: "Centre de crise National : un plan dans votre quartier ou votre association"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association"
+  - naam: "Centre de crise National : Un kit d'urgence chez vous"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
+  - naam: "Centre de crise National : incident dans une installation Seveso"
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-installation-seveso"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+Vous le remarquez à une odeur ou une vapeur étrange, aux yeux, à la gorge ou à la peau qui piquent, à des nausées ou à une respiration difficile, surtout si plusieurs personnes en souffrent en même temps. Beaucoup d'oiseaux ou d'insectes morts sont aussi un signe. Même sans odeur, il peut y avoir un danger : certaines substances n'en ont pas.
 
-**Comment vous êtes alerté.** En cas d'accident chimique, les autorités vous préviennent via la radio et la télévision et via des voitures à haut-parleurs de la police. Lors de certaines situations d'urgence, elles utilisent aussi des panneaux d'information, des dépliants ou une communication en porte-à-porte. Si le réseau fonctionne, elles vous préviennent aussi via BE-Alert (SMS, e-mail ou appel téléphonique), les réseaux sociaux et les sites web officiels. Lors d'une urgence importante, les autorités envoient un Alert-SMS à toutes les personnes qui se trouvent à ce moment avec un GSM dans la zone à risque. Pour cela, vous ne devez pas être inscrit.
+## Ce qui ne marche plus
 
-Si le courant est coupé, une radio à piles ou une radio à manivelle vous permet de rester informé.
+- **L'air extérieur.** Pendant quelques heures, vous devez vous contenter de l'air de la maison.
+- **La cave comme abri.** La plupart des gaz sont plus lourds que l'air et descendent dans les caves, les fosses et les creux.
+- **Cuisiner, chauffer et ventiler.**
+- **Votre jardin et les eaux à ciel ouvert.** Ils peuvent être pollués.
 
-**Signes indiquant que vous avez été en contact avec une substance.** Soyez attentif à :
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-- des vapeurs inhabituelles, une odeur étrange ou un goût étrange ;
-- une irritation des yeux, de la peau ou des voies respiratoires ;
-- des nausées, des vomissements, des tremblements, de la transpiration, de la confusion, des problèmes respiratoires ou de la fièvre ;
-- d'autres personnes à proximité présentant les mêmes symptômes.
+## Premières heures
 
-Les symptômes peuvent aussi n'apparaître qu'après des jours ou des semaines. Certaines substances toxiques n'ont pas d'odeur : l'absence d'odeur ne signifie donc pas l'absence de danger. Beaucoup d'insectes ou d'oiseaux morts peuvent aussi être un signe.
+**À l'intérieur**
 
-Un non-spécialiste ne peut généralement pas évaluer à quel point une substance est dangereuse. Suivez donc toujours les consignes des autorités.
+1. Appelez tout le monde et tous les animaux à l'intérieur. Laissez entrer les passants en danger et prévenez les autres habitants.
+2. Fermez les fenêtres, les portes, les grilles des châssis, la cheminée et les portes intérieures.
+3. Coupez tout ce qui déplace l'air : ventilation, climatisation, hotte, sèche-linge, chauffage. Si la ventilation ne peut pas être coupée, mettez-la en recirculation complète.
+4. Choisissez une pièce intérieure avec peu de fenêtres et de préférence de l'eau. Si vous habitez à l'étage, restez-y.
+5. Prenez : eau, nourriture, radio, lampe de poche, médicaments, linges, un seau avec couvercle.
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Centre de crise National : l'information pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [Centre de crise National : Préparés ensemble](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [BE-Alert](https://www.be-alert.be/fr/comment-serez-vous-alerte/alerte-ou-que-vous-soyez) · [Ready.gov](https://www.ready.gov/chemical) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588)
+**Rendre la pièce étanche,** du plus au moins important :
 
-## Se préparer
+1. Une serviette mouillée au bas de la porte.
+2. Du film plastique ou un sac-poubelle sur les grilles de ventilation. Collez d'abord les coins, puis tous les bords.
+3. Du ruban adhésif le long des fentes de la porte et de la fenêtre.
+4. Du film plastique sur toute la fenêtre, quelques centimètres plus grand que l'ouverture.
 
-- **Connaissez votre quartier.** Vérifiez à l'avance sur seveso.be si vous habitez, travaillez ou allez à l'école à proximité d'une entreprise Seveso. Les entreprises Seveso travaillent avec des substances dangereuses.
-- **Inscrivez-vous à BE-Alert.** En plus de votre adresse de domicile, ajoutez d'autres adresses : votre travail, l'école ou la garderie de vos enfants, l'adresse d'un proche vulnérable.
-- **Choisissez votre pièce de mise à l'abri :** une pièce centrale au rez-de-chaussée, loin des fenêtres et des portes extérieures. Les murs et les plafonds protègent mieux que les fenêtres. Choisissez une pièce avec le moins possible de fenêtres et de portes donnant sur l'extérieur.
-- **Sachez comment arrêter la ventilation.** Cherchez à l'avance comment arrêter la ventilation mécanique, la climatisation et l'entrée d'air du chauffage.
-- **Préparez du matériel pour boucher les fentes :** du film plastique, du ruban adhésif solide et des ciseaux pour couvrir les portes, les fenêtres et les grilles. Des essuies mouillés conviennent aussi.
-- **Préparez un kit d'urgence** avec de l'eau, de la nourriture, une radio à piles ou à manivelle, une lampe de poche, des médicaments et une batterie externe chargée.
-- **Prenez des accords** avec les personnes qui vivent avec vous et vos voisins : qui fait quoi, et comment vous joindre sans téléphone ni internet.
-- **Posez une liste papier** des numéros de téléphone importants avec votre kit d'urgence.
+Pas de ruban ni de film ? Mettez des serviettes, des draps ou des vêtements mouillés dans les grilles et les fentes. Le papier d'aluminium et le papier ciré fonctionnent aussi.
 
-Si les autorités donnent une autre consigne pour une substance précise, suivez cette consigne.
+**Combien de temps l'air suffit.** Comptez au moins 1 m² de sol par personne. Dans une pièce bien étanche, cela suffit pour 5 heures au plus, si tout le monde reste assis calmement. Pas de bougies, pas de cigarettes, pas de mouvement inutile. Mal de tête, somnolence ou respiration rapide chez plusieurs personnes : ouvrez un moment la porte vers le reste de la maison, pas la fenêtre.
 
-Source : [Centre de crise National : Seveso](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-installation-seveso) · [Seveso.be](https://www.seveso.be/fr/entreprises-seveso) · [BE-Alert](https://www.be-alert.be/fr/comment-serez-vous-alerte/alerte-ou-que-vous-soyez) · [Ready.gov](https://www.ready.gov/chemical) · [Centre de crise National : Préparés ensemble](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Centre de crise National : plan dans votre quartier](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)
+**Vous sentez la substance à l'intérieur ?** Respirez superficiellement à travers un linge mouillé ou un masque. Bouchez de nouveau les fentes ou allez dans une pièce de l'autre côté, à l'abri du vent. Si le gaz vient du bâtiment lui-même, sortez sans traverser la vapeur.
 
-## Pendant
+**Dehors ou en voiture**
 
-Se mettre à l'abri est la meilleure protection. La mise à l'abri est temporaire : de quelques heures à 24 heures au maximum. Si la situation reste dangereuse après quelques heures, les autorités peuvent encore ordonner une évacuation.
+- Éloignez-vous perpendiculairement au vent. Regardez la fumée, les drapeaux ou les arbres pour voir d'où vient le vent. Évitez les creux.
+- Respirez à travers un linge. Entrez dans le premier bâtiment fermé.
+- Une voiture n'est pas étanche à l'air. Fenêtres fermées, ventilation et chauffage coupés, roulez jusqu'à un bâtiment. N'y restez que s'il n'y en a aucun.
 
-### À la maison
+### Se décontaminer après un contact
 
-1. Restez à l'intérieur. Si vous êtes dehors, entrez dans le bâtiment le plus proche.
-2. Fermez toutes les fenêtres et les portes. Fermez aussi les grilles de ventilation dans les châssis de fenêtre.
-3. Arrêtez la ventilation, la climatisation et tout autre système qui fait entrer l'air extérieur.
-4. Allez dans une pièce centrale au rez-de-chaussée, loin des fenêtres et des portes extérieures.
-5. Bouchez les fentes sous les portes et autour des fenêtres avec des essuies mouillés, du film plastique ou du ruban adhésif si vous avez ce matériel.
-6. Prévenez les personnes qui vivent avec vous et les autres occupants du bâtiment.
-7. Laissez entrer temporairement les passants qui sont en danger.
-8. Allumez la radio ou la télévision, suivez les consignes des autorités et soyez attentif aux voitures à haut-parleurs de la police.
-9. N'allumez pas de bougies. Elles consomment de l'oxygène.
-10. Ne mangez et ne buvez rien que vous soupçonnez d'être contaminé.
+Faites-le tout de suite, avant de rejoindre les autres. Chaque minute compte.
 
-**Vous sentez quand même la substance à l'intérieur ?** Respirez alors superficiellement à travers un tissu ou un mouchoir. Utilisez un masque si vous en avez un. Si des gaz ou des vapeurs se dégagent dans le bâtiment lui-même, par exemple à cause d'une fuite à l'intérieur, quittez le bâtiment.
+1. Retirez tout ce que la substance a touché, aussi chaussures, montre et bijoux. Découpez un pull au lieu de le passer par-dessus la tête.
+2. Retirez lunettes ou lentilles.
+3. Mettez tout dans un sac, nouez-le et placez-le hors de la pièce de vie.
+4. Lavez-vous les mains au savon. Puis le visage, les cheveux, le nez et les oreilles, ensuite le reste. Ne frottez pas fort.
+5. Rincez longuement les yeux à l'eau propre s'ils brûlent.
+6. Mettez des vêtements propres.
 
-**Téléphoner.** N'appelez pas pour demander des informations : écoutez la radio. N'appelez le 112 qu'en cas d'urgence. Si l'appel ne passe pas, demandez à quelqu'un d'autre dans le bâtiment d'appeler ou essayez un autre appareil (voir Numéros d'urgence, Si l'appel ne passe pas). Si le réseau fonctionne, prévenez plutôt les autres par message, pour que le réseau téléphonique reste libre pour les services de secours.
+S'il n'y a pas de robinet, utilisez des bouteilles ou des seaux et laissez l'eau s'écouler loin de votre corps. Si vous aidez quelqu'un, portez des gants et lavez-vous ensuite les mains et les bras. Plus de détails dans [Brûlures chimiques et décontamination](/fr/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).
 
-### À l'extérieur ou en déplacement
+Si quelqu'un respire difficilement, appelez le 112. Si cela échoue, voyez [Numéros d'urgence](/fr/app/noodnummers/). Si le réseau fonctionne, le Centre Antipoisons donne des conseils au 070 245 245.
 
-1. Éloignez-vous de l'accident, de préférence perpendiculairement à la direction du vent.
-2. Respirez à travers un tissu, au minimum à travers un mouchoir.
-3. Entrez dans le bâtiment fermé le plus proche. Demandez à pouvoir entrer et suivez-y les mêmes étapes qu'à la maison.
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Verhalten im Freien oder im Auto bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [FEMA: How long to remain in a shelter-in-place room](https://www.fema.gov/faq/how-long-remain-shelter-place-room) · [Ready.gov: Chemical Emergencies](https://www.ready.gov/chemical) · [Centre Antipoisons](https://www.centreantipoisons.be/app/uploads/2026/06/Prevenir-lintoxication-au-monoxyde-de-carbone.pdf)
 
-**Vous avez été en contact avec une substance suspecte ?**
+## Premiers jours
 
-- En entrant, retirez vos vêtements de dessus et vos chaussures. Mettez-les dans un sac poubelle, fermez-le avec un nœud et placez-le en dehors des pièces de vie.
-- Les vêtements que vous devez retirer par-dessus la tête, découpez-les de préférence, pour que la substance ne passe pas sur votre visage.
-- Retirez vos lunettes ou vos lentilles de contact.
-- Lavez d'abord vos mains, puis soigneusement votre visage, vos cheveux, votre nez et vos oreilles avec de l'eau et du savon.
-- Rincez vos yeux à l'eau.
-- Prenez une douche et mettez des vêtements propres.
-- Allez ensuite chez un médecin si vous pouvez le faire en sécurité. Pour toute question sur une intoxication, appelez, si le réseau fonctionne, le Centre Antipoisons au 070 245 245.
+- **Combien de temps.** Un nuage chimique se dilue le plus souvent en quelques heures. En Belgique, la mise à l'abri dure 24 heures au maximum. Ensuite, les autorités vous laissent sortir ou vous demandent de partir.
+- **Vous ne recevez aucun message.** Restez à l'intérieur tant que vous sentez, voyez ou ressentez un picotement. Demandez aux voisins, à travers la fenêtre fermée, ce qu'ils entendent à la radio. L'absence d'odeur ne prouve pas que c'est sûr : attendez donc un message ou des secours dans la rue.
+- **Les autorités vous demandent de partir.** Faites-le alors tout de suite, perpendiculairement au vent et sans traverser le nuage. Prenez ce qui est prêt : papiers, médicaments, eau, clés. Voyez [Évacuer](/fr/app/gids/evacuatie/).
+- **Quand vous pouvez sortir,** ouvrez en grand toutes les fenêtres et les portes pour faire courant d'air et remettez la ventilation. Les caves en dernier et le plus longtemps.
+- **Manger et boire.** Utilisez ce qui était fermé ou emballé. Jetez ce qui était ouvert. Lavez les emballages.
 
-### En voiture
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [FEMA: How long to remain in a shelter-in-place room](https://www.fema.gov/faq/how-long-remain-shelter-place-room) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-- Fermez les fenêtres et arrêtez la ventilation, la climatisation et le chauffage.
-- Écoutez la radio et suivez les consignes des autorités et des services de secours.
-- Allez dans le bâtiment fermé le plus proche, sauf si les autorités disent autre chose. Demandez à pouvoir entrer.
-- S'il n'y a pas de bâtiment à proximité, restez dans le véhicule avec la ventilation arrêtée.
-- Si vous devez vous arrêter, restez où vous êtes jusqu'à ce que les autorités annoncent que c'est sûr. Suivez les déviations et les consignes de la police.
+## Plus de trois jours
 
-### Au travail ou à l'école
+- Ne mangez rien du jardin et ne buvez pas d'eau de puits ni de pluie tant que les autorités ne l'autorisent pas. Faire bouillir ne nettoie pas une eau polluée par des produits chimiques.
+- Ne laissez pas les animaux paître ou boire dehors. Donnez du fourrage et de l'eau restés à l'intérieur.
+- Essuyez les appuis de fenêtre, les poignées de porte et les meubles de jardin à l'eau et au savon. Portez des gants.
+- Des symptômes peuvent apparaître des jours ou des semaines plus tard : toux, essoufflement, éruption cutanée, yeux malades. Notez quand cela a commencé et allez chez un médecin dès que possible. Dites que vous étiez près de l'accident.
 
-- La consigne de mise à l'abri s'applique aussi au travail. Ne rentrez pas chez vous.
-- N'allez pas chercher vos enfants à l'école ou à la garderie. Le personnel les garde à l'intérieur selon le plan d'urgence de l'école. Ceux qui y vont quand même provoquent des embouteillages, gênent les services de secours et se mettent en danger, eux-mêmes et les enfants.
-- L'école ou la garderie fait savoir via ses propres canaux quand et comment vous pouvez venir chercher votre enfant.
-- Si vous êtes vous-même près de l'école, mettez-vous à l'abri là où vous êtes.
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Centre Antipoisons](https://www.centreantipoisons.be/app/uploads/2026/06/Prevenir-lintoxication-au-monoxyde-de-carbone.pdf) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-### Enfants
+## Qui a besoin d'une aide supplémentaire
 
-- À l'école, les enfants suivent les mêmes recommandations qu'à la maison.
-- À la maison : emmenez les enfants dans la pièce de mise à l'abri.
+- **Les enfants à l'école ou à la crèche** y restent. Le personnel les garde à l'intérieur. N'allez les chercher que lorsque c'est sûr.
+- **Bébés et petits enfants.** Ne posez pas de linge sur leur visage. Gardez-les dans la pièce la plus étanche, le plus loin possible des fenêtres et des portes.
+- **Qui a une maladie pulmonaire** garde son inhalateur sur soi et s'installe là où l'air est le plus propre.
+- **Qui se déplace difficilement** est aidé en premier vers la pièce d'abri. Si cette personne habite un autre bâtiment, n'y allez pas à travers le nuage.
+- **Les animaux domestiques** viennent avec vous dans la pièce. Si un animal a touché la substance, lavez-le à l'eau et au savon et portez des gants.
 
-### Personnes vulnérables
-
-- Voyez si vous pouvez aider une personne moins mobile ou peu entourée, sans sortir vous-même dans le nuage. Si cette personne habite dans votre bâtiment, prévenez-la directement. Sinon : envoyez un message si le réseau fonctionne.
-- Prévoyez dans votre plan d'urgence des personnes à proximité pour aider les personnes âgées, les personnes en situation de handicap et les personnes ayant des besoins spécifiques.
-
-### Animaux domestiques et autres animaux
-
-- Rentrez les animaux domestiques si vous pouvez le faire sans risque pour vous-même. Votre propre sécurité et celle des autres passent en premier.
-- Emmenez-les dans la pièce de mise à l'abri.
-
-### Si les autorités demandent une évacuation
-
-- Ne partez que si les autorités ou les services de secours le demandent, par exemple via la radio, une voiture à haut-parleurs ou à votre porte. Rester peut parfois être plus sûr.
-- Partez alors immédiatement. Si possible, ne traversez pas la zone contaminée.
-- Emportez le minimum : carte d'identité, argent, bouteilles d'eau, GSM et chargeur, clés, une liste de numéros de téléphone, vos médicaments indispensables et une trousse de toilette.
-- Éteignez les appareils électriques. Le réfrigérateur et le congélateur peuvent rester allumés. Fermez les fenêtres et les portes.
-- Allez chez de la famille ou des amis en dehors de la zone ou au centre d'accueil organisé par la commune ou la province, où une personne de contact donne des informations.
-- Aidez à prévenir les autres qu'ils doivent évacuer.
-
-Source : [Centre de crise National : se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri) · [Centre de crise National : substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Centre de crise National : l'information pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [Centre de crise National : Préparés ensemble](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [BBK : à la maison](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK : à l'extérieur et en voiture](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588) · [Bezirksamt Pankow](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [Ready.gov](https://www.ready.gov/chemical)
-
-## Après
-
-- Attendez l'annonce officielle de la fin du danger avant d'ouvrir les fenêtres ou de sortir. Écoutez pour cela la radio.
-- Si vous avez été évacué, ne rentrez que lorsque les autorités disent que c'est sûr.
-- Un accident chimique peut contaminer l'eau potable et les aliments : l'agriculture, le bétail et les légumes de votre potager. Suivez les consignes des autorités avant de les utiliser.
-- Si vous avez été en contact avec la substance et n'avez pas pu aller immédiatement chez un médecin, faites-vous examiner dès que c'est sûr.
-- Des symptômes peuvent apparaître plus tard. Allez chez un médecin si vous avez encore des symptômes des jours ou des semaines plus tard, et dites que vous étiez à proximité de l'accident.
-
-Source : [Centre de crise National : substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov](https://www.ready.gov/chemical)
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [Centre de crise National : un plan dans votre quartier ou votre association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)
 
 ## À ne pas faire
 
-- N'allez pas regarder l'accident.
-- N'allez pas chercher vos enfants à l'école ou à la garderie.
-- N'évacuez pas de votre propre initiative.
-- N'ouvrez pas les fenêtres et ne sortez pas avant la fin de l'alerte.
-- Ne laissez pas la ventilation ou la climatisation allumée.
-- N'appelez pas pour demander des informations. Écoutez la radio.
-- Ne mangez et ne buvez rien qui était dehors ou qui peut être contaminé.
+- Ne pas aller à la cave.
+- Pas de fenêtre ouverte pour regarder ou sentir.
+- Pas de bougies, de cigarettes ni de réchaud.
+- Pas de nourriture ni de boisson restées ouvertes.
+- Ne pas téléphoner pour demander ce qui se passe. Laissez le 112 libre.
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Centre de crise National : se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri) · [Ready.gov](https://www.ready.gov/chemical)
+Source : [Centre de crise National : Rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-## Plus d'informations
+## Préparer à l'avance
 
-À lire à l'avance, ou si internet fonctionne :
+- Un rouleau de ruban adhésif large, des ciseaux et des morceaux de film coupés sur mesure, avec sur chacun le nom de la fenêtre ou de la grille.
+- De vieilles serviettes et quelques bouteilles d'eau dans la pièce choisie.
+- Une radio à piles ou à manivelle.
+- Des gants, des masques et des sacs-poubelle solides.
+- Sachez comment couper la ventilation et entraînez-vous une fois à tout boucher. Visez moins de 10 minutes.
 
-- Risque et recommandations : [Centre de crise National : rejet de substances chimiques](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques)
-- Entreprises Seveso près de chez vous : [seveso.be](https://www.seveso.be/fr/entreprises-seveso)
-- Se mettre à l'abri et évacuer : [se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri) · [évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
-- S'inscrire à BE-Alert : [be-alert.be](https://www.be-alert.be/fr/comment-serez-vous-alerte/alerte-ou-que-vous-soyez)
-- Voir aussi le guide **Se mettre à l'abri selon la menace**.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/liberation-de-substances-chimiques) · [Centre de crise National : Préparés ensemble](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf)
+Source : [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Centre de crise National : incident dans une installation Seveso](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-installation-seveso)

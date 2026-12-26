@@ -1,320 +1,174 @@
 ---
-titel: The shelter in your own home
+titel: "The shelter in your own home"
 module: schuilen
 volgorde: 2
-kort: "How to choose and set up the best place in your home in advance: criteria, windows, doors, ventilation, supplies, children and animals."
+kort: "Choosing a shelter at home and making it stronger with what you have: the right room, a second way out, protecting windows, filling and stacking sandbags, enough air, and what to keep within reach."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "National Crisis Center: Sheltering"
-    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter
-  - naam: "National Crisis Center: brochure Prepared together"
-    url: https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf
-  - naam: "Nuclear risk: frequently asked questions"
-    url: https://nuclearrisk.be/en/faq
-  - naam: "Ministry of the Interior of Czechia: Sebeochrana ukrytím"
-    url: https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
   - naam: "BBK: Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588
-  - naam: "MCF: In case of crisis or war (brochure)"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "MCF: Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations
-  - naam: "Suomi.fi: Military conflicts and civil defence"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html"
   - naam: "TNO: Sheltering options during air attacks with explosives (May 2026)"
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D56281
+    url: "https://www.tweedekamer.nl/downloads/document?id=2026D56281"
   - naam: "Dovidka.info: What is a shelter"
-    url: https://dovidka.info/en/what-is-shelter/
-  - naam: "BABS: Der Schutzraum (brochure, June 2023)"
-    url: https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "Ministry of the Interior of Czechia: Sebeochrana ukrytím"
+    url: "https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "BBK: Schutz suchen"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html"
+  - naam: "State Fire Service Poland: Gdzie się ukryć"
+    url: "https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps"
+  - naam: "ICRC: Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588"
   - naam: "Ready.gov: Shelter"
-    url: https://www.ready.gov/shelter
-  - naam: "Ready.gov: Chemicals and hazardous materials incidents"
-    url: https://www.ready.gov/hazmat
-  - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
-  - naam: "Nuclear risk: Sheltering, the best protection"
-    url: https://nuclearrisk.be/en/what-can-you-do/sheltering
+    url: "https://www.ready.gov/shelter"
+  - naam: "National Crisis Center: An emergency kit at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
+  - naam: "Ready.gov: Explosions"
+    url: "https://www.ready.gov/explosions"
+  - naam: "dovidka.info: in the combat area"
+    url: "https://dovidka.info/en/in-the-combat-area/"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Why you choose the place in advance
+A shelter at home is not a bunker. It stops glass, fragments, dust and part of the radiation, and that is what injures most people. Choose it and prepare it before you need it.
 
-With many threats you have little time. In an air threat there is very little time between the alarm and the actual danger. That is why you usually shelter where you are at that moment. Those who know in advance which room in the house is best lose no time.
+## Choose the room
 
-Make an emergency plan with the people you live with. Discuss the three steps of sheltering in advance with family, neighbours or colleagues and practise the plan regularly. Learn how to switch off the ventilation, at home and in buildings where you often are. Also agree with your neighbours how you will reach each other if the telephone or internet does not work.
+| Against | Best place | Not |
+|---|---|---|
+| Bombs, fragments, nuclear weapon | Basement without windows, under the middle of the house | Attic, rooms with windows |
+| Gas, accident at a nuclear power plant | Inner room on the ground floor | Basement if there is gas |
+| Water | Highest floor | Basement |
 
-A shelter at home does not replace a real civil defence shelter. Where there are no or too few civil defence shelters, an improvised shelter is the solution. The two-wall rule does not give complete safety.
+**No basement or no time?** Take a hallway, storeroom, built-in cupboard or the space under sturdy stairs in the middle of the house. Count the walls: there are at least two between you and the outside. The first takes the blast, the second the fragments.
 
-Source: [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+**Go through this list.** The more yeses, the better.
 
-## One home, several places
+- [ ] No windows, mirrors, glass door or tiled wall.
+- [ ] Walls of concrete or solid brick, not plasterboard.
+- [ ] Two ways out. A basement window you can fit through counts.
+- [ ] Nothing heavy above: no aquarium, bathtub or full bookcase.
+- [ ] No gas boiler, gas cylinder, fuel, paint or fuse box in the room.
+- [ ] Dry, and air gets in.
+- [ ] Room for everyone to sit: at least 0.6 m² per person. If you stay longer, 3 to 5 m².
 
-Do not choose one place, but two or three, because the best place depends on the threat.
+**Flat.** If you can reach the building's basement or car park in time, go there. Otherwise the hallway or entrance hall, on the floor against a load-bearing inner wall. The stairwell is only possible if there is no large glass. The top floors are the worst: agree with neighbours lower down that you may use their hallway.
 
-| Threat | Best place in your home | Not |
-| --- | --- | --- |
-| Air attack, explosion | Cellar without windows; otherwise an inner room with two walls between you and the outside | Attic, rooms with windows, crawl space |
-| Nuclear accident | Central room on the ground floor | Rooms along the outer wall, near windows |
-| Nuclear weapon | Cellar; otherwise the middle of the building | Rooms along the outer wall, near windows, under the roof |
-| Chemical cloud | Central room on the ground floor, well sealed | Cellar: most gases sink downwards |
-| Flood | Highest floor | Cellar, basement |
-| Storm, tornado | Inner room away from windows and outer walls | Near windows, under the roof |
+**Bathroom** only if there is no window and no gas appliance: tiles and mirrors break into sharp pieces.
 
-In Belgium the general advice for sheltering is: a central room on the ground floor, away from windows and outside doors. The cellar is mainly an option for explosions, air attacks and a nuclear weapon.
+Source: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [TNO: Sheltering options during air attacks with explosives (May 2026)](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministry of the Interior of Czechia: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [State Fire Service Poland: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps)
 
-Source: [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [Nuclear risk: Sheltering, the best protection](https://nuclearrisk.be/en/what-can-you-do/sheltering) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [TNO: Sheltering options during air attacks](https://www.tweedekamer.nl/downloads/document?id=2026D56281)
+## Make the basement safe
 
-## The criteria
+1. **Clear it.** Fuel, gas cylinders, paint, glassware and anything that can fall off a shelf go out.
+2. **Second way out.** Clear a basement window or hatch so that an adult can get through. Put a small ladder or crate under it. Test it.
+3. **Door.** It must always open from the inside, even with rubble in front of it. If it opens inwards, keep the floor clear. Put a crowbar, hammer, shovel and gloves inside, not outside.
+4. **Taps.** Find the main valve for gas and water and the main switch. Put a label on them. Close them before you go down for a longer time.
+5. **Water.** If water comes in when it rains, put pallets or planks on the floor and keep a place ready upstairs.
+6. **Ceiling.** Never knock out a wall or beam. If you want to prop up a ceiling with wooden beams, have a building expert say where. Do not prop up a vault.
 
-These criteria are mainly about protection against explosions and, in the case of a nuclear weapon, against radiation. In a nuclear accident or a chemical cloud, the Belgian advice is a central room on the ground floor.
+Source: [Ministry of the Interior of Czechia: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [State Fire Service Poland: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps)
 
-### Depth and location
+## Windows and doors against glass and fragments
 
-- **Underground is best.** A cellar offers effective protection because of its sheltered position. Against radiation, the shielding in cellars is particularly high because of the surrounding earth and the storeys above.
-- **As deep as possible in the ground and in the middle of the building.** Choose a cellar in the central part of the building, dug in as deep as possible, with vaulted or reinforced concrete ceilings and thick outer walls.
-- **The floor above the groundwater level.**
+From strong to weak. Start with the rooms where you sleep and live.
 
-### Mass and construction
+1. **Away from the glass.** Put beds and chairs on the other side of the wall. This costs nothing and helps most.
+2. **Sandbags or bricks** in front of the basement window: see below. Only mass stops fragments.
+3. **Planks or boards** against the window, fixed from outside. That helps against blast and glass, not against fragments or bullets.
+4. **Self-adhesive clear film** over the whole window, right into the corners. First wet the glass with water and a little soap, lay the film on it and smooth out the bubbles with a cloth or plastic card.
+5. **Tape** in crosses and diamonds over the glass, if there is no film. It holds pieces together, nothing more.
+6. **Thick curtains, blankets and shutters** closed. Let them hang down to the window sill, so that they catch glass.
 
-A good room has three properties: a strong structure (thick walls, columns, floors and ceilings, often in concrete), robust walls (thick, few openings, little glass) and a sheltered position. The minimum for the outer walls of a cellar shelter is 45 cm of masonry or 30 cm of reinforced concrete. Frame construction in reinforced concrete or steel and solid buildings in brick or stone are the most suitable. Buildings with a lot of combustible material and buildings with only one or two storeys are unsuitable.
+If the glass is broken all the same, stretch plastic sheeting or a tarpaulin over it: see [Emergency repairs to your home](/en/app/gids/noodherstellingen-woning/).
 
-### Number of walls between you and the outside
+Source: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html)
 
-Make sure there are two walls between you and the outside. If the outer wall is damaged, the second wall protects you against fragments and debris. The deeper the room lies in the building, the better.
+## Sandbags and other thick layers
 
-### Windows and glass
+Thickness that stops single bullets and fragments. Under continuous fire you need double.
 
-Inner rooms with as few outer walls and doors as possible and without windows protect well, because shards of glass cannot then cause injuries. Avoid rooms with a direct line of sight to the outside.
+| Material | Thickness |
+|---|---|
+| Steel | 1 cm |
+| Concrete | 20 cm |
+| Brick | 40 cm |
+| Sand | 75 cm |
+| Wood | 90 cm |
+| Soil | 100 cm |
 
-### Exits
+**Filling and stacking**
 
-- Make sure there are at least two exits or escape routes, or the possibility of making a second exit or route. That way you do not get trapped if the main entrance is buried under debris.
-- Keep the exits usable, clear and not permanently locked.
-- The entrance door must open outwards.
+1. Use bags of about 60 by 30 cm. Fill them three-quarters full, so that they can lie flat. Tie them shut.
+2. Lay the first layer with the short side facing out, the next lengthwise. Keep alternating, never with the joints above each other, as with bricks.
+3. Place the tied side inwards and fold the loose part underneath.
+4. Beat each layer flat with a shovel.
+5. Build to just above head height. Hold bags in front of a window in place with planks.
 
-### What is above and next to it
+You need about 60 bags for 2 m² of wall. Five people take an hour to do that.
 
-Do not set up a shelter:
+**No sandbags?** Pillowcases, trouser legs with a knot in them, shopping bags, dustbins, baskets, crates or drawers full of earth or rubble. Turf can be stacked too, grass to grass and soil to soil.
 
-- under rooms where more than 1,000 kg per square metre is stored;
-- under production or storage areas with tanks of dangerous chemical liquids or molten metal;
-- within 100 metres of reservoirs of dangerous substances or heavy gases;
-- within 50 metres of companies or storage facilities with a risk of explosion or highly flammable substances;
-- above pipes carrying high-pressure steam, high voltage or compressed air;
-- in a room where fuel, gas cylinders, chemicals or combustible materials are kept.
+**Against fallout from a nuclear weapon** every layer of earth or brick counts too. How thick is in [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
 
-Also keep your distance from gas, electricity and technical rooms.
+Leave a gap or pipe free for air. Do not put bags on a roof or ceiling that was not built for it.
 
-### What you had better not choose
+Source: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [Ministry of the Interior of Czechia: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx)
 
-- **Attic and top floor:** a roof offers little protection against blast waves, glass and debris.
-- **Crawl space.**
-- **Kitchen:** glass, heavy appliances and other hazards.
-- **Bathroom** only as a last resort, and only without a gas boiler or gas water heater. Tiles and mirrors can break.
-- **Rooms with windows, balconies or loggias**, or directly opposite windows and large mirrors.
+## Enough air
 
-Source: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [TNO: Sheltering options during air attacks](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+- **Against bombs** the room does not have to be airtight. Keep the ventilation clear. It must not become stuffy or smoky.
+- **Against gas or radioactive dust** you close the openings to the outside, but only as long as necessary. How to seal a room and how long the air lasts is in [Chemical cloud](/en/app/wat-nu/chemisch/).
+- **No flame.** No candles, stove, gas heater, barbecue or generator. You cannot smell CO.
+- **Signs that the air is running out:** headache, drowsiness, rapid breathing or nausea in more than one person. Then open the door to the rest of the house at once.
+- Put anyone who is weak or ill by the opening where fresh air comes in.
 
-## Per type of home
+Source: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministry of the Interior of Czechia: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf)
 
-### House with a cellar
+## What you put in the room
 
-1. **Best choice:** a cellar room without windows, under the middle of the house, directly accessible from the stairs.
-2. **Good choice:** a cellar room with a small window that you shield (see below).
-3. **If the cellar is not an option** (flood, gas leak, chemical cloud): an inner room on the ground floor or, in the case of water, the upper floor.
+- [ ] Water: 3 litres per person per day, for at least 3 days.
+- [ ] Food you eat cold, with a tin opener.
+- [ ] Torch or LED lamp, radio, spare batteries.
+- [ ] Bucket with lid, strong bags, toilet paper, cat litter, sand or earth.
+- [ ] Medicines, dressings, glasses.
+- [ ] Mats or cardboard for the floor, blankets, hat and warm socks.
+- [ ] A whistle per person, crowbar, shovel, gloves, fire extinguisher or bucket of sand.
+- [ ] Papers and money in a waterproof bag.
+- [ ] For children: soft toy, book, cards. For pets: basket, food, tray.
+- [ ] Tape, plastic sheeting and cloths.
 
-### House without a cellar
+Keep it in the room itself or in a crate by the door. How much food you need for longer is in [Emergency supply](/en/app/gids/noodvoorraad/).
 
-1. **Best choice:** an inner room without windows: a hallway, understairs cupboard or storeroom in the middle of the house.
-2. **Good choice:** the room with the fewest outer walls and the least glass.
-3. **Emergency solution:** behind a robust object, such as a kitchen unit or the parapet of an outer wall.
+Source: [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministry of the Interior of Czechia: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
 
-### Flat
+## Setting up when there is only an hour
 
-1. **Best choice in an air attack:** the cellar or underground car park of the building, if you can reach it quickly.
-2. **Good choice in the flat:** the hallway, entrance hall or cloakroom, if it lies more towards the middle of the flat, or a storeroom without windows. A hallway is better than a bathroom.
-3. **Stairwell:** a fallback option if there are no large windows or glass walls and you can stay against an inner wall. If the stairwell has a lot of glass, go back to the hallway of your flat.
-4. **Position:** sit or crouch by a load-bearing inner wall, away from windows, balconies, mirrors and glass. Stay as low as possible, preferably lying down, and protect your head and vital parts with your arms or blankets.
+1. **10 minutes.** Choose the room, remove everything that breaks, burns or falls.
+2. **10 minutes.** Fill bottles, pans and the bath as long as there is pressure in the tap.
+3. **10 minutes.** Bring in water, food, medicines, light, radio and blankets.
+4. **5 minutes.** Put the toilet bucket in a corner, with a sheet in front.
+5. **15 minutes.** Put mattresses, full cupboards or a table on its side in front of the weakest wall or door. Leave the way out clear.
+6. **10 minutes.** Curtains and shutters closed, gas, water and electricity off, shoes and coat beside the bed.
 
-The cellars of some older blocks of flats are small and narrow, often contain pipes and cannot take any extra load. Old cellars can leak, be damp, contain hazardous substances or be poorly ventilated. Unfinished buildings are also not recommended: weak ceilings, no doors, poor ventilation.
+Then do a trial run: everyone in, in the dark, until it goes smoothly.
 
-Source: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [TNO: Sheltering options during air attacks](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+Source: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
 
-## How much space per person
+## Once you are in it
 
-In an improvised shelter, allow 3 to 5 m² of floor per person without mechanical ventilation, and 1 to 3 m² with mechanical ventilation. The room is preferably at least 2.3 m high. Make sure that at least a third of the people can lie down and the others can sit: one bed for every two seats.
+- Sit or lie low, with your back against an inner wall, not against the outside wall or the door.
+- Keep your shoes on. After a blast there is glass everywhere.
+- Tell the neighbours that you are there, and have them tell you too. That way someone will look for you.
+- If you are trapped under rubble: tap on a pipe or wall and use your whistle. Shout only if you hear someone, otherwise you breathe in dust.
+- If you have to stay there for days, everything about sleeping, toilet, water, warmth and agreements is in [Living in a basement](/en/app/gids/gewapend-conflict/).
 
-Source: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx)
-
-## Shielding windows and doors
-
-### Against glass and debris (explosion, air attack)
-
-- Close windows, doors and shutters. Cover them, for example with curtains.
-- Use mass as extra shielding: tables, mattresses or other sturdy furniture.
-- If you have doubts about the protection, for example with thin walls, reinforce them with sandbags, bags of earth or concrete blocks.
-
-### Against radiation (cellar)
-
-Block cellar windows with bricks, stones or bags of sand or earth, at least to the thickness of the outer wall. Cover them on the outside with planks, boards or sheet steel and cover these with earth, sand or gravel. Leave room for ventilation when doing so.
-
-### Against gas and dust (chemical cloud, radioactive cloud)
-
-- Close all windows and doors and all openings where outside air comes in: broken windows, open fireplaces, the cooker hood in the kitchen. Make the bottom of doors draught-proof with damp cloths.
-- Close the ventilation slots in window frames.
-- Seal windows, doors and air vents with thick plastic sheeting and tape. Measure and cut the sheeting in advance, a few centimetres wider than the opening, and label each piece. Tape the corners first, then all the edges.
-- Gaps around cooker and dryer vents can be sealed with wet towels, sheeting, tape, wax paper or aluminium foil.
-- Other usable sealing material: self-adhesive foam strip, plaster, gypsum, putty, modelling clay or clay.
-
-### Doors
-
-Reinforce the entrance door of a cellar shelter with planks and crossbars, make it gas-tight with sealing material and an adapted threshold, and, once the shelter is occupied, secure it with beams and wire against being sucked open after a blast wave. In an air attack without gas, the door does not need to be airtight, but it must be strong enough to withstand a blast wave.
-
-### Propping up ceilings
-
-You can prop up cellar ceilings with wooden beams and posts. Have any reinforcement of ceilings assessed by a structural engineer. Do not prop up vaults that rest in the walls. Never knock out a load-bearing wall to obtain material.
-
-Source: [TNO: Sheltering options during air attacks](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Ventilation
-
-Here two aims conflict: keeping outside air out and keeping enough oxygen.
-
-- **In a chemical or radioactive cloud:** switch off ventilation, air conditioning and heating that draw in outside air. If that is not possible, set the system to 100 per cent recirculation.
-- **Do make sure the air is refreshed,** so that you do not feel unwell.
-- **A completely sealed room without a filter installation** can only be used for a limited time, depending on the size of the room and the number of people. Exhaled carbon dioxide can then lead to poisoning. Sealing a room is a temporary measure.
-- **No candles:** they use up oxygen unnecessarily. Use open flames only in exceptional cases and only at the ventilation outlet. Do not smoke.
-- **In an air attack without gas:** make sure the air circulates freely, without strong smells, smoke or stuffiness. For more than 50 people, natural ventilation is often not enough.
-
-Source: [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## What to have ready
-
-### Basics
-
-- Drinking water: allow 3 litres per person per day, for drinking and cooking. More if you can, for hygiene. Keep it in sealable containers.
-- Long-life food that you can prepare without water, gas or electricity, and a tin opener or pocket knife.
-- Enough water and food to manage on your own for at least 72 hours.
-- A battery-powered or wind-up radio, preferably with DAB+ and FM, rechargeable batteries and spare batteries. That way you stay informed even without electricity: in a power cut, the internet and mobile networks can also fail.
-- A paper list of important telephone numbers.
-- A torch, preferably wind-up. Warm clothing or blankets.
-- Iodine tablets. Never take them on your own initiative.
-- Baby food, nappies and toys if you have young children. Food and equipment for pets.
-- A small first aid kit, medication for at least three days, a whistle and a charged power bank.
-
-### For the shelter room itself
-
-- An emergency toilet: a portable bucket with seat and lid, separately behind a curtain. After use, sprinkle with lime, sand or earth. Sealed bags or containers can also serve as a temporary toilet.
-- A waste bin, a separate corner for waste and a bucket for used water.
-- Hygiene products.
-- Beds and seats, a sleeping bag and mat.
-- Warm things: cellars are cold and damp.
-- A torch and batteries, a radio, a first aid kit and a fire extinguisher.
-- Earplugs and a sleep mask, books and games.
-- Thick plastic sheeting, tape and scissors to seal windows and ventilation.
-- A set of spare clothing per person and a bin bag for contaminated clothing.
-
-### What not to take
-
-Do not take alcohol, drugs, weapons, devices that produce heat (gas heaters, storm lanterns) or strongly scented products into the shelter room.
-
-### Where to keep it
-
-Keep everything together in a fixed, easily accessible place and make sure everyone knows where it is. Store water and food in a cool, dark place and check regularly that everything is still usable. When a conflict threatens, place the emergency supply in or near the shelter room early on.
-
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2)
-
-## How long you stay in the shelter
-
-In Belgium, sheltering lasts from a few hours up to a maximum of 24 hours, also in a nuclear accident. Afterwards the authorities may ask you to evacuate. Stay until the authorities say it is safe.
-
-With a nuclear weapon, you stay in the best-protected place for the first 24 hours. If you shelter in a cellar against air attacks or in a war, prepare for a few days.
-
-Source: [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Behaviour while sheltering
-
-- Follow the instructions of the authorities on a battery-powered or wind-up radio. Also watch for police loudspeaker vans in the street. If the network works, the instructions also come via BE-Alert and official websites.
-- Do not make unnecessary calls. An overloaded network can disrupt the emergency response.
-- Do not smoke in the shelter room.
-- Be considerate: do not make noise, avoid arguments and walk back and forth as little as possible. A shelter is demanding on people, physically and mentally.
-- Expect that it may be uncomfortable and crowded.
-- If you go to a shelter outside your home: shut off the gas, electricity and water, close windows and air vents, switch off electrical appliances, put out open fires, alert your neighbours and house pets as well as possible with water and food.
-- If you cannot leave the room on your own, tell your neighbours.
-
-Source: [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Nuclear risk: Sheltering, the best protection](https://nuclearrisk.be/en/what-can-you-do/sheltering) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2)
-
-## Children
-
-- Create a calm atmosphere. Children quickly pick up on what adults feel.
-- Listen to their questions and feelings. Say that it is normal to be afraid, sad, angry or uncertain.
-- Explain it simply and honestly, in a way suited to their age. Say so if you do not know something.
-- Practise simple safety rules in a playful way.
-- Keep to the daily routine as much as possible.
-- Let children help with the emergency plan and the emergency kit, and let them choose a small toy or cuddly toy for the kit.
-
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf)
-
-## People who need extra help
-
-Think of older people, people with a disability, people who live alone, people who understand Dutch, French or German less well, people who need extra support for medical reasons and homeless people.
-
-- Discuss in advance with family, friends, neighbours or care providers what help is needed.
-- Include information about prescribed medication and aids in your emergency plan.
-- Arrange transport to a protected place in advance.
-- Consider whether someone depends on an assistant or electronic aids; that changes the preparation.
-- Give people in poor health a place closer to the ventilation.
-- During an emergency, check regularly whether vulnerable people need help, without putting yourself in danger.
-
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Pets
-
-- Include your pets in your emergency plan, with the vet's number. Make sure every animal is identified with a microchip or ear tag.
-- Have ready: a cage or basket, lead and collar or harness, food, water and bowls, pet passport and vaccination booklet, a photo of you and your animal, toys, medication and bags for droppings.
-- If you can let your animals shelter safely without risk to yourself, do so.
-- If your pet has to stay at home while you shelter elsewhere, leave extra food and water.
-
-Source: [National Crisis Center: Sheltering](https://crisiscenter.be/en/what-can-you-do/right-reflex/seeking-shelter) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Step-by-step plan for setting up your shelter
-
-This is how to prepare an improvised shelter:
-
-1. Choose the suitable room.
-2. Determine how many people can shelter there, based on floor area and volume.
-3. Determine which adaptations are needed, what material you need and how much time it will take.
-4. Find out where the main taps for gas, water and heating are.
-5. Clear the room.
-6. Carry out the adaptations outside, including ventilation if needed.
-7. Carry out the adaptations inside and seal the room.
-8. Furnish the room.
-
-Also agree who is responsible for the keys, the water, the first aid kit and the fire extinguisher. Make a simple checklist, agree basic rules and mark the entrance, exits and contact details. Check the wiring and the electrical cabinets, provide ventilation and dry the room if needed. Remove anything that can fall, break or burn.
-
-Source: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Short checklist
-
-| Question | Right answer |
-| --- | --- |
-| Is the room underground or in the middle of the building | Yes |
-| Are there two walls between the room and the outside | Yes |
-| Are there windows or glass walls | No, or shielded |
-| Is there a second exit | Yes |
-| Is there anything heavy or dangerous above or next to the room | No |
-| Can the room flood during heavy rain | No, or you have an alternative on a higher floor |
-| Does everyone in the house know where it is and how to switch off the ventilation | Yes |
-| Are water, light, radio, toilet and first aid ready | Yes |
-| Do you have a second and third place for other threats | Yes |
-
-Source: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf)
+Source: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [dovidka.info: in the combat area](https://dovidka.info/en/in-the-combat-area/)

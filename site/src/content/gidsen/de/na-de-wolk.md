@@ -1,292 +1,166 @@
 ---
-titel: Nach der Wolke
+titel: "Nach der Wolke"
 module: nucleair
 volgorde: 4
-kort: "Was nach einer radioaktiven Freisetzung geschieht: Ende des Schutzsuchens, Rückkehr, Einschränkungen bei Lebensmitteln und Wasser, Messungen, Gesundheit und psychische Unterstützung."
+kort: "Die Tage, Wochen und Monate nach einer radioaktiven Wolke oder Fallout: Haus und Sachen nass reinigen, sicheres Wasser, was Sie essen, der Gemüsegarten, Tiere und was nach Jahren noch im Boden steckt."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk"
-    url: https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage
-  - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "WHO, War Trauma Foundation und World Vision International: Psychological first aid, guide for field workers (2011)"
-    url: https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf
-  - naam: "IFRC Reference Centre for Psychosocial Support: A Guide to Psychological First Aid (2018)"
-    url: https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf
-  - naam: "Nationales Krisenzentrum: Sprechen Sie darüber"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber
-  - naam: "Nationales Krisenzentrum: Angriff auf ein weiches Ziel"
-    url: https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-ein-soft-target-weiches-ziel
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
-  - naam: "Nuklearrisiko: häufig gestellte Fragen"
-    url: https://nuklearrisiko.be/de/faq
-  - naam: "Nuklearrisiko: Schutz der Lebensmittelkette"
-    url: https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung
-  - naam: "Nuklearrisiko: Evakuierung"
-    url: https://nuklearrisiko.be/de/was-koennen-sie-tun/evakuierung
-  - naam: "Nuklearrisiko: Sich selbst dekontaminieren"
-    url: https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren
-  - naam: "Nuklearrisiko: Radioaktivität und Exposition"
-    url: https://nuklearrisiko.be/de/nukleares-risiko/radioaktivitaet-exposition
-  - naam: "FANC: Lebensmittelkette, Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten"
-    url: https://fank.fgov.be/de/dossiers/umgebungsradioaktivitaet/die-nahrungskette-trinkwasser-milch-nahrungsmittel-und
-  - naam: "Telerad (Messnetz der FANC)"
-    url: https://www.telerad.be
-  - naam: "Europäische Kommission, JRC: EURDEP Advanced Map"
-    url: https://remap.jrc.ec.europa.eu/Advanced.aspx
-  - naam: "Suomi.fi: Radiation hazards"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards
-  - naam: "WHO: Radioactivity in food after a nuclear emergency"
-    url: https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency
-  - naam: "WHO: Radiation and health"
-    url: https://www.who.int/news-room/questions-and-answers/item/radiation-and-health
-  - naam: "WHO: Use of potassium iodide for thyroid protection during nuclear or radiological emergencies"
-    url: https://www.who.int/news-room/questions-and-answers/item/use-of-potassium-iodide-for-thyroid-protection-during-nuclear-or-radiological-emergencies
-  - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
-  - naam: "Ready.gov: Nuclear detonation safety, food, drinking water and medicine"
-    url: https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf
+  - naam: "Nuklearrisiko: Häufig gestellte Fragen"
+    url: "https://nuklearrisiko.be/de/faq"
+  - naam: "oesterreich.gv.at: Verhalten bei radiologischen Notfällen"
+    url: "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321"
+  - naam: "CDC: What to do, stay inside"
+    url: "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html"
   - naam: "CDC: Decontamination for yourself and others"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html
-  - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588
-  - naam: "MCF: In case of crisis or war"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "CDC: How to self-decontaminate"
-    url: https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html"
+  - naam: "Ready.gov: Nuclear detonation safety, food, drinking water and medicine"
+    url: "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf"
+  - naam: "Nuklearrisiko: Evakuierung"
+    url: "https://nuklearrisiko.be/de/was-koennen-sie-tun/evakuierung"
+  - naam: "Nuklearrisiko: Schutz der Lebensmittelkette"
+    url: "https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung"
+  - naam: "CDC: Food, drinking water and medicine safety"
+    url: "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html"
+  - naam: "US Army FM 21-76 Survival Manual"
+    url: "https://archive.org/details/fm-21-76-survival-manual"
+  - naam: "WHO: Radioactivity in food after a nuclear emergency"
+    url: "https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency"
+  - naam: "FANC: Lebensmittelkette, Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten"
+    url: "https://fank.fgov.be/de/dossiers/umgebungsradioaktivitaet/die-nahrungskette-trinkwasser-milch-nahrungsmittel-und"
+  - naam: "Nuklearrisiko: Radioaktivität und Exposition"
+    url: "https://nuklearrisiko.be/de/nukleares-risiko/radioaktivitaet-exposition"
+  - naam: "Nuklearrisiko: Einnahme von stabilem Jod"
+    url: "https://nuklearrisiko.be/de/was-koennen-sie-tun/einnahme-von-jod"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Wann das Schutzsuchen endet
+Die Wolke ist weg, aber der Staub liegt auf dem Dach, im Garten und auf der Straße. Ihr Ziel ist jetzt einfach: nichts davon schlucken, einatmen oder ins Haus tragen.
 
-Sie bleiben drinnen, bis die Behörden melden, dass es wieder sicher ist. Das Schutzsuchen dauert grundsätzlich höchstens 24 Stunden. Danach folgt eines von drei Dingen:
+## Das erste Mal nach draußen
 
-| Was die Behörden melden | Was Sie tun |
-| --- | --- |
-| Es ist sicher, das Schutzsuchen ist vorbei | Sie dürfen nach draußen. Folgen Sie den Empfehlungen zu Lebensmitteln, Wasser und Reinigung |
-| Evakuierung | Folgen Sie den Anweisungen, wer, wohin und wie. Eine Evakuierung nach der Wolke ist möglich, wenn das Schutzsuchen länger dauern müsste oder die Freisetzung sehr groß ist |
-| Bleiben Sie drinnen | Suchen Sie weiter Schutz und hören Sie weiter das Radio und die anderen offiziellen Kanäle |
+Gehen Sie erst hinaus, wenn die Behörden sagen, dass es sicher ist. Kommt keine einzige Meldung, folgen Sie den Schritten in [Nuklearer Unfall](/de/app/gids/nucleair-schuilen-en-straling/) oder, nach einer Kernexplosion, dem Tagesplan in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
 
-Nach einem nuklearen Unfall können noch medizinische Empfehlungen folgen. Hören Sie Radio und achten Sie auf Lautsprecherwagen der Polizei; funktioniert das Netz, verfolgen Sie auch BE-Alert und die Websites der Behörden. Die Behörden melden, wann die Gefahr vorbei ist, und geben Anweisungen zur Reinigung von Räumen und zum Verzehr von Lebensmitteln.
+**Richten Sie zuerst eine Schleuse an der Tür ein.** Benutzen Sie eine einzige Tür. Legen Sie dort eine Plane oder ein altes Laken hin und stellen Sie bereit: einen Beutel für schmutzige Kleidung, einen Eimer Seifenwasser, Tücher und saubere Hausschuhe.
 
-Öffnen Sie die Fenster nicht, schalten Sie die Lüftung nicht wieder ein und verlassen Sie das Gebäude nicht, bevor die Behörden melden, dass es sicher ist.
+**Nach draußen:** Stiefel, lange Hose, Jacke mit Kapuze, Handschuhe, Tuch oder Maske. Wählen Sie einen trockenen, windstillen Tag und gehen Sie nicht durch Gebüsch oder hohes Gras.
 
-### Nach einer Kernwaffe
+**Zurück ins Haus:**
 
-Bleiben Sie nach einer nuklearen Explosion die ersten 24 Stunden am bestgeschützten Ort, es sei denn, es besteht unmittelbare Gefahr oder die Behörden sagen, dass Sie gehen dürfen. Müssen Sie evakuieren, hören Sie auf die Informationen zu Routen, Aufnahmeorten und Verfahren. Sobald Sie den Schutzraum verlassen dürfen, helfen Sie Verletzten und eingeschlossenen Menschen.
+1. Wischen Sie Ihre Schuhe nass ab und lassen Sie sie außerhalb des Wohnbereichs stehen.
+2. Ziehen Sie die äußere Schicht auf der Plane aus und stecken Sie sie in den Beutel.
+3. Waschen Sie Hände und Gesicht, danach die Haare.
+4. Erst dann gehen Sie weiter ins Haus.
 
-Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Suomi.fi: Radiation hazards](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Kleidung aus dem Beutel können Sie normal in der Maschine waschen. Ohne Maschine: getrennt vom Rest, mit Handschuhen, in einer Wanne mit Seife, und zweimal spülen. Gießen Sie das Wasser in den Abfluss oder die Toilette.
 
-## Rückkehr nach einer Evakuierung
+Quelle: [Nuklearrisiko: Häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-- **Wie lange:** Das hängt von der Situation ab. Es kann nach einigen Stunden sein, aber auch mehrere Tage dauern.
-- **Wie Sie es erfahren:** Im Aufnahmezentrum gibt die Kontaktperson die Informationen. Wohnen Sie bei Familie oder Freunden, hören Sie Radio. Funktioniert das Netz, schauen Sie auch auf die Website der Gemeinde oder rufen Sie die Informationsnummer an.
-- **Die Zone:** Die Polizei richtet eine Sicherheitszone ein. Ist sie einmal geräumt, dürfen Sie diese Zone nicht betreten, bis die Behörden es erlauben.
-- **Kehren Sie nicht früher zurück**, als die lokalen Behörden sagen, dass es sicher ist.
-- **Konnten Sie Wasser, Gas und Strom nicht abstellen**, bevor Sie gingen, erhalten Sie bei der Rückkehr bei Bedarf Unterstützung von den zuständigen Diensten.
-- **Haustiere, die Sie zurücklassen mussten:** Können Sie nach 24 Stunden noch nicht zurück, erhalten Sie meist angepasste Empfehlungen für Ihre Tiere.
+## Das Haus reinigen
 
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nuklearrisiko: Evakuierung](https://nuklearrisiko.be/de/was-koennen-sie-tun/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
+Tun Sie das, sobald Sie die Fenster wieder öffnen dürfen. Arbeiten Sie von oben nach unten und von innen nach außen. Alles nass: Trocken fegen, klopfen und blasen bringt den Staub wieder in die Luft.
 
-## Das Auto, Kleidung und Gegenstände
+1. Binden Sie ein Tuch oder eine Maske um und tragen Sie Handschuhe.
+2. Wischen Sie Tische, Schränke, Fensterbänke und Böden mit einem nassen Tuch und etwas Seife ab. Spülen Sie das Tuch oft aus und erneuern Sie das Wasser.
+3. Putzen Sie Fenster und Fensterrahmen.
+4. Reinigen Sie Teppiche nass oder saugen Sie sie. Klopfen Sie sie nicht aus.
+5. Wischen Sie Vorratspackungen, Besteck und Töpfe ab, bevor Sie sie benutzen.
+6. Draußen: Spülen Sie Gehweg, Schwelle, Gartenmöbel und Spielgeräte ab. Spülen Sie weg von Ihrem Brunnen und Gemüsegarten.
+7. Ersetzen Sie den Sand im Sandkasten oder decken Sie ihn ab.
+8. Stecken Sie benutzte Tücher in einen verschlossenen Beutel, weit weg von Menschen und Tieren.
 
-- **Auto, das draußen stand, als die Wolke vorbeizog:** Vermeiden Sie, dass Ihre Kleidung und Haut die Außenseite berühren; öffnen Sie die Türen mit einem Tuch. Halten Sie die Fenster geschlossen und die Lüftung aus.
-- **Kontaminierte Kleidung:** kommt in einen verschlossenen Plastiksack, draußen oder weit weg von Menschen und Haustieren. Folgen Sie den Anweisungen der Behörden, was Sie damit tun.
-- **Verpackungen und Oberflächen:** Wischen Sie sie mit einem feuchten Tuch ab. Stecken Sie diese Tücher in einen verschlossenen Sack, weg von Menschen und Haustieren. Waschen Sie danach Ihre Hände.
-- **Aufnahmezentrum:** Die Behörden können ein Zentrum einrichten, in dem Sie sich zur Dekontamination und ärztlichen Kontrolle melden.
-- **Reinigung Ihrer Wohnung:** Folgen Sie den Anweisungen der Behörden zum gegebenen Zeitpunkt.
+**Wenig Wasser?** Beginnen Sie mit dem Tisch, der Küche, dem Boden an der Tür und dem Platz, wo Kinder spielen. Eine Sprühflasche und ein Tuch genügen für kleine Flächen.
 
-Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Nuklearrisiko: Sich selbst dekontaminieren](https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [Ready.gov: Nuclear detonation safety](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Suomi.fi: Radiation hazards](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards)
+**Auto.** Öffnen Sie die Tür mit einem Tuch. Lassen Sie Fenster zu und Lüftung aus, bis die Außenseite abgespült ist.
 
-## Warum Lebensmittel und Wasser nach der Wolke eine Rolle spielen
+Quelle: [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Nuklearrisiko: Evakuierung](https://nuklearrisiko.be/de/was-koennen-sie-tun/evakuierung) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-Die Kontamination der Lebensmittelkette kommt vor allem von Radioaktivität, die sich auf dem Boden ablagert, wenn die Wolke vorbeizieht. Über Lebensmittel oder Trinkwasser kann das zu einer inneren Kontamination führen. Wer kontaminierte Lebensmittel isst, nimmt einen großen Teil der Radioaktivität auf; sie reichert sich in Organen und Geweben an und wird nach und nach ausgeschieden. Die Wahrscheinlichkeit von Krebs oder genetischen Schäden steigt mit der Dosis und damit, wie lange die Stoffe im Körper bleiben.
+## Wasser
 
-Zwei Stoffe zählen am meisten:
+| Quelle | Verwendung |
+|---|---|
+| Flaschen und geschlossene Behälter | Immer |
+| Leitungswasser | Ja, sofern die Behörden nicht abraten. Zum Waschen immer |
+| Boiler und Leitungen im Haus | Ja |
+| Tiefer, geschlossener Brunnen | Ja, wenn weder Regen noch Oberflächenwasser hineinläuft |
+| Zisterne, deren Zulauf rechtzeitig getrennt war | Nicht zum Trinken, bis die Behörden es freigeben |
+| Zisterne, in die Regen nach der Wolke lief | Nicht verwenden, auch nicht für den Garten |
+| Teich, Bach, Graben | Nicht verwenden |
 
-| Stoff | Halbwertszeit | Folge für Lebensmittel |
-| --- | --- | --- |
-| Radioaktives Jod | Innerhalb von 8 Tagen; nach einigen Wochen zerfallen | Vor allem unmittelbar nach dem Unfall ein Problem; langfristig kein Problem für den Verzehr |
-| Radioaktives Cäsium | 30 Jahre | Kann viele Jahre in der Umwelt bleiben und ein Problem für die Lebensmittelproduktion bleiben |
+- Abkochen macht radioaktives Wasser nicht sicher.
+- Lassen Sie die ersten Regenfälle vom Dach ablaufen, weg von Zisterne und Gemüsegarten. Schließen Sie das Fallrohr erst wieder an, wenn die Behörden Regenwasser wieder erlauben. Wie Sie Dach und Zisterne reinigen, steht in [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
+- Haben Sie keine andere Quelle mehr, steht in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/), wie Sie Wasser mit Erde und einem Filter reinigen.
 
-Radioaktive Stoffe können sich mit Regen oder Schnee auf Gemüse und Tierfutter ablagern. Mit der Zeit können sie über den Boden in Nutzpflanzen und Tiere gelangen und über Flüsse und Meer in Fisch und Meeresfrüchte. Auch außerhalb der Evakuierungszone können Lebensmittel kontaminiert werden.
+Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
-Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
+## Essen in den ersten Wochen
 
-## Einschränkungen bei Lebensmitteln und Wasser
+Leben Sie von dem, was schon drinnen oder verpackt war. Behalten Sie Ihren Vorrat im Blick und teilen Sie ihn ein: Rechnen Sie aus, für wie viele Tage er reicht, und beginnen Sie mit Kühl- und Gefrierschrank.
 
-Die belgischen Behörden können diese Maßnahmen ergreifen:
+**Nicht essen in belastetem Gebiet, bis die Behörden es freigeben:**
 
-- eine Einschränkung oder ein Verbot der Verwendung frischer Erzeugnisse vom Feld;
-- ein Verbot der Verwendung von Trinkwasser oder Oberflächenwasser;
-- die Empfehlung, kein Regenwasser zum Bewässern von Nutzpflanzen zu verwenden;
-- ein Verbot von Milch aus nicht gewerblichen Kreisläufen;
-- ein Weideverbot: (Milch-)Vieh muss in den Stall.
+- Gemüse, Obst und Kräuter aus dem Garten;
+- Milch von eigenen oder anderen Tieren aus der Gegend;
+- Wild, Pilze, Beeren und Wildpflanzen;
+- Fisch, Krustentiere und Algen aus der Gegend.
 
-Die Maßnahmen können für landwirtschaftliche Betriebe und für Menschen mit einem eigenen Gemüsegarten gelten.
+**Erlaubt:** alles, was vor der Wolke verpackt war, und Essen aus einer Gegend, die nicht betroffen ist.
 
-### Was Verbraucher und Erzeuger tun
+**Warum vor allem Milch.** Kühe und Ziegen fressen Gras von einer großen Fläche. Radioaktives Jod gelangt so schnell in die Milch. Geben Sie Kindern Milchpulver aus der Zeit vor der Wolke, mit Flaschenwasser angerührt.
 
-In Gebieten, die bestätigt schwer kontaminiert sind:
+**Stillen** können Sie im Allgemeinen weiter. Achten Sie darauf, dass die Mutter selbst sicher isst und trinkt.
 
-- Verzehren Sie keine lokal erzeugte Milch und kein lokal erzeugtes Gemüse.
-- Essen, ernten oder fangen Sie keine Fische, Schalentiere, Algen oder andere Wassertiere und -pflanzen.
-- Jagen Sie nicht und sammeln Sie keine Pilze oder andere wild wachsende Nahrung.
+Quelle: [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency) · [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Nuklearrisiko: Häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [FANC: Lebensmittelkette, Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten](https://fank.fgov.be/de/dossiers/umgebungsradioaktivitaet/die-nahrungskette-trinkwasser-milch-nahrungsmittel-und)
 
-Lebensmittel, die vor dem Unfall verpackt und versiegelt waren, etwa in Dosen oder Plastikverpackung, sind sicher. Lebensmittel, die vor der Notsituation bereits verpackt oder versandt waren, sind nicht betroffen.
+## Gemüsegarten und Boden
 
-### Früh in der Notsituation, wenn es sicher möglich ist
+**Bevor der Staub fällt,** wenn noch Zeit ist: Ernten Sie, was reif ist, decken Sie Beete, Futter und Heu mit Plastik ab und schließen Sie das Gewächshaus.
 
-Erzeuger können vor dem Niederschlag diese Maßnahmen ergreifen:
+**Danach:**
 
-- Decken Sie Futter und Lebensmittel, die draußen liegen, mit Plastik oder einer undurchlässigen Plane ab.
-- Schließen Sie die Lüftung von Gewächshäusern.
-- Holen Sie Vieh von der Weide in einen Stall.
-- Ernten Sie reife Feldfrüchte und bringen Sie sie unter Dach, bevor Niederschlag gemessen wurde.
-- Ernten Sie nicht nach dem Niederschlag; warten Sie auf Anweisungen.
+1. Ernten Sie nichts und arbeiten Sie nicht in trockener Erde. Lassen Sie das Unkraut vorerst stehen.
+2. Nehmen Sie Abdeckplastik vorsichtig weg: Rollen Sie es nach innen auf, mit dem Staub innen, und legen Sie es weit weg vom Haus.
+3. Gießen Sie mit Wasser aus einer sicheren Quelle, nicht aus der Regentonne.
+4. Verwenden Sie keinen Kompost, Mist, kein Stroh und kein Laub, das draußen lag.
+5. Warten Sie mit der Aussaat im Freiland auf eine Meldung der Behörden. Ziehen Sie inzwischen Sprossen im Haus oder Kästen mit alter, abgedeckter Blumenerde: siehe [Gemüsegarten und Saatgut](/de/app/gids/moestuin-en-zaden/).
 
-Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
+**Zwei Stoffe bestimmen, wie lange es dauert**
 
-## Wie die Behörden die Lebensmittel kontrollieren
+| Stoff | Halbiert sich in | Was das bedeutet |
+|---|---|---|
+| Radioaktives Jod | 8 Tagen | Nach einigen Wochen fast weg |
+| Radioaktives Cäsium | 30 Jahren | Bleibt jahrelang im Boden und gelangt über Wurzeln in Pflanzen |
 
-Die Föderalagentur für Nuklearkontrolle (FANC) überwacht die Lebensmittelkette in ganz Belgien. Sie analysiert Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten. Milch ist ein empfindlicher Weg: Jod gelangt schnell vom Gras in die Kühe und landet in der Milch, und weil die Milchverteilung schnell geht, würde die Bevölkerung es schnell aufnehmen. In Milch, Lebensmitteln und Kontrollmahlzeiten sucht die FANC unter anderem nach Strontium, Cäsium und Jod.
+In den ersten Wochen geht es also um Staub auf Blättern, danach um das, was aus dem Boden kommt. Nur eine Messung sagt, ob Ihr Boden wieder nutzbar ist.
 
-Nach einer Notsituation müssen nationale Behörden die Lebensmittel kontrollieren und den Verzehr und die Verteilung bestimmter Produkte einschränken, wenn die Gehalte die zulässigen Werte überschreiten. International gelten für gehandelte Lebensmittel die Richtwerte des Codex Alimentarius (FAO und WHO): Bleiben Lebensmittel unter diesen Werten, gelten sie als sicher. Länder können für den eigenen Gebrauch andere Werte wählen. Die Behörden sollten ihre Messergebnisse und Entscheidungen bekannt geben.
+Quelle: [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency) · [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)
 
-### Trinkwasser
+## Tiere
 
-Für Trinkwasser gelten europäische Anforderungen (Richtlinie 2013/51/Euratom), in Belgien umgesetzt im Königlichen Erlass vom 31. Mai 2016 und in einem technischen Beschluss der FANC vom 24. November 2016. Jeder Trinkwasserversorger muss der FANC jährlich ein Eigenkontrollprogramm vorlegen und auf eigene Kosten Radioaktivitätsanalysen durchführen lassen. Bei einem nuklearen Notfall können die Behörden die Verwendung von Trinkwasser oder Oberflächenwasser verbieten. Folgen Sie dann ihren Anweisungen. Flaschenwasser und verschlossene Getränke sind am besten; gibt es nichts anderes, verwenden Sie Leitungswasser, um ausreichend zu trinken. Leitungswasser dürfen Sie zum Waschen verwenden, auch wenn die Behörden zum Trinken Flaschenwasser empfehlen.
+- **Hund und Katze.** Halten Sie sie möglichst drinnen oder an der Leine auf befestigtem Boden. Bürsten Sie sie vor der Tür, waschen Sie die Pfoten und, wenn Staub darauf war, das ganze Fell. Tragen Sie Handschuhe.
+- **Kühe, Ziegen, Schafe.** In den Stall, mit Heu, das abgedeckt lag, und Wasser aus einer geschlossenen Quelle. Nicht weiden lassen, bis die Behörden es erlauben.
+- **Hühner.** In den Stall, mit Futter aus einem geschlossenen Sack.
+- **Zu wenig Futter?** Verwenden Sie zuerst Ballenheu aus dem Inneren des Stapels. Die äußere Schicht fängt den Staub.
 
-### Stillen
-
-Mütter machen sich nach einem Strahlennotfall verständlicherweise Sorgen um Radioaktivität in der Muttermilch. Diese Übertragung ist nur in extremen Situationen ein Problem, etwa für die Bevölkerung nahe dem am stärksten betroffenen Gebiet, und vor allem bei einer großen Freisetzung von radioaktivem Jod. Jodtabletten, zusammen mit der Kontrolle von Lebensmitteln und Trinkwasser, sind dann eine wichtige Maßnahme. Kinder, Jugendliche, Schwangere und stillende Frauen profitieren am meisten davon. Die Behörden geben die nötigen Richtlinien heraus.
-
-Quelle: [FANC: Lebensmittelkette, Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten](https://fank.fgov.be/de/dossiers/umgebungsradioaktivitaet/die-nahrungskette-trinkwasser-milch-nahrungsmittel-und) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency) · [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Ready.gov: Nuclear detonation safety](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: How to self-decontaminate](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html)
-
-## Landwirtschaft, Vieh und Gemüsegarten
-
-- **Vieh im Stall:** Die Behörden können ein Weideverbot verhängen. (Milch-)Vieh muss dann in den Stall, damit keine Kontamination über Milch oder Fleisch entsteht.
-- **Evakuierung von Vieh** wird nur in Betracht gezogen, wenn das Vieh im betroffenen Gebiet nicht ausreichend aufgestallt werden kann, das Evakuierungsgebiet klein genug ist und genug Zeit bleibt, um es ohne Kontaminationsgefahr zu tun. Menschen haben Vorrang vor Tieren.
-- **Gemüsegarten:** Essen Sie kein Gemüse aus dem Garten und nichts, was unbedeckt draußen stand, bis die Behörden sagen, dass es sicher ist. Verwenden Sie kein Regenwasser zum Bewässern von Nutzpflanzen.
-- **Milch aus nicht gewerblichen Kreisläufen:** Die Behörden können ihre Verwendung verbieten.
-- **Wild, Pilze, Fisch:** Jagen Sie in schwer kontaminierten Gebieten nicht, sammeln Sie keine Pilze oder andere wild wachsende Nahrung und ernten Sie keinen Fisch, keine Schalentiere und keine Algen.
-
-Die Maßnahmen können für landwirtschaftliche Betriebe und für Privatpersonen gelten. Sie sollen jede innere Kontamination durch den Verzehr kontaminierter Lebensmittel verhindern.
-
-Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
-
-## Messungen: wo Sie sie finden
-
-PlanB72 zeigt keine Live-Messungen und gibt keine Anleitung, um Strahlendosen selbst zu messen oder zu schätzen. Die Auswertung von Messdaten erfolgt durch Fachleute. Wenn Sie wieder eine Verbindung haben, finden Sie die offiziellen Messungen hier:
-
-| Messnetz | Was es ist | Wo |
-| --- | --- | --- |
-| Telerad | Das belgische Messnetz aus etwa 250 Messstationen, die die Radioaktivität in der Luft und im Wasser von Flüssen überwachen, mit mehr Stationen rund um die kerntechnischen Anlagen. Bei einem abnormalen Wert senden sie automatisch einen Alarm an die Fachleute der FANC | telerad.be |
-| EURDEP | Die europäische Karte der Europäischen Kommission (JRC) mit Stundenmittelwerten der Gamma-Ortsdosisleistung, bis 35 Tage zurück, von etwa 5.500 Stationen. Die meisten Daten sind nicht validiert | remap.jrc.ec.europa.eu |
-
-Neben Telerad nimmt ein Programm zur radiologischen Überwachung regelmäßig Proben von Wasser, Luft, Erde sowie pflanzlichen und tierischen Erzeugnissen in ganz Belgien, vor allem rund um kerntechnische Standorte.
-
-Wird in der Luft eine zu hohe Dosis gemessen, empfehlen die Behörden, nach drinnen zu gehen oder drinnen zu bleiben. Folgen Sie den Anweisungen der Behörden, nicht Ihrer eigenen Deutung einer Karte.
-
-Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Telerad](https://www.telerad.be) · [Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
+Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)
 
 ## Gesundheit
 
-- **Langfristige Risiken:** Die Risiken für die Bevölkerung sind vor allem langfristige Risiken wie Krebs und genetische Schäden. Die Wahrscheinlichkeit, nicht die Schwere, steigt mit der Dosis.
-- **Akute Erscheinungen** wie Erbrechen, Verbrennungen und massiver Haarausfall treten erst nach einer massiven Exposition auf, die man grundsätzlich nur bei Arbeitern in der Anlage und eventuell bei Einsatzkräften erwartet. Die breite Öffentlichkeit erhält wahrscheinlich keine Dosis, die hoch genug für akute Wirkungen ist.
-- **Medizinische Empfehlungen:** Nach einem Unfall können noch medizinische Empfehlungen folgen. Hören Sie Radio und verfolgen Sie die anderen offiziellen Kanäle.
-- **Krank oder verletzt:** Hören Sie auf die Anweisungen, wo Sie medizinische Hilfe erhalten. Sind Sie in einer öffentlichen Aufnahmeeinrichtung, melden Sie es sofort dem Personal. Rufen Sie bei einem medizinischen Notfall 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-- **Kinder:** Sie sind empfindlicher für Strahlung. Lassen Sie sie nach der Notsituation ärztlich nachuntersuchen, sobald die Behörden sagen, dass es sicher ist.
-- **Schwangere, die Jod eingenommen haben:** Teilen Sie es nach der Notsituation Ihrem Arzt mit, damit es in Ihre Krankenakte aufgenommen wird.
-- **Neugeborene, die Jod erhalten haben:** Lassen Sie ihre Schilddrüsenwerte kontrollieren.
+- **Kleine Dosis.** Wer drinnen blieb, bekommt wahrscheinlich keine Beschwerden durch Strahlung. Es geht um ein etwas höheres Krebsrisiko, Jahre später.
+- **Schreiben Sie auf,** wo alle während der Wolke waren, wie lange Sie draußen waren und wer Jod genommen hat. Ärztinnen und Ärzte können das später nutzen.
+- **Untersuchen lassen, sobald es wieder Versorgung gibt:** Kinder, Schwangere und Neugeborene, die Jod bekommen haben.
+- **Krank oder verletzt** in der Zwischenzeit: siehe [Krank ohne Arzt](/de/app/gids/ziek-zonder-arts/). Halten Sie Wunden abgedeckt, wenn Sie draußen arbeiten.
+- **Angst** gehört dazu und vergeht nicht von selbst, wenn Sie allein drinnen sitzen. Was Sie füreinander tun können, steht in [Mentale Widerstandskraft](/de/app/gids/mentale-veerkracht/).
 
-Quelle: [Nuklearrisiko: Radioaktivität und Exposition](https://nuklearrisiko.be/de/nukleares-risiko/radioaktivitaet-exposition) · [Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage) · [WHO: Radiation and health](https://www.who.int/news-room/questions-and-answers/item/radiation-and-health) · [WHO: Use of potassium iodide](https://www.who.int/news-room/questions-and-answers/item/use-of-potassium-iodide-for-thyroid-protection-during-nuclear-or-radiological-emergencies) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
+Quelle: [Nuklearrisiko: Häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Nuklearrisiko: Radioaktivität und Exposition](https://nuklearrisiko.be/de/nukleares-risiko/radioaktivitaet-exposition) · [Nuklearrisiko: Einnahme von stabilem Jod](https://nuklearrisiko.be/de/was-koennen-sie-tun/einnahme-von-jod)
 
-## Psychische Unterstützung
+## Zurück nach einer Evakuierung
 
-Einen Strahlennotfall zu erleben, kann belastend und traumatisch sein. Sorgen Sie für sich und sprechen Sie mit jemandem, wenn es Ihnen schlecht geht. Ein Terroranschlag kann zu einem posttraumatischen Schock führen. Das Nachdenken über Notsituationen verursacht Stress, durch den Sie sich ängstlich, wütend oder niedergeschlagen fühlen können. Stress, Sorge und Angst sind normal.
+- Kehren Sie erst zurück, wenn die Behörden Ihre Straße freigeben. Das kann nach einigen Stunden sein, manchmal nach Tagen oder viel länger.
+- Lassen Sie nur arbeiten, wer nötig ist. Holen Sie Kinder erst nach, wenn das Haus sauber ist.
+- Werfen Sie Essen weg, das unverpackt lag, während Fenster offen standen, und alles aus einem ausgefallenen Kühlschrank.
+- Lassen Sie den Wasserhahn zuerst laufen, wenn lange kein Wasser benutzt wurde.
+- Schalten Sie Heizung, Lüftung und Kamin erst ein, wenn Filter und Gitter nass abgewischt sind.
 
-### Was Sie selbst tun können
-
-- Sprechen Sie über Ihre Gefühle mit Familie, Freunden, einer Vertrauensperson oder Ihrem Hausarzt.
-- Essen, trinken und schlafen Sie ausreichend.
-- Halten Sie regelmäßig Abstand von den Nachrichten und den sozialen Medien.
-- Suchen Sie Ablenkung: Spielen Sie ein Spiel mit Ihren Kindern, lesen Sie ein Buch, hören Sie Musik.
-- Bewegen Sie sich regelmäßig. Gehen Sie erst wieder nach draußen, wenn die Behörden sagen, dass es sicher ist.
-- Atmen Sie ruhig und tief, wenn Sie merken, dass die Anspannung steigt.
-
-### Einander vor Ort unterstützen
-
-Psychologische Erste Hilfe ist Hilfe von Mensch zu Mensch, vor Ort. Jeder kann sie leisten:
-
-- Sorgen Sie für Sicherheit und Ruhe. Sprechen Sie ruhig und sanft.
-- Hören Sie zu, ohne zum Sprechen zu drängen.
-- Helfen Sie bei praktischen Dingen: Wasser, Wärme, richtige Informationen, Familie wiederfinden.
-- Bleiben Sie zusammen und lassen Sie Kinder bei ihren Eltern oder Bezugspersonen.
-- Lassen Sie niemanden allein, der sehr aufgewühlt ist oder sich selbst etwas antun könnte. Suchen Sie Hilfe bei Menschen in der Nähe oder medizinische Hilfe vor Ort.
-
-Mehr im Leitfaden über psychische Widerstandskraft und psychologische Erste Hilfe.
-
-### Kinder
-
-- Sorgen Sie für eine ruhige Atmosphäre.
-- Hören Sie sich ihre Fragen und Gefühle an und nehmen Sie sie ernst. Sagen Sie, dass es normal ist, Angst zu haben, traurig, wütend oder unsicher zu sein.
-- Geben Sie eine einfache, ehrliche Erklärung, die zu ihrem Alter passt. Sagen Sie es, wenn Sie etwas nicht wissen, und suchen Sie gemeinsam Antworten bei verlässlichen Quellen.
-- Erklären Sie, an wen sie sich um Hilfe wenden können.
-- Behalten Sie den Tagesablauf so weit wie möglich bei.
-
-Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Nationales Krisenzentrum: Angriff auf ein weiches Ziel](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-ein-soft-target-weiches-ziel) · [Nationales Krisenzentrum: Sprechen Sie darüber](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [IFRC: A Guide to Psychological First Aid](https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf)
-
-## Nach der Krise, wenn das Telefon wieder funktioniert
-
-Diese Hilfetelefone sind für ein Gespräch da, wenn Telefon oder Internet wieder funktionieren. Sie sind keine Notrufnummer. Bei Lebensgefahr rufen Sie 112 an (siehe Gesundheit).
-
-| Nummer | Für wen |
-| --- | --- |
-| 106 | Tele-Onthaal: kostenloses und anonymes Gespräch, auch per Chat auf tele-onthaal.be |
-| 102 | Awel: Kinder und Jugendliche, auch über awel.be |
-| 1712 | Hilfetelefon bei Gewalt, Missbrauch und Kindesmisshandlung |
-| 1813 | Zelfmoordlijn, auch per Chat auf zelfmoord1813.be |
-
-Quelle: [Nationales Krisenzentrum: Sprechen Sie darüber](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
-
-## Richtige Informationen und Gerüchte
-
-Nach einer Notsituation kursieren viele Informationen, vor allem in den sozialen Medien. Sie können falsch, irreführend oder veraltet sein. Das Krisenzentrum bittet darum, kritisch zu sein:
-
-- Prüfen Sie, ob die Information aus einer offiziellen Quelle stammt.
-- Prüfen Sie, ob mehrere Kanäle oder Quellen sie bestätigen.
-- Prüfen Sie, ob die Meldung vertrauenswürdig aussieht.
-
-Teilen Sie selbst nur Meldungen von Behörden oder Hilfsdiensten. Verfolgen Sie die Mitteilungen der Behörden, der Hilfsdienste und der Gemeinde, auch wenn das Schlimmste vorbei scheint. Fällt das Netz aus, hören Sie das batteriebetriebene Radio oder das Autoradio. Die Behörden können auch Lautsprecherwagen der Polizei, Informationstafeln, Faltblätter und Kommunikation von Tür zu Tür einsetzen.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
-
-## Einander helfen
-
-- Schauen Sie regelmäßig, ob gefährdete Personen in Ihrer Nachbarschaft Hilfe brauchen, ohne sich selbst in Gefahr zu bringen.
-- Teilen Sie verlässliche Informationen der Behörden mit Menschen, die weniger gut informiert sind.
-- Funktioniert das Netz, schicken Sie lieber eine Nachricht über eine Messenger-App oder soziale Medien, statt zu telefonieren, damit das Telefonnetz nicht überlastet wird.
-- Bieten Sie sich als Kontaktperson für Familie und Freunde an, die evakuiert werden mussten.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
-
-## Checkliste nach der Wolke
-
-| Schritt | Erledigt |
-| --- | --- |
-| Die Behörden haben gemeldet, dass das Schutzsuchen vorbei ist | |
-| Kontaminierte Kleidung ist in einem verschlossenen Sack, weg von Menschen und Tieren | |
-| Alle, die draußen waren, haben geduscht und saubere Kleidung an | |
-| Sie befolgen die Einschränkungen für Gemüse, Milch, Trinkwasser und Regenwasser | |
-| Sie essen kein Gemüse aus dem Garten, bis die Behörden es erlauben | |
-| Haustiere, die draußen waren, sind gewaschen | |
-| Sie wissen, wohin Sie sich für eine ärztliche Kontrolle oder ein Gespräch wenden können | |
-| Sie teilen nur offizielle Informationen | |
-
-Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Nuklearrisiko: Sich selbst dekontaminieren](https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+Quelle: [Nuklearrisiko: Evakuierung](https://nuklearrisiko.be/de/was-koennen-sie-tun/evakuierung) · [Nuklearrisiko: Häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)

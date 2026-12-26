@@ -1,195 +1,150 @@
 ---
-titel: Chemische wolk
+titel: "Chemische wolk"
 volgorde: 10
-kort: "Ongeval met gevaarlijke stoffen bij een bedrijf of tijdens transport. De overheid vraagt via radio, omroepwagens of BE-Alert om te schuilen."
+kort: "Er hangt een giftige wolk door een ongeval in een fabriek, trein, schip of vrachtwagen. Je gaat binnen, dicht een kamer af en komt pas buiten als de lucht weer veilig is."
 stappen:
-  - "Ga onmiddellijk het dichtstbijzijnde gebouw binnen en blijf daar."
-  - "Sluit ramen en deuren. Zet ventilatie, airco en andere systemen die buitenlucht binnenhalen uit."
-  - "Ga in een centrale kamer zitten, weg van ramen en buitendeuren."
-  - "Haal kinderen niet op van school of opvang. Daar zorgt men voor hen."
-  - "Luister naar de radio, op batterijen of met een slinger als de stroom uitvalt, en let op omroepwagens van de politie. Werkt het netwerk, volg dan ook BE-Alert en de officiële websites. Bel niet om informatie te vragen. Bel 112 alleen bij nood."
-  - "Was je contact met een verdachte stof: trek je bovenkleding uit, stop ze in een vuilniszak en neem een douche."
-  - "Blijf binnen tot de overheid meldt dat het veilig is. Evacueer alleen als de overheid het vraagt."
+  - "Ga onmiddellijk het dichtstbijzijnde gebouw binnen. Ben je buiten, loop dan dwars op de wind weg en adem door een doek."
+  - "Sluit ramen, deuren en de roosters in de raamkaders. Zet ventilatie, airco, dampkap en verwarming uit."
+  - "Ga in een binnenkamer op het gelijkvloers of hoger zitten, weg van ramen. Niet in de kelder."
+  - "Dicht kieren met natte handdoeken, plastic folie en tape. Steek niets aan."
+  - "Kwam je in contact met de stof, trek dan je kleren uit, stop ze in een vuilniszak en was je met water en zeep. Handen eerst, dan gezicht en haar."
+  - "Luister naar de radio op batterijen of met een slinger en let op omroepwagens van de politie. Laat kinderen op school of in de opvang."
+  - "Blijf binnen tot de overheid zegt dat het veilig is. Komt het gas uit je eigen gebouw, ga dan meteen naar buiten."
 niet:
   - "Ga niet kijken en ga niet naar buiten om iemand op te halen."
-  - "Evacueer niet op eigen initiatief."
+  - "Schuil niet in de kelder of een andere lage plek."
+  - "Evacueer niet op eigen initiatief, tenzij het gas in je eigen gebouw zit."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: vrijkomen van chemische stoffen"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen
-  - naam: "Nationaal Crisiscentrum: incident in een seveso-installatie"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-seveso-installatie
-  - naam: "Nationaal Crisiscentrum: schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
-  - naam: "Nationaal Crisiscentrum: evacueren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
-  - naam: "BE-Alert: verwittigd waar je ook bent"
-    url: https://www.be-alert.be/en/notified-wherever-you-are
-  - naam: "Seveso.be: seveso-ondernemingen"
-    url: https://www.seveso.be/nl/seveso-ondernemingen
+  - naam: "Nationaal Crisiscentrum: Vrijkomen van chemische stoffen"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen"
   - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588"
+  - naam: "BBK: Die unterschiedlichen Gefahrstoffe"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
   - naam: "BBK: Verhalten im Freien oder im Auto bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588
-  - naam: "Bezirksamt Pankow (Berlijn): Schutz suchen in Gefahrensituationen"
-    url: https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588"
+  - naam: "Ready.gov: Chemicals and hazardous materials incidents"
+    url: "https://www.ready.gov/hazmat"
+  - naam: "CDC: How to shelter in place in a chemical emergency"
+    url: "https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html"
+  - naam: "FEMA: How long to remain in a shelter-in-place room"
+    url: "https://www.fema.gov/faq/how-long-remain-shelter-place-room"
   - naam: "Ready.gov: Chemical Emergencies"
-    url: https://www.ready.gov/chemical
+    url: "https://www.ready.gov/chemical"
   - naam: "Antigifcentrum"
-    url: https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
   - naam: "Nationaal Crisiscentrum: een plan in jouw buurt of vereniging"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
+  - naam: "Nationaal Crisiscentrum: incident in een seveso-installatie"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-seveso-installatie"
 ---
 
-## Herkennen
+Je merkt het aan een vreemde geur of damp, prikkende ogen, keel of huid, misselijkheid of moeilijk ademen, vooral als meer mensen het tegelijk hebben. Ook veel dode vogels of insecten zijn een teken. Ruik je niets, dan kan er toch gevaar zijn: sommige stoffen zijn reukloos.
 
-**Hoe je gewaarschuwd wordt.** Bij een chemisch ongeval verwittigt de overheid je via radio en tv en via omroepwagens van de politie. Bij sommige noodsituaties zet ze ook informatieborden, folders of deur-aan-deurcommunicatie in. Werkt het netwerk, dan verwittigt ze je ook via BE-Alert (sms, e-mail of telefoonoproep), sociale media en officiële websites. Bij een groot noodgeval stuurt de overheid een Alert-SMS naar iedereen die op dat moment met een gsm in de risicozone is. Daarvoor hoef je niet ingeschreven te zijn.
+## Wat valt weg
 
-Valt de stroom uit, dan blijf je met een radio op batterijen of een opwindbare radio op de hoogte.
+- **Buitenlucht.** Een paar uur lang moet je het doen met de lucht in huis.
+- **De kelder als schuilplek.** De meeste gassen zijn zwaarder dan lucht en zakken naar kelders, putten en laagtes.
+- **Koken, verwarmen en ventileren.**
+- **Je tuin en open water.** Die kunnen vervuild zijn.
 
-**Tekens dat je met een stof in contact kwam.** Let op:
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-- onduidelijke dampen, een vreemde geur of een vreemde smaak;
-- irritatie van ogen, huid of luchtwegen;
-- misselijkheid, braken, beven, zweten, verwardheid, ademhalingsproblemen of koorts;
-- andere mensen in de buurt met dezelfde klachten.
+## Eerste uren
 
-Klachten kunnen ook pas na dagen of weken verschijnen. Sommige giftige stoffen hebben geen geur, dus geen geur betekent niet dat er geen gevaar is. Veel dode insecten of vogels kunnen ook een teken zijn.
+**Binnen**
 
-Een leek kan meestal niet inschatten hoe gevaarlijk een stof is. Volg daarom altijd de instructies van de overheid.
+1. Roep iedereen en alle huisdieren naar binnen. Laat voorbijgangers in gevaar binnen en verwittig de andere bewoners.
+2. Sluit ramen, deuren, raamroosters, de schouw en binnendeuren.
+3. Zet alles uit wat lucht verplaatst: ventilatie, airco, dampkap, droogkast, verwarming. Kan de ventilatie niet uit, zet ze dan op volledige recirculatie.
+4. Kies een binnenkamer met weinig ramen en liefst water. Woon je op een verdieping, blijf daar.
+5. Neem mee: water, eten, radio, zaklamp, geneesmiddelen, doeken, een emmer met deksel.
 
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [BE-Alert](https://www.be-alert.be/en/notified-wherever-you-are) · [Ready.gov](https://www.ready.gov/chemical) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588)
+**De kamer dichtmaken,** van belangrijkst naar minst belangrijk:
 
-## Voorbereiden
+1. Een natte handdoek tegen de onderkant van de deur.
+2. Folie of een vuilniszak over ventilatieroosters. Plak eerst de hoeken, dan alle randen.
+3. Tape langs de kieren van de deur en het raam.
+4. Folie over het hele raam, een paar centimeter groter dan de opening.
 
-- **Ken je buurt.** Kijk vooraf op seveso.be of je in de buurt van een seveso-bedrijf woont, werkt of naar school gaat. Seveso-bedrijven werken met gevaarlijke stoffen.
-- **Schrijf je in op BE-Alert.** Voeg naast je woonadres ook andere adressen toe: je werk, de school of opvang van je kinderen, het adres van een kwetsbaar familielid.
-- **Kies je schuilkamer:** een centrale kamer op het gelijkvloers, weg van ramen en buitendeuren. Muren en plafonds beschermen beter dan ramen. Kies een kamer met zo weinig mogelijk ramen en deuren naar buiten.
-- **Weet hoe je de ventilatie uitzet.** Zoek vooraf op hoe je mechanische ventilatie, airco en de luchtinlaat van de verwarming stilzet.
-- **Leg materiaal klaar om kieren te dichten:** plastic folie, sterke tape en een schaar om deuren, ramen en roosters af te dekken. Natte handdoeken kunnen ook.
-- **Maak een noodpakket** met water, eten, een radio op batterijen of met een slinger, een zaklamp, medicatie en een opgeladen powerbank.
-- **Maak afspraken** met huisgenoten en buren: wie doet wat, en hoe bereik je elkaar zonder telefoon of internet.
-- **Leg een papieren lijst** met belangrijke telefoonnummers bij je noodpakket.
+Geen tape of folie? Stop natte handdoeken, lakens of kleren in roosters en kieren. Aluminiumfolie en waspapier werken ook.
 
-Geeft de overheid een andere instructie voor een bepaalde stof, volg dan die instructie.
+**Hoe lang de lucht volstaat.** Reken minstens 1 m² vloer per persoon. In een goed afgedichte kamer is dat genoeg voor hoogstens 5 uur, als iedereen rustig zit. Geen kaarsen, geen sigaretten, niet bewegen als het niet moet. Hoofdpijn, sufheid of snel ademen bij meer mensen: zet de deur naar de rest van het huis even open, niet het raam.
 
-Bron: [Nationaal Crisiscentrum: seveso](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-seveso-installatie) · [Seveso.be](https://www.seveso.be/nl/seveso-ondernemingen) · [BE-Alert](https://www.be-alert.be/en/notified-wherever-you-are) · [Ready.gov](https://www.ready.gov/chemical) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
+**Ruik je de stof binnen?** Adem oppervlakkig door een natte doek of een mondmasker. Dicht de kieren opnieuw of ga naar een kamer aan de andere kant, uit de wind. Komt het gas uit het gebouw zelf, ga dan naar buiten zonder door de damp te lopen.
 
-## Tijdens
+**Buiten of in de auto**
 
-Schuilen is de beste bescherming. Schuilen is tijdelijk: van enkele uren tot hoogstens 24 uur. Blijft de toestand na enkele uren onveilig, dan kan de overheid alsnog een evacuatie bevelen.
+- Loop dwars op de wind weg. Kijk naar rook, vlaggen of bomen om te zien waar de wind vandaan komt. Blijf uit laagtes.
+- Adem door een doek. Ga het eerste gesloten gebouw binnen.
+- Een auto is niet luchtdicht. Ramen dicht, ventilatie en verwarming uit, en rij naar een gebouw. Alleen als er geen is, blijf je erin zitten.
 
-### Thuis
+### Je ontsmetten na contact
 
-1. Blijf binnen. Ben je buiten, ga dan het dichtstbijzijnde gebouw binnen.
-2. Sluit alle ramen en deuren. Sluit ook de verluchtingsroosters in de raamkaders.
-3. Zet ventilatie, airco en elk ander systeem dat buitenlucht binnenhaalt uit.
-4. Ga naar een centrale kamer op het gelijkvloers, weg van ramen en buitendeuren.
-5. Dicht kieren onder deuren en rond ramen af met natte handdoeken, plastic folie of tape als je dat materiaal hebt.
-6. Verwittig je huisgenoten en de andere bewoners van het gebouw.
-7. Laat voorbijgangers die in gevaar zijn tijdelijk binnen.
-8. Zet de radio of tv aan, volg de instructies van de overheid en let op omroepwagens van de politie.
-9. Steek geen kaarsen aan. Ze verbruiken zuurstof.
-10. Eet en drink niets waarvan je vermoedt dat het besmet is.
+Doe dit meteen, voor je bij de anderen gaat zitten. Elke minuut telt.
 
-**Ruik je toch de stof binnen?** Adem dan oppervlakkig door een doek of zakdoek. Gebruik een mondmasker als je er een hebt. Komen gassen of dampen in het gebouw zelf vrij, bijvoorbeeld door een lek binnenin, verlaat dan het gebouw.
+1. Trek alles uit wat de stof raakte, ook schoenen, horloge en juwelen. Knip een trui los in plaats van hem over je hoofd te trekken.
+2. Neem bril of contactlenzen uit.
+3. Stop alles in een zak, knoop dicht en zet de zak buiten de leefruimte.
+4. Was je handen met zeep. Dan gezicht, haar, neus en oren, daarna de rest. Niet hard wrijven.
+5. Spoel je ogen lang met schoon water als ze branden.
+6. Trek schone kleren aan.
 
-**Bellen.** Bel niet om informatie te vragen: luister naar de radio. Bel 112 alleen bij nood. Lukt bellen niet, laat iemand anders in het gebouw bellen of probeer een ander toestel (zie Noodnummers, Als bellen niet lukt). Werkt het netwerk, verwittig anderen dan liever met berichten, zodat het telefoonnet vrij blijft voor de hulpdiensten.
+Is er geen kraan, gebruik dan flessen of emmers en laat het water van je lichaam weg lopen. Help je iemand anders, draag dan handschoenen en was daarna je handen en armen. Meer in [Chemische brandwonden en ontsmetting](/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).
 
-### Buiten of onderweg
+Heeft iemand moeite met ademen, bel dan 112. Lukt dat niet, zie [Noodnummers](/app/noodnummers/). Werkt het netwerk, dan geeft het Antigifcentrum raad op 070 245 245.
 
-1. Loop weg van het ongeval, bij voorkeur dwars op de windrichting.
-2. Adem door een doek, minstens door een zakdoek.
-3. Ga het dichtstbijzijnde gesloten gebouw binnen. Vraag om binnen te mogen en volg daar dezelfde stappen als thuis.
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Verhalten im Freien oder im Auto bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [FEMA: How long to remain in a shelter-in-place room](https://www.fema.gov/faq/how-long-remain-shelter-place-room) · [Ready.gov: Chemical Emergencies](https://www.ready.gov/chemical) · [Antigifcentrum](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-**Had je contact met een verdachte stof?**
+## Eerste dagen
 
-- Trek bij het binnengaan je bovenkleding en schoenen uit. Stop ze in een vuilniszak, knoop hem dicht en zet hem buiten de woonruimte.
-- Kleding die je over je hoofd moet uittrekken, knip je beter los, zodat de stof niet langs je gezicht gaat.
-- Neem je bril of contactlenzen uit.
-- Was eerst je handen, dan gezicht, haar, neus en oren grondig met water en zeep.
-- Spoel je ogen met water.
-- Neem een douche en trek schone kleren aan.
-- Ga daarna naar een arts als dat veilig kan. Bel bij vragen over een vergiftiging, als het netwerk werkt, het Antigifcentrum op 070 245 245.
+- **Hoe lang.** Een chemische wolk verdunt meestal in enkele uren. Schuilen duurt in België hoogstens 24 uur. Daarna laat de overheid je naar buiten of vraagt ze om te vertrekken.
+- **Je krijgt geen bericht.** Blijf binnen zolang je iets ruikt, ziet of voelt prikken. Vraag door het gesloten raam aan buren wat zij horen op de radio. Geen geur is geen bewijs dat het veilig is: wacht dus op een bericht of op hulpdiensten in de straat.
+- **De overheid vraagt te vertrekken.** Doe het dan meteen, dwars op de wind en niet door de wolk. Neem mee wat klaarstaat: papieren, geneesmiddelen, water, sleutels. Zie [Evacueren](/app/gids/evacuatie/).
+- **Mag je naar buiten,** zet dan alle ramen en deuren tegen elkaar open en zet de ventilatie weer aan. Kelders het laatst en het langst.
+- **Eten en drinken.** Gebruik wat dicht of verpakt was. Gooi weg wat open stond. Was verpakkingen af.
 
-### In de auto
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [FEMA: How long to remain in a shelter-in-place room](https://www.fema.gov/faq/how-long-remain-shelter-place-room) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-- Sluit de ramen en zet de ventilatie, airco en verwarming uit.
-- Luister naar de radio en volg de instructies van overheid en hulpdiensten.
-- Ga naar het dichtstbijzijnde gesloten gebouw, tenzij de overheid iets anders zegt. Vraag om binnen te mogen.
-- Is er geen gebouw in de buurt, blijf dan in de wagen met de ventilatie uit.
-- Moet je stoppen, blijf dan waar je bent tot de overheid meldt dat het veilig is. Volg omleidingen en de instructies van de politie.
+## Langer dan drie dagen
 
-### Op het werk of op school
+- Eet niets uit de tuin en drink geen put- of regenwater tot de overheid zegt dat het kan. Koken maakt chemisch vervuild water niet schoon.
+- Laat dieren niet buiten grazen of drinken. Geef voer en water dat binnen stond.
+- Neem vensterbanken, deurklinken en tuinmeubels af met water en zeep. Draag handschoenen.
+- Klachten kunnen dagen of weken later opduiken: hoest, kortademigheid, huiduitslag, zieke ogen. Schrijf op wanneer het begon en ga naar een arts zodra dat kan. Zeg dat je bij het ongeval was.
 
-- Het schuiladvies geldt ook op het werk. Ga niet naar huis.
-- Haal je kinderen niet op van school of opvang. Het personeel houdt hen binnen volgens het noodplan van de school. Wie toch gaat, veroorzaakt files, hindert de hulpdiensten en brengt zichzelf en de kinderen in gevaar.
-- De school of opvang laat via haar eigen kanalen weten wanneer en hoe je je kind kunt ophalen.
-- Ben je zelf in de buurt van de school, schuil dan waar je bent.
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Antigifcentrum](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-### Kinderen
+## Wie extra hulp nodig heeft
 
-- Kinderen op school volgen dezelfde aanbevelingen als thuis.
-- Thuis: neem kinderen mee naar de schuilkamer.
+- **Kinderen op school of in de opvang** blijven daar. Het personeel houdt hen binnen. Ga ze pas halen als het veilig is.
+- **Baby's en kleine kinderen.** Leg geen doek over hun gezicht. Hou hen in de best afgedichte kamer, zo ver mogelijk van ramen en deuren.
+- **Wie een longziekte heeft,** houdt de puffer bij zich en zit op de plek met de schoonste lucht.
+- **Wie moeilijk beweegt,** help je als eerste naar de schuilkamer. Woont die persoon in een ander gebouw, ga er dan niet door de wolk heen.
+- **Huisdieren** gaan mee in de kamer. Had een dier contact met de stof, was het dan met water en zeep en draag handschoenen.
 
-### Kwetsbare personen
-
-- Kijk of je iemand kunt helpen die minder mobiel is of weinig mensen rond zich heeft, zonder zelf naar buiten te gaan in de wolk. Woont die persoon in je gebouw, verwittig hem dan rechtstreeks. Anders: stuur een bericht als het netwerk werkt.
-- Zorg in je noodplan voor helpers in de buurt van ouderen, mensen met een beperking en mensen met specifieke noden.
-
-### Huisdieren en dieren
-
-- Haal huisdieren binnen als dat kan zonder risico voor jezelf. Je eigen veiligheid en die van anderen gaat voor.
-- Neem ze mee naar de schuilkamer.
-
-### Als de overheid evacuatie vraagt
-
-- Vertrek pas als de overheid of de hulpdiensten het vragen, bijvoorbeeld via de radio, een omroepwagen of aan je deur. Blijven kan soms veiliger zijn.
-- Vertrek dan meteen. Ga als het kan niet door de besmette zone.
-- Neem het minimum mee: identiteitskaart, geld, flessen water, gsm en lader, sleutels, een lijst met telefoonnummers, je noodzakelijke medicatie en een toilettas.
-- Zet elektrische toestellen uit. Koelkast en diepvries mogen aan blijven. Sluit ramen en deuren.
-- Ga naar familie of vrienden buiten de zone of naar het opvangcentrum dat gemeente of provincie inricht, waar een contactpersoon informatie geeft.
-- Help anderen verwittigen dat ze moeten evacueren.
-
-Bron: [Nationaal Crisiscentrum: schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [BBK: in huis](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: buiten en auto](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-auto-und-im-freien_dossier3.html?nn=20588) · [Bezirksamt Pankow](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [Ready.gov](https://www.ready.gov/chemical)
-
-## Daarna
-
-- Wacht op het officiële bericht dat het gevaar voorbij is voor je ramen opent of naar buiten gaat. Luister daarvoor naar de radio.
-- Ben je geëvacueerd, ga dan pas terug als de overheid zegt dat het veilig is.
-- Een chemisch ongeval kan drinkwater en voedsel besmetten: landbouw, vee en groenten uit je moestuin. Volg de instructies van de overheid voor je die gebruikt.
-- Had je contact met de stof en kon je niet meteen naar een arts, laat je dan nakijken zodra het veilig is.
-- Klachten kunnen later opduiken. Ga naar een arts als je dagen of weken later nog klachten krijgt, en zeg dat je in de buurt van het ongeval was.
-
-Bron: [Nationaal Crisiscentrum: chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov](https://www.ready.gov/chemical)
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [Nationaal Crisiscentrum: een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
 
 ## Niet doen
 
-- Ga niet kijken naar het ongeval.
-- Haal je kinderen niet op van school of opvang.
-- Evacueer niet op eigen initiatief.
-- Open geen ramen en ga niet naar buiten voor het einde van het alarm.
-- Laat ventilatie of airco niet aan staan.
-- Bel niet om informatie te vragen. Luister naar de radio.
-- Eet en drink niets dat buiten stond of besmet kan zijn.
+- Niet naar de kelder.
+- Geen raam open om te kijken of te ruiken.
+- Geen kaarsen, sigaretten of kookvuur.
+- Geen eten of drinken dat open stond.
+- Niet bellen om te vragen wat er gebeurt. Hou 112 vrij.
 
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Nationaal Crisiscentrum: schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Ready.gov](https://www.ready.gov/chemical)
+Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-Vooraf te lezen, of als het internet werkt:
+- Een rol brede tape, een schaar en stukken folie die op maat geknipt zijn, met op elk stuk welk raam of rooster het is.
+- Oude handdoeken en een paar flessen water in de gekozen kamer.
+- Een radio op batterijen of met een slinger.
+- Handschoenen, mondmaskers en stevige vuilniszakken.
+- Weet hoe je de ventilatie uitzet en oefen het afdichten één keer. Mik op minder dan 10 minuten.
 
-- Risico en aanbevelingen: [Nationaal Crisiscentrum: vrijkomen van chemische stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen)
-- Seveso-bedrijven in jouw buurt: [seveso.be](https://www.seveso.be/nl/seveso-ondernemingen)
-- Schuilen en evacueren: [schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
-- Inschrijven op BE-Alert: [be-alert.be](https://www.be-alert.be/en/notified-wherever-you-are)
-- Zie ook de gids **Schuilen per dreiging**.
-
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-chemische-stoffen) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+Bron: [Ready.gov: Chemicals and hazardous materials incidents](https://www.ready.gov/hazmat) · [CDC: How to shelter in place in a chemical emergency](https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: incident in een seveso-installatie](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-seveso-installatie)

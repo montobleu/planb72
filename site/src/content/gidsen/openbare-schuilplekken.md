@@ -1,202 +1,141 @@
 ---
-titel: Openbare schuilplekken
+titel: "Openbare schuilplekken"
 module: schuilen
 volgorde: 3
-kort: "Wat er in België bestaat, wat de mogelijke schuilplekken uit OpenStreetMap zijn, hoe betrouwbaar ze zijn en hoe je ze vooraf verkent."
+kort: "Zelf een schuilplek buitenshuis kiezen met de offline kaart: welke plekken tellen, wanneer ondergronds gevaarlijk is, waar je op let als je gaat kijken en wat je doet als de deur dicht is."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: Schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
-  - naam: "Nationaal Crisiscentrum: Evacueren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
-  - naam: "Nationaal Crisiscentrum: Brand of instorting van een tunnel"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/brand-instorting-van-een-tunnel
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "Nucleair risico: Jodiumtabletten voor collectiviteiten"
-    url: https://nucleairrisico.be/nl/jodiumtabletten/voor-collectiviteiten
-  - naam: "OpenStreetMap: auteursrecht en licentie"
-    url: https://www.openstreetmap.org/copyright
-  - naam: "OpenStreetMap-wiki: military=bunker"
-    url: https://wiki.openstreetmap.org/wiki/Tag:military%3Dbunker
-  - naam: "OpenStreetMap-wiki: parking=underground"
-    url: https://wiki.openstreetmap.org/wiki/Tag:parking%3Dunderground
-  - naam: "OpenStreetMap-wiki: access"
-    url: https://wiki.openstreetmap.org/wiki/Key:access
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
-  - naam: "BBK: Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "BBK: Die unterschiedlichen Gefahrstoffe"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588
-  - naam: "Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen"
-    url: https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php
-  - naam: "MCF: Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "MCF: In case of crisis or war (brochure)"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "Suomi.fi: Military conflicts and civil defence"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence
-  - naam: "BABS: Der Schutzraum (brochure, juni 2023)"
-    url: https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2
-  - naam: "Staatsbrandweer Polen: Gdzie się ukryć"
-    url: https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps
-  - naam: "LRT: Lithuania preps its bomb shelter network"
-    url: https://www.lrt.lt/en/news-in-english/19/2672539/lithuania-preps-its-bomb-shelter-network-what-you-should-know
-  - naam: "TNO: Schuilmogelijkheden bij luchtaanvallen met explosieven (mei 2026)"
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D56281
-  - naam: "Ministerie van Justitie en Veiligheid: beslisnota tweede voortgangsbrief Landelijke Agenda Crisisbeheersing"
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D56282
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen"
   - naam: "Dovidka.info: What is a shelter"
-    url: https://dovidka.info/en/what-is-shelter/
-  - naam: "Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím"
-    url: https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "BBK: Schutz suchen"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html"
+  - naam: "Staatsbrandweer Polen: Gdzie się ukryć"
+    url: "https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps"
+  - naam: "Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen"
+    url: "https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php"
+  - naam: "Ready.gov: Radiation emergencies"
+    url: "https://www.ready.gov/radiation"
+  - naam: "Nationaal Crisiscentrum: Overstroming door een rivier"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier"
+  - naam: "BBK: Die unterschiedlichen Gefahrstoffe"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
+  - naam: "OpenStreetMap-wiki: military=bunker"
+    url: "https://wiki.openstreetmap.org/wiki/Tag:military%3Dbunker"
+  - naam: "Ready.gov: Shelter"
+    url: "https://www.ready.gov/shelter"
+  - naam: "dovidka.info: in gevechtsgebied"
+    url: "https://dovidka.info/en/in-the-combat-area/"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
+  - naam: "OpenStreetMap-wiki: access"
+    url: "https://wiki.openstreetmap.org/wiki/Key:access"
+  - naam: "OpenStreetMap-wiki: parking=underground"
+    url: "https://wiki.openstreetmap.org/wiki/Tag:parking%3Dunderground"
+  - naam: "OpenStreetMap: auteursrecht en licentie"
+    url: "https://www.openstreetmap.org/copyright"
 ---
 
-## Wat er in België bestaat
+België heeft geen openbare schuilkelders. Je zoekt dus zelf een stevige plek in de buurt. De kaart in de app werkt zonder internet en toont ondergrondse parkings, metrostations, tunnels en kelders. Elke plek is een mogelijkheid, geen belofte: niemand heeft ze gecontroleerd en ze kan op slot zijn.
 
-België heeft geen netwerk van openbare schuilkelders. Op de schuilpagina van het Nationaal Crisiscentrum staat geen lijst of kaart van openbare schuilplaatsen. Het Belgische schuiladvies is: ga naar binnen in het dichtstbijzijnde toegankelijke gebouw, je eigen huis, je werkplaats of een ander gebouw, en blijf daar tot het gevaar voorbij is. Ben je onderweg, dan ga je het dichtstbijzijnde toegankelijke gebouw binnen. Haal je geen veilig gebouw, bijvoorbeeld te voet in een landelijk of natuurgebied, ga dan verder weg van de noodsituatie tot je een veilig en toegankelijk gebouw tegenkomt, en bel 112.
+## Nu een plek nodig
 
-Lukt bellen niet: probeer een ander toestel of laat buren of omstanders bellen. Werkt bellen helemaal niet, vraag dan hulp in je buurt of ga, als het kan, naar het dichtstbijzijnde politiebureau, de brandweerkazerne of het ziekenhuis (de kaart in de app toont ze, met Dichtstbij). Bij een grote uitval kan de gemeente een informatie- en onthaalpunt openen.
+1. **Beoordeel eerst waar je staat.** Een gang of kelder in het gebouw waar je bent, is meestal beter dan 10 minuten over straat lopen.
+2. **Wil je toch weg,** open [de kaart met mogelijke schuilplekken](/app/kaart/?laag=schuilplekken) en tik op Dichtstbij. Je ziet de afstand en de windrichting.
+3. **Neem een plek op hoogstens 500 tot 800 meter.** Dat is 6 tot 10 minuten stappen. Verder is te ver als er al sirenes gaan.
+4. **Kies in deze volgorde:** ondergrondse parking of metrostation, kelder onder een groot betonnen gebouw, voetgangerstunnel.
+5. **Onthoud een tweede plek** in dezelfde richting, voor als de eerste dicht is.
 
-Wat er wel bestaat in België:
+Geen gsm? Volg borden met een P en een dalende pijl, een metro-ingang, of kijk naar grote gebouwen met een inrit naar beneden: ziekenhuis, winkelcentrum, kantoor, station.
 
-- **Onthaalcentra bij een evacuatie.** Bij grotere noodsituaties voorziet de gemeente of provincie een plek om geëvacueerden op te vangen, bijvoorbeeld een sporthal of feestzaal. Ter plaatse geeft een contactpersoon informatie. Dat is opvang na een evacuatie, geen bescherming tegen een explosie.
-- **Een informatie- en onthaalpunt van de gemeente.** Voor een afschakeling van de stroom hebben burgemeesters en gouverneurs noodmaatregelen voorbereid, bijvoorbeeld een informatie- en onthaalpunt voor de bevolking. Vraag vooraf aan je gemeentebestuur welke oplossingen je gemeente heeft. De kaart in de app (knop Dichtstbij) toont de gemeentehuizen.
-- **Noodplannen van scholen en collectiviteiten.** Scholen, bedrijven, ziekenhuizen, sportcentra en andere plaatsen waar veel mensen samenkomen worden aangemoedigd een intern noodplan te hebben en te oefenen. Binnen de nucleaire noodplanningszones wordt hun ook gevraagd jodiumtabletten te voorzien voor personeel en bezoekers.
-- **Laat anderen bij jou schuilen.** Het Crisiscentrum vraagt uitdrukkelijk om mensen die een plek nodig hebben bij jou te laten schuilen.
+Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps)
 
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nucleair risico: Jodiumtabletten voor collectiviteiten](https://nucleairrisico.be/nl/jodiumtabletten/voor-collectiviteiten) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+## Welke plek waartegen helpt
 
-## Wat de mogelijke schuilplekken op de kaart zijn
+| Plek op de kaart | Bommen en scherven | Neerslag van een kernwapen | Let op |
+|---|---|---|---|
+| Ondergrondse parking | Goed, op de laagste laag, ver van de inrit | Goed, in het midden | Uitlaatgassen, brandende auto's, 's nachts op slot |
+| Metrostation | Goed | Goed | Blijf van de sporen. De stroomrail kan onder spanning staan |
+| Gebouw met kelderverdieping | Goed, als er twee uitgangen zijn | Goed | Vaak op slot, soms leidingen en opslag |
+| Voetgangerstunnel | Matig: ga in het midden zitten, niet bij de opening | Matig | Loopt onder bij regen, tocht |
+| Weg- of spoortunnel | Alleen als er niets anders is | Matig | Verkeer, rook, treinen |
+| Oude bunker of fort | Meestal niet bruikbaar | Alleen als hij open, droog en heel is | Instortingsgevaar, putten, munitie. Vaak privé |
 
-Omdat er geen officiële lijst is, toont PlanB72 plekken uit OpenStreetMap, de open wereldkaart die door vrijwilligers wordt bijgehouden. Het gaat om plekken die bij een luchtaanval bescherming kunnen bieden: ondergrondse parkings, metrostations, tunnels, onderdoorgangen en kelders. Elke plek krijgt het label: **"Mogelijke schuilplek. Niet officieel aangewezen. Toegang en toestand onbekend."**
+**Nooit ondergronds** bij hoogwater of een wolkbreuk, bij een chemische wolk of gasgeur, en bij brand of rook in het gebouw. Dan ga je omhoog of naar buiten: zie [Schuilen per dreiging](/app/gids/schuilen-per-dreiging/). Bij een ongeval in een kerncentrale volstaat het gelijkvloers van het dichtstbijzijnde gebouw.
 
-De telling voor België op 17 november 2026:
+Bron: [Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Nationaal Crisiscentrum: Overstroming door een rivier](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588) · [OpenStreetMap-wiki: military=bunker](https://wiki.openstreetmap.org/wiki/Tag:military%3Dbunker)
 
-| Soort plek | Aantal | Hoe het in OpenStreetMap staat |
-| --- | --- | --- |
-| Voetgangerstunnel, onderdoorgang | 2.551 | Voetpad met de aanduiding tunnel, minstens 10 meter |
-| Historische bunker | 2.517 | military=bunker of historic=bunker |
-| Spoortunnel | 592 | Spoor met de aanduiding tunnel, minstens 50 meter |
-| Ondergrondse parking | 573 | Parking met parking=underground of location=underground |
-| Wegtunnel | 449 | Weg met de aanduiding tunnel, minstens 50 meter |
-| Metrostation | 83 | Station met de aanduiding metro |
-| Ander ondergronds station | 82 | Tram- of treinstation onder de grond |
-| Gebouw met ondergrondse verdiepingen | 60 | Gebouw met building:levels:underground |
-| **Totaal** | **6.907** | |
+## Ga vooraf kijken
 
-Van die 6.907 plekken hebben er 59 ingevulde openingsuren en 632 een ingevulde toegang (bijvoorbeeld openbaar, privé of alleen voor klanten). Bij de andere weet je niet of je binnen kunt.
+Zoek plekken bij je huis, je werk en de school. Loop erheen op een gewone dag, ook één keer in het donker. Neem dit lijstje mee.
 
-De gegevens zijn © OpenStreetMap-bijdragers en beschikbaar onder de Open Database License.
+- [ ] Hoeveel minuten te voet, met kinderen of met wie slecht stapt?
+- [ ] Is de deur open? Ook 's avonds en in het weekend? Wie heeft de sleutel?
+- [ ] Zijn er twee uitgangen, ver uit elkaar? Een brandtrap telt mee.
+- [ ] Hoeveel aarde of beton zit erboven? Een laag onder een heel gebouw is beter dan een laag onder een plein.
+- [ ] Is het er droog? Vochtlijnen op de muur tonen hoe hoog water ooit stond.
+- [ ] Is er lucht? Ruik je uitlaatgassen of brandstof, zoek dan iets anders.
+- [ ] Staan er gasflessen, tanks of chemicaliën?
+- [ ] Is er een kraan of toilet? Kun je er zitten?
+- [ ] Geraakt een rolstoel of kinderwagen binnen zonder lift?
 
-Bron: [OpenStreetMap: auteursrecht en licentie](https://www.openstreetmap.org/copyright) · [OpenStreetMap-wiki: parking=underground](https://wiki.openstreetmap.org/wiki/Tag:parking%3Dunderground) · [OpenStreetMap-wiki: military=bunker](https://wiki.openstreetmap.org/wiki/Tag:military%3Dbunker) · [OpenStreetMap-wiki: access](https://wiki.openstreetmap.org/wiki/Key:access) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281)
+Noteer twee of drie adressen op papier, met een schets van de weg. Zet een kruisje op een papieren kaart. Ken je de eigenaar of beheerder, vraag dan of je er in nood in mag en noteer het nummer.
 
-## Per soort plek
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps) · [Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php)
 
-### Ondergrondse parking
+## Als de deur dicht is of het vol zit
 
-- Een ondergrondse parking beschermt goed bij explosies en luchtaanvallen. Dikke muren en aarde houden drukgolven en puin tegen. Blijf ver van open ingangen.
-- Ben je buiten bij een luchtdreiging, dan is een ondergrondse parking een eerste keuze.
-- Een ondergrondse parking geldt als eenvoudige schuilplaats, bruikbaar bij kortdurende beschietingen.
+1. Klop, roep en kijk naar een tweede ingang: inrit, brandtrap, buurgebouw.
+2. Verlies er hoogstens een minuut aan. Ga dan naar je tweede plek.
+3. Neem anders het dichtstbijzijnde stevige gebouw en ga naar het midden, op een lage verdieping, ver van glas.
+4. Hoor je inslagen terwijl je nog buiten bent: plat op de grond, in een greppel of achter een stoeprand of betonnen bak, handen op je hoofd. Loop verder als het stil is.
+5. Is de ruimte vol, blijf dan niet op de trap of bij de deur staan. Daar komt de klap binnen en je blokkeert de uitgang.
 
-### Metrostation en ondergronds station
+**Belgische regel:** wie een plek nodig heeft, laat je bij je schuilen. Vraag dus gerust bij een gewoon huis om binnen te mogen, en doe zelf je deur open.
 
-- Een metrostation onder de grond beschermt goed bij een luchtaanval.
-- In een noodsituatie dient de metro in de eerste plaats als vervoer naar een veilige plek. Reken er dus niet op dat je in het station blijft: je kunt naar een andere plek worden gebracht.
-- In België is geen enkel station officieel aangewezen als schuilplaats.
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen)
 
-### Voetgangerstunnel en onderdoorgang
+## Wat je meeneemt
 
-- Tunnels en onderdoorgangen bieden enige bescherming.
-- Mijd onderdoorgangen bij hoogwater en hevige regen.
+Hou alles in één rugzak, zodat je handen vrij zijn.
 
-### Weg- en spoortunnel
+- Water, minstens 1,5 liter per persoon, en eten dat je niet hoeft te koken.
+- Geneesmiddelen voor een paar dagen, bril, verband.
+- Papieren, contant geld, gsm met powerbank, een lijst met telefoonnummers.
+- Zaklamp, radio op batterijen, fluitje.
+- Warme jas, deken en iets om op te zitten: beton is koud en vochtig.
+- Vuilniszakken, toiletpapier en een klein emmertje of een plaszak.
+- Voor een baby: flesvoeding, luiers, draagdoek in plaats van kinderwagen.
 
-Tunnels bieden enige bescherming. Bij brand in een tunnel geldt het omgekeerde: rij eruit als het kan, en lukt dat niet, verlaat je voertuig en loop tegen de richting van de rook in naar een nooduitgang. Op de PlanB72-kaart krijgen weg- en spoortunnels daarom een waarschuwing: verkeer, rook, treinen en stroomvoerende rails zijn een risico. Loop niet op de sporen.
+Laat kookvuurtjes, brandstof en alcohol thuis. Sluit voor je weggaat gas, water en elektriciteit af als daar tijd voor is, en leg een briefje neer met waar je bent.
 
-### Gebouw met ondergrondse verdiepingen
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ready.gov: Shelter](https://www.ready.gov/shelter) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
 
-Kelders onder openbare gebouwen kunnen een toevluchtsoord zijn. Neem vooraf contact op met eigenaars van ondergrondse ruimtes (winkels, sportzalen, magazijnen) en noteer hun telefoonnummer.
+## Binnen in een gedeelde plek
 
-### Historische bunker
+- Ga ver van de ingang en van glas zitten, tegen een binnenmuur. Hou beide uitgangen vrij.
+- Reken minstens 0,6 m² per persoon om te zitten. Om te liggen heb je veel meer nodig: slaap om beurten.
+- Zet alle automotoren af. Ruikt het naar uitlaatgas of krijgen mensen hoofdpijn, ga dan naar een andere plek.
+- Rook niet en steek niets aan.
+- Kies samen iemand voor de deur, het licht, het water, het toilet en zieken.
+- Maak een toilet zo ver mogelijk van waar gegeten wordt: emmer, zak, deksel, een doek ervoor.
+- Zet ouderen, zieken en kleine kinderen waar de lucht het best is.
+- Verlaat de plek pas na het einde van het alarm. Laat eerst 1 volwassene kijken.
 
-OpenStreetMap zegt dat de aanduiding military=bunker alleen bedoeld is voor bunkers die volledig operationeel of nog in militair gebruik zijn, maar ze wordt ook gebruikt voor bunkers voor burgers. In de praktijk staan er in België veel oude bunkers en forten op de kaart. PlanB72 geeft ze daarom een aparte klasse met de waarschuwing: vaak afgesloten, overwoekerd of onveilig.
+Moet je er dagen blijven, lees dan [Leven in een kelder](/app/gids/gewapend-conflict/).
 
-Bron: [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Nationaal Crisiscentrum: Brand of instorting van een tunnel](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/brand-instorting-van-een-tunnel) · [OpenStreetMap-wiki: military=bunker](https://wiki.openstreetmap.org/wiki/Tag:military%3Dbunker)
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
 
-## Wanneer een ondergrondse plek gevaarlijk is
+## Hoe ver je de kaart kunt vertrouwen
 
-Een plek onder de grond beschermt bij de ene dreiging en is levensgevaarlijk bij een andere.
+- De plekken komen uit OpenStreetMap, een kaart van vrijwilligers. Een parking die niemand intekende, ontbreekt.
+- Openingsuren en toegang zijn meestal niet ingevuld. Leeg betekent onbekend, niet open.
+- De kaart zegt niets over de sterkte van een plafond, de lucht of het water op de vloer.
+- Een plek op de kaart geeft je geen recht om binnen te gaan. In levensgevaar vraag je eerst wie er is.
+- Wat je zelf gezien hebt, gaat altijd voor op wat de kaart zegt.
 
-| Dreiging | Ondergronds | Waarom |
-| --- | --- | --- |
-| Luchtaanval, explosie | Goede keuze | Aarde en beton houden drukgolf en puin tegen |
-| Radioactieve stoffen | Geeft bescherming; bij een nucleair ongeval vraagt de Belgische overheid een centrale ruimte op het gelijkvloers van het dichtstbijzijnde gebouw | Dikke muren en aarde schermen straling af |
-| Overstroming, wolkbreuk | Nooit | Je raakt ingesloten; kans op elektrocutie |
-| Gassen en dampen | Nee | De meeste gassen zijn zwaarder dan lucht en verzamelen zich in kelders en lage plekken |
-| Brand, rook | Nee, als er maar één uitgang is | Rook vult de ruimte; loop weg van de rook naar een nooduitgang |
-
-Andere risico's:
-
-- **Afgesloten.** Een schuilplaats kan dicht zijn als de sirene gaat. Een parking kan 's nachts op slot zijn.
-- **Vol.** Noteer twee of drie adressen voor het geval de eerste plek vol is.
-- **Slecht onderhouden.** Kelders kunnen lekken, vochtig of slecht verlucht zijn, of leidingen en gevaarlijke stoffen bevatten. Onderdoorgangen en garages zijn meestal niet geschikt om bombardementen te doorstaan, en een verblijf van meer dan enkele uren is moeilijk zonder stoelen, bedden, verwarming en stroom.
-- **Geen tweede uitgang.** De veiligste schuilplaatsen hebben meerdere uitgangen.
-
-Bron: [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [BBK: Die unterschiedlichen Gefahrstoffe](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: Brand of instorting van een tunnel](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/brand-instorting-van-een-tunnel) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [LRT: Lithuania preps its bomb shelter network](https://www.lrt.lt/en/news-in-english/19/2672539/lithuania-preps-its-bomb-shelter-network-what-you-should-know)
-
-## Hoe betrouwbaar de kaart is
-
-- **Niet officieel.** Geen enkele plek op de PlanB72-kaart is door de Belgische overheid aangewezen als schuilplaats.
-- **Onvolledig.** OpenStreetMap bevat wat vrijwilligers hebben ingetekend. Een parking of onderdoorgang die niet ingetekend is, ontbreekt.
-- **Toegang onbekend.** Voor de meeste plekken is niet bekend of ze openbaar zijn, wanneer ze open zijn en of je er in een noodsituatie in mag. In OpenStreetMap betekent access=private dat het publiek er geen toegang heeft, access=customers dat alleen klanten binnen mogen.
-- **Toestand onbekend.** De kaart zegt niets over de staat van een bunker, de ventilatie van een parking of de stevigheid van een tunnel.
-- **Geen toegangsrecht.** België heeft geen regeling voor openbare schuilplaatsen. Een plek op de kaart geeft je geen recht om binnen te gaan waar beperkingen gelden.
-
-Gebruik de kaart dus als startpunt om je buurt vooraf te verkennen, niet als belofte dat een plek open en veilig is.
-
-Bron: [OpenStreetMap: auteursrecht en licentie](https://www.openstreetmap.org/copyright) · [OpenStreetMap-wiki: access](https://wiki.openstreetmap.org/wiki/Key:access) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen)
-
-## Je buurt vooraf verkennen
-
-1. **Zoek plekken dicht bij huis, school en werk.**
-2. **Hou de afstand kort,** liefst 500 tot 800 meter lopen. Bij een luchtalarm is er weinig tijd: vaak schuil je het veiligst waar je bent.
-3. **Noteer twee of drie adressen**, voor het geval de eerste plek dicht of vol is.
-4. **Loop de route vooraf**, zodat je weet hoe lang het echt duurt.
-5. **Kijk zelf of de plek bruikbaar is.** Is ze open, toegankelijk, droog, verlucht, zonder brandstof of gasflessen.
-6. **Neem contact op met de eigenaar of beheerder** van een kelder, parking of winkel met ondergrondse ruimte en noteer zijn telefoonnummer.
-7. **Vraag je werkgever** wat je doet bij een noodsituatie op het werk.
-8. **Leg de adressen op papier** bij je noodplan, samen met een papieren lijst met belangrijke telefoonnummers. Internet en mobiele netwerken kunnen bij een stroomonderbreking uitvallen.
-
-### Wat je doet als een plek dicht is
-
-1. Probeer de eigenaar te bereiken en vraag hem de deur te openen.
-2. Zoek snel een andere plek in de buurt: metro, gelijkvloerse verdiepingen en kelders van gebouwen, ondergrondse parkings, onderdoorgangen.
-3. Ben je buiten zonder schuilplek en hoor je explosies: ga meteen op de grond liggen en bedek je hoofd met je handen. Een stoeprand, greppel, betonnen vuilbak of trap kan bescherming geven.
-
-### De kaart verbeteren
-
-Ken je een parking of onderdoorgang, dan kun je in OpenStreetMap de openingsuren en de toegang aanvullen. De volgende versie van de PlanB72-kaart neemt dat over. Privékelders van anderen horen niet op de kaart.
-
-Bron: [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [OpenStreetMap-wiki: access](https://wiki.openstreetmap.org/wiki/Key:access)
-
-## Hoe andere landen het regelen
-
-Ook Nederland en Duitsland hebben geen werkend netwerk van openbare schuilkelders; beide landen werken eraan. Zweden, Finland en Zwitserland hebben wel een groot netwerk van schuilkelders, en Polen en Litouwen hebben een officiële kaart met schuilplaatsen. Zo'n officiële lijst bestaat in België niet. Daarom toont PlanB72 alleen mogelijke schuilplekken.
-
-Bron: [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Ministerie van Justitie en Veiligheid: beslisnota voortgangsbrief](https://www.tweedekamer.nl/downloads/document?id=2026D56282) · [Bezirksamt Tempelhof-Schöneberg: Schutz suchen in Krisenfällen](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps) · [LRT: Lithuania preps its bomb shelter network](https://www.lrt.lt/en/news-in-english/19/2672539/lithuania-preps-its-bomb-shelter-network-what-you-should-know)
-
-## Wat je meeneemt naar een openbare schuilplek
-
-- Neem alleen mee wat snel bij de hand is. Leg thuis klaar wat je nodig hebt om snel te vertrekken.
-- Hou altijd je identiteitsbewijs, noodzakelijke medicatie, gsm en lader of powerbank, wat cash en je bankkaart bij je.
-- Neem water in flessen of blik mee en eten dat je op kamertemperatuur kunt eten.
-- Heb je tijd: warme kleding en toiletspullen.
-
-Bron: [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+Bron: [OpenStreetMap-wiki: access](https://wiki.openstreetmap.org/wiki/Key:access) · [OpenStreetMap-wiki: parking=underground](https://wiki.openstreetmap.org/wiki/Tag:parking%3Dunderground) · [OpenStreetMap: auteursrecht en licentie](https://www.openstreetmap.org/copyright) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen)

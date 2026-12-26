@@ -2,26 +2,24 @@
 titel: "Gewapend conflict"
 module: conflict
 volgorde: 1
-kort: "Als burger leven in een gebied in oorlog: schuilen voor beschietingen, luchtaanvallen en drones, de regel van twee muren, water en winter in de kelder, controleposten, evacuatiecorridors en de bescherming die het oorlogsrecht je geeft."
+kort: "Leven waar gevochten wordt: dekking zoeken bij schoten, dagen in een kelder volhouden, naar buiten gaan, langs een controlepost komen en een corridor gebruiken."
 status: concept
 datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: Internationaal gewapend conflict"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc"
-  - naam: "ICRC: Staying alive"
-    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
   - naam: "dovidka.info: in gevechtsgebied"
     url: "https://dovidka.info/en/in-the-combat-area/"
-  - naam: "MCF (Zweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "dovidka.info: schuilplaats"
+  - naam: "ICRC: Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "Dovidka.info: What is a shelter"
     url: "https://dovidka.info/en/what-is-shelter/"
   - naam: "dovidka.info: winter zonder stroom, gas en water"
     url: "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/"
-  - naam: "Suomi.fi (Finland): militaire conflicten"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
     url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
   - naam: "dovidka.info: omgaan met mijnengevaar"
     url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+  - naam: "MCF: In case of crisis or war (brochure)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "ICRC: humanitaire corridors"
     url: "https://icrc.org/en/document/how-humanitarian-corridors-work"
   - naam: "ICRC: de regels van de oorlog"
@@ -34,66 +32,28 @@ bronnen:
     url: "https://icrc.org/en/document/emblems"
 ---
 
-De kans op oorlog op Belgisch grondgebied is volgens de overheid zeer laag. Deze gids is er voor het geval dat, en voor wie in het buitenland in een conflict terechtkomt. Hij bundelt adviezen van het Internationale Rode Kruiscomité en van landen die ervaring hebben met burgerbescherming. Voor de eerste minuten van een alarm is er de kaart [Luchtalarm of gewapend conflict](/app/wat-nu/luchtalarm/), voor de voorbereiding de kaart [Oorlogsdreiging of oorlog](/app/wat-nu/gewapend-conflict/).
+Deze gids gaat over leven in een gebied waar gevochten wordt. Vallen er nu bommen of drones, ga dan naar [Luchtalarm](/app/wat-nu/luchtalarm/). Twijfel je of je blijft of vertrekt, begin dan bij [Oorlogsdreiging of oorlog](/app/wat-nu/gewapend-conflict/).
 
-## Blijven of vertrekken
+## Schoten of inslagen dichtbij
 
-Beslis vroeg. Wie wacht tot er gevochten wordt, vertrekt op het gevaarlijkste moment.
-
-| Situatie | Keuze |
-|---|---|
-| De overheid vraagt te vertrekken en de weg is nog vrij | vertrek, overdag |
-| Er wonen kinderen, zieken of mensen die slecht ter been zijn in huis | vertrek vroeger dan de anderen |
-| Er wordt gevochten op de weg naar buiten | blijf in de beste schuilplek tot het stil is of tot er een afgesproken doorgang is |
-| Je huis ligt naast een militair doel, brug, station of brandstofopslag | ga minstens naar een andere buurt |
-| Je hebt water, eten, warmte en een goede kelder, en het front is ver | blijven kan, met een plan om te vertrekken |
-
-Leg de vluchttas klaar en laat een briefje achter met wanneer en waarheen je vertrok. Hoe je vertrekt, staat in de gids [Evacueren](/app/gids/evacuatie/).
-
-Bron: [Nationaal Crisiscentrum: Internationaal gewapend conflict](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## De regel van twee muren
-
-Lukt het niet om onder de grond te komen, zet dan minstens twee muren tussen jou en buiten. De eerste muur vangt de klap op, de tweede de scherven en brokstukken.
-
-- Goede plaatsen: een gang, een badkamer zonder raam, een berging, de ruimte onder een stevige trap in het midden van het gebouw.
-- Kies dragende muren van beton of volle baksteen, geen gipswand.
-- Blijf weg van ramen, buitenmuren, spiegels, glazen deuren en zware kasten.
-- Vermijd de bovenste verdiepingen, maar ook een lage ruimte met grote ramen aan de straatkant.
-- Ga op de grond zitten met je rug naar een binnenmuur, of ga liggen.
-
-**Van goed naar noodoplossing:** een ingerichte schuilplaats of metrostation, een kelder met twee uitgangen, een ondergrondse parking, een binnenruimte met twee muren, een greppel of kuil in open terrein. Meer daarover staat in [Schuilplek in huis](/app/gids/schuilplek-in-huis/).
-
-Bron: [dovidka.info: schuilplaats](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Beschietingen, bommen en drones
-
-**Beschieting met granaten of raketten**
-
-- Een fluitend geluid met kort daarna een ontploffing betekent dat het dichtbij is: laat je meteen vallen en bedek je hoofd.
-- De eerste inslagen zijn vaak het begin van een reeks. Gebruik de stilte na de eerste reeks om naar een diepere schuilplek dicht bij een uitgang te gaan, en blijf er minstens 10 minuten.
-- Ga niet kijken waar het insloeg. Een tweede aanval op dezelfde plaats komt voor.
-
-**Vliegtuigbommen.** Tussen het alarm en de inslag zit soms maar 1 tot 5 minuten. Ga naar de schuilplek die je binnen die tijd zeker haalt, niet naar een betere die verder ligt.
-
-**Drones.** Het geluid lijkt op een bromfiets of kettingzaag.
-
-- Ga een gebouw in, weg van ramen en het dak. Bomen verbergen je, maar beschermen niet tegen scherven.
-- Kun je nergens binnen, loop dan weg van open terrein en verander geregeld van richting, ongeveer om de 7 tot 10 m.
-- Blijf uit de buurt van militaire voertuigen en van een drone die op de grond ligt.
-
-**Schoten in de straat**
+**Te voet of thuis**
 
 - Binnen: ga liggen, kruip naar een binnenruimte, kijk niet naar buiten.
 - Buiten: ga plat liggen in een greppel of achter een stoeprand of dikke muur, met je voeten naar het geluid. Een auto of kiosk houdt geen kogels tegen.
 - Blijf liggen tot er minstens 5 minuten geen schot meer viel.
 - Een waarschuwingsschot is een bevel om te stoppen. Ga niet verder.
 
+**In de auto**
+
+- Vallen inslagen dichtbij, op 50 tot 100 m: stop, stap uit en ga plat in een greppel liggen, niet onder of naast de auto.
+- Vallen ze verder weg, rij dan vlot door.
+- Blijf weg van militaire voertuigen en konvooien.
+
 Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf)
 
 ## Leven in een kelder
 
-Reken op minstens 2 dagen, en liefst langer. Richt de ruimte in voor je ze nodig hebt.
+Reken op minstens 2 dagen, en liefst langer. Richt de ruimte in voor je ze nodig hebt. De ruimte kiezen, zandzakken stapelen en ramen beschermen staat in [Schuilplek in huis](/app/gids/schuilplek-in-huis/).
 
 **De ruimte**
 
@@ -125,7 +85,16 @@ Reken op minstens 2 dagen, en liefst langer. Richt de ruimte in voor je ze nodig
 - Hou een lijst bij van wie er is en wie wanneer naar buiten gaat.
 - Hou vaste uren aan voor eten en slapen, en geef iedereen iets te doen.
 
-Bron: [dovidka.info: schuilplaats](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi (Finland): militaire conflicten](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
+**Volhouden**
+
+- Laat altijd één persoon wakker blijven: voor het alarm, voor brand en voor slechte lucht.
+- Gebruik elk stil moment om te verluchten, de toiletemmer leeg te maken en natte kleren en dekens buiten de kelder te drogen.
+- Laat één lamp branden voor iedereen samen.
+- Was je handen na het toilet en voor het eten, ook als er weinig water is. Spoel daarna de toiletemmer met dat water.
+- Ga elke dag even rechtop staan, stappen en rekken.
+- Raakt het water op, vertrek of haal water bij de eerste lange stilte. Wacht niet tot de laatste fles.
+
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
 
 ## Naar buiten komen
 
@@ -163,7 +132,7 @@ Bron: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002
 - Draag je identiteitskaart op je lichaam. Verdeel kopieën, geld en telefoonnummers over verschillende plaatsen.
 - Vraag je af waar een bericht vandaan komt voor je het doorvertelt. Zie [Desinformatie](/app/gids/desinformatie/).
 
-Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
 ## Evacuatiecorridors
 
@@ -184,20 +153,9 @@ Ook in een oorlog gelden regels. Ze houden geen kogel tegen, maar ze helpen je b
 - Burgers mogen niet aangevallen worden. Bij twijfel geldt iemand als burger.
 - Je verliest die bescherming zolang je zelf rechtstreeks aan de gevechten deelneemt.
 - Gewonden en zieken moeten verzorgd worden, van welke kant ze ook zijn. Ziekenhuizen, ziekenwagens en hulpverleners zijn beschermd.
-- Burgers uithongeren is verboden. Voedsel, water en oogsten zijn beschermd.
 - Burgers moeten een belegerd gebied kunnen verlaten, en mensen op de vlucht mogen niet aangevallen worden.
-- In bezet gebied moet de bezetter zorgen voor voedsel en medische zorg, en scholen laten werken. Gedwongen verplaatsing is verboden.
 - Wie vastgehouden wordt, heeft recht op een menselijke behandeling en op contact met familie. Het Internationale Rode Kruiscomité kan gevangenen bezoeken.
 
-**Het kenteken.** Een rood kruis, een rode halve maan of een rood kristal op een witte achtergrond beschermt medische diensten. De drie tekens hebben dezelfde waarde. Wie ze opzettelijk aanvalt of ze misbruikt om strijders te verbergen, begaat een oorlogsmisdaad. Zet het teken niet op je eigen huis, auto of tas, ook niet met goede bedoelingen: elk misbruik verzwakt de bescherming van echte hulpverleners.
+**Het rode kruis, de rode halve maan en het rode kristal** beschermen medische diensten. Zet zo'n teken nooit op je eigen huis, auto of tas, ook niet met goede bedoelingen.
 
 Bron: [ICRC: de regels van de oorlog](https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions) · [Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden](https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf) · [ICRC: de emblemen](https://icrc.org/en/document/emblems) · [ICRC: humanitaire corridors](https://icrc.org/en/document/how-humanitarian-corridors-work)
-
-## Checklist
-
-- [ ] Ik ken de beste schuilplek thuis, op het werk en op school, en een tweede.
-- [ ] De kelder heeft 2 vrije uitgangen, water, een toilet, licht, een radio en warme dekens.
-- [ ] Papieren, geld en telefoonnummers zitten in de vluchttas en op mijn lichaam.
-- [ ] We weten wanneer we vertrekken en langs welke weg.
-- [ ] De kinderen kennen de regel voor onbekende voorwerpen.
-- [ ] Er staan geen foto's van militairen of inslagen op mijn telefoon.

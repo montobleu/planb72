@@ -1,228 +1,167 @@
 ---
-titel: Luftalarm oder bewaffneter Konflikt
+titel: "Luftalarm"
 volgorde: 14
-kort: "Warnung vor einem Angriff aus der Luft: Raketen, Bomben oder Drohnen."
+kort: "Es fallen Bomben, Raketen oder Drohnen, oder die Sirene heult: wohin Sie in Sekunden gehen, wie Sie draußen Deckung suchen und was Sie nach einem Einschlag tun."
 stappen:
-  - "Suchen Sie sofort den nächstgelegenen Schutz unter der Erde auf: Keller ohne Fenster, Tiefgarage, U-Bahn-Station oder Tunnel."
-  - "Gibt es nichts unter der Erde, gehen Sie in einen Innenraum ohne Fenster, mit mindestens zwei Wänden zwischen Ihnen und draußen. Meiden Sie das oberste Stockwerk."
-  - "Halten Sie sich von Fenstern, Glas und Außentüren fern. Nehmen Sie die Treppe, nie den Aufzug."
-  - "Nehmen Sie Ihre Notfalltasche mit. Stellen Sie Gas, Strom und Wasser ab, wenn dafür Zeit ist."
-  - "Draußen ohne Gebäude: Lassen Sie sich bei einer Explosion zu Boden fallen, am besten in eine Mulde oder einen Graben, und bedecken Sie Ihren Kopf."
-  - "Hören Sie Radio, mit Batterien oder Kurbel. Achten Sie auf Sirenen und Lautsprecherwagen. Funktioniert das Netz, verfolgen Sie auch BE-Alert. Rufen Sie nicht an, um Informationen zu erfragen."
-  - "Bleiben Sie im Schutz, bis der Alarm offiziell beendet ist. Berühren Sie keine unbekannten Gegenstände oder Wrackteile."
+  - "Gehen Sie sofort zum nächsten Ort unter der Erde: Keller ohne Fenster, Tiefgarage, U-Bahn-Station."
+  - "Nichts unter der Erde: ein Flur oder Abstellraum in der Mitte des Gebäudes, mit mindestens zwei Wänden zwischen Ihnen und draußen. Nicht im obersten Stockwerk."
+  - "Draußen ohne Gebäude: Werfen Sie sich hin, am besten in einen Graben oder ein Loch. Bedecken Sie den Kopf und halten Sie den Mund offen."
+  - "Bleiben Sie weg von Fenstern, Glas und Außentüren. Nehmen Sie die Treppe, nie den Aufzug."
+  - "Ziehen Sie Schuhe an und nehmen Sie Wasser, Licht, Radio und Medikamente mit, wenn sie in Reichweite liegen."
+  - "Bleiben Sie bis zum Ende des Alarms. Hören Sie keine Meldung, warten Sie mindestens 10 Minuten nach dem letzten Einschlag."
+  - "Kommen Sie langsam heraus, 1 erwachsene Person zuerst, und berühren Sie nichts, was Sie nicht kennen."
 niet:
-  - "Suchen Sie keinen Schutz in Hauseingängen, unter Bögen, auf Treppen mit viel Glas oder neben Autos und Tankstellen."
-  - "Filmen oder teilen Sie keine Einschläge, deren Ort oder Zeitpunkt, und keine Militärfahrzeuge oder Truppen."
-  - "Berühren Sie keine nicht explodierte Munition und keine abgestürzte Drohne."
+  - "Schauen Sie nicht am Fenster oder draußen zu."
+  - "Suchen Sie keinen Schutz in Hauseingängen, unter Bögen oder neben Autos, Kiosken und Tankstellen."
+  - "Berühren Sie keine Munition, kein Wrackteil und keine abgestürzte Drohne."
+  - "Filmen oder teilen Sie keine Einschläge, und sagen Sie nicht, wo oder wann etwas eingeschlagen ist."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: internationaler bewaffneter Konflikt"
-    url: https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/internationaler-bewaffneter-konflikt-ibk
-  - naam: "BBK (Deutschland): Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "Bezirksamt Tempelhof-Schöneberg (Berlin): Bevölkerungsschutz"
-    url: https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php
+  - naam: "BBK: Explosionen, hier finden Sie Schutz"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html"
+  - naam: "Dovidka.info: What is a shelter"
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "dovidka.info: im Kampfgebiet"
+    url: "https://dovidka.info/en/in-the-combat-area/"
+  - naam: "MCF: In case of crisis or war (Broschüre)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Ready.gov: Explosions"
+    url: "https://www.ready.gov/explosions"
+  - naam: "Bezirksamt Tempelhof-Schöneberg Berlin: Schutz suchen in Krisenfällen"
+    url: "https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php"
   - naam: "Bezirksamt Pankow (Berlin): Schutz suchen in Gefahrensituationen"
-    url: https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php
-  - naam: "MCF (Schweden): Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "MCF (Schweden): About the warning and information systems"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/
-  - naam: "dovidka.info (Ukraine): Shelter"
-    url: https://dovidka.info/en/what-is-shelter/
-  - naam: "dovidka.info (Ukraine): In the combat area"
-    url: https://dovidka.info/en/in-the-combat-area/
-  - naam: "dovidka.info (Ukraine): A guide to handling the threat of mining"
-    url: https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/
+    url: "https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php"
   - naam: "Polnische Regierung: Safety Handbook (englische Fassung)"
-    url: https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf
-  - naam: "Belgische Verteidigung: Explosive Ordnance Disposal (DOVO)"
-    url: https://www.mil.be/en/our-missions/explosive-ordnance-disposal/
-  - naam: "Nationales Krisenzentrum: Notfallpaket für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "BE-Alert: benachrichtigt, wo immer Sie sind"
-    url: https://www.be-alert.be/de/wie-werden-sie-alarmiert/alarmiert-wo-auch-immer-sie-sich-aufhalten
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "Nationales Krisenzentrum: ein Plan für Ihre Nachbarschaft oder Ihren Verein"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein
-  - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
+    url: "https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf"
   - naam: "ERC Guidelines 2021: First aid"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
-  - naam: "IFRC: International First Aid, Resuscitation and Education Guidelines 2020"
-    url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
+    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "Nationales Krisenzentrum: Sprechen Sie darüber"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber"
+  - naam: "dovidka.info: Umgang mit Minengefahr"
+    url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
+  - naam: "MCF (Schweden): About the warning and information systems"
+    url: "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/"
+  - naam: "Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
+  - naam: "Nationales Krisenzentrum: ein Plan für zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause"
+  - naam: "TNO: Schutzmöglichkeiten bei Luftangriffen mit Sprengstoffen (Mai 2026)"
+    url: "https://www.tweedekamer.nl/downloads/document?id=2026D56281"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Erkennen
+Diese Karte behandelt den Angriff selbst: Sekunden bis Stunden. Leben Sie Tage oder Wochen in einem Kriegsgebiet, lesen Sie [Kriegsgefahr oder Krieg](/de/app/wat-nu/gewapend-conflict/).
 
-**Die belgische Lage.** Ein internationaler bewaffneter Konflikt ist für Belgien ein Risiko mit sehr geringer Wahrscheinlichkeit. Das Szenario der nationalen Risikoanalyse spielt sich auf NATO-Gebiet außerhalb Belgiens ab. Die belgischen Behörden geben keine eigenen Schritte für einen Luftangriff an. Die Schritte auf dieser Karte stammen deshalb aus den offiziellen Leitfäden anderer europäischer Länder.
+## Erste Stunden
 
-**Wie Sie gewarnt werden.** In Belgien benachrichtigen die Behörden Sie über Radio und Fernsehen und über Lautsprecherwagen der Polizei. Funktioniert das Netz, auch über BE-Alert: SMS, E-Mail oder Telefonanruf. Bei einem großen Notfall erhält jeder mit einem Handy in der betroffenen Zone eine Alert-SMS, auch ohne Anmeldung. Fällt der Strom aus, hören Sie ein Radio mit Batterien oder ein Kurbelradio.
+### Wählen Sie Ihren Ort
 
-**Alarmsignale im Ausland.** Jedes Land hat sein eigenes Sirenensignal. Kennen Sie das Signal des Landes, in dem Sie sich aufhalten.
+Nehmen Sie den besten Ort, den Sie sicher erreichen. Bei einer Fliegerbombe liegen manchmal nur 1 bis 5 Minuten zwischen Alarm und Einschlag, bei anderen Waffen noch weniger.
 
-- **Schweden:** Luftalarm sind kurze Töne von 2 Sekunden an und 2 Sekunden aus, für 2 Minuten. Das Ende der Gefahr ist ein langer, ununterbrochener Ton von 30 Sekunden.
-- **Polen:** Der Beginn des Alarms ist ein auf- und abschwellender Sirenenton von 3 Minuten. Das Ende des Alarms ist ein Dauerton von 3 Minuten. Schalten Sie beim Alarm Radio oder Fernsehen ein.
+1. **Unter der Erde:** U-Bahn-Station, Tiefgarage, Keller ohne Fenster mit zwei Ausgängen.
+2. **Flur, Abstellraum oder Einbauschrank** in der Mitte des Gebäudes. Die erste Wand fängt die Druckwelle ab, die zweite Splitter und Glas.
+3. **Treppenhaus,** nur wenn es keine großen Fenster hat.
+4. **Badezimmer,** nur ohne Fenster und ohne Gasgerät.
 
-**Worin die Gefahr besteht.** Bei einer Explosion geht die größte Gefahr von der Druckwelle und von umherfliegendem Schutt und Glas aus, nicht nur vom Einschlag selbst. Dicke Wände und Erde schützen vor Druckwelle, Splittern und Strahlung.
+Setzen oder legen Sie sich auf den Boden, nahe an eine tragende Innenwand. Haben Sie noch eine Minute, stellen Sie Gas und Strom ab und ziehen Sie die Vorhänge zu.
 
-Quelle: [Nationales Krisenzentrum: IGC](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/internationaler-bewaffneter-konflikt-ibk) · [Nationales Krisenzentrum: Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [BE-Alert](https://www.be-alert.be/de/wie-werden-sie-alarmiert/alarmiert-wo-auch-immer-sie-sich-aufhalten) · [MCF: Warnung](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/) · [Polnische Regierung](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Bezirksamt Tempelhof-Schöneberg](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php)
+### Draußen oder im Auto
 
-## Vorbereiten
+- Gehen Sie in das nächste stabile Gebäude und weiter hinein, bis Sie keine Fenster mehr sehen.
+- **Kein Gebäude:** Unterführung, kleine Mauer, Graben oder Loch. Alles unter Bodenhöhe ist besser als offenes Gelände.
+- **Pfeifendes Geräusch oder ein Knall in der Nähe:** sofort flach hinlegen. Hände auf die Ohren, Mund offen, Tasche auf den Kopf. Warten Sie, bis die Serie vorbei ist, und gehen Sie dann an einen tieferen Ort.
+- **Im Auto oder Bus:** anhalten, aussteigen und weg von der Straße. Suchen Sie keinen Schutz neben oder unter dem Fahrzeug.
 
-- **Suchen Sie Ihre Schutzorte aus.** Wählen Sie zwei oder drei Orte nahe bei Wohnung, Arbeit und Schule. Gehen Sie den Weg vorher ab. Wissen Sie, wer den Schlüssel hat.
-- **Wählen Sie Ihren Ort in der Wohnung.** Prüfen Sie, welcher Raum die wenigsten Außenwände, Fenster und Türen hat: ein Keller ohne Fenster, oder ein Flur, Abstellraum oder begehbarer Schrank in der Mitte der Wohnung.
-- **Legen Sie eine Notfalltasche bereit** und stellen Sie sie neben die Tür: Wasser in Flaschen oder Dosen, Lebensmittel, die sich bei Raumtemperatur halten, Hygieneartikel und Toilettenpapier, Medikamente und einen Erste-Hilfe-Kasten, warme Kleidung, Personalausweis, Bargeld und Bankkarten, Schlüssel, Handy mit Ladegerät oder Powerbank, eine Taschenlampe mit Ersatzbatterien, Decken oder Rettungsdecken, ein batteriebetriebenes Radio und einen Feuerlöscher. Rechnen Sie mit einem Aufenthalt von mindestens zwei Tagen.
-- **Halten Sie zu Hause einen Vorrat** für mindestens 3 Tage: Wasser, haltbare Lebensmittel, ein Radio, eine Taschenlampe, Medikamente.
-- **Verstärken Sie Fenster** mit stark haftender Folie. Verschließen Sie sie, wenn möglich, mit Sandsäcken oder stabilen Möbeln.
-- **Erstellen Sie einen Plan** mit Ihrer Familie: Wer tut was, wo Sie sich treffen und wie Sie einander erreichen oder wiederfinden, auch ohne Telefon oder Internet. Vereinbaren Sie das auch mit Ihren Nachbarn.
-- **Üben Sie.** Legen Sie den Weg zu Ihrem Schutzort vorher fest und folgen Sie ihm bei einem Alarm.
+### Drohnen
 
-Quelle: [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [MCF: shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Polnische Regierung](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: digitale Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Plan für Ihre Nachbarschaft](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
+- Das Geräusch ähnelt einem Moped oder einer Kettensäge. Warten Sie nicht, bis Sie sie sehen: Gehen Sie in ein Gebäude, weg von Fenstern und Dach.
+- Kommen Sie nirgends hinein, bewegen Sie sich im Zickzack und wechseln Sie alle 7 bis 10 Meter die Richtung.
+- Bäume verbergen Sie, halten aber keine Splitter ab.
+- Bleiben Sie weg von Militärfahrzeugen und Regierungsgebäuden.
 
-## Während
+### Im Schutzort
 
-Gehen Sie bei einem Alarm sofort zum nächstgelegenen Schutz.
+- Halten Sie die Ausgänge frei. Rauchen Sie nicht und zünden Sie nichts an, auch keine Kerze.
+- Stellen Sie das Radio leise ein. Rufen Sie nicht an, um Informationen zu bekommen.
+- Bleiben Sie sitzen, wenn es kurz still ist. Beschuss kommt oft in Serien.
+- Gehen Sie nur früher, wenn der Ort selbst beschädigt ist, bei Brand, Gasgeruch oder steigendem Wasser.
+- **Haben Sie einen blendenden Blitz gesehen,** bleiben Sie mindestens 24 Stunden drinnen: [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
+- **Riechen Sie etwas Seltsames oder tränen Ihre Augen,** gehen Sie nach oben und dichten Sie einen Raum ab: [Chemische Wolke](/de/app/wat-nu/chemisch/).
 
-**Rangfolge der Schutzorte, vom besten zum am wenigsten guten:**
+### Nach einem Einschlag in der Nähe
 
-1. **Ein offizieller Schutzraum**, wo es einen gibt. Meist ist er mit einem Schild gekennzeichnet.
-2. **Unter der Erde:** ein Keller ohne Fenster, eine Tiefgarage, eine U-Bahn-Station, ein Tunnel oder eine Unterführung. Ein Keller schützt weniger als ein echter Schutzraum.
-3. **Ein Innenraum in einem Gebäude:** ohne Fenster, mit möglichst wenigen Außenwänden, Fenstern und Türen. Denken Sie an einen Flur, einen Abstellraum, einen begehbaren Schrank oder ein Treppenhaus ohne viel Glas, nahe an einer tragenden Innenwand.
-4. **Die Zwei-Wände-Regel:** Sorgen Sie für mindestens zwei stabile Wände zwischen sich und draußen. Wird die Außenwand beschädigt, hält die zweite Wand Schutt und Glas ab. Diese Regel bietet keine vollständige Sicherheit. Gehen Sie so schnell wie möglich in einen echten Schutzraum.
-5. **Ein Badezimmer** nur als letzte Wahl, und nur, wenn es kein Fenster und keinen Gas-Durchlauferhitzer oder Gaskessel hat.
+1. Sehen Sie zuerst nach sich selbst, dann nach denen, die bei Ihnen sind. Stoppen Sie starke Blutungen sofort: Drücken Sie fest auf die Wunde. Siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
+2. Riechen Sie Gas oder hören Sie ein Zischen: keine Flamme, kein Schalter, alle hinaus.
+3. Ist das Gebäude beschädigt, nehmen Sie die Treppe und gehen Sie weg. Halten Sie mindestens die Hälfte der Gebäudehöhe Abstand.
+4. Gehen Sie in keinen Raum voller Rauch. Schließen Sie die Tür des brennenden Raums.
+5. Achten Sie auf hängende Kabel, loses Glas und weitere Einstürze.
+6. Rufen Sie 112 bei Verletzten oder Menschen unter Trümmern. Gelingt das nicht, schicken Sie jemanden zu einem Krankenhaus, einer Feuerwache oder Polizeidienststelle. Siehe [Notrufnummern](/de/app/noodnummers/).
 
-### Zu Hause
+Ziehen Sie niemanden selbst aus den Trümmern. Sprechen Sie mit der Person, halten Sie sie warm und ruhig, und markieren Sie die Stelle für die Retter. Mehr in [Einklemmung und Explosionsverletzungen](/de/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
-- Gehen Sie zu Ihrem Schutzort. Meiden Sie das oberste Stockwerk und den Dachboden.
-- Halten Sie sich von Fenstern, Balkonen, Spiegeln, Glasschränken und der Küche fern.
-- Stellen Sie sich nicht gegenüber einem Fenster auf.
-- Stellen Sie Gas, Strom und Wasser ab und schließen Sie Fenster und Lüftungsgitter, bevor Sie gehen, wenn dafür Zeit ist.
-- Können Sie Ihr Zimmer nicht allein verlassen, sagen Sie es Ihren Nachbarn.
-- Wohnen Sie in einer Wohnung ohne Keller: Wählen Sie den Flur oder die Diele in der Mitte der Wohnung, oder das Treppenhaus, wenn es keine großen Fenster hat. Bleiben Sie dort nahe an einer Innenwand, weg von Fenstern und der Eingangstür.
+### Sie sind selbst unter Trümmern eingeschlossen
 
-### Draußen oder unterwegs
+- Bedecken Sie Nase und Mund mit einem Tuch und bewegen Sie sich so wenig wie möglich, damit kein Staub aufwirbelt.
+- Befreien Sie Arme und Beine vorsichtig. Berühren Sie nichts, was die Trümmer trägt.
+- Klopfen Sie auf ein Rohr oder eine Wand oder benutzen Sie eine Trillerpfeife. Rufen Sie erst, wenn Sie jemanden hören.
+- Zünden Sie keine Flamme an.
 
-**Beste Wahl:** Gehen Sie in das nächstgelegene Gebäude. Wählen Sie ein öffentliches Gebäude wie ein Rathaus, eine Schule oder ein Museum, eine Tiefgarage oder eine U-Bahn-Station. Bleiben Sie dort weit weg von offenen Eingängen, Fenstern und Türen.
+### Brennende Teilchen, die nicht erlöschen
 
-**Kein Gebäude in der Nähe:** Suchen Sie einen Tunnel, eine Unterführung oder eine Mauer. Selbst eine einfache Mulde im Boden schützt besser, als auf freiem Gelände zu bleiben.
+Das kann Phosphor sein. Er brennt, solange Luft herankommt.
 
-**Hören Sie eine Explosion oder ein pfeifendes Geschoss:**
+1. Gehen Sie gegen den Wind vom Feuer weg. Versuchen Sie nicht, es zu löschen.
+2. Schneiden Sie Kleidung mit brennenden Teilchen weg. Berühren Sie sie nicht mit bloßen Händen.
+3. Halten Sie die Stelle unter Wasser, oder spülen Sie mindestens 15 Minuten sanft mit kaltem, sauberem Wasser.
+4. Legen Sie ein sauberes, nasses Tuch darauf und halten Sie es nass, bis medizinische Hilfe da ist.
+5. Tragen Sie keine Salbe, kein Natron und kein Wasserstoffperoxid auf. Berühren Sie das gebrauchte Spülwasser nicht.
 
-- Lassen Sie sich sofort zu Boden fallen, am besten in eine Mulde, einen Graben oder hinter einen hohen Bordstein.
-- Bedecken Sie Ihren Kopf mit den Händen oder einer Tasche.
-- Legen Sie sich flach hin. Bedecken Sie Ihre Ohren mit den Handflächen und öffnen Sie den Mund.
-- Warten Sie die erste Salve ab. Gehen Sie danach in einen tief gelegenen Raum nahe an einem Ausgang.
+Quelle: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [MCF: In case of crisis or war (Broschüre)](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Bezirksamt Tempelhof-Schöneberg Berlin: Schutz suchen in Krisenfällen](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [Bezirksamt Pankow (Berlin): Schutz suchen in Gefahrensituationen](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [Polnische Regierung: Safety Handbook (englische Fassung)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf)
 
-**Drohnen.** Sehen oder hören Sie eine Drohne, gehen Sie sofort zu einem Schutzort. Gibt es bei einer Drohne, die Sprengstoff abwirft, keinen Schutzort in der Nähe, bewegen Sie sich im Zickzack und ändern Sie alle 7 bis 10 Meter die Richtung. Halten Sie sich von Regierungsgebäuden, strategischen und militärischen Orten fern.
+## Erste Tage
 
-### Im Auto
+- **Schlafen Sie dort, wo Sie Schutz suchen,** oder so nah, dass Sie im Dunkeln hinkommen. Schuhe, Jacke und Lampe neben das Bett.
+- **Nutzen Sie die stillen Stunden** für Wasser, Essen, Toilette, Medikamente und Ruhe, in dieser Reihenfolge. Kennen Sie unterwegs immer den nächsten Schutzort.
+- **Verbessern Sie den Ort nach jedem Alarm.** Was hat gefehlt? Sandsäcke, Folie auf Fenstern und ein zweiter Ausgang stehen in [Schutzort zu Hause](/de/app/gids/schuilplek-in-huis/).
+- **Zerbrochene Fenster** schließen Sie mit Plastik oder Brettern: [Notreparaturen am Haus](/de/app/gids/noodherstellingen-woning/).
+- **Nehmen Sie jeden Alarm ernst,** auch den zehnten am Tag.
 
-- Bei einem Drohnenangriff: Steigen Sie sofort aus, entfernen Sie sich von der Straße und suchen Sie Schutz.
-- Im öffentlichen Verkehr: Bitten Sie den Fahrer, sofort anzuhalten, steigen Sie aus, entfernen Sie sich von der Straße und legen Sie sich hin.
-- Suchen Sie keinen Schutz neben oder hinter Fahrzeugen. Sie sind oft ein Ziel.
+Quelle: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations)
 
-### Bei der Arbeit oder in der Schule
+## Wer zusätzliche Hilfe braucht
 
-- Suchen Sie vorher die Schutzorte bei Ihrer Arbeit und an der Schule Ihrer Kinder heraus.
-- Nehmen Sie die Treppe, nicht den Aufzug.
+- **Wer schlecht geht,** erreicht den Keller vielleicht nicht. Wählen Sie dann einen Flur auf demselben Stockwerk und lassen Sie die Person dort schlafen.
+- **Kinder** bekommen eine feste Aufgabe, etwa das Licht tragen. Sagen Sie kurz, was passiert, und bleiben Sie nah. Siehe [Kinder beruhigen](/de/app/gids/kinderen-geruststellen/).
+- **Kinder in der Schule** holen Sie nicht während des Alarms ab. Sie sind dort besser geschützt als Sie unterwegs.
+- **Wer gehörlos ist oder allein lebt,** hört den Alarm vielleicht nicht. Vereinbaren Sie mit Nachbarn, wer anklopft.
+- **Haustiere** kommen an der Leine oder im Korb mit. Lassen Sie sie zurück, wenn das Suchen zu viel Zeit kostet.
 
-### Kinder
+Quelle: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [Polnische Regierung: Safety Handbook (englische Fassung)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationales Krisenzentrum: Sprechen Sie darüber](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
-- Sprechen Sie mit Kindern auf eine Weise, die ihrem Alter entspricht. Seien Sie ehrlich, aber vermeiden Sie harte Details.
-- Erklären Sie ihre Aufgabe bei einem Alarm und üben Sie sie gemeinsam. Ein Kind, das seine Rolle kennt, fühlt sich sicherer.
-- Bleiben Sie in der Nähe, hören Sie zu und zeigen Sie Unterstützung. Ihre Ruhe hilft dem Kind.
-- Bringen Sie Kindern bei, nie "interessante" Gegenstände aufzuheben. Sehen sie etwas Verdächtiges, gehen sie auf demselben Weg zurück und sagen es einem Erwachsenen.
+## Wenn es vorbei ist
 
-### Schutzbedürftige Personen
+- Lassen Sie zuerst 1 erwachsene Person nachsehen. Achten Sie auf Glas, Kabel, Gasgeruch und Brand.
+- **Unbekannter Gegenstand, Wrackteil oder Drohne:** Stopp, denselben Weg zurück, andere warnen und melden. Siehe [Minen und Munition](/de/app/gids/mijnen-en-munitie/).
+- Klopfen Sie bei den Nachbarn, zuerst bei denen, die allein leben.
+- Gehen Sie nicht in ein beschädigtes Haus, um Sachen zu holen.
+- Schicken Sie, wenn das Netz funktioniert, eine einzige kurze Nachricht an Ihre Kontaktperson.
+- Füllen Sie Wasser, Batterien und Verbandszeug sofort auf. Heute kann noch ein Alarm kommen.
 
-- Helfen Sie älteren Menschen, Kranken und Menschen mit einer Behinderung. Nicht jeder weiß, dass Gefahr droht: Erklären Sie, was sie tun müssen.
-- Erstellen Sie vorher gemeinsam einen Plan. Helfen Sie beim Packen ihrer Notfalltasche.
-- Sorgen Sie für genug Medikamente und für Batterien für medizinische Geräte, wie Hörgeräte und Blutzuckermessgeräte.
-- Kann jemand nicht selbst weg, melden Sie das den Rettungsdiensten: vor Ort oder über die 112, wenn ein Anruf möglich ist.
+Quelle: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: Umgang mit Minengefahr](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Polnische Regierung: Safety Handbook (englische Fassung)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
 
-### Haustiere und Tiere
+## Vorher bereitlegen
 
-- Legen Sie für Ihr Haustier bereit: medizinische Papiere und Impfnachweis, eine Transportbox oder einen Käfig, Halsband oder Geschirr, einen Maulkorb sowie Futter, Wasser und Medikamente für einige Tage.
-- Lassen Sie Ihr Tier chippen und bringen Sie Ihre Kontaktdaten am Halsband an.
-- Nehmen Sie in den Schutzraum Wasser, Futter und Kotbeutel mit.
-- Haben Sie Nutztiere: Legen Sie Futter und Wasser für 14 Tage bereit. Können Sie sie nicht evakuieren, teilen Sie den Rettungsdiensten mit, welche Tiere zurückbleiben.
+- [ ] Der beste Ort zu Hause, bei der Arbeit und unterwegs, und ein zweiter. Siehe [Schutz suchen je nach Gefahr](/de/app/gids/schuilen-per-dreiging/).
+- [ ] Eine Tasche an der Tür: Wasser, Essen, Licht, Radio, Medikamente, Verbandszeug, Papiere, Trillerpfeife, Decke.
+- [ ] Durchsichtige Klebefolie auf den Fenstern, wo Sie schlafen.
+- [ ] Eine Übung im Dunkeln, mit allen.
+- [ ] Wer holt die Kinder ab, und wo finden wir uns wieder?
+- [ ] Reisen Sie in ein Land mit Luftalarm: Lernen Sie das Signal für Beginn und Ende. Es ist je nach Land verschieden.
 
-### Im Schutzraum
-
-- Rauchen Sie nicht, machen Sie keinen Lärm und zünden Sie keine Kerzen ohne Erlaubnis an. Bewegen Sie sich so wenig wie möglich.
-- Verfolgen Sie die Meldungen im Radio.
-- Rufen Sie nicht an, um Informationen zu erfragen. Funktioniert das Netz, benutzen Sie SMS, um das Netz zu entlasten.
-- Verlassen Sie den Schutzraum nicht vor dem offiziellen Ende des Alarms. Gehen Sie nur früher, wenn der Schutzraum selbst beschädigt ist.
-- Bleiben Sie nach einer Salve mindestens 10 Minuten im Schutz. Der Beschuss kann erneut beginnen.
-- Achten Sie darauf, wer in Ihrer Nähe Hilfe braucht.
-
-Quelle: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Bezirksamt Tempelhof-Schöneberg](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [Bezirksamt Pankow](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [MCF: shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Polnische Regierung](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-
-## Danach
-
-**Nach einer Explosion in der Nähe.**
-
-- Die eigene Sicherheit geht vor.
-- Betrachten Sie die Umgebung als Gefahrenzone. Verlassen Sie sie sofort und helfen Sie anderen, wenn das sicher möglich ist. Nehmen Sie die Treppe, nicht den Aufzug.
-- Halten Sie Abstand zu beschädigten Gebäuden und Staubwolken: etwa die Hälfte der ursprünglichen Höhe des Gebäudes.
-- Achten Sie auf freiliegende Kabel, gebrochene Wasserleitungen, Gasgeruch oder Zischen. Benutzen Sie keine Streichhölzer und kein Feuerzeug und gehen Sie sofort weg.
-- Rechnen Sie mit weiteren Einstürzen.
-- Betreten Sie keine verrauchten Räume. Rauchgase sind tödlich. Schließen Sie Türen und Fenster zum brennenden Raum.
-- Ziehen Sie Menschen nicht selbst unter dem Schutt hervor. Rufen Sie Hilfe, halten Sie die Person still und ruhig und befolgen Sie die Anweisungen der Helfer. Graben Sie nicht selbst in Trümmern.
-- Sitzen Sie selbst unter Schutt fest: Rufen Sie um Hilfe, befreien Sie Ihre Gliedmaßen vorsichtig und berühren Sie nichts, was den Schutt stützt.
-- Rufen Sie im Notfall die 112 an. Sagen Sie, wo, was und wer anruft, und warten Sie auf Fragen. Halten Sie Anrufe kurz.
-- Kommt kein Anruf zustande, lassen Sie jemand anderen anrufen oder schicken Sie eine umstehende Person, um Hilfe zu holen. Lassen Sie eine betroffene Person nur allein, wenn es nicht anders geht. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-
-**Nicht explodierte Munition, verdächtige Gegenstände und Wrackteile.**
-
-- Bleiben Sie stehen. Gehen Sie nicht näher heran.
-- Berühren Sie den Gegenstand nicht. Bewegen Sie ihn nicht, heben Sie ihn nicht auf und sehen Sie ihn sich nicht aus der Nähe an.
-- Gehen Sie auf demselben Weg zurück in einen sicheren Abstand.
-- Warnen Sie die Menschen in der Umgebung und benachrichtigen Sie die Rettungsdienste.
-- Benutzen Sie kein Funkgerät im Umkreis von 15 Metern um den Gegenstand.
-- Markieren Sie die Stelle nicht selbst. Entfernen Sie keine Hindernisse auf einer Straße oder einem Weg.
-- Berühren Sie eine abgestürzte Drohne oder deren Wrackteile nie. Melden Sie die Stelle.
-- In Belgien räumt der Kampfmittelräumdienst DOVO der Belgischen Verteidigung Munition und verdächtige Pakete. Der DOVO erhält im Durchschnitt zehn Anrufe pro Tag, vor allem wegen Munition aus den beiden Weltkriegen.
-
-**Informationen.**
-
-- Prüfen Sie Informationen in mehreren offiziellen Quellen. Verbreiten Sie keine unbestätigten Meldungen.
-- Glauben Sie keinen Meldungen über den Zusammenbruch oder die Kapitulation des Landes.
-- Filmen und fotografieren Sie keine Soldaten, Militärfahrzeuge oder wichtigen Gebäude wie Brücken und Bahnhöfe, und teilen Sie keine Bilder davon.
-- Teilen Sie keine Bilder von Einschlägen oder von Raketen in der Luft. Teilen Sie auch nicht, wo und wann etwas eingeschlagen ist, auch nicht in Kommentaren.
-
-Quelle: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Polnische Regierung](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Belgische Verteidigung: DOVO](https://www.mil.be/en/our-missions/explosive-ordnance-disposal/) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
-## Nicht tun
-
-- Suchen Sie keinen Schutz in Hauseingängen, unter Bögen, auf Treppen an der Außenseite eines Gebäudes oder mit viel Glas, oder im Keller eines Fertigbaus.
-- Suchen Sie keinen Schutz neben oder hinter Autos oder Kiosken, und nicht bei Tankstellen, Militärfahrzeugen oder Regierungsgebäuden.
-- Benutzen Sie keinen Aufzug.
-- Bleiben Sie nicht stehen, um dem Angriff zuzusehen.
-- Gehen Sie nicht vor dem offiziellen Ende des Alarms nach draußen.
-- Berühren Sie keine Munition, verdächtigen Gegenstände oder Drohnenwracks.
-- Filmen oder teilen Sie keine Einschläge, Truppen oder Verteidigungsmaßnahmen.
-- Rufen Sie nicht an, um Informationen zu erfragen.
-
-Quelle: [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Polnische Regierung](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-
-## Mehr Informationen
-
-Vorab zu lesen, oder wenn das Internet funktioniert:
-
-- Deutsche Richtlinien zum Schutz bei Explosionen: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
-- Schwedische Richtlinien zu Schutzräumen und Sirenen: [MCF](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/)
-- Ukrainische Richtlinien: [dovidka.info](https://dovidka.info/en/what-is-shelter/)
-- Polnischer Sicherheitsleitfaden auf Englisch: [Safety Handbook](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-- Siehe auch den Ratgeber **Schutz suchen je nach Gefahr**, das Modul **Schutz suchen** mit möglichen Schutzorten in Belgien und die Karte **Nuklearalarm**.
-
-Quelle: [Nationales Krisenzentrum: IGC](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/internationaler-bewaffneter-konflikt-ibk) · [Nationales Krisenzentrum: Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+Quelle: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Polnische Regierung: Safety Handbook (englische Fassung)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [MCF (Schweden): About the warning and information systems](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/) · [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: ein Plan für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause) · [TNO: Schutzmöglichkeiten bei Luftangriffen mit Sprengstoffen (Mai 2026)](https://www.tweedekamer.nl/downloads/document?id=2026D56281)

@@ -1,226 +1,165 @@
 ---
-titel: Luchtalarm of gewapend conflict
+titel: "Luchtalarm"
 volgorde: 14
-kort: "Waarschuwing voor een aanval uit de lucht: raketten, bommen of drones."
+kort: "Er vallen bommen, raketten of drones, of de sirene gaat: waar je binnen enkele seconden heen gaat, hoe je buiten dekking zoekt en wat je na een inslag doet."
 stappen:
-  - "Zoek onmiddellijk de dichtstbijzijnde beschutting onder de grond: kelder zonder ramen, ondergrondse parking, metrostation of tunnel."
-  - "Is er niets ondergronds, ga dan naar een binnenkamer zonder ramen, met minstens twee muren tussen jou en buiten. Vermijd de bovenste verdieping."
+  - "Ga meteen naar de dichtstbijzijnde plek onder de grond: kelder zonder ramen, ondergrondse parking, metrostation."
+  - "Niets onder de grond: een gang of berging in het midden van het gebouw, met minstens twee muren tussen jou en buiten. Niet op de bovenste verdieping."
+  - "Buiten zonder gebouw: laat je vallen, liefst in een greppel of kuil. Bedek je hoofd en hou je mond open."
   - "Blijf weg van ramen, glas en buitendeuren. Neem de trap, nooit de lift."
-  - "Neem je noodtas mee. Sluit gas, elektriciteit en water af als daar tijd voor is."
-  - "Buiten zonder gebouw: laat je bij een ontploffing op de grond vallen, liefst in een kuil of greppel, en bedek je hoofd."
-  - "Luister naar de radio, op batterijen of met een slinger. Let op sirenes en omroepwagens. Werkt het netwerk, volg dan ook BE-Alert. Bel niet om informatie te vragen."
-  - "Blijf beschut tot het officiële einde van het alarm. Raak geen onbekende voorwerpen of wrakstukken aan."
+  - "Doe schoenen aan en neem water, licht, radio en geneesmiddelen mee als ze binnen handbereik liggen."
+  - "Blijf zitten tot het einde van het alarm. Hoor je geen bericht, wacht dan minstens 10 minuten na de laatste inslag."
+  - "Kom langzaam buiten, 1 volwassene eerst, en raak niets aan dat je niet kent."
 niet:
-  - "Schuil niet in portieken, onder bogen, op trappen met veel glas of naast auto's en tankstations."
-  - "Film of deel geen inslagen, hun plaats of tijdstip, en geen militaire voertuigen of troepen."
-  - "Raak geen niet-ontplofte munitie of neergestorte drone aan."
+  - "Ga niet aan het raam of buiten kijken."
+  - "Schuil niet in portieken, onder bogen of naast auto's, kiosken en tankstations."
+  - "Raak geen munitie, wrakstuk of neergestorte drone aan."
+  - "Film of deel geen inslagen, en zeg niet waar of wanneer iets insloeg."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: internationaal gewapend conflict"
-    url: https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc
-  - naam: "BBK (Duitsland): Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "Bezirksamt Tempelhof-Schöneberg (Berlijn): Bevölkerungsschutz"
-    url: https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php
+  - naam: "BBK: Explosionen, hier finden Sie Schutz"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html"
+  - naam: "Dovidka.info: What is a shelter"
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "dovidka.info: in gevechtsgebied"
+    url: "https://dovidka.info/en/in-the-combat-area/"
+  - naam: "MCF: In case of crisis or war (brochure)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Ready.gov: Explosions"
+    url: "https://www.ready.gov/explosions"
+  - naam: "Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen"
+    url: "https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php"
   - naam: "Bezirksamt Pankow (Berlijn): Schutz suchen in Gefahrensituationen"
-    url: https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php
-  - naam: "MCF (Zweden): Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "MCF (Zweden): About the warning and information systems"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/
-  - naam: "dovidka.info (Oekraïne): Shelter"
-    url: https://dovidka.info/en/what-is-shelter/
-  - naam: "dovidka.info (Oekraïne): In the combat area"
-    url: https://dovidka.info/en/in-the-combat-area/
-  - naam: "dovidka.info (Oekraïne): A guide to handling the threat of mining"
-    url: https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/
+    url: "https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php"
   - naam: "Poolse overheid: Safety Handbook (Engelse versie)"
-    url: https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf
-  - naam: "Defensie: Explosive Ordnance Disposal (DOVO)"
-    url: https://www.mil.be/en/our-missions/explosive-ordnance-disposal/
-  - naam: "Nationaal Crisiscentrum: noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "BE-Alert: verwittigd waar je ook bent"
-    url: https://www.be-alert.be/en/notified-wherever-you-are
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt of vereniging"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
-  - naam: "Nationaal Crisiscentrum: verstoring van de digitale infrastructuur"
-    url: https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
+    url: "https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf"
   - naam: "ERC Guidelines 2021: First aid"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
-  - naam: "IFRC: International First Aid, Resuscitation and Education Guidelines 2020"
-    url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
+    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "Nationaal Crisiscentrum: Praat erover"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover"
+  - naam: "dovidka.info: omgaan met mijnengevaar"
+    url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+  - naam: "Nationaal Crisiscentrum: Informatie tijdens een noodsituatie"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie"
+  - naam: "MCF (Zweden): About the warning and information systems"
+    url: "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
+  - naam: "Nationaal Crisiscentrum: een plan bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis"
+  - naam: "TNO: Schuilmogelijkheden bij luchtaanvallen met explosieven (mei 2026)"
+    url: "https://www.tweedekamer.nl/downloads/document?id=2026D56281"
 ---
 
-## Herkennen
+Deze kaart gaat over de aanval zelf: seconden tot uren. Leef je dagen of weken in een gebied in oorlog, lees dan [Oorlogsdreiging of oorlog](/app/wat-nu/gewapend-conflict/).
 
-**De Belgische situatie.** Een internationaal gewapend conflict is voor België een risico met een zeer lage waarschijnlijkheid. Het scenario uit de nationale risicoanalyse speelt zich af op NAVO-grondgebied buiten België. De Belgische overheid geeft geen eigen stappen voor een luchtaanval. De stappen op deze kaart komen daarom uit de officiële gidsen van andere Europese landen.
+## Eerste uren
 
-**Hoe je gewaarschuwd wordt.** In België verwittigt de overheid je via radio en tv en via omroepwagens van de politie. Werkt het netwerk, dan ook via BE-Alert: sms, e-mail of telefoonoproep. Bij een groot noodgeval krijgt iedereen met een gsm in de getroffen zone een Alert-SMS, ook zonder inschrijving. Valt de stroom uit, luister dan naar een radio op batterijen of een opwindbare radio.
+### Kies je plek
 
-**Alarmsignalen in het buitenland.** Elk land heeft zijn eigen sirenesignaal. Ken het signaal van het land waar je verblijft.
+Neem de beste plek die je zeker haalt. Bij een vliegtuigbom zit er soms maar 1 tot 5 minuten tussen alarm en inslag, bij andere wapens nog minder.
 
-- **Zweden:** luchtalarm is korte stoten van 2 seconden aan en 2 seconden uit, gedurende 2 minuten. Einde van het gevaar is één lange, ononderbroken toon van 30 seconden.
-- **Polen:** begin van het alarm is een golvende sirenetoon van 3 minuten. Einde van het alarm is een vaste toon van 3 minuten. Zet bij het alarm radio of tv aan.
+1. **Onder de grond:** metrostation, ondergrondse parking, kelder zonder ramen met twee uitgangen.
+2. **Gang, berging of inbouwkast** in het midden van het gebouw. De eerste muur vangt de klap, de tweede de scherven en het glas.
+3. **Traphal,** alleen als er geen grote ramen zijn.
+4. **Badkamer,** alleen zonder raam en zonder gastoestel.
 
-**Wat het gevaar is.** Bij een explosie komt het grootste gevaar van de drukgolf en van rondvliegend puin en glas, niet alleen van de inslag zelf. Dikke muren en aarde beschermen tegen drukgolf, scherven en straling.
+Ga op de grond zitten of liggen, dicht bij een dragende binnenmuur. Heb je een minuut over, sluit dan gas en elektriciteit af en trek gordijnen dicht.
 
-Bron: [Nationaal Crisiscentrum: IGC](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [BE-Alert](https://www.be-alert.be/en/notified-wherever-you-are) · [MCF: waarschuwing](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/) · [Poolse overheid](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Bezirksamt Tempelhof-Schöneberg](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php)
+### Buiten of in de auto
 
-## Voorbereiden
+- Ga het dichtstbijzijnde stevige gebouw in en loop door tot je geen ramen meer ziet.
+- **Geen gebouw:** onderdoorgang, muurtje, greppel of kuil. Alles onder het maaiveld is beter dan open terrein.
+- **Fluitend geluid of een knal dichtbij:** meteen plat. Handen op je oren, mond open, tas op je hoofd. Wacht tot de reeks voorbij is en ga dan naar een diepere plek.
+- **In de auto of bus:** stop, stap uit en ga weg van de weg. Schuil niet naast of onder het voertuig.
 
-- **Zoek je schuilplekken op.** Kies twee of drie plekken dicht bij huis, werk en school. Wandel de route vooraf. Weet wie de sleutel heeft.
-- **Kies je plek in huis.** Kijk welke ruimte de minste buitenmuren, ramen en deuren heeft: een kelder zonder ramen, of een gang, berging of inloopkast in het midden van de woning.
-- **Leg een noodtas klaar** en zet ze bij de deur: water in flessen of blik, eten dat op kamertemperatuur bewaart, hygiëneproducten en toiletpapier, medicatie en een EHBO-doos, warme kleding, identiteitskaart, cash en bankkaarten, sleutels, gsm met lader of powerbank, een zaklamp met reservebatterijen, dekens of isolatiedekens, een radio op batterijen en een brandblusser. Reken op een verblijf van minstens twee dagen.
-- **Hou thuis een voorraad** voor minstens 3 dagen: water, houdbaar eten, een radio, een zaklamp, medicatie.
-- **Verstevig ramen** met kleefsterke folie. Sluit ze als het kan af met zandzakken of stevige meubels.
-- **Maak een plan** met je gezin: wie doet wat, waar je samenkomt en hoe je elkaar bereikt of terugvindt, ook zonder telefoon of internet. Spreek dat ook met je buren af.
-- **Oefen.** Leg vooraf de route naar je schuilplek vast en volg die bij een alarm.
+### Drones
 
-Bron: [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [MCF: shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Poolse overheid](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
+- Het geluid lijkt op een bromfiets of kettingzaag. Wacht niet tot je hem ziet: ga een gebouw in, weg van ramen en dak.
+- Kun je nergens binnen, beweeg dan in zigzag en verander elke 7 tot 10 meter van richting.
+- Bomen verbergen je, maar houden geen scherven tegen.
+- Blijf weg van militaire voertuigen en overheidsgebouwen.
 
-## Tijdens
+### In de schuilplek
 
-Ga bij een alarm onmiddellijk naar de dichtstbijzijnde beschutting.
+- Hou de uitgangen vrij. Rook niet en steek niets aan, ook geen kaars.
+- Zet de radio aan op lage sterkte. Bel niet om informatie te vragen.
+- Blijf zitten als het even stil is. Beschietingen komen vaak in reeksen.
+- Vertrek alleen vroeger als de plek zelf beschadigd is, bij brand, gasgeur of stijgend water.
+- **Zag je een verblindende flits,** blijf dan minstens 24 uur binnen: [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
+- **Ruik je iets vreemds of krijg je tranende ogen,** ga dan naar boven en dicht een kamer af: [Chemische wolk](/app/wat-nu/chemisch/).
 
-**Rangschikking van schuilplekken, van best naar minst goed:**
+### Na een inslag dichtbij
 
-1. **Een officiële schuilplaats**, waar die bestaat. Meestal is die gemarkeerd met een bord.
-2. **Onder de grond:** een kelder zonder ramen, een ondergrondse parking, een metrostation, een tunnel of een onderdoorgang. Een kelder beschermt minder dan een echte schuilplaats.
-3. **Een binnenkamer in een gebouw:** zonder ramen, met zo weinig mogelijk buitenmuren, ramen en deuren. Denk aan een gang, een berging, een inloopkast of een traphal zonder veel glas, dicht bij een dragende binnenmuur.
-4. **De twee-muren-regel:** zorg voor minstens twee stevige muren tussen jou en buiten. Raakt de buitenmuur beschadigd, dan houdt de tweede muur puin en glas tegen. Deze regel geeft geen volledige veiligheid. Ga zo snel mogelijk naar een echte schuilplaats.
-5. **Een badkamer** alleen als laatste keuze, en alleen als ze geen raam en geen gasgeiser of gasketel heeft.
+1. Kijk eerst naar jezelf, dan naar wie bij je is. Stop hevig bloeden meteen: druk hard op de wonde. Zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/).
+2. Ruik je gas of hoor je gesis: geen vlam, geen schakelaar, iedereen eruit.
+3. Is het gebouw beschadigd, neem dan de trap en ga weg. Hou minstens de helft van de hoogte van het gebouw als afstand.
+4. Ga geen ruimte vol rook in. Sluit de deur van de brandende kamer.
+5. Pas op voor hangende kabels, los glas en nieuwe instortingen.
+6. Bel 112 voor gewonden of mensen onder puin. Lukt dat niet, stuur dan iemand naar een ziekenhuis, brandweerkazerne of politiekantoor. Zie [Noodnummers](/app/noodnummers/).
 
-### Thuis
+Trek niemand zelf onder het puin uit. Praat tegen de persoon, hou hem of haar warm en stil, en markeer de plek voor de redders. Meer in [Beknelling en explosieletsel](/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
-- Ga naar je schuilplek. Vermijd de bovenste verdieping en de zolder.
-- Blijf weg van ramen, balkons, spiegels, glazen kasten en de keuken.
-- Ga niet tegenover een raam staan.
-- Sluit gas, elektriciteit en water af en sluit ramen en roosters voor je vertrekt, als daar tijd voor is.
-- Kun je je kamer niet alleen verlaten, laat het dan aan je buren weten.
-- Woon je in een appartement zonder kelder: kies de gang of hal in het midden van de woning, of de traphal als die geen grote ramen heeft. Blijf daar dicht bij een binnenmuur, weg van ramen en de inkomdeur.
+### Je zit zelf vast onder puin
 
-### Buiten of onderweg
+- Bedek neus en mond met een doek en beweeg zo weinig mogelijk, zodat er geen stof opwaait.
+- Maak armen en benen voorzichtig vrij. Raak niets aan dat het puin draagt.
+- Klop op een buis of muur, of gebruik een fluitje. Roep pas als je iemand hoort.
+- Steek geen vlam aan.
 
-**Beste keuze:** ga het dichtstbijzijnde gebouw binnen. Kies een openbaar gebouw zoals een gemeentehuis, school of museum, een ondergrondse parking of een metrostation. Blijf daar ver van open ingangen, ramen en deuren.
+### Brandende deeltjes die niet doven
 
-**Geen gebouw in de buurt:** zoek een tunnel, onderdoorgang of muur. Zelfs een eenvoudige kuil in de grond beschermt beter dan op open terrein blijven.
+Dat kan fosfor zijn. Het brandt zolang er lucht bij kan.
 
-**Hoor je een ontploffing of een fluitend projectiel:**
+1. Ga tegen de wind in weg van het vuur. Probeer het niet te blussen.
+2. Knip kleren met brandende deeltjes weg. Raak ze niet aan met blote handen.
+3. Hou de plek onder water, of spoel minstens 15 minuten zacht met koud, schoon water.
+4. Leg er een schone, natte doek op en hou die nat tot er medische hulp is.
+5. Smeer er geen zalf, zuiveringszout of waterstofperoxide op. Raak het gebruikte spoelwater niet aan.
 
-- Laat je meteen op de grond vallen, liefst in een kuil, greppel of achter een hoge stoeprand.
-- Bedek je hoofd met je handen of een tas.
-- Lig plat. Bedek je oren met je handpalmen en open je mond.
-- Wacht de eerste salvo af. Ga daarna naar een diepe ruimte dicht bij een uitgang.
+Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Bezirksamt Tempelhof-Schöneberg Berlijn: Schutz suchen in Krisenfällen](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [Bezirksamt Pankow (Berlijn): Schutz suchen in Gefahrensituationen](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [Poolse overheid: Safety Handbook (Engelse versie)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf)
 
-**Drones.** Zie je of hoor je een drone, ga dan meteen naar een schuilplek. Is er geen schuilplek in de buurt bij een drone die explosieven laat vallen, beweeg dan in zigzag en verander elke 7 tot 10 meter van richting. Blijf weg van overheidsgebouwen, strategische en militaire plaatsen.
+## Eerste dagen
 
-### In de auto
+- **Slaap waar je schuilt,** of zo dichtbij dat je er in het donker geraakt. Schoenen, jas en lamp naast het bed.
+- **Gebruik de stille uren** voor water, eten, toilet, geneesmiddelen en rust, in die volgorde. Weet onderweg altijd de volgende schuilplek.
+- **Maak de plek beter na elk alarm.** Wat ontbrak er? Zandzakken, folie op ramen en een tweede uitgang staan in [Schuilplek in huis](/app/gids/schuilplek-in-huis/).
+- **Gebroken ramen** maak je dicht met plastic of planken: [Noodherstellingen aan je woning](/app/gids/noodherstellingen-woning/).
+- **Neem elk alarm ernstig,** ook het tiende van de dag.
 
-- Bij een droneaanval: stap meteen uit, ga weg van de weg en zoek beschutting.
-- Op het openbaar vervoer: vraag de chauffeur om meteen te stoppen, stap uit, ga weg van de weg en ga liggen.
-- Schuil niet naast of achter voertuigen. Ze zijn vaak een doelwit.
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations)
 
-### Op het werk of op school
+## Wie extra hulp nodig heeft
 
-- Zoek vooraf de schuilplekken bij je werk en de school van je kinderen.
-- Neem de trap, niet de lift.
+- **Wie slecht stapt** haalt de kelder misschien niet. Kies dan een gang op dezelfde verdieping en laat die persoon daar slapen.
+- **Kinderen** krijgen een vaste taak, zoals het licht dragen. Zeg kort wat er gebeurt en blijf dichtbij. Zie [Kinderen geruststellen](/app/gids/kinderen-geruststellen/).
+- **Kinderen op school** haal je niet tijdens het alarm. Ze schuilen daar beter dan jullie onderweg.
+- **Wie doof is of alleen woont** hoort het alarm misschien niet. Spreek met buren af wie er aanklopt.
+- **Huisdieren** gaan mee aan de leiband of in een mand. Laat ze los achter als zoeken je te veel tijd kost.
 
-### Kinderen
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Poolse overheid: Safety Handbook (Engelse versie)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationaal Crisiscentrum: Praat erover](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover)
 
-- Praat met kinderen op een manier die past bij hun leeftijd. Wees eerlijk, maar vermijd harde details.
-- Leg hun taak uit bij een alarm en oefen die samen. Een kind dat zijn rol kent, voelt zich veiliger.
-- Blijf dichtbij, luister en toon steun. Jouw rust helpt het kind.
-- Leer kinderen dat ze nooit "interessante" voorwerpen oprapen. Zien ze iets verdachts, dan gaan ze langs dezelfde weg terug en zeggen ze het aan een volwassene.
+## Als het voorbij is
 
-### Kwetsbare personen
+- Laat 1 volwassene eerst kijken. Let op glas, kabels, gasgeur en brand.
+- **Onbekend voorwerp, wrakstuk of drone:** stop, ga dezelfde weg terug, waarschuw anderen en meld het. Zie [Mijnen en munitie](/app/gids/mijnen-en-munitie/).
+- Klop bij de buren aan, eerst bij wie alleen woont.
+- Ga een beschadigd huis niet in om spullen te halen.
+- Stuur als het netwerk werkt één kort bericht naar je contactpersoon.
+- Vul meteen water, batterijen en verband aan. Er kan vandaag nog een alarm komen.
 
-- Help ouderen, zieken en mensen met een beperking. Niet iedereen weet dat er gevaar dreigt: leg uit wat ze moeten doen.
-- Maak vooraf samen een plan. Help met het inpakken van hun noodtas.
-- Zorg voor genoeg medicatie en voor batterijen van medische toestellen, zoals hoorapparaten en glucosemeters.
-- Kan iemand niet zelf weg, meld dat dan aan de hulpdiensten: ter plaatse, of via 112 als bellen lukt.
+Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Poolse overheid: Safety Handbook (Engelse versie)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Nationaal Crisiscentrum: Informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie)
 
-### Huisdieren en dieren
+## Vooraf klaarleggen
 
-- Leg voor je huisdier klaar: medische papieren en vaccinatiebewijs, een transportbox of kooi, halsband of tuig, een muilkorf, en voer, water en medicatie voor enkele dagen.
-- Laat je dier chippen en zet je contactgegevens op de halsband.
-- Neem in de schuilplaats water, voer en zakjes voor uitwerpselen mee.
-- Heb je landbouwdieren: leg voer en water voor 14 dagen klaar. Kan je ze niet evacueren, verwittig dan de hulpdiensten welke dieren achterblijven.
+- [ ] De beste plek thuis, op het werk en onderweg, en een tweede. Zie [Schuilen per dreiging](/app/gids/schuilen-per-dreiging/).
+- [ ] Eén tas bij de deur: water, eten, licht, radio, geneesmiddelen, verband, papieren, fluitje, deken.
+- [ ] Doorzichtige kleeffolie op de ramen waar je slaapt.
+- [ ] Een oefening in het donker, met iedereen.
+- [ ] Wie haalt de kinderen, en waar vinden we elkaar terug?
+- [ ] Reis je naar een land met luchtalarm: leer het signaal voor begin en einde. Het verschilt per land.
 
-### In de schuilplaats
-
-- Rook niet, maak geen lawaai en steek geen kaarsen aan zonder toestemming. Beweeg zo weinig mogelijk.
-- Volg de berichten op de radio.
-- Bel niet om informatie te vragen. Werkt het netwerk, gebruik dan sms om het net te ontlasten.
-- Verlaat de schuilplaats niet voor het officiële einde van het alarm. Vertrek alleen eerder als de schuilplaats zelf beschadigd is.
-- Blijf na een salvo minstens 10 minuten beschut. De beschieting kan opnieuw beginnen.
-- Kijk wie in je buurt hulp nodig heeft.
-
-Bron: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Bezirksamt Tempelhof-Schöneberg](https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php) · [Bezirksamt Pankow](https://www.berlin.de/ba-pankow/politik-und-verwaltung/beauftragte/katastrophenschutz/artikel.1640880.php) · [MCF: shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Poolse overheid](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-
-## Daarna
-
-**Na een explosie in de buurt.**
-
-- Eigen veiligheid gaat voor.
-- Beschouw de omgeving als gevarenzone. Verlaat ze meteen en help anderen als dat veilig kan. Neem de trap, niet de lift.
-- Hou afstand van beschadigde gebouwen en stofwolken: ongeveer de helft van de oorspronkelijke hoogte van het gebouw.
-- Let op blootliggende kabels, gebroken waterleidingen, gasgeur of gesis. Gebruik geen lucifers of aansteker en ga meteen weg.
-- Reken op nieuwe instortingen.
-- Ga geen ruimtes vol rook binnen. Rookgassen zijn dodelijk. Sluit deuren en ramen naar de brandende ruimte.
-- Trek mensen niet zelf onder het puin uit. Roep hulp, hou de persoon stil en rustig en volg de instructies van de hulpverleners. Graaf niet zelf in ruïnes.
-- Zit je zelf vast onder puin: roep om hulp, maak je ledematen voorzichtig vrij en raak niets aan dat het puin ondersteunt.
-- Bel 112 bij nood. Zeg waar, wat en wie belt, en wacht op vragen. Hou oproepen kort.
-- Lukt bellen niet, laat iemand anders bellen of stuur een omstander om hulp. Laat een slachtoffer alleen als het niet anders kan. Zie Noodnummers in de app, Als bellen niet lukt.
-
-**Niet-ontplofte munitie, verdachte voorwerpen en wrakstukken.**
-
-- Stop. Ga niet dichterbij.
-- Raak het voorwerp niet aan. Verplaats het niet, raap het niet op en kijk niet van dichtbij.
-- Ga langs dezelfde weg terug naar een veilige afstand.
-- Waarschuw de mensen rondom en verwittig de hulpdiensten.
-- Gebruik geen walkietalkie binnen 15 meter van het voorwerp.
-- Markeer de plek niet zelf. Verplaats geen obstakels op een weg of pad.
-- Raak een neergestorte drone of de wrakstukken nooit aan. Meld de plek.
-- In België ruimt de ontmijningsdienst DOVO van Defensie munitie en verdachte pakketten op. DOVO krijgt gemiddeld tien oproepen per dag, vooral voor munitie uit de twee wereldoorlogen.
-
-**Informatie.**
-
-- Controleer informatie in meerdere officiële bronnen. Verspreid geen onbevestigde berichten.
-- Geloof geen berichten over de ineenstorting of overgave van het land.
-- Film en fotografeer geen militairen, militaire voertuigen of belangrijke gebouwen zoals bruggen en stations, en deel er geen beelden van.
-- Deel geen beelden van inslagen of van raketten in de lucht. Deel ook niet waar en wanneer iets insloeg, ook niet in reacties.
-
-Bron: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Poolse overheid](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [Defensie: DOVO](https://www.mil.be/en/our-missions/explosive-ordnance-disposal/) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
-## Niet doen
-
-- Schuil niet in portieken, onder bogen, op trappen aan de buitenkant van een gebouw of met veel glas, of in een kelder van een prefabgebouw.
-- Schuil niet naast of achter auto's of kiosken, en niet bij tankstations, militaire voertuigen of overheidsgebouwen.
-- Gebruik geen lift.
-- Blijf niet staan kijken naar de aanval.
-- Ga niet naar buiten voor het officiële einde van het alarm.
-- Raak geen munitie, verdachte voorwerpen of dronewrakken aan.
-- Film of deel geen inslagen, troepen of verdedigingsacties.
-- Bel niet om informatie te vragen.
-
-Bron: [dovidka.info: combat area](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: Shelter](https://dovidka.info/en/what-is-shelter/) · [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [Poolse overheid](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-
-## Meer informatie
-
-Vooraf te lezen, of als het internet werkt:
-
-- Duitse richtlijnen over schuilen bij explosies: [BBK](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
-- Zweedse richtlijnen over schuilplaatsen en sirenes: [MCF](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/)
-- Oekraïense richtlijnen: [dovidka.info](https://dovidka.info/en/what-is-shelter/)
-- Poolse veiligheidsgids in het Engels: [Safety Handbook](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf)
-- Zie ook de gids **Schuilen per dreiging**, de module **Schuilen** met mogelijke schuilplekken in België, en de kaart **Nucleair alarm**.
-
-Bron: [Nationaal Crisiscentrum: IGC](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Poolse overheid: Safety Handbook (Engelse versie)](https://bip.slaskie.pl/resource/232602/14d_safety_handbook_en.pdf) · [MCF (Zweden): About the warning and information systems](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: een plan bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis) · [TNO: Schuilmogelijkheden bij luchtaanvallen met explosieven (mei 2026)](https://www.tweedekamer.nl/downloads/document?id=2026D56281)

@@ -1,221 +1,151 @@
 ---
-titel: Nucleair alarm
+titel: "Nucleair alarm"
 volgorde: 11
-kort: "Incident in een kerncentrale of andere nucleaire installatie. De overheid vraagt via radio, omroepwagens of BE-Alert om te schuilen."
+kort: "Er is een ongeval in een kerncentrale of een andere nucleaire installatie. Je blijft binnen, sluit de buitenlucht af en wacht tot je hoort dat het veilig is."
 stappen:
-  - "Ga binnen en blijf binnen. Dat is de beste bescherming."
+  - "Ga meteen het dichtstbijzijnde gebouw binnen en blijf binnen. Dat is de beste bescherming."
   - "Sluit ramen, deuren en de luchtinlaat van de schouw. Zet ventilatie, verwarming en airco uit."
-  - "Ga naar een centrale kamer op het gelijkvloers, weg van ramen."
-  - "Laat kinderen op school of in de opvang. Ze volgen daar dezelfde aanbevelingen."
-  - "Was je buiten toen de wolk voorbijkwam: trek je kleren uit, stop ze in een plastic zak en neem een douche."
-  - "Luister naar de radio, op batterijen of met een slinger als de stroom uitvalt, en let op omroepwagens van de politie. Werkt het netwerk, volg dan ook BE-Alert en crisiscentrum.be. Bel niet om informatie te vragen. Bel 112 alleen bij een medisch noodgeval."
-  - "Neem jodium alleen als de overheid het zegt. Evacueer alleen op bevel."
+  - "Ga in een centrale kamer op het gelijkvloers zitten, weg van ramen. Neem water, eten, een emmer als toilet en de radio mee."
+  - "Was je buiten toen de wolk voorbijkwam: trek je kleren uit voor je bij de anderen komt, stop ze in een plastic zak, zet die buiten en was je met zeep."
+  - "Laat kinderen op school of in de opvang. Ze schuilen daar op dezelfde manier."
+  - "Luister naar de radio op batterijen of met een slinger en let op omroepwagens van de politie. Neem jodium alleen als de overheid het zegt."
+  - "Blijf binnen tot de overheid zegt dat het veilig is of dat je moet vertrekken."
 niet:
   - "Neem nooit jodiumtabletten op eigen initiatief."
   - "Evacueer nooit op eigen initiatief."
-  - "Eet geen groenten uit de moestuin tot de overheid zegt dat het veilig is."
+  - "Eet geen groenten uit de tuin en drink geen regenwater tot de overheid zegt dat het veilig is."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: incident in een kerncentrale"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale
-  - naam: "Nucleairrisico.be: wat kan jij doen"
-    url: https://www.nucleairrisico.be/nl/wat-kan-jij-doen
-  - naam: "Nucleairrisico.be: schuilen, de beste bescherming"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming
-  - naam: "Nucleairrisico.be: jezelf ontsmetten"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten
-  - naam: "Nucleairrisico.be: bescherming van de voedselketen"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen
-  - naam: "Nucleairrisico.be: evacuatie"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/evacuatie
-  - naam: "Nucleairrisico.be: jodiumtabletten, voor wie"
-    url: https://www.nucleairrisico.be/nl/jodiumtabletten/voor-wie
-  - naam: "Nucleairrisico.be: jodiumtabletten, wanneer innemen"
-    url: https://www.nucleairrisico.be/nl/jodiumtabletten/wanneer-innemen
-  - naam: "Nucleairrisico.be: veelgestelde vragen"
-    url: https://www.nucleairrisico.be/nl/faq
-  - naam: "Nationaal Crisiscentrum: schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
-  - naam: "Nationaal Crisiscentrum: noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "BE-Alert: verwittigd waar je ook bent"
-    url: https://www.be-alert.be/en/notified-wherever-you-are
-  - naam: "Ready.gov: Radiation Emergencies"
-    url: https://www.ready.gov/radiation
-  - naam: "Nucleairrisico.be: waarschuwen en beschermen van de bevolking"
-    url: https://nucleairrisico.be/nl/wat-doet-de-overheid/waarschuwen-en-beschermen-van-de-bevolking
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
-  - naam: "Nationaal Crisiscentrum: een plan bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Nationaal Crisiscentrum: Incident in een kerncentrale"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale"
+  - naam: "Nucleair risico: Schuilen, de beste bescherming"
+    url: "https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming"
+  - naam: "Nucleair risico: Bescherming van de voedselketen"
+    url: "https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen"
+  - naam: "Nucleair risico: veelgestelde vragen"
+    url: "https://nucleairrisico.be/nl/faq"
+  - naam: "Nucleair risico: Jezelf ontsmetten"
+    url: "https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten"
+  - naam: "CDC: Decontamination for yourself and others"
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html"
+  - naam: "oesterreich.gv.at: Verhalten bei radiologischen Notfällen"
+    url: "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321"
+  - naam: "CDC: What to do, stay inside"
+    url: "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html"
+  - naam: "CDC: Food, drinking water and medicine safety"
+    url: "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html"
+  - naam: "Ready.gov: Radiation emergencies"
+    url: "https://www.ready.gov/radiation"
+  - naam: "Nucleair risico: Wanneer innemen"
+    url: "https://nucleairrisico.be/nl/jodiumtabletten/wanneer-innemen"
+  - naam: "WHO: Radioactivity in food after a nuclear emergency"
+    url: "https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency"
+  - naam: "Nucleair risico: Evacuatie"
+    url: "https://nucleairrisico.be/nl/wat-kan-jij-doen/evacuatie"
+  - naam: "CDC: How to self-decontaminate after a radiation emergency"
+    url: "https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
+  - naam: "Nucleair risico: Jodiumtabletten"
+    url: "https://nucleairrisico.be/nl/jodiumtabletten"
 ---
 
-## Herkennen
+Radioactieve stoffen zie, ruik en voel je niet. Je weet het door een bericht: via de radio, een omroepwagen van de politie, een buur of, als het netwerk werkt, een sms. Tussen de eerste tekenen van een probleem en de eerste uitstoot zitten meestal verschillende uren. Gebruik die tijd.
 
-**Hoe je gewaarschuwd wordt.** De overheid verwittigt je via radio en tv en via omroepwagens van de politie. Werkt het netwerk, dan ook via BE-Alert (sms, e-mail of telefoonoproep), sociale media, de officiële websites en een informatienummer. Wie geen vaste telefoon of gsm heeft, krijgt de informatie via de andere kanalen. Bij een groot noodgeval stuurt de overheid een Alert-SMS naar iedereen die met een gsm in de getroffen zone is. Daarvoor hoef je niet ingeschreven te zijn.
+## Wat valt weg
 
-Valt de stroom uit, dan blijf je met een radio op batterijen of een opwindbare radio op de hoogte.
+- **Naar buiten gaan.** Reken op een dag binnen, soms langer.
+- **Verse lucht, verwarming en airco.** Alles wat buitenlucht aanzuigt, gaat uit.
+- **Je tuin, je regenput en melk van eigen dieren.** Wat na de wolk buiten stond, eet of drink je niet.
+- **Bellen.** Het net raakt overbelast. Bel alleen 112 bij een medisch noodgeval. Lukt dat niet, zie [Noodnummers](/app/noodnummers/).
 
-**Wat er kan gebeuren.** Bij een nucleair noodgeval kunnen radioactieve stoffen vrijkomen, waaronder radioactief jodium. Een noodgeval kan beginnen met een dreigingsfase, nog voor er iets vrijkomt. Er komt ook niet altijd jodium vrij.
+Bron: [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleair risico: Schuilen, de beste bescherming](https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming) · [Nucleair risico: Bescherming van de voedselketen](https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq)
 
-**Welke maatregelen de overheid kan nemen.** Afhankelijk van de toestand vraagt de overheid een of meer van deze maatregelen:
+## Eerste uren
 
-- schuilen: de beste manier om jezelf te beschermen;
-- jezelf ontsmetten als je buiten was;
-- stabiel jodium innemen;
-- de voedselketen beschermen;
-- uitzonderlijk: een bepaalde zone evacueren.
+**Voor de wolk er is.** Doe dit alleen zolang de radio zegt dat er tijd is:
 
-Bron: [Nucleairrisico.be: wat kan jij doen](https://www.nucleairrisico.be/nl/wat-kan-jij-doen) · [Nucleairrisico.be: FAQ](https://www.nucleairrisico.be/nl/faq) · [Nucleairrisico.be: wanneer innemen](https://www.nucleairrisico.be/nl/jodiumtabletten/wanneer-innemen) · [Nucleairrisico.be: waarschuwen en beschermen](https://nucleairrisico.be/nl/wat-doet-de-overheid/waarschuwen-en-beschermen-van-de-bevolking) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [BE-Alert](https://www.be-alert.be/en/notified-wherever-you-are)
+1. Haal mensen, huisdieren, speelgoed en was binnen.
+2. Koppel de regenpijp los van je regenput of dek de put af.
+3. Vul flessen, potten en het bad met kraanwater.
+4. Haal eten, kleren en dekens uit de garage of het tuinhuis.
+5. Dek voer voor dieren af met plastic en zet vee op stal.
 
-## Voorbereiden
+**Zodra je moet schuilen:**
 
-- **Ken je zone.** Kijk vooraf op nucleairrisico.be of je in een nucleaire noodplanningszone woont, werkt of naar school gaat.
-- **Schrijf je in op BE-Alert.** Voeg ook het adres van je werk, de school van je kinderen of een kwetsbaar familielid toe.
-- **Volg de officiële kanalen** van je gemeente, je gouverneur en het Nationaal Crisiscentrum op sociale media. Ze werken alleen als het netwerk werkt.
-- **Maak een noodplan** voor je gezin, bijvoorbeeld met het model van het Nationaal Crisiscentrum (crisiscentrum.be, "Maak een plan"). Zorg dat je een lijst met contactpersonen, adressen en telefoonnummers op papier hebt.
-- **Maak een noodpakket** voor minstens 3 dagen: drinkwater (3 tot 10 liter per persoon per dag, waarvan 1,5 tot 2 liter om te drinken), houdbaar eten dat geen water, gas of elektriciteit nodig heeft, een blikopener, een radio op batterijen of met een slinger, een zaklamp, je noodzakelijke medicatie en een opgeladen powerbank. Bewaar het op een droge plek.
-- **Kies je schuilkamer:** een centrale kamer op het gelijkvloers, weg van ramen.
+1. Sluit ramen, deuren, de schouw, de open haard en de dampkap.
+2. Zet ventilatie, verwarming en airco uit.
+3. Leg vochtige doeken tegen de onderkant van de deuren.
+4. Ga naar een centrale kamer op het gelijkvloers. Hoe meer muren tussen jou en buiten, hoe beter.
+5. Laat binnenlopen wie buiten staat. Buitenste laag kleren en schoenen eerst uit, in een zak.
 
-**Jodiumtabletten in huis.**
+**Kom je van buiten,** ga dan binnen langs een kamer die je niet gebruikt. Alleen al de buitenste laag kleren uittrekken haalt tot 90 procent van het radioactieve stof weg. Hoe je je wast, ook zonder douche, staat in [Nucleair ongeval, schuilen en straling](/app/gids/nucleair-schuilen-en-straling/).
 
-- Woon je binnen ongeveer 20 km van een nucleaire installatie (10 km rond IRE in Fleurus), hou dan jodiumtabletten in huis.
-- In heel België wordt een doos aangeraden voor gezinnen met kinderen en jongeren tot 18 jaar, en voor zwangere vrouwen en vrouwen die borstvoeding geven.
-- Volwassenen van 18 tot 40 jaar zijn minder gevoelig. Zij krijgen het advies om jodium te nemen alleen als de overheid het uitdrukkelijk zegt.
-- Voor wie ouder is dan 40 zijn de tabletten meestal minder geschikt: het risico op schildklierkanker daalt met de leeftijd, en het risico op bijwerkingen stijgt. Wie ouder is dan 40 en dicht bij een installatie woont, haalt toch tabletten bij de apotheker. Bespreek het gebruik met je huisarts.
-- Je haalt de tabletten gratis bij de apotheek. Inwoners van de zones kunnen ze ophalen met hun eID.
-- Bewaar de bijsluiter in de doos. Twijfel je over allergieën of een ziekte, vraag het dan aan je arts of apotheker.
+**In de auto:** ga het dichtstbijzijnde gebouw binnen. Is er geen, parkeer dan veilig of rij weg, haaks op de wind. Ramen dicht, ventilatie uit, radio aan.
 
-Bron: [Nationaal Crisiscentrum: kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleairrisico.be: wat kan jij doen](https://www.nucleairrisico.be/nl/wat-kan-jij-doen) · [Nucleairrisico.be: voor wie](https://www.nucleairrisico.be/nl/jodiumtabletten/voor-wie) · [Nucleairrisico.be: FAQ](https://www.nucleairrisico.be/nl/faq) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: een plan bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis)
+Bron: [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleair risico: Schuilen, de beste bescherming](https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming) · [Nucleair risico: Jezelf ontsmetten](https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)
 
-## Tijdens
+## Eerste dagen
 
-**Wat schuilen precies betekent.** Je gaat het dichtstbijzijnde gebouw binnen en blijft daar tot je bericht krijgt dat het veilig is. Muren en plafonds houden straling en radioactieve deeltjes beter tegen dan ramen. Een gebouw beschermt beter dan een auto.
+- **Hoe lang.** Schuilen duurt in principe hoogstens 24 uur. Bij een lange uitstoot komt er langs kieren toch radioactief stof binnen. De overheid kan dan vragen om te vertrekken.
+- **Je hoort niets.** Blijf minstens 24 uur binnen. Probeer elk uur kort de radio, ook die van de auto als de garage aan het huis vastzit. Vraag door een gesloten raam aan buren wat zij weten. Wat je doet als er ook daarna geen bericht komt, staat in [de gids](/app/gids/nucleair-schuilen-en-straling/).
+- **Eten.** Alles wat binnen stond, is veilig, ook uit de koelkast. Verpakkingen van buiten veeg je eerst af met een vochtige doek. Stop die doek in een zak.
+- **Drinken.** Flessenwater en gesloten dranken eerst. Reken op 3 liter per persoon per dag. Koken haalt radioactieve stoffen niet uit water.
+- **Lucht.** Wordt iemand suf of krijgt hij hoofdpijn, zet dan de deur naar de rest van het huis open. Steek geen kaarsen, kookvuur of barbecue aan.
+- **Vroeger naar buiten** ga je alleen bij brand, een gaslek, instorting of een ernstige verwonding.
+- **Jodium.** Alleen op bevel. Heb je geen tabletten, blijf dan binnen en ga ze niet meer halen. Zie [Jodiumtabletten](/app/gids/jodium/).
 
-### Thuis
+Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Nucleair risico: Bescherming van de voedselketen](https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen) · [Nucleair risico: Wanneer innemen](https://nucleairrisico.be/nl/jodiumtabletten/wanneer-innemen)
 
-1. Blijf binnen. Ga niet naar buiten.
-2. Sluit alle ramen en deuren.
-3. Sluit ook andere openingen: de luchtinlaat van de schouw, een open haard en de dampkap.
-4. Zet ventilatie, verwarming en airco uit.
-5. Dicht de onderkant van deuren af met vochtige doeken. Zorg dat er toch nog wat lucht circuleert, zodat je niet onwel wordt.
-6. Ga naar een centrale kamer op het gelijkvloers, weg van ramen.
-7. Haal huisdieren binnen.
-8. Volg de instructies van de overheid via de radio of tv en let op omroepwagens van de politie. Werkt het netwerk, volg dan ook BE-Alert en de officiële websites.
-9. Bel niet om informatie te vragen. Bel alleen bij een medisch noodgeval (112). Overbodige oproepen overbelasten het net. Lukt bellen niet, zie Noodnummers, Als bellen niet lukt. Werkt het netwerk, verwittig anderen dan met sms, WhatsApp of Signal.
+## Langer dan drie dagen
 
-**Hoe lang.** Schuilen duurt in principe hoogstens 24 uur. Duurt de uitstoot langer, dan kunnen radioactieve deeltjes stilaan binnendringen langs kieren en roosters. De overheid kan dan een evacuatie van bepaalde zones bevelen. Verlaat je schuilplek niet eerder, tenzij bij direct gevaar, zoals brand, een gaslek of een ernstige verwonding.
+Het schuilen is dan meestal voorbij, maar het stof ligt er nog. Vanaf nu gaat het om wat je eet, drinkt en mee naar binnen brengt.
 
-**Eten en drinken tijdens het schuilen.** Eten en drinken dat binnen stond, is veilig. Gesloten verpakkingen van buiten kun je gebruiken als je ze eerst afveegt met een vochtige doek. Stop die doek in een plastic zak, weg van mensen en dieren. Eet niets uit de moestuin en niets dat onbedekt buiten stond.
+- Eet uit blik, pak en voorraadkast. Niets uit de tuin, geen wild, geen paddenstoelen, geen vis uit de streek.
+- Drink geen regenwater, water uit een open put of oppervlaktewater.
+- Laat schoenen en jas buiten de leefruimte en was je handen en haar vaak.
+- Maak nat schoon, niet met een bezem.
 
-### Buiten of onderweg
+Alles daarover staat in [Na de wolk](/app/gids/na-de-wolk/).
 
-- Ga zo snel mogelijk het dichtstbijzijnde gebouw binnen en sluit ramen en deuren.
-- Was je buiten toen de wolk voorbijkwam, ga dan binnen via een ruimte die je niet gebruikt. Ontsmet jezelf daar, voor je bij de anderen komt:
-  1. Trek je kleren uit. Doe dat rustig, zodat stof niet loskomt. Raak je ogen, neus en mond niet aan.
-  2. Stop de kleren in een plastic zak en zet de zak buiten.
-  3. Neem een douche en was je met zeep.
-  4. Kan je niet douchen, veeg dan je huid en haar af met een vochtig doekje of een natte doek. Gebruik geen schoonmaakdoekjes voor het huishouden op je huid. Handgel beschermt niet tegen radioactieve stoffen.
-  5. Trek schone kleren aan en drink voldoende.
-- Alleen al de bovenste laag kleding uittrekken kan tot 90 procent van het radioactieve stof verwijderen.
-- De overheid kan een opvangcentrum inrichten voor ontsmetting en een medische controle.
+Bron: [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency) · [Nucleair risico: Bescherming van de voedselketen](https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)
 
-### In de auto
+## Wie extra hulp nodig heeft
 
-- Ben je dicht bij huis, werk of een openbaar gebouw, ga dan meteen binnen.
-- Lukt dat niet, parkeer dan op een veilige plek of rij weg van de installatie, haaks op de windrichting.
-- Zet de motor af als je stilstaat, sluit de ramen en zet ventilatie en airco uit.
-- Rij rustig en volg de verkeersregels.
-- Luister naar de radio.
-- Blijf waar je bent tot de overheid zegt dat je mag vertrekken. Volg de politie, omleidingen en afgesloten wegen.
+- **Kinderen op school of in de opvang.** Ga ze niet halen. Je brengt jezelf en hen in de wolk. Spreek vooraf af wie ze daarna ophaalt.
+- **Zwangere vrouwen, kinderen en jongeren** zijn het gevoeligst voor radioactief jodium. Zij horen het eerst binnen te zitten.
+- **Wie zorg of toestellen nodig heeft.** Leg geneesmiddelen voor minstens drie dagen in de schuilkamer. Neem ze gewoon verder.
+- **Huisdieren.** Haal ze binnen. Was een dier buiten, borstel de vacht zacht uit en was het met water en zeep.
+- **Buren die alleen wonen.** Verwittig hen voor de wolk er is, of laat hen bij jou schuilen.
 
-### Op het werk of op school
+Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-- Het schuiladvies geldt ook op het werk. Blijf binnen.
-- Laat kinderen op school of in de opvang. Ze volgen daar dezelfde aanbevelingen. Scholen hebben een intern noodplan en houden de kinderen onder toezicht.
-- Ga ze niet ophalen. Je veroorzaakt files, hindert de hulpdiensten en stelt jezelf en je kinderen bloot aan de radioactieve wolk.
-- De school laat via haar eigen kanalen weten hoe en wanneer je je kind kunt ophalen.
-- Wordt er geëvacueerd, dan organiseert de lokale overheid het vervoer van de kinderen naar verzamelpunten, tenzij anders gemeld.
+## Als het voorbij is
 
-### Kinderen
+- Ga pas naar buiten en open de ramen pas als de overheid zegt dat het veilig is.
+- Moet je vertrekken: sluit water, gas en elektriciteit af, neem papieren, geneesmiddelen, water en eten mee en hang een rode doek aan de voordeur. Zo weten de hulpdiensten dat er niemand meer binnen is.
+- Stond de auto buiten, open de deur dan met een doek en raak de buitenkant niet aan. Ramen dicht, ventilatie uit.
+- Ga pas terug als de overheid het zegt.
 
-- Kinderen en jongeren tot 18 jaar zijn het gevoeligst voor radioactief jodium. Voor hen wordt een doos jodiumtabletten aangeraden.
-- Schuilen is voor elke leeftijd de beste bescherming, ook als je geen tabletten hebt.
-
-### Kwetsbare personen
-
-- Zwangere vrouwen en vrouwen die borstvoeding geven, horen bij de groep voor wie jodiumtabletten worden aangeraden. Neem ze alleen in als de overheid het zegt.
-- Ben je ziek of gewond, volg dan de instructies over waar je medische zorg krijgt. Bel 112 bij een medisch noodgeval. Lukt dat niet, laat een huisgenoot of buur bellen of hulp vragen (zie Noodnummers, Als bellen niet lukt).
-
-### Huisdieren en dieren
-
-- Haal huisdieren en hulphonden binnen.
-- Een dier dat buiten was na het voorbijtrekken van de wolk, borstel je zacht en was je met water en zeep, als dat kan.
-- De overheid kan een graasverbod opleggen. Melkkoeien en andere grazers moeten dan op stal, zodat hun melk en vlees niet besmet raken.
-- Bij een evacuatie gaan mensen voor dieren. Met eigen vervoer mag je je huisdier meenemen als dat kan. Op openbaar vervoer zijn huisdieren meestal niet toegelaten.
-- Vee wordt alleen geëvacueerd als er te weinig stalruimte is, de zone klein genoeg is en het kan zonder besmettingsrisico.
-
-### Jodiumtabletten
-
-- Neem jodiumtabletten nooit op eigen initiatief. Neem ze alleen als de overheid het uitdrukkelijk zegt.
-- De overheid bepaalt wanneer. Het advies kan gelden voor bepaalde zones of groepen.
-- Stabiel jodium helpt alleen als er radioactief jodium vrijkomt. Het verzadigt de schildklier, zodat die geen radioactief jodium meer opneemt.
-- Jodium beschermt niet tegen andere radioactieve stoffen. Schuilen blijft nodig en gaat voor, zeker als je geen tabletten in huis hebt.
-- De hoeveelheid hangt af van je leeftijd. Volg de bijsluiter.
-- Eén inname is vaak genoeg. De bescherming duurt minstens 24 uur.
-
-### Evacuatie
-
-- Evacuatie is de meest uitzonderlijke maatregel. Evacueer nooit op eigen initiatief.
-- Evacuatie gebeurt niet terwijl de wolk voorbijtrekt. Ze kan preventief gebeuren, voor de uitstoot de zone bereikt, of later, na het schuilen.
-- Moet je vertrekken: blijf kalm, sluit water, gas en elektriciteit af en neem het minimum mee: identiteitskaart, geld, enkele flessen water, gsm en lader.
-- Volg de aangeduide routes en verzamelpunten. Wie, waarheen en hoe wordt op het moment zelf meegedeeld, onder meer via de radio en omroepwagens van de politie.
-- De politie zet een veiligheidszone af. Een geëvacueerde zone mag je niet meer in.
-
-Bron: [Nucleairrisico.be: schuilen](https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming) · [Nucleairrisico.be: FAQ](https://www.nucleairrisico.be/nl/faq) · [Nucleairrisico.be: ontsmetten](https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten) · [Nucleairrisico.be: wanneer innemen](https://www.nucleairrisico.be/nl/jodiumtabletten/wanneer-innemen) · [Nucleairrisico.be: voor wie](https://www.nucleairrisico.be/nl/jodiumtabletten/voor-wie) · [Nucleairrisico.be: evacuatie](https://nucleairrisico.be/nl/wat-kan-jij-doen/evacuatie) · [Nucleairrisico.be: voedselketen](https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen) · [Nationaal Crisiscentrum: schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nucleairrisico.be: waarschuwen en beschermen](https://nucleairrisico.be/nl/wat-doet-de-overheid/waarschuwen-en-beschermen-van-de-bevolking) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [Ready.gov](https://www.ready.gov/radiation)
-
-## Daarna
-
-- Ga pas naar buiten als de overheid meldt dat het veilig is.
-- Ben je geëvacueerd, ga dan pas terug als de lokale overheid het zegt.
-- Er kan medisch advies volgen. Volg de radio en, als het netwerk werkt, de officiële kanalen.
-- De overheid kan maatregelen nemen voor de voedselketen:
-  - het gebruik van verse gewassen beperken of verbieden, ook uit je moestuin;
-  - het gebruik van drinkwater en oppervlaktewater verbieden;
-  - afraden om gewassen te besproeien met regenwater;
-  - melk uit niet-commerciële bron, bijvoorbeeld van eigen dieren, verbieden;
-  - een graasverbod opleggen.
-- Eet niets uit je tuin tot de overheid zegt dat het veilig is.
-- Zorg ook voor je mentale gezondheid. Praat met iemand als je overstuur bent.
-
-Bron: [Nationaal Crisiscentrum: kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleairrisico.be: voedselketen](https://nucleairrisico.be/nl/wat-kan-jij-doen/bescherming-van-de-voedselketen) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Ready.gov](https://www.ready.gov/radiation)
+Bron: [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleair risico: Evacuatie](https://nucleairrisico.be/nl/wat-kan-jij-doen/evacuatie) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq)
 
 ## Niet doen
 
-- Neem nooit jodiumtabletten op eigen initiatief.
-- Evacueer nooit op eigen initiatief.
-- Haal je kinderen niet op van school of opvang.
-- Bel niet om informatie te vragen. Luister naar de radio.
-- Ga niet naar buiten om te kijken of om boodschappen te doen.
-- Laat ventilatie of airco niet aan staan.
-- Eet niets uit de moestuin en niets dat onbedekt buiten stond.
-- Besproei je tuin niet met regenwater zolang de overheid dat afraadt.
+- Niet naar buiten om te kijken, te kopen of iemand te halen.
+- Niet naar de apotheek nadat er gezegd is dat je jodium moet nemen.
+- Geen ventilatie, airco of dampkap aan.
+- Geen huishoudelijke reinigingsdoekjes op je huid en geen conditioner in je haar: die houdt stof vast.
 
-Bron: [Nationaal Crisiscentrum: kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nucleairrisico.be: FAQ](https://www.nucleairrisico.be/nl/faq) · [Ready.gov](https://www.ready.gov/radiation)
+Bron: [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [CDC: How to self-decontaminate after a radiation emergency](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-Vooraf te lezen, of als het internet werkt:
+- Een radio op batterijen of met een slinger, en reservebatterijen.
+- Water, eten en geneesmiddelen in een binnenkamer. Zie [Noodvoorraad](/app/gids/noodvoorraad/).
+- Per persoon een stel reservekleren en een stevige vuilniszak.
+- Tape, plastic folie en doeken.
+- Jodiumtabletten, als je tot de doelgroep behoort.
+- Weet hoe je de ventilatie uitzet en hoe ver je van een installatie woont: [Zones en afstand](/app/nucleair/).
 
-- Zones, jodium en aanbevelingen: [nucleairrisico.be](https://www.nucleairrisico.be/nl/wat-kan-jij-doen)
-- Risico en maatregelen: [Nationaal Crisiscentrum: incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale)
-- Federaal Agentschap voor Nucleaire Controle (FANC): [fanc.be](https://fanc.fgov.be/nl)
-- Meetnet voor straling: [telerad.be](https://telerad.be)
-- Zie ook de module **Nucleair** voor de sites, de zones en de afstand tot jouw adres, en de gids **Schuilen per dreiging**.
-
-Bron: [Nationaal Crisiscentrum: kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nucleair risico: Jodiumtabletten](https://nucleairrisico.be/nl/jodiumtabletten)

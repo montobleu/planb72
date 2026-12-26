@@ -1,319 +1,220 @@
 ---
-titel: Accident nucléaire, mise à l'abri et rayonnement
+titel: "Accident nucléaire, mise à l'abri et rayonnement"
 module: nucleair
 volgorde: 1
-kort: "Ce qui se passe lors d'un accident nucléaire, les zones belges, comment vous mettre à l'abri, comment vous décontaminer et que faire de la nourriture, des animaux et des enfants."
+kort: "Rester un jour ou plus à l'intérieur après un accident dans une centrale nucléaire : la meilleure pièce, empêcher l'air d'entrer, se décontaminer avec ou sans douche, l'eau, la nourriture et que faire si aucun message n'arrive."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Centre de crise National : Incident dans une centrale nucléaire"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire
-  - naam: "Centre de crise National : fiches de presse plan d'urgence nucléaire (2021)"
-    url: https://centredecrise.be/sites/default/files/documents/files/2021-04/fr_fiches_confpresse.pdf
-  - naam: "Centre de crise National : Se mettre à l'abri"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri
-  - naam: "Centre de crise National : brochure Samen voorbereid (Préparés ensemble)"
-    url: https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf
-  - naam: "Centre de crise National : Un kit d'urgence chez vous"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
-  - naam: "Centre de crise National : Perturbation de l'infrastructure numérique"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales
-  - naam: "112.be : Questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
-  - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
   - naam: "Risque nucléaire : Se mettre à l'abri, la meilleure protection"
-    url: https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection
-  - naam: "Risque nucléaire : Se décontaminer"
-    url: https://risquenucleaire.be/fr/que-pouvez-vous-faire/se-decontaminer
-  - naam: "Risque nucléaire : Protection de la chaîne alimentaire"
-    url: https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire
-  - naam: "Risque nucléaire : Évacuation"
-    url: https://risquenucleaire.be/fr/que-pouvez-vous-faire/evacuation
-  - naam: "Risque nucléaire : Zones de planification d'urgence"
-    url: https://risquenucleaire.be/fr/que-font-les-autorites/zones-de-planification-durgence
-  - naam: "Risque nucléaire : Zones de planification d'urgence nucléaire (carte)"
-    url: https://risquenucleaire.be/fr/zones-de-planification-durgence-nucleaire
-  - naam: "Risque nucléaire : Sites nucléaires"
-    url: https://risquenucleaire.be/fr/risque-nucleaire/sites-nucleaires
-  - naam: "Risque nucléaire : Radioactivité et exposition"
-    url: https://risquenucleaire.be/fr/risque-nucleaire/radioactivite-exposition
-  - naam: "Risque nucléaire : Alerter et protéger la population"
-    url: https://risquenucleaire.be/fr/que-font-les-autorites/alerte-et-protection-de-la-population
+    url: "https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection"
+  - naam: "Centre de crise National : Incident dans une centrale nucléaire"
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire"
   - naam: "Risque nucléaire : questions fréquentes"
-    url: https://risquenucleaire.be/fr/faq
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
-  - naam: "Suomi.fi: Radiation hazards"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards
-  - naam: "Kanton Aargau: KKW-Störfall"
-    url: https://www.ag.ch/de/themen/sicherheit/bevoelkerungsschutz/verhaltensempfehlungen/kkw-stoerfall
-  - naam: "OMS : Radiation and health"
-    url: https://www.who.int/news-room/questions-and-answers/item/radiation-and-health
-  - naam: "OMS : Radioactivity in food after a nuclear emergency"
-    url: https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency
-  - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
-  - naam: "CDC: What to do, get inside"
-    url: https://cdc.gov/radiation-emergencies/response/get-inside.html
+    url: "https://risquenucleaire.be/fr/faq"
+  - naam: "CDC: What to do, stay inside"
+    url: "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html"
+  - naam: "US Army FM 21-76 Survival Manual"
+    url: "https://archive.org/details/fm-21-76-survival-manual"
   - naam: "CDC: Decontamination for yourself and others"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html"
+  - naam: "CDC: Food, drinking water and medicine safety"
+    url: "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html"
+  - naam: "Ready.gov: Radiation emergencies"
+    url: "https://www.ready.gov/radiation"
+  - naam: "oesterreich.gv.at: Verhalten bei radiologischen Notfällen"
+    url: "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321"
+  - naam: "Risque nucléaire : Se décontaminer"
+    url: "https://risquenucleaire.be/fr/que-pouvez-vous-faire/se-decontaminer"
   - naam: "CDC: How to self-decontaminate after a radiation emergency"
-    url: https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html
+    url: "https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html"
+  - naam: "Ready.gov: Nuclear detonation safety, food, drinking water and medicine"
+    url: "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf"
+  - naam: "Risque nucléaire : Protection de la chaîne alimentaire"
+    url: "https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire"
+  - naam: "Risque nucléaire : Évacuation"
+    url: "https://risquenucleaire.be/fr/que-pouvez-vous-faire/evacuation"
+  - naam: "OMS : Radioactivity in food after a nuclear emergency"
+    url: "https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency"
+  - naam: "Risque nucléaire : Radioactivité et exposition"
+    url: "https://risquenucleaire.be/fr/risque-nucleaire/radioactivite-exposition"
+  - naam: "Risque nucléaire : Zones de planification d'urgence"
+    url: "https://risquenucleaire.be/fr/que-font-les-autorites/zones-de-planification-durgence"
+  - naam: "Centre de crise National : fiches de presse plan d'urgence nucléaire (2021)"
+    url: "https://centredecrise.be/sites/default/files/documents/files/2021-04/fr_fiches_confpresse.pdf"
+  - naam: "Risque nucléaire : Sites nucléaires"
+    url: "https://risquenucleaire.be/fr/risque-nucleaire/sites-nucleaires"
+  - naam: "Centre de crise National : Un kit d'urgence chez vous"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
+  - naam: "Risque nucléaire : Comprimés d'iode"
+    url: "https://risquenucleaire.be/fr/comprimes-diode"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Ce qui se passe lors d'un accident nucléaire
+Les poussières radioactives nuisent de deux façons : elles irradient le corps de l'extérieur, et elles font du tort si vous les respirez, les mangez ou les buvez. Rester à l'intérieur protège des deux. Pour une arme nucléaire, d'autres règles valent : voyez [Arme nucléaire, bombe sale et incident radiologique](/fr/app/gids/kernwapen-en-radiologisch/).
 
-Une centrale nucléaire utilise du combustible nucléaire pour produire de la vapeur et générer de l'électricité. Lors d'un incident, la chaleur et la pression augmentent. La vapeur peut alors s'échapper de la centrale avec des substances radioactives.
+## Tout de suite : entrer et fermer
 
-Dans le scénario grave de l'analyse nationale des risques de la Belgique, des dommages au combustible entraînent une fusion partielle du cœur, les systèmes de confinement font défaut et beaucoup de substances radioactives non filtrées sont rejetées. Dans ce scénario, les substances ne sont rejetées que 24 heures ou quelques jours après l'incident, sur une longue période. Dans la plupart des scénarios d'accident, plusieurs heures s'écoulent entre les premiers signes d'un problème et le premier rejet. Les autorités utilisent ce temps pour alerter et distribuer des comprimés d'iode.
+1. Entrez dans le bâtiment le plus proche. Un bâtiment protège mieux qu'une voiture.
+2. Fermez les fenêtres et les portes.
+3. Coupez la ventilation, la climatisation, le chauffage, la hotte et le sèche-linge.
+4. Fermez l'arrivée d'air de la cheminée et le clapet du feu ouvert. S'il n'y a pas de clapet, bouchez l'ouverture avec un sac-poubelle rempli de linges.
+5. Couvrez une fenêtre cassée avec du film plastique et du ruban adhésif.
+6. Posez des linges humides au bas des portes extérieures.
+7. Rentrez les animaux domestiques.
+8. Allumez la radio.
 
-Lors d'un accident, des substances radioactives peuvent être rejetées dans l'air, dans l'eau ou sur le sol. Vous ne pouvez pas voir, sentir, goûter ou ressentir la radioactivité. Seuls des appareils de mesure la détectent.
+**Où vous êtes quand le message arrive**
 
-### Contamination et irradiation
+| Lieu | Ce que vous faites |
+|---|---|
+| Au travail ou dans un magasin | Restez-y |
+| À pied | Entrez dans le bâtiment le plus proche. Couvrez-vous entre-temps la bouche et le nez d'un linge |
+| En voiture, bâtiment à proximité | Entrez tout de suite |
+| En voiture, pas de bâtiment | Garez-vous en lieu sûr ou éloignez-vous perpendiculairement au vent. Moteur coupé à l'arrêt, fenêtres fermées, ventilation coupée |
+| À pied, aucun bâtiment en vue | Éloignez-vous de l'installation jusqu'à trouver un bâtiment accessible. Appelez le 112 si c'est possible |
 
-| Notion | Ce que c'est |
-| --- | --- |
-| Contamination externe | Des substances radioactives se déposent sur la peau, les cheveux ou les vêtements |
-| Contamination interne | Des substances radioactives entrent dans le corps par l'air inhalé ou par de la nourriture contaminée |
-| Irradiation | Une source radioactive rayonne à distance sur votre corps, sans contact direct |
+Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html)
 
-Les risques pour la population sont principalement des risques à long terme : cancer et anomalies génétiques. C'est la probabilité de complications, et non leur gravité, qui augmente avec la dose. Des symptômes spécifiques comme des vomissements, des brûlures et une chute massive des cheveux n'apparaissent qu'après une exposition massive. On ne s'y attend en principe que chez les travailleurs de l'installation et éventuellement chez les intervenants. Le grand public ne reçoit probablement pas une dose assez élevée pour des effets aigus.
+## Le meilleur endroit de la maison
 
-Source : [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire) · [Risque nucléaire : Radioactivité et exposition](https://risquenucleaire.be/fr/risque-nucleaire/radioactivite-exposition) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [OMS : Radiation and health](https://www.who.int/news-room/questions-and-answers/item/radiation-and-health)
+- **Une pièce centrale du rez-de-chaussée.** Les murs et les plafonds arrêtent le rayonnement, les fenêtres presque pas.
+- **Chaque couche compte.** Environ 5 cm de brique, 6 cm de béton ou 8 cm de terre réduisent de moitié le rayonnement des poussières déposées dehors. Une couche de plus le réduit encore de moitié. En bois, il faut plus de 22 cm.
+- **Installez-vous au milieu,** le plus loin possible des murs extérieurs et du toit, où les poussières se déposent.
+- **Peu de murs épais dans la maison ?** Placez des armoires pleines de livres, une armoire à provisions remplie ou des bacs de terre contre le mur du côté extérieur. Tout ce qui est lourd aide.
+- **Choisissez une pièce avec de l'eau ou des toilettes à côté** si plusieurs pièces conviennent.
 
-## Les sites et les zones en Belgique
+Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-En Belgique, il y a des centrales nucléaires à Doel et à Tihange, le Centre d'étude de l'énergie nucléaire (SCK CEN) et Belgoprocess à Mol-Dessel, le Joint Research Centre (JRC) à Geel et l'Institut national des Radioéléments (IRE) à Fleurus. Juste de l'autre côté de la frontière se trouvent les centrales nucléaires de Borssele (Pays-Bas) et de Chooz (France). Chooz se trouve à moins de 5 km de la province de Namur, Borssele à environ 15 km de la Flandre orientale.
+## Vivre une journée dans cette pièce
 
-### Zones de planification d'urgence
+- **Air.** Rendez étanche l'extérieur de la maison, pas la pièce elle-même. Laissez la porte du couloir entrouverte. Mal de tête, somnolence ou nausées chez plusieurs personnes à la fois : allez dans un espace plus grand de la maison.
+- **Pas de feu.** Ni bougies, ni réchaud, ni poêle à gaz, ni barbecue. Mangez froid.
+- **Rester au chaud.** Le chauffage est coupé. Superposez les vêtements, posez des couvertures au sol et serrez-vous les uns contre les autres. Plus de détails dans [Chaleur et fraîcheur](/fr/app/gids/warmte-en-koelte/).
+- **Toilettes.** Tant qu'il y a de l'eau dans le réservoir, vous pouvez tirer la chasse. Sinon, un seau avec un sac et un couvercle : voyez [Hygiène et sanitaires](/fr/app/gids/hygiene-en-sanitair/).
+- **Qui entre** dépose d'abord manteau, pantalon et chaussures dans un sac près de la porte.
+- **Les médicaments** se prennent comme d'habitude.
+- **Économiser les piles.** Allumez la radio quelques minutes à chaque heure pile. Laissez un GSM allumé et éteignez les autres.
 
-Dans une zone de planification d'urgence, les autorités et les services de secours préparent à l'avance et en détail les mesures de protection.
+Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq)
 
-| Site | Mise à l'abri | Iode | Évacuation |
-| --- | --- | --- | --- |
-| Doel (centrale nucléaire) | 20 km | 20 km | 10 km |
-| Tihange (centrale nucléaire) | 20 km | 20 km | 10 km |
-| Mol-Dessel (SCK CEN, Belgoprocess) | 20 km | 20 km | 4 km |
-| Fleurus (IRE) | 10 km | 10 km | pas préparée |
-| Borssele (Pays-Bas) | 20 km | 20 km | 10 km |
-| Chooz (France) | 20 km | 20 km | 10 km |
+## Combien de temps rester à l'intérieur
 
-Autour de Fleurus, l'évacuation n'est pas spécifiquement préparée, compte tenu de la taille du site et des scénarios d'accident possibles.
+**Avec un message.** Restez jusqu'à ce que les autorités disent que c'est sûr ou que vous devez partir. En principe, la mise à l'abri dure 24 heures au maximum. Si le rejet se prolonge, tant de poussières entrent par les fentes que l'air de la maison devient à la longue aussi sale que dehors. Mieux vaut alors partir de façon encadrée.
 
-### Zones d'extension
+**Sans aucun message.** Sans radio, téléphone ni voiture avec haut-parleur, vous ne savez pas si le nuage est passé. Faites alors ceci :
 
-Le plan d'urgence nucléaire prévoit aussi des zones d'extension, dans lesquelles les mesures peuvent être étendues sur la base de principes établis : 100 km pour la mise à l'abri et l'iode, 20 km pour l'évacuation autour des centrales nucléaires. La zone de 100 km s'applique aussi autour des centrales nucléaires françaises de Gravelines et de Cattenom. Gravelines se trouve à environ 30 km de la Flandre occidentale, Cattenom à environ 35 km de la province de Luxembourg. Une zone de 100 km couvre presque tout le territoire belge.
+1. Restez à l'intérieur au moins 24 heures.
+2. Essayez entre-temps la radio toutes les heures, aussi une station étrangère. Criez ou écrivez aux voisins par la fenêtre fermée.
+3. Restez ensuite encore à l'intérieur si vous avez de l'eau et de la nourriture. En règle générale, la mise à l'abri ne dure pas plus de deux jours.
+4. Si vous ne savez toujours rien, laissez 1 adulte sortir brièvement pour demander : aux voisins, aux pompiers, à la police ou à la maison communale. Pas un enfant ni une femme enceinte.
+5. Pour cette sortie, mettez des bottes, un manteau à capuche et des gants. Couvrez la bouche et le nez d'un linge ou d'un masque. Touchez le moins possible.
+6. Retirez tout près de la porte, mettez-le dans un sac et lavez-vous.
 
-### La zone au moment même
+**Sortir plus tôt** ne se fait qu'en cas d'incendie, de fuite de gaz, d'effondrement ou de blessure grave. Avoir pris de l'iode n'est pas une raison : il ne protège que la thyroïde.
 
-En situation d'urgence, l'évaluation de la situation détermine la zone des mesures de protection. Elle peut être plus petite ou plus grande que la zone de planification d'urgence. Vérifiez à l'avance si votre commune se trouve dans une zone de planification d'urgence : une carte est disponible à cet effet sur nucleairrisico.be. Les zones n'empêchent personne en dehors de celles-ci de se préparer aussi.
+Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321)
 
-Source : [Risque nucléaire : Sites nucléaires](https://risquenucleaire.be/fr/risque-nucleaire/sites-nucleaires) · [Risque nucléaire : Zones de planification d'urgence](https://risquenucleaire.be/fr/que-font-les-autorites/zones-de-planification-durgence) · [Risque nucléaire : Zones de planification d'urgence nucléaire (carte)](https://risquenucleaire.be/fr/zones-de-planification-durgence-nucleaire) · [Centre de crise National : fiches de presse plan d'urgence nucléaire](https://centredecrise.be/sites/default/files/documents/files/2021-04/fr_fiches_confpresse.pdf) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq)
+## Se décontaminer
 
-## Comment vous êtes alerté
+Faites-le si vous étiez dehors au passage du nuage ou après. Commencez par les vêtements : cela enlève jusqu'à 90 pour cent des poussières.
 
-Si vous êtes à l'abri, vous êtes à l'intérieur, fenêtres et portes fermées. Les informations des autorités arrivent alors surtout par la radio. Les autorités préviennent les riverains via :
+1. Restez dans un endroit dont vous n'avez pas besoin, comme l'entrée ou le garage.
+2. Retirez lentement la couche extérieure, pour ne pas soulever de poussières. Ne touchez pas les yeux, le nez ni la bouche. Mieux vaut découper un pull que le passer sur le visage.
+3. Mettez tout dans un sac en plastique, nouez-le et placez-le dehors, loin des personnes et des animaux.
+4. Mouchez-vous doucement. Essuyez les paupières, les cils et les oreilles avec un linge humide.
+5. Couvrez les petites plaies.
+6. Lavez-vous à l'eau tiède avec beaucoup de savon, d'abord les cheveux et les mains. Ne frottez pas fort et ne grattez pas. Pas d'après-shampoing : il retient les poussières dans les cheveux.
+7. Mettez des vêtements propres et buvez quelque chose.
 
-- **La radio et la télévision.** Prévoyez à l'avance une radio à piles ou une radio à manivelle, de préférence avec DAB+ et FM. Vous pouvez ainsi écouter les médias même en cas de panne de courant.
-- **Des véhicules de police équipés de haut-parleurs** qui circulent dans les rues.
-- **BE-Alert**, si le réseau fonctionne : SMS du numéro 1789, e-mail de no-reply@be-alert.be ou appel vocal du 0477 77 77 55. Inscrivez-vous à l'avance sur be-alert.be. Vous pouvez enregistrer plusieurs adresses, y compris celle de l'école de vos enfants.
-- **Le site web du Centre de crise National ou de la commune et les réseaux sociaux**, si Internet fonctionne.
+**Pas de douche ou pas de pression**
 
-Si vous n'avez pas de téléphone ni de GSM, vous recevez quand même les informations nécessaires : via les véhicules à haut-parleurs, la radio et la télévision. Ne téléphonez pas inutilement, sauf par exemple en cas d'urgence médicale : un réseau surchargé peut perturber les secours.
+- **Avec un seau.** Versez l'eau de haut en bas avec un gobelet : cheveux, visage, mains, puis le reste. Laissez l'eau couler dans une bassine ou un écoulement, pas dans votre seau propre.
+- **Avec peu d'eau.** Lavez seulement les mains, le visage, les cheveux et la peau qui n'était pas couverte.
+- **Sans eau.** Essuyez la peau avec un linge ou du papier humide. Prenez chaque fois un côté propre et essuyez en vous éloignant des yeux et de la bouche. Linges dans un sac, fermé et éloigné.
+- **Sans vêtements propres.** Retirez la couche extérieure, secouez-la ou brossez-la dehors, remettez-la et lavez-vous de nouveau les mains et le visage.
 
-Source : [Risque nucléaire : Alerter et protéger la population](https://risquenucleaire.be/fr/que-font-les-autorites/alerte-et-protection-de-la-population) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)
+L'eau du robinet convient pour se laver, même si vous ne pouvez pas la boire. Le gel pour les mains n'enlève pas les poussières radioactives. Si vous aidez quelqu'un, portez des gants et un masque, puis lavez-vous.
 
-## Les quatre mesures de protection
+Source : [Risque nucléaire : Se décontaminer](https://risquenucleaire.be/fr/que-pouvez-vous-faire/se-decontaminer) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [CDC: How to self-decontaminate after a radiation emergency](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html) · [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire)
 
-| Mesure | Quand | Ce que vous faites |
-| --- | --- | --- |
-| Mise à l'abri | La première mesure et la plus efficace | Rester à l'intérieur, fenêtres, portes et ventilation fermées |
-| Comprimés d'iode | Uniquement en cas de rejet d'iode radioactif et uniquement sur ordre | Les prendre quand les autorités le disent (voir le guide sur l'iode) |
-| Évacuation | Exceptionnellement, si l'exposition est inacceptable | Partir selon les instructions, jamais de votre propre initiative |
-| Protection de la chaîne alimentaire | Après le rejet | Respecter les restrictions sur les légumes, le lait, l'eau et le bétail |
+## Eau et nourriture
 
-L'évacuation n'a pas lieu au moment où le nuage passe, ni s'il y a trop peu de temps pour évacuer la zone avant l'arrivée du nuage. La recommandation est alors de se mettre à l'abri. Une évacuation peut encore suivre ensuite.
+| Sûr | À ne pas utiliser |
+|---|---|
+| Eau en bouteille et boissons fermées | Eau de pluie et eau d'un puits ouvert, d'un étang ou d'un ruisseau |
+| Eau mise avant le nuage dans des bouteilles, des casseroles ou la baignoire | Eau restée dehors sans couvercle |
+| Eau du chauffe-eau et du réservoir des toilettes, pas de la cuvette | Légumes et fruits du jardin |
+| Nourriture en conserve, emballée, du réfrigérateur, du congélateur et de l'armoire à provisions | Nourriture restée dehors sans couvercle |
+| Nourriture emballée venue de l'extérieur, essuyée avec un linge humide | Lait d'animaux qui étaient dehors |
 
-Source : [Risque nucléaire : Alerter et protéger la population](https://risquenucleaire.be/fr/que-font-les-autorites/alerte-et-protection-de-la-population) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq)
+- **Eau du robinet.** Buvez-la, sauf si les autorités le déconseillent. S'il n'y a rien d'autre, l'eau du robinet vaut mieux que la déshydratation.
+- **Faire bouillir n'aide pas.** Cela tue les microbes, mais n'enlève pas les substances radioactives.
+- **Quantité.** 3 litres par personne et par jour pour boire et cuisiner. Pour vivre avec peu d'eau, voyez [Eau](/fr/app/gids/water/).
+- Lavez-vous les mains avant de toucher la nourriture et essuyez la table avec un linge humide.
 
-## Se mettre à l'abri : ce que cela signifie précisément
+Ce que vous pouvez manger les semaines suivantes se trouve dans [Après le nuage](/fr/app/gids/na-de-wolk/).
 
-Lors d'une situation d'urgence nucléaire, se mettre à l'abri est la meilleure façon de vous protéger, contre l'irradiation et contre la contamination.
+Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [Risque nucléaire : Protection de la chaîne alimentaire](https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire)
 
-### À la maison
+## Si vous devez partir
 
-1. Restez à l'intérieur ou entrez dans le bâtiment le plus proche. Restez à l'intérieur jusqu'à ce que l'on vous informe que la situation est de nouveau sûre.
-2. Fermez toutes les fenêtres et toutes les portes.
-3. Coupez toute ventilation, tout chauffage et toute climatisation. Fermez l'arrivée d'air extérieur de la cheminée.
-4. Fermez aussi les autres ouvertures par lesquelles l'air extérieur entre : fenêtres cassées, feux ouverts, la hotte de la cuisine.
-5. Calfeutrez le bas des portes avec des linges humides.
-6. Veillez cependant à ce que l'air soit renouvelé, pour ne pas vous sentir mal.
-7. Installez-vous dans une pièce centrale au rez-de-chaussée. Les murs et les plafonds protègent mieux que les fenêtres.
-8. Faites rentrer vos animaux domestiques.
-9. Écoutez les recommandations à la radio. Si Internet fonctionne, consultez aussi les sites web officiels et les réseaux sociaux.
+Ne partez pas de votre propre initiative : qui est en route pendant le nuage reçoit plus que qui est à l'intérieur.
 
-### Si vous étiez dehors au passage du nuage
+1. Coupez l'eau, le gaz et l'électricité et fermez la porte à clé.
+2. Prenez papiers, médicaments, eau, nourriture, vêtements chauds et affaires des enfants.
+3. Accrochez un linge rouge bien visible à la porte d'entrée. Les secours savent ainsi qu'il n'y a plus personne.
+4. Si la voiture était dehors, ouvrez la portière avec un linge. Gardez les fenêtres fermées et la ventilation coupée.
+5. Suivez l'itinéraire indiqué. Plus de détails dans [Évacuer](/fr/app/gids/evacuatie/).
 
-Entrez par une pièce que vous n'utilisez pas. Déshabillez-vous, prenez une douche et mettez d'autres vêtements avant de rejoindre les autres personnes qui s'abritent à cet endroit.
-
-### Selon l'endroit
-
-| Où vous êtes | Ce que vous faites |
-| --- | --- |
-| À la maison | Suivez les étapes ci-dessus |
-| Au travail | Mettez-vous à l'abri là où vous êtes ; suivez le plan d'urgence interne |
-| À l'école | Laissez vos enfants à l'école ; ils suivent les mêmes recommandations |
-| Dans un magasin, un stade, un cinéma | Restez à l'intérieur ; il est demandé aux collectivités situées dans les zones de prévoir des comprimés d'iode pour le personnel et les visiteurs |
-| À pied | Entrez le plus vite possible dans le bâtiment le plus proche et fermez fenêtres et portes ; cela protège mieux qu'une voiture |
-| En voiture, près de la maison, du travail ou d'un bâtiment public | Entrez immédiatement à l'intérieur |
-| En voiture, aucun bâtiment accessible | Garez-vous à un endroit sûr ou éloignez-vous en roulant, perpendiculairement à la direction du vent. Moteur coupé quand vous êtes à l'arrêt, fenêtres fermées, climatisation et ventilation coupées, radio allumée. Roulez prudemment et respectez le code de la route |
-| À pied dans une zone sans bâtiments | Appelez le 112. Si l'appel ne passe pas : éloignez-vous davantage de la situation d'urgence jusqu'à ce que vous trouviez un bâtiment sûr et accessible |
-
-Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Centre de crise National : Se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri)
-
-## Combien de temps vous restez à l'abri
-
-La mise à l'abri est en principe limitée à 24 heures maximum. Lors d'un rejet prolongé, la concentration de substances radioactives à l'intérieur finit par devenir aussi élevée qu'à l'extérieur, même avec les fenêtres et les portes fermées, parce que des particules de poussière pénètrent par les fentes et les ouvertures de ventilation. Si les experts estiment que la mise à l'abri doit durer plus longtemps ou que le rejet est très important, une évacuation préventive peut suivre.
-
-Restez à l'intérieur jusqu'à ce que les autorités disent que c'est sûr ou que vous devez évacuer. Ne sortez pas parce que vous avez pris des comprimés d'iode : ils protègent uniquement la thyroïde.
-
-Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection)
-
-## Temps, distance et blindage
-
-La protection contre le rayonnement repose sur trois principes :
-
-- **Temps :** limitez la durée pendant laquelle vous êtes exposé.
-- **Distance :** restez le plus loin possible d'une source radioactive.
-- **Blindage :** placez de la matière entre vous et le rayonnement, en allant au cœur d'un bâtiment solide. Mettez le plus de murs possible entre vous et l'extérieur.
-
-Le rayonnement ionisant est atténué lorsqu'il traverse la matière. Des murs épais, la terre et les étages au-dessus augmentent la protection. Le simple fait de rester à l'intérieur réduit efficacement l'exposition.
-
-L'impact d'une exposition dépend de la durée, du type de matériau et de la distance par rapport à la source.
-
-PlanB72 ne donne pas d'instructions pour calculer ou mesurer vous-même des doses de rayonnement. L'interprétation des mesures est faite par des spécialistes.
-
-Source : [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Kanton Aargau: KKW-Störfall](https://www.ag.ch/de/themen/sicherheit/bevoelkerungsschutz/verhaltensempfehlungen/kkw-stoerfall) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq)
-
-## Vous décontaminer
-
-Si vous étiez dehors au passage d'un nuage radioactif, vous pouvez réduire la contamination externe :
-
-1. Retirez vos vêtements et mettez-les dans un sac en plastique. Placez le sac dehors.
-2. Prenez une douche et lavez-vous au savon.
-3. Mettez des vêtements propres.
-4. Buvez suffisamment.
-
-Parfois, les autorités ouvrent un centre d'accueil où vous pouvez vous présenter pour une décontamination et un contrôle médical.
-
-### Autres indications
-
-- **Vêtements :** retirer votre couche extérieure de vêtements peut éliminer jusqu'à 90 pour cent de la matière radioactive. Faites-le avec précaution, pour ne pas secouer de poussière que vous inhaleriez. Évitez de toucher vos yeux, votre nez et votre bouche. Placez le sac loin des personnes et des animaux domestiques.
-- **Douche :** prenez une douche chaude et lavez-vous doucement avec beaucoup de savon. Ne frottez pas, ne grattez pas et ne brûlez pas votre peau. Lavez vos cheveux avec du shampooing ou du savon. N'utilisez pas d'après-shampooing : il fait adhérer la matière radioactive à vos cheveux. Couvrez les petites plaies et les écorchures pendant le lavage.
-- **Pas de douche :** lavez les mains, le visage et les parties qui n'étaient pas couvertes à un robinet avec du savon et beaucoup d'eau. Pas de robinet : utilisez une lingette humide, un linge propre mouillé ou un essuie-tout en papier humide, surtout pour les mains et le visage. Mettez les lingettes utilisées dans un sac qui se ferme.
-- **Nez, yeux et oreilles :** mouchez-vous doucement et essuyez les paupières, les cils et les oreilles avec une lingette humide.
-- **Eau du robinet :** même si les autorités conseillent de l'eau en bouteille pour boire, vous pouvez utiliser l'eau du robinet pour vous laver.
-- **Pas de vêtements propres :** retirez votre couche extérieure, secouez-la ou brossez-la et remettez-la. Lavez ensuite à nouveau les mains, le visage et la peau nue.
-- **Aider les autres :** portez des gants imperméables et un masque anti-poussière si possible, et lavez ensuite vous-même vos mains, votre visage et votre peau nue.
-- **Ne pas utiliser :** des lingettes nettoyantes ménagères sur la peau. Le gel pour les mains ne protège pas contre la matière radioactive.
-
-Source : [Risque nucléaire : Se décontaminer](https://risquenucleaire.be/fr/que-pouvez-vous-faire/se-decontaminer) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [CDC: How to self-decontaminate](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
-
-## Nourriture et eau
-
-La matière radioactive peut entraîner une contamination interne par la nourriture ou l'eau potable. La contamination de la chaîne alimentaire vient surtout de la radioactivité qui se dépose sur le sol au passage du nuage. Les autorités peuvent donc prendre des mesures :
-
-- une restriction ou une interdiction de consommer des cultures fraîches ;
-- une interdiction d'utiliser l'eau potable ou les eaux de surface ; il est déconseillé d'utiliser l'eau de pluie pour arroser les cultures ;
-- une interdiction du lait provenant de circuits non commerciaux ;
-- une interdiction de pâturage : le bétail (laitier) doit rester à l'étable, pour éviter une contamination par la consommation.
-
-### Pendant la mise à l'abri
-
-- La nourriture qui se trouvait à l'intérieur peut être mangée sans danger.
-- La nourriture en emballage fermé qui se trouvait dehors peut être mangée si vous essuyez d'abord l'emballage avec un linge humide. Mettez ce linge dans un sac en plastique, loin des personnes et des animaux.
-- Ne mangez pas de légumes du jardin ni rien de ce qui se trouvait dehors sans protection, jusqu'à ce que les autorités disent que c'est sûr.
-- La nourriture emballée et scellée avant l'accident, comme les conserves ou le plastique, est sûre.
-- Suivez les instructions des autorités sur l'eau potable et la nourriture.
-
-Vous trouverez plus d'informations sur la nourriture après l'accident dans le guide "Après le nuage".
-
-Source : [Risque nucléaire : Protection de la chaîne alimentaire](https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [OMS : Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
-
-## Animaux
-
-- **Animaux domestiques :** faites-les rentrer lors de la mise à l'abri. Si un animal domestique était dehors, brossez d'abord doucement son pelage. Lavez-le ensuite prudemment avec du shampooing ou du savon et de l'eau, et rincez bien.
-- **Bétail :** les autorités peuvent imposer une interdiction de pâturage et demander de mettre le bétail à l'étable. Si cela peut se faire en sécurité, faites passer le bétail de la prairie à une étable. Couvrez le fourrage et le foin à l'extérieur avec du plastique ou une bâche et fermez les serres.
-- **En cas d'évacuation :** les personnes ont la priorité sur les animaux. Celui qui évacue avec son propre moyen de transport peut, dans la mesure du possible, emmener ses animaux domestiques ; avec les transports en commun, ce n'est en principe pas possible. L'évacuation du bétail n'est envisagée que si le bétail ne peut pas être suffisamment mis à l'étable, que la zone est assez petite et qu'il y a assez de temps sans risque de contamination.
-
-Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](https://risquenucleaire.be/fr/que-pouvez-vous-faire/mise-labri-la-meilleure-action-de-protection) · [Risque nucléaire : Protection de la chaîne alimentaire](https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [OMS : Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
-
-## Enfants à l'école et à la crèche
-
-- N'allez pas chercher vos enfants. Les autorités le déconseillent formellement. Vous provoquez des embouteillages supplémentaires, gênez les services de secours et risquez que vous et vos enfants vous retrouviez dans le nuage radioactif.
-- À l'école, les enfants sont en de bonnes mains. Ils suivent les mêmes recommandations. Les écoles doivent établir un plan d'urgence interne et il leur est demandé de prévoir des comprimés d'iode.
-- S'il faut évacuer, les autorités locales s'occupent, sauf indication contraire, de l'évacuation des enfants vers un lieu de rassemblement.
-- L'école fait savoir par ses propres canaux comment et quand vous pouvez aller chercher votre enfant.
-- Les enfants sont plus sensibles au rayonnement que les adultes. Il est donc particulièrement important qu'ils suivent les mesures de protection et qu'ils bénéficient d'un suivi médical après la situation d'urgence, dès que les autorités disent que c'est sûr.
-
-Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Centre de crise National : Se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri) · [OMS : Radiation and health](https://www.who.int/news-room/questions-and-answers/item/radiation-and-health)
-
-## Personnes vulnérables et urgences médicales
-
-- Les personnes qui ne peuvent pas quitter la zone par leurs propres moyens lors d'une évacuation reçoivent l'aide des services de secours. Lors d'une évacuation, on vérifie que tout le monde a quitté son logement.
-- Si vous avez besoin d'une aide médicale pendant la mise à l'abri, par exemple pour un accouchement, appelez comme toujours le 112. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence dans l'app, Si l'appel ne passe pas). La police contrôle l'accès à la zone. Sous certaines conditions et avec la protection nécessaire, les services de secours peuvent intervenir dans la zone.
-- Discutez à l'avance avec votre médecin généraliste de ce que vous faites de vos médicaments et de la question de savoir si vous pouvez prendre des comprimés d'iode (voir le guide sur l'iode).
-
-Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Évacuation
-
-L'évacuation est la mesure la plus exceptionnelle. Elle peut être préventive, avant que le rejet n'atteigne la zone, ou différée, après le rejet et la mise à l'abri. N'évacuez jamais de votre propre initiative.
-
-### Ce que vous faites
-
-1. Restez calme.
-2. Coupez l'eau, le gaz et l'électricité.
-3. Fermez à clé les portes extérieures.
-4. Emportez le minimum : papiers d'identité, médicaments d'usage quotidien, un peu à manger et à boire, GSM et chargeur, affaires pour bébé ou enfant.
-5. Accrochez à la porte d'entrée un tissu rouge visible depuis la rue. Ainsi, les services de secours savent qu'il n'y a plus personne à l'intérieur.
-6. Rendez-vous au lieu de rassemblement indiqué par les autorités. Utilisez les itinéraires indiqués et suivez les instructions des forces de l'ordre.
-
-### Si l'évacuation a lieu après le nuage et que votre voiture était dehors
-
-- Ne touchez pas l'extérieur de la voiture avec vos vêtements et votre peau. Ouvrez les portières avec un linge.
-- Gardez les fenêtres fermées.
-- Coupez la ventilation.
-- Allumez la radio.
-
-La police met en place une zone de sécurité. Une fois évacuée, vous ne pouvez plus entrer dans cette zone.
+Vous pouvez emmener des animaux domestiques dans votre propre voiture. S'ils doivent rester, laissez-leur de l'eau et de la nourriture pour plusieurs jours, à l'intérieur.
 
 Source : [Risque nucléaire : Évacuation](https://risquenucleaire.be/fr/que-pouvez-vous-faire/evacuation) · [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq)
 
-## À ne pas faire
+## Enfants, soins et animaux
 
-- N'évacuez pas de votre propre initiative.
-- N'allez pas chercher vos enfants à l'école ou à la crèche.
-- Ne prenez pas de comprimés d'iode de votre propre initiative, même en cas d'accident dans un pays voisin.
-- Ne sortez pas parce que vous avez pris des comprimés d'iode.
-- Ne téléphonez pas inutilement.
-- N'utilisez pas d'après-shampooing si vous vous lavez les cheveux après une contamination.
-- Ne mangez pas de légumes du jardin et ne buvez pas de lait provenant de circuits non commerciaux tant que les autorités ne l'autorisent pas.
+- **École et crèche.** N'allez pas chercher les enfants pendant la mise à l'abri. Convenez dès maintenant de qui ira les chercher ensuite et où vous vous retrouverez.
+- **Malade ou blessé.** Appelez le 112. Si cela échoue, voyez [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/). Une hémorragie ou une détresse respiratoire passe avant la décontamination.
+- **Chiens et chats.** Laissez-les faire leurs besoins à l'intérieur, sur un journal ou dans un bac. Si un animal était dehors, brossez-le et lavez-le au shampoing ou au savon. Rincez bien.
+- **Bétail et poules.** À l'étable, avec du fourrage et de l'eau qui étaient couverts. Fermez les volets du côté du vent.
 
-Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Risque nucléaire : Protection de la chaîne alimentaire](https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
+Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [OMS : Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
 
-## Se préparer
+## Quelle est la gravité
 
-- Vérifiez si vous habitez dans une zone de planification d'urgence.
-- Préparez une radio à piles ou une radio à manivelle, avec des piles de réserve.
-- Inscrivez-vous à BE-Alert, pour votre adresse de domicile et pour celle de l'école et du travail.
-- Convenez avec votre famille de l'endroit où vous vous retrouverez si vous ne pouvez pas vous joindre.
-- Procurez-vous des comprimés d'iode si vous faites partie d'un groupe cible (voir le guide sur l'iode).
-- Apprenez comment couper la ventilation chez vous et discutez des étapes de la mise à l'abri avec votre famille.
-- Gardez du ruban adhésif à portée de main pour calfeutrer les fenêtres, les portes et les ouvertures.
-- Préparez un jeu de vêtements de rechange par membre de la famille et un sac poubelle pour les vêtements contaminés, avec de la nourriture emballée, de l'eau et des médicaments.
+- Dans la plupart des accidents, des heures séparent le premier problème du rejet. Un rejet important peut ensuite durer des jours.
+- Pour les habitants des environs, il s'agit surtout d'un risque un peu plus élevé de cancer plus tard. Chaque heure à l'intérieur réduit ce risque.
+- Tomber malade tout de suite, avec vomissements, brûlures et perte de cheveux, n'arrive qu'après une exposition massive. On ne l'attend que chez les personnes présentes dans l'installation. Si vous vomissez, pensez d'abord au stress, à un aliment avarié ou au CO.
+- Vous ne contaminez pas les autres comme avec une maladie. Il s'agit de poussières sur les vêtements et la peau, et cela se lave.
 
-Source : [Centre de crise National : Incident dans une centrale nucléaire](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire) · [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Suomi.fi: Radiation hazards](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Centre de crise National : Perturbation de l'infrastructure numérique](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales)
+Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Risque nucléaire : Radioactivité et exposition](https://risquenucleaire.be/fr/risque-nucleaire/radioactivite-exposition) · [Risque nucléaire : Se décontaminer](https://risquenucleaire.be/fr/que-pouvez-vous-faire/se-decontaminer)
+
+## Zones autour des installations
+
+| Installation | Abri et iode | Évacuation préparée |
+|---|---|---|
+| Doel | 20 km | 10 km |
+| Tihange | 20 km | 10 km |
+| Mol-Dessel | 20 km | 4 km |
+| Fleurus | 10 km | non |
+| Borssele (Pays-Bas) | 20 km | 10 km |
+| Chooz (France) | 20 km | 10 km |
+
+Si nécessaire, la mise à l'abri et l'iode sont étendus jusqu'à 100 km, soit presque toute la Belgique. Un vrai nuage suit le vent, pas le cercle sur la carte. Votre propre distance se trouve hors ligne dans [Zones et distance](/fr/app/nucleair/).
+
+Source : [Risque nucléaire : Zones de planification d'urgence](https://risquenucleaire.be/fr/que-font-les-autorites/zones-de-planification-durgence) · [Centre de crise National : fiches de presse plan d'urgence nucléaire (2021)](https://centredecrise.be/sites/default/files/documents/files/2021-04/fr_fiches_confpresse.pdf) · [Risque nucléaire : Sites nucléaires](https://risquenucleaire.be/fr/risque-nucleaire/sites-nucleaires)
+
+## Préparer à l'avance
+
+- [ ] Une radio à piles ou à manivelle, et des piles de réserve.
+- [ ] De l'eau et de la nourriture à manger froide, pour au moins 3 jours.
+- [ ] Des médicaments pour au moins 3 jours.
+- [ ] Film plastique, ruban adhésif large, ciseaux, linges et sacs-poubelle.
+- [ ] Savon, gants et masques.
+- [ ] Par personne, une tenue et des chaussures de rechange.
+- [ ] Un seau avec couvercle comme toilettes.
+- [ ] Vous savez où se trouve le bouton de la ventilation et vous avez répété l'arrêt.
+- [ ] Des comprimés d'iode si vous faites partie du groupe cible : voyez [Comprimés d'iode](/fr/app/gids/jodium/).
+
+Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/fr/faq) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Risque nucléaire : Comprimés d'iode](https://risquenucleaire.be/fr/comprimes-diode)

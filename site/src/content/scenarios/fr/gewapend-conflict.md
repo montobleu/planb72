@@ -1,154 +1,151 @@
 ---
 titel: "Menace de guerre ou guerre"
 volgorde: 17
-kort: "La tension monte, des combats ont lieu à proximité ou vous vivez dans une zone en guerre : ce que vous réglez d'abord et comment rester en sécurité."
+kort: "Des jours et des semaines avec la guerre à proximité : décider de rester ou de partir, profiter de l'eau et du courant tant qu'il y en a, et un rythme quotidien qui permet de tenir."
 stappen:
-  - "Si une alarme retentit ou si vous entendez des impacts : abritez-vous immédiatement sous terre, ou dans une pièce intérieure avec au moins deux murs entre vous et l'extérieur."
-  - "Écoutez la radio à piles et suivez uniquement les instructions des autorités et des services de secours."
-  - "Préparez près de la porte le sac d'évacuation, les papiers, les médicaments et de l'argent liquide."
-  - "Faites des réserves d'eau tant qu'il y a de la pression et rechargez tout tant qu'il y a du courant."
-  - "Convenez en famille d'un abri, d'un point de rencontre et d'une personne de contact hors de la région."
-  - "Décidez tôt si vous partez. Partez de jour, par des routes que d'autres utilisent et que les autorités recommandent."
-  - "Restez à l'écart des militaires, des véhicules militaires et des objets inconnus au sol."
+  - "Si une alerte retentit ou si vous entendez des impacts, abritez-vous d'abord. Lisez le reste ensuite."
+  - "Remplissez maintenant tout d'eau et chargez tout, tant qu'il y a de la pression et du courant."
+  - "Décidez aujourd'hui si vous restez ou partez. Partez de jour, par une route que d'autres utilisent encore."
+  - "Aménagez le meilleur abri pour y dormir, avec eau, nourriture, lumière, radio, couvertures et un seau-toilette."
+  - "Gardez papiers, argent et numéros de téléphone sur vous et placez le sac d'évacuation près de la porte."
+  - "Convenez d'un point de rencontre et d'une personne de contact hors de la région."
+  - "Ne sortez que pour de l'eau, des médicaments ou de l'aide, et dites quand vous revenez."
 niet:
-  - "Ne filmez pas et ne partagez pas d'impacts, de troupes ou d'ouvrages de défense."
-  - "Ne touchez pas aux munitions, aux débris ni aux drones."
-  - "N'allez pas voir le lieu d'un impact : un deuxième peut suivre."
-  - "Ne portez pas de vêtements militaires et ne participez pas aux combats."
+  - "Ne filmez pas et ne partagez pas d'impacts, de troupes ni d'ouvrages de défense."
+  - "Ne touchez ni munitions, ni débris, ni drones."
+  - "Ne portez pas de vêtements militaires et ne prenez pas part aux combats."
+  - "Ne faites ni feu ni cuisine dans la cave. Le CO n'a pas d'odeur et il tue."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : Conflit armé international"
     url: "https://centredecrise.be/fr/risques-en-belgique/risques-man-made/conflit-arme-international-cai"
-  - naam: "Centre de crise National : Menaces hybrides"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen"
   - naam: "dovidka.info : en zone de combat"
     url: "https://dovidka.info/en/in-the-combat-area/"
-  - naam: "MCF (Suède) : In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Suomi.fi (Finlande) : conflits militaires"
-    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
-  - naam: "American Academy of Pediatrics : retrouver ses enfants après une catastrophe"
-    url: "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx"
-  - naam: "Centre de crise National : Un plan dans votre quartier ou association"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association"
-  - naam: "ICRC : Staying alive"
-    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
-  - naam: "dovidka.info : abri"
-    url: "https://dovidka.info/en/what-is-shelter/"
   - naam: "dovidka.info : hiver sans électricité, gaz ni eau"
     url: "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/"
+  - naam: "MCF: In case of crisis or war (brochure)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "ICRC : Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "Dovidka.info: What is a shelter"
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
+  - naam: "Centre de crise National : L'information pendant une situation d'urgence"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence"
   - naam: "UNICEF : les enfants et la sécurité face aux mines"
     url: "https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children"
+  - naam: "American Academy of Pediatrics : retrouver ses enfants après une catastrophe"
+    url: "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx"
+  - naam: "Centre de crise National : un plan dans votre quartier ou votre association"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association"
   - naam: "dovidka.info : face au danger des mines"
     url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
-  - naam: "Ready.gov : explosions"
+  - naam: "Ready.gov: Explosions"
     url: "https://www.ready.gov/explosions"
-  - naam: "Croix-Rouge de Flandre : le droit international humanitaire en questions et réponses"
-    url: "https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf"
-  - naam: "ICRC : les règles de la guerre"
-    url: "https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions"
-  - naam: "ICRC : couloirs humanitaires"
-    url: "https://icrc.org/en/document/how-humanitarian-corridors-work"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+Si des bombes ou des drones tombent maintenant, allez à [Alerte aérienne](/fr/app/wat-nu/luchtalarm/). Cette fiche concerne les heures entre les attaques et les semaines qui suivent. Comment vivre dans une cave, passer un poste de contrôle ou utiliser un corridor se trouve dans le guide [Conflit armé](/fr/app/gids/gewapend-conflict/).
 
-**La situation en Belgique.** Le Centre de crise National estime très faible la probabilité d'un conflit armé sur le territoire belge. Les conséquences d'une guerre ailleurs sont plus probables : approvisionnement perturbé en carburant, en nourriture et en gaz, agitation sur les marchés financiers et arrivée de personnes en fuite. Le sabotage, les cyberattaques et les messages trompeurs peuvent aussi accompagner une montée des tensions.
+## Ce qui ne marche plus
 
-| Phase | Ce que vous remarquez | Ce que vous faites |
-|---|---|---|
-| La tension monte | beaucoup d'informations, achats de panique, pannes, rumeurs | compléter les réserves, prendre des accords, préparer les papiers |
-| Attaques à distance | alarmes, coupures de courant, d'eau ou de réseau | s'abriter à chaque alarme, entre-temps organiser l'eau, les repas et le repos |
-| Combats à proximité | tirs, impacts, militaires dans la rue | rester à l'intérieur et près du sol, ou partir tôt par une route sûre |
+- **Le courant et le réseau,** parfois des heures, parfois des semaines. Avec eux la pompe du chauffage, la carte bancaire et l'ascenseur.
+- **L'eau,** souvent peu après le courant.
+- **Les magasins et les pharmacies** ouvrent irrégulièrement et n'acceptent que l'argent liquide.
+- **Les secours** arrivent tard ou pas du tout. Comptez sur vous-même et sur les voisins : [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/).
+- **Les routes** peuvent fermer d'un jour à l'autre.
 
-Cette fiche porte sur les jours et les semaines autour d'une guerre. Pour les premières minutes d'une attaque aérienne, consultez la fiche [Alerte aérienne ou conflit armé](/fr/app/wat-nu/luchtalarm/).
+Source : [Centre de crise National : Conflit armé international](https://centredecrise.be/fr/risques-en-belgique/risques-man-made/conflit-arme-international-cai) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : hiver sans électricité, gaz ni eau](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Source : [Centre de crise National : Conflit armé international](https://centredecrise.be/fr/risques-en-belgique/risques-man-made/conflit-arme-international-cai) · [Centre de crise National : Menaces hybrides](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/)
+## Premières heures
 
-## Se préparer
+### Rentrer de l'eau et du courant
 
-- Faites en sorte de pouvoir vous débrouiller seul pendant au moins une semaine. Le guide sur les réserves d'urgence indique les quantités d'eau et de nourriture.
-- Cherchez les abris les plus proches de votre domicile, de votre travail et de l'école de vos enfants, et allez-y une fois à pied.
-- Rangez ensemble, dans une pochette étanche, les cartes d'identité, les preuves de lien familial, les données médicales et les papiers d'assurance. Conservez des copies à un deuxième endroit.
-- Répartissez l'argent et les papiers dans plusieurs sacs et poches, afin de ne pas tout perdre d'un coup.
-- Notez les numéros de téléphone importants sur papier. Faites apprendre par cœur aux enfants le nom de leurs parents et 1 numéro de téléphone.
-- Convenez avec les voisins qui a besoin d'aide et qui possède une radio, des outils ou des connaissances médicales. Voir [Organiser l'entraide de quartier](/fr/app/gids/buurthulp-organiseren/).
+1. Remplissez d'abord bouteilles et casseroles d'eau potable : 3 litres par personne et par jour.
+2. Remplissez ensuite la baignoire, des seaux et des poubelles d'eau de lavage. Écrivez dessus ce qui est potable.
+3. Chargez téléphones, batteries externes et lampes. Éteignez ensuite tout ce dont vous n'avez pas besoin.
+4. Cuisez ce qui s'abîme et mangez-le d'abord.
+5. Cherchez le robinet principal du gaz et de l'eau et l'interrupteur général. Coupez le gaz avant d'aller à l'abri.
 
-Source : [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi (Finlande) : conflits militaires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [American Academy of Pediatrics : retrouver ses enfants après une catastrophe](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Centre de crise National : Un plan dans votre quartier ou association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)
+### Rester ou partir
 
-## Pendant
+Décidez tôt et ensemble. Partir pendant les combats est le plus dangereux.
 
-### À la maison
+**Partez si** les autorités le demandent, si votre maison est près d'une cible militaire, d'un pont, d'une gare ou d'un dépôt de carburant, si une personne lente vous accompagne, ou si vous n'avez pas de bon abri. Et seulement tant que la route est encore ouverte.
 
-- Dormez et vivez le plus loin possible des fenêtres, à un étage bas ou à la cave.
-- Collez du film sur les vitres et fermez des rideaux épais : cela réduit les projections de verre.
-- Si vous entendez des tirs : couchez-vous, éloignez-vous de la fenêtre et rampez vers une pièce avec au moins deux murs entre vous et le bruit.
-- Gardez prêts dans l'abri de l'eau, de la nourriture, une lampe de poche, une radio, des médicaments, des vêtements chauds et un seau avec des sacs comme toilette.
-- N'utilisez ni feu, ni réchaud, ni barbecue dans une cave : le monoxyde de carbone n'a pas d'odeur.
-- Pour donner de vos nouvelles, envoyez un court message écrit plutôt que d'appeler.
+**Restez si** l'on se bat sur la route, si personne ne peut dire si elle est sûre, ou si la nuit tombe.
 
-### À l'extérieur ou en déplacement
+Demandez à des gens qui en arrivent. Laissez un mot : quand, avec qui et vers où. Comment partir se trouve dans [Évacuer](/fr/app/gids/evacuatie/).
 
-- Limitez les déplacements. Ne sortez pas dans l'obscurité ni pendant une alarme.
-- Demandez aux habitants quelles routes sont encore utilisées.
-- Si vous entendez un impact ou un sifflement : jetez-vous au sol, de préférence dans un fossé, et couvrez-vous la tête. N'attendez pas le suivant.
-- Après des tirs, restez couché jusqu'à ce que le calme dure depuis au moins 5 minutes.
-- À un poste de contrôle : approchez lentement, arrêtez-vous, gardez les mains visibles, restez poli et ne prenez vos papiers que si on vous les demande.
+Source : [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf) · [ICRC : Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : hiver sans électricité, gaz ni eau](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [Centre de crise National : Conflit armé international](https://centredecrise.be/fr/risques-en-belgique/risques-man-made/conflit-arme-international-cai)
 
-### En voiture
+## Premiers jours
 
-- Gardez vos distances avec les véhicules et convois militaires.
-- Si les impacts sont proches, à environ 50 à 100 m : arrêtez-vous, sortez et couchez-vous à plat dans un fossé, ni sous la voiture ni à côté. S'ils sont lointains, continuez à rouler sans traîner.
-- Baissez vos phares bien avant un poste de contrôle et allumez l'éclairage intérieur.
+**Installez-vous vers l'intérieur et vers le bas.** Dormez et vivez dans la cave ou dans un couloir avec deux murs jusqu'à l'extérieur. Collez du film sur les fenêtres et gardez les rideaux fermés. Le soir, ne laissez pas de lumière filtrer dehors.
 
-### Au travail ou à l'école
+**Répartissez le travail.** Une personne par tâche : eau, nourriture, toilettes, lumière et radio, malades, enfants, guet. Changez tous les quelques jours.
 
-- Allez à l'abri du bâtiment et faites-vous enregistrer si quelqu'un tient une liste.
-- N'allez pas chercher les enfants pendant une alarme. Ils sont mieux abrités à l'école que sur la route. Convenez à l'avance de qui ira les chercher après l'alarme.
+**Gardez un rythme fixe.**
 
-### Enfants
+| Moment | Ce que vous faites |
+|---|---|
+| Matin | Radio, compter l'eau, vider le seau-toilette, se laver les mains |
+| Heures les plus calmes de la journée | Chercher de l'eau ou des médicaments, aérer, préparer un repas chaud |
+| Après-midi | Dormir à tour de rôle, réparer, vérifier le sac et la lumière |
+| Avant la nuit | Manger, tout le monde à l'intérieur, chaussures et lampe près du lit |
+| Nuit | Une personne éveillée, les autres dorment |
 
-- Expliquez en phrases courtes et honnêtes ce qui se passe et ce que vous allez faire.
-- Donnez à chaque enfant une carte avec son nom, sa date de naissance et les numéros de téléphone des parents, sous les vêtements.
-- Apprenez la règle pour les objets inconnus : ne rien ramasser, repartir par le même chemin, aller chercher un adulte.
+**Sortir.** Allez à deux, de jour, par un chemin que vous connaissez. Sachez où vous mettre à couvert en route. S'il y a une alerte, n'y allez pas.
 
-### Personnes vulnérables
+**Écoutez la radio à heures fixes,** par exemple deux fois par jour. Cela épargne les piles et les nerfs. Si le réseau fonctionne, envoyez un court message texte.
 
-- Partez plus tôt que les autres avec les personnes qui se déplacent difficilement ; attendre complique tout.
-- Prévoyez à temps une réserve de médicaments et de matériel d'aide. Voir [Médicaments et soins](/fr/app/gids/medicatie-en-zorg/).
-- Dans l'abri, installez les personnes ayant des problèmes respiratoires ou cardiaques près de l'aération.
+Source : [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Centre de crise National : L'information pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence)
 
-### Animaux domestiques et autres animaux
+## Plus de trois jours
 
-- Gardez une caisse de transport ou une laisse près de la porte et entraînez l'animal à y entrer. Tous les abris n'acceptent pas les animaux : renseignez-vous à l'avance.
+- **Comptez la réserve** et divisez-la par le nombre de jours à tenir, pas selon la faim du jour. Voyez [Longue panne](/fr/app/gids/lange-uitval/).
+- **L'eau manque en premier.** Cherchez un puits, un ruisseau ou un tonneau de pluie avant d'être à sec, et purifiez tout : [Eau](/fr/app/gids/water/).
+- **Cuisinez** dehors ou près d'une fenêtre ouverte, jamais dans l'abri : [Cuisiner sans courant](/fr/app/gids/koken-zonder-stroom/).
+- **Froid.** Vivez tous dans une seule petite pièce et suspendez des couvertures ou du film autour : [Rester au chaud](/fr/app/gids/warmte-en-koelte/).
+- **Les maladies viennent des mains sales et des toilettes pleines.** Gardez les déchets loin de l'eau et de la nourriture : [Hygiène et sanitaires](/fr/app/gids/hygiene-en-sanitair/).
+- **Revoyez la décision chaque jour.** Si l'eau est presque épuisée, si le front approche ou si l'abri est endommagé, partez à la prochaine occasion sûre.
+- **Faites quelque chose d'ordinaire :** un repas à heure fixe, un jeu, une histoire, une tâche pour chaque enfant.
 
-Source : [ICRC : Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : abri](https://dovidka.info/en/what-is-shelter/) · [dovidka.info : hiver sans électricité, gaz ni eau](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [Suomi.fi (Finlande) : conflits militaires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [UNICEF : les enfants et la sécurité face aux mines](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [American Academy of Pediatrics : retrouver ses enfants après une catastrophe](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx)
+Source : [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : hiver sans électricité, gaz ni eau](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-## Après
+## Qui a besoin d'une aide supplémentaire
 
-- Restez à l'intérieur jusqu'à ce que les autorités annoncent que la situation est sûre.
-- Regardez où vous marchez. Après des combats, des munitions peuvent se trouver partout, aussi dans les bas-côtés, les jardins et les maisons vides. Voir [Mines et munitions](/fr/app/gids/mijnen-en-munitie/).
-- N'entrez pas dans les bâtiments endommagés.
-- Faites savoir à votre famille où vous êtes. Si vous avez perdu quelqu'un, suivez [Disparus et retrouvailles](/fr/app/gids/vermist-en-herenigen/).
-- Si vous êtes loin de chez vous pour longtemps, lisez [En fuite et en centre d'accueil](/fr/app/gids/op-de-vlucht-en-in-de-opvang/).
-- Si quelqu'un est en danger immédiat : appelez le 112. Si l'appel échoue, essayez un autre appareil ou rendez-vous à un hôpital, une caserne de pompiers ou un commissariat. Voir Numéros d'urgence dans l'application.
+- **Qui marche mal, est enceinte ou a de petits enfants** part plus tôt que les autres.
+- **Qui prend des médicaments chaque jour :** notez le nom, le dosage et les heures sur papier et prenez une réserve tant que la pharmacie est ouverte. Voyez [Médicaments et soins](/fr/app/gids/medicatie-en-zorg/).
+- **Les malades du cœur ou des poumons** s'installent dans l'abri là où entre l'air frais.
+- **Les enfants** portent sous leurs vêtements une carte avec nom, date de naissance et numéros de téléphone. Apprenez-leur : ne rien ramasser, revenir par le même chemin, chercher un adulte.
+- **Les voisins qui vivent seuls** partagent votre abri et votre rythme.
+- **Animaux :** gardez laisse ou panier près de la porte. Tous les abris partagés n'acceptent pas les animaux.
 
-Source : [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : face au danger des mines](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Ready.gov : explosions](https://www.ready.gov/explosions)
+Source : [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [UNICEF : les enfants et la sécurité face aux mines](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [American Academy of Pediatrics : retrouver ses enfants après une catastrophe](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Centre de crise National : un plan dans votre quartier ou votre association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)
 
-## À ne pas faire
+## Quand c'est fini
 
-- Ne filmez pas et ne partagez pas d'impacts, leur lieu ou leur heure, ni de mouvements militaires.
-- N'emportez pas de munitions, d'éléments d'uniforme ou de débris comme souvenirs.
-- N'utilisez pas l'emblème de la Croix-Rouge sur votre voiture ou votre maison. C'est un abus qui affaiblit la protection de ceux qui ont le droit de le porter.
-- Ne transmettez pas de messages que vous ne pouvez pas vérifier. Voir [Désinformation](/fr/app/gids/desinformatie/).
+- Restez à l'intérieur jusqu'à ce que la radio ou les secours disent que c'est sûr.
+- Ne marchez que sur des routes en dur et utilisées. Il peut y avoir des munitions dans les bas-côtés, les jardins et les maisons vides : [Mines et munitions](/fr/app/gids/mijnen-en-munitie/).
+- N'entrez dans aucun bâtiment endommagé, pas même votre propre maison.
+- Quelqu'un manque : [Disparus et retrouvailles](/fr/app/gids/vermist-en-herenigen/). Longtemps loin de chez vous : [En fuite et à l'accueil](/fr/app/gids/op-de-vlucht-en-in-de-opvang/).
 
-Source : [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [Croix-Rouge de Flandre : le droit international humanitaire en questions et réponses](https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Source : [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info : face au danger des mines](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Ready.gov: Explosions](https://www.ready.gov/explosions)
 
-## Plus d'informations
+## Préparer à l'avance
 
-Le guide [Conflit armé](/fr/app/gids/gewapend-conflict/) donne plus de détails : tirs et drones, vie dans une cave, postes de contrôle, couloirs d'évacuation et ce que le droit de la guerre signifie pour les civils.
+- [ ] De l'eau, de la nourriture et de la lumière pour au moins une semaine : [Réserve d'urgence](/fr/app/gids/noodvoorraad/).
+- [ ] Un abri aménagé et un deuxième hors de la maison : [L'abri à la maison](/fr/app/gids/schuilplek-in-huis/).
+- [ ] Les papiers dans une pochette étanche, des copies à un deuxième endroit.
+- [ ] De l'argent liquide en petites coupures, réparti dans plusieurs poches.
+- [ ] Les numéros de téléphone sur papier. Chaque enfant connaît un numéro par cœur.
+- [ ] Deux routes pour partir, sur une carte en papier.
+- [ ] Un accord avec les voisins sur qui a une radio, des outils ou des connaissances médicales.
 
-Source : [ICRC : les règles de la guerre](https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions) · [ICRC : couloirs humanitaires](https://icrc.org/en/document/how-humanitarian-corridors-work)
+Source : [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [American Academy of Pediatrics : retrouver ses enfants après une catastrophe](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Centre de crise National : un plan dans votre quartier ou votre association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)

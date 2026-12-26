@@ -1,318 +1,172 @@
 ---
-titel: De schuilplek in je eigen woning
+titel: "De schuilplek in je eigen woning"
 module: schuilen
 volgorde: 2
-kort: "Hoe je vooraf de beste plek in je woning kiest en inricht: criteria, ramen, deuren, ventilatie, voorraad, kinderen en dieren."
+kort: "Thuis een schuilplek kiezen en sterker maken met wat er ligt: de juiste kamer, een tweede uitgang, ramen beschermen, zandzakken vullen en stapelen, genoeg lucht, en wat je binnen handbereik legt."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: Schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
-  - naam: "Nucleair risico: veelgestelde vragen"
-    url: https://nucleairrisico.be/nl/faq
-  - naam: "Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím"
-    url: https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
   - naam: "BBK: Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588
-  - naam: "MCF: In case of crisis or war (brochure)"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "MCF: Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations
-  - naam: "Suomi.fi: Military conflicts and civil defence"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html"
   - naam: "TNO: Schuilmogelijkheden bij luchtaanvallen met explosieven (mei 2026)"
-    url: https://www.tweedekamer.nl/downloads/document?id=2026D56281
+    url: "https://www.tweedekamer.nl/downloads/document?id=2026D56281"
   - naam: "Dovidka.info: What is a shelter"
-    url: https://dovidka.info/en/what-is-shelter/
-  - naam: "BABS: Der Schutzraum (brochure, juni 2023)"
-    url: https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím"
+    url: "https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "BBK: Schutz suchen"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html"
+  - naam: "Staatsbrandweer Polen: Gdzie się ukryć"
+    url: "https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps"
+  - naam: "ICRC: Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "BBK: Verhalten im Haus bei Gefahrstofffreisetzung"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588"
   - naam: "Ready.gov: Shelter"
-    url: https://www.ready.gov/shelter
-  - naam: "Ready.gov: Chemicals and hazardous materials incidents"
-    url: https://www.ready.gov/hazmat
-  - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
-  - naam: "Nucleair risico: Schuilen, de beste bescherming"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming
+    url: "https://www.ready.gov/shelter"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
+  - naam: "Ready.gov: Explosions"
+    url: "https://www.ready.gov/explosions"
+  - naam: "dovidka.info: in gevechtsgebied"
+    url: "https://dovidka.info/en/in-the-combat-area/"
 ---
 
-## Waarom je de plek vooraf kiest
+Een schuilplek in huis is geen bunker. Ze houdt glas, scherven, stof en een deel van de straling tegen, en dat is wat de meeste mensen verwondt. Kies en maak ze klaar voor je ze nodig hebt.
 
-Bij veel dreigingen heb je weinig tijd. Bij een luchtdreiging zit er zeer weinig tijd tussen het alarm en het eigenlijke gevaar. Daarom schuil je meestal waar je op dat moment bent. Wie vooraf weet welke ruimte in huis de beste is, verliest geen tijd.
+## Kies de ruimte
 
-Maak met je huisgenoten een noodplan. Bespreek de drie stappen van schuilen vooraf met familie, buren of collega's en oefen het plan regelmatig. Leer hoe je de ventilatie uitschakelt, thuis en in gebouwen waar je vaak bent. Spreek met je buren ook af hoe jullie elkaar bereiken als telefoon of internet niet werkt.
+| Tegen | Beste plek | Niet |
+|---|---|---|
+| Bommen, scherven, kernwapen | Kelder zonder ramen, onder het midden van het huis | Zolder, kamers met ramen |
+| Gas, ongeval in een kerncentrale | Binnenkamer op het gelijkvloers | Kelder bij gas |
+| Water | Hoogste verdieping | Kelder |
 
-Een schuilplek in huis vervangt geen echte schuilkelder. Waar er geen of te weinig schuilkelders zijn, is een geïmproviseerde schuilplaats de oplossing. De regel van twee muren geeft geen volledige veiligheid.
+**Geen kelder of geen tijd?** Neem een gang, berging, inbouwkast of de ruimte onder een stevige trap in het midden van het huis. Tel de muren: er staan er minstens twee tussen jou en buiten. De eerste vangt de klap, de tweede de scherven.
 
-Bron: [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+**Loop deze lijst af.** Hoe meer ja, hoe beter.
 
-## Eén woning, meerdere plekken
+- [ ] Geen ramen, spiegels, glazen deur of tegelwand.
+- [ ] Muren van beton of volle steen, geen gipsplaten.
+- [ ] Twee uitwegen. Een kelderraam waar je door kunt, telt mee.
+- [ ] Niets zwaars erboven: geen aquarium, badkuip of volle boekenkast.
+- [ ] Geen gasketel, gasfles, brandstof, verf of zekeringkast in de ruimte.
+- [ ] Droog, en er komt lucht binnen.
+- [ ] Plaats om te zitten voor iedereen: minstens 0,6 m² per persoon. Blijf je langer, dan 3 tot 5 m².
 
-Kies niet één plek, maar twee of drie, omdat de beste plek afhangt van de dreiging.
+**Appartement.** Haal je de kelder of parking van het gebouw binnen de tijd, ga dan daarheen. Anders de gang of inkomhal, op de grond tegen een dragende binnenmuur. Het trappenhuis kan alleen als er geen groot glas is. De bovenste verdiepingen zijn het slechtst: spreek met buren op een lagere verdieping af dat je bij hen in de gang mag.
 
-| Dreiging | Beste plek in je woning | Niet |
-| --- | --- | --- |
-| Luchtaanval, explosie | Kelder zonder ramen; anders binnenruimte met twee muren tot buiten | Zolder, ruimtes met ramen, kruipruimte |
-| Nucleair ongeval | Centrale ruimte op het gelijkvloers | Ruimtes aan de gevel, bij ramen |
-| Kernwapen | Kelder; anders het midden van het gebouw | Ruimtes aan de gevel, bij ramen, onder het dak |
-| Chemische wolk | Centrale ruimte op het gelijkvloers, goed afgedicht | Kelder: de meeste gassen zakken naar beneden |
-| Overstroming | Hoogste verdieping | Kelder, souterrain |
-| Storm, tornado | Binnenruimte weg van ramen en buitenmuren | Bij ramen, onder het dak |
+**Badkamer** alleen als er geen raam en geen gastoestel is: tegels en spiegels breken in scherpe stukken.
 
-In België is het algemene advies bij schuilen: een centrale ruimte op het gelijkvloers, weg van ramen en buitendeuren. De kelder is vooral een optie bij explosies, luchtaanvallen en een kernwapen.
+Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [TNO: Schuilmogelijkheden bij luchtaanvallen met explosieven (mei 2026)](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps)
 
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nucleair risico: Schuilen, de beste bescherming](https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281)
+## Maak de kelder veilig
 
-## De criteria
+1. **Leegmaken.** Brandstof, gasflessen, verf, glaswerk en alles wat van een plank kan vallen gaan eruit.
+2. **Tweede uitweg.** Maak een kelderraam of luik zo vrij dat een volwassene erdoor kan. Zet er een trapje of kist onder. Test het.
+3. **Deur.** Ze moet van binnen altijd open kunnen, ook met puin ervoor. Draait ze naar binnen, hou de vloer dan vrij. Leg een koevoet, hamer, schop en handschoenen binnen, niet buiten.
+4. **Kranen.** Zoek de hoofdkraan van gas en water en de hoofdschakelaar. Hang er een label aan. Sluit ze voor je langer naar beneden gaat.
+5. **Water.** Komt er bij regen water binnen, leg dan paletten of planken op de vloer en hou een plek boven klaar.
+6. **Plafond.** Breek nooit een muur of balk weg. Wil je een plafond stutten met houten balken, laat een bouwkundige zeggen waar. Stut geen gewelf.
 
-Deze criteria gaan vooral over bescherming tegen explosies en, bij een kernwapen, tegen straling. Bij een nucleair ongeval of een chemische wolk geldt in België een centrale ruimte op het gelijkvloers.
+Bron: [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Staatsbrandweer Polen: Gdzie się ukryć](https://www.gov.pl/web/kmpsp-warszawa/gdzie-sie-ukryc---sprawdz-najblizsze-punkty-schronienia-ps)
 
-### Diepte en ligging
+## Ramen en deuren tegen glas en scherven
 
-- **Onder de grond is het best.** Een kelder biedt effectieve bescherming door de beschutte ligging. Tegen straling is de afscherming in kelders bijzonder groot door de aarde rondom en de verdiepingen erboven.
-- **Zo diep mogelijk in het terrein en in het midden van het gebouw.** Kies een kelder in het middelste deel van het gebouw, zo diep mogelijk ingegraven, met gewelfde of gewapend betonnen plafonds en dikke buitenmuren.
-- **De vloer boven het grondwaterpeil.**
+Van sterk naar zwak. Doe eerst de kamers waar je slaapt en leeft.
 
-### Massa en constructie
+1. **Weg van het glas.** Zet bedden en stoelen aan de andere kant van de muur. Dit kost niets en helpt het meest.
+2. **Zandzakken of stenen** voor het kelderraam: zie hieronder. Alleen massa houdt scherven tegen.
+3. **Planken of platen** tegen het raam, van buiten vastgemaakt. Dat helpt tegen de luchtdruk en het glas, niet tegen scherven of kogels.
+4. **Zelfklevende doorzichtige folie** over het hele raam, tot in de hoeken. Maak het glas eerst nat met water en een beetje zeep, leg de folie erop en strijk de bellen eruit met een doek of plastic kaart.
+5. **Tape** in kruisen en ruiten over het glas, als er geen folie is. Dit houdt stukken bijeen, meer niet.
+6. **Dikke gordijnen, dekens en luiken** dicht. Laat ze tot op de vensterbank hangen, zodat ze glas opvangen.
 
-Een goede ruimte heeft drie eigenschappen: een sterke constructie (dikke muren, kolommen, vloeren en plafonds, vaak in beton), robuuste muren (dik, weinig openingen, weinig glas) en een beschutte ligging. Voor de buitenmuren van een kelderschuilplaats geldt als minimum: 45 cm metselwerk of 30 cm gewapend beton. Skeletbouw in gewapend beton of staal en massieve gebouwen in baksteen of steen zijn het meest geschikt. Ongeschikt zijn gebouwen met veel brandbaar materiaal en gebouwen met maar één of twee bouwlagen.
+Is het glas toch gebroken, span dan plastic folie of een zeil: zie [Noodherstellingen aan je woning](/app/gids/noodherstellingen-woning/).
 
-### Aantal muren tussen jou en buiten
+Bron: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html)
 
-Zorg voor twee muren tussen jou en buiten. Wordt de buitenmuur beschadigd, dan beschermt de tweede muur je tegen splinters en puin. Hoe dieper de ruimte in het gebouw ligt, hoe beter.
+## Zandzakken en andere dikke lagen
 
-### Ramen en glas
+Dikte die losse kogels en scherven tegenhoudt. Bij aanhoudend vuur heb je het dubbele nodig.
 
-Binnenruimtes met zo weinig mogelijk buitenmuren en deuren en zonder ramen beschermen goed, omdat glassplinters dan geen verwondingen kunnen veroorzaken. Vermijd ruimtes met een rechtstreekse zichtlijn naar buiten.
+| Materiaal | Dikte |
+|---|---|
+| Staal | 1 cm |
+| Beton | 20 cm |
+| Baksteen | 40 cm |
+| Zand | 75 cm |
+| Hout | 90 cm |
+| Aarde | 100 cm |
 
-### Uitgangen
+**Vullen en stapelen**
 
-- Zorg voor minstens twee uitgangen of vluchtwegen, of de mogelijkheid om een tweede uitgang of route te maken. Zo raak je niet ingesloten als de hoofdingang onder puin ligt.
-- Hou de uitgangen bruikbaar, vrij en niet permanent op slot.
-- De ingangsdeur moet naar buiten opendraaien.
+1. Gebruik zakken van ongeveer 60 bij 30 cm. Vul ze voor driekwart, zodat ze plat kunnen liggen. Bind dicht.
+2. Leg de eerste laag met de korte kant naar buiten, de volgende in de lengte. Wissel zo af, met de voegen nooit boven elkaar, zoals bij baksteen.
+3. Leg de dichtgebonden kant naar binnen en vouw het losse stuk eronder.
+4. Sla elke laag plat met een schop.
+5. Bouw tot net boven hoofdhoogte. Hou zakken voor een raam op hun plaats met planken.
 
-### Wat erboven en ernaast staat
+Voor 2 m² muur zijn ongeveer 60 zakken nodig. Vijf mensen doen daar een uur over.
 
-Richt geen schuilplaats in:
+**Geen zandzakken?** Kussenslopen, broekspijpen met een knoop erin, boodschappentassen, vuilnisbakken, manden, kisten of laden vol aarde of puin. Ook graszoden kun je stapelen, gras op gras en aarde op aarde.
 
-- onder ruimtes waar meer dan 1.000 kg per vierkante meter is opgeslagen;
-- onder productie- of opslagruimtes met tanks met gevaarlijke chemische vloeistoffen of gesmolten metaal;
-- binnen 100 meter van reservoirs met gevaarlijke stoffen of zware gassen;
-- binnen 50 meter van bedrijven of opslag met ontploffingsgevaar of licht ontvlambare stoffen;
-- boven leidingen van hogedrukstoom, hoogspanning of perslucht;
-- in een ruimte waar brandstof, gasflessen, chemicaliën of brandbare materialen staan.
+**Tegen neerslag van een kernwapen** telt ook elke laag aarde of steen. Hoe dik, staat in [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
 
-Hou ook afstand van gas-, elektriciteits- en technische ruimten.
+Laat een spleet of buis vrij voor lucht. Leg geen zakken op een dak of plafond dat er niet op gebouwd is.
 
-### Wat je beter niet kiest
+Bron: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx)
 
-- **Zolder en dakverdieping:** een dak beschermt weinig tegen drukgolven, glas en puin.
-- **Kruipruimte.**
-- **Keuken:** glas, zware toestellen en andere gevaren.
-- **Badkamer** alleen als laatste middel, en alleen zonder gasketel of gasgeiser. Tegels en spiegels kunnen breken.
-- **Ruimtes met ramen, balkons of loggia's**, of recht tegenover ramen en grote spiegels.
+## Genoeg lucht
 
-Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+- **Bij bommen** hoeft de ruimte niet luchtdicht te zijn. Hou de verluchting vrij. Het mag er niet muf of rokerig worden.
+- **Bij gas of radioactief stof** sluit je de openingen naar buiten, maar alleen zolang het nodig is. Hoe je een kamer afdicht en hoe lang de lucht volstaat, staat in [Chemische wolk](/app/wat-nu/chemisch/).
+- **Geen vlam.** Geen kaarsen, kookvuur, gaskachel, barbecue of generator. CO ruik je niet.
+- **Signalen dat de lucht op is:** hoofdpijn, sufheid, snel ademen of misselijkheid bij meer dan een persoon. Zet dan meteen de deur naar de rest van het huis open.
+- Zet wie zwak of ziek is bij de opening waar verse lucht binnenkomt.
 
-## Per woningtype
+Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf)
 
-### Huis met kelder
+## Wat je in de ruimte legt
 
-1. **Beste keuze:** een kelderruimte zonder ramen, onder het midden van het huis, rechtstreeks bereikbaar vanuit de trap.
-2. **Goede keuze:** een kelderruimte met een klein raam dat je afschermt (zie verder).
-3. **Als de kelder niet kan** (overstroming, gaslek, chemische wolk): een binnenruimte op het gelijkvloers of, bij water, de bovenverdieping.
+- [ ] Water: 3 liter per persoon per dag, voor minstens 3 dagen.
+- [ ] Eten dat je koud eet, met blikopener.
+- [ ] Zaklamp of ledlamp, radio, reservebatterijen.
+- [ ] Emmer met deksel, stevige zakken, toiletpapier, kattenbakkorrels, zand of aarde.
+- [ ] Geneesmiddelen, verband, bril.
+- [ ] Matten of karton voor op de vloer, dekens, muts en warme sokken.
+- [ ] Fluitje per persoon, koevoet, schop, handschoenen, brandblusser of emmer zand.
+- [ ] Papieren en geld in een waterdichte zak.
+- [ ] Voor kinderen: knuffel, boek, kaarten. Voor huisdieren: mand, voer, bak.
+- [ ] Tape, plastic folie en doeken.
 
-### Huis zonder kelder
+Bewaar het in de ruimte zelf of in een kist bij de deur. Hoeveel eten je voor langer nodig hebt, staat in [Noodvoorraad](/app/gids/noodvoorraad/).
 
-1. **Beste keuze:** een binnenruimte zonder ramen: een gang, trapkast of berging midden in het huis.
-2. **Goede keuze:** de ruimte met de minste buitenmuren en het minste glas.
-3. **Noodoplossing:** achter een robuust voorwerp, zoals een keukenblok of de borstwering van een gevel.
+Bron: [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
 
-### Appartement
+## Inrichten als er maar een uur is
 
-1. **Beste keuze bij een luchtaanval:** de kelder of ondergrondse parking van het gebouw, als je die snel bereikt.
-2. **Goede keuze in de woning:** de gang, inkomhal of vestiaire, als die meer naar het midden van de woning ligt, of een berging zonder ramen. Een gang is beter dan een badkamer.
-3. **Trappenhuis:** een reserveoptie als er geen grote ramen of glaswanden zijn en je tegen een binnenmuur kunt blijven. Heeft het trappenhuis veel glas, ga dan terug naar de gang van je woning.
-4. **Houding:** zit of hurk bij een dragende binnenmuur, weg van ramen, balkons, spiegels en glas. Blijf zo laag mogelijk, liefst liggend, en bescherm hoofd en vitale delen met armen of dekens.
+1. **10 minuten.** Kies de ruimte, haal alles weg wat breekt, brandt of valt.
+2. **10 minuten.** Vul flessen, potten en het bad zolang er druk op de kraan is.
+3. **10 minuten.** Breng water, eten, geneesmiddelen, licht, radio en dekens binnen.
+4. **5 minuten.** Zet de toiletemmer klaar in een hoek, met een laken ervoor.
+5. **15 minuten.** Zet matrassen, volle kasten of een tafel op zijn kant voor de zwakste muur of deur. Laat de uitweg vrij.
+6. **10 minuten.** Gordijnen en luiken dicht, gas, water en elektriciteit af, schoenen en jas naast het bed.
 
-De kelders van sommige oudere appartementsblokken zijn klein en smal, bevatten vaak leidingen en kunnen geen extra last aan. Oude kelders kunnen lekken, vochtig zijn, gevaarlijke stoffen bevatten of slecht verlucht zijn. Ook onafgewerkte gebouwen zijn af te raden: zwakke plafonds, geen deuren, slechte ventilatie.
+Doe daarna een proef: iedereen erin, in het donker, tot het vlot gaat.
 
-Bron: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
 
-## Hoeveel ruimte per persoon
+## Als je er zit
 
-Reken in een geïmproviseerde schuilplek op 3 tot 5 m² vloer per persoon zonder mechanische ventilatie, en 1 tot 3 m² met mechanische ventilatie. De ruimte is liefst minstens 2,3 m hoog. Zorg dat minstens een derde van de mensen kan liggen en de anderen kunnen zitten: één bed per twee zitplaatsen.
+- Zit of lig laag, met je rug tegen een binnenmuur, niet tegen de buitenmuur of de deur.
+- Laat schoenen aan. Na een klap ligt er overal glas.
+- Zeg tegen de buren dat je er bent, en laat hen dat ook tegen jou zeggen. Zo zoekt iemand jullie.
+- Zit je vast onder puin: klop op een buis of muur en gebruik je fluitje. Roep alleen als je iemand hoort, anders adem je stof in.
+- Word je er dagen in vastgehouden, dan staat alles over slapen, toilet, water, warmte en afspraken in [Leven in een kelder](/app/gids/gewapend-conflict/).
 
-Bron: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx)
-
-## Ramen en deuren afschermen
-
-### Tegen glas en puin (explosie, luchtaanval)
-
-- Sluit ramen, deuren en luiken. Dek ze af, bijvoorbeeld met gordijnen.
-- Gebruik massa als extra afscherming: tafels, matrassen of andere stevige meubels.
-- Twijfel je aan de bescherming, bijvoorbeeld bij dunne muren, versterk ze dan met zandzakken, zakken met aarde of betonblokken.
-
-### Tegen straling (kelder)
-
-Maak kelderramen dicht met bakstenen, stenen of zakken met zand of aarde, minstens tot de dikte van de buitenmuur. Dek ze aan de buitenkant af met planken, platen of plaatstaal en bedek ze met aarde, zand of grind. Laat daarbij plaats voor ventilatie.
-
-### Tegen gas en stof (chemische wolk, radioactieve wolk)
-
-- Sluit alle ramen en deuren en alle openingen waar buitenlucht binnenkomt: gebroken ramen, open haarden, de dampkap in de keuken. Maak de onderkant van deuren tochtvrij met vochtige doeken.
-- Sluit de ventilatiespleten in raamkozijnen.
-- Dicht ramen, deuren en ventilatieroosters af met dik plastic folie en tape. Meet en knip de folie vooraf, een paar centimeter breder dan de opening, en label elk stuk. Plak eerst de hoeken, dan alle randen.
-- Kieren rond fornuis- en drogerafvoer kun je dichten met natte handdoeken, folie, tape, waspapier of aluminiumfolie.
-- Ander bruikbaar dichtingsmateriaal: zelfklevend schuimband, pleister, gips, stopverf, boetseerklei of klei.
-
-### Deuren
-
-Versterk de ingangsdeur van een kelderschuilplaats met planken en dwarslatten, maak ze gasdicht met dichtingsmateriaal en een aangepaste drempel, en borg ze na het betrekken van de schuilplaats met balken en draad tegen openzuigen na een drukgolf. Bij een luchtaanval zonder gas hoeft de deur niet luchtdicht te zijn, maar wel stevig genoeg voor een drukgolf.
-
-### Plafonds stutten
-
-Kelderplafonds kun je stutten met houten balken en stijlen. Laat elke versterking van plafonds beoordelen door een bouwkundige of stabiliteitsingenieur. Stut geen gewelven die in de muren rusten. Breek nooit een dragende muur uit om materiaal te winnen.
-
-Bron: [TNO: Schuilmogelijkheden bij luchtaanvallen](https://www.tweedekamer.nl/downloads/document?id=2026D56281) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Ventilatie
-
-Hier botsen twee doelen: buitenlucht buiten houden en genoeg zuurstof houden.
-
-- **Bij een chemische of radioactieve wolk:** zet ventilatie, airco en verwarming die buitenlucht aanzuigen uit. Kan dat niet, zet het systeem dan op 100 procent hercirculatie.
-- **Zorg wel dat de lucht ververst wordt,** zodat je niet onwel wordt.
-- **Een volledig afgedichte ruimte zonder filterinstallatie** is maar een beperkte tijd bruikbaar, afhankelijk van de grootte van de ruimte en het aantal mensen. Uitgeademd koolstofdioxide kan dan tot vergiftiging leiden. Een kamer afdichten is een tijdelijke maatregel.
-- **Geen kaarsen:** die verbruiken onnodig zuurstof. Gebruik open vlammen alleen in uitzonderlijke gevallen en alleen bij de afvoeropening van de ventilatie. Rook niet.
-- **Bij een luchtaanval zonder gas:** zorg dat de lucht vrij circuleert, zonder sterke geuren, rook of benauwdheid. Voor meer dan 50 mensen volstaat natuurlijke ventilatie vaak niet.
-
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [BBK: Verhalten im Haus bei Gefahrstofffreisetzung](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-im-haus_dossier2.html?nn=20588) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Ready.gov: Shelter](https://www.ready.gov/shelter) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Wat je klaarlegt
-
-### Basis
-
-- Drinkwater: reken op 3 liter per persoon per dag, om te drinken en te koken. Meer als je kunt, voor hygiëne. Bewaar het in afsluitbare vaten.
-- Lang houdbaar voedsel dat je zonder water, gas of elektriciteit kunt bereiden, en een blikopener of zakmes.
-- Voldoende water en voedsel om minstens 72 uur zelfstandig verder te kunnen.
-- Een radio op batterijen of een opwindbare radio, liefst met DAB+ en FM, oplaadbare batterijen en reservebatterijen. Zo blijf je ook zonder stroom geïnformeerd: bij een stroomonderbreking kunnen ook internet en mobiele netwerken uitvallen.
-- Een papieren lijst met belangrijke telefoonnummers.
-- Een zaklamp, liefst opwindbaar. Warme kleding of dekens.
-- Jodiumtabletten. Neem ze nooit in op eigen initiatief.
-- Babyvoeding, luiers en speelgoed als je kleine kinderen hebt. Eten en materiaal voor huisdieren.
-- Een kleine EHBO-kit, medicatie voor minstens drie dagen, een fluitje en een opgeladen powerbank.
-
-### Voor de schuilruimte zelf
-
-- Een noodtoilet: een draagbare emmer met zitting en deksel, apart achter een gordijn. Bestrooi na gebruik met kalk, zand of aarde. Afgesloten zakken of vaten kunnen ook als tijdelijk toilet dienen.
-- Een afvalbak, een aparte hoek voor afval en een emmer voor gebruikt water.
-- Hygiënemiddelen.
-- Bedden en zitplaatsen, een slaapzak en matje.
-- Warme spullen: kelders zijn koud en vochtig.
-- Een zaklamp en batterijen, een radio, een EHBO-kit en een brandblusser.
-- Oordopjes en een slaapmasker, boeken en spelletjes.
-- Dik plastic folie, tape en een schaar om ramen en ventilatie af te dichten.
-- Een set reservekleding per persoon en een vuilniszak voor besmette kleding.
-
-### Wat je niet meeneemt
-
-Neem geen alcohol, drugs, wapens, toestellen die warmte maken (gasvuurtjes, stormlampen) of sterk geurende producten mee in de schuilruimte.
-
-### Waar je het bewaart
-
-Bewaar alles samen op een vaste, makkelijk bereikbare plaats en zorg dat iedereen weet waar het ligt. Bewaar water en voedsel koel en donker en controleer regelmatig of alles nog bruikbaar is. Zet de noodvoorraad bij een dreigend conflict al vroeg in of bij de schuilruimte.
-
-Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Ready.gov: Hazardous materials](https://www.ready.gov/hazmat) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2)
-
-## Hoe lang je in de schuilplek blijft
-
-Schuilen duurt in België enkele uren tot maximaal 24 uur, ook bij een nucleair ongeval. Daarna kan de overheid vragen om te evacueren. Blijf tot de overheid zegt dat het veilig is.
-
-Bij een kernwapen blijf je de eerste 24 uur op de best beschermde plek. Schuil je in een kelder tegen luchtaanvallen of bij een oorlog, bereid je dan voor op enkele dagen.
-
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Gedrag tijdens het schuilen
-
-- Volg de instructies van de overheid op een radio op batterijen of een opwindbare radio. Let ook op omroepwagens van de politie in de straat. Werkt het netwerk, dan komen de instructies ook via BE-Alert en officiële websites.
-- Bel niet onnodig. Een overbelast netwerk kan de hulpverlening verstoren.
-- Rook niet in de schuilruimte.
-- Wees rekening houdend: maak geen lawaai, vermijd ruzie en loop zo weinig mogelijk heen en weer. Een schuilplaats vraagt veel van mensen, lichamelijk en psychisch.
-- Verwacht dat het oncomfortabel en druk kan zijn.
-- Ga je naar een schuilplek buiten je woning: sluit gas, elektriciteit en water af, sluit ramen en ventilatieroosters, zet elektrische toestellen uit, doof open vuur, verwittig je buren en breng huisdieren zo goed mogelijk onder met water en voer.
-- Kun je de ruimte niet zelfstandig verlaten, zeg het dan tegen je buren.
-
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nucleair risico: Schuilen, de beste bescherming](https://nucleairrisico.be/nl/wat-kan-jij-doen/schuilen-de-beste-bescherming) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2)
-
-## Kinderen
-
-- Zorg voor een rustige sfeer. Kinderen voelen snel aan wat volwassenen voelen.
-- Luister naar hun vragen en gevoelens. Zeg dat het normaal is om bang, verdrietig, boos of onzeker te zijn.
-- Leg het eenvoudig en eerlijk uit, aangepast aan hun leeftijd. Zeg het als je iets niet weet.
-- Oefen eenvoudige veiligheidsregels op een speelse manier.
-- Behoud zoveel mogelijk de dagelijkse routine.
-- Laat kinderen meehelpen met het noodplan en het noodpakket, en laat hen een klein speeltje of knuffel kiezen voor in het pakket.
-
-Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
-
-## Mensen die extra hulp nodig hebben
-
-Denk aan ouderen, mensen met een beperking, mensen die alleen wonen, mensen die minder goed Nederlands, Frans of Duits begrijpen, mensen die om medische redenen extra steun nodig hebben en dak- en thuislozen.
-
-- Bespreek vooraf met familie, vrienden, buren of zorgverleners welke hulp nodig is.
-- Neem in je noodplan informatie op over voorgeschreven medicatie en hulpmiddelen.
-- Regel vooraf het vervoer naar een beschermde plek.
-- Denk na of iemand afhankelijk is van een assistent of elektronische hulpmiddelen; dat maakt de voorbereiding anders.
-- Geef mensen met een zwakke gezondheid een plek dichter bij de ventilatie.
-- Kijk tijdens een noodsituatie regelmatig of kwetsbare personen hulp nodig hebben, zonder jezelf in gevaar te brengen.
-
-Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Huisdieren
-
-- Neem je huisdieren op in je noodplan, met het nummer van de dierenarts. Zorg dat elk dier geïdentificeerd is met een chip of oormerk.
-- Leg klaar: een kooi of mand, leiband en halsband of harnas, voer, water en bakjes, dierenpaspoort en vaccinatieboekje, een foto van jou en je dier, speeltjes, medicatie en zakjes voor uitwerpselen.
-- Kun je je dieren veilig laten schuilen zonder risico voor jezelf, doe dat dan.
-- Moet je dier thuis blijven terwijl jij elders schuilt, laat dan extra voer en water achter.
-
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Stappenplan om je schuilplek in te richten
-
-Zo bereid je een geïmproviseerde schuilplaats voor:
-
-1. Kies de geschikte ruimte.
-2. Bepaal hoeveel mensen er kunnen schuilen, op basis van vloeroppervlak en volume.
-3. Bepaal welke aanpassingen nodig zijn, welk materiaal je nodig hebt en hoeveel tijd het kost.
-4. Zoek uit waar de hoofdkranen van gas, water en verwarming zitten.
-5. Maak de ruimte leeg.
-6. Doe de aanpassingen buiten, inclusief ventilatie als dat nodig is.
-7. Doe de aanpassingen binnen en dicht de ruimte af.
-8. Richt de ruimte in.
-
-Spreek ook af wie verantwoordelijk is voor de sleutels, het water, de EHBO-kit en de brandblusser. Maak een eenvoudige checklist, spreek basisregels af en markeer ingang, uitgangen en contactgegevens. Controleer de bedrading en de elektriciteitskasten, zorg voor ventilatie en droog de ruimte als het nodig is. Verwijder alles wat kan vallen, breken of branden.
-
-Bron: [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
-
-## Korte checklist
-
-| Vraag | Goed antwoord |
-| --- | --- |
-| Ligt de ruimte onder de grond of midden in het gebouw | Ja |
-| Zijn er twee muren tussen de ruimte en buiten | Ja |
-| Zijn er ramen of glaswanden | Nee, of afgeschermd |
-| Is er een tweede uitgang | Ja |
-| Staat er iets zwaars of gevaarlijks boven of naast de ruimte | Nee |
-| Kan de ruimte onderlopen bij hevige regen | Nee, of je hebt een alternatief op een hogere verdieping |
-| Weet iedereen in huis waar ze is en hoe je de ventilatie uitzet | Ja |
-| Liggen water, licht, radio, toilet en EHBO klaar | Ja |
-| Heb je een tweede en derde plek voor andere dreigingen | Ja |
-
-Bron: [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Suomi.fi: General instructions](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/)

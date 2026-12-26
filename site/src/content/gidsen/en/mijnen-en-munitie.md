@@ -49,7 +49,7 @@ Source: [dovidka.info: handling the threat of mining](https://dovidka.info/en/a-
 
 ## Old ammunition in Belgium
 
-The bomb disposal service of Belgian Defence, DOVO, receives about 10 calls a day on average and collects more than 200 tonnes of ammunition every year. Most pieces date from the two world wars. They are found mainly in the Westhoek, but they turn up wherever people dig, plough or dredge.
+Most pieces date from the two world wars. They are found mainly in the Westhoek, but they turn up wherever people dig, plough or dredge.
 
 **What it looks like.** A rusty cylinder or cone, a ball, a lump of earth and rust, sometimes impossible to tell from an old pipe or a stone. If in doubt, treat it as ammunition.
 
@@ -72,6 +72,8 @@ The bomb disposal service of Belgian Defence, DOVO, receives about 10 calls a da
 6. Have someone stop passers-by at a safe distance until the police arrive.
 
 **If you cannot get through by phone:** go to the police station or fire station and tell them the place. See Emergency numbers in the app.
+
+**If nobody comes for days:** leave it where it is, stay away and keep children and animals indoors or well clear. Write the place down on paper and tell all the neighbours.
 
 **If you did touch it and it was leaking:** move away, take off your outer clothing without pulling it over your face, rinse skin and eyes for a long time with plenty of water and seek medical help, even without symptoms. Say at once that it concerns ammunition. The card [Chemical cloud](/en/app/wat-nu/chemisch/) has more on hazardous substances.
 
@@ -180,11 +182,3 @@ Children are curious and see a shiny object as a toy. Practise the rules briefly
 - Agree where children may and may not play. In an area where there has been fighting, that excludes abandoned buildings, woods and fields.
 
 Source: [UNICEF: children and mine safety](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [dovidka.info: handling the threat of mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checklist
-
-- [ ] Everyone at home knows the rules: do not approach, do not touch, report.
-- [ ] The children have practised it.
-- [ ] I know that the police call in DOVO.
-- [ ] During digging work in a former war zone, all workers know what to do if something is found.
-- [ ] In an area where there has been fighting, I stay on paved roads that are in use.
