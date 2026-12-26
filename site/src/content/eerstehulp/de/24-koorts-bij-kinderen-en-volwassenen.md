@@ -36,6 +36,7 @@ Achten Sie vor allem darauf, wie krank jemand ist. Das sagt mehr als die Zahl au
 - einen ganzen Tag kein Urin;
 - blasse, graue, blaue oder fleckige Haut, Lippen oder Zunge;
 - violettrote Flecken, die sich nicht wegdrücken lassen;
+- starker Schüttelfrost oder starke Muskelschmerzen;
 - sich plötzlich sehr schwer krank fühlen.
 
 **Alarmzeichen bei Babys und kleinen Kindern.** Ein Zeichen genügt:
@@ -81,7 +82,7 @@ Quelle: [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be
 
 1. Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn. Sagen Sie, dass Sie an eine Sepsis oder Hirnhautentzündung denken.
 2. Lassen Sie die kranke Person so liegen, wie sie es am besten verträgt. Ist sie bewusstlos und atmet normal, bringen Sie sie in die stabile Seitenlage (siehe Thema 5).
-3. Halten Sie sie warm, wenn sie zittert oder sich kalt anfühlt.
+3. Halten Sie sie warm, wenn sie sich kalt anfühlt.
 4. Halten Sie sie bei Verdacht auf Hirnhautentzündung von anderen getrennt. Waschen Sie sich die Hände und tragen Sie Handschuhe.
 5. Kontrollieren Sie jede Minute Bewusstsein und Atmung.
 

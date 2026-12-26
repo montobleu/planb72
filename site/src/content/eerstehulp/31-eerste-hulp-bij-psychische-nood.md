@@ -19,6 +19,12 @@ bronnen:
     url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
   - naam: "WHO: Psychological first aid, guide for field workers"
     url: https://www.who.int/publications/i/item/9789241548205
+  - naam: "Nationaal Crisiscentrum: Praat erover (nl)"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover
+  - naam: "Nationaal Crisiscentrum: Praat erover (fr)"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en
+  - naam: "Nationaal Crisiscentrum: Praat erover (de)"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber
   - naam: "European Resuscitation Council Guidelines 2021: First aid"
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
@@ -60,7 +66,7 @@ Meer hierover staat in de gids Mentale veerkracht en psychologische eerste hulp.
 
 ### Verwardheid of psychose
 
-1. Zorg voor rust: minder mensen, minder lawaai, genoeg licht.
+1. Zorg voor rust: een stille plek met weinig mensen.
 2. Zeg dat je bezorgd bent en vraag wat hij meemaakt.
 3. Spreek niet tegen wat hij hoort, ziet of gelooft, en bevestig het ook niet. Zeg bijvoorbeeld: ik hoor het niet, maar ik zie dat je bang bent.
 4. Wees eerlijk. Zeg vooraf wat je gaat doen.
@@ -93,17 +99,17 @@ Bron: [Gezondheid en Wetenschap: Schokkende gebeurtenis](https://www.gezondheide
 - Zorg voor een vast ritme: eten, drinken, slapen en een kleine taak.
 - Laat hem zijn eigen geneesmiddelen verder nemen zoals voorgeschreven (zie de gids Medicatie en zorg).
 - Hou alcohol en drugs weg.
-- Bij gevaar voor zelfmoord: hou geneesmiddelen, wapens, touwen en scherpe voorwerpen achter slot. Spreek telkens af voor een korte tijd, bijvoorbeeld tot morgenvroeg.
+- Bij gevaar voor zelfmoord: hou geneesmiddelen, wapens, touwen en scherpe voorwerpen achter slot.
 - Zoek een arts, verpleegkundige of andere zorgverlener in de buurt als iemand niet meer voor zichzelf of zijn kinderen kan zorgen, een week niet slaapt en in de war is, of niet meer zegt wat hij van plan is.
 
 ### Als het netwerk werkt
 
-- Zelfmoordlijn: 1813.
-- Tele-Onthaal, voor een gesprek: 106.
+- Gedachten aan zelfmoord: Zelfmoordlijn 1813, in het Frans 0800 32 123.
+- Voor een gesprek: Tele-Onthaal 106, in het Frans 107, in het Duits 108.
 - Vragen over geweld en misbruik: 1712.
 - Politie: 101.
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag)
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Nationaal Crisiscentrum: Praat erover (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Nationaal Crisiscentrum: Praat erover (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Nationaal Crisiscentrum: Praat erover (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
 
 ## Bel 112 als
@@ -130,7 +136,5 @@ Bron: [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwet
 - Beloof niet dat je zelfmoordgedachten geheimhoudt.
 - Praat niemand een schuldgevoel aan over wie er achterblijft.
 - Lach niet met wat iemand hoort, ziet of gelooft.
-- Laat niemand in een papieren of plastic zak ademen.
-- Hou iemand niet met geweld vast, tenzij er op dat moment een leven van afhangt.
 
 Bron: [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)

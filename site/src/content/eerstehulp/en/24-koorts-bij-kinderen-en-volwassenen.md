@@ -36,6 +36,7 @@ Look above all at how ill someone is. That says more than the number on the ther
 - no urine for a whole day;
 - pale, grey, blue or mottled skin, lips or tongue;
 - purple-red spots that do not fade when pressed;
+- severe shivering or muscle pain;
 - suddenly feeling extremely ill.
 
 **Warning signs in babies and young children.** One sign is enough:
@@ -81,7 +82,7 @@ Source: [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/
 
 1. Call 112 or have someone call. If you cannot get through, see Call 112 if. Say that you suspect sepsis or meningitis.
 2. Let the ill person lie in the position they tolerate best. If they are unconscious and breathing normally, place them in the recovery position (see topic 5).
-3. Keep them warm if they are shivering or feel cold.
+3. Keep them warm if they feel cold to the touch.
 4. If you suspect meningitis, keep them apart from others. Wash your hands and wear gloves.
 5. Check consciousness and breathing every minute.
 

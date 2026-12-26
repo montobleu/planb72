@@ -19,6 +19,12 @@ bronnen:
     url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
   - naam: "WHO: Psychological first aid, guide for field workers"
     url: https://www.who.int/publications/i/item/9789241548205
+  - naam: "National Crisis Centre: Talk about it (nl)"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover
+  - naam: "National Crisis Centre: Talk about it (fr)"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en
+  - naam: "National Crisis Centre: Talk about it (de)"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber
   - naam: "European Resuscitation Council Guidelines 2021: First aid"
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
@@ -62,7 +68,7 @@ There is more about this in the guide Mental resilience and psychological first 
 
 ### Confusion or psychosis
 
-1. Provide calm: fewer people, less noise, enough light.
+1. Provide calm: a quiet place with few people.
 2. Say that you are concerned and ask what they are experiencing.
 3. Do not argue with what they hear, see or believe, and do not confirm it either. Say for example: I do not hear it, but I can see that you are afraid.
 4. Be honest. Say in advance what you are going to do.
@@ -95,17 +101,17 @@ Source: [Gezondheid en Wetenschap: Distressing event](https://www.gezondheidenwe
 - Keep a fixed rhythm: eating, drinking, sleeping and a small task.
 - Let them keep taking their own medicines as prescribed (see the guide Medication and care).
 - Keep alcohol and drugs away.
-- If there is a risk of suicide: lock away medicines, weapons, ropes and sharp objects. Make an agreement for a short time each time, for example until tomorrow morning.
+- If there is a risk of suicide: lock away medicines, weapons, ropes and sharp objects.
 - Find a doctor, nurse or other health professional nearby if someone can no longer look after themselves or their children, has not slept for a week and is confused, or no longer says what they are planning.
 
 ### If the network is working
 
-- Zelfmoordlijn, suicide prevention line in Dutch: 1813.
-- Tele-Onthaal, for a talk, in Dutch: 106.
+- Thoughts of suicide: 1813 in Dutch, 0800 32 123 in French.
+- For a talk: 106 in Dutch, 107 in French, 108 in German.
 - Questions about violence and abuse, in Dutch: 1712.
 - Police: 101.
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Suicidal thoughts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Aggressive behaviour](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag)
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Suicidal thoughts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Aggressive behaviour](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [National Crisis Centre: Talk about it (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [National Crisis Centre: Talk about it (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [National Crisis Centre: Talk about it (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
 
 ## Call 112 if
@@ -132,7 +138,5 @@ Source: [Gezondheid en Wetenschap: Suicidal thoughts](https://www.gezondheidenwe
 - Do not promise to keep thoughts of suicide secret.
 - Do not make anyone feel guilty about those who would be left behind.
 - Do not laugh at what someone hears, sees or believes.
-- Do not have anyone breathe into a paper or plastic bag.
-- Do not hold anyone by force, unless a life depends on it at that moment.
 
 Source: [Gezondheid en Wetenschap: Suicidal thoughts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Psychosis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)

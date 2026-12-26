@@ -98,9 +98,8 @@ Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetensc
 ## If help is a long time coming
 
 - Even then, leave someone who has been trapped for more than 30 minutes in place and keep looking for help. Free them only if they will otherwise certainly die, for example from fire or rising water. Their heart may then stop: be ready to give CPR (see topic 2).
-- Watch someone who has been freed for at least a day. Look out for less urine or dark urine, weakness, confusion and a body part that keeps swelling or hurting.
+- Keep watching someone who has been freed, even if they feel well. Look out for less urine or dark urine, weakness, confusion and a body part that keeps swelling or hurting.
 - Watch people who were close to an explosion for 48 hours, even if they have no symptoms. Look out for shortness of breath, stomach pain and vomiting.
-- Do not rinse ears and do not put anything in them.
 - Cover wounds cleanly. Ask a doctor about a tetanus vaccination.
 
 Source: [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering)

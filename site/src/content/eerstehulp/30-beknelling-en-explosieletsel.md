@@ -96,9 +96,8 @@ Bron: [Gezondheid en Wetenschap: Verplettering](https://www.gezondheidenwetensch
 ## Als hulp lang op zich laat wachten
 
 - Laat iemand die langer dan 30 minuten vastzit toch zitten en blijf hulp zoeken. Bevrijd hem alleen als hij anders zeker sterft, bijvoorbeeld door vuur of stijgend water. Hou er rekening mee dat zijn hart dan kan stilvallen en wees klaar om te reanimeren (zie onderwerp 2).
-- Volg iemand die bevrijd is minstens een dag op. Let op minder of donkere plas, zwakte, verwardheid en een lichaamsdeel dat blijft zwellen of pijn doen.
+- Blijf iemand die bevrijd is opvolgen, ook als hij zich goed voelt. Let op minder of donkere plas, zwakte, verwardheid en een lichaamsdeel dat blijft zwellen of pijn doen.
 - Volg wie dicht bij een ontploffing stond 48 uur op, ook zonder klachten. Let op ademnood, buikpijn en braken.
-- Spoel oren niet en steek er niets in.
 - Dek wonden schoon af. Vraag een arts naar een vaccin tegen tetanus.
 
 Bron: [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Gezondheid en Wetenschap: Verplettering](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering)

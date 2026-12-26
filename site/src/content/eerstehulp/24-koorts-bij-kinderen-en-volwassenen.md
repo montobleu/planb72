@@ -34,6 +34,7 @@ Kijk vooral hoe ziek iemand is. Dat zegt meer dan het getal op de thermometer.
 - een hele dag niet plassen;
 - een bleke, grauwe, blauwe of gevlekte huid, lippen of tong;
 - paarsrode vlekjes die je niet kan wegdrukken;
+- hevige rillingen of spierpijn;
 - je plots heel erg ziek voelen.
 
 **Alarmtekens bij baby's en jonge kinderen.** Eén teken volstaat:
@@ -79,7 +80,7 @@ Bron: [Gezondheid en Wetenschap: Koorts](https://www.gezondheidenwetenschap.be/e
 
 1. Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als. Zeg dat je aan sepsis of hersenvliesontsteking denkt.
 2. Laat de zieke liggen in de houding die hij het best verdraagt. Is hij bewusteloos en ademt hij normaal, leg hem dan in stabiele zijligging (zie onderwerp 5).
-3. Hou hem warm als hij rilt of koud aanvoelt.
+3. Hou hem warm als hij koud aanvoelt.
 4. Hou hem bij een vermoeden van hersenvliesontsteking apart van anderen. Was je handen en draag handschoenen.
 5. Controleer elke minuut het bewustzijn en de ademhaling.
 

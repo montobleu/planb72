@@ -19,6 +19,12 @@ bronnen:
     url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
   - naam: "WHO : Psychological first aid, guide for field workers"
     url: https://www.who.int/publications/i/item/9789241548205
+  - naam: "Centre de crise National : Parlez-en (nl)"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover
+  - naam: "Centre de crise National : Parlez-en (fr)"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en
+  - naam: "Centre de crise National : Parlez-en (de)"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber
   - naam: "European Resuscitation Council Guidelines 2021 : First aid"
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
@@ -62,7 +68,7 @@ Vous en trouverez plus dans le guide Résilience mentale et premiers secours psy
 
 ### Confusion ou psychose
 
-1. Veillez au calme : moins de monde, moins de bruit, assez de lumière.
+1. Veillez au calme : un endroit silencieux avec peu de monde.
 2. Dites que vous êtes inquiet et demandez ce qu'elle vit.
 3. Ne contredisez pas ce qu'elle entend, voit ou croit, et ne le confirmez pas non plus. Dites par exemple : je ne l'entends pas, mais je vois que vous avez peur.
 4. Soyez honnête. Annoncez ce que vous allez faire.
@@ -95,17 +101,17 @@ Source : [Gezondheid en Wetenschap : Événement bouleversant](https://www.gezon
 - Veillez à un rythme fixe : manger, boire, dormir et une petite tâche.
 - Laissez-la continuer à prendre ses propres médicaments comme prescrit (voir le guide Médicaments et soins).
 - Gardez l'alcool et les drogues à distance.
-- En cas de risque de suicide : mettez sous clé les médicaments, les armes, les cordes et les objets tranchants. Convenez chaque fois d'une courte durée, par exemple jusqu'à demain matin.
+- En cas de risque de suicide : mettez sous clé les médicaments, les armes, les cordes et les objets tranchants.
 - Cherchez un médecin, un infirmier ou un autre professionnel de santé dans les environs si une personne ne peut plus s'occuper d'elle-même ou de ses enfants, ne dort pas depuis une semaine et est confuse, ou ne dit plus ce qu'elle compte faire.
 
 ### Si le réseau fonctionne
 
-- Zelfmoordlijn, ligne de prévention du suicide en néerlandais : 1813.
-- Tele-Onthaal, pour parler, en néerlandais : 106.
+- Pensées suicidaires : 0800 32 123 en français, 1813 en néerlandais.
+- Pour parler : Télé-Accueil 107 en français, 106 en néerlandais, 108 en allemand.
 - Questions sur la violence et la maltraitance, en néerlandais : 1712.
 - Police : 101.
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO : Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag)
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO : Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Centre de crise National : Parlez-en (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Centre de crise National : Parlez-en (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Centre de crise National : Parlez-en (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
 
 ## Appelez le 112 si
@@ -132,7 +138,5 @@ Source : [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondhei
 - Ne promettez pas de garder secrètes des pensées suicidaires.
 - Ne culpabilisez personne en parlant de ceux qui restent.
 - Ne riez pas de ce qu'une personne entend, voit ou croit.
-- Ne faites respirer personne dans un sac en papier ou en plastique.
-- Ne retenez pas quelqu'un de force, sauf si une vie en dépend à ce moment.
 
 Source : [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [WHO : Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)

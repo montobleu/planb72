@@ -98,9 +98,8 @@ Quelle: [Gezondheid en Wetenschap: Quetschung](https://www.gezondheidenwetenscha
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Lassen Sie auch dann eine Person, die länger als 30 Minuten festsitzt, wo sie ist, und suchen Sie weiter Hilfe. Befreien Sie sie nur, wenn sie sonst sicher stirbt, zum Beispiel durch Feuer oder steigendes Wasser. Ihr Herz kann dann stillstehen: Seien Sie bereit zur Wiederbelebung (siehe Thema 2).
-- Beobachten Sie eine befreite Person mindestens einen Tag. Achten Sie auf weniger oder dunklen Urin, Schwäche, Verwirrtheit und einen Körperteil, der weiter anschwillt oder schmerzt.
+- Beobachten Sie eine befreite Person weiter, auch wenn sie sich gut fühlt. Achten Sie auf weniger oder dunklen Urin, Schwäche, Verwirrtheit und einen Körperteil, der weiter anschwillt oder schmerzt.
 - Beobachten Sie Personen, die nahe an einer Explosion standen, 48 Stunden lang, auch ohne Beschwerden. Achten Sie auf Atemnot, Bauchschmerzen und Erbrechen.
-- Spülen Sie Ohren nicht und stecken Sie nichts hinein.
 - Decken Sie Wunden sauber ab. Fragen Sie einen Arzt nach einer Impfung gegen Tetanus.
 
 Quelle: [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Gezondheid en Wetenschap: Quetschung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering)

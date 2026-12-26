@@ -36,6 +36,7 @@ Regardez surtout à quel point la personne est malade. Cela en dit plus que le c
 - pas d'urine pendant toute une journée ;
 - peau, lèvres ou langue pâles, grises, bleues ou marbrées ;
 - petites taches rouge violacé qui ne s'effacent pas à la pression ;
+- forts frissons ou fortes douleurs musculaires ;
 - impression soudaine d'être très gravement malade.
 
 **Signes d'alarme chez le bébé et le jeune enfant.** Un seul signe suffit :
@@ -81,7 +82,7 @@ Source : [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap
 
 1. Appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, voir Appelez le 112 si. Dites que vous pensez à un sepsis ou à une méningite.
 2. Laissez le malade couché dans la position qu'il supporte le mieux. S'il est inconscient et respire normalement, placez-le en position latérale de sécurité (voir le sujet 5).
-3. Tenez-le au chaud s'il frissonne ou s'il est froid au toucher.
+3. Tenez-le au chaud s'il est froid au toucher.
 4. En cas de suspicion de méningite, isolez-le des autres. Lavez-vous les mains et portez des gants.
 5. Contrôlez chaque minute la conscience et la respiration.
 

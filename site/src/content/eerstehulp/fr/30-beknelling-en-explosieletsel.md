@@ -98,9 +98,8 @@ Source : [Gezondheid en Wetenschap : Écrasement](https://www.gezondheidenwetens
 ## Si les secours tardent à arriver
 
 - Même dans ce cas, laissez en place une personne coincée depuis plus de 30 minutes et continuez à chercher de l'aide. Ne la dégagez que si elle mourra sinon à coup sûr, par exemple à cause du feu ou de l'eau qui monte. Son cœur peut alors s'arrêter : soyez prêt à réanimer (voir le sujet 2).
-- Surveillez une personne dégagée pendant au moins une journée. Soyez attentif à une urine moins abondante ou foncée, à une faiblesse, à une confusion et à une partie du corps qui continue à gonfler ou à faire mal.
+- Continuez à surveiller une personne dégagée, même si elle se sent bien. Soyez attentif à une urine moins abondante ou foncée, à une faiblesse, à une confusion et à une partie du corps qui continue à gonfler ou à faire mal.
 - Surveillez pendant 48 heures les personnes qui étaient proches d'une explosion, même sans symptômes. Soyez attentif à l'essoufflement, au mal de ventre et aux vomissements.
-- Ne rincez pas les oreilles et n'y introduisez rien.
 - Couvrez les plaies proprement. Interrogez un médecin sur le vaccin contre le tétanos.
 
 Source : [CDC (ACEP) : Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC : Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Gezondheid en Wetenschap : Écrasement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering)
