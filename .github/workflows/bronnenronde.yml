@@ -3,8 +3,10 @@
 # - De status (etag, vingerafdruk, dagen onbereikbaar) leeft op de branch
 #   `bronnenronde`: elke nacht komt daar één commit bij die alleen
 #   data/bronnen/status.json wijzigt. Code en register komen altijd van main.
-# - Voor bronnen die 3 of meer dagen onbereikbaar zijn, of waarvan de licentie
-#   mogelijk wijzigde, opent de ronde een issue (één per bron en reden).
+# - Voor bronnen die al 3 dagen niet meer bestaan (404 of geen domeinnaam), of waarvan
+#   de licentie mogelijk wijzigde, opent de ronde een issue (één per bron en reden).
+#   Sites die GitHub-servers weigeren, komen samen in één issue.
+# - Een melding "Bron onbereikbaar" sluit vanzelf zodra ze niet meer klopt.
 name: Bronnenronde
 
 on:
@@ -86,7 +88,23 @@ jobs:
               --search "\"$titel\" in:title" --json number --jq 'length')
             if [ "$bestaand" = "0" ]; then
               gh issue create --title "$titel" --body-file /tmp/tekst.md --label bronnenronde
+            elif [ "$(jq -r ".[$i].reden" pipeline/out/meldingen.json)" = "niet-controleerbaar" ]; then
+              nummer=$(gh issue list --state open --label bronnenronde \
+                --search "\"$titel\" in:title" --json number --jq '.[0].number')
+              gh issue edit "$nummer" --body-file /tmp/tekst.md
             else
               echo "Er is al een open issue voor: $titel"
             fi
           done
+
+      - name: Achterhaalde meldingen sluiten
+        run: |
+          jq '[.[].titel]' pipeline/out/meldingen.json > /tmp/titels.json
+          gh issue list --state open --label bronnenronde --author "app/github-actions" \
+            --limit 500 --json number,title > /tmp/open.json
+          jq -r --slurpfile nog /tmp/titels.json --arg verzamel "Bronnen die de bronnenronde niet kan controleren" \
+            '.[] | select(.title | startswith("Bron onbereikbaar: ") or . == $verzamel)
+                 | select(.title as $t | $nog[0] | index($t) | not) | .number' /tmp/open.json \
+            | while read -r nummer; do
+                gh issue close "$nummer" --comment "Automatisch gesloten: de bron antwoordt weer, is vervangen in het register, of staat in de verzamelmelding met bronnen die GitHub-servers weigeren."
+              done

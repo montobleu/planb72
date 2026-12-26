@@ -23,7 +23,7 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | Kaartlagen verrijkt met officiële bronnen en eigen, nagekeken aanvullingen; herkomst per punt; melden vanuit de app | gebouwd voor België, zie [docs/kaartdata.md](docs/kaartdata.md) |
 | Routeplanning te voet, fiets en auto, zonder internet (9 regio's) | gebouwd, zie [docs/routeplanning.md](docs/routeplanning.md) |
 | Satellietbeeld (10 m), hoogte, reliëf en hoogtelijnen voor België, Nederland en Luxemburg | gebouwd, zie [docs/satelliet.md](docs/satelliet.md) |
-| Nucleair: sites, zones, afstand en richting | gebouwd; coördinaten te controleren |
+| Nucleair: sites, zones, afstand en richting | gebouwd; zones België nagekeken in het noodplan van 16 juni 2024, coördinaten uit OpenStreetMap |
 | Schuilen: keuzehulp, checklist eigen huis, mogelijke schuilplekken | gebouwd |
 | Hulpmiddelen: voorraad, checklists, noodplan, SOS-lamp, morse, kompas, notities | gebouwd |
 | Hulpmiddelen richting, tijd en weer: sterren, zon en maan, coördinaten, meten, onweer, gevoelstemperatuur, omrekenen, geluidssignaal | gebouwd, zie [docs/hulpmiddelen-richting-en-weer.md](docs/hulpmiddelen-richting-en-weer.md); sensoren nog te proberen op echte telefoons |

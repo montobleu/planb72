@@ -46,7 +46,9 @@ STATUS = ROOT / "data" / "bronnen" / "status.json"
 USER_AGENT = "PlanB72-build/0.1 (+https://planb72.org)"
 TIMEOUT = 45
 MAX_BYTES = 60 * 1024 * 1024  # grotere bestanden niet volledig binnenhalen
-DREMPEL_ONBEREIKBAAR = 3
+DREMPEL_ONBEREIKBAAR = 3  # bron is weg (404, 410 of domeinnaam bestaat niet): eigen melding
+DREMPEL_NIET_CONTROLEERBAAR = 14  # weigering, time-out of TLS-fout: samen in één melding
+TITEL_VERZAMEL = "Bronnen die de bronnenronde niet kan controleren"
 
 OVERSLAAN = {"script", "style", "nav", "header", "footer", "noscript", "svg",
              "template", "iframe", "form", "button", "select"}
@@ -170,9 +172,10 @@ def mag_ophalen(url):
 # ---------------------------------------------------------------- controle
 
 def controleer(bron, vorig, nu):
-    url = bron["url"]
     st = dict(vorig)
-    st["url"] = url
+    st["url"] = bron["url"]
+    # Spaties en letters met accenten coderen; wat al gecodeerd is, blijft zo.
+    url = urllib.parse.quote(bron["url"], safe="%/:=&?~#+!$,;'@()*[]")
     st["laatst_gecontroleerd"] = nu
     st.pop("fout", None)
     st["gewijzigd_vandaag"] = False
@@ -242,6 +245,19 @@ def controleer(bron, vorig, nu):
     return st, uitkomst
 
 
+def is_weg(st):
+    """Bestaat de pagina of de domeinnaam niet meer?
+
+    Veel overheidssites weigeren aanvragen uit datacenters (403, verbroken verbinding,
+    time-out) terwijl een gewone bezoeker er wel op kan. Dat zegt niets over de bron zelf.
+    """
+    if st.get("http_status") in (404, 410):
+        return True
+    fout = (st.get("fout") or "").lower()
+    return any(x in fout for x in ("no address associated", "name or service not known",
+                                   "nodename nor servname"))
+
+
 def onbereikbaar(st, code, fout):
     """Telt kalenderdagen sinds de eerste mislukte controle (niet het aantal pogingen)."""
     vandaag = st["laatst_gecontroleerd"][:10]
@@ -272,7 +288,7 @@ def main():
     nu = nu_dt.isoformat()
     vandaag = nu_dt.date().isoformat()
     tellers = {}
-    gewijzigd, licentie, langdurig, fouten = [], [], [], []
+    gewijzigd, licentie, langdurig, oncontroleerbaar, fouten = [], [], [], [], []
 
     for bron in register:
         bid = bron["id"]
@@ -294,8 +310,11 @@ def main():
             fouten.append(bid)
         if st.get("licentie_gewijzigd"):
             licentie.append(bid)
-        if (st.get("dagen_onbereikbaar") or 0) >= DREMPEL_ONBEREIKBAAR:
+        dagen = st.get("dagen_onbereikbaar") or 0
+        if is_weg(st) and dagen >= DREMPEL_ONBEREIKBAAR:
             langdurig.append(bid)
+        elif not is_weg(st) and dagen >= DREMPEL_NIET_CONTROLEERBAAR:
+            oncontroleerbaar.append(bid)
 
     # Bronnen die uit het register verdwenen, niet meer bijhouden.
     ids = {b["id"] for b in register}
@@ -318,6 +337,17 @@ def main():
                       f"{st.get('fout')}\n- route: {per_id[bid]['route']}\n- gebruikt in: "
                       f"{', '.join(per_id[bid]['gebruikt_in'])}\n\nGa na of de bron verhuisd "
                       "is en werk het register (en de landdata) bij.")})
+    if oncontroleerbaar:
+        lijst = "\n".join(
+            f"- `{bid}` ({status['bronnen'][bid]['dagen_onbereikbaar']} dagen, "
+            f"{status['bronnen'][bid].get('fout')}): {per_id[bid]['url']}"
+            for bid in oncontroleerbaar)
+        meldingen.append({
+            "bron": None, "reden": "niet-controleerbaar", "titel": TITEL_VERZAMEL,
+            "tekst": ("Deze bronnen weigeren de aanvraag of antwoorden niet, maar geven geen 404. "
+                      "Meestal blokkeert de site aanvragen uit een datacenter en werkt de pagina "
+                      "gewoon in een browser. Kijk ze af en toe met de hand na. De bronnenronde "
+                      f"werkt deze lijst elke nacht bij.\n\n{lijst}")})
     for bid in licentie:
         meldingen.append({
             "bron": bid, "reden": "licentie",
@@ -339,7 +369,10 @@ def main():
         regels.append("Vandaag onbereikbaar: " + ", ".join(
             f"{b} ({status['bronnen'][b].get('fout')})" for b in fouten))
     if langdurig:
-        regels.append(f"Al {DREMPEL_ONBEREIKBAAR}+ dagen onbereikbaar: " + ", ".join(langdurig))
+        regels.append(f"Al {DREMPEL_ONBEREIKBAAR}+ dagen weg: " + ", ".join(langdurig))
+    if oncontroleerbaar:
+        regels.append(f"Al {DREMPEL_NIET_CONTROLEERBAAR}+ dagen niet te controleren: "
+                      + ", ".join(oncontroleerbaar))
     if licentie:
         regels.append("Licentie mogelijk gewijzigd: " + ", ".join(licentie))
     print("\n".join(regels))

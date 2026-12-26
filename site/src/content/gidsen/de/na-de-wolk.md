@@ -35,7 +35,7 @@ bronnen:
   - naam: "FANC: Lebensmittelkette, Trinkwasser, Milch, Lebensmittel und Kontrollmahlzeiten"
     url: https://fank.fgov.be/de/dossiers/umgebungsradioaktivitaet/die-nahrungskette-trinkwasser-milch-nahrungsmittel-und
   - naam: "Telerad (Messnetz der FANC)"
-    url: http://telerad.fgov.be
+    url: https://www.telerad.be
   - naam: "Europäische Kommission, JRC: EURDEP Advanced Map"
     url: https://remap.jrc.ec.europa.eu/Advanced.aspx
   - naam: "Suomi.fi: Radiation hazards"
@@ -186,14 +186,14 @@ PlanB72 zeigt keine Live-Messungen und gibt keine Anleitung, um Strahlendosen se
 
 | Messnetz | Was es ist | Wo |
 | --- | --- | --- |
-| Telerad | Das belgische Messnetz aus etwa 250 Messstationen, die die Radioaktivität in der Luft und im Wasser von Flüssen überwachen, mit mehr Stationen rund um die kerntechnischen Anlagen. Bei einem abnormalen Wert senden sie automatisch einen Alarm an die Fachleute der FANC | telerad.fgov.be |
+| Telerad | Das belgische Messnetz aus etwa 250 Messstationen, die die Radioaktivität in der Luft und im Wasser von Flüssen überwachen, mit mehr Stationen rund um die kerntechnischen Anlagen. Bei einem abnormalen Wert senden sie automatisch einen Alarm an die Fachleute der FANC | telerad.be |
 | EURDEP | Die europäische Karte der Europäischen Kommission (JRC) mit Stundenmittelwerten der Gamma-Ortsdosisleistung, bis 35 Tage zurück, von etwa 5.500 Stationen. Die meisten Daten sind nicht validiert | remap.jrc.ec.europa.eu |
 
 Neben Telerad nimmt ein Programm zur radiologischen Überwachung regelmäßig Proben von Wasser, Luft, Erde sowie pflanzlichen und tierischen Erzeugnissen in ganz Belgien, vor allem rund um kerntechnische Standorte.
 
 Wird in der Luft eine zu hohe Dosis gemessen, empfehlen die Behörden, nach drinnen zu gehen oder drinnen zu bleiben. Folgen Sie den Anweisungen der Behörden, nicht Ihrer eigenen Deutung einer Karte.
 
-Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Telerad](http://telerad.fgov.be) · [Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
+Quelle: [Nuklearrisiko: häufig gestellte Fragen](https://nuklearrisiko.be/de/faq) · [Telerad](https://www.telerad.be) · [Nationales Krisenzentrum: Zwischenfall in einem Kernkraftwerk](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
 
 ## Gesundheit
 

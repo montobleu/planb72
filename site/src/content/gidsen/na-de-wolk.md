@@ -35,7 +35,7 @@ bronnen:
   - naam: "FANC: Voedselketen, drinkwater, melk, voedingsmiddelen en controlemaaltijden"
     url: https://fanc.fgov.be/nl/dossiers/radioactiviteit-het-leefmilieu/voedselketen-drinkwater-melk-voedingsmiddelen-en
   - naam: "Telerad (meetnet van het FANC)"
-    url: http://telerad.fgov.be
+    url: https://www.telerad.be
   - naam: "Europese Commissie, JRC: EURDEP Advanced Map"
     url: https://remap.jrc.ec.europa.eu/Advanced.aspx
   - naam: "Suomi.fi: Radiation hazards"
@@ -184,14 +184,14 @@ PlanB72 toont geen live metingen en geeft geen instructies om zelf stralingsdose
 
 | Meetnet | Wat het is | Waar |
 | --- | --- | --- |
-| Telerad | Het Belgische meetnet van ongeveer 250 meetstations die de radioactiviteit in de lucht en in het water van rivieren controleren, met meer stations rond de nucleaire installaties. Bij een abnormale waarde sturen ze automatisch een alarm naar de experts van het FANC | telerad.fgov.be |
+| Telerad | Het Belgische meetnet van ongeveer 250 meetstations die de radioactiviteit in de lucht en in het water van rivieren controleren, met meer stations rond de nucleaire installaties. Bij een abnormale waarde sturen ze automatisch een alarm naar de experts van het FANC | telerad.be |
 | EURDEP | De Europese kaart van de Europese Commissie (JRC) met uurgemiddelden van het gammadosistempo, tot 35 dagen terug, van ongeveer 5.500 stations. De meeste gegevens zijn niet gevalideerd | remap.jrc.ec.europa.eu |
 
 Naast Telerad neemt een programma voor radiologisch toezicht regelmatig stalen van water, lucht, aarde en plantaardige en dierlijke producten in heel België, vooral rond nucleaire sites.
 
 Wordt er een te hoge dosis in de lucht gemeten, dan raadt de overheid aan om naar binnen te gaan of binnen te blijven. Volg de instructies van de overheid, niet je eigen interpretatie van een kaart.
 
-Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Telerad](http://telerad.fgov.be) · [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
+Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) · [Telerad](https://www.telerad.be) · [Nationaal Crisiscentrum: Incident in een kerncentrale](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
 
 ## Gezondheid
 

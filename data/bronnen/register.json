@@ -115,23 +115,6 @@
     "opmerking": "Bron van het noodnummer 1771 in be.json. Stuurt in november 2026 door naar crisiscenter.be/en/role-national-crisis-center/communication."
   },
   {
-    "id": "crisiscentrum-nucleair",
-    "naam": "Nationaal Crisiscentrum: nucleair risico",
-    "eigenaar": "Nationaal Crisiscentrum (FOD Binnenlandse Zaken)",
-    "url": "https://crisiscentrum.be/en/risks-belgium/technological-risks/nuclear",
-    "soort": "pagina",
-    "land": "BE",
-    "licentie": "auteursrecht overheid; de afstanden van de zones zijn feiten",
-    "toestemming": "na te zien",
-    "route": "dringend",
-    "frequentie": "dagelijks",
-    "gebruikt_in": [
-      "landinfo",
-      "kaartlagen"
-    ],
-    "opmerking": "Bron van de kernboodschap en het schuiladvies in be.json. LET OP: dit adres gaf op 17-11-2026 een 404 (doorgestuurd naar crisiscenter.be/en/risks-belgium/technological-risks/nuclear-risk). De pagina staat nu op https://crisiscenter.be/en/risks-belgium/technological-risks/nuclear-plant-incident; be.json en dit register bijwerken na nazicht."
-  },
-  {
     "id": "crisiscentrum-persfiches-nucleair",
     "naam": "Nationaal Crisiscentrum: persfiches noodplanningszones (2021)",
     "eigenaar": "Nationaal Crisiscentrum (FOD Binnenlandse Zaken)",
@@ -143,8 +126,7 @@
     "route": "dringend",
     "frequentie": "dagelijks",
     "gebruikt_in": [
-      "landinfo",
-      "kaartlagen"
+      "gidsen"
     ],
     "opmerking": "Bron van de zones (schuilen, jodium, evacuatie, uitbreidingszone 100 km) in be.json en nucleair.geojson. Nog te toetsen aan het koninklijk besluit van 16 juni 2024."
   },
@@ -1599,9 +1581,11 @@
     "soort": "pagina",
     "licentie": "auteursrecht overheid, hergebruik niet geregeld",
     "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
+    "route": "dringend",
+    "frequentie": "dagelijks",
     "gebruikt_in": [
+      "landinfo",
+      "kaartlagen",
       "gidsen"
     ],
     "id": "nationaal-crisiscentrum-incident-in-een-kerncentrale",
@@ -2891,22 +2875,6 @@
     "url": "https://fanc.fgov.be/nl/dossiers/radioactiviteit-het-leefmilieu/voedselketen-drinkwater-melk-voedingsmiddelen-en",
     "land": "BE",
     "opmerking": "Gebruikt in gidsen: na-de-wolk."
-  },
-  {
-    "soort": "pagina",
-    "licentie": "Na te kijken",
-    "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ],
-    "id": "telerad-meetnet-van-het-fanc",
-    "naam": "Telerad (meetnet van het FANC)",
-    "eigenaar": "Federaal Agentschap voor Nucleaire Controle (FANC)",
-    "url": "http://telerad.fgov.be",
-    "land": "BE",
-    "opmerking": "Gebruikt in gidsen: na-de-wolk. Alleen als verwijzing naar live metingen; geen gegevens overgenomen."
   },
   {
     "soort": "pagina",
@@ -4698,7 +4666,7 @@
     "eigenaar": "FANC",
     "url": "https://www.telerad.be",
     "land": "BE",
-    "opmerking": "Alleen verwijzing naar live metingen; niet overgenomen."
+    "opmerking": "Alleen verwijzing naar live metingen; niet overgenomen. Vervangt telerad.fgov.be, dat niet meer bestaat (nagekeken op 26-12-2026)."
   },
   {
     "soort": "pagina",
@@ -5712,18 +5680,19 @@
   {
     "id": "usda-fooddata-central",
     "naam": "USDA FoodData Central",
-    "eigenaar": "U.S. Department of Agriculture",
+    "eigenaar": "U.S. Department of Agriculture, Agricultural Research Service",
     "url": "https://fdc.nal.usda.gov/",
     "soort": "dataset",
     "land": "US",
-    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "licentie": "CC0 1.0 (publiek domein)",
     "toestemming": "vrij",
     "route": "nazicht",
-    "frequentie": "jaarlijks",
+    "frequentie": "maandelijks",
     "gebruikt_in": [
-      "naslag"
+      "naslag",
+      "hulpmiddelen"
     ],
-    "opmerking": "Hulpmiddelen. Gewicht van bloem, rijst, suiker en zout per maat."
+    "opmerking": "Hulpmiddelen. Gewicht van bloem, rijst, suiker en zout per maat. Voedselplanner: kcal per 100 g uit SR Legacy (2018-04); de id van elk product staat in site/src/lib/voedselplan.ts."
   },
   {
     "id": "rivm-huishoudelijke-maten",
@@ -6271,22 +6240,6 @@
     "url": "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/vorratskalkulator",
     "land": "DE",
     "opmerking": "Gebruikt in gidsen: noodvoorraad, water."
-  },
-  {
-    "id": "usda-fooddata-central",
-    "naam": "USDA FoodData Central",
-    "eigenaar": "U.S. Department of Agriculture, Agricultural Research Service",
-    "url": "https://fdc.nal.usda.gov/",
-    "soort": "dataset",
-    "land": "US",
-    "licentie": "CC0 1.0 (publiek domein)",
-    "toestemming": "vrij",
-    "route": "nazicht",
-    "frequentie": "maandelijks",
-    "gebruikt_in": [
-      "hulpmiddelen"
-    ],
-    "opmerking": "Voedselplanner: kcal per 100 g uit SR Legacy (2018-04); de id van elk product staat in site/src/lib/voedselplan.ts."
   },
   {
     "id": "efsa-drv-2017",
@@ -6916,9 +6869,11 @@
     "soort": "pdf",
     "licentie": "auteursrecht overheid, hergebruik niet geregeld",
     "toestemming": "na te zien",
-    "route": "nazicht",
+    "route": "dringend",
     "frequentie": "wekelijks",
     "gebruikt_in": [
+      "landinfo",
+      "kaartlagen",
       "gidsen"
     ],
     "id": "nationaal-crisiscentrum-nucleair-noodplan-voor-het-belgische-grondgebi",
@@ -6926,7 +6881,7 @@
     "eigenaar": "Nationaal Crisiscentrum (FOD Binnenlandse Zaken)",
     "url": "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf",
     "land": "BE",
-    "opmerking": "Gebruikt in gidsen: evacuatie, dieren."
+    "opmerking": "Gebruikt in gidsen: evacuatie, dieren. zones_bron van be.json: tabel 2 (noodplanningszones en extensiezones), nagekeken op 26-12-2026; alle afstanden in be.json komen overeen."
   },
   {
     "soort": "pdf",
@@ -8777,7 +8732,7 @@
     "id": "be-wallonie-icar-adressen",
     "naam": "ICAR - Points d'adresses (ICAR_VDIFF__ADR)",
     "eigenaar": "Service public de Wallonie (SPW)",
-    "url": "http://geoportail.wallonie.be/catalogue/2998bccd-dae4-49fb-b6a5-867e6c37680f.html",
+    "url": "https://geoportail.wallonie.be/catalogue/2998bccd-dae4-49fb-b6a5-867e6c37680f.html",
     "land": "BE",
     "opmerking": "Laag: adressen. Alternatief voor BeST (BOSA) in Wallonië; de pijplijn gebruikt BeST voor heel België. Authentieke bron voor Wallonie; zit in BOSA-CSV openaddress-bewal (daar alleen status current). PICC zelf niet apart onderzocht. Licentie-URL is de standaard CC BY 4.0-URL, niet letterlijk van de pagina overgenomen."
   },
@@ -8895,9 +8850,9 @@
     "id": "be-crfomv-veterinaires",
     "naam": "Ordre des Médecins Vétérinaires (CRFOMV): Rechercher un vétérinaire, Cliniques reconnues, Centres vétérinaires reconnus",
     "eigenaar": "Conseil Régional d'expression Française de l'Ordre des Médecins Vétérinaires (CRFOMV)",
-    "url": "https://www.ordre-veterinaires.be/liste_cliniques.php",
+    "url": "https://www.ordre-veterinaires.be/",
     "land": "BE",
-    "opmerking": "Laag: dierenartsen. TOESTEMMING AAN TE VRAGEN (zie docs/kaartdata.md). Contact: info@ordre-veterinaires.be; Rue Mazy 171B bte 103, 5100 Jambes; T 081/30.87.88 (adres van NGROD-contactpagina). Ongeveer 30 records (nagekeken 2026-11-18). Aantal = ca. 30 erkende klinieken op liste_cliniques.php (geteld in HTML, niet exact). Ook liste_centres.php en zoekfunctie recherche_new.php (niet gescraped). Klinieklijst bevat namen van dierenartsen; ook Brusselse/Vlaamse adressen. Geen volledige praktijklijst."
+    "opmerking": "Laag: dierenartsen. TOESTEMMING AAN TE VRAGEN (zie docs/kaartdata.md). Contact: info@ordre-veterinaires.be; Rue Mazy 171B bte 103, 5100 Jambes; T 081/30.87.88 (adres van NGROD-contactpagina). Ongeveer 30 records (nagekeken 2026-11-18). Aantal = ca. 30 erkende klinieken op liste_cliniques.php (geteld in HTML, niet exact). Ook liste_centres.php en zoekfunctie recherche_new.php (niet gescraped). Klinieklijst bevat namen van dierenartsen; ook Brusselse/Vlaamse adressen. Geen volledige praktijklijst. Op 26-12-2026 bestaat liste_cliniques.php niet meer: de site is vernieuwd en toont geen openbare klinieklijst; de url is nu de startpagina."
   },
   {
     "soort": "api",
@@ -9535,7 +9490,7 @@
     "id": "fr-annuaire-service-public",
     "naam": "Service-public.gouv.fr - Annuaire de l'administration - Base de données locales",
     "eigenaar": "Direction de l'information légale et administrative (DILA, Premier ministre)",
-    "url": "https://www.data.gouv.fr/datasets/service-public-gouv-fr-annuaire-de-l-administration-base-de-donnees-locales",
+    "url": "https://www.data.gouv.fr/datasets/service-public-gouv-fr-annuaire-de-ladministration-base-de-donnees-locales",
     "land": "FR",
     "licentie_kenmerk": "fr-lo",
     "opmerking": "Laag: gemeentehuizen, politie, brandweer. Open licentie; nog niet in de pijplijn (die verrijkt nu alleen België). Ongeveer 35813 records (nagekeken 2026-11-18). Aantal 35813 = records met pivot 'mairie' via de API. Verder geteld: gendarmerie 3602, commissariat_police 719, sdis 98 (alleen SDIS-hoofdkantoren, geen kazernes). Licentievoorwaarden letterlijk: 'Les réutilisateurs s'obligent à mentionner : la paternité des données ( Service-Public.gouv.fr /DILA ) ; l'url d'accès longue de téléchargement ; le nom du fichier téléchargé ainsi que la date du fichier"
@@ -11764,7 +11719,7 @@
     "id": "be-vl-vkbo-dierenartsen",
     "naam": "VKBO: ondernemingen en vestigingen met NACE 75.000 (veterinaire diensten)",
     "eigenaar": "Digitaal Vlaanderen (Vlaamse Kruispuntbank voor Ondernemingen, uit de KBO)",
-    "url": "https://www.vlaanderen.be/datavindplaats/catalogus/vkbo",
+    "url": "https://www.vlaanderen.be/DataCatalogRecord/5c874565-a669-4744-93ef-0bc00df722a6",
     "land": "BE",
     "opmerking": "Laag: dierenarts. Gebruikt in pipeline/officieel.py. OGC API Features https://geo.api.vlaanderen.be/VKBO/ogc/features/v1/collections/Vkbo/items met CQL2-filter NACE_hoofdact_BTW='75000' OR NACE_hoofdact_RSZ='75000': 2.376 records (1.836 rechtspersonen, 540 vestigingseenheden) op 18-11-2026. Alleen rechtspersonen en hun vestigingen in Vlaanderen; eenmanszaken ontbreken. 79 punten op een nepcoördinaat; de pijplijn plaatst op het KBO-adres met BeST. Loopt 1 tot 3 dagen achter op de KBO. Dezelfde dienst geeft ook NACE 47.730 (apotheken, 2.017 vestigingen) en 86.210 (huisartsen)."
   },
