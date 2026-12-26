@@ -4,19 +4,21 @@ module: kinderen
 volgorde: 6
 kort: "Die Regeln bekannter Kartenspiele, Brettspiele, die Sie selbst zeichnen, und Spiele mit Papier und Bleistift oder Würfeln, je nach Alter und Spielerzahl, in eigenen Worten."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "UNICEF und LEGO Foundation: Learning through play (2018)"
     url: "https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf"
+  - naam: "FIDE: Laws of Chess"
+    url: "https://handbook.fide.com/chapter/E012023"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 Spiele mit Karten, einem gezeichneten Spielbrett oder Papier und Bleistift brauchen keinen Strom und wenig Platz. Sie passen zu jedem Alter, Sie können sie zu zweit oder zu zehnt spielen, und Kinder üben dabei ganz nebenbei: zählen, planen, warten, bis sie an der Reihe sind, verlieren können. Die Regeln unten sind die üblichen Grundregeln, in eigenen Worten. Von den meisten Spielen gibt es viele Hausregeln. Vereinbaren Sie vor Beginn, welche Regeln gelten.
 
 Was Sie brauchen, steht bei jedem Spiel. Ein Kartenspiel, ein paar Würfel, Papier und Bleistifte gehören in das Notfallset: Sie wiegen fast nichts.
 
-Quelle: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
+Quelle: [UNICEF und LEGO Foundation: Learning through play (2018)](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
 
 ## Übersicht
 
@@ -33,9 +35,11 @@ Quelle: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/
 | Ludo | 2 bis 4 | 5 Jahre | gezeichnetes Spielbrett, 1 Würfel, 16 Spielfiguren |
 | Mühle | 2 | 7 Jahre | gezeichnetes Spielbrett, 18 Steine |
 | Dame | 2 | 7 Jahre | Damebrett, 40 Steine |
+| Schach | 2 | 6 Jahre | Brett mit 8 mal 8 Feldern, 32 Figuren |
 | Tic-Tac-Toe | 2 | 4 Jahre | Papier |
 | Käsekästchen | 2 bis 4 | 6 Jahre | Papier |
 | Galgenmännchen | 2 oder mehr | 6 Jahre | Papier |
+| Vier gewinnt | 2 | 6 Jahre | Papier |
 | Schiffe versenken | 2 | 7 Jahre | Karopapier |
 | Stadt-Land-Fluss | 2 oder mehr | 8 Jahre | Papier |
 
@@ -180,13 +184,41 @@ Spielbrett: drei ineinanderliegende Quadrate, verbunden durch vier Linien in der
 
 Für jüngere Kinder: Spielen Sie auf einem Brett von 8 mal 8 mit 12 Steinen pro Spieler und lassen Sie die Pflicht weg, die meisten Steine zu schlagen.
 
-**Schach** können Sie auch mit selbst gebastelten Figuren spielen. Schreiben Sie auf jede Figur einen Buchstaben: K (König), D (Dame), T (Turm), L (Läufer), S (Springer), und Bauern ohne Buchstaben. Kennen Sie die Regeln, bringen Sie sie Kindern ab etwa 6 Jahren bei.
+**Schach** (2 Spieler, ab 6 Jahren)
+
+Brett: 8 mal 8 Felder. Das Feld rechts unten ist hell. Schreiben Sie auf jede Figur einen Buchstaben: K (König), D (Dame), T (Turm), L (Läufer), S (Springer), und lassen Sie Bauern ohne Buchstaben. Jeder Spieler hat 16 Figuren in einer eigenen Farbe.
+
+Aufstellung auf der Reihe, die Ihnen am nächsten ist: T, S, L, D, K, L, S, T. Die Dame steht auf einem Feld ihrer eigenen Farbe. Die 8 Bauern stehen auf der Reihe davor. Weiß beginnt.
+
+| Figur | So zieht sie |
+| --- | --- |
+| König | ein Feld in jede Richtung |
+| Dame | so weit Sie wollen, gerade oder schräg |
+| Turm | so weit Sie wollen, gerade |
+| Läufer | so weit Sie wollen, schräg |
+| Springer | zwei Felder gerade und eins zur Seite; er darf über andere Figuren springen |
+| Bauer | ein Feld vorwärts, vom Ausgangsfeld aus auch zwei; schlägt ein Feld schräg vorwärts |
+
+1. Sie schlagen, indem Sie auf das Feld einer Figur des anderen ziehen. Diese Figur kommt vom Brett.
+2. **Schach.** Wird Ihr König angegriffen, müssen Sie das sofort lösen: den König wegziehen, eine Figur dazwischenstellen oder den Angreifer schlagen. Sie dürfen Ihren König nie selbst ins Schach stellen.
+3. **Schachmatt.** Kann der König dem Schach nicht mehr entkommen, ist das Spiel vorbei und der andere gewinnt.
+4. **Patt.** Stehen Sie nicht im Schach, können aber keinen einzigen gültigen Zug machen, ist es unentschieden.
+5. **Umwandlung.** Ein Bauer, der die andere Seite erreicht, wird nach Wahl eine Dame, ein Turm, ein Läufer oder ein Springer.
+6. **Rochade.** Stehen König und Turm noch auf ihrem Ausgangsfeld und ist alles dazwischen leer, darf der König zwei Felder auf den Turm zu ziehen, und der Turm springt über den König. Das ist nicht erlaubt, wenn der König im Schach steht oder über oder auf ein angegriffenes Feld kommt.
+7. **En passant.** Zieht der andere einen Bauern zwei Felder vor, bis neben Ihren Bauern, dürfen Sie ihn in Ihrem nächsten Zug schlagen, als wäre er ein Feld gezogen.
+8. Kommt dieselbe Stellung drei Mal vor, dürfen Sie Remis verlangen.
+
+Für Anfänger: Spielen Sie zuerst nur mit den Bauern und den Königen. Wer als Erster einen Bauern auf die andere Seite bringt, gewinnt. Nehmen Sie danach jeweils eine Figur dazu.
+
+Quelle: [FIDE: Laws of Chess](https://handbook.fide.com/chapter/E012023)
 
 ## Spiele mit Papier und Bleistift
 
 **Tic-Tac-Toe** (2 Spieler, ab 4 Jahren). Zeichnen Sie ein Gitter von 3 mal 3. Reihum setzen Sie ein Kreuz oder einen Kreis. Wer als Erster drei in einer Reihe hat, gerade oder schräg, gewinnt.
 
 **Käsekästchen** (2 bis 4 Spieler, ab 6 Jahren). Zeichnen Sie ein Raster aus Punkten, zum Beispiel 6 mal 6. Reihum ziehen Sie einen Strich zwischen zwei nebeneinanderliegenden Punkten. Wer die vierte Seite eines Kästchens zeichnet, schreibt seine Initiale hinein und darf noch einmal. Wer die meisten Kästchen hat, gewinnt.
+
+**Vier gewinnt** (2 Spieler, ab 6 Jahren). Zeichnen Sie ein Raster mit 7 Spalten und 6 Reihen. Abwechselnd wählen Sie eine Spalte und zeichnen ein Kreuz oder einen Kreis in das unterste freie Feld. Wer vier in einer Reihe hat, gerade oder schräg, gewinnt.
 
 **Galgenmännchen** (2 oder mehr Spieler, ab 6 Jahren). Ein Spieler denkt sich ein Wort aus und zeichnet einen Strich pro Buchstabe. Die anderen raten reihum einen Buchstaben. Kommt er im Wort vor, wird er an allen richtigen Stellen eingetragen. Kommt er nicht vor, zeichnen Sie einen Teil eines Galgens oder, ruhiger für junge Kinder, einen Teil eines Schneemanns oder einer Blume. Ist die Zeichnung fertig, bevor das Wort erraten ist, gewinnt der, der sich das Wort ausgedacht hat.
 

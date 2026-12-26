@@ -2,148 +2,143 @@
 titel: "Tiere in einer Notsituation"
 module: dieren
 volgorde: 1
-kort: "Haustiere, Assistenztiere, Aquarien- und Terrarientiere, Pferde und Vieh: der Notfallplan, der Vorrat, evakuieren oder zurücklassen, Kälte und Hitze, und was die Behörden bei einem nuklearen oder chemischen Zwischenfall anordnen."
+kort: "Haustiere, Fische, Reptilien, Pferde und Vieh ohne Strom, Geschäft oder Leitungswasser: wie viel Wasser, was sie fressen, wenn das Futter aufgebraucht ist, was giftig ist, Kälte und Hitze, mitnehmen oder zurücklassen sowie Melken und Lüften ohne Strom."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Ein Plan für Tiere"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere"
   - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
     url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
+  - naam: "Ready.gov: Pets"
+    url: "https://www.ready.gov/pets"
+  - naam: "MCF (Schweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Ready.gov: Extreme Heat"
+    url: "https://www.ready.gov/heat"
   - naam: "Nationales Krisenzentrum: Ein Notfallpaket zu Hause"
     url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
-  - naam: "Nationales Krisenzentrum: Kältewelle"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
-  - naam: "Nationales Krisenzentrum: Hitzewelle"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
-  - naam: "Nationales Krisenzentrum: Nuklearer Notfallplan für das belgische Staatsgebiet"
-    url: "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf"
-  - naam: "Infocrise Luxemburg: Protective measures for farmers and businesses"
-    url: "https://infocrise.public.lu/en/support/faq/urgence-nucleaire/mesures-protection-agriculteurs-commerces.html"
   - naam: "Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe"
     url: "https://www.diereninrampen.nl/red-je-dier-bij-een-ramp"
   - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
     url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BZL Ernährungsvorsorge: Allgemeine Empfehlungen"
-    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/allgemeine-empfehlungen"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
     url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
-  - naam: "Ready.gov: Pets"
-    url: "https://www.ready.gov/pets"
-  - naam: "Ready.gov: Extreme Heat"
-    url: "https://www.ready.gov/heat"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
+  - naam: "Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor"
+    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
+  - naam: "SDSU Extension: Caring for animals when the power goes out"
+    url: "https://extension.sdstate.edu/caring-animals-when-power-goes-out"
+  - naam: "Preventive Vet: What to do if you run out of pet food"
+    url: "https://www.preventivevet.com/dogs/run-out-of-pet-food-tips"
+  - naam: "Vlaanderen.be: Een veilige omgeving thuis voor huisdieren"
+    url: "https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/een-veilige-omgeving-thuis"
+  - naam: "BZL Ernährungsvorsorge: Allgemeine Empfehlungen"
+    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/allgemeine-empfehlungen"
+  - naam: "Nationales Krisenzentrum: Kältewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
+  - naam: "Nationales Krisenzentrum: Hitzewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze"
   - naam: "CDC: About Handwashing"
     url: "https://www.cdc.gov/clean-hands/about/index.html"
+  - naam: "Nationales Krisenzentrum: Evakuieren"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
+  - naam: "Wisconsin DATCP: Power Outages and Livestock"
+    url: "https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Plan für Tiere"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere"
+  - naam: "Nationales Krisenzentrum: Nuklearer Notfallplan für das belgische Staatsgebiet"
+    url: "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf"
+  - naam: "Infocrise Luxemburg: Protective measures for farmers and businesses"
+    url: "https://infocrise.public.lu/en/support/faq/urgence-nucleaire/mesures-protection-agriculteurs-commerces.html"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Nehmen Sie Ihre Tiere in Ihren Notfallplan und Ihr Notfallpaket auf. Wer im Voraus einen Plan für sich und seine Tiere hat, hat weniger Mühe, Stress und Sorgen, wenn schnell entschieden werden muss. In einer Krise sind Sie für die Versorgung und das Wohlergehen Ihres Tieres verantwortlich.
+Ihre Tiere brauchen jeden Tag Wasser, Futter und Wärme von Ihnen, auch wenn alles ausfällt. Beginnen Sie mit Wasser: Das ist zuerst aufgebraucht.
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-## Der Plan für Ihre Tiere
+## Tun Sie dies zuerst
 
-1. **Notfallpaket.** Halten Sie ausreichend Dinge für Ihre Tiere bereit (siehe unten).
-2. **Unterbringung.** Überlegen Sie, wo Sie unterkommen können, wenn Sie nicht mehr in Ihrem Haus oder Viertel bleiben können, zum Beispiel bei Freunden oder Bekannten. Fragen Sie, ob auch Platz für Ihr Tier ist.
-3. **Kennzeichnung.** Sorgen Sie dafür, dass Ihr Tier identifiziert werden kann, am besten mit einem Chip. Halten Sie Ihren Namen und Ihre Adresse in der Online-Registrierung (CatID, DogID) aktuell.
-4. **Impfung.** Sorgen Sie dafür, dass Ihr Tier geimpft ist, und legen Sie eine Kopie des Impfpasses in Ihr Notfallpaket.
-5. **Transport.** Planen Sie, wie Sie Ihr Tier sicher transportieren, mit einer Transportbox oder Tasche, und gewöhnen Sie es daran.
-6. **Kontaktpersonen.** Nehmen Sie die Telefonnummer Ihres Tierarztes in Ihre wichtigen Nummern auf. Anrufen gelingt nur, wenn das Netz funktioniert.
+1. **Holen Sie Ihre Tiere herein** und schließen Sie die Tür. Erschrockene Tiere laufen weg.
+2. **Füllen Sie Näpfe und Eimer,** solange noch Druck auf dem Hahn ist.
+3. **Zählen Sie das Futter** und teilen Sie es durch die Anzahl der Tage, die Sie überbrücken wollen.
+4. **Legen Sie Transportbox, Leine und Papiere** an die Tür.
+5. **Vereinbaren Sie mit einem Nachbarn,** wer die Tiere versorgt, wenn Sie nicht nach Hause kommen.
 
-Außerdem:
+Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
 
-- **Ein Partner.** Vereinbaren Sie mit Nachbarn, Freunden oder Familie, dass jemand für Ihre Tiere sorgt oder sie evakuiert, wenn Sie es nicht können.
-- **Unterbringung außerhalb der Nachbarschaft.** Fragen Sie Familie oder Freunde außerhalb Ihrer unmittelbaren Umgebung, ob sie mit Ihren Tieren helfen können.
-- **Kontakt im Chip.** Geben Sie bei der Registrierung auch einen Notfallkontakt außerhalb Ihrer unmittelbaren Umgebung an.
-- **Ein Aufkleber** an Fenster oder Haustür, der angibt, welche und wie viele Haustiere Sie haben.
-- **Warum impfen.** Können Sie bei einer Evakuierung nicht nachweisen, dass Ihr Tier geimpft ist, kann es abgewiesen und in Quarantäne gebracht werden, vor allem bei Krankheiten wie Tollwut.
-- **Kein selbstverständlicher Platz im Tierheim.** Tierauffangstationen wollen helfen, haben aber oft kaum Platz; regeln Sie es selbst.
-- **Auf Papier.** Drucken Sie wichtige Telefonnummern, Adressen und Routen aus, damit Sie sie bei Strom- und Internetausfall haben. Notieren Sie auch die Adresse Ihres Tierarztes. Die Karte in der App (Schaltfläche Am nächsten) zeigt Tierärzte.
+## Wasser
 
-Quelle: [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
-
-## Der Vorrat zu Hause
-
-| Was | Wie viel |
+| Tier | Wasser pro Tag |
 | --- | --- |
-| Futter und Wasser, mit Näpfen | für mindestens 72 Stunden, am besten eine Woche; Trockenfutter und Futterkonserven in einem luftdichten, wasserdichten Behälter |
-| Trinkwasser | ungefähr 50 ml pro Kilogramm Körpergewicht und Tag |
-| Medikamente | ein zusätzlicher Vorrat dessen, was Ihr Tier regelmäßig nimmt, in einem wasserdichten Behälter |
-| Erste-Hilfe-Set für das Tier | besprechen Sie mit Ihrem Tierarzt, was hineingehört |
-| Katzenklo und Streu, Zeitungen, Küchenpapier, Müllbeutel, Haushaltsbleichmittel | für die sanitären Bedürfnisse |
-| Pflegeprodukte | Shampoo und Ähnliches, falls Ihr Tier gewaschen werden muss |
+| Hund oder Katze | ungefähr 50 ml pro Kilogramm Körpergewicht |
+| Rinder, Pferde, Maultiere | 20 bis 30 Liter pro Tier |
+| Ziegen, Schafe, Schweine | 10 bis 20 Liter pro Tier |
+| Hühner | 10 bis 20 Liter pro 100 Tiere |
 
-Legen Sie zwei Pakete an: ein größeres für den Fall, dass Sie zu Hause Schutz suchen, und ein leichtes für den Fall, dass Sie evakuieren müssen. Kontrollieren Sie sie zweimal im Jahr, vor allem Futter und Medikamente. Denken Sie beim Wasservorrat für die Familie auch an Ihre Haustiere.
+Eine Katze von 4 kg braucht also 200 ml, ein Hund von 20 kg 1 Liter. Tiere, die Milch geben, und Tiere in der Hitze brauchen mehr.
 
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BZL: Allgemeine Empfehlungen](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/allgemeine-empfehlungen) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+- Zählen Sie die Tiere in Ihrem Wasservorrat mit: siehe [Wasser](/de/app/gids/water/).
+- Lassen Sie Haustiere kein Wasser aus Gräben und kein Hochwasser trinken und nicht darin schwimmen. Regenwasser aus einer Tonne ist für Tiere, die nach draußen gehen, in Ordnung.
+- Ist das Wasser für Sie verdächtig, bereiten Sie es auch für Ihr Haustier auf.
+- Eine Katze trinkt schlecht: Mischen Sie Wasser unter das Nassfutter.
 
-## Die Tasche zum Mitnehmen
+Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out)
 
-- Eine Transportbox oder ein stabiler Transportkäfig pro Tier, oder etwas anderes, um Ihr Tier zu transportieren.
-- Leine und Halsband oder Geschirr, und eine Ersatzleine, ein Ersatzhalsband und eine Ersatz-Namensmarke.
-- Tierfutter, Wasser und Futter- und Trinknäpfe.
-- Heimtierausweis, Impfpass und Kontaktdaten Ihres Tierarztes.
-- Kopien der Registrierung und anderer Dokumente in einem wasserdichten Behälter und digital.
-- Ein Foto von Ihnen zusammen mit Ihrem Tier.
-- Spielzeug und vertraute Dinge wie eine Decke oder Leckerlis, um Stress zu verringern.
-- Medikamente, wenn Ihr Tier welche braucht, oder eine Medikamentenliste.
-- Beutel, um Kot zu entsorgen.
-- Für exotische Tiere: eine sichere Transportmöglichkeit und das nötige Material.
+## Das Futter ist aufgebraucht
 
-Warum ein Foto zusammen mit Ihrem Tier: Wenn Sie getrennt werden, hilft es nachzuweisen, dass es Ihr Tier ist, und es hilft anderen, es zu erkennen.
+Streben Sie Futter für eine Woche oder länger an. Ist es fast aufgebraucht, mischen Sie normales Essen unter das letzte Futter, statt von einem Tag auf den anderen zu wechseln. Das führt zu weniger Durchfall.
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov: Pets](https://www.ready.gov/pets)
-
-## An die Transportbox gewöhnen
-
-- Lassen Sie die Transportbox offen an Orten stehen, an denen sich Ihr Tier oft aufhält.
-- Geben Sie Leckerlis bei der Transportbox und legen Sie ein paar hinein.
-- Legen Sie eine vertraute Decke oder ein kleines Bett in die Box, damit sie vertraut riecht.
-- Notieren Sie, wo sich Ihre Tiere verstecken, damit Sie sie schnell finden, wenn Sie aufbrechen müssen.
-
-Quelle: [Ready.gov: Pets](https://www.ready.gov/pets)
-
-## Mit Ihrem Tier evakuieren
-
-**Die Regel.** Müssen Sie evakuieren, nehmen Sie auch Ihr Tier mit. Lassen Sie Ihre Tiere zurück, können sie sich verirren, verletzt werden oder Schlimmeres. Ist es für Sie nicht sicher, dann auch nicht für Ihr Tier. Lassen Sie es nicht zurück, und schon gar nicht eingesperrt.
-
-**Wohin Ihr Tier mitdarf**
-
-| Ziel | Tiere |
+| Tier | Notfutter aus der Küche |
 | --- | --- |
-| Familie oder Freunde | vereinbaren Sie im Voraus, ob Ihre Tiere mitdürfen |
-| Aufnahmezentrum der Behörden | kleine Haustiere dürfen manchmal mit; die Hilfsdienste sagen es Ihnen; manchmal ist es nicht erlaubt |
+| Hund | gekochtes mageres Fleisch oder Ei mit Reis, Haferflocken oder Kartoffel und etwas Karotte oder grüne Bohnen |
+| Katze | vor allem gekochtes Hähnchen oder anderes mageres Fleisch, mit höchstens ein wenig Gemüse. Eine Katze kann nicht ohne Fleisch leben |
 
-**Kann oder darf Ihr Tier nicht mit**
+Alles gekocht und ohne Salz, Gewürze, Zwiebel oder Soße. Das ist kein vollwertiges Futter: Es überbrückt Tage, keine Monate. Kehren Sie zum normalen Futter zurück, sobald es geht, über einen Tag oder zwei.
 
-1. Teilen Sie den Hilfsdiensten mit, dass sich ein oder mehrere Tiere in Ihrer Wohnung befinden. Ein Aufkleber an Fenster oder Haustür zeigt, welche und wie viele Tiere es gibt (siehe Der Plan für Ihre Tiere).
-2. Sagen Sie, wo sich das Tier oft versteckt und wie es meist auf Fremde reagiert.
-3. Stellen Sie ausreichend Wasser und Futter für 24 Stunden bereit.
-4. Legen Sie Zeitungen auf den Boden für Kot.
-5. Lassen Sie ein Kleidungsstück mit Ihrem Geruch zurück, um das Tier zu beruhigen.
+**Nie geben**
 
-Können Sie nach 24 Stunden noch nicht nach Hause, erhalten Sie meist angepasste Empfehlungen für Ihre Haustiere. Kann Ihr Tier selbst an Futter gelangen, lassen Sie zusätzliches Futter und Wasser zurück.
+- Schokolade und Kakao, auch Kakaoschalen aus dem Garten.
+- Trauben und Rosinen.
+- Zwiebel und Knoblauch, roh oder gekocht.
+- Roher Brotteig.
+- Süßstoff Xylit, zum Beispiel in Kaugummi.
+- Speck, Wurst und salzige oder gewürzte Reste, Milch und fette Milchprodukte.
+- Medikamente für Menschen. Paracetamol ist für eine Katze lebensgefährlich.
 
-Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Glauben Sie, dass Ihr Tier etwas Giftiges gefressen hat, gehen Sie sofort zu einem Tierarzt und nehmen Sie die Verpackung mit. Funktioniert das Telefon, rufen Sie das Antigiftzentrum an: 070 245 245.
 
-## Assistenztiere und Blindenführhunde
+Quelle: [Preventive Vet: What to do if you run out of pet food](https://www.preventivevet.com/dogs/run-out-of-pet-food-tips) · [Vlaanderen.be: Een veilige omgeving thuis voor huisdieren](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/een-veilige-omgeving-thuis) · [BZL Ernährungsvorsorge: Allgemeine Empfehlungen](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/allgemeine-empfehlungen) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Für einen Blindenführhund oder ein anderes Assistenztier gelten dieselben Tipps wie für andere Tiere. Sehen Sie im Paket ausreichend Futter, zusätzliches Wasser, ein Halsband mit Namensmarke, die medizinischen Unterlagen und anderes Zubehör vor.
+## Kälte, Hitze und Hygiene
 
-Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+- **Kälte.** Lassen Sie Haustiere drinnen in dem einen Raum, den Sie heizen. Geben Sie ihnen eine Decke oder eine Kiste mit Zeitungen, weg von Zugluft. Tiere im Freien brauchen einen trockenen, windgeschützten Platz mit Stroh und Wasser, das nicht gefroren ist.
+- **Feuer.** Lassen Sie Tiere nie allein mit einem Ofen, einer Kerze oder einem Kochfeuer.
+- **Hitze.** Sorgen Sie draußen für viel kühles Wasser und Schatten. Asphalt und dunkles Pflaster können für die Pfoten zu heiß sein. Lassen Sie nie Tiere in einem geparkten Fahrzeug zurück.
+- **Katzenklo ohne Streu:** zerrissene Zeitungen, Sand, Erde oder Sägemehl. Schaufeln Sie es jeden Tag aus und werfen Sie es in einem geschlossenen Beutel weg.
+- **Hände.** Waschen Sie sich die Hände, nachdem Sie Tiere, Futter oder Kot berührt haben.
+- **Ausführen.** Halten Sie Hunde an der Leine. Glas, Kabel und andere Tiere in Panik sind gefährlich.
+
+Quelle: [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html)
+
+## Mit Ihrem Tier aufbrechen
+
+Müssen Sie weg, nehmen Sie Ihr Tier mit. Ist es für Sie nicht sicher, dann auch nicht für Ihr Tier.
+
+**Nehmen Sie mit:** eine Transportbox oder einen Käfig pro Tier, Leine und Halsband mit Namen, Futter und Wasser, zwei Näpfe, Heimtierausweis oder Impfpass, Medikamente, ein Foto von Ihnen zusammen mit Ihrem Tier, Kotbeutel und eine Decke, die nach zu Hause riecht. Das Foto zeigt, dass es Ihr Tier ist, wenn Sie einander verlieren.
+
+- Suchen Sie schon jetzt einen Ort, an dem Ihr Tier willkommen ist: Familie oder Freunde außerhalb der Nachbarschaft. In ein Aufnahmezentrum dürfen kleine Haustiere manchmal mit, manchmal nicht.
+- **Katze oder scheues Tier:** Lassen Sie die Transportbox offen stehen, mit einer Decke und einem Leckerli darin. Wissen Sie, wo es sich versteckt. Notlösung: ein stabiler Karton mit Luftlöchern und Klebeband.
+- Läuft Ihr Tier weg, suchen Sie zuerst ganz in der Nähe, zu ruhigen Zeiten, und stellen Sie einen Napf mit Futter und eine vertraute Decke nach draußen.
+
+**Muss Ihr Tier wirklich zurückbleiben**
+
+1. Binden Sie es nicht an und sperren Sie es nicht in einen Käfig. Geben Sie ihm einen Raum ohne Fenster, die zerbrechen können, hoch genug bei Überschwemmung.
+2. Stellen Sie Wasser in mehreren schweren Näpfen und Trockenfutter bereit, für mindestens 24 Stunden und lieber mehr.
+3. Legen Sie Zeitungen auf den Boden und ein Kleidungsstück mit Ihrem Geruch.
+4. Hängen Sie an die Haustür, welche Tiere da sind, wie viele, wo sie sich verstecken und wo Sie sind.
+5. Sagen Sie es den Hilfsdiensten und einem Nachbarn mit einem Schlüssel.
+
+Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)
 
 ## Aquarienfische
 
@@ -156,14 +151,13 @@ Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilf
 - Verteilen Sie die Fische eventuell auf zwei Becken, damit die Wasserqualität länger gut bleibt.
 - Halten Sie Wasser bereit, um 10 bis 30 Prozent des Aquarienwassers zu wechseln.
 
-**Bei Evakuierung**
+**Wenn Sie aufbrechen**
 
 - Kleine Fische transportieren Sie in einem Plastikbeutel mit etwa einem Drittel Wasser und zwei Dritteln Luft.
 - Größere Fische oder Gruppen in einem Eimer oder einer Plastikbox mit Deckel.
 - Stellen Sie Beutel oder Boxen in eine Styroporbox oder Kühlbox, damit die Temperatur stabil bleibt.
 - Füttern Sie nicht während der Evakuierung; so bleibt das Wasser länger sauber.
 - Verwenden Sie eine batteriebetriebene Luftpumpe oder einen Oxydator. Verwenden Sie keine Pflanzen als Sauerstoffquelle: Im Dunkeln verbrauchen sie Sauerstoff.
-- Überlegen Sie im Voraus, wo Sie mit Ihren Fischen unterkommen können, zum Beispiel bei jemandem aus Ihrem Aquarienverein.
 
 Quelle: [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
 
@@ -175,101 +169,60 @@ Quelle: [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://w
 - Lassen Sie Ihr Reptil in seinem eigenen Terrarium; das verursacht am wenigsten Stress.
 - Konzentrieren Sie sich vor allem auf die richtige Temperatur. Wärmepads können helfen, aber sorgen Sie dafür, dass sich das Tier nicht verbrennen kann und einen kühleren Platz hat. UV-Beleuchtung und Luftfeuchtigkeit sind vorübergehend weniger wichtig als die Temperatur.
 
-**Bei Evakuierung**
+**Wenn Sie aufbrechen**
 
 - Verwenden Sie eine stabile Transportbox mit Belüftung und einem gut schließenden Deckel. Eine Schlange können Sie in einem Kissenbezug transportieren, aber immer innerhalb einer verschlossenen Transportbox.
 - Stellen Sie die Transportbox in eine Styroporbox mit einem Wärmepad auf einer Seite und einem Versteck auf der anderen Seite, damit das Tier selbst eine angenehme Temperatur wählt.
 - Füttern Sie nicht während der Evakuierung. Nehmen Sie ausreichend sauberes Wasser mit, stellen Sie aber keinen Wassernapf in die Transportbox.
 - Transportieren Sie eine Wasserschildkröte oder ein anderes Wasserreptil nicht im Wasser. Sorgen Sie nach der Ankunft für Wasser und einen trockenen Platz.
 - Zusätzliche Dinge: eine Sprühflasche für Arten, die nicht aus einem Napf trinken, eine schwimmende Plattform für Wasserreptilien, ein Kissenbezug und eventuell ein Schlangenhaken.
-- Nehmen Sie CITES-Dokumente mit, wenn Ihr Reptil welche braucht, auf Papier und digital.
 
 **Hygiene.** Desinfizieren Sie Ihre Hände nach dem Kontakt mit Ihrem Reptil und halten Sie die Transportunterkunft sauber. Waschen Sie sich allgemein nach dem Berühren von Tieren, Tierfutter oder Tierkot die Hände.
 
 Quelle: [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html)
 
-## Kälte, Hitze und schmutziges Wasser
+## Pferde und Vieh ohne Strom
 
-- **Kälte.** Lassen Sie Ihre Haustiere drinnen oder sorgen Sie dafür, dass sie ausreichend Futter und Trinkwasser haben.
-- **Sturm oder Katastrophe.** Holen Sie Haustiere beim ersten Anzeichen oder bei der ersten Warnung ins Haus.
-- **Hitze.** Sorgen Sie draußen für viel kühles Wasser und Schatten. Asphalt und dunkles Pflaster können für die Pfoten zu heiß sein. Lassen Sie nie Tiere in einem geparkten Fahrzeug zurück.
-- **Schmutziges Wasser.** Lassen Sie Ihre Haustiere bei einem langen Stromausfall kein Wasser aus Gräben trinken und nicht darin schwimmen. Haustiere, die nach draußen gehen, können aber Regenwasser aus einer Regentonne trinken.
+**Lüftung kommt zuerst.** In einem geschlossenen Stall mit Ventilatoren steigen Wärme und Gase schnell an. Öffnen Sie Türen, Tore und Klappen und entfernen Sie, was den Luftstrom behindert. Reicht das nicht, bringen Sie die Tiere nach draußen. Auch bei Frost bleibt frische Luft nötig: Sparen Sie Wärme, aber schließen Sie den Stall nie ganz.
 
-Quelle: [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf)
+**Wasser.** Eine Pumpe ohne Strom fördert nichts. Füllen Sie Fässer und Milchkannen, holen Sie Wasser mit einem Tank oder Anhänger oder lassen Sie die Tiere an einen Brunnen, Teich oder Bach. Brechen Sie das Eis auf. Schafen reicht Schnee nicht aus.
 
-## Pferde und Vieh
+**Schweinen, die ohne Wasser waren,** geben Sie das Wasser nach und nach zurück. Viel auf einmal trinken kann eine Salzvergiftung verschlimmern.
 
-**Vorbereiten**
+**Füttern.** Fallen Fütterungsmaschinen aus, füttern Sie von Hand. Lagern Sie das Futter für mehrere Tage an einem Ort, an den Sie ohne Maschine herankommen.
 
-- Sorgen Sie dafür, dass alle Ihre Tiere identifiziert werden können, mit Chip oder Ohrmarke.
-- Evakuieren Sie Tiere nach Möglichkeit früh. Legen Sie im Voraus eine Haupt- und eine Ausweichroute fest.
-- Sorgen Sie für Fahrzeuge und Anhänger für jede Tierart sowie für erfahrene Betreuer und Fahrer.
-- Sorgen Sie dafür, dass es am Zielort Futter, Wasser, einen Tierarzt und Material gibt.
-- Ist eine Evakuierung nicht möglich, müssen Sie entscheiden, ob Sie große Tiere in einen Stall bringen oder draußen frei lassen.
-- Folgen Sie immer den Warnungen und Richtlinien der Behörden. Bei manchen Notsituationen gibt es zusätzliche Anweisungen, etwa ein Weideverbot für Kühe nach einem radiologischen Unfall.
+**Melken.** Lassen Sie möglichst keine Melkzeit aus. Auslassen führt zu weniger Milch und mehr Euterentzündungen. Können Sie nicht alle Tiere von Hand melken, bitten Sie in der Nachbarschaft um Hilfe und teilen Sie sich einen Generator mit anderen Landwirten.
 
-**Wasser für Tiere.** Rechnen Sie pro Tag mit:
+**Kälber.** Wärmen Sie Milch auf ungefähr 39 °C auf. Kalte Milch kühlt das Kalb aus.
 
-| Tier | Wasser pro Tag |
-| --- | --- |
-| Rinder, Pferde, Maultiere | 20 bis 30 Liter pro Tier |
-| Ziegen, Schafe, Schweine | 10 bis 20 Liter pro Tier |
-| Hühner | 10 bis 20 Liter pro 100 Tiere |
+**Generator:** immer draußen und weit weg von Öffnungen. Kohlenmonoxid tötet Mensch und Tier. Verwenden Sie keine Kerzen im Stall und ziehen Sie die Stecker der Geräte, bevor der Strom zurückkommt.
 
-In Belgien sind die FASNK und die FANC an Maßnahmen für die Lebensmittelkette beteiligt.
+**Aufbrechen.** Entscheiden Sie früh: Transport kostet Stunden. Legen Sie eine Hauptroute und eine Ausweichroute fest und sorgen Sie für ein Ziel mit Futter und Wasser. Gelingt es nicht, wählen Sie zwischen dem Stall und einem hoch gelegenen, eingezäunten Stück Land. Sorgen Sie dafür, dass jedes Tier einen Chip, eine Ohrmarke oder eine Markierung auf dem Fell hat. Für Hühner und Kaninchen: siehe [Hühner und Kleinvieh](/de/app/gids/kippen-en-kleinvee/).
 
-Quelle: [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Ready.gov: Pets](https://www.ready.gov/pets) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Nationales Krisenzentrum: Nuklearer Notfallplan](https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf)
+Quelle: [Wisconsin DATCP: Power Outages and Livestock](https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Ready.gov: Pets](https://www.ready.gov/pets)
 
-## Tiere bei einem nuklearen oder radiologischen Zwischenfall
+## Radioaktive Wolke
 
-**Was der belgische nukleare Notfallplan vorsieht**
+Befolgen Sie die Anweisungen im Radio. Bis Sie diese haben:
 
-Der Plan nennt Maßnahmen, um eine radioaktive Kontamination von Lebensmitteln zu verhindern oder zu begrenzen:
-
-- Ein Weideverbot.
-- Tiere sicher unterbringen, mit nicht kontaminiertem Futter und nicht kontaminiertem Wasser.
-- Die Evakuierung von Vieh in nicht kontaminierte Zonen.
-- Die Regenwasserversorgung abkoppeln und ein Verbot, mit Wasser aus der Regentonne zu sprengen oder mit Oberflächenwasser zu bewässern.
-- Ein Schlacht-, Jagd- und Ernteverbot.
-- Zugabe von Zusatzstoffen zum Tierfutter, um die Aufnahme radioaktiver Stoffe durch Tiere zu begrenzen.
-- Einschränkungen beim Verkehr von Erzeugnissen und Tieren in die und aus der kontrollierten Zone.
-
-Diese Maßnahmen sind oft schon bei geringeren Freisetzungen gerechtfertigt als denen, bei denen die Bevölkerung selbst dringend geschützt werden muss. Die Evakuierung von Vieh wird nur in Betracht gezogen, wenn die Bevölkerung evakuiert wird, es in der Zone zu wenige Ställe gibt und die Zone klein genug ist, und erst nachdem die Bevölkerung geschützt ist. Die Maßnahmen werden in Abstimmung mit der FANC und der FASNK ausgearbeitet, und die Branchenverbände werden einbezogen.
-
-**Was ein Nachbarland konkret verlangt.** Das luxemburgische Krisenportal gibt Landwirten bei einem nuklearen Alarm diese Anweisungen:
-
-- Bringen Sie das Vieh nach Möglichkeit in Ställe, vorrangig Milchkühe.
-- Begrenzen Sie die natürliche und künstliche Belüftung dieser Ställe so weit wie möglich.
-- Füttern Sie mit Vorräten an Heu und Silage und bewahren Sie das Futter drinnen auf.
-- Bringen Sie Rohstoffe, Getreide und Viehfutter unter Dach, sobald der Alarm ertönt.
+- Bringen Sie das Vieh in den Stall, Milchkühe zuerst. Lassen Sie es nicht grasen.
+- Beschränken Sie die Lüftung so weit wie möglich, solange die Wolke vorüberzieht.
+- Füttern Sie Heu und Silage aus dem Vorrat und lagern Sie das Futter drinnen.
 - Decken Sie Silage und Pflanzen, die draußen liegen, mit einer Plastikplane ab.
+- Klemmen Sie die Regentonne ab und geben Sie kein Regenwasser.
+- Holen Sie Haustiere herein und behalten Sie sie drinnen.
 
-In Belgien folgen Sie den Anweisungen der belgischen Behörden. Mehr über die nuklearen Maßnahmen für Menschen steht in den nuklearen Leitfäden.
+Mehr in [Nach der Wolke](/de/app/gids/na-de-wolk/).
 
-Quelle: [Nationales Krisenzentrum: Nuklearer Notfallplan](https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Infocrise Luxemburg: Protective measures for farmers and businesses](https://infocrise.public.lu/en/support/faq/urgence-nucleaire/mesures-protection-agriculteurs-commerces.html)
+Quelle: [Nationales Krisenzentrum: Nuklearer Notfallplan für das belgische Staatsgebiet](https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf) · [Infocrise Luxemburg: Protective measures for farmers and businesses](https://infocrise.public.lu/en/support/faq/urgence-nucleaire/mesures-protection-agriculteurs-commerces.html) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
 
-## Tiere bei einem chemischen Zwischenfall oder einer giftigen Wolke
+## Im Voraus
 
-In den herangezogenen Quellen wurden keine eigenen Richtlinien für Tiere bei einem chemischen Zwischenfall gefunden. Was gilt:
+- [ ] Futter, Wasser und Medikamente für mindestens 72 Stunden, am besten eine Woche oder länger.
+- [ ] Eine Transportbox pro Tier, und das Tier daran gewöhnt.
+- [ ] Chip oder Namensmarke mit richtigen Angaben, Impfpass und Foto in der Fluchttasche.
+- [ ] Ein Nachbar mit Schlüssel und eine Unterbringung außerhalb der Nachbarschaft.
+- [ ] Adresse des Tierarztes auf Papier.
+- [ ] Für Vieh: eine Möglichkeit, ohne Strom Wasser und Luft zu geben, einmal getestet.
 
-- Müssen Sie Schutz suchen, bittet das Krisenzentrum, drinnen zu bleiben, Fenster und Türen zu schließen und die Lüftung auszuschalten. Holen Sie Haustiere beim ersten Anzeichen einer Katastrophe ins Haus.
-- Folgen Sie den Anweisungen der Behörden; manchmal gibt es besondere Richtlinien für Tiere.
-
-Siehe die Szenariokarte über eine chemische Wolke.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere)
-
-## Checkliste
-
-- [ ] Tier gechippt und Registrierung aktuell, mit einem Notfallkontakt.
-- [ ] Impfung in Ordnung, Kopie des Impfpasses im Paket.
-- [ ] Unterbringung bei Familie oder Freunden vereinbart, mit Platz für das Tier.
-- [ ] Ein Partner, der für Ihr Tier sorgen kann, wenn Sie nicht da sind.
-- [ ] Futter und Wasser für mindestens 72 Stunden, am besten eine Woche.
-- [ ] Medikamente und ein Erste-Hilfe-Set für das Tier.
-- [ ] Transportbox oder Transportkäfig pro Tier, und das Tier daran gewöhnen.
-- [ ] Foto von Ihnen mit Ihrem Tier.
-- [ ] Tierarzt bei den wichtigen Nummern, mit Adresse, auf Papier.
-- [ ] Für Vieh und Pferde: Kennzeichnung, Routen, Transport und ein Zielort.
-
-Quelle: [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
+Quelle: [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)

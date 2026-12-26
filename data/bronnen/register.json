@@ -20303,5 +20303,110 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "id": "us-myn-map-your-neighborhood",
+    "naam": "Map Your Neighborhood: werkboek",
+    "eigenaar": "Washington Military Department, Emergency Management Division (kopie op communicrossings.com)",
+    "url": "https://communicrossings.com/files/other/CERT/Map-Your-Neighborhood-workbook.pdf",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-wi-datcp-stroomuitval-vee",
+    "naam": "Wisconsin DATCP: Power Outages and Livestock",
+    "eigenaar": "Wisconsin Department of Agriculture, Trade and Consumer Protection",
+    "url": "https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-sdsu-dieren-stroomuitval",
+    "naam": "SDSU Extension: Caring for animals when the power goes out",
+    "eigenaar": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/caring-animals-when-power-goes-out",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-preventivevet-voer-op",
+    "naam": "Preventive Vet: What to do if you run out of pet food",
+    "eigenaar": "Preventive Vet",
+    "url": "https://www.preventivevet.com/dogs/run-out-of-pet-food-tips",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "int-fide-laws-of-chess",
+    "naam": "FIDE: Laws of Chess",
+    "eigenaar": "FIDE, International Chess Federation",
+    "url": "https://handbook.fide.com/chapter/E012023",
+    "land": "INT",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gb-lse-irish-bank-strike-1966",
+    "naam": "LSE: Banks and the Economy, Evidence from the Irish Bank Strike of 1966",
+    "eigenaar": "London School of Economics, Department of Economic History",
+    "url": "https://www.lse.ac.uk/asset-library/Economic-History/WP365.pdf",
+    "land": "GB",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "nz-waimakariri-emergency-hub-guide",
+    "naam": "Waimakariri District Council: Woodend Community Emergency Hub Guide",
+    "eigenaar": "Waimakariri District Council",
+    "url": "https://www.waimakariri.govt.nz/__data/assets/pdf_file/0030/185844/Woodend-Hub-Guide-2025.pdf",
+    "land": "NZ",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]

@@ -2,22 +2,18 @@
 titel: "Activités d'apprentissage sans écran : maternelle et primaire"
 module: kinderen
 volgorde: 3
-kort: "Des activités d'apprentissage concrètes, sans écran et sans internet, pour les enfants de maternelle et pour les trois degrés de l'enseignement primaire : langue, calcul, éveil et nature, compétences pratiques, mouvement et musique."
+kort: "Activités d'apprentissage sans écran pour la maternelle et le primaire, avec exercices et réponses à recopier : calcul, problèmes, un texte de lecture, des mots en quatre langues, nature et météo, compétences pratiques, mouvement et musique."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be : nouveaux objectifs minimaux de l'enseignement fondamental (Nieuwe minimumdoelen basisonderwijs)"
     url: "https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs"
-  - naam: "Departement Onderwijs en Vorming : structure et organisation du système d'enseignement (Statistisch jaarboek 2021-2022)"
-    url: "https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf"
-  - naam: "Enseignement.be : Contenus d'apprentissage et référentiels"
-    url: "https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage"
   - naam: "UNICEF : Guidance on distance learning modalities to reach all children and youth during school closures (2020)"
     url: "https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf"
   - naam: "Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)"
     url: "https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf"
-  - naam: "Croix-Rouge de Belgique : Outils pédagogiques pour le primaire"
-    url: "https://enseignement.croix-rouge.be/outils/primaire/"
+  - naam: "Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?"
+    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
   - naam: "Kind en Gezin : la sécurité dans la cuisine (Veilig in de keuken)"
     url: "https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken"
   - naam: "IRM : construisez votre propre station météo avec Meteoz"
@@ -28,21 +24,21 @@ bronnen:
     url: "https://www.meteo.be/fr/infos/dico-meteo/beaufort"
   - naam: "IGN : cartes topographiques"
     url: "https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/"
-  - naam: "Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?"
-    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
+  - naam: "Croix-Rouge de Belgique : Outils pédagogiques pour le primaire"
+    url: "https://enseignement.croix-rouge.be/outils/primaire/"
   - naam: "Gezond Leven : combien les enfants et les jeunes doivent-ils bouger"
     url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Ce guide propose, par niveau, des activités qui fonctionnent avec du papier, un crayon et ce qu'il y a à la maison. Elles suivent les domaines des programmes : langue, mathématiques, éveil et nature (en Flandre, sciences et techniques, géographie et histoire), éducation artistique et éducation physique, complétés par des compétences pratiques pour la situation. La manière de les intégrer dans une journée et une semaine se trouve dans le guide sur l'enseignement à domicile.
+Ce guide propose par niveau des activités et des exercices qui se font avec du papier, un crayon et ce qu'il y a à la maison. Les réponses sont indiquées, pour que tout le monde puisse corriger. Comment les intégrer dans une journée et une semaine est expliqué dans [enseignement à domicile](/fr/app/gids/thuisonderwijs/).
 
-Les objectifs minimaux flamands (minimumdoelen) fixent ce qu'un enfant doit savoir faire à la fin de l'école maternelle, de la 4e et de la 6e année. Si vous ne savez pas bien ce qui correspond à une année, regardez dans les cahiers et les livres de votre enfant, ou dans les objectifs que vous avez imprimés à l'avance.
+**Comment utiliser les exercices.** Recopiez-en cinq à dix sur une feuille, sans les réponses. Laissez l'enfant essayer d'abord seul, puis corrigez ensemble. Si tout est juste, changez les nombres ou passez au niveau supérieur. S'il n'y arrive pas, prenez des haricots ou des cailloux et montrez-lui.
 
-Utilisez du matériel qu'on trouve partout : des cailloux, des bâtonnets, des haricots secs, des boutons, des emballages, un calendrier. Lisez à voix haute chaque jour, à chaque niveau.
+Si vous ne savez pas bien ce qui convient à une année scolaire, regardez dans les cahiers et les livres de votre enfant. Lisez à voix haute chaque jour, à tous les niveaux.
 
-Source : [Vlaanderen.be : nouveaux objectifs minimaux de l'enseignement fondamental](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [Enseignement.be : Contenus d'apprentissage et référentiels](https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage) · [UNICEF : Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+Source : [Vlaanderen.be : nouveaux objectifs minimaux de l'enseignement fondamental (Nieuwe minimumdoelen basisonderwijs)](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [UNICEF : Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Maternelle (2,5 à 6 ans)
 
@@ -57,7 +53,15 @@ Les enfants de maternelle apprennent en jouant, en parlant et en répétant. Tra
 | Mouvement | courir, sauter, grimper, ramper, danser ; rouler et attraper un ballon ; parcours d'obstacles |
 | Musique et arts | chanter, frapper des mains en rythme, tambouriner sur une casserole ; dessiner, colorier, découper, coller, modeler |
 
-Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin : la sécurité dans la cuisine](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
+**Cinq jeux de dix minutes**
+
+1. **Compter les haricots.** Posez 5 haricots, demandez à l'enfant de détourner les yeux et retirez-en 2. Combien en manque-t-il ?
+2. **Suite.** Posez cuillère, fourchette, cuillère, fourchette. Qu'est-ce qui vient ensuite ?
+3. **Chasse aux sons.** Cherchez dans la pièce des choses qui commencent par le premier son de son propre prénom.
+4. **Grand et petit.** Rangez toutes les chaussures de la famille de la plus petite à la plus grande.
+5. **Lettres au toucher.** Tracez du doigt une lettre ou un chiffre sur le dos. Devinez ce que c'est.
+
+Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin : la sécurité dans la cuisine (Veilig in de keuken)](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 
 ## Premier degré du primaire (1re et 2e années, 6 à 8 ans)
 
@@ -74,7 +78,27 @@ Les enfants apprennent à lire, à écrire et à calculer jusqu'à 100. La rép�
 | Pratique | bien se laver les mains ; demander de l'aide à un adulte ; rincer une petite plaie à l'eau et la couvrir ; refroidir une brûlure simple ; aider à préparer un petit repas, comme une tartine ou des fruits |
 | Mouvement et musique | jouer dehors, sauter à la corde, jouer à la marelle ; chansons avec gestes ; instruments faits maison |
 
-Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin : la sécurité dans la cuisine](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF : Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+### Exercices, 6 à 8 ans
+
+| Calcul | Réponse | Calcul | Réponse |
+| --- | --- | --- | --- |
+| 7 + 5 | 12 | 35 + 20 | 55 |
+| 9 + 8 | 17 | 48 + 7 | 55 |
+| 14 − 6 | 8 | 62 − 30 | 32 |
+| 20 − 13 | 7 | 71 − 4 | 67 |
+| 6 × 2 | 12 | 7 × 5 | 35 |
+| 8 × 2 | 16 | 9 × 10 | 90 |
+
+**Problèmes**
+
+1. Il y a 12 bouteilles d'eau. Nous en buvons 3 par jour. Pour combien de jours y en a-t-il ? (4)
+2. Une bougie brûle 5 heures. Nous avons 6 bougies. Combien d'heures de lumière cela fait-il ? (30)
+3. Mamie a 15 pommes de terre. Elle en cuit 8. Combien en reste-t-il ? (7)
+4. Il est 3 heures. Nous mangeons dans 2 heures. Quelle heure sera-t-il alors ? (5 heures)
+
+**Écrire.** Complétez chaque phrase : « Aujourd'hui, j'ai vu... », « J'aime... », « Demain, je veux... ». Ajoutez un dessin.
+
+Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin : la sécurité dans la cuisine (Veilig in de keuken)](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF : Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Deuxième degré du primaire (3e et 4e années, 8 à 10 ans)
 
@@ -101,11 +125,48 @@ Les enfants lisent seuls, écrivent de courts textes et calculent jusqu'à 1 000
 
 Notez chaque jour à la même heure. Après quelques semaines, vous voyez des liens.
 
-Source : [IRM : construisez votre propre station météo avec Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
+### Exercices, 8 à 10 ans
+
+| Calcul | Réponse | Calcul | Réponse |
+| --- | --- | --- | --- |
+| 6 × 7 | 42 | 246 + 178 | 424 |
+| 8 × 9 | 72 | 503 − 267 | 236 |
+| 7 × 8 | 56 | 34 × 6 | 204 |
+| 63 : 9 | 7 | 96 : 4 | 24 |
+| 45 : 7 | 6 reste 3 | 125 × 4 | 500 |
+
+**Problèmes**
+
+1. Une famille de 4 boit 3 litres d'eau par personne et par jour. Combien de litres cela fait-il pour 7 jours ? (84 litres)
+2. Combien de bouteilles de 2 litres cela fait-il ? (42)
+3. Vous partez à 13h45 et marchez 50 minutes. À quelle heure arrivez-vous ? (14h35)
+4. Il y a 20 pommes de terre. Un quart est pourri. Combien sont encore bonnes ? (15)
+5. Un paquet de riz de 1 kg donne 10 assiettes. Combien de grammes de riz cela fait-il par assiette ? (100 grammes)
+
+**Lire et répondre.** Faites lire cette histoire à voix haute par l'enfant.
+
+> **La lampe de Noor**
+>
+> Le courant était coupé depuis déjà trois jours. Noor avait une lampe de poche à manivelle. Chaque soir, elle tournait cent fois, et la lampe éclairait alors dix minutes.
+>
+> Le troisième soir, elle entendit quelqu'un appeler. C'était monsieur Peeters, d'en face. Il avait perdu ses lunettes et ne voyait rien dans le noir. Noor prit sa lampe, alla chercher son frère Sam et traversa la rue.
+>
+> Ils cherchèrent sous le lit, dans la cuisine et dans la veste au portemanteau. Puis Sam se mit à rire. Les lunettes étaient tout simplement sur la tête de monsieur Peeters.
+>
+> « Restez manger », dit-il. « J'ai de la soupe sur le poêle, et tout seul, je la trouve moitié moins bonne. »
+
+1. Depuis combien de temps le courant était-il coupé ? (trois jours)
+2. Que devait faire Noor pour avoir de la lumière ? (tourner cent fois la manivelle)
+3. Pourquoi monsieur Peeters appelait-il ? (il avait perdu ses lunettes)
+4. Où étaient les lunettes ? (sur sa tête)
+5. Pourquoi dit-il que, tout seul, il trouve la soupe moitié moins bonne ? (il aime avoir de la compagnie)
+6. Écrivez cinq phrases : que se passe-t-il le quatrième soir ?
+
+Source : [IRM : construisez votre propre station météo avec Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## Troisième degré du primaire (5e et 6e années, 10 à 12 ans)
 
-Les enfants peuvent planifier un travail de quelques jours, chercher des informations dans des livres et expliquer un sujet aux autres. En Flandre, le français est obligatoire à partir de la 5e année. En Fédération Wallonie-Bruxelles, les langues modernes font partie du Tronc commun.
+Les enfants peuvent planifier un travail de plusieurs jours, chercher des informations dans des livres et expliquer un sujet aux autres.
 
 | Domaine | Activités |
 | --- | --- |
@@ -123,13 +184,58 @@ Les enfants peuvent planifier un travail de quelques jours, chercher des informa
 
 **Météo et nuages.** Il existe dix genres de nuages, répartis en trois étages. Le nimbostratus est le nuage de pluie typique, le cumulonimbus le nuage d'orage. Demandez aux enfants de dessiner chaque jour les nuages et de prévoir la météo du lendemain, et vérifiez le jour suivant si c'était juste. Sur l'échelle de Beaufort, la force 6 est un vent fort (39 à 49 km/h) et la force 8 un vent de tempête (62 à 74 km/h).
 
-**Carte.** Une carte topographique à l'échelle 1:25 000 signifie que 1 cm sur la carte représente 250 m en réalité. La légende dans la marge de la carte explique les signes. Utilisez la boussole de l'application ou une boussole ordinaire. Voyez le guide pour naviguer sans GPS.
+**Carte.** Une carte topographique à l'échelle 1:25 000 signifie que 1 cm sur la carte représente 250 m en réalité. La légende dans la marge explique les symboles. Utilisez la boussole de l'application ou une boussole ordinaire. Vous en saurez plus dans [naviguer sans GPS](/fr/app/gids/navigatie-zonder-gps/).
 
-Source : [Departement Onderwijs en Vorming : structure et organisation du système d'enseignement](https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf) · [IRM : genres de nuages](https://www.meteo.be/fr/infos/dico-meteo/types-de-nuages) · [IRM : échelle de Beaufort](https://www.meteo.be/fr/infos/dico-meteo/beaufort) · [IGN : cartes topographiques](https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/) · [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Vlaanderen.be : nouveaux objectifs minimaux de l'enseignement fondamental](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs)
+### Exercices, 10 à 12 ans
+
+| Calcul | Réponse | Calcul | Réponse |
+| --- | --- | --- | --- |
+| 3,5 + 2,75 | 6,25 | 1/2 + 1/4 | 3/4 |
+| 10 − 4,35 | 5,65 | 2/3 de 24 | 16 |
+| 1,2 × 6 | 7,2 | 25 % de 80 | 20 |
+| 7,5 : 3 | 2,5 | 10 % de 45 | 4,5 |
+| 48 × 25 | 1200 | 936 : 12 | 78 |
+
+**Problèmes**
+
+1. Une pièce fait 5 m de long, 4 m de large et 2,5 m de haut. Calculez la surface du sol, le périmètre et le volume. (20 m², 18 m, 50 m³)
+2. Sur une carte au 1:25 000, vous mesurez 6 cm. Quelle est la distance réelle ? (1,5 km)
+3. Vous marchez à 4 km par heure. Combien de temps mettez-vous pour 6 km ? (1 heure et 30 minutes)
+4. Chaque assiette demande 75 grammes de riz. Combien de kilogrammes faut-il pour 5 personnes et 8 jours ? (3 kg)
+5. Aujourd'hui, il est tombé 6 mm de pluie, hier 11 mm et avant-hier 4 mm. Quelle est la moyenne ? (7 mm)
+
+**Langue étrangère : dix mots par jour.** Cachez une colonne et interrogez.
+
+| Néerlandais | Français | Allemand | Anglais |
+| --- | --- | --- | --- |
+| water | l'eau | das Wasser | water |
+| brood | le pain | das Brot | bread |
+| huis | la maison | das Haus | house |
+| deur | la porte | die Tür | door |
+| licht | la lumière | das Licht | light |
+| vuur | le feu | das Feuer | fire |
+| koud | froid | kalt | cold |
+| warm | chaud | warm | warm |
+| vandaag | aujourd'hui | heute | today |
+| morgen | demain | morgen | tomorrow |
+| links | à gauche | links | left |
+| rechts | à droite | rechts | right |
+| de buur | le voisin | der Nachbar | neighbour |
+| de vriend | l'ami | der Freund | friend |
+| ik heb honger | j'ai faim | ich habe Hunger | I am hungry |
+| ik heb dorst | j'ai soif | ich habe Durst | I am thirsty |
+| waar is ...? | où est ... ? | wo ist ...? | where is ...? |
+| dank je | merci | danke | thank you |
+| help! | au secours ! | Hilfe! | help! |
+| hoe heet je? | comment t'appelles-tu ? | wie heißt du? | what is your name? |
+
+**Écrire.** Choisissez une tâche : un journal d'une feuille sur la rue, une lettre à quelqu'un qui est loin, ou un mode d'emploi en dix étapes pour quelque chose que vous savez bien faire.
+
+Source : [IRM : genres de nuages](https://www.meteo.be/fr/infos/dico-meteo/types-de-nuages) · [IRM : échelle de Beaufort](https://www.meteo.be/fr/infos/dico-meteo/beaufort) · [IGN : cartes topographiques](https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/) · [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## Les premiers secours à la portée des enfants
 
-Les premiers secours s'apprennent pas à pas, selon l'âge. Apprenez aux enfants ce qui convient à leur âge, et exercez-vous sous forme de jeu. Ce qu'il faut faire pour chaque blessure se trouve dans l'application, sous Premiers secours.
+Les premiers secours s'apprennent pas à pas, selon l'âge. Apprenez aux enfants ce qui convient à leur âge, et exercez-le comme un jeu. Ce qu'il faut faire pour chaque lésion se trouve sous [premiers secours](/fr/app/eerste-hulp/).
 
 | Niveau | Ce qu'un enfant peut apprendre |
 | --- | --- |
@@ -139,9 +245,9 @@ Les premiers secours s'apprennent pas à pas, selon l'âge. Apprenez aux enfants
 | 10 à 12 ans | les étapes des premiers secours ; vérifier si quelqu'un réagit et respire ; libérer les voies respiratoires ; aider en cas d'étouffement ; découvrir la position latérale de sécurité et la réanimation |
 | 12 à 14 ans | savoir faire soi-même la position latérale de sécurité et la réanimation ; les compressions abdominales en cas d'étouffement ; soigner une plaie avec peu d'eau |
 
-Apprenez aussi aux enfants qu'appeler ne fonctionne pas toujours. Allez alors chercher un adulte, allez chez les voisins ou vers un endroit où il y a du monde.
+Apprenez aussi aux enfants qu'un appel ne passe pas toujours. Il faut alors aller chercher un adulte, aller chez les voisins ou à un endroit où il y a du monde. Un exercice se trouve dans [appel d'urgence](/fr/app/gids/noodoproep/).
 
-Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Croix-Rouge de Belgique : Outils pédagogiques pour le primaire](https://enseignement.croix-rouge.be/outils/primaire/)
+Source : [Rode Kruis-Vlaanderen : parcours d'apprentissage des premiers secours (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Croix-Rouge de Belgique : Outils pédagogiques pour le primaire](https://enseignement.croix-rouge.be/outils/primaire/)
 
 ## Cuisiner avec les enfants
 
@@ -153,9 +259,9 @@ Cuisiner ensemble, c'est à la fois du calcul, de la lecture et une compétence 
 - Tournez les manches des casseroles vers l'arrière. Gardez les boissons chaudes, les couteaux, les allumettes et les briquets hors de portée.
 - Lavez-vous les mains avant de cuisiner et après avoir touché de la viande crue ou des œufs.
 
-Cuisiner sans électricité, sur un feu de camp ou un petit réchaud à gaz, demande une prudence supplémentaire. Voyez le guide sur la nourriture sans électricité.
+Cuisiner sur un feu de camp ou un réchaud à gaz demande une prudence particulière : voir [cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 
-Source : [Kind en Gezin : la sécurité dans la cuisine](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
+Source : [Kind en Gezin : la sécurité dans la cuisine (Veilig in de keuken)](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 
 ## Bouger chaque jour
 

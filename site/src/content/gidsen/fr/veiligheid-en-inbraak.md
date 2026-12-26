@@ -2,32 +2,32 @@
 titel: "Sécurité et cambriolage"
 module: samenleven
 volgorde: 2
-kort: "Sécuriser votre logement sans électricité, veiller ensemble sur le quartier, ce que la loi permet ou non, éviter la violence et s'échapper, les escrocs à la porte et la sécurité en déplacement."
+kort: "Fermer votre maison sans alarme ni électricité, convenir d'un signal avec la rue, que faire si quelqu'un est dans la maison, éviter les disputes et la violence, les escrocs à la porte et se déplacer en sécurité."
 status: concept
 datum: "2026-12-26"
 bronnen:
+  - naam: "Natural Hazards Center : sécurité dans les abris publics"
+    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe : prévention des cambriolages"
     url: "https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf"
   - naam: "BeSafe : habiter en sécurité"
     url: "https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf"
-  - naam: "Natural Hazards Center : sécurité dans les abris publics"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe : circulaire partenariats locaux de prévention"
     url: "https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf"
   - naam: "BeSafe : dépliant partenariat local de prévention"
     url: "https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf"
+  - naam: "VRT NWS : surprendre des cambrioleurs"
+    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
+  - naam: "VRT NWS : surprendre un voleur en flagrant délit"
+    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
+  - naam: "CISA : désamorcer un conflit"
+    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "Code pénal, livre 1er (Moniteur belge)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel"
   - naam: "Loi du 20 juillet 1990 sur la détention préventive (Moniteur belge)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel"
-  - naam: "VRT NWS : surprendre un voleur en flagrant délit"
-    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
-  - naam: "VRT NWS : surprendre des cambrioleurs"
-    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
   - naam: "SPF Justice : armes prohibées"
     url: "https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden"
-  - naam: "CISA : désamorcer un conflit"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "BeSafe : vol par ruse"
     url: "https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf"
   - naam: "ICRC : Staying alive"
@@ -37,6 +37,8 @@ origineel_datum: "2026-12-26"
 ---
 
 Après une catastrophe, des rumeurs de pillage circulent souvent. La recherche montre que la criminalité n'augmente alors généralement pas et que les gens s'entraident surtout. Il est tout de même sage de bien fermer votre logement, surtout si l'alarme, l'éclairage et le téléphone ne fonctionnent pas. La règle de ce guide : **prévenir, éviter, signaler**. Les objets se remplacent, vous non.
+
+Source : [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Sécuriser votre logement sans électricité
 
@@ -49,7 +51,7 @@ Il suffit à un cambrioleur de 1 point faible, et il renonce souvent si cela dur
 - Ne laissez pas de clé sous le paillasson ou dans un pot de fleurs. Confiez un double à un voisin de confiance.
 - Rangez les échelles, les poubelles et les outils. Ils servent à grimper ou à forcer.
 - Gardez l'argent, les bijoux, les réserves et le carburant hors de vue. N'en parlez pas non plus.
-- Ne montrez pas que vous êtes absent : demandez à un voisin de vider la boîte aux lettres et de bouger les rideaux. Ne publiez pas de date de départ sur les réseaux sociaux.
+- Ne montrez pas que vous êtes absent : demandez à un voisin de vider la boîte aux lettres et de bouger les rideaux.
 
 **Bien : une fermeture solide**
 
@@ -68,8 +70,6 @@ Il suffit à un cambrioleur de 1 point faible, et il renonce souvent si cela dur
 
 **Éclairage.** Des lampes à panneau solaire avec détecteur fonctionnent sans réseau. Le soir, allumez une petite lampe LED et fermez les rideaux : personne ne voit alors ce que vous avez chez vous.
 
-Un conseiller en prévention vol de la commune ou de la police examine gratuitement votre logement. Demandez-le en période calme.
-
 Source : [BeSafe : prévention des cambriolages](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe : habiter en sécurité](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Veiller ensemble sur le quartier
@@ -86,37 +86,19 @@ Des voisins qui se connaissent sont la meilleure protection quand le téléphone
 
 - Pas de patrouilles, pas de barrages, ne retenez personne pour demander ses papiers. C'est le travail de la police.
 - Pas d'armes ni d'objets censés en tenir lieu.
-- Ne diffusez pas de photos reconnaissables ou de plaques de « suspects ». Donnez-les à la police.
+- Pas de noms ni de photos de « suspects » sur le panneau d'affichage. Donnez-les à la police.
 - Ne traitez personne comme suspect parce qu'il a une autre apparence ou n'est pas du quartier. Notez un comportement, pas une origine.
 
-Un partenariat local de prévention (PLP) fonctionne ainsi avec la police locale : voir, appeler la police, et seulement ensuite informer les voisins. Voir aussi [Organiser l'entraide de quartier](/fr/app/gids/buurthulp-organiseren/).
+Vous en saurez plus sur la collaboration dans [organiser l'entraide de quartier](/fr/app/gids/buurthulp-organiseren/).
 
 Source : [BeSafe : circulaire partenariats locaux de prévention](https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf) · [BeSafe : dépliant partenariat local de prévention](https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf) · [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
-
-## Ce que la loi permet
-
-Il s'agit ici du droit belge. Il ne change pas parce que le courant est coupé.
-
-| Situation | Permis | Interdit |
-|---|---|---|
-| Vous voyez quelqu'un commettre une infraction | appeler la police, faire du bruit, retenir brièvement la personne jusqu'à l'arrivée de la police si c'est sans danger | enfermer, punir, interroger ou fouiller |
-| Vous apprenez après coup qui l'a fait | porter plainte | aller chercher la personne vous-même |
-| Vous êtes attaqué ou voyez quelqu'un être attaqué | vous défendre avec ce qui est nécessaire pour arrêter l'attaque, si vous ne pouvez pas faire autrement | continuer quand l'attaque est finie |
-| Quelqu'un prend vos affaires et s'enfuit | crier, mémoriser, signaler | le poursuivre et le frapper |
-
-- **Flagrant délit.** Celui qui retient une personne prise en flagrant délit doit le signaler immédiatement à la police. Retenir n'est permis que pour ce que vous voyez vous-même se produire, pas pour de petites infractions, et la violence n'est en principe pas permise.
-- **Légitime défense.** Elle ne vaut que face à une attaque injuste et grave contre une personne, en cours, que vous ne pouvez pas éviter autrement, et si votre réaction est proportionnée. Il s'agit de personnes, pas d'objets. Un juge l'apprécie après coup.
-- **Se faire justice soi-même** est interdit.
-- **Armes prohibées.** Le spray au poivre, les armes à décharge électrique, les matraques, les coups-de-poing américains, les couteaux papillon et à cran d'arrêt sont interdits en Belgique, même pour se défendre. Un objet ordinaire emporté pour blesser quelqu'un compte aussi comme arme prohibée.
-
-Source : [Code pénal, livre 1er (Moniteur belge)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Loi du 20 juillet 1990 sur la détention préventive (Moniteur belge)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS : surprendre un voleur en flagrant délit](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS : surprendre des cambrioleurs](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [SPF Justice : armes prohibées](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## Il y a quelqu'un dans la maison
 
 1. **N'allez pas chercher.** Faites comprendre qu'il y a quelqu'un : allumez, criez, claquez une porte. La plupart des cambrioleurs s'enfuient alors.
 2. **Laissez libre le chemin vers l'extérieur.** Celui qui se sent coincé devient dangereux.
 3. **Rassemblez tout le monde** dans une pièce qui ferme à clé, ou sortez chez un voisin si la voie est libre.
-4. **Appelez le 112**, ou sifflez ou criez vers les voisins. Chuchotez si nécessaire et donnez d'abord votre adresse.
+4. **Allez chercher de l'aide :** sifflez ou appelez les voisins, avec le signal convenu. Si le téléphone fonctionne, appelez le 101 (police) et donnez d'abord votre adresse.
 5. **Si vous êtes face à face :** gardez vos distances, montrez vos mains, dites calmement que la personne peut partir. Donnez ce qui est demandé.
 6. **Ne poursuivez pas.** Retenez le signalement et la direction.
 7. **Ne touchez ensuite à rien** jusqu'au passage de la police. Si cela prend des jours, faites des photos et une liste, puis réparez la serrure.
@@ -142,9 +124,20 @@ La pénurie, la fatigue et la peur rendent les gens plus vite agressifs, y compr
 
 **Partez** dès que vous sentez que cela tourne mal, en présence d'une arme, d'ivresse ou d'un groupe. Abandonnez ce que vous portez. Allez vers la lumière et les gens, pas vers une impasse. Cherchez ensuite de l'aide et signalez-le.
 
-En cas de violence à la maison : une crise n'est pas une excuse. Convenez avec un voisin ou un ami d'un mot de code qui signifie « va chercher de l'aide », gardez des papiers et un sac prêts hors du domicile et appelez le 112 en cas de danger immédiat. Les lignes d'aide figurent sous Numéros d'urgence dans l'application.
+En cas de violence à la maison : une crise n'est pas une excuse. Convenez avec un voisin ou un ami d'un mot de code qui signifie « va chercher de l'aide », gardez des papiers et un sac prêts hors de la maison et partez en cas de danger immédiat. Si le téléphone fonctionne, appelez le 101 (police). Les lignes d'aide se trouvent sous [numéros d'urgence](/fr/app/noodnummers/).
 
 Source : [CISA : désamorcer un conflit](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
+
+## Ce que vous pouvez faire et ce qui est interdit
+
+La loi ne change pas parce que le courant est coupé.
+
+- **Retenir brièvement quelqu'un** n'est permis que si vous voyez vous-même cette personne commettre une infraction et que c'est possible sans danger. Prévenez immédiatement la police. Il est interdit d'enfermer, d'interroger, de fouiller ou de punir.
+- **Vous défendre** est permis si vous ou quelqu'un d'autre êtes attaqué en ce moment, si vous ne pouvez pas partir, et pas plus fort que nécessaire. Si l'attaque s'arrête, vous vous arrêtez aussi. Il s'agit de personnes, pas de biens.
+- **Poursuivre, frapper ou reprendre** ce qui a été volé est interdit. Retenez, notez et signalez.
+- **Les sprays au poivre, les armes à électrochocs, les matraques, les coups-de-poing américains, les couteaux papillon et les couteaux à cran d'arrêt** sont interdits en Belgique, même pour se défendre. Un objet ordinaire que vous emportez pour blesser quelqu'un compte aussi comme une arme prohibée.
+
+Source : [Code pénal, livre 1er (Moniteur belge)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Loi du 20 juillet 1990 sur la détention préventive (Moniteur belge)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS : surprendre un voleur en flagrant délit](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS : surprendre des cambrioleurs](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [SPF Justice : armes prohibées](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## Les escrocs à la porte
 
@@ -189,3 +182,5 @@ Source : [ICRC : Staying alive](https://www.icrc.org/eng/assets/files/other/icrc
 - [ ] Tout le monde sait : ne pas chercher, faire du bruit, sortir ou s'enfermer, chercher de l'aide.
 - [ ] Celui qui sonne montre d'abord une carte de service.
 - [ ] Il n'y a pas d'arme prohibée dans la maison ou la voiture.
+
+Source : [BeSafe : prévention des cambriolages](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe : habiter en sécurité](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [BeSafe : vol par ruse](https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf)

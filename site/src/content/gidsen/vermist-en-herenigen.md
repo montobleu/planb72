@@ -2,20 +2,20 @@
 titel: "Vermist en herenigen"
 module: samenleven
 volgorde: 5
-kort: "Iemand zoeken tijdens of na een noodsituatie: wat je eerst doet en noteert, wanneer je de politie belt, kinderen zonder ouders, berichten achterlaten, veilig zoeken in de buurt en de opsporingsdienst van het Rode Kruis."
+kort: "Je bent iemand kwijt en de telefoon werkt niet: de eerste stappen, wanneer je meteen de politie nodig hebt, wat je noteert, briefjes en zoekberichten, kinderen die alleen zijn, en zoeken met de buurt."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Child Focus: Eerste Hulp Bij Verdwijningen"
     url: "https://ehbv.be/"
+  - naam: "ICRC: familiebanden herstellen"
+    url: "https://www.icrc.org/en/what-we-do/restoring-family-links"
   - naam: "Child Focus: weglopen, voor ouders"
     url: "https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders"
   - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
     url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
   - naam: "American Academy of Pediatrics: je kinderen terugvinden na een ramp"
     url: "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx"
-  - naam: "ICRC: familiebanden herstellen"
-    url: "https://www.icrc.org/en/what-we-do/restoring-family-links"
   - naam: "UNICEF: gescheiden gezinnen in een crisis"
     url: "https://www.unicef.org/protection/family-separation-during-crisis"
   - naam: "UNICEF: ontheemde kinderen beschermen"
@@ -28,11 +28,25 @@ bronnen:
     url: "https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf"
 ---
 
-Na een ramp raken families elkaar vaak kwijt omdat telefoons niet werken, niet omdat er iets ergs is gebeurd. De meeste mensen duiken vanzelf weer op. Toch telt tijd als iemand echt in gevaar is. Deze gids helpt je om snel het verschil te maken.
+Na een ramp raken families elkaar vaak kwijt omdat telefoons niet werken, niet omdat er iets ergs is gebeurd. De meeste mensen duiken vanzelf weer op. Toch telt tijd als iemand echt in gevaar is.
 
-## Meteen de politie of rustig zoeken
+Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restoring-family-links)
 
-**Bel onmiddellijk 112 als 1 van deze punten klopt:**
+## De eerste stappen
+
+1. **Blijf rustig en noteer het uur.** Wanneer en waar zag of hoorde je de persoon het laatst?
+2. **Zoek in huis en vlakbij:** bedden, kasten, kelder, tuin, auto. Kinderen verstoppen zich als ze bang zijn.
+3. **Ga naar de afgesproken ontmoetingsplek** en laat daar iemand wachten.
+4. **Laat iemand thuis of op de laatst bekende plaats blijven.** Moet die weg, dan hangt er een briefje.
+5. **Vraag rond:** buren, vrienden, school, werk, club, winkel. Toon een foto. Zonder telefoon ga je langs, met twee, en je noteert wie je sprak en hoe laat.
+6. **Vraag het na** bij opvangplaatsen en ziekenhuizen in de streek. Laat er een blad achter met wie je zoekt en waar jij te vinden bent.
+7. **Werkt het netwerk even:** stuur een sms, die gaat vaker door dan een oproep. Probeer op vaste uren, niet doorlopend.
+8. **Ga elke dag op hetzelfde uur terug** naar de ontmoetingsplek en het prikbord.
+9. **Meld het als de persoon terug is,** aan iedereen die mee zoekt en aan de politie.
+
+Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [Child Focus: weglopen, voor ouders](https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
+
+## Wanneer je meteen de politie nodig hebt
 
 - het gaat om een kind jonger dan 13 jaar;
 - de persoon heeft geneesmiddelen of zorg nodig;
@@ -41,26 +55,9 @@ Na een ramp raken families elkaar vaak kwijt omdat telefoons niet werken, niet o
 - er zijn tekenen van geweld of ontvoering;
 - het verdwijnen past helemaal niet bij de persoon, of iemand sprak over zelfdoding.
 
-Je hoeft geen 24 uur te wachten. Hoe vroeger je belt, hoe beter de kans. Voor een vermist kind kun je ook dag en nacht gratis bellen naar Child Focus op 116 000.
-
-**In de andere gevallen** begin je met de stappen hieronder, en bel je zodra je ongerust wordt.
-
-**Werkt de telefoon niet:** ga naar een politiekantoor, een brandweerkazerne of het onthaalpunt, en laat iemand op de laatst bekende plaats achter.
+Klopt 1 van deze punten, bel dan onmiddellijk 112. Je hoeft geen 24 uur te wachten. **Werkt de telefoon niet:** ga naar een politiekantoor, een brandweerkazerne of het onthaalpunt, en laat iemand op de laatst bekende plaats achter. Neem het blad hieronder ingevuld mee.
 
 Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [Child Focus: weglopen, voor ouders](https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders)
-
-## De eerste stappen
-
-1. **Blijf rustig en noteer het uur.** Wanneer en waar zag of hoorde je de persoon het laatst?
-2. **Zoek in huis en vlakbij:** bedden, kasten, kelder, tuin, auto. Kinderen verstoppen zich als ze bang zijn.
-3. **Ga naar de afgesproken ontmoetingsplek** en laat daar iemand wachten.
-4. **Laat iemand thuis of op de laatst bekende plaats blijven.**
-5. **Probeer te bereiken:** een sms gaat vaker door dan een oproep. Probeer op vaste uren, niet doorlopend.
-6. **Vraag rond:** buren, vrienden, school, werk, club, winkel. Toon een foto.
-7. **Vraag het na** bij opvangplaatsen en ziekenhuizen in de streek.
-8. **Meld het als de persoon terug is,** aan iedereen die mee zoekt en aan de politie.
-
-Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [Child Focus: weglopen, voor ouders](https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
 
 ## Wat je noteert
 
@@ -76,7 +73,7 @@ Schrijf dit op papier en maak een kopie voor de politie. Het helpt om het nu al 
 | Gezondheid | geneesmiddelen, toestel, angst, taal |
 | Laatst gezien | plaats, uur, met wie, waarheen, vervoer |
 | Gewone plekken | vrienden, werk, favoriete plaats |
-| Jouw gegevens | naam, telefoon, waar je te vinden bent |
+| Jouw gegevens | naam, adres, waar en wanneer je te vinden bent |
 
 Voeg een recente, duidelijke foto toe waarop het gezicht goed te zien is. Bewaar er 1 op papier, want een lege telefoon toont niets.
 
@@ -91,9 +88,11 @@ Bron: [American Academy of Pediatrics: je kinderen terugvinden na een ramp](http
 - Verwittig de contactpersoon die ver weg woont. Ieder gezinslid meldt zich bij diezelfde persoon.
 - Schrijf je in op de lijst van elke opvangplaats waar je komt, en schrijf je uit als je vertrekt.
 
-**Voorbeeld:** "Zondag 14 uur. An, Jef en Lies zijn in orde. We gaan te voet naar de sporthal in de Schoolstraat. Morgen om 10 uur bellen we tante Mia."
+**Voorbeeld:** "Zondag 14 uur. An, Jef en Lies zijn in orde. We gaan te voet naar de sporthal in de Schoolstraat. We blijven daar tot morgen 10 uur."
 
-**Een zoekbericht op een bord of online:** zet er een foto, de voornaam, het uur en de plaats bij, en het nummer van de politie. Zet er geen adres, ziekte of ander gevoelig detail op. Haal het bericht weg als de persoon terug is.
+**Een zoekbericht op een bord:** zet er een foto of beschrijving, de voornaam, het uur en de plaats bij, en waar men nieuws kan melden. Zet er geen ziekte of ander gevoelig detail op. Hang het aan het gemeentehuis, het ziekenhuis, de opvang, de bakker en het waterpunt. Haal het bericht weg als de persoon terug is.
+
+Wie iemand buiten de streek zoekt, geeft een brief mee: zie berichten met een koerier in [communicatie en alarmering](/app/gids/communicatie-en-alarmering/).
 
 Bron: [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restoring-family-links) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
 
@@ -106,7 +105,7 @@ Bron: [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restor
 3. Haal er een 2de volwassene bij. Zo ben je nooit alleen met het kind.
 4. Vraag de naam, de naam van de ouders, waar het hen het laatst zag. Kijk of er een kaartje of armband is.
 5. Vraag aan de mensen rondom of zij de ouders gezien hebben.
-6. Bel 112 of breng het kind samen met de 2de volwassene naar de politie, het Rode Kruis of het onthaalpunt. Laat op de vindplaats een briefje achter.
+6. Komt er na een uur niemand, breng het kind dan samen met de 2de volwassene naar de politie, het Rode Kruis of het onthaalpunt. Laat op de vindplaats een briefje achter.
 7. Noteer uur, plaats, kleding, wat het kind zei, en aan wie je het hebt overgedragen.
 
 **Niet doen:** het kind meenemen naar huis zonder iemand te verwittigen, zijn foto met naam online zetten, of het meegeven aan iemand die zegt familie te zijn. Dat nakijken doet de politie of de kinderbescherming. Let erop of het kind de persoon herkent en gerust is.
@@ -120,7 +119,7 @@ Bron: [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restor
 - Ga met niemand mee, ook niet in een auto, tenzij die het familiewoord kent.
 - Ken je volledige naam, de namen van je ouders en 1 telefoonnummer uit het hoofd.
 
-In een menigte: trek opvallende kleuren aan, maak die ochtend een foto en schrijf je nummer op een armband of aan de binnenkant van de kleren.
+In een menigte of onderweg: trek opvallende kleuren aan en schrijf naam en ontmoetingsplaats op een armband of aan de binnenkant van de kleren.
 
 Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [UNICEF: gescheiden gezinnen in een crisis](https://www.unicef.org/protection/family-separation-during-crisis) · [UNICEF: ontheemde kinderen beschermen](https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine)
 
@@ -150,40 +149,18 @@ Zoek alleen zelf als de politie dat vraagt of als er geen hulp kan komen. Een on
 
 Bron: [FEMA: CERT-handboek, zoeken en redden](https://www.cert-la.com/downloads/manuals/CERT_PM_Unit5_Jan2011.pdf) · [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/)
 
-## Het Rode Kruis helpt zoeken
+## Als het lang duurt
 
-De dienst Restoring Family Links zoekt familieleden die elkaar kwijt zijn door een conflict, een ramp of migratie. De dienst is gratis en helpt iedereen, met of zonder verblijfspapieren.
-
-- **Contact:** via het formulier op de website, e-mail of telefoon van het Rode Kruis. Zonder netwerk vraag je ernaar bij een Rode Kruispost of in de opvang.
-- **Hoe het gaat:** een medewerker luistert naar je verhaal en noteert de gegevens. De dienst vraagt altijd toestemming voor hij iemand contacteert of iets doorgeeft.
-- **Berichten:** waar er geen telefoon of post is, kan het Rode Kruis in veel landen korte familieberichten bezorgen of een telefoongesprek mogelijk maken.
-- **Wat de dienst niet doet:** onrustwekkende verdwijningen in België. Die zijn voor de politie.
-- **Intussen** zoek je zelf verder: andere schrijfwijzen van de naam op sociale media, verre familie, mensen uit hetzelfde dorp.
-
-Zoeken kan maanden of jaren duren. Bewaar je dossiernummer en geef het door als je verhuist.
-
-Bron: [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us) · [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restoring-family-links)
-
-## Pas op voor bedrog
-
-- Wie zegt je familielid te kennen en geld vraagt voor nieuws, is waarschijnlijk een oplichter.
-- Vraag een bewijs dat alleen je familielid kan weten.
-- Betaal niets, geef geen kopie van je identiteitskaart en meld het aan de politie.
-- Is de vermiste gevlucht voor geweld, dan kan een openbaar zoekbericht gevaarlijk zijn. Bespreek dat eerst met de politie of het Rode Kruis.
-- Een volwassene kan kiezen om geen contact te willen. Respecteer dat: het Rode Kruis geeft niets door zonder toestemming.
-
-Bron: [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us) · [Nationaal Crisiscentrum: Hoe werkt desinformatie](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie)
-
-## Als er slecht nieuws kan zijn
-
-- Vraag de politie of er een informatienummer of een plaats voor families is.
-- Geef duidelijke foto's, een beschrijving van littekens en tatoeages, en de namen van de tandarts en de huisarts. Identificatie gebeurt met het gebit, vingerafdrukken of DNA. Laat persoonlijke spullen van de vermiste thuis liggen zoals ze zijn, tot de politie zegt wat ze nodig heeft.
-- Ga niet zelf zoeken tussen overledenen. Herkennen op zicht leidt tot fouten, en de beelden blijven bij.
-- Wachten zonder zekerheid is zwaar. Zoek steun, hou vaste uren aan om naar nieuws te vragen, en laat anderen taken overnemen.
+- **Rode Kruis.** De dienst Restoring Family Links zoekt gratis familieleden die elkaar kwijt zijn door een conflict, een ramp of migratie. Zonder netwerk vraag je ernaar bij een Rode Kruispost of in de opvang. Waar er geen telefoon of post is, kan het Rode Kruis vaak korte familieberichten bezorgen.
+- **Bewaar je dossiernummer** en geef het door als je verhuist.
+- **Bedrog.** Wie zegt je familielid te kennen en geld vraagt voor nieuws, is waarschijnlijk een oplichter. Vraag iets dat alleen je familielid kan weten. Betaal niets.
+- **Gevlucht voor geweld?** Dan kan een openbaar zoekbericht gevaarlijk zijn. Bespreek het eerst met de politie of het Rode Kruis.
+- **Slecht nieuws.** Ga niet zelf zoeken tussen overledenen. Herkennen op zicht leidt tot fouten, en de beelden blijven bij. Geef de politie duidelijke foto's en een beschrijving van littekens, tatoeages en gebit.
+- Wachten zonder zekerheid is zwaar. Hou vaste uren aan om naar nieuws te vragen en laat anderen taken overnemen.
 
 Meer staat in [Overlijden in een crisis](/app/gids/overlijden-in-een-crisis/) en [Mentale veerkracht](/app/gids/mentale-veerkracht/).
 
-Bron: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restoring-family-links)
+Bron: [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us) · [ICRC: familiebanden herstellen](https://www.icrc.org/en/what-we-do/restoring-family-links) · [Nationaal Crisiscentrum: Hoe werkt desinformatie](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf)
 
 ## Checklist
 
@@ -192,3 +169,5 @@ Bron: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https:/
 - [ ] De kinderen kennen hun naam, 1 telefoonnummer en het familiewoord.
 - [ ] Ik weet wanneer ik meteen 112 bel en dat ik niet hoef te wachten.
 - [ ] Als we vertrekken, laten we een briefje achter en schrijven we ons in.
+
+Bron: [Child Focus: Eerste Hulp Bij Verdwijningen](https://ehbv.be/) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx)

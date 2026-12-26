@@ -2,22 +2,18 @@
 titel: "Lesactiviteiten zonder scherm: kleuter en lager onderwijs"
 module: kinderen
 volgorde: 3
-kort: "Concrete lesactiviteiten zonder scherm en zonder internet voor kleuters en voor de drie graden van het lager onderwijs: taal, rekenen, wereldoriëntatie en natuur, praktische vaardigheden, bewegen en muziek."
+kort: "Lesactiviteiten zonder scherm voor kleuters en het lager onderwijs, met oefeningen en antwoorden om over te schrijven: rekenen, vraagstukken, een leestekst, woordjes in vier talen, natuur en weer, praktische vaardigheden, bewegen en muziek."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be: Nieuwe minimumdoelen basisonderwijs"
     url: "https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs"
-  - naam: "Departement Onderwijs en Vorming: Structuur en organisatie van het onderwijssysteem (Statistisch jaarboek 2021-2022)"
-    url: "https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf"
-  - naam: "Enseignement.be: Contenus d'apprentissage et référentiels"
-    url: "https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage"
   - naam: "UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)"
     url: "https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf"
   - naam: "Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)"
     url: "https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf"
-  - naam: "Croix-Rouge de Belgique: Outils pédagogiques pour le primaire"
-    url: "https://enseignement.croix-rouge.be/outils/primaire/"
+  - naam: "Iedereen Leest: Waarom moeten we blijven voorlezen?"
+    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
   - naam: "Kind en Gezin: Veilig in de keuken"
     url: "https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken"
   - naam: "KMI: Bouw je eigen weerstation met Meteoz"
@@ -28,19 +24,19 @@ bronnen:
     url: "https://www.meteo.be/nl/info/weerwoorden/beaufortschaal"
   - naam: "NGI: Topografische kaarten"
     url: "https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/"
-  - naam: "Iedereen Leest: Waarom moeten we blijven voorlezen?"
-    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
+  - naam: "Croix-Rouge de Belgique: Outils pédagogiques pour le primaire"
+    url: "https://enseignement.croix-rouge.be/outils/primaire/"
   - naam: "Gezond Leven: Hoeveel bewegen kinderen en jongeren best"
     url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten"
 ---
 
-Deze gids geeft per niveau activiteiten die werken met papier, potlood en wat in huis is. Ze volgen de domeinen van de leerplannen: taal, wiskunde, wereldoriëntatie en natuur (in Vlaanderen wetenschap en techniek, aardrijkskunde en geschiedenis), muzische vorming en lichamelijke opvoeding, aangevuld met praktische vaardigheden voor de situatie. Hoe je ze in een dag en een week inpast, staat in de gids over thuisonderwijs.
+Deze gids geeft per niveau activiteiten en oefeningen die werken met papier, potlood en wat in huis is. De antwoorden staan erbij, zodat iedereen kan nakijken. Hoe je dit in een dag en een week inpast, staat in [thuisonderwijs](/app/gids/thuisonderwijs/).
 
-De Vlaamse minimumdoelen leggen vast wat een kind moet kunnen op het einde van de kleuterschool, het 4de en het 6de leerjaar. Weet je niet goed wat bij een leerjaar past, kijk dan in de schriften en boeken van je kind, of in de doelen die je vooraf afdrukte.
+**Zo gebruik je de oefeningen.** Schrijf er vijf tot tien over op een blad, zonder de antwoorden. Laat het kind eerst alleen proberen en kijk dan samen na. Is alles juist, verander dan de getallen of ga een niveau hoger. Lukt het niet, neem dan bonen of steentjes en doe het voor.
 
-Gebruik materiaal dat overal te vinden is: steentjes, stokjes, droge bonen, knopen, verpakkingen, een kalender. Lees elke dag voor, op elk niveau.
+Weet je niet goed wat bij een leerjaar past, kijk dan in de schriften en boeken van je kind. Lees elke dag voor, op elk niveau.
 
-Bron: [Vlaanderen.be: Nieuwe minimumdoelen basisonderwijs](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [Enseignement.be: Contenus d'apprentissage et référentiels](https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage) · [UNICEF: Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+Bron: [Vlaanderen.be: Nieuwe minimumdoelen basisonderwijs](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Kleuters (2,5 tot 6 jaar)
 
@@ -55,7 +51,15 @@ Kleuters leren door te spelen, te praten en te herhalen. Werk in korte, speelse 
 | Bewegen | lopen, springen, klimmen, kruipen, dansen; een bal rollen en vangen; hindernissenparcours |
 | Muziek en beeld | zingen, klappen op het ritme, trommelen op een pot; tekenen, kleuren, knippen, plakken, kleien |
 
-Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest: Waarom moeten we blijven voorlezen?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin: Veilig in de keuken](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
+**Vijf spelletjes van tien minuten**
+
+1. **Bonen tellen.** Leg 5 bonen, laat het kind wegkijken en neem er 2 weg. Hoeveel zijn er weg?
+2. **Patroon.** Leg lepel, vork, lepel, vork. Wat komt er nu?
+3. **Klankenjacht.** Zoek in de kamer dingen die beginnen met de eerste klank van de eigen naam.
+4. **Groot en klein.** Zet alle schoenen van het gezin van klein naar groot.
+5. **Letters voelen.** Teken met je vinger een letter of cijfer op de rug. Raad wat het is.
+
+Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest: Waarom moeten we blijven voorlezen?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin: Veilig in de keuken](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 
 ## Eerste graad lager onderwijs (1ste en 2de leerjaar, 6 tot 8 jaar)
 
@@ -72,7 +76,27 @@ Kinderen leren lezen, schrijven en rekenen tot 100. Herhaling is belangrijk: lie
 | Praktisch | handen goed wassen; hulp vragen aan een volwassene; een klein wondje met water spoelen en afdekken; een eenvoudige brandwonde koelen; een kleine maaltijd mee klaarmaken, zoals een boterham of fruit |
 | Bewegen en muziek | buitenspelen, touwtjespringen, hinkelen; liedjes met gebaren; zelfgemaakte instrumenten |
 
-Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin: Veilig in de keuken](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF: Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+### Oefeningen, 6 tot 8 jaar
+
+| Som | Antwoord | Som | Antwoord |
+| --- | --- | --- | --- |
+| 7 + 5 | 12 | 35 + 20 | 55 |
+| 9 + 8 | 17 | 48 + 7 | 55 |
+| 14 − 6 | 8 | 62 − 30 | 32 |
+| 20 − 13 | 7 | 71 − 4 | 67 |
+| 6 × 2 | 12 | 7 × 5 | 35 |
+| 8 × 2 | 16 | 9 × 10 | 90 |
+
+**Vraagstukken**
+
+1. Er staan 12 flessen water. We drinken er 3 per dag. Voor hoeveel dagen is dat? (4)
+2. Een kaars brandt 5 uur. We hebben 6 kaarsen. Hoeveel uur licht is dat? (30)
+3. Oma heeft 15 aardappelen. Ze kookt er 8. Hoeveel blijven er over? (7)
+4. Het is 3 uur. Over 2 uur eten we. Hoe laat is het dan? (5 uur)
+
+**Schrijven.** Maak elke zin af: "Vandaag zag ik...", "Ik hou van...", "Morgen wil ik...". Teken er iets bij.
+
+Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin: Veilig in de keuken](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Tweede graad lager onderwijs (3de en 4de leerjaar, 8 tot 10 jaar)
 
@@ -99,11 +123,48 @@ Kinderen lezen zelfstandig, schrijven korte teksten en rekenen tot 1.000 en verd
 
 Noteer elke dag op hetzelfde uur. Na een paar weken zie je verbanden.
 
-Bron: [KMI: Bouw je eigen weerstation met Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen: Leerlijn eerste hulp](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
+### Oefeningen, 8 tot 10 jaar
+
+| Som | Antwoord | Som | Antwoord |
+| --- | --- | --- | --- |
+| 6 × 7 | 42 | 246 + 178 | 424 |
+| 8 × 9 | 72 | 503 − 267 | 236 |
+| 7 × 8 | 56 | 34 × 6 | 204 |
+| 63 : 9 | 7 | 96 : 4 | 24 |
+| 45 : 7 | 6 rest 3 | 125 × 4 | 500 |
+
+**Vraagstukken**
+
+1. Een gezin van 4 drinkt 3 liter water per persoon per dag. Hoeveel liter is dat voor 7 dagen? (84 liter)
+2. Hoeveel flessen van 2 liter zijn dat? (42)
+3. Je vertrekt om 13.45 uur en stapt 50 minuten. Hoe laat kom je aan? (14.35 uur)
+4. Er zijn 20 aardappelen. Een vierde is rot. Hoeveel zijn er nog goed? (15)
+5. Een pak rijst van 1 kg geeft 10 borden. Hoeveel gram rijst is dat per bord? (100 gram)
+
+**Lezen en antwoorden.** Laat het kind dit verhaal hardop lezen.
+
+> **De lamp van Noor**
+>
+> De stroom was al drie dagen weg. Noor had een zaklamp met een slinger. Elke avond draaide ze honderd keer, en dan brandde de lamp tien minuten.
+>
+> Op de derde avond hoorde ze iemand roepen. Het was meneer Peeters van de overkant. Hij was zijn bril kwijt en zag niets in het donker. Noor nam haar lamp, haalde haar broer Sam en stak de straat over.
+>
+> Ze zochten onder het bed, in de keuken en in de jas aan de kapstok. Toen begon Sam te lachen. De bril stond gewoon op het hoofd van meneer Peeters.
+>
+> "Blijf eten," zei hij. "Ik heb soep op de kachel, en alleen smaakt ze maar half zo goed."
+
+1. Hoelang was de stroom al weg? (drie dagen)
+2. Wat moest Noor doen om licht te krijgen? (honderd keer aan de slinger draaien)
+3. Waarom riep meneer Peeters? (hij was zijn bril kwijt)
+4. Waar was de bril? (op zijn hoofd)
+5. Waarom zegt hij dat soep alleen maar half zo goed smaakt? (hij heeft graag gezelschap)
+6. Schrijf vijf zinnen: wat gebeurt er de vierde avond?
+
+Bron: [KMI: Bouw je eigen weerstation met Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## Derde graad lager onderwijs (5de en 6de leerjaar, 10 tot 12 jaar)
 
-Kinderen kunnen een werkstuk van enkele dagen plannen, informatie opzoeken in boeken en een onderwerp aan anderen uitleggen. In Vlaanderen is Frans verplicht vanaf het 5de leerjaar. In de Fédération Wallonie-Bruxelles horen moderne talen bij het Tronc commun.
+Kinderen kunnen een werkstuk van enkele dagen plannen, informatie opzoeken in boeken en een onderwerp aan anderen uitleggen.
 
 | Domein | Activiteiten |
 | --- | --- |
@@ -121,13 +182,58 @@ Kinderen kunnen een werkstuk van enkele dagen plannen, informatie opzoeken in bo
 
 **Weer en wolken.** Er zijn tien wolkengeslachten, in drie lagen. Nimbostratus is de typische regenwolk, cumulonimbus de onweerswolk. Laat kinderen elke dag de wolken tekenen en het weer van de volgende dag voorspellen, en kijk de dag erna of het klopte. Op de Beaufortschaal is windkracht 6 krachtig (39 tot 49 km/h) en windkracht 8 stormachtig (62 tot 74 km/h).
 
-**Kaart.** Een topografische kaart op schaal 1:25 000 betekent dat 1 cm op de kaart 250 m in werkelijkheid is. De legende in de kaartrand verklaart de tekens. Gebruik het kompas van de app of een gewoon kompas. Zie de gids over navigatie zonder gps.
+**Kaart.** Een topografische kaart op schaal 1:25 000 betekent dat 1 cm op de kaart 250 m in werkelijkheid is. De legende in de kaartrand verklaart de tekens. Gebruik het kompas van de app of een gewoon kompas. Meer staat in [navigatie zonder gps](/app/gids/navigatie-zonder-gps/).
 
-Bron: [Departement Onderwijs en Vorming: Structuur en organisatie van het onderwijssysteem](https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf) · [KMI: Wolkengeslachten](https://www.meteo.be/nl/info/weerwoorden/wolkengeslachten) · [KMI: Beaufortschaal](https://www.meteo.be/nl/info/weerwoorden/beaufortschaal) · [NGI: Topografische kaarten](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/) · [Rode Kruis-Vlaanderen: Leerlijn eerste hulp](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Vlaanderen.be: Nieuwe minimumdoelen basisonderwijs](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs)
+### Oefeningen, 10 tot 12 jaar
+
+| Som | Antwoord | Som | Antwoord |
+| --- | --- | --- | --- |
+| 3,5 + 2,75 | 6,25 | 1/2 + 1/4 | 3/4 |
+| 10 − 4,35 | 5,65 | 2/3 van 24 | 16 |
+| 1,2 × 6 | 7,2 | 25% van 80 | 20 |
+| 7,5 : 3 | 2,5 | 10% van 45 | 4,5 |
+| 48 × 25 | 1200 | 936 : 12 | 78 |
+
+**Vraagstukken**
+
+1. Een kamer is 5 m lang, 4 m breed en 2,5 m hoog. Bereken de oppervlakte van de vloer, de omtrek en de inhoud. (20 m², 18 m, 50 m³)
+2. Op een kaart 1:25 000 meet je 6 cm. Hoe ver is dat echt? (1,5 km)
+3. Je stapt 4 km per uur. Hoelang doe je over 6 km? (1 uur en 30 minuten)
+4. Elk bord vraagt 75 gram rijst. Hoeveel kilogram heb je nodig voor 5 personen en 8 dagen? (3 kg)
+5. Vandaag viel er 6 mm regen, gisteren 11 mm en eergisteren 4 mm. Wat is het gemiddelde? (7 mm)
+
+**Vreemde taal: tien woorden per dag.** Dek een kolom af en vraag ze op.
+
+| Nederlands | Frans | Duits | Engels |
+| --- | --- | --- | --- |
+| water | l'eau | das Wasser | water |
+| brood | le pain | das Brot | bread |
+| huis | la maison | das Haus | house |
+| deur | la porte | die Tür | door |
+| licht | la lumière | das Licht | light |
+| vuur | le feu | das Feuer | fire |
+| koud | froid | kalt | cold |
+| warm | chaud | warm | warm |
+| vandaag | aujourd'hui | heute | today |
+| morgen | demain | morgen | tomorrow |
+| links | à gauche | links | left |
+| rechts | à droite | rechts | right |
+| de buur | le voisin | der Nachbar | neighbour |
+| de vriend | l'ami | der Freund | friend |
+| ik heb honger | j'ai faim | ich habe Hunger | I am hungry |
+| ik heb dorst | j'ai soif | ich habe Durst | I am thirsty |
+| waar is ...? | où est ... ? | wo ist ...? | where is ...? |
+| dank je | merci | danke | thank you |
+| help! | au secours ! | Hilfe! | help! |
+| hoe heet je? | comment t'appelles-tu ? | wie heißt du? | what is your name? |
+
+**Schrijven.** Kies één opdracht: een krant van één blad over de straat, een brief aan iemand ver weg, of een handleiding van tien stappen voor iets wat je goed kunt.
+
+Bron: [KMI: Wolkengeslachten](https://www.meteo.be/nl/info/weerwoorden/wolkengeslachten) · [KMI: Beaufortschaal](https://www.meteo.be/nl/info/weerwoorden/beaufortschaal) · [NGI: Topografische kaarten](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/) · [Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## Eerste hulp op kindniveau
 
-Eerste hulp leer je stap voor stap, per leeftijd. Leer kinderen wat bij hun leeftijd past, en oefen het als spel. Wat je doet bij elk letsel, staat in de app onder Eerste hulp.
+Eerste hulp leer je stap voor stap, per leeftijd. Leer kinderen wat bij hun leeftijd past, en oefen het als spel. Wat je doet bij elk letsel, staat bij [eerste hulp](/app/eerste-hulp/).
 
 | Niveau | Wat een kind kan leren |
 | --- | --- |
@@ -137,9 +243,9 @@ Eerste hulp leer je stap voor stap, per leeftijd. Leer kinderen wat bij hun leef
 | 10 tot 12 jaar | de stappen van eerste hulp; nagaan of iemand reageert en ademt; de luchtweg vrijmaken; helpen bij verslikking; kennismaken met de stabiele zijligging en reanimatie |
 | 12 tot 14 jaar | de stabiele zijligging en reanimatie zelf kunnen; buikstoten bij verslikking; een wonde verzorgen met weinig water |
 
-Leer kinderen ook dat bellen niet altijd lukt. Haal dan een volwassene, ga naar de buren of naar een plek waar mensen zijn.
+Leer kinderen ook dat bellen niet altijd lukt. Haal dan een volwassene, ga naar de buren of naar een plek waar mensen zijn. Een oefening staat in [noodoproep](/app/gids/noodoproep/).
 
-Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Croix-Rouge de Belgique: Outils pédagogiques pour le primaire](https://enseignement.croix-rouge.be/outils/primaire/)
+Bron: [Rode Kruis-Vlaanderen: Leerlijn eerste hulp (2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Croix-Rouge de Belgique: Outils pédagogiques pour le primaire](https://enseignement.croix-rouge.be/outils/primaire/)
 
 ## Koken met kinderen
 
@@ -151,7 +257,7 @@ Samen koken is rekenen, lezen en praktische vaardigheid tegelijk: een recept lez
 - Draai pannenstelen naar achteren. Hou hete dranken, messen, lucifers en aanstekers buiten bereik.
 - Was de handen voor het koken en na het aanraken van rauw vlees of eieren.
 
-Koken zonder stroom, op een kampvuur of een gasvuurtje, vraagt extra voorzichtigheid. Zie de gids over voedsel zonder stroom.
+Koken op een kampvuur of een gasvuurtje vraagt extra voorzichtigheid: zie [koken zonder stroom](/app/gids/koken-zonder-stroom/).
 
 Bron: [Kind en Gezin: Veilig in de keuken](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 

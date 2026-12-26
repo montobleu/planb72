@@ -1,183 +1,85 @@
 ---
-titel: Notruf
+titel: "Notruf"
 module: communicatie
 volgorde: 20
-kort: "112 und 101 in Belgien anrufen: was geschieht, welche Fragen Ihnen gestellt werden, wie Sie Ihren Standort durchgeben, was Sie tun, wenn kein Anruf möglich ist, die App 112 BE, SMS für Gehörlose, Anrufen aus dem Ausland, eCall und Kindern das Anrufen beibringen."
+kort: "Hilfe holen, wenn jemand in Gefahr ist: was Sie versuchen, wenn kein Anruf zustande kommt, wen Sie losschicken und mit welchem Zettel, wann Sie ein Opfer allein lassen, wie Hilfe Ihr Haus findet und was Sie sagen, wenn Sie 112 doch erreichen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "112.be: Wie rufe ich die 112 an?"
-    url: https://112.be/de/how-call/wie-rufe-ich-die-112
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
-  - naam: "112.be: Für Gehörlose"
-    url: https://112.be/de/fuer-gehoerlose
-  - naam: "112.be: Mobile Anwendung 112 BE"
-    url: https://112.be/de/mobile-anwendung
-  - naam: "112.be: Kids"
-    url: https://112.be/de/kids
+    url: "https://112.be/de/how-call/wie-rufe-ich-die-112"
   - naam: "112.be: Andere Notrufnummern"
-    url: https://112.be/de/andere-notrufnummern
-  - naam: "App Store: 112 BE (FÖD Inneres)"
-    url: https://apps.apple.com/be/app/112-be/id1249304307
-  - naam: "FÖD Inneres: Pressemitteilung Lokalisierung über AML und App 112 BE (13. Juli 2017)"
-    url: http://kcce.eu/sites/default/files/persbericht_2017-07-13-localisatie_app112be_2.pdf
-  - naam: "Zivile Sicherheit: What do the emergency centres 112 do?"
-    url: https://securitecivile.be/de/was-tun-die-notrufzentralen-112
-  - naam: "Vlaanderen.be: Noodoproepen"
-    url: https://www.vlaanderen.be/noodoproepen
-  - naam: "Vlaanderen.be: Verkeersinformatie"
-    url: https://www.vlaanderen.be/verkeersinformatie
-  - naam: "Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)"
-    url: https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf
-  - naam: "Nationales Krisenzentrum: Flussüberschwemmung"
-    url: https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe
-  - naam: "Nationales Krisenzentrum: Naturbrand"
-    url: https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand
-  - naam: "Europäische Kommission: 112, die europäische Notrufnummer"
-    url: https://digital-strategy.ec.europa.eu/en/policies/112
-  - naam: "National Park Service: Outdoor Emergency Plan"
-    url: https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf
-  - naam: "Deutscher Alpenverein: So geht das, Notfall alpin"
-    url: https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83
-  - naam: "Ihr Europa: eCall, automatischer Notruf durch Ihr Fahrzeug"
-    url: https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_nl.htm
+    url: "https://112.be/de/andere-notrufnummern"
   - naam: "FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
+  - naam: "112.be: Häufig gestellte Fragen"
+    url: "https://112.be/de/haeufig-gestellte-fragen"
+  - naam: "Vlaanderen.be: Noodoproepen"
+    url: "https://www.vlaanderen.be/noodoproepen"
   - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
-  - naam: "Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
-  - naam: "Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "Jeugd Rode Kruis: Poster Ein Unfall! Was nun? (die 4 Schritte der Ersten Hilfe)"
-    url: https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf
-  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wie reanimiert man?"
-    url: https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur"
   - naam: "ERC Guidelines 2021: First aid"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
+    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf"
   - naam: "ERC Guidelines 2021: Basic Life Support"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf
-  - naam: "ERC Guidelines 2021: Paediatric Life Support"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf
+    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf"
   - naam: "IFRC: International first aid, resuscitation, and education guidelines 2020"
-    url: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
+    url: "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wie reanimiert man?"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren"
+  - naam: "National Park Service: Outdoor Emergency Plan"
+    url: "https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf"
+  - naam: "Deutscher Alpenverein: So geht das, Notfall alpin"
+    url: "https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83"
+  - naam: "Nationales Krisenzentrum: Evakuieren"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
+  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
+    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
   - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
   - naam: "Inspektionen (Niederlande): Nichterreichbarkeit der 112 am 24. Juni 2019"
-    url: https://zoek.officielebekendmakingen.nl/blg-942150.pdf
+    url: "https://zoek.officielebekendmakingen.nl/blg-942150.pdf"
   - naam: "Krisinformation.se: How to stay informed if the internet and telephone services go down"
-    url: https://www.krisinformation.se/en/finding-help-and-services/if-internet-and-phone-services-stop-working/
+    url: "https://www.krisinformation.se/en/finding-help-and-services/if-internet-and-phone-services-stop-working/"
+  - naam: "Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)"
+    url: "https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf"
+  - naam: "ERC Guidelines 2021: Paediatric Life Support"
+    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf"
+  - naam: "Nationales Krisenzentrum: Naturbrand"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand"
+  - naam: "112.be: Für Gehörlose"
+    url: "https://112.be/de/fuer-gehoerlose"
+  - naam: "112.be: Mobile Anwendung 112 BE"
+    url: "https://112.be/de/mobile-anwendung"
+  - naam: "Zivile Sicherheit: What do the emergency centres 112 do?"
+    url: "https://securitecivile.be/de/was-tun-die-notrufzentralen-112"
+  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
+  - naam: "Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein"
+  - naam: "112.be: Kids"
+    url: "https://112.be/de/kids"
+  - naam: "Jeugd Rode Kruis: Poster Ein Unfall! Was nun? (die 4 Schritte der Ersten Hilfe)"
+    url: "https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Welche Nummer für welchen Notfall
+Bei Lebensgefahr versuchen Sie immer zuerst anzurufen: 112 für Rettungswagen und Feuerwehr, 101 für die Polizei. Gelingt das nicht, holen Sie die Hilfe selbst. Ein Stromausfall an sich ist kein Notfall.
 
-In Belgien gibt es zwei Nummern für dringende Hilfe. Sie funktionieren nur, wenn Sie telefonieren können: Kommt kein Anruf zustande, siehe Kein Empfang, keine SIM-Karte oder eine Netzstörung. Schreiben Sie die Nummern vorab auf Papier.
+Quelle: [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Andere Notrufnummern](https://112.be/de/andere-notrufnummern) · [FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
 
-| Nummer | Wofür | Erreichbar |
-| --- | --- | --- |
-| **112** | Rettungswagen und Feuerwehr. Auch die europäische Notrufnummer in der ganzen EU. | Kostenlos, 24/24 |
-| **101** | Dringende Polizeihilfe in Belgien | Kostenlos, 24/24 |
-| 1722 | Nicht dringende Feuerwehrhilfe bei Sturm und Wasserschäden. Der Online-Schalter 1722.be ist immer geöffnet; die Nummer nur bei Sturm oder Gewitter. | Nur bei Sturm aktiv |
-| 1733 | Bereitschaftsarzt, für medizinische Probleme, die nicht bis zur Sprechstunde Ihres eigenen Arztes warten können | Zonentarif |
-| 070 245 245 | Antigiftzentrum | Kostenlos, 24/24 |
-| 1711 | Infrabel: Zugverkehr bei akuter Gefahr stoppen (Baum in der Oberleitung, Problem an einem Bahnübergang, Personen auf den Gleisen) | |
-| 04 257 66 00 | Höhlenrettung (Speleohulp): Rettungen unter Tage | |
+## Versuchen Sie anzurufen, in dieser Reihenfolge
 
-**Rufen Sie 112 oder 101 an**, wenn ein Gebäude, Wald oder Auto brennt oder Rauch aus einem Gebäude kommt, wenn jemand eingeklemmt ist, bei einem schweren Unfall mit Verletzten, wenn jemand bewusstlos ist, nicht aufhört zu bluten oder erstickt, bei einem Suizidversuch, bei Aggression und bei einem Einbruch, der gerade stattfindet.
-
-**Rufen Sie 112 nicht an**, um zu testen, für einen Scherz, für allgemeine Informationen, weil Sie nicht mehr in Ihr Haus kommen, oder für ein Taxi. Bei gewöhnlichen Sturmschäden rufen Sie 1722 an oder nutzen, wenn das Internet funktioniert, 1722.be. Bei einer Autopanne ohne Gefahr wenden Sie sich an Ihren Pannendienst oder Versicherer.
-
-**Brauchen Sie die Polizei? Rufen Sie direkt 101 an.** Über 112 werden Sie weiterverbunden, und das kostet Zeit.
-
-**Falsche Anrufe und versehentliches Anrufen.** Scherzanrufer riskieren eine Verfolgung und eine strafrechtliche Verurteilung, auch für SMS an die Not-SMS-Nummern. In den meisten EU-Ländern ist ein falscher Anruf eine Straftat. Haben Sie versehentlich angerufen, legen Sie nicht auf und sagen Sie dem Disponenten, dass alles in Ordnung ist.
-
-Quelle: [112.be: Andere Notrufnummern](https://112.be/de/andere-notrufnummern) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Zivile Sicherheit: What do the emergency centres 112 do?](https://securitecivile.be/de/was-tun-die-notrufzentralen-112) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [Europäische Kommission: 112](https://digital-strategy.ec.europa.eu/en/policies/112)
-
-## Was geschieht, wenn Sie 112 anrufen
-
-1. Wählen Sie 112, oder 101 für dringende Polizeihilfe.
-2. Sie hören ein Auswahlmenü: „Notrufzentrale. Für Rettungswagen oder Feuerwehr drücken Sie 1. Für Polizei drücken Sie 2.“ Treffen Sie keine Auswahl, wird die Ansage einmal wiederholt und Sie werden zur Notrufzentrale weitergeleitet, die für Ihren Standort zuständig ist.
-3. **Legen Sie nicht auf.** Wer auflegt und erneut anruft, kommt ans Ende der Warteschlange.
-4. Beantworten Sie die Fragen des Disponenten kurz und genau.
-5. Legen Sie erst auf, wenn der Disponent es sagt, und halten Sie danach Ihre Leitung frei: Die Notrufzentrale muss Sie zurückrufen können.
-6. Wird die Lage schlimmer oder besser, rufen Sie erneut an.
-
-Kein Freizeichen, ein Besetztzeichen oder eine Fehlermeldung? Siehe Kein Empfang, keine SIM-Karte oder eine Netzstörung.
-
-In den Notrufzentralen 112 gibt es außerdem medizinische Direktoren und Pflegekräfte, in den Zentren 101 Polizeibeamte. Die Disponenten beruhigen Sie und sagen Ihnen, was Sie tun müssen, bis die Hilfe eintrifft.
-
-Quelle: [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [Zivile Sicherheit: What do the emergency centres 112 do?](https://securitecivile.be/de/was-tun-die-notrufzentralen-112) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
-## Welche Fragen der Disponent stellt
-
-Der Disponent stellt drei Fragen. Kennen Sie die Antworten, bevor Sie anrufen.
-
-- **Wo?** Gemeinde, Straße und Hausnummer, oder eine Kreuzung oder ein auffälliger Orientierungspunkt. Wie die Hilfsdienste am einfachsten dorthin gelangen. Rufen Sie nicht vom Ort des Vorfalls aus an, sagen Sie das.
-- **Was?** Was geschehen ist (Brand, Unfall, Aggression, Herzinfarkt) und ob es Gefahren gibt, für die spezialisierte Hilfe nötig ist: jemand eingeklemmt, Explosionsgefahr, ein Hochspannungskabel am Boden.
-- **Wer?** Wie viele Opfer es gibt und wie alt sie sind, ob sie bei Bewusstsein sind und normal atmen und welche Verletzungen Sie sehen, etwa eine Blutung oder einen offenen Bruch.
-
-Der Disponent kann Ihnen Anweisungen geben, zum Beispiel zur Wiederbelebung. Deshalb ist ein Anruf besser als eine Nachricht, wenn Sie sprechen können.
-
-Quelle: [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
-## Ihren Standort durchgeben
-
-Ohne Standort kann die Notrufzentrale keine Hilfe schicken. Geben Sie die Adresse immer mündlich durch, auch wenn Ihr Gerät Ihren Standort automatisch übermittelt.
-
-| Wo Sie sind | Was Sie durchgeben |
-| --- | --- |
-| An einer Adresse | Gemeinde, Straße, Hausnummer. Sagen Sie es, wenn die Adresse mit einem Navi schwer zu finden ist. |
-| Wohnung, Schule, großes Gebäude | Von welcher Seite die Hilfsdienste hineinmüssen, welcher Eingang, welches Stockwerk |
-| Auf der Straße oder auf dem Land ohne Adresse | Die Kreuzung oder ein auffälliges Gebäude, Denkmal oder einen Parkplatz in der Nähe |
-| Auf der Autobahn | Die Nummer der Straße (zum Beispiel E40) oder den üblichen Namen (zum Beispiel Kennedytunnel), die Fahrtrichtung, den nächstgelegenen Kilometerpfahl und die nächstgelegene Ausfahrt |
-| In einem Wald oder Naturgebiet | Wege, Weiher, Aussichtstürme, Parkplätze |
-
-**Machen Sie es den Hilfsdiensten leicht:** eine große, von der Straße aus lesbare Hausnummer, jemand, der die Hilfsdienste an der Straße erwartet (oder sonst die Tür offen, wenn die Notrufzentrale darum bittet), abends die Außenbeleuchtung an, Haustiere in einem geschlossenen Raum, Durchgänge frei.
-
-**Automatische Standortbestimmung (AML).** Ohne automatische Lokalisierung sieht die Notrufzentrale bei einem Handyanruf nur den Versorgungsbereich des Mobilfunkmasts, auf dem Land manchmal mehrere Quadratkilometer. Seit Ende Juni 2017 übermittelt Ihr Gerät mit AML (Advanced Mobile Location) bei einem Anruf bei 112 oder 101 selbst seine Position, bis zu 4.000-mal genauer. 2017 funktionierte das auf Android mit einer belgischen SIM-Karte; für das iPhone brauchten Sie die App 112 BE. Geben Sie Ihren Standort also immer auch mündlich durch.
-
-Quelle: [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Nationales Krisenzentrum: Naturbrand](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand) · [FÖD Inneres: Pressemitteilung AML und App 112 BE](http://kcce.eu/sites/default/files/persbericht_2017-07-13-localisatie_app112be_2.pdf)
-
-## Kein Empfang, keine SIM-Karte oder eine Netzstörung
-
-### Ihr Gerät
-
-- Mit einer SIM-Karte in Ihrem Telefon können Sie 112 anrufen, auch wenn das Gerät gesperrt ist. In Belgien ist eine SIM-Karte nötig, aber kein aktives Abonnement und keine Registrierung.
-- Sehen Sie „Netz nicht verfügbar, nur Notruf“, gibt es eine Störung in Ihrem eigenen Netz und Sie können vorübergehend nur Notrufe absetzen. Das ist kein Grund, 112 anzurufen.
-
-Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Vlaanderen.be: Noodoproepen](https://www.vlaanderen.be/noodoproepen)
-
-### Bei einem Stromausfall
-
-- Mobilfunkmasten können ein bis zwei Stunden ohne Strom auskommen. Das mobile Internet fällt schnell aus, wahrscheinlich sofort.
-- Solange Ihr Festnetztelefon ein Freizeichen gibt, können Sie die Notdienste anrufen, aber es ist wenig wahrscheinlich, dass die Festnetzleitung dann noch funktioniert.
-- Mit genug Signal können Sie 112 anrufen, egal bei welchem Anbieter Sie sind. Ob 101 erreichbar bleibt, ist nicht garantiert.
-- Telefonieren oder surfen Sie nicht unnötig, damit das Netz für wichtige Anrufe frei bleibt.
-
-Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur)
-
-### Wenn 112 nicht antwortet
-
-112 ist grundsätzlich immer erreichbar: Dauert es etwas, warten Sie weiter. Hören Sie kein Freizeichen, keine Ansage, ein Besetztzeichen oder eine Fehlermeldung, tun Sie Folgendes, in dieser Reihenfolge:
-
-1. Versuchen Sie es mit einem **anderen Gerät**, Festnetz oder Handy, oder einem anderen Anbieter (Orange, Proximus, Telenet). Bitten Sie Nachbarn oder Umstehende anzurufen.
-2. Rufen Sie mobil an und haben Sie kein anderes Gerät: **Gehen Sie einige Meter weiter** oder drehen Sie sich um und versuchen Sie es erneut.
-3. Können Sie telefonieren, aber 112 ist nicht erreichbar: Rufen Sie **101** an.
-4. Sind 112 und 101 wegen eines technischen Problems nicht erreichbar, können pro Provinz **drei vorübergehende Handynummern** aktiviert werden. Meist sind sie nicht aktiv. Verwenden Sie sie nur im Notfall.
-5. Sind auch diese nicht erreichbar: Rufen Sie direkt ein **Krankenhaus**, die **Feuerwehrzone** oder die **lokale Polizei** an.
+1. Rufen Sie **112** an. Das geht auch mit einem gesperrten Gerät und ohne Guthaben. In Belgien muss jedoch eine SIM-Karte eingelegt sein. Bei ausreichendem Signal klappt es über jeden Anbieter.
+2. Dauert es etwas, warten Sie weiter. Wer auflegt und erneut anruft, kommt ans Ende der Warteschlange.
+3. Hören Sie nichts, ein Besetztzeichen oder eine Fehlermeldung: Versuchen Sie ein **anderes Gerät**, Festnetz oder Handy, am besten von einem anderen Anbieter. Bitten Sie Nachbarn oder Umstehende anzurufen.
+4. **Gehen Sie einige Meter weiter**, drehen Sie sich um, gehen Sie nach draußen oder in ein höheres Stockwerk und versuchen Sie es erneut.
+5. Können Sie telefonieren, aber 112 ist nicht erreichbar: Rufen Sie **101** an.
+6. Gelingt auch das nicht: Versuchen Sie die vorübergehenden Nummern Ihrer Provinz weiter unten.
+7. Rufen Sie danach direkt ein **Krankenhaus**, die **Feuerwehrzone** oder die **lokale Polizei** an.
+8. Verwenden Sie darauf nicht mehr als ein paar Minuten, wenn jemand in Lebensgefahr ist. Schicken Sie inzwischen schon jemanden los.
 
 **Vorübergehende Handynummern pro Provinz** (nur aktiv während einer Störung von 112 und 101; Stand 17. November 2026):
 
@@ -197,155 +99,113 @@ Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://econ
 
 Ist eine Nummer nicht erreichbar, versuchen Sie die anderen. Schreiben Sie die Nummern Ihrer Provinz auf Papier und bewahren Sie sie bei Ihrem Notfallplan auf.
 
-Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [112.be: Andere Notrufnummern](https://112.be/de/andere-notrufnummern) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur)
+Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Vlaanderen.be: Noodoproepen](https://www.vlaanderen.be/noodoproepen) · [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Andere Notrufnummern](https://112.be/de/andere-notrufnummern) · [FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur)
 
-### Wenn überhaupt kein Anruf möglich ist
+## Wenn überhaupt kein Anruf möglich ist
 
-Funktioniert kein einziges Gerät mehr, bitten Sie in Ihrer Umgebung um Hilfe oder gehen Sie, wenn möglich, zur nächsten Polizeidienststelle, Feuerwache oder ins Krankenhaus. Die Karte in der App zeigt sie, mit der Schaltfläche „Am nächsten“. Bei einem großen Ausfall kann die Gemeinde eine Informations- und Anlaufstelle öffnen. Ein Stromausfall an sich ist kein Notfall.
+1. **Rufen Sie laut um Hilfe** und sprechen Sie eine Person direkt an: „Sie mit der blauen Jacke, holen Sie Hilfe.“ Gehen Sie nicht davon aus, dass jemand anderes das schon tut.
+2. **Teilen Sie sich auf:** Wer am besten helfen kann, bleibt beim Opfer. Zwei andere holen Hilfe, mit dem Fahrrad oder zu Fuß. Ein Auto geht auch, wenn der Weg frei ist.
+3. **Geben Sie einen Zettel mit.** Unter Stress vergisst man die Hälfte. Was darauf steht, lesen Sie weiter unten.
+4. **Wohin:** zum nächstgelegenen Krankenhaus, zur Feuerwache oder zur Polizeiwache. Die [Karte](/de/app/kaart/) in der App zeigt sie, mit der Schaltfläche Am nächsten. Wissen Sie, dass unterwegs ein Hausarzt, eine Pflegekraft oder ein Apotheker wohnt, klopfen Sie dort zuerst an.
+5. **Unterwegs:** Versuchen Sie immer wieder anzurufen, vor allem an einem hoch gelegenen Punkt. Halten Sie einen Polizeiwagen, Rettungswagen oder Feuerwehrwagen an.
+6. **Vereinbaren Sie eine Uhrzeit,** zu der die Boten zurück sind, auch wenn sie nichts gefunden haben. Sind sie dann nicht da, schicken Sie zwei andere auf einem anderen Weg los.
+7. **Stellen Sie jemanden an die Straße,** mit einer Lampe oder einem weißen Tuch, um die Hilfe in Empfang zu nehmen.
 
-**Bei einem Verletzten oder Kranken**
+Bei einem großen Ausfall kann die Gemeinde eine Informations- und Anlaufstelle öffnen, zum Beispiel in einer Sporthalle. Auch dort können Sie um Hilfe bitten.
 
-- Lassen Sie das Opfer nur allein, wenn es keine andere Möglichkeit gibt.
-- Rufen Sie laut um Hilfe und bitten Sie einen Umstehenden direkt, Hilfe zu holen. Gehen Sie nicht davon aus, dass jemand anderes das schon tut.
-- Geben Sie der Person, die Hilfe holt, mit, wo es ist, was geschehen ist, wie viele Opfer es gibt und wie es ihnen geht.
-- Mit einer Gruppe schicken Sie zwei oder mehr Personen los, um Alarm zu schlagen; die anderen bleiben bei dem Verletzten.
-- Sind Sie allein mit dem Verletzten, helfen Sie ihm zuerst so gut wie möglich und holen Sie dann Hilfe.
-- Müssen Sie wiederbeleben und sind Sie allein ohne Telefon: Bei einem Erwachsenen holen Sie zuerst Hilfe und beginnen danach mit der Wiederbelebung, bei einem Kind beleben Sie zuerst 1 Minute lang wieder und holen dann Hilfe.
-- Suchen Sie einen Ort mit Empfang oder bitten Sie jemanden, dorthin zu gehen und anzurufen. Wer nicht vom Ort des Vorfalls aus anruft, sagt das dem Disponenten.
-- Im offenen Gelände, ohne Menschen in der Nähe: siehe den Leitfaden Signale und Notcodes.
+**Jemand ist schwer gestürzt und hat Schmerzen an Nacken oder Rücken?** Lassen Sie die Person liegen, außer wenn Bleiben gefährlich ist, und lassen Sie die Hilfe zu Ihnen kommen.
 
-Quelle: [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Wie reanimiert man?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Deutscher Alpenverein: So geht das, Notfall alpin](https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83) · [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Inspektionen: Nichterreichbarkeit der 112 am 24. Juni 2019](https://zoek.officielebekendmakingen.nl/blg-942150.pdf) · [Krisinformation.se: If internet and phone services stop working](https://www.krisinformation.se/en/finding-help-and-services/if-internet-and-phone-services-stop-working/)
+Wie Sie jemanden versorgen, wenn kein Arzt kommt, steht in [Krank ohne Arzt](/de/app/gids/ziek-zonder-arts/). Ist niemand in der Nähe, geben Sie [Signale](/de/app/gids/signalen-en-noodcodes/).
 
-**Hilfe und Informationen in Ihrer Umgebung**
+Quelle: [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wie reanimiert man?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Deutscher Alpenverein: So geht das, Notfall alpin](https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Inspektionen (Niederlande): Nichterreichbarkeit der 112 am 24. Juni 2019](https://zoek.officielebekendmakingen.nl/blg-942150.pdf) · [Krisinformation.se: How to stay informed if the internet and telephone services go down](https://www.krisinformation.se/en/finding-help-and-services/if-internet-and-phone-services-stop-working/)
 
-- Bitten Sie Nachbarn und Umstehende um Hilfe und kümmern Sie sich um alle, die zusätzliche Hilfe brauchen.
-- Verfolgen Sie die Nachrichten über ein batteriebetriebenes Radio, ein Kurbelradio oder das Autoradio.
-- Die Behörden können mit Lautsprecherwagen der Polizei, Informationstafeln, Faltblättern und Informationen von Tür zu Tür informieren.
-- Bürgermeister und Gouverneure haben für eine Abschaltung Notfallmaßnahmen vorbereitet, etwa eine Informations- und Anlaufstelle. Fragen Sie vorab bei Ihrer Gemeinde, wo diese Stelle eingerichtet wird.
-- Bei größeren Notsituationen richtet die Gemeinde oder die Provinz ein Aufnahmezentrum ein, zum Beispiel in einer Sporthalle, mit einer Kontaktperson, die Informationen gibt.
+## Der Zettel, den Sie mitgeben
 
-Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
+Schreiben Sie dies ab und füllen Sie es aus. Behalten Sie selbst eine Kopie.
 
-### Vorab regeln
-
-- Erstellen Sie eine Liste auf Papier mit den vorübergehenden Handynummern Ihrer Provinz und den Nummern Ihres Krankenhauses, Ihrer Feuerwehrzone und Ihrer lokalen Polizei. Bewahren Sie sie bei Ihrem Notfallplan auf.
-- Fragen Sie Ihre Gemeinde, wo die Informations- und Anlaufstelle eingerichtet wird, wenn der Strom abgeschaltet wird.
-- Vereinbaren Sie mit Ihrer Familie, wo Sie sich wiederfinden, und mit Ihren Nachbarn, wie Sie einander ohne Telefon oder Internet erreichen.
-- Besorgen Sie ein batteriebetriebenes Radio oder ein Kurbelradio, vorzugsweise mit DAB+ und FM.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
-
-## Bei einer großen Katastrophe oder einem Sturm
-
-- Bei großen Katastrophen fragt der Disponent nur nach zusätzlichen, verwertbaren Informationen. Haben Sie nichts Neues, legen Sie auf, sobald der Disponent das sagt.
-- Ruft das KMI Code Orange oder Rot aus und brauchen Sie die Feuerwehr, ist aber niemand in Lebensgefahr: Rufen Sie 1722 an oder nutzen Sie, wenn das Internet funktioniert, 1722.be.
-- Ist möglicherweise jemand in Lebensgefahr, rufen Sie immer 112 an. Halten Sie 112 für solche Anrufe frei.
-
-Quelle: [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
-
-## Die App 112 BE
-
-Die App 112 BE ist die offizielle App der belgischen Notrufzentralen, herausgegeben vom FÖD Inneres. Sie müssen sich keine Nummer merken: Sie tippen auf Feuerwehr, Rettungswagen oder Polizei.
-
-- **Lokalisierung.** Die Notrufzentrale sieht, wo Sie sind. Mit Internet übermittelt die App Ihre Position, auch wenn Sie sich fortbewegen. Ohne Internet gehen die Notfalldaten per kostenloser SMS.
-- **Zusätzliche Informationen.** Die Notrufzentrale sieht sofort, was Sie bei der Registrierung angegeben haben, zum Beispiel dass Sie gehörlos sind, herzkrank sind oder gegen bestimmte Medikamente allergisch sind. Diese Daten werden nicht systematisch gespeichert, nur mitgesendet, wenn Sie über die App anrufen.
-- **Alarm.** Sind Sie bewusstlos und finden die Hilfsdienste Sie nicht, kann die Notrufzentrale Ihr Handy klingeln lassen.
-- **Chat.** Können Sie nicht sprechen oder hören, kann die Notrufzentrale den Chat aktivieren.
-
-**Registrieren Sie sich jetzt**, nicht während eines Notfalls, und schalten Sie die Standortfunktion ein. Die App ist kostenlos, funktioniert **nur in Belgien** und ist auf Niederländisch, Französisch, Deutsch und Englisch verfügbar. Sie braucht das Mobilfunknetz: Fällt es aus, siehe Kein Empfang, keine SIM-Karte oder eine Netzstörung.
-
-**Können Sie nicht sprechen**, zum Beispiel weil Sie verletzt sind oder bedroht werden, rufen Sie über die App an oder lassen Sie jemand anderen anrufen.
-
-Quelle: [112.be: Mobile Anwendung 112 BE](https://112.be/de/mobile-anwendung) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [App Store: 112 BE](https://apps.apple.com/be/app/112-be/id1249304307) · [FÖD Inneres: Pressemitteilung AML und App 112 BE](http://kcce.eu/sites/default/files/persbericht_2017-07-13-localisatie_app112be_2.pdf)
-
-## Gehörlos, schwerhörig oder eine Sprachstörung
-
-Sie können die Notrufzentralen auf zwei Wegen erreichen, ohne zu sprechen. Beide funktionieren **nur in Belgien** und nur, wenn das Mobilfunknetz funktioniert.
-
-1. **Die App 112 BE mit Chat (beste Wahl).** Kreuzen Sie bei der Registrierung Ihre Beeinträchtigung an. Der Chat startet dann automatisch, wenn Sie über die App einen Notruf absetzen, und Ihr Standort wird mitgesendet.
-2. **Der SMS-Dienst.** Es gibt eine SMS-Nummer für Feuerwehr und Rettungswagen und eine für die Polizei. Verwenden Sie letztere nur, wenn Sie ausschließlich die Polizei brauchen. Sie fordern die Nummern per SMS oder E-Mail an und erklären damit ehrenwörtlich, dass Sie die Notrufzentralen nicht über einen gewöhnlichen Sprachanruf erreichen können. Sie brauchen eine **belgische SIM-Karte**. Solange Ihre Beeinträchtigung besteht, dürfen Sie mit jedem Gerät und jeder Handynummer SMS senden. Die Notrufzentralen können **keine MMS** empfangen: Senden Sie kein Foto. Fragen zum Dienst: 112@ibz.fgov.be.
-
-Die SMS-Nummern stehen nicht auf der öffentlichen Seite. Fordern Sie sie an, bevor Sie sie brauchen, und speichern Sie sie in Ihrem Gerät.
-
-**Können Sie doch anrufen, dann rufen Sie an:** So kann der Disponent schneller reagieren und Sie anleiten, etwa bei der Wiederbelebung.
-
-**Ohne Netz.** Vereinbaren Sie vorab mit Ihren Nachbarn, wie Sie ohne Telefon oder Internet kommunizieren.
-
-Quelle: [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [Vlaanderen.be: Noodoproepen](https://www.vlaanderen.be/noodoproepen) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
-
-## Aus dem Ausland
-
-- 112 funktioniert kostenlos in allen 27 Mitgliedstaaten der Europäischen Union und in einigen Ländern außerhalb, etwa in der Schweiz und in Südafrika. In Dänemark, Estland, Finnland, Malta, den Niederlanden, Portugal, Rumänien und Schweden ist sie die einzige nationale Notrufnummer.
-- Sie landen bei der Notrufzentrale der Region, in der Sie sind. Sie können **keine belgische Notrufzentrale aus dem Ausland anrufen** und keine ausländische aus Belgien. Muss anderswo Hilfe kommen, bitten Sie jemanden vor Ort anzurufen.
-- Sprechen Sie die Sprache des Landes, sonst Englisch: In 21 Mitgliedstaaten kann Ihnen auf Englisch geholfen werden, in manchen auch auf Französisch, Deutsch oder in der Sprache eines Nachbarlandes.
-- Die App 112 BE und der SMS-Dienst für Gehörlose funktionieren **nicht** im Ausland. Reisen Sie außerhalb der EU, suchen Sie vor der Abreise die Notrufnummer des Landes heraus.
-
-Quelle: [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Europäische Kommission: 112](https://digital-strategy.ec.europa.eu/en/policies/112) · [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf)
-
-## Im Auto: eCall und die Autobahn
-
-**eCall** ruft nach einem schweren Unfall automatisch 112 an. Es funktioniert kostenlos in allen EU-Ländern, unabhängig davon, wo das Auto gekauft oder zugelassen wurde.
-
-- Das System startet automatisch oder per Taste. Sie sprechen mit der nächstgelegenen Notrufzentrale, die den genauen Standort, den Zeitpunkt des Unfalls, die Fahrgestellnummer und die Fahrtrichtung erhält.
-- Außerhalb eines schweren Unfalls ist eCall nicht aktiv: Ihr Auto wird nicht verfolgt.
-- Pflicht für neue Fahrzeugmodelle, die nach dem 31. März 2018 genehmigt wurden, für Fahrzeuge bis 8 Sitzplätze und leichte Nutzfahrzeuge.
-- Da 2G- und 3G-Netze abgeschaltet werden, gibt es Lücken im eCall-Dienst. Rufen Sie deshalb auch selbst an, wenn Sie können.
-
-**Auf der Autobahn in Flandern**
-
-| Situation | Was tun |
+| Frage | Beispiel |
 | --- | --- |
-| Sie haben selbst eine Panne, auf einem Fahrstreifen oder dem Pannenstreifen | Rufen Sie 101 an. Die Verkehrspolizei beauftragt automatisch einen F.A.S.T.-Abschleppdienst. |
-| Schwerer Unfall mit Verletzten, Fahrzeugbrand oder große Gefahr (Gegenstand auf der Fahrbahn) | Rufen Sie 112 an |
-| Ein Fahrzeug stellt eine Gefahr dar oder stört die öffentliche Ordnung | Rufen Sie 101 an |
-| Panne ohne Gefahr | Wenden Sie sich selbst an Ihren Pannendienst oder Versicherer. Rufen Sie nicht 112 an. |
+| Wo? | Dorpsstraat 5, 2. Stock, Eingang durch den Garten, blaues Tor |
+| Was? | Um 14 Uhr von der Treppe gestürzt |
+| Wer? | Frau, 71 Jahre |
+| Bei Bewusstsein? Atmet normal? | Ja, wach und ansprechbar. Atmet normal. |
+| Verletzung | Bein steht schief, blutet nicht |
+| Krankheiten, Medikamente, Allergie | Diabetes, Liste liegt auf dem Tisch |
+| Was wurde schon getan? | Bein ruhiggestellt, Decke |
+| Gefahr vor Ort | Keine. Oder: Gasgeruch, Wasser, Kabel am Boden |
+| Hilfe gerufen um | 26/12, 14.15 Uhr |
 
-Geben Sie Ihren Standort wie unter Ihren Standort durchgeben an. Benutzen Sie Ihr Telefon nicht während der Fahrt, auch nicht im Stau.
+Die App erstellt im Voraus ein solches Blatt für jedes Familienmitglied: [Medizinische Karte](/de/app/medische-kaart/).
 
-Quelle: [Ihr Europa: eCall](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency-assistance-vehicles-ecall/index_nl.htm) · [Europäische Kommission: 112](https://digital-strategy.ec.europa.eu/en/policies/112) · [Vlaanderen.be: Verkeersinformatie](https://www.vlaanderen.be/verkeersinformatie) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf)
+Quelle: [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-## Kindern das Anrufen beibringen
+## Sie sind allein mit dem Opfer
 
-Kinder können schon in der ersten und zweiten Stufe der Primarschule lernen, 112 anzurufen.
+- **Atmet normal, ist aber in schlechtem Zustand:** Helfen Sie zuerst so gut wie möglich, legen Sie eine bewusstlose Person, die normal atmet, auf die Seite und holen Sie dann Hilfe.
+- **Ein Erwachsener reagiert nicht und atmet nicht normal, und Sie haben kein Telefon:** Holen Sie zuerst Hilfe und beginnen Sie danach mit der Wiederbelebung.
+- **Ein Kind reagiert nicht und atmet nicht normal:** Führen Sie zuerst 1 Minute lang die Wiederbelebung durch und holen Sie dann Hilfe.
+- Lassen Sie das Opfer nur allein, wenn es keine andere Möglichkeit gibt. Lassen Sie einen Zettel zurück: „Ich hole Hilfe, zurück um 15 Uhr.“
 
-**Was ein Kind wissen muss**
+Alle Schritte stehen bei [Erste Hilfe](/de/app/eerste-hulp/). Einen Takt für die Herzdruckmassage gibt das [Metronom](/de/app/metronoom/).
 
-1. Die Nummer 112 auswendig.
-2. Wann man anruft: bei einer starken Blutung, wenn jemand nicht reagiert, bei einem schweren Sturz, bei einem Brand oder wenn jemand einen Schluck eines giftigen Produkts getrunken hat, wenn kein anderer Erwachsener da ist, der helfen kann.
-3. Was man sagt: **wo**, **was**, **wer**.
-4. Dass man nicht auflegt, bis der Disponent es sagt, und 112 nie zum Spaß anruft.
-5. Dass man auch einen Erwachsenen oder einen Arzt benachrichtigen kann, wie das Jeugd Rode Kruis es lehrt.
+Quelle: [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wie reanimiert man?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren)
 
-**Wie Sie es üben**
+## Machen Sie Ihr Haus auffindbar
 
-- Füllen Sie die Adressvorlage von 112.be aus und hängen Sie sie neben das Telefon.
-- Schauen Sie gemeinsam den 112-Kinderfilm an und machen Sie das Quiz auf 112.be.
-- Spielen Sie ein Gespräch mit einem ausgeschalteten Telefon nach: Sie sind der Disponent.
-- Versehentlich angerufen? Nicht auflegen, sondern sagen, dass alles in Ordnung ist.
-- Bringen Sie älteren Kindern bei, dass 112 auch mit dem gesperrten Handy eines Elternteils geht, wenn eine SIM-Karte darin steckt.
+Ohne Straßenbeleuchtung und ohne GPS sucht die Hilfe lange.
 
-Quelle: [112.be: Kids](https://112.be/de/kids) · [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Jeugd Rode Kruis: Poster Ein Unfall! Was nun?](https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf)
+- Hängen Sie Ihre Hausnummer groß zur Straße hin auf, im Dunkeln lesbar, zum Beispiel mit weißem Klebeband auf dunklem Karton.
+- Stellen Sie eine Lampe oder Taschenlampe ins Fenster zur Straße. Lassen Sie jemanden draußen winken.
+- Öffnen Sie die Haustür oder lassen Sie sie einen Spalt offen, wenn niemand aufmachen kann.
+- Hängen Sie in einem Wohnhaus einen Pfeil und die Nummer des Stockwerks in den Hausflur: Klingel und Aufzug funktionieren nicht.
+- Machen Sie den Durchgang frei und sperren Sie Haustiere ein.
+- Sind Sie draußen, nennen Sie eine Kreuzung, ein auffälliges Gebäude, einen Kilometerpfahl oder Ihre [Koordinaten](/de/app/coordinaten/). Die zeigt Ihr Telefon auch ohne Netz an.
 
-## Kosten und Datenschutz
+Quelle: [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Nationales Krisenzentrum: Naturbrand](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand)
 
-- Der Anruf bei 112 und 101 ist kostenlos. Den Transport und die Versorgung durch einen Rettungswagen bezahlen Sie selbst. Der Betrag ist durch Königlichen Erlass festgelegt; auf 112.be steht eine Pauschale von 75,36 Euro.
-- Notrufe, auch Nachrichten über die App und per SMS, können aufgezeichnet und bis zu einem Jahr aufbewahrt werden, um sie erneut anzuhören. Disponenten sind zur Verschwiegenheit verpflichtet.
+## Sie erreichen 112
 
-Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose)
+1. Sie hören ein Auswahlmenü: Drücken Sie 1 für Rettungswagen oder Feuerwehr, 2 für Polizei. Treffen Sie keine Auswahl, werden Sie nach einer Wiederholung weitergeleitet.
+2. **Wo?** Gemeinde, Straße und Hausnummer, oder eine Kreuzung. Rufen Sie nicht vom Ort selbst aus an, sagen Sie das. Nennen Sie den Ort immer selbst, auch wenn Ihr Gerät ihn übermittelt.
+3. **Was?** Was geschehen ist und ob es Gefahren gibt: jemand eingeklemmt, Explosionsgefahr, ein Kabel am Boden.
+4. **Wer?** Wie viele Opfer, ihr Alter, ob sie wach sind und normal atmen und welche Verletzungen Sie sehen.
+5. Legen Sie erst auf, wenn der Disponent es sagt, und halten Sie Ihre Leitung frei. Wird es schlimmer oder besser, rufen Sie erneut an.
 
-## Vorbereitung pro Person
+Rufen Sie 112 nicht für Informationen oder gewöhnliche Sturmschäden an: Andere brauchen die Leitung.
 
-- **Alle:** siehe Vorab regeln, machen Sie Ihre Hausnummer gut sichtbar und registrieren Sie sich in der App 112 BE.
-- **Ältere Menschen und Alleinlebende:** Legen Sie die wichtigsten Nummern auf Papier neben das Telefon und vereinbaren Sie mit einem Nachbarn, wer die Hilfsdienste erwartet.
-- **Menschen mit einer chronischen Krankheit oder Allergie:** Geben Sie diese bei der Registrierung in der App an.
-- **Gehörlose, Schwerhörige, Menschen mit einer Sprachstörung:** siehe Gehörlos, schwerhörig oder eine Sprachstörung.
-- **Anderssprachige und Besucher:** Lernen Sie 112. In Belgien können Sie notfalls Englisch sprechen.
+**Fällt Ihnen das Sprechen schwer oder sind Sie gehörlos?** Die App 112 BE hat einen Chat, und es gibt SMS-Nummern für alle, die nicht anrufen können. Registrieren Sie sich im Voraus. Beides funktioniert nur in Belgien und nur, wenn das Mobilfunknetz funktioniert. Vereinbaren Sie also auch mit einem Nachbarn, wie Sie Alarm schlagen: eine Lampe am Fenster, eine Pfeife, ein hinterlegter Schlüssel.
 
-Quelle: [112.be: Mobile Anwendung 112 BE](https://112.be/de/mobile-anwendung) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [112.be: Kids](https://112.be/de/kids) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen)
+Quelle: [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [112.be: Für Gehörlose](https://112.be/de/fuer-gehoerlose) · [112.be: Mobile Anwendung 112 BE](https://112.be/de/mobile-anwendung) · [Zivile Sicherheit: What do the emergency centres 112 do?](https://securitecivile.be/de/was-tun-die-notrufzentralen-112) · [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
+
+## Kinder: So holen sie Hilfe
+
+Üben Sie dies mit jedem Kind ab der Primarschule.
+
+1. Schauen, ob es sicher ist. Laut um Hilfe rufen.
+2. Einen Erwachsenen suchen: zuerst zu Hause, dann beim Nachbarn links, dann rechts. Vereinbaren Sie im Voraus, an welchen zwei Häusern das Kind immer anklopfen darf.
+3. **Wo**, **was** und **wer** sagen. Bringen Sie Ihrem Kind seinen vollständigen Namen und seine Adresse auswendig bei.
+4. Funktioniert das Telefon, 112 anrufen und nicht auflegen, bis der Disponent es sagt. Das geht auch mit dem gesperrten Telefon eines Elternteils.
+5. 112 nie zum Spaß anrufen. Aus Versehen angerufen? Nicht auflegen, sondern sagen, dass alles in Ordnung ist.
+
+Spielen Sie es nach: Sie liegen am Boden, das Kind holt Hilfe.
+
+Quelle: [112.be: Kids](https://112.be/de/kids) · [Rode Kruis-Vlaanderen: Unterrichtspaket 112 anrufen (Handbuch)](https://www.rodekruis.be/storage/main/wehdag-2018-lespakket-112-bellen-handleiding.pdf) · [Jeugd Rode Kruis: Poster Ein Unfall! Was nun? (die 4 Schritte der Ersten Hilfe)](https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
+
+## Schreiben Sie dies jetzt auf Papier
+
+- [ ] Ihre vollständige Adresse und wie man hineinkommt.
+- [ ] Die vorübergehenden Handynummern Ihrer Provinz.
+- [ ] Nummer und Adresse Ihres Krankenhauses, Ihrer Feuerwache, Ihrer Polizeiwache und Ihres Hausarztes, mit dem Fußweg dorthin.
+- [ ] Die Nachbarn, die helfen können: eine Pflegekraft, jemand mit einem Auto, jemand mit einem Funkgerät.
+- [ ] Für jedes Familienmitglied Krankheiten, Medikamente und Allergien.
+
+Legen Sie es neben die Haustür und geben Sie einem Nachbarn eine Kopie.
+
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
 
 ## Nach der Krise, wenn das Telefon wieder funktioniert
 
-Diese Leitungen sind nicht für akute Notfälle. Bei Lebensgefahr oder einem Suizidversuch rufen Sie 112 an (siehe Welche Nummer für welchen Notfall). Während der Krise ist Unterstützung das, was Menschen vor Ort füreinander tun: siehe den Leitfaden Psychische Widerstandskraft und psychologische Erste Hilfe.
+Diese Nummern sind nicht für akute Not gedacht. Während der Krise ist Unterstützung das, was Menschen vor Ort füreinander tun: siehe [Psychische Widerstandskraft](/de/app/gids/mentale-veerkracht/).
 
 | Nummer | Wofür | Erreichbar |
 | --- | --- | --- |

@@ -2,304 +2,184 @@
 titel: "Notpaket und Fluchttasche"
 module: voorbereiding
 volgorde: 2
-kort: "Was Sie bereitstellen, um schnell aufzubrechen, und was Sie zu Hause, im Auto und bei der Arbeit aufbewahren, mit eigenen Listen für Kinder, ältere Menschen, Menschen mit einer Behinderung und Haustiere sowie Dokumente und Bargeld."
+kort: "Wenn Sie jetzt aufbrechen: was Sie in fünf Minuten packen und in welcher Reihenfolge. Danach die Tasche pro Person, was Sie verwenden, wenn Sie etwas nicht haben, eigene Listen für Kinder, ältere Menschen, Menschen mit Behinderung und Haustiere und was im Auto und am Arbeitsplatz liegt."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
     url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Ein Notpaket unterwegs und vor Ort"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort"
   - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
     url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
   - naam: "Nationales Krisenzentrum: Evakuieren"
     url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
-  - naam: "Nationales Krisenzentrum: Kältewelle"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
   - naam: "Denk vooruit: Stellen Sie Ihr Notpaket zusammen"
     url: "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen"
-  - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "Ready.gov: Build A Kit"
+    url: "https://www.ready.gov/kit"
+  - naam: "Ready.gov: Evacuation"
+    url: "https://www.ready.gov/evacuation"
+  - naam: "Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
   - naam: "MCF (Schweden): In case of crisis or war"
     url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
+  - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
+    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "Ready.gov: Financial Preparedness"
+    url: "https://www.ready.gov/financial-preparedness"
+  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
   - naam: "Ready.gov: Older Adults"
     url: "https://www.ready.gov/older-adults"
   - naam: "Ready.gov: Pets"
     url: "https://www.ready.gov/pets"
-  - naam: "Ready.gov: Financial Preparedness"
-    url: "https://www.ready.gov/financial-preparedness"
-  - naam: "Ready.gov: Evacuation"
-    url: "https://www.ready.gov/evacuation"
-  - naam: "Ready.gov: Winter Weather"
-    url: "https://www.ready.gov/winter-weather"
   - naam: "Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe"
     url: "https://www.diereninrampen.nl/red-je-dier-bij-een-ramp"
-  - naam: "Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause"
+  - naam: "Nationales Krisenzentrum: Ein Notpaket unterwegs und vor Ort"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort"
+  - naam: "Nationales Krisenzentrum: Kältewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Das Notpaket besteht aus zwei Teilen: einen Rucksack oder eine Tasche, die Sie schnell mitnehmen können, und einen Vorrat für zu Hause für den Fall, dass Sie Schutz suchen müssen oder eine Zeit lang ohne Strom, Wasser, Telefon und Internet sind. Dieser Leitfaden behandelt den Rucksack und die kleineren Pakete für Auto und Arbeit. Der Vorrat zu Hause steht im Leitfaden zum Notvorrat.
-
-Es gibt kein Standard-Notpaket. Berücksichtigen Sie Babys oder kleine Kinder, Haustiere, Medikamente, die Sie täglich einnehmen, und andere persönliche Bedürfnisse. Sie müssen kein teures Paket kaufen: Viele Sachen haben Sie schon im Haus. Ergänzen Sie es Schritt für Schritt.
+Die Fluchttasche ist das, was Sie tragen, wenn Sie weg müssen. Der Vorrat, um zu Hause zu bleiben, steht in [Notvorrat](/de/app/gids/noodvoorraad/). Sie müssen kein teures Paket kaufen: Fast alles haben Sie schon im Haus.
 
 Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
 
-## Die Fluchttasche: Grundliste pro Person
+## Wenn Sie jetzt aufbrechen
 
-**Geld und Dokumente**
+Bei unmittelbarer Gefahr nehmen Sie nichts mit und gehen sofort. Haben Sie fünf Minuten, packen Sie in dieser Reihenfolge:
 
-- Kopien wichtiger Dokumente: die Personalausweise aller Personen im Haushalt, Ihr Führerschein und Ihre Versicherungsverträge.
-- Ihr Notfallplan oder eine Liste mit wichtigen Telefonnummern, auf Papier: Familie und Freunde, Notrufnummern, Ihr Gas-, Wasser- und Stromversorger, die Zentrale Ihrer Alarmanlage, Ihr Hausarzt, Ihr Versicherer. Notieren Sie bei Ihren Kontaktpersonen auch die Adresse. So finden Sie einander wieder, auch wenn Ihr Handy leer ist oder das Netz nicht funktioniert. Tragen Sie auch den Treffpunkt, den Sie mit Ihren Mitbewohnern vereinbart haben, in Ihren Notfallplan ein.
-- Stift und Papier.
-- Ein wenig Bargeld (siehe den Abschnitt zum Bargeld).
+1. **Menschen und Tiere** an die Tür. Schuhe und Jacke an.
+2. **Medikamente,** Brille, Hörgerät, medizinische Geräte mit ihrem Ladegerät.
+3. **Wasser:** für jeden eine volle Flasche.
+4. **Personalausweise, Bargeld, Schlüssel,** Telefon mit Ladegerät und Powerbank.
+5. **Wärme und Regen:** ein warmer Pullover, eine Regenjacke und eine Decke oder ein Schlafsack pro Person.
+6. **Essen,** das Sie nicht kochen müssen, für einen Tag.
+7. **Baby:** Milch, Fläschchen, Windeln.
+8. **Lampe und Radio.**
+9. **Zettel** für alle, die nach Ihnen suchen.
 
-**Essen und Trinken**
-
-- Eine oder zwei Flaschen Wasser, ungefähr ein Liter pro Person.
-- Einige Kekse, Energieriegel oder Nüsse.
-
-Packen Sie keine Konserven in den Rucksack: Er darf nicht zu schwer werden. Wenn Sie evakuieren, gehen Sie zu Freunden, zur Familie oder in ein Aufnahmezentrum, in dem für Essen gesorgt wird.
-
-**Gesundheit und Sicherheit**
-
-- Ein kleines Erste-Hilfe-Set: Verband, Pflaster, Kompressen, Schere, Pinzette, Sicherheitsnadeln, Schmerzmittel, Desinfektionsmittel.
-- Notwendige Medikamente für mindestens drei Tage (72 Stunden).
-- Pflegeprodukte: Feuchttücher, Desinfektionsgel, Zahnpasta, Zahnbürste, Toilettenpapier, Taschentücher, Damenbinden.
-- Ein Multifunktions-Taschenmesser.
-- Eine Pfeife, um den Rettungsdiensten zu zeigen, wo Sie sind.
-- Eine aufgeladene Powerbank und ein Handy-Ladegerät. Verlassen Sie sich nicht darauf, dass Sie immer telefonieren können: Bei einem Stromausfall können auch Internet und Mobilfunknetze ausfallen.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause)
-
-## Was Sie noch ergänzen können
-
-Wählen Sie, was zu Ihrer Situation passt.
-
-- Warme Kleidung, Regenkleidung und feste Schuhe: Sie wissen nicht, wie lange Sie draußen sind.
-- Ein vollständiger Satz Ersatzkleidung.
-- Ein Schlafsack oder eine Decke, für eine Nacht in einem Aufnahmezentrum.
-- Eine wiederverwendbare Trinkflasche zum Nachfüllen.
-- Essbesteck und ein Dosenöffner.
-- Eine Taschenlampe.
-- Ein Radio mit Batterien, Solarbetrieb oder Kurbel.
-- Ein Feuerzeug oder Streichhölzer in einer wasserdichten Schachtel.
-- Sonnencreme und eine Kopfbedeckung.
-- Arbeitshandschuhe.
-- Ersatz für Hilfsmittel wie eine Brille oder ein Hörgerät.
-- Eine Karte Ihrer Stadt, Ihres Dorfs oder Ihres Viertels und ein Kompass, für den Fall, dass GPS und Telefon nicht funktionieren.
-- Ersatzschlüssel für Haus und Auto.
-- Eine Staubmaske, um verunreinigte Luft zu filtern.
-- Eine Bankkarte zusätzlich zum Bargeld.
-
-Quelle: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## Die Tasche selbst und wo sie steht
-
-- **Welche Tasche.** Ein stabiler, wasserdichter Rucksack. Packen Sie die Sachen in luftdichte Plastikbeutel.
-- **Wo.** An einem zentralen, leicht erreichbaren Ort im Haus. Hängen Sie die Hausschlüssel in die Nähe der Tür. Sorgen Sie dafür, dass alle im Haus wissen, wo die Tasche steht und wer sie mitnimmt.
-- **Wie viele Taschen.** Eine Tasche, die Sie tragen können, wenn Sie zu Fuß oder mit öffentlichen Verkehrsmitteln aufbrechen. Haben Sie ein Auto, können Sie zusätzliche Sachen für längere Strecken bereitstellen.
-- **Kontrolle.** Jedes halbe Jahr, auch auf Haltbarkeit. Prüfen Sie dabei auch, ob der Inhalt noch zu dem passt, was Ihre Familie braucht.
-
-Keine Tasche bereit und unmittelbare Gefahr: Verlieren Sie dann keine Zeit damit, Dokumente oder Sachen zusammenzusuchen. Evakuieren Sie so schnell wie möglich.
+Haben Sie noch eine halbe Stunde, schließen Sie Ihr Haus ab: siehe [Ihr Haus abschließen](/de/app/gids/huis-afsluiten/). Wohin Sie gehen und auf welchem Weg, steht in [Evakuieren](/de/app/gids/evacuatie/).
 
 Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Stellen Sie Ihr Notpaket zusammen](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
 
-## Dokumente: welche und wie aufbewahren
+## Die Tasche pro Person
 
-**Welche**
-
-Bewahren Sie Dokumente auf, die:
-
-| Art | Beispiele |
+| Gruppe | Was |
 | --- | --- |
-| Ihre Identität nachweisen | Geburtsurkunde, Personalausweis, Lichtbildausweis jedes Familienmitglieds |
-| Eigentum nachweisen | Eigentumsurkunde, Kaufverträge |
-| finanzielle Ansprüche nachweisen | Versicherungspolicen, Einkommen, Steuererklärungen, Wohnkosten |
-| Qualifikationen nachweisen | Diplome, Zeugnisse |
-| Rechte nachweisen | Vollmachten, Gerichtsentscheidungen |
-| wichtige persönliche Informationen enthalten | Testament, medizinische Berichte, Impfpass, Angaben zu Ihrem Arzt, Krankenversicherung, Liste mit Passwörtern |
-| emotionalen Wert haben | eine Auswahl an Fotos, die Sie nicht verlieren möchten |
+| Trinken und Essen | ein Liter Wasser, eine leere Flasche zum Nachfüllen, Kekse, Nüsse oder Riegel |
+| Warm und trocken | Ersatzkleidung, 2 Paar Socken, Regenkleidung, Mütze, Decke oder Schlafsack |
+| Gesundheit | Medikamente für mindestens 3 Tage, am besten eine Woche, mit der Liste dabei; Verband, Pflaster, Kompressen, Schere, Pinzette, Desinfektionsmittel |
+| Hygiene | Toilettenpapier, Seife, Zahnbürste, Damenbinden, 3 Müllsäcke |
+| Licht und Nachrichten | Taschenlampe und Radio mit Ersatzbatterien, Powerbank mit Kabel |
+| Werkzeug | Taschenmesser, Feuerzeug oder Streichhölzer in einem Glas mit Deckel, Seil, Klebeband, Dosenöffner, Arbeitshandschuhe, Pfeife |
+| Papier | Kopie der Personalausweise, Adressen und Telefonnummern, Notfallplan, Straßenkarte, Stift und Papier |
+| Geld | Bargeld in kleinen Scheinen und Münzen |
 
-**Wie aufbewahren**
+- **Gewicht:** Packen Sie die Tasche, setzen Sie sie auf und gehen Sie eine halbe Stunde damit, auch über die Treppe. Geht das nicht mühelos, nehmen Sie etwas heraus. Wasser und Wärme fallen als Letztes weg.
+- **Keine Konserven:** zu schwer.
+- **Wasserdicht:** Stecken Sie alles in Plastikbeutel, mit einem Müllsack als Futter im Rucksack.
+- **Obenauf:** Regenjacke, Lampe, Wasser und Medikamente.
+- **Kein Trolley,** wenn Sie zu Fuß gehen. Ein Buggy, eine Schubkarre oder ein Fahrrad trägt aber mit.
 
-1. Bewahren Sie die Originale in einem feuerfesten oder wasserdichten Behälter auf.
-2. Erkundigen Sie sich bei der Stelle, die das Dokument ausstellt, ob Sie das Original oder eine beglaubigte Abschrift brauchen.
-3. Packen Sie Kopien in die Fluchttasche.
-4. Erstellen Sie eine digitale Kopie und bewahren Sie diese in der Cloud, auf einer tragbaren Festplatte oder auf einem USB-Stick auf.
-5. Seien Sie vorsichtig beim Teilen von Finanzdaten wie Kontonummern.
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
 
-Ihr Notfallplan gehört auch auf Papier, mit einer Kopie bei Ihren Kontaktpersonen. Siehe den Leitfaden zum Familiennotfallplan.
+## Ihnen fehlt etwas
 
-Quelle: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+| Ihnen fehlt | Verwenden Sie |
+| --- | --- |
+| Rucksack | eine Schultasche oder einen Kissenbezug mit zwei Stücken Seil oder Riemen als Schultergurten |
+| Regenjacke | einen Müllsack mit Löchern für Kopf und Arme. Nie für kleine Kinder: Erstickungsgefahr |
+| Schlafsack | zwei Decken, mit Zeitungspapier oder Karton unter sich gegen den kalten Boden |
+| Trinkflasche | eine ausgespülte Limonadenflasche |
+| Verband | ein sauber gewaschenes Bettlaken, in Streifen geschnitten |
+| Handschuhe oder Mütze | Socken über den Händen, einen Schal um den Kopf |
+| Taschenlampe | Ihr Telefon im Flugmodus, eine Fahrradlampe |
+| Karte | eine selbst gezeichnete Route mit Straßennamen, Brücken und Entfernungen |
+
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
 ## Bargeld
 
-Bei einer Stromunterbrechung funktionieren Bezahlterminals und Geldautomaten nicht.
+Bei einer Stromunterbrechung funktionieren Zahlungsterminals und Geldautomaten nicht. Halten Sie genug Bargeld für ungefähr 72 Stunden bereit, zum Beispiel 70 Euro pro Erwachsenem und 30 Euro pro Kind, in kleinen Scheinen und Münzen. Stecken Sie einen Teil in die Fluchttasche und behalten Sie einen Teil zu Hause. Was Sie tun, wenn es Wochen dauert, steht in [Dokumente und Geld](/de/app/gids/documenten-en-geld/).
 
-- Halten Sie ein wenig Bargeld bereit, um Grundbedürfnisse zu kaufen, wenn Sie nicht mehr elektronisch bezahlen oder kein Geld abheben können: genug für ungefähr 72 Stunden, zum Beispiel 70 Euro pro Erwachsenem und 30 Euro pro Kind.
-- Nehmen Sie kleine Scheine, in verschiedenen Stückelungen.
-- Bewahren Sie keine großen Beträge im Haus auf. Legen Sie das Bargeld an einen sicheren Ort.
-- Packen Sie einen Teil in die Fluchttasche und bewahren Sie einen Teil beim Vorrat zu Hause auf.
-- Bezahlen Sie ab und zu bar und halten Sie daneben auch andere Zahlungsmittel bereit.
-
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Kinder
 
-**In der Tasche, pro Kind**
+- Windeln und Feuchttücher für 3 Tage, ein Müllsack, Salbe gegen Windeldermatitis.
+- Babynahrung, Fläschchen und Wasser. Wie Sie Fläschchen ohne Strom sicher zubereiten, steht in [Babynahrung in der Not](/de/app/gids/babyvoeding-in-nood/).
+- Zwei vollständige Sätze Kleidung: Kinder werden als Erste nass.
+- Der Impfpass und die Medikamente, die sie brauchen.
+- Ein Kuscheltier oder kleines Spielzeug, das sie selbst aussuchen, ein Kartenspiel, Papier und Buntstifte.
+- Ein Tragetuch oder eine Rückentrage: Ein Buggy kommt nicht über Trümmer oder Treppen.
+- Ein Kärtchen in der Jackentasche mit dem Namen des Kindes, den Namen der Eltern und dem Treffpunkt.
 
-- Das Gesundheits- oder Impfheft.
-- Windeln.
-- Ersatzkleidung.
-- Spezielle Babynahrung, falls nötig.
-- Ein wenig Spielzeug. Lassen Sie das Kind selbst ein kleines Spielzeug oder Kuscheltier auswählen, oder etwas anderes, wodurch es sich sicher oder ruhig fühlt.
-
-**Ergänzungen**
-
-- Pulver für Flaschennahrung, Wegwerfwindeln und Babytücher, die Medikamente, die Ihre Kinder brauchen.
-- Fläschchen und Salbe gegen Windelausschlag; Bücher, Spiele und Puzzles.
-
-Beziehen Sie Kinder in die Zusammenstellung des Notpakets ein.
+Ab ungefähr 6 Jahren trägt ein Kind einen eigenen kleinen Rucksack mit Wasser, Pullover, Keks und Kuscheltier. Lassen Sie es selbst packen.
 
 Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
-## Ältere Menschen
+## Ältere Menschen und Menschen mit Behinderung
 
-Für ältere Menschen gehört auch dazu:
-
-- Verschreibungspflichtige Medikamente für mehrere Tage.
-- Eine Liste aller Medikamente, der Dosierung und eventueller Allergien.
+- Medikamente für mehrere Tage, mit einer Liste aller Arzneimittel wie verschrieben und eventueller Allergien.
 - Zusätzliche Brille, Kontaktlinsen, Hörgeräte und Batterien.
 - Ein Reservevorrat an Sauerstoff, wenn Sie welchen verwenden.
 - Eine Liste mit Typ und Seriennummer medizinischer Geräte, mit eventuellen Gebrauchsanweisungen.
-- Kopien von Versicherungskarten.
-- Kontaktdaten von Ärzten, Familie oder Freunden, die benachrichtigt werden müssen, wenn Sie verletzt werden, auf einer Liste in einer wasserdichten Verpackung.
-- Futter, Wasser, Halsband mit Namensschild und medizinische Angaben für einen Hilfs- oder Assistenzhund.
-
-Fragen Sie bei Ihrem Hausarzt oder Apotheker eine Medikamentenliste an und legen Sie diese zu Ihren wichtigen Dokumenten. Bei Demenz: Nehmen Sie ein Kissen und eine Decke oder andere vertraute Gegenstände mit.
-
-Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen)
-
-## Menschen mit einer Behinderung
-
-Ergänzen Sie die Grundliste mit dem, was für Sie unverzichtbar ist, zum Beispiel Medikamente oder Hilfsmittel. Denken Sie an Alternativen, um mit anderen zu kommunizieren, auch wenn Sie kein Telefon oder Internet haben. Denken Sie auch an Ersatzbatterien, Akkus und Ladegeräte für technische Hilfsmittel, Mobilitätshilfen, einen Medikationsplan und einen Medikamentenvorrat, Futter und Wasser für ein Assistenztier, eine Liste mit Notfallkontakten und einen Notfallausweis mit Informationen über Krankheiten, Allergien, Hilfsmittel und darüber, wie Sie kommunizieren.
-
-Je nach Behinderung:
+- Namen und Adressen von Arzt, Apotheke und Familie, auf Papier.
 
 | Situation | Zusätzlich im Paket |
 | --- | --- |
-| Gehörlos oder schwerhörig | zusätzliche Batterien für das Hörgerät; Stift und Papier; eine Laterne mit Batterien, damit Sie im Dunkeln gebärden oder von den Lippen ablesen können; ein Wetterradio mit Textanzeige und Lichtsignal |
-| Blind oder sehbehindert | Notvorrat mit Braille oder großen Buchstaben gekennzeichnet; eine Liste der Sachen auf einem USB-Stick oder als Audiodatei; Kommunikationsgeräte wie ein Braille- oder Taubblindengerät |
-| Sprachbehinderung | ein Plan, wie Sie Ihr Kommunikationsgerät mitnehmen oder ersetzen; laminierte Karten mit Sätzen oder Piktogrammen |
-| Geistige oder Entwicklungsbehinderung | aufgeladene Geräte mit Videos und Aktivitäten; Ersatzladegeräte; Laken und Seil oder ein kleines Pop-up-Zelt, um Reize zu verringern; ein geräuschdämpfender Kopfhörer; vertraute Snacks |
-| Mobilitätsbehinderung | wenn möglich ein leichter handbetriebener Rollstuhl als Ersatz für einen elektrischen; ein zusätzlicher Akku für den Elektrorollstuhl oder andere Hilfsmittel, immer aufgeladen; Flickzeug oder Reifendichtmittel und eventuell ein Schlauch; eine tragbare Pumpe; ein zusätzlicher Stock oder Rollator; ein zusätzliches Sitzkissen, wenn Sie es für Ihre Haut oder Ihr Gleichgewicht brauchen |
+| Gehörlos oder schwerhörig | zusätzliche Batterien für das Hörgerät; Stift und Papier; eine Lampe, damit Sie im Dunkeln gebärden oder von den Lippen ablesen können |
+| Blind oder sehbehindert | ein Ersatzstock; Sachen, die mit Brailleschrift, großen Buchstaben oder einem Gummiband gekennzeichnet sind |
+| Sprachbehinderung | Karten mit Sätzen oder Piktogrammen, für den Fall, dass Ihr Gerät leer ist |
+| Geistige Behinderung oder Autismus | ein vertrauter Gegenstand, vertraute Snacks, ein Kopfhörer, der Geräusche dämpft, ein Laken zum Abschirmen von Reizen |
+| Eingeschränkte Mobilität | ein leichter handbetriebener Rollstuhl als Ersatz; Flickzeug und Pumpe; ein zusätzlicher Stock; ein Sitzkissen |
+| Demenz | ein Kissen, eine Decke oder ein anderer vertrauter Gegenstand; ein Kärtchen mit Name und Kontaktperson in der Kleidung |
 
-Bewahren Sie Hilfsmittel wie einen Blindenstock an einem festen Ort auf, damit Sie sie schnell wiederfinden, und sorgen Sie bei Bedarf für eine Alternative.
-
-Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Haustiere
 
-**Bei der Tasche, pro Tier**
+- Transportbox oder Käfig pro Tier, Leine und Halsband mit Namensmarke.
+- Futter für 3 Tage, ein Napf und Wasser: Rechnen Sie mit ungefähr 50 ml pro Kilogramm Körpergewicht und Tag.
+- Heimtierausweis oder Impfpass, Medikamente, ein Foto von Ihnen zusammen mit Ihrem Tier.
+- Kotbeutel, Zeitung, eine vertraute Decke.
 
-- Medikamente oder eine Medikamentenliste.
-- Heimtierausweis, Impfpass und Kontaktdaten Ihres Tierarztes.
-- Ein aktuelles Foto von Ihnen zusammen mit Ihrem Tier.
-- Zwei Futter- und Trinknäpfe und etwas Futter.
-- Kotbeutel.
-- Einige Spielzeuge.
-- Halsband oder Geschirr und Leine.
-- In der Nähe des Rucksacks: eine Transportbox oder ein Reisekorb, die zu Ihrem Tier passen. Für exotische Tiere: Sorgen Sie dafür, dass Sie sie sicher transportieren können, und nehmen Sie das nötige Material mit.
-
-**Ebenfalls nützlich**
-
-- Eine Ersatzleine, ein Ersatzhalsband und ein Ersatznamensschild.
-- Kopien der Registrierung und anderer Dokumente in einem wasserdichten Behälter und digital.
-- Katzenstreu und Katzenklo, Zeitungen, Küchenpapier, Müllsäcke.
-- Vertraute Sachen wie eine Decke.
-- Zwei Pakete: ein großes für zu Hause und ein leichtes für den Fall, dass Sie evakuieren müssen.
-
-Rechnen Sie für Trinkwasser mit ungefähr 50 ml pro Kilogramm Körpergewicht und Tag. Mehr im Leitfaden zu Tieren.
+Mehr in [Tiere](/de/app/gids/dieren/).
 
 Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
 
 ## Im Auto
 
-Bei Notsituationen können Sie lange im Stau stehen. Halten Sie im Auto bereit:
+- 2 Liter Wasser pro Person und Essen, das nicht verdirbt. Füllen Sie Flaschen nur zu drei Vierteln: Gefrorenes Wasser dehnt sich aus.
+- Decken, warme Kleidung und Handschuhe, auch im Sommer eine Decke.
+- Taschenlampe, Erste-Hilfe-Koffer, Warndreieck, Warnwesten, Starthilfekabel.
+- Eine Straßenkarte auf Papier und ein Handy-Ladegerät für das Auto.
+- Im Winter ein Eiskratzer, eine Schaufel und etwas Sand. Im Sommer ein Sonnenschutz und zusätzliches Wasser.
 
-- Flaschen Wasser und nicht verderbliche Lebensmittel, zum Beispiel Getreideriegel, im Handschuhfach oder im Kofferraum.
-- Verbandkasten mit Anleitung.
-- Eine Taschenlampe, vorzugsweise mit Kurbel; sonst Ersatzbatterien.
-- Starthilfekabel.
-- Ein Navigationsgerät oder Straßenkarten.
-- Unfallbericht (Formular).
-- Warnwesten für alle Mitfahrenden.
-- Ein Warndreieck.
-- Spiele, um Kinder zu beschäftigen.
+Halten Sie den Tank mindestens halb voll: Zapfsäulen funktionieren nicht ohne Strom.
 
-- Ein Handy-Ladegerät für das Auto.
+Quelle: [Nationales Krisenzentrum: Ein Notpaket unterwegs und vor Ort](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Im Winter: Decken, Handschuhe, warme Kleidung und Stiefel, ein Eiskratzer und etwas Sand. Bei einer Kältewelle auch eine Flasche Wasser und warme Getränke für den Fall, dass Sie festsitzen.
+## Bei der Arbeit oder in der Schule
 
-Im Sommer: eine Sonnenbrille, zusätzliche Flaschen Wasser, ein Sonnenschutz.
-
-Halten Sie den Tank voll: So bleiben Sie mobil, wenn die Kraftstoffversorgung ausfällt.
-
-Quelle: [Nationales Krisenzentrum: Ein Notpaket unterwegs und vor Ort](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Bei der Arbeit, in der Schule und in Gebäuden mit vielen Menschen
-
-Eine Notsituation kann Sie treffen, wenn Sie nicht zu Hause sind. Bleiben Sie, wo Sie sind, bis Sie sicher wissen, dass es sicher ist, nach Hause zu gehen.
-
-**Für Sie selbst.** Halten Sie bei der Arbeit einen kleinen Notvorrat bereit, zum Beispiel eine Flasche Wasser, einen warmen Pullover und eine Decke. Rechnen Sie damit, dass Sie mindestens 24 Stunden dort bleiben können müssen: Packen Sie Essen, Wasser, Medikamente und bequeme Wanderschuhe in eine Tasche, die Sie sofort mitnehmen können.
-
-**Für die Verantwortlichen einer Schule, eines Unternehmens, eines Geschäfts, eines Krankenhauses, einer Kinderkrippe oder einer Sporthalle.** Achten Sie besonders auf:
-
-- Einen Grundvorrat an Wasser in Flaschen und lange haltbarem Essen.
-- Eine Hausapotheke.
-- Jodtabletten. Eine Organisation kann im Voraus kostenlos einen Vorrat in der Apotheke abholen.
-- Einige Taschenlampen, Kerzen und Feuerzeuge oder Streichhölzer.
-- Ein Radio mit Batterien.
-- Einige Decken.
-
-Ein interner Notfallplan ist nützlich und manchmal vorgeschrieben. Halten Sie ihn aktuell und üben Sie ihn regelmäßig.
+Rechnen Sie damit, dass Sie dort mindestens 24 Stunden bleiben können müssen. Legen Sie dort eine Flasche Wasser, einen Pullover, eine Decke, etwas zu essen, Ihre Medikamente für einen Tag und feste Wanderschuhe bereit. Mit diesen Schuhen und einer Karte auf Papier kommen Sie auch zu Fuß nach Hause: siehe [Zu Fuß unterwegs](/de/app/gids/te-voet-onderweg/).
 
 Quelle: [Nationales Krisenzentrum: Ein Notpaket unterwegs und vor Ort](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
-## Ein Paket für ein ganzes Gebäude
+## Wo die Tasche steht
 
-In einem Wohnblock, einem Studentenzimmer oder einer anderen Form des Zusammenwohnens können Sie gemeinsam ein Notpaket anlegen statt eines pro Wohneinheit, zum Beispiel in einem Keller oder einem Gemeinschaftsraum. Vereinbaren Sie, wer die Schlüssel hat und wer Zugang zur Wasserzufuhr, zum Gashahn und zu den Stromzählern hat.
+- [ ] An der Tür, bei den Schlüsseln. Alle wissen, wo sie steht und wer sie mitnimmt.
+- [ ] Pro Tasche eine Liste mit dem, was im letzten Moment noch hineinmuss: Medikamente, Brille, Telefon.
+- [ ] Jedes halbe Jahr prüfen: Wasser, Essen, Batterien, Medikamente, Kleidergröße der Kinder.
+- [ ] Im Sommer und im Winter andere Kleidung.
+- [ ] Einmal damit gewandert.
 
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)
-
-## Checkliste Fluchttasche
-
-- [ ] Kopie von Personalausweis, Führerschein, Versicherungen.
-- [ ] Notfallplan oder Liste mit Telefonnummern und Adressen auf Papier, mit dem vereinbarten Treffpunkt.
-- [ ] Stift und Papier.
-- [ ] Bargeld für ungefähr 72 Stunden, in kleinen Stückelungen.
-- [ ] Ungefähr ein Liter Wasser pro Person.
-- [ ] Kekse, Energieriegel oder Nüsse.
-- [ ] Kleines Erste-Hilfe-Set.
-- [ ] Medikamente für mindestens drei Tage und eine Medikamentenliste.
-- [ ] Pflegeprodukte und Damenbinden.
-- [ ] Taschenmesser und Pfeife.
-- [ ] Aufgeladene Powerbank und Handy-Ladegerät.
-- [ ] Warme Kleidung, Regenkleidung, feste Schuhe, Ersatzkleidung.
-- [ ] Pro Kind: Gesundheitsheft, Windeln, Kleidung, Babynahrung, Spielzeug oder Kuscheltier.
-- [ ] Pro Haustier: Papiere, Foto, Futter, Näpfe, Leine, Transportbox.
-- [ ] Hilfsmittel und Ersatzbatterien für alle, die sie brauchen.
-- [ ] Hausschlüssel an einem festen Platz bei der Tür.
-- [ ] Kontrolle im Kalender, jedes halbe Jahr.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Denk vooruit: Stellen Sie Ihr Notpaket zusammen](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Stellen Sie Ihr Notpaket zusammen](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)

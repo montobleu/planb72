@@ -2,22 +2,18 @@
 titel: "Screen-free learning activities: nursery and primary school"
 module: kinderen
 volgorde: 3
-kort: "Practical learning activities without a screen and without internet for nursery children and for the three stages of primary school: language, arithmetic, world studies and nature, practical skills, movement and music."
+kort: "Screen-free learning activities for nursery and primary school, with exercises and answers to copy out: arithmetic, word problems, a reading text, words in four languages, nature and weather, practical skills, movement and music."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be: new minimum goals for primary education (nieuwe minimumdoelen basisonderwijs)"
     url: "https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs"
-  - naam: "Departement Onderwijs en Vorming: structure and organisation of the education system (Statistisch jaarboek 2021-2022)"
-    url: "https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf"
-  - naam: "Enseignement.be: Contenus d'apprentissage et référentiels"
-    url: "https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage"
   - naam: "UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)"
     url: "https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf"
   - naam: "Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)"
     url: "https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf"
-  - naam: "Belgian Red Cross: Outils pédagogiques pour le primaire (teaching tools for primary school)"
-    url: "https://enseignement.croix-rouge.be/outils/primaire/"
+  - naam: "Iedereen Leest: why should we keep reading aloud?"
+    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
   - naam: "Kind en Gezin: safe in the kitchen"
     url: "https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken"
   - naam: "RMI: build your own weather station with Meteoz"
@@ -28,21 +24,21 @@ bronnen:
     url: "https://www.meteo.be/nl/info/weerwoorden/beaufortschaal"
   - naam: "NGI: topographic maps"
     url: "https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/"
-  - naam: "Iedereen Leest: why should we keep reading aloud?"
-    url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
+  - naam: "Belgian Red Cross: Outils pédagogiques pour le primaire (teaching tools for primary school)"
+    url: "https://enseignement.croix-rouge.be/outils/primaire/"
   - naam: "Gezond Leven: how much children and young people should move"
     url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-This guide gives activities for each level that work with paper, pencil and whatever is in the house. They follow the domains of the curricula: language, mathematics, world studies and nature (in Flanders science and technology, geography and history), arts education and physical education, supplemented with practical skills for the situation. How to fit them into a day and a week is explained in the guide on home schooling without electricity.
+For each level, this guide gives activities and exercises that work with paper, pencil and what you have at home. The answers are included, so that anyone can check them. How to fit this into a day and a week is explained in [home schooling](/en/app/gids/thuisonderwijs/).
 
-The Flemish minimum goals (minimumdoelen) set out what a child must be able to do at the end of nursery school, the 4th and the 6th year. If you are not sure what suits a school year, look in your child's exercise books and textbooks, or in the goals you printed in advance.
+**How to use the exercises.** Copy five to ten of them onto a sheet, without the answers. Let the child try alone first and then check them together. If everything is right, change the numbers or go up a level. If it does not work, take beans or pebbles and show how it is done.
 
-Use materials that can be found anywhere: pebbles, sticks, dried beans, buttons, packaging, a calendar. Read aloud every day, at every level.
+If you are not sure what suits a school year, look in your child's exercise books and textbooks. Read aloud every day, at every level.
 
-Source: [Vlaanderen.be: new minimum goals for primary education](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [Enseignement.be: Contenus d'apprentissage et référentiels](https://www.enseignement.be/parcours-dapprentissage/maternel-et-primaire-ordinaire/organisation-de-lenseignement-maternel-et-primaire/contenus-dapprentissage) · [UNICEF: Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+Source: [Vlaanderen.be: new minimum goals for primary education (nieuwe minimumdoelen basisonderwijs)](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs) · [UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Nursery children (2.5 to 6 years)
 
@@ -57,7 +53,15 @@ Nursery children learn by playing, talking and repeating. Work in short, playful
 | Movement | walking, jumping, climbing, crawling, dancing; rolling and catching a ball; obstacle course |
 | Music and art | singing, clapping to the rhythm, drumming on a pot; drawing, colouring, cutting, sticking, modelling clay |
 
-Source: [Rode Kruis-Vlaanderen: first aid learning pathway](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest: why should we keep reading aloud?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin: safe in the kitchen](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
+**Five ten-minute games**
+
+1. **Counting beans.** Put down 5 beans, have the child look away and take 2 away. How many are gone?
+2. **Pattern.** Lay out spoon, fork, spoon, fork. What comes next?
+3. **Sound hunt.** Look around the room for things that begin with the first sound of the child's own name.
+4. **Big and small.** Line up all the family's shoes from small to big.
+5. **Feeling letters.** Draw a letter or number on the other person's back with your finger. Guess what it is.
+
+Source: [Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Iedereen Leest: why should we keep reading aloud?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Kind en Gezin: safe in the kitchen](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 
 ## First stage of primary school (1st and 2nd year, 6 to 8 years)
 
@@ -74,7 +78,27 @@ Children learn to read, write and do arithmetic up to 100. Repetition matters: a
 | Practical | washing hands properly; asking an adult for help; rinsing a small wound with water and covering it; cooling a simple burn; helping prepare a small meal, such as a sandwich or fruit |
 | Movement and music | playing outside, skipping, hopscotch; songs with actions; home-made instruments |
 
-Source: [Rode Kruis-Vlaanderen: first aid learning pathway](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin: safe in the kitchen](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF: Guidance on distance learning modalities (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
+### Exercises, 6 to 8 years
+
+| Sum | Answer | Sum | Answer |
+| --- | --- | --- | --- |
+| 7 + 5 | 12 | 35 + 20 | 55 |
+| 9 + 8 | 17 | 48 + 7 | 55 |
+| 14 − 6 | 8 | 62 − 30 | 32 |
+| 20 − 13 | 7 | 71 − 4 | 67 |
+| 6 × 2 | 12 | 7 × 5 | 35 |
+| 8 × 2 | 16 | 9 × 10 | 90 |
+
+**Word problems**
+
+1. There are 12 bottles of water. We drink 3 a day. How many days will they last? (4)
+2. A candle burns for 5 hours. We have 6 candles. How many hours of light is that? (30)
+3. Grandma has 15 potatoes. She cooks 8 of them. How many are left? (7)
+4. It is 3 o'clock. We will eat in 2 hours. What time will it be then? (5 o'clock)
+
+**Writing.** Finish each sentence: "Today I saw...", "I love...", "Tomorrow I want to...". Draw something to go with it.
+
+Source: [Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Kind en Gezin: safe in the kitchen](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken) · [UNICEF: Guidance on distance learning modalities to reach all children and youth during school closures (2020)](https://www.allinschool.org/media/1626/file/Guidance-distance-learning-modalities-UNICEF-2020.pdf)
 
 ## Second stage of primary school (3rd and 4th year, 8 to 10 years)
 
@@ -101,11 +125,48 @@ Children read independently, write short texts and do arithmetic up to 1,000 and
 
 Record at the same time every day. After a few weeks you will see patterns.
 
-Source: [RMI: build your own weather station with Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen: first aid learning pathway](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
+### Exercises, 8 to 10 years
+
+| Sum | Answer | Sum | Answer |
+| --- | --- | --- | --- |
+| 6 × 7 | 42 | 246 + 178 | 424 |
+| 8 × 9 | 72 | 503 − 267 | 236 |
+| 7 × 8 | 56 | 34 × 6 | 204 |
+| 63 ÷ 9 | 7 | 96 ÷ 4 | 24 |
+| 45 ÷ 7 | 6 remainder 3 | 125 × 4 | 500 |
+
+**Word problems**
+
+1. A family of 4 drinks 3 litres of water per person per day. How many litres is that for 7 days? (84 litres)
+2. How many 2 litre bottles is that? (42)
+3. You leave at 13:45 and walk for 50 minutes. What time do you arrive? (14:35)
+4. There are 20 potatoes. A quarter are rotten. How many are still good? (15)
+5. A 1 kg packet of rice makes 10 plates. How many grams of rice is that per plate? (100 grams)
+
+**Reading and answering.** Have the child read this story aloud.
+
+> **Noor's lamp**
+>
+> The power had been out for three days. Noor had a torch with a crank. Every evening she turned it a hundred times, and then the lamp shone for ten minutes.
+>
+> On the third evening she heard someone calling. It was Mr Peeters from across the street. He had lost his glasses and could not see anything in the dark. Noor took her lamp, fetched her brother Sam and crossed the street.
+>
+> They looked under the bed, in the kitchen and in the coat on the hook. Then Sam began to laugh. The glasses were simply on top of Mr Peeters' head.
+>
+> "Stay for dinner," he said. "I have soup on the stove, and it only tastes half as good on your own."
+
+1. How long had the power been out? (three days)
+2. What did Noor have to do to get light? (turn the crank a hundred times)
+3. Why was Mr Peeters calling? (he had lost his glasses)
+4. Where were the glasses? (on his head)
+5. Why does he say that soup only tastes half as good on your own? (he likes company)
+6. Write five sentences: what happens on the fourth evening?
+
+Source: [RMI: build your own weather station with Meteoz](https://www.meteo.be/uploads/media/5bfc1774280f6/publication3-weerstation.pdf?v1=) · [Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## Third stage of primary school (5th and 6th year, 10 to 12 years)
 
-Children can plan a project lasting a few days, look up information in books and explain a subject to others. In Flanders, French is compulsory from the 5th year. In the Fédération Wallonie-Bruxelles, modern languages are part of the Tronc commun.
+Children can plan a project lasting several days, look up information in books and explain a topic to others.
 
 | Domain | Activities |
 | --- | --- |
@@ -123,13 +184,58 @@ Children can plan a project lasting a few days, look up information in books and
 
 **Weather and clouds.** There are ten cloud genera, in three layers. Nimbostratus is the typical rain cloud, cumulonimbus the thundercloud. Let children draw the clouds every day and forecast the next day's weather, and check the following day whether they were right. On the Beaufort scale, wind force 6 is strong (39 to 49 km/h) and wind force 8 is gale (62 to 74 km/h).
 
-**Map.** A topographic map at a scale of 1:25 000 means that 1 cm on the map is 250 m in reality. The legend in the map margin explains the symbols. Use the compass in the app or an ordinary compass. See the guide on navigation without GPS.
+**Map.** A topographic map at a scale of 1:25,000 means that 1 cm on the map is 250 m in reality. The legend in the margin of the map explains the symbols. Use the compass in the app or an ordinary compass. There is more in [navigation without GPS](/en/app/gids/navigatie-zonder-gps/).
 
-Source: [Departement Onderwijs en Vorming: structure and organisation of the education system](https://data-onderwijs.vlaanderen.be/documenten/bestanden/STJB-2122-structuurenorganisatie.pdf) · [RMI: cloud genera](https://www.meteo.be/nl/info/weerwoorden/wolkengeslachten) · [RMI: Beaufort scale](https://www.meteo.be/nl/info/weerwoorden/beaufortschaal) · [NGI: topographic maps](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/) · [Rode Kruis-Vlaanderen: first aid learning pathway](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Vlaanderen.be: new minimum goals for primary education](https://www.vlaanderen.be/onderwijsprofessionals/lesgeven-en-begeleiden/opleidingsinhouden/opleidingsinhouden-basisonderwijs/nieuwe-minimumdoelen-basisonderwijs)
+### Exercises, 10 to 12 years
+
+| Sum | Answer | Sum | Answer |
+| --- | --- | --- | --- |
+| 3.5 + 2.75 | 6.25 | 1/2 + 1/4 | 3/4 |
+| 10 − 4.35 | 5.65 | 2/3 of 24 | 16 |
+| 1.2 × 6 | 7.2 | 25% of 80 | 20 |
+| 7.5 ÷ 3 | 2.5 | 10% of 45 | 4.5 |
+| 48 × 25 | 1200 | 936 ÷ 12 | 78 |
+
+**Word problems**
+
+1. A room is 5 m long, 4 m wide and 2.5 m high. Calculate the area of the floor, the perimeter and the volume. (20 m², 18 m, 50 m³)
+2. On a 1:25,000 map you measure 6 cm. How far is that in reality? (1.5 km)
+3. You walk 4 km per hour. How long does it take you to walk 6 km? (1 hour and 30 minutes)
+4. Each plate needs 75 grams of rice. How many kilograms do you need for 5 people and 8 days? (3 kg)
+5. Today 6 mm of rain fell, yesterday 11 mm and the day before yesterday 4 mm. What is the average? (7 mm)
+
+**Foreign language: ten words a day.** Cover one column and test each other.
+
+| Dutch | French | German | English |
+| --- | --- | --- | --- |
+| water | l'eau | das Wasser | water |
+| brood | le pain | das Brot | bread |
+| huis | la maison | das Haus | house |
+| deur | la porte | die Tür | door |
+| licht | la lumière | das Licht | light |
+| vuur | le feu | das Feuer | fire |
+| koud | froid | kalt | cold |
+| warm | chaud | warm | warm |
+| vandaag | aujourd'hui | heute | today |
+| morgen | demain | morgen | tomorrow |
+| links | à gauche | links | left |
+| rechts | à droite | rechts | right |
+| de buur | le voisin | der Nachbar | neighbour |
+| de vriend | l'ami | der Freund | friend |
+| ik heb honger | j'ai faim | ich habe Hunger | I am hungry |
+| ik heb dorst | j'ai soif | ich habe Durst | I am thirsty |
+| waar is ...? | où est ... ? | wo ist ...? | where is ...? |
+| dank je | merci | danke | thank you |
+| help! | au secours ! | Hilfe! | help! |
+| hoe heet je? | comment t'appelles-tu ? | wie heißt du? | what is your name? |
+
+**Writing.** Choose one task: a one-page newspaper about the street, a letter to someone far away, or instructions in ten steps for something you are good at.
+
+Source: [RMI: cloud genera](https://www.meteo.be/nl/info/weerwoorden/wolkengeslachten) · [RMI: Beaufort scale](https://www.meteo.be/nl/info/weerwoorden/beaufortschaal) · [NGI: topographic maps](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/) · [Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf)
 
 ## First aid at a child's level
 
-First aid is learnt step by step, by age. Teach children what suits their age, and practise it as a game. What to do for each injury is in the app under First aid.
+First aid is learned step by step, according to age. Teach children what suits their age and practise it as a game. What to do for each injury is explained under [first aid](/en/app/eerste-hulp/).
 
 | Level | What a child can learn |
 | --- | --- |
@@ -139,9 +245,9 @@ First aid is learnt step by step, by age. Teach children what suits their age, a
 | 10 to 12 years | the steps of first aid; checking whether someone responds and is breathing; opening the airway; helping with choking; an introduction to the recovery position and resuscitation |
 | 12 to 14 years | being able to do the recovery position and resuscitation themselves; abdominal thrusts for choking; caring for a wound with little water |
 
-Also teach children that calling does not always work. Then fetch an adult, go to the neighbours or to a place where there are people.
+Also teach children that calling does not always work. In that case, fetch an adult, go to the neighbours or to a place where there are people. There is an exercise in [emergency call](/en/app/gids/noodoproep/).
 
-Source: [Rode Kruis-Vlaanderen: first aid learning pathway](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Belgian Red Cross: Outils pédagogiques pour le primaire](https://enseignement.croix-rouge.be/outils/primaire/)
+Source: [Rode Kruis-Vlaanderen: first aid learning pathway (Leerlijn eerste hulp, 2025)](https://jeugd.rodekruis.be/storage/jrk/2025-leerlijn-eerste-hulp-rode-kruis-vlaanderen.pdf) · [Belgian Red Cross: Outils pédagogiques pour le primaire (teaching tools for primary school)](https://enseignement.croix-rouge.be/outils/primaire/)
 
 ## Cooking with children
 
@@ -153,7 +259,7 @@ Cooking together is arithmetic, reading and practical skill all at once: reading
 - Turn pan handles towards the back. Keep hot drinks, knives, matches and lighters out of reach.
 - Wash hands before cooking and after touching raw meat or eggs.
 
-Cooking without electricity, on a campfire or a gas stove, calls for extra care. See the guide on food without electricity.
+Cooking on a campfire or a gas stove calls for extra care: see [cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 
 Source: [Kind en Gezin: safe in the kitchen](https://www.kindengezin.be/nl/thema/veiligheid/veilig-wonen/veilig-de-keuken)
 

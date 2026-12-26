@@ -4,19 +4,21 @@ module: kinderen
 volgorde: 6
 kort: "Les règles de jeux de cartes connus, de jeux de plateau à dessiner soi-même, et de jeux avec papier et crayon ou avec des dés, par âge et par nombre de joueurs, avec nos propres mots."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "UNICEF et LEGO Foundation : Learning through play (2018)"
     url: "https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf"
+  - naam: "FIDE: Laws of Chess"
+    url: "https://handbook.fide.com/chapter/E012023"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 Les jeux avec des cartes, un plateau dessiné ou du papier et un crayon ne demandent pas d'électricité et peu de place. Ils conviennent à tous les âges, vous pouvez y jouer à deux ou à dix, et les enfants s'y exercent sans s'en rendre compte : compter, planifier, attendre leur tour, savoir perdre. Les règles ci-dessous sont les règles de base courantes, avec nos propres mots. La plupart des jeux ont beaucoup de variantes maison. Convenez avant de commencer des règles qui s'appliquent.
 
 Le matériel nécessaire est indiqué pour chaque jeu. Un jeu de cartes, quelques dés, du papier et des crayons ont leur place dans le kit d'urgence : ils ne pèsent presque rien.
 
-Source : [UNICEF : Learning through play](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
+Source : [UNICEF et LEGO Foundation : Learning through play (2018)](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
 
 ## Aperçu
 
@@ -33,9 +35,11 @@ Source : [UNICEF : Learning through play](https://www.unicef.org/southsudan/medi
 | Petits chevaux (Ludo) | 2 à 4 | 5 ans | plateau dessiné, 1 dé, 16 pions |
 | Jeu du moulin | 2 | 7 ans | plateau dessiné, 18 pièces |
 | Dames | 2 | 7 ans | damier, 40 pions |
+| Échecs | 2 | 6 ans | plateau de 8 sur 8, 32 pièces |
 | Morpion | 2 | 4 ans | papier |
 | Pipopipette (jeu des petits carrés) | 2 à 4 | 6 ans | papier |
 | Pendu | 2 ou plus | 6 ans | papier |
+| Puissance quatre | 2 | 6 ans | papier |
 | Bataille navale | 2 | 7 ans | papier quadrillé |
 | Petit bac | 2 ou plus | 8 ans | papier |
 
@@ -180,13 +184,41 @@ On joue habituellement sur un damier de 10 sur 10 cases avec 20 pions par joueur
 
 Pour les enfants plus jeunes : jouez sur un damier de 8 sur 8 avec 12 pions par joueur, et laissez tomber l'obligation de prendre le plus de pions.
 
-**Les échecs** peuvent aussi se jouer avec des pièces faites maison. Écrivez une lettre sur chaque pièce : R (roi), D (dame), T (tour), F (fou), C (cavalier), et les pions sans lettre. Si vous connaissez les règles, transmettez-les aux enfants à partir d'environ 6 ans.
+**Échecs** (2 joueurs, à partir de 6 ans)
+
+Plateau : 8 cases sur 8. La case en bas à droite est claire. Écrivez une lettre sur chaque pièce : R (roi), D (dame), T (tour), F (fou), C (cavalier), et laissez les pions sans lettre. Chaque joueur a 16 pièces de sa propre couleur.
+
+Mise en place sur la rangée la plus proche de vous : T, C, F, D, R, F, C, T. La dame se trouve sur une case de sa propre couleur. Les 8 pions sont sur la rangée devant. Les blancs commencent.
+
+| Pièce | Déplacement |
+| --- | --- |
+| Roi | une case dans toutes les directions |
+| Dame | aussi loin que vous voulez, en ligne droite ou en diagonale |
+| Tour | aussi loin que vous voulez, en ligne droite |
+| Fou | aussi loin que vous voulez, en diagonale |
+| Cavalier | deux cases en ligne droite et une sur le côté ; il peut sauter par-dessus d'autres pièces |
+| Pion | une case en avant, ou deux depuis la case de départ ; prend une case en diagonale vers l'avant |
+
+1. Vous prenez une pièce de l'adversaire en vous plaçant sur sa case. Cette pièce quitte le plateau.
+2. **Échec.** Si votre roi est attaqué, vous devez y remédier immédiatement : déplacer le roi, interposer une pièce ou prendre l'attaquant. Vous ne pouvez jamais mettre vous-même votre roi en échec.
+3. **Échec et mat.** Si le roi ne peut plus sortir de l'échec, la partie est finie et l'adversaire gagne.
+4. **Pat.** Si vous n'êtes pas en échec mais que vous ne pouvez jouer aucun coup valable, la partie est nulle.
+5. **Promotion.** Un pion qui atteint l'autre côté devient une dame, une tour, un fou ou un cavalier, au choix.
+6. **Roque.** Si le roi et la tour sont encore sur leur case de départ et que tout est vide entre eux, le roi peut avancer de deux cases vers la tour, et la tour saute par-dessus le roi. Ce n'est pas permis si le roi est en échec ou s'il passe ou arrive sur une case attaquée.
+7. **En passant.** Si l'adversaire avance un pion de deux cases et le place à côté du vôtre, vous pouvez le prendre à votre coup suivant comme s'il n'avait avancé que d'une case.
+8. Si la même position se présente trois fois, vous pouvez demander la partie nulle.
+
+Pour les débutants : jouez d'abord uniquement avec les pions et les rois. Le premier qui amène un pion de l'autre côté gagne. Ajoutez ensuite une pièce à la fois.
+
+Source : [FIDE: Laws of Chess](https://handbook.fide.com/chapter/E012023)
 
 ## Jeux avec papier et crayon
 
 **Morpion** (2 joueurs, à partir de 4 ans). Dessinez une grille de 3 sur 3. À tour de rôle, tracez une croix ou un rond. Celui qui aligne le premier trois symboles, en ligne droite ou en diagonale, gagne.
 
 **Pipopipette (jeu des petits carrés)** (2 à 4 joueurs, à partir de 6 ans). Dessinez une grille de points, par exemple 6 sur 6. À tour de rôle, tracez un petit trait entre deux points voisins. Celui qui trace le quatrième côté d'un carré y inscrit son initiale et rejoue. Celui qui a le plus de carrés gagne.
+
+**Puissance quatre** (2 joueurs, à partir de 6 ans). Dessinez une grille de 7 colonnes et 6 rangées. À tour de rôle, choisissez une colonne et dessinez une croix ou un rond dans la case libre la plus basse. Le premier qui en aligne quatre, en ligne droite ou en diagonale, gagne.
 
 **Pendu** (2 joueurs ou plus, à partir de 6 ans). Un joueur pense à un mot et trace un tiret par lettre. Les autres proposent à tour de rôle une lettre. Si elle est dans le mot, elle est inscrite à toutes les bonnes places. Si elle n'y est pas, dessinez une partie d'une potence ou, plus doux pour les jeunes enfants, une partie d'un bonhomme de neige ou d'une fleur. Si le dessin est terminé avant que le mot soit deviné, celui qui l'a choisi gagne.
 

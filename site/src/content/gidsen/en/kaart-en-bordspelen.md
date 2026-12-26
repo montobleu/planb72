@@ -4,19 +4,21 @@ module: kinderen
 volgorde: 6
 kort: "The rules of well-known card games, board games you draw yourself, and games with pencil and paper or dice, by age and number of players, in our own words."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "UNICEF and LEGO Foundation: Learning through play (2018)"
     url: "https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf"
+  - naam: "FIDE: Laws of Chess"
+    url: "https://handbook.fide.com/chapter/E012023"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 Games with cards, a drawn board or pencil and paper need no electricity and little space. They suit every age, you can play them with two or with ten, and children practise without noticing: counting, planning, waiting their turn, coping with losing. The rules below are the usual basic rules, in our own words. Most games have many house rules. Agree before you start which rules apply.
 
 What you need is given for each game. A pack of cards, a few dice, paper and pencils belong in the emergency kit: they weigh almost nothing.
 
-Source: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
+Source: [UNICEF and LEGO Foundation: Learning through play (2018)](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
 
 ## Overview
 
@@ -33,9 +35,11 @@ Source: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/
 | Ludo | 2 to 4 | 5 years | drawn board, 1 die, 16 counters |
 | Nine men's morris | 2 | 7 years | drawn board, 18 pieces |
 | Draughts | 2 | 7 years | draughtboard, 40 pieces |
+| Chess | 2 | 6 years | board of 8 by 8, 32 pieces |
 | Noughts and crosses | 2 | 4 years | paper |
 | Dots and boxes | 2 to 4 | 6 years | paper |
 | Hangman | 2 or more | 6 years | paper |
+| Four in a row | 2 | 6 years | paper |
 | Battleships | 2 | 7 years | squared paper |
 | Categories (name, place, animal) | 2 or more | 8 years | paper |
 
@@ -180,13 +184,41 @@ The usual board has 10 by 10 squares, with 20 pieces per player. Draw the board 
 
 For younger children: play on a board of 8 by 8 with 12 pieces per player, and leave out the obligation to capture the most pieces.
 
-**Chess** can also be played with home-made pieces. Write a letter on each piece: K (king), Q (queen), R (rook), B (bishop), N (knight), and pawns without a letter. If you know the rules, pass them on to children from about 6 years.
+**Chess** (2 players, from 6 years)
+
+Board: 8 by 8 squares. The square at the bottom right is light. Write a letter on each piece: K (king), Q (queen), R (rook), B (bishop), N (knight), and leave pawns without a letter. Each player has 16 pieces in their own colour.
+
+Set-up on the row closest to you: R, N, B, Q, K, B, N, R. The queen stands on a square of her own colour. The 8 pawns stand on the row in front. White begins.
+
+| Piece | How it moves |
+| --- | --- |
+| King | one square in any direction |
+| Queen | as far as you like, straight or diagonally |
+| Rook | as far as you like, straight |
+| Bishop | as far as you like, diagonally |
+| Knight | two squares straight and one to the side; it may jump over other pieces |
+| Pawn | one square forward, from its starting square also two; captures one square diagonally forward |
+
+1. You capture by moving onto the square of one of the other player's pieces. That piece leaves the board.
+2. **Check.** If your king is attacked, you must deal with it straight away: move the king, put a piece in between or capture the attacker. You may never put your own king in check.
+3. **Checkmate.** If the king can no longer get out of check, the game is over and the other player wins.
+4. **Stalemate.** If you are not in check but cannot make a single legal move, it is a draw.
+5. **Promotion.** A pawn that reaches the far side becomes a queen, rook, bishop or knight, as you choose.
+6. **Castling.** If the king and rook are still on their starting squares and everything between them is empty, the king may move two squares towards the rook, and the rook jumps over the king. This is not allowed if the king is in check or would pass over or land on an attacked square.
+7. **En passant.** If the other player moves a pawn two squares forward so that it lands beside your pawn, you may capture it on your next move as if it had moved one square.
+8. If the same position occurs three times, you may claim a draw.
+
+For beginners: first play with only the pawns and the kings. The first to get a pawn to the far side wins. Then add one piece at a time.
+
+Source: [FIDE: Laws of Chess](https://handbook.fide.com/chapter/E012023)
 
 ## Pencil-and-paper games
 
 **Noughts and crosses** (2 players, from 4 years). Draw a grid of 3 by 3. In turn, draw a cross or a nought. The first to get three in a row, straight or diagonal, wins.
 
 **Dots and boxes** (2 to 4 players, from 6 years). Draw a grid of dots, for example 6 by 6. In turn, draw a line between two neighbouring dots. Whoever draws the fourth side of a box writes their initial in it and has another go. Whoever has the most boxes wins.
+
+**Four in a row** (2 players, from 6 years). Draw a grid of 7 columns and 6 rows. Take turns to choose a column and draw a cross or a circle in the lowest free square. Whoever has four in a row, straight or diagonally, wins.
 
 **Hangman** (2 or more players, from 6 years). One player thinks of a word and draws a dash for each letter. The others take turns to guess a letter. If it is in the word, it is written in all the right places. If it is not, draw part of a gallows or, gentler for young children, part of a snowman or a flower. If the drawing is finished before the word is guessed, the player who chose the word wins.
 

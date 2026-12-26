@@ -2,304 +2,184 @@
 titel: "Emergency kit and grab bag"
 module: voorbereiding
 volgorde: 2
-kort: "What to have ready so you can leave quickly, and what to keep at home, in the car and at work, with separate lists for children, older people, people with a disability and pets, plus documents and cash."
+kort: "If you are leaving now: what to grab in five minutes and in what order. Then the bag for each person, what to use if you do not have something, separate lists for children, older people, people with disabilities and pets, and what to keep in the car and at work."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: An emergency kit at home"
     url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
-  - naam: "National Crisis Center: An emergency kit on location"
-    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-site"
   - naam: "National Crisis Center: brochure Prepared together"
     url: "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf"
   - naam: "National Crisis Center: Evacuating"
     url: "https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate"
-  - naam: "National Crisis Center: A plan for those who need extra help"
-    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help"
-  - naam: "National Crisis Center: Cold wave"
-    url: "https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave"
   - naam: "Denk vooruit: Put together your emergency kit"
     url: "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen"
-  - naam: "Denk vooruit: information booklet Prepare for an emergency"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "Ready.gov: Build A Kit"
+    url: "https://www.ready.gov/kit"
+  - naam: "Ready.gov: Evacuation"
+    url: "https://www.ready.gov/evacuation"
+  - naam: "National Crisis Center: A plan at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
   - naam: "MCF (Sweden): In case of crisis or war"
     url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
+  - naam: "Denk vooruit: information booklet Prepare for an emergency"
+    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "Ready.gov: Financial Preparedness"
+    url: "https://www.ready.gov/financial-preparedness"
+  - naam: "National Crisis Center: A plan for those who need extra help"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help"
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
   - naam: "Ready.gov: Older Adults"
     url: "https://www.ready.gov/older-adults"
   - naam: "Ready.gov: Pets"
     url: "https://www.ready.gov/pets"
-  - naam: "Ready.gov: Financial Preparedness"
-    url: "https://www.ready.gov/financial-preparedness"
-  - naam: "Ready.gov: Evacuation"
-    url: "https://www.ready.gov/evacuation"
-  - naam: "Ready.gov: Winter Weather"
-    url: "https://www.ready.gov/winter-weather"
   - naam: "Diereninrampen.nl: Save your animal in a disaster"
     url: "https://www.diereninrampen.nl/red-je-dier-bij-een-ramp"
-  - naam: "National Crisis Center: A plan at home"
-    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home"
+  - naam: "National Crisis Center: An emergency kit on location"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-site"
+  - naam: "National Crisis Center: Cold wave"
+    url: "https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-The emergency kit consists of two parts: a backpack or bag that you can take with you quickly, and a supply for at home for when you have to shelter or are without electricity, water, telephone and internet for a while. This guide covers the backpack and the smaller kits for the car and for work. The supply at home is covered in the guide on the emergency supply.
-
-There is no standard emergency kit. Take into account babies or young children, pets, medication you use every day and other personal needs. You do not need to buy an expensive kit: you already have many of the items at home. Add to it step by step.
+The grab bag is what you carry if you have to leave. Supplies for staying at home are in [emergency supply](/en/app/gids/noodvoorraad/). You do not need to buy an expensive kit: you already have almost everything at home.
 
 Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf)
 
-## The grab bag: basic list per person
+## If you are leaving now
 
-**Money and documents**
+In immediate danger, take nothing and go at once. If you have five minutes, pack in this order:
 
-- Copies of important documents: the identity cards of everyone in the household, your driving licence and your insurance contracts.
-- Your emergency plan or a list of important telephone numbers, on paper: family and friends, emergency numbers, your gas, water and electricity supplier, the monitoring centre of your alarm system, your GP, your insurer. Write down the address of your contacts too. That way you can find each other again, even if your mobile is flat or the network is not working. Also put the meeting place you agreed with your household in your emergency plan.
-- Pen and paper.
-- A little cash (see the section on cash).
+1. **People and animals** by the door. Shoes and coats on.
+2. **Medicines,** glasses, hearing aid, medical devices with their chargers.
+3. **Water:** a full bottle for each person.
+4. **Identity cards, cash, keys,** phone with charger and power bank.
+5. **Warmth and rain:** a warm jumper, a raincoat and a blanket or sleeping bag per person.
+6. **Food** that does not need cooking, for one day.
+7. **Baby:** milk, bottles, nappies.
+8. **Lamp and radio.**
+9. **A note** for anyone who comes looking for you.
 
-**Food and drink**
-
-- One or two small bottles of water, about one litre per person.
-- A few biscuits, energy bars or nuts.
-
-Do not put tinned food in the backpack: it must not become too heavy. If you evacuate, you go to friends, family or a reception centre where food is provided.
-
-**Health and safety**
-
-- A small first aid kit: bandages, plasters, compresses, scissors, tweezers, safety pins, painkillers, disinfectant.
-- Essential medication for at least three days (72 hours).
-- Personal care products: wet wipes, disinfecting gel, toothpaste, toothbrush, toilet paper, tissues, sanitary towels.
-- A multi-purpose pocket knife.
-- A whistle to let the emergency services know where you are.
-- A charged power bank and mobile phone charger. Do not count on always being able to call: during a power cut, the internet and mobile networks can also fail.
-
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: A plan at home](https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home)
-
-## What else you can add
-
-Choose what suits your situation.
-
-- Warm clothing, rainwear and sturdy shoes: you do not know how long you will be outside.
-- A complete set of spare clothing.
-- A sleeping bag or blanket, for a night in a reception centre.
-- A reusable water bottle to refill.
-- Cutlery and a tin opener.
-- A torch.
-- A battery-powered, solar or wind-up radio.
-- A lighter or matches in a waterproof box.
-- Sun cream and a hat.
-- Work gloves.
-- Spares of aids such as glasses or a hearing aid.
-- A map of your town, village or neighbourhood and a compass, for when GPS and phone do not work.
-- Spare keys for house and car.
-- A dust mask, to filter contaminated air.
-- A bank card in addition to cash.
-
-Source: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## The bag itself and where to keep it
-
-- **Which bag.** A sturdy, waterproof backpack. Put the items in airtight plastic bags.
-- **Where.** In a central, easily accessible place in the house. Hang the house keys near the door. Make sure everyone in the house knows where the bag is and who takes it.
-- **How many bags.** A bag that you can carry if you leave on foot or by public transport. If you have a car, you can have extra items ready for longer distances.
-- **Checking.** Every six months, including expiry dates. Also check whether the contents still match what your family needs.
-
-No bag ready and immediate danger: do not lose time gathering documents or belongings. Evacuate as quickly as possible.
+If you have another half hour, shut off your home: see [shutting off your home](/en/app/gids/huis-afsluiten/). Where to go and by which route is explained in [evacuating](/en/app/gids/evacuatie/).
 
 Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Denk vooruit: Put together your emergency kit](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
 
-## Documents: which ones and how to store them
+## The bag for each person
 
-**Which ones**
-
-Keep documents that:
-
-| Type | Examples |
+| Group | What |
 | --- | --- |
-| prove your identity | birth certificate, identity card, photo ID of each family member |
-| prove ownership | title deed, purchase contracts |
-| prove financial entitlements | insurance policies, income, tax returns, housing costs |
-| prove qualifications | diplomas, certificates |
-| prove rights | powers of attorney, court decisions |
-| contain important personal information | will, medical reports, vaccination booklet, details of your doctor, health insurance, list of passwords |
-| have emotional value | a selection of photos you do not want to lose |
+| Drink and food | one litre of water, an empty bottle to refill, biscuits, nuts or bars |
+| Warm and dry | spare clothing, 2 pairs of socks, rainwear, hat, blanket or sleeping bag |
+| Health | medicines for at least 3 days, preferably a week, with the list; bandage, plasters, gauze pads, scissors, tweezers, disinfectant |
+| Hygiene | toilet paper, soap, toothbrush, sanitary towels, 3 bin bags |
+| Light and news | torch and radio with spare batteries, power bank with cable |
+| Tools | pocket knife, lighter or matches in a jar with a lid, rope, sticky tape, tin opener, work gloves, whistle |
+| Paper | copy of identity cards, addresses and telephone numbers, emergency plan, road map, pen and paper |
+| Money | cash in small notes and coins |
 
-**How to store them**
+- **Weight:** pack the bag, put it on and walk with it for half an hour, including the stairs. If that is a struggle, take something out. Water and warmth are the last things to go.
+- **No tins:** too heavy.
+- **Waterproof:** put everything in plastic bags, with a bin bag as a lining in the rucksack.
+- **At the top:** raincoat, lamp, water and medicines.
+- **No wheeled suitcase** if you are going on foot. A pushchair, wheelbarrow or bicycle can help carry the load.
 
-1. Keep the originals in a fireproof or waterproof container.
-2. Ask the institution that issues the document whether you need the original or a certified copy.
-3. Put copies in the grab bag.
-4. Make a digital copy and store it in the cloud, on a portable hard drive or on a USB stick.
-5. Be careful about sharing financial details such as account numbers.
+Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: A plan at home](https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: information booklet Prepare for an emergency](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
 
-Your emergency plan should also be on paper, with a copy held by your contact persons. See the guide on the family emergency plan.
+## If you do not have something
 
-Source: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf)
+| You are missing | Use |
+| --- | --- |
+| Rucksack | a school bag or a pillowcase with two pieces of rope or straps as shoulder straps |
+| Raincoat | a bin bag with holes for head and arms. Never for small children: risk of suffocation |
+| Sleeping bag | two blankets, with newspaper or cardboard under you against the cold ground |
+| Drinking bottle | a rinsed soft drink bottle |
+| Bandage | a clean, washed sheet, cut into strips |
+| Gloves or hat | socks over your hands, a scarf round your head |
+| Torch | your phone in flight mode, a bicycle light |
+| Map | a hand-drawn route with street names, bridges and distances |
+
+Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
 ## Cash
 
-During a power cut, payment terminals and cash machines do not work.
+In a power cut, payment terminals and cash machines do not work. Keep enough cash for about 72 hours, for example 70 euros per adult and 30 euros per child, in small notes and coins. Put part of it in the grab bag and keep part at home. What to do if it lasts for weeks is explained in [documents and money](/en/app/gids/documenten-en-geld/).
 
-- Keep a little cash ready to buy basic necessities if you can no longer pay electronically or withdraw money: enough for about 72 hours, for example 70 euros per adult and 30 euros per child.
-- Use small notes, in different denominations.
-- Do not keep large amounts at home. Keep the cash in a safe place.
-- Put some in the grab bag and keep some with the supply at home.
-- Pay with cash from time to time and also keep other means of payment.
-
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Denk vooruit: information booklet Prepare for an emergency](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Financial Preparedness](https://www.ready.gov/financial-preparedness) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Children
 
-**In the bag, per child**
+- Nappies and baby wipes for 3 days, a bin bag, nappy rash cream.
+- Baby food, bottles and water. How to prepare bottles safely without electricity is explained in [feeding a baby in an emergency](/en/app/gids/babyvoeding-in-nood/).
+- Two full sets of clothing: children are the first to get wet.
+- The vaccination booklet and the medicines they need.
+- A cuddly toy or small toy that they choose themselves, a pack of cards, paper and pencils.
+- A baby sling or back carrier: a pushchair cannot get over rubble or stairs.
+- A card in the coat pocket with the child's name, the parents' names and the meeting place.
 
-- The health or vaccination booklet.
-- Nappies.
-- Spare clothing.
-- Special baby food, if needed.
-- A few toys. Let the child choose a small toy or cuddly toy themselves, or something else that makes them feel safe or calm.
-
-**Additions**
-
-- Formula powder, disposable nappies and baby wipes, the medicines your children need.
-- Bottles and nappy rash cream; books, games and puzzles.
-
-Involve children in putting together the emergency kit.
+From about 6 years old, a child carries their own small rucksack with water, jumper, biscuit and cuddly toy. Let them pack it themselves.
 
 Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: A plan for those who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
-## Older people
+## Older people and people with disabilities
 
-For older people, also include:
-
-- Prescription medicines for several days.
-- A list of all medicines, the dosage and any allergies.
+- Medicines for several days, with a list of all medicines as prescribed and any allergies.
 - Extra glasses, contact lenses, hearing aids and batteries.
 - A reserve supply of oxygen, if you use it.
 - A list with the type and serial number of medical devices, with any operating instructions.
-- Copies of insurance cards.
-- Contact details of doctors, family or friends who should be notified if you are injured, on a list in waterproof packaging.
-- Food, water, a collar with name tag and medical records for a service or assistance dog.
-
-Ask your GP or pharmacist for a medication list and put it with your important documents. In the case of dementia: take a pillow and blanket or other familiar objects.
-
-Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [National Crisis Center: A plan for those who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help)
-
-## People with a disability
-
-Add to the basic list what is essential for you, for example medicines or aids. Think of alternative ways to communicate with others, even if you have no phone or internet. Also think of spare batteries, rechargeable batteries and chargers for technical aids, mobility aids, a medication plan and a supply of medicines, food and water for an assistance animal, a list of emergency contacts and an emergency card with information about illnesses, allergies, aids and how you communicate.
-
-Per disability:
+- Names and addresses of doctor, pharmacy and family, on paper.
 
 | Situation | Extra in the kit |
 | --- | --- |
-| Deaf or hard of hearing | extra batteries for the hearing aid; pen and paper; a battery-powered lantern so that you can sign or lip-read in the dark; a weather radio with a text display and light signal |
-| Blind or partially sighted | emergency supplies marked in braille or large print; a list of the items on a USB stick or as an audio file; communication devices such as a braille or deafblind device |
-| Speech disability | a plan for taking or replacing your communication device; laminated cards with phrases or pictograms |
-| Intellectual or developmental disability | charged devices with videos and activities; spare chargers; sheets and rope or a small pop-up tent to limit stimuli; noise-cancelling headphones; familiar snacks |
-| Mobility disability | if possible a lightweight manual wheelchair as a backup to an electric one; an extra battery for an electric wheelchair or other aids, always charged; a puncture repair kit or tyre sealant and possibly an inner tube; a portable pump; an extra cane or walker; an extra seat cushion if you need it for your skin or balance |
+| Deaf or hard of hearing | extra batteries for the hearing aid; pen and paper; a lamp so that you can sign or lip-read in the dark |
+| Blind or partially sighted | a spare cane; items marked with braille, large letters or a rubber band |
+| Speech impairment | cards with sentences or pictograms, for when the battery of your device is flat |
+| Learning disability or autism | a familiar object, familiar snacks, noise-reducing headphones, a sheet to screen off stimuli |
+| Reduced mobility | a lightweight manual wheelchair as a spare; puncture repair kit and pump; an extra stick; a seat cushion |
+| Dementia | a pillow, blanket or other familiar object; a card with name and contact person in the clothing |
 
-Keep aids such as a white cane in a fixed place, so that you can find them quickly, and have an alternative if needed.
-
-Source: [National Crisis Center: A plan for those who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [National Crisis Center: A plan for those who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Pets
 
-**With the bag, per animal**
+- Carrier or cage for each animal, lead and collar with name tag.
+- Food for 3 days, a bowl and water: allow about 50 ml per kilogram of body weight per day.
+- Pet passport or vaccination booklet, medicines, a photo of you together with your animal.
+- Poo bags, newspaper, a familiar blanket.
 
-- Medicines or a medication list.
-- Pet passport, vaccination booklet and contact details of your vet.
-- A recent photo of you together with your animal.
-- Two food and water bowls and some food.
-- Poo bags.
-- A few toys.
-- Collar or harness and lead.
-- Near the backpack: a transport cage or travel basket suited to your animal. For exotic animals: make sure you can transport them safely and take the necessary equipment.
-
-**Also useful**
-
-- A spare lead, collar and name tag.
-- Copies of registration and other documents in a waterproof container and digitally.
-- Cat litter and litter tray, newspapers, kitchen roll, bin bags.
-- Familiar items such as a blanket.
-- Two kits: a large one for at home and a light one for when you have to evacuate.
-
-For drinking water, allow about 50 ml per kilogram of body weight per day. More in the guide on animals.
+There is more in [animals](/en/app/gids/dieren/).
 
 Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Save your animal in a disaster](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
 
 ## In the car
 
-In emergencies you may be stuck in traffic for a long time. Keep in the car:
+- 2 litres of water per person and food that does not spoil. Only fill bottles three-quarters full: water expands when it freezes.
+- Blankets, warm clothing and gloves; keep one blanket in the car in summer too.
+- Torch, first aid kit, warning triangle, high-visibility vests, jump leads.
+- A road map on paper and a mobile phone charger for the car.
+- In winter an ice scraper, a shovel and some sand. In summer a sunshade and extra water.
 
-- Small bottles of water and non-perishable food, for example cereal bars, in the glove compartment or the boot.
-- First aid kit with instructions.
-- A torch, preferably wind-up; otherwise spare batteries.
-- Jump leads.
-- A GPS device or road maps.
-- Accident report form.
-- High-visibility vests for all passengers.
-- A warning triangle.
-- Games to keep children occupied.
+Keep the tank at least half full: pumps do not work without electricity.
 
-- A mobile phone charger for the car.
+Source: [National Crisis Center: An emergency kit on location](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-site) · [National Crisis Center: Cold wave](https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-In winter: blankets, gloves, warm clothing and boots, an ice scraper and some sand. During a cold wave, also a small bottle of water and hot drinks for when you are stuck.
+## At work or at school
 
-In summer: sunglasses, extra small bottles of water, a sunshade.
-
-Keep the tank full: that way you stay mobile if the fuel supply fails.
-
-Source: [National Crisis Center: An emergency kit on location](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-site) · [National Crisis Center: Cold wave](https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## At work, at school and in buildings with many people
-
-An emergency can strike when you are not at home. Stay where you are until you know for sure that it is safe to go home.
-
-**For yourself.** Keep a small emergency supply at work, for example a bottle of water, a warm jumper and a blanket. Be prepared to stay there for at least 24 hours: put food, water, medicines and comfortable walking shoes in a bag you can grab and go.
-
-**For the person in charge of a school, company, shop, hospital, crèche or sports hall.** Pay extra attention to:
-
-- A basic supply of bottled water and long-life food.
-- A basic medicine cabinet.
-- Iodine tablets. An organisation can collect a supply free of charge from the pharmacy in advance.
-- A few torches, candles and lighters or matches.
-- A battery-powered radio.
-- A few blankets.
-
-An internal emergency plan is useful and sometimes mandatory. Keep it up to date and practise it regularly.
+Expect to have to stay there for at least 24 hours. Keep a bottle of water, a jumper, a blanket, some food, your medicines for a day and sturdy walking shoes there. With those shoes and a paper map you can also get home on foot: see [travelling on foot](/en/app/gids/te-voet-onderweg/).
 
 Source: [National Crisis Center: An emergency kit on location](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-site) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
 
-## A kit for a whole building
+## Where to keep the bag
 
-In a block of flats, student accommodation or other form of shared living, you can put together an emergency kit jointly instead of per household unit, for example in a cellar or communal area. Agree who has the keys and who has access to the water supply, gas tap and electricity meters.
+- [ ] By the door, with the keys. Everyone knows where it is and who takes it.
+- [ ] For each bag, a list of what still has to go in at the last moment: medicines, glasses, phone.
+- [ ] Check every six months: water, food, batteries, medicines, the children's clothing sizes.
+- [ ] Different clothing in summer and winter.
+- [ ] Taken on a walk once.
 
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
-
-## Grab bag checklist
-
-- [ ] Copy of identity card, driving licence, insurance.
-- [ ] Emergency plan or list of telephone numbers and addresses on paper, with the agreed meeting place.
-- [ ] Pen and paper.
-- [ ] Cash for about 72 hours, in small denominations.
-- [ ] About one litre of water per person.
-- [ ] Biscuits, energy bars or nuts.
-- [ ] Small first aid kit.
-- [ ] Medication for at least three days and a medication list.
-- [ ] Personal care products and sanitary towels.
-- [ ] Pocket knife and whistle.
-- [ ] Charged power bank and mobile phone charger.
-- [ ] Warm clothing, rainwear, sturdy shoes, spare clothing.
-- [ ] Per child: health booklet, nappies, clothing, baby food, toy or cuddly toy.
-- [ ] Per pet: papers, photo, food, bowls, lead, transport cage.
-- [ ] Aids and spare batteries for those who need them.
-- [ ] House keys in a fixed place by the door.
-- [ ] Check in the diary, every six months.
-
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [Denk vooruit: Put together your emergency kit](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Denk vooruit: Put together your emergency kit](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
