@@ -65,6 +65,11 @@ test('index: bouwen, lezen en zoeken geven dezelfde plaatsen terug', () => {
   assert.equal(zoek(ix, '').treffers.length, 0);
 });
 
+test('een gewoon woord is geen tikfout van een vakwoord', { skip: !existsSync('dist/app/vraag/index.bin') && 'eerst npm run build' }, () => {
+  const ix = leesIndex(new Uint8Array(readFileSync('dist/app/vraag/index.bin')));
+  assert.ok(!zoek(ix, 'hoe blijf ik warm zonder verwarming').termen.has(stam('radio', 'nl'))); // zonder, zender
+});
+
 test('laag 2: getallen met eenheid', () => {
   assert.deepEqual(getallen('1.500 watt, twee liter, 4,0 °C en 12:30', 'nl'), [
     { getal: '1500', eenheid: 'w' }, { getal: '2', eenheid: 'l' }, { getal: '4', eenheid: 'graden' }, { getal: '12', eenheid: '' }, { getal: '30', eenheid: '' }]);

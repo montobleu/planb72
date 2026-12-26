@@ -180,7 +180,8 @@ const past = (p: Patroon, w: Woord, taal: Taal) =>
   p.begin ? w.ruw.startsWith(p.ruw)
     : p.stam === w.stam
       || (SAMENGESTELD[taal] && p.ruw.length >= 5 && w.ruw.length >= p.ruw.length + 3 && w.ruw.endsWith(p.ruw))
-      || (p.stam.length >= 6 && p.stam[0] === w.stam[0] && afstand(p.stam, w.stam, 1) <= 1);
+      // Een tikfout, maar geen gewoon woord dat er toevallig op lijkt (zonder is geen zender).
+      || (p.stam.length >= 6 && !STOP[taal].has(w.ruw) && p.stam[0] === w.stam[0] && afstand(p.stam, w.stam, 1) <= 1);
 
 type Woord = { ruw: string; stam: string };
 const ontleed = (vraag: string, taal: Taal): Woord[] => woorden(vraag).map((ruw) => ({ ruw, stam: stam(ruw, taal) }));
