@@ -159,6 +159,6 @@ In a raft, a dinghy or on a floating hull, the order is: protection, being found
 8. **Food.** Eat nothing if you have no drinking water, certainly no fish or meat: that costs fluid.
 9. Never wind a fishing line round your hand and do not tie it to the raft.
 
-**Going ashore.** Do it in daylight. Look for a flat beach out of the wind, with little surf. Keep clothing, shoes and life jacket on. Wait between two waves and let your raft drift ahead of you. Rocks, steep walls and high surf are more dangerous than another night at sea.
+**Going ashore.** Do it in daylight. Look for a flat beach out of the wind, with little surf. Keep clothing, shoes and life jacket on. Let the sea anchor trail behind the raft so that it does not turn broadside. Stay in the raft until it touches the bottom, then get out quickly and pull it up the beach. Rocks, steep walls and high surf are more dangerous than another night at sea.
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

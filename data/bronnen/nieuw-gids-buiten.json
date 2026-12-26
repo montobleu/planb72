@@ -208,6 +208,22 @@
     "opmerking": "Gebruikt in gidsen: bergen-en-lawines, kust-zee-en-op-het-water. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-nwsstof",
+    "naam": "US National Weather Service: Dust Storms",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/wind-dust-storm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: hitte-en-droogte-buiten. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-vrtijs",
     "naam": "VRT NWS: Brandweer over door het ijs zakken",
     "eigenaar": "VRT",
@@ -352,6 +368,22 @@
     "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-niosh",
+    "naam": "NIOSH: Heat Stress Recommendations",
+    "eigenaar": "CDC/NIOSH",
+    "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: hitte-en-droogte-buiten. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-gc",
     "naam": "National Park Service: Hike Smart",
     "eigenaar": "National Park Service",
@@ -365,7 +397,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg, hitte-en-droogte-buiten. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-nsw",

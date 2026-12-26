@@ -159,6 +159,6 @@ In einer Rettungsinsel, einem Beiboot oder auf einem treibenden Rumpf ist die Re
 8. **Essen.** Essen Sie nichts, wenn Sie kein Trinkwasser haben, vor allem keinen Fisch und kein Fleisch: Das kostet Flüssigkeit.
 9. Wickeln Sie nie eine Angelschnur um die Hand und binden Sie sie nicht an der Rettungsinsel fest.
 
-**An Land gehen.** Tun Sie es bei Tageslicht. Suchen Sie einen flachen, windabgewandten Strand mit wenig Brandung. Behalten Sie Kleidung, Schuhe und Weste an. Warten Sie zwischen zwei Wellen und lassen Sie die Rettungsinsel vor sich hertreiben. Felsen, steile Wände und hohe Brandung sind gefährlicher als noch eine Nacht auf See.
+**An Land gehen.** Tun Sie es bei Tageslicht. Suchen Sie einen flachen, windabgewandten Strand mit wenig Brandung. Behalten Sie Kleidung, Schuhe und Weste an. Lassen Sie den Treibanker hinter der Rettungsinsel hängen, dann schlägt sie nicht quer. Bleiben Sie darin, bis sie den Grund berührt, steigen Sie dann schnell aus und ziehen Sie sie auf den Strand. Felsen, steile Wände und hohe Brandung sind gefährlicher als noch eine Nacht auf See.
 
 Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

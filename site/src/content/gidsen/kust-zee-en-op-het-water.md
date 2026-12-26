@@ -157,6 +157,6 @@ Ben je in een vlot, sloep of op een drijvende romp, dan is de volgorde: bescherm
 8. **Eten.** Eet niets als je geen drinkwater hebt, zeker geen vis of vlees: dat kost vocht.
 9. Draai nooit een vislijn om je hand en maak ze niet vast aan het vlot.
 
-**Aan land gaan.** Doe het bij daglicht. Zoek een vlak strand uit de wind, met weinig branding. Hou kleding, schoenen en vest aan. Wacht tussen twee golven en laat je vlot voor je aandrijven. Rotsen, steile wanden en hoge branding zijn gevaarlijker dan nog een nacht op zee.
+**Aan land gaan.** Doe het bij daglicht. Zoek een vlak strand uit de wind, met weinig branding. Hou kleding, schoenen en vest aan. Laat het drijfanker achter het vlot hangen, dan slaat het niet dwars. Blijf in het vlot tot het de grond raakt, stap dan snel uit en trek het op het strand. Rotsen, steile wanden en hoge branding zijn gevaarlijker dan nog een nacht op zee.
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

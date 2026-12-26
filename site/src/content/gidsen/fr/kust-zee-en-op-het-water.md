@@ -159,6 +159,6 @@ Dans un radeau, un canot ou sur une coque qui flotte, l'ordre est : protection, 
 8. **Nourriture.** Ne mangez rien si vous n'avez pas d'eau potable, surtout ni poisson ni viande : cela coûte du liquide.
 9. N'enroulez jamais une ligne de pêche autour de la main et ne l'attachez pas au radeau.
 
-**Aborder à terre.** Faites-le de jour. Cherchez une plage plate, sous le vent, avec peu de ressac. Gardez vêtements, chaussures et gilet. Attendez entre deux vagues et laissez le radeau aller devant vous. Rochers, parois abruptes et fort ressac sont plus dangereux qu'une nuit de plus en mer.
+**Aborder à terre.** Faites-le de jour. Cherchez une plage plate, sous le vent, avec peu de ressac. Gardez vêtements, chaussures et gilet. Laissez traîner l'ancre flottante derrière le radeau pour qu'il ne se mette pas en travers. Restez dedans jusqu'à ce qu'il touche le fond, puis sortez vite et tirez-le sur la plage. Rochers, parois abruptes et fort ressac sont plus dangereux qu'une nuit de plus en mer.
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
