@@ -97,7 +97,10 @@ export const ankers: maplibregl.LayerSpecification[] = ANKERS.map((id) => ({ id,
 export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   const sat = new Bronnen(o.pakketten, o.lokaal, 'satelliet');
   const dem = new Bronnen(o.pakketten, o.lokaal, 'hoogte');
-  let stand: Stand = { modus: 'kaart', relief: false, kleuren: false, lijnen: false };
+  let gekozen: Stand = { modus: 'kaart', relief: false, kleuren: false, lijnen: false };
+  /** Wat er getekend wordt: de keuze, zonder de soorten die voor het beeld ontbreken (zie volgBeeld). */
+  let stand: Stand = gekozen;
+  let mist: Soort[] = [];
   let interval = 0;
   const vectorlagen = new Set<string>(); // pakketten die al namen over het beeld hebben
 
@@ -136,8 +139,8 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   }
 
   /** Laadt de tegels rond een gebied op één zoomniveau en geeft een functie die er de hoogte uit leest. */
-  async function lezer(w: number, s: number, e: number, n: number, zoom: number) {
-    for (let z = Math.min(dem.maxzoom, Math.max(MINZOOM, zoom)); z >= MINZOOM; z--) {
+  async function lezer(w: number, s: number, e: number, n: number, zoom: number, minst = MINZOOM) {
+    for (let z = Math.min(dem.maxzoom, Math.max(MINZOOM, zoom)); z >= minst; z--) {
       const a = tegelVan(w, n, z), b = tegelVan(e, s, z);
       const tegels = new Map<string, Hoogtetegel>();
       const werk: Promise<void>[] = [];
@@ -159,7 +162,7 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   /** Hoogte op een punt en hoger terrein binnen 3 km; null als er geen gegevens zijn. */
   async function omgeving(lon: number, lat: number) {
     const dLat = 3100 / 111320, dLon = dLat / Math.cos((lat * Math.PI) / 180);
-    const h = await lezer(lon - dLon, lat - dLat, lon + dLon, lat + dLat, dem.maxzoom);
+    const h = await lezer(lon - dLon, lat - dLat, lon + dLon, lat + dLat, dem.maxzoom, 11); // grover zegt niets over dit punt
     return h ? zoekHoger(lon, lat, h) : null;
   }
 
@@ -263,12 +266,16 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   async function volgBeeld() {
     const nr = ++beurt;
     const c = kaart.getCenter();
-    const metHoogte = stand.relief || stand.kleuren || stand.lijnen;
+    const metHoogte = gekozen.relief || gekozen.kleuren || gekozen.lijnen;
     const uit: Parameters<NonNullable<Opties['bijStand']>>[0] = { ontbreekt: [] };
-    if (metHoogte) {
+    if (metHoogte && !(await dem.dekt(c.lng, c.lat, kaart.getZoom() - 1))) uit.ontbreekt.push('hoogte');
+    if (gekozen.modus !== 'kaart' && !(await sat.dekt(c.lng, c.lat, kaart.getZoom()))) uit.ontbreekt.push('satelliet');
+    if (nr !== beurt) return;
+    // Ontbreekt een pakket, dan de gewone kaart en geen grove uitvergroting van een tegel van ver weg.
+    if (uit.ontbreekt.join() !== mist.join()) { mist = uit.ontbreekt; pasToe(); }
+    if (metHoogte && !mist.includes('hoogte')) {
       const b = kaart.getBounds();
-      const z = Math.floor(kaart.getZoom()) - 1;
-      const h = await lezer(b.getWest(), b.getSouth(), b.getEast(), b.getNorth(), z);
+      const h = await lezer(b.getWest(), b.getSouth(), b.getEast(), b.getNorth(), Math.floor(kaart.getZoom()) - 1);
       if (nr !== beurt) return;
       const waarden: number[] = [];
       if (h) for (let i = 0; i < 32; i++) for (let j = 0; j < 32; j++) {
@@ -283,14 +290,6 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
         uit.interval = kiesInterval(r[1] - r[0], kaart.getZoom());
         if (stand.lijnen) zetLijnen(uit.interval);
       }
-      const er = await dem.dekt(c.lng, c.lat, z);
-      if (nr !== beurt) return;
-      if (!er) uit.ontbreekt.push('hoogte');
-    }
-    if (stand.modus !== 'kaart') {
-      const er = await sat.dekt(c.lng, c.lat, kaart.getZoom());
-      if (nr !== beurt) return;
-      if (!er) uit.ontbreekt.push('satelliet');
     }
     o.bijStand?.(uit);
   }
@@ -298,19 +297,25 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   addEventListener('online', volgBeeld);
   addEventListener('offline', volgBeeld);
 
+  function pasToe() {
+    const h = !mist.includes('hoogte');
+    stand = { modus: mist.includes('satelliet') ? 'kaart' : gekozen.modus, relief: h && gekozen.relief, kleuren: h && gekozen.kleuren, lijnen: h && gekozen.lijnen };
+    zetSatelliet();
+    zetHoogte();
+    zetNamen();
+    if (kaart.getLayer('pb72-lijn')) {
+      const op = stand.modus !== 'kaart';
+      kaart.setPaintProperty('pb72-lijn', 'line-color', lijnkleur(op));
+      kaart.setPaintProperty('pb72-lijn-tekst', 'text-color', lijnkleur(op));
+      kaart.setPaintProperty('pb72-lijn-tekst', 'text-halo-color', donker(op) ? '#14100a' : '#ffffff');
+    }
+  }
+
   return {
     /** Nieuwe stand toepassen; alleen wat aanstaat, wordt geladen. */
     zet(nieuw: Partial<Stand>) {
-      stand = { ...stand, ...nieuw };
-      zetSatelliet();
-      zetHoogte();
-      zetNamen();
-      if (kaart.getLayer('pb72-lijn')) {
-        const op = stand.modus !== 'kaart';
-        kaart.setPaintProperty('pb72-lijn', 'line-color', lijnkleur(op));
-        kaart.setPaintProperty('pb72-lijn-tekst', 'text-color', lijnkleur(op));
-        kaart.setPaintProperty('pb72-lijn-tekst', 'text-halo-color', donker(op) ? '#14100a' : '#ffffff');
-      }
+      gekozen = { ...gekozen, ...nieuw };
+      pasToe();
       return volgBeeld();
     },
     /** lib/straatniveau.ts voegde een pakket toe of haalde er een weg. */
