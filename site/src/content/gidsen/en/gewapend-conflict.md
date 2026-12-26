@@ -50,7 +50,7 @@ Decide early. People who wait until the fighting starts leave at the most danger
 | Your home is next to a military target, bridge, station or fuel depot | at least move to another neighbourhood |
 | You have water, food, warmth and a good basement, and the front is far away | staying is possible, with a plan for leaving |
 
-Keep your go-bag ready and leave a note saying when you left and where you were going. How to leave is explained in the guide [Evacuating](/en/app/gids/evacuatie/).
+Keep your grab bag ready and leave a note saying when you left and where you were going. How to leave is explained in the guide [Evacuating](/en/app/gids/evacuatie/).
 
 Source: [National Crisis Center: International armed conflict](https://crisiscenter.be/en/risks-belgium/security-risks/international-armed-conflict-iac) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info: in the combat area](https://dovidka.info/en/in-the-combat-area/) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
@@ -199,7 +199,7 @@ Source: [ICRC: the rules of war](https://www.icrc.org/en/document/ihl-rules-of-w
 
 - [ ] I know the best shelter at home, at work and at school, and a second one.
 - [ ] The basement has 2 clear exits, water, a toilet, light, a radio and warm blankets.
-- [ ] Papers, money and telephone numbers are in the go-bag and on my body.
+- [ ] Papers, money and telephone numbers are in the grab bag and on my body.
 - [ ] We know when we will leave and by which route.
 - [ ] The children know the rule for unknown objects.
 - [ ] There are no photos of soldiers or impacts on my phone.

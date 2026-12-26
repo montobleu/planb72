@@ -5,7 +5,7 @@ kort: "Tension is rising, there is fighting nearby or you live in an area at war
 stappen:
   - "If an alarm sounds or you hear impacts: take shelter at once below ground, or in an inner room with at least two walls between you and the outside."
   - "Listen to a battery-powered radio and follow only the instructions of the authorities and the emergency services."
-  - "Put your go-bag, papers, medicines and cash ready by the door."
+  - "Put your grab bag, papers, medicines and cash ready by the door."
   - "Store water while there is pressure in the pipes and charge everything while there is power."
   - "Agree with your family on a shelter, a meeting point and a contact person outside the region."
   - "Decide early whether to leave. Leave in daylight, along roads that others use and the authorities recommend."

@@ -57,7 +57,7 @@ Source: [National Crisis Center: Explosion of explosive substances](https://cris
 ## Prepare
 
 - Know 2 exits and the stairs, at home and at work.
-- Keep a whistle and a torch next to your bed and in your go-bag.
+- Keep a whistle and a torch next to your bed and in your grab bag.
 - Know where to turn off the gas, water and electricity.
 - At work, put up a sheet next to the telephone with the questions to ask during a bomb threat, see below.
 - If you live near a company that handles hazardous substances, read the card [Chemical cloud](/en/app/wat-nu/chemisch/).

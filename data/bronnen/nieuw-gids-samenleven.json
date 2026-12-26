@@ -1,5 +1,21 @@
 [
   {
+    "id": "sl-vlaanderen-overlijdensaangifte",
+    "naam": "Vlaanderen: overlijdensaangifte",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/overlijdensaangifte",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
     "id": "sl-american-academy-of-pediatrics-je-kinderen-terugvinden-na-ee",
     "naam": "American Academy of Pediatrics: je kinderen terugvinden na een ramp",
     "eigenaar": "American Academy of Pediatrics",
@@ -32,6 +48,22 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/mijnen-en-munitie, gidsen/veiligheid-en-inbraak, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-belgium-be-begraven",
+    "naam": "Belgium.be: begraven",
+    "eigenaar": "Belgium.be",
+    "url": "https://www.belgium.be/nl/familie/overlijden/begraven",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-besafe-omzendbrief-buurtinformatienetwerken",
@@ -114,6 +146,22 @@
     "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
   },
   {
+    "id": "sl-fema-cert-handboek-zoeken-en-redden",
+    "naam": "FEMA: CERT-handboek, zoeken en redden",
+    "eigenaar": "FEMA",
+    "url": "https://www.cert-la.com/downloads/manuals/CERT_PM_Unit5_Jan2011.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren."
+  },
+  {
     "id": "sl-icrc-humanitaire-corridors",
     "naam": "ICRC: humanitaire corridors",
     "eigenaar": "ICRC",
@@ -129,6 +177,22 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-marie-curie-zorg-na-het-overlijden",
+    "naam": "Marie Curie: zorg na het overlijden",
+    "eigenaar": "Marie Curie",
+    "url": "https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-ready-gov-cyberveiligheid",
@@ -176,7 +240,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/veiligheid-en-inbraak."
   },
   {
     "id": "sl-nederlandse-defensie-explosief-of-verdacht-pakketje",
@@ -388,6 +452,22 @@
     "opmerking": "Gebruikt in: gidsen/desinformatie."
   },
   {
+    "id": "sl-canadian-virtual-hospice-zorg-voor-het-lichaam",
+    "naam": "Canadian Virtual Hospice: zorg voor het lichaam",
+    "eigenaar": "Canadian Virtual Hospice",
+    "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
     "id": "sl-nationaal-crisiscentrum-hybride-dreigingen",
     "naam": "Nationaal Crisiscentrum: Hybride dreigingen",
     "eigenaar": "Nationaal Crisiscentrum",
@@ -453,6 +533,22 @@
     "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
   },
   {
+    "id": "sl-vlaanderen-gemeentelijke-vrijwilligerskorpsen",
+    "naam": "Vlaanderen: gemeentelijke vrijwilligerskorpsen",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/lokaal-bestuur/gemeentelijke-vrijwilligerskorpsen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren."
+  },
+  {
     "id": "sl-libanees-leger-waarschuwingstekens",
     "naam": "Libanees leger: waarschuwingstekens",
     "eigenaar": "Libanees leger",
@@ -514,7 +610,23 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie."
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-nederlands-jeugdinstituut-verlies-en-rouw-in-het-gezin",
+    "naam": "Nederlands Jeugdinstituut: verlies en rouw in het gezin",
+    "eigenaar": "Nederlands Jeugdinstituut",
+    "url": "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-vrt-nws-oproep-van-de-politie-over-obussen",
@@ -563,6 +675,22 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-vlaanderen-regelingen-bij-een-overlijden",
+    "naam": "Vlaanderen: regelingen bij een overlijden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/regelingen-bij-een-overlijden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-protectuk-run-hide-tell",
@@ -614,6 +742,22 @@
     "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
   },
   {
+    "id": "sl-nhs-wirral-de-laatste-dagen-voor-familie",
+    "naam": "NHS Wirral: de laatste dagen, voor familie",
+    "eigenaar": "NHS Wirral",
+    "url": "https://www.wchc.nhs.uk/?p=28722",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
     "id": "sl-britse-overheid-community-emergency-plan-toolkit",
     "naam": "Britse overheid: Community Emergency Plan Toolkit",
     "eigenaar": "Britse overheid",
@@ -627,7 +771,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie."
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/desinformatie."
   },
   {
     "id": "sl-vrt-nws-desinformatie-met-ai",
@@ -661,6 +805,22 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-uz-leuven-kinderen-betrekken-bij-afscheid",
+    "naam": "UZ Leuven: kinderen betrekken bij afscheid",
+    "eigenaar": "UZ Leuven",
+    "url": "https://uzleuven.be/nl/brochure/701659",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-fod-justitie-verboden-wapens",
@@ -711,6 +871,22 @@
     "opmerking": "Gebruikt in: scenarios/aanslag."
   },
   {
+    "id": "sl-vrt-nws-wat-mag-en-moet-als-iemand-sterft",
+    "naam": "VRT NWS: wat mag en moet als iemand sterft",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
     "id": "sl-protectuk-aanval-met-wapens",
     "naam": "ProtectUK: aanval met wapens",
     "eigenaar": "ProtectUK",
@@ -743,6 +919,22 @@
     "opmerking": "Gebruikt in: gidsen/desinformatie."
   },
   {
+    "id": "sl-who-en-rode-kruis-gezondheidsrisico-van-overledenen",
+    "naam": "WHO en Rode Kruis: gezondheidsrisico van overledenen",
+    "eigenaar": "WHO en Rode Kruis",
+    "url": "https://www.who.int/news/item/15-09-2023-dead-bodies-from-natural-disasters-and-conflict-do-not-generally-pose-health-risks--red-cross-and-who-say",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
     "id": "sl-who-vragen-over-overledenen-na-een-ramp",
     "naam": "WHO: vragen over overledenen na een ramp",
     "eigenaar": "WHO",
@@ -756,7 +948,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie."
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis."
   },
   {
     "id": "sl-dovidka-info-winter-zonder-stroom-gas-en-water",
