@@ -9,7 +9,7 @@ const taal = taalVan(Astro.params);
 const t = APP[taal].eerstehulp;
 const onderwerpen = await inhoud('eerstehulp', taal);
 ---
-<App taal={taal} titel={t.titel} tab="meer">
+<App taal={taal} titel={t.titel} tab="eerstehulp">
   <h1>{t.titel}</h1>
   <Filter taal={taal} soort="onderwerp" />
   {onderwerpen.length > 0 ? (

@@ -12,7 +12,7 @@ import { APP } from '../i18n/app';
 interface Props {
   taal: Taal;
   titel: string;
-  tab?: 'start' | 'watnu' | 'kaart' | 'nummers' | 'meer';
+  tab?: 'start' | 'gidsen' | 'kaart' | 'eerstehulp' | 'meer';
   volledig?: boolean;
   zoekbaar?: boolean;
   /** De offline-pagina wordt voor elke ontbrekende pagina getoond en mag dus niet doorverwijzen. */
@@ -25,9 +25,9 @@ const basis = Astro.site ?? new URL('https://planb72.org');
 const pagina = Astro.url.pathname.replace(/^\/(fr|de|en)(?=\/)/, '');
 const tabs = [
   ['start', '/app/', t.tabs.start, 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z'],
-  ['watnu', '/app/wat-nu/', t.tabs.watnu, 'M12 4 2.8 19.5h18.4zM12 10v4.5M12 17v.01'],
+  ['gidsen', '/app/gidsen/', t.tabs.gidsen, 'M12 6.5C10 5 7 4.5 4 5v13.5c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V20'],
   ['kaart', '/app/kaart/', t.tabs.kaart, 'M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21zM12 7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z'],
-  ['nummers', '/app/noodnummers/', t.tabs.nummers, 'M6.5 3.5h3l1.6 4.2-2.1 1.5a12 12 0 0 0 5.8 5.8l1.5-2.1 4.2 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z'],
+  ['eerstehulp', '/app/eerste-hulp/', t.tabs.eerstehulp, 'M9 4h6v5h5v6h-5v5H9v-5H4V9h5z'],
   ['meer', '/app/meer/', t.tabs.meer, 'M4 7h16M4 12h16M4 17h16'],
 ] as const;
 ---

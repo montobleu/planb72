@@ -2,7 +2,8 @@
 import App from '../../../layouts/App.astro';
 import { landenVoor } from '../../../lib/data';
 import Tegels from '../../../components/Tegels.astro';
-import Veelvoorkomend from '../../../components/Veelvoorkomend.astro';
+import Behoeften from '../../../components/Behoeften.astro';
+import { BEHOEFTE } from '../../../i18n/behoeften';
 import { MENU, START, tegels } from '../../../i18n/menu';
 import { APP } from '../../../i18n/app';
 import { TALEN, TAALNAMEN, pad, taalPaden, taalVan } from '../../../i18n/talen';
@@ -14,9 +15,9 @@ const tl = APP[taal].landen;
 const m = MENU[taal].start;
 ---
 <App taal={taal} titel={t.titel} tab="start">
-  <h1>{m.kop}</h1>
+  <h1>{BEHOEFTE[taal].kop}</h1>
   <button type="button" class="zoekregel" commandfor="zoekvenster" command="show-modal" data-zoekknop>{m.zoek}</button>
-  <div class="veel"><Veelvoorkomend taal={taal} /></div>
+  <Behoeften taal={taal} />
 
   <h2 class="sectiekop">{m.nu}</h2>
   <Tegels taal={taal} items={tegels(taal, START.nu)} vier />
@@ -39,7 +40,6 @@ const m = MENU[taal].start;
   </nav>
 </App>
 <style>
-  .veel { margin-top: 12px; }
   .zoekregel { max-inline-size: none; }
 </style>
 <script>

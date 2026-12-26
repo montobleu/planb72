@@ -17,7 +17,7 @@ const nl = {
     netTitel: 'Verbinding en pakket',
     netStatus: 'Status',
     hoofdmenu: 'Hoofdmenu app',
-    tabs: { start: 'Start', watnu: 'Wat nu?', kaart: 'Kaart', nummers: 'Nummers', meer: 'Meer' },
+    tabs: { start: 'Start', gidsen: 'Gidsen', kaart: 'Kaart', eerstehulp: 'Eerste hulp', meer: 'Meer' },
     afdrukken: 'Afdrukken',
     bron: 'bron',
   },
@@ -52,8 +52,7 @@ const nl = {
     andereTaal: 'Andere taal',
   },
   watnu: {
-    titel: 'Wat nu?',
-    uitleg: 'Kies de situatie om de eerste handelingen te zien.',
+    titel: 'Situaties',
     alle: 'Alle situaties',
     eerste: 'Eerste stappen',
     vermijden: 'Vermijden',
@@ -62,15 +61,8 @@ const nl = {
     titel: 'Gidsen',
     lead: 'Uitgebreide naslag per onderwerp, samengesteld uit officiële en erkende bronnen.',
     alle: 'Alle gidsen',
-    leeg: 'De gidsen worden samengesteld.',
     lijstTitel: 'Uitgebreide gidsen',
     linksTitel: 'Uitgebreid in de gidsen',
-    modules: {
-      schuilen: 'Schuilen', nucleair: 'Nucleair en straling', voorbereiding: 'Voorbereiden', water: 'Water', voedsel: 'Voedsel',
-      warmte: 'Warmte en koelte', energie: 'Licht en energie', hygiene: 'Hygiëne en sanitair', evacuatie: 'Evacuatie',
-      communicatie: 'Communicatie en alarmering', dieren: 'Dieren', gezondheid: 'Gezondheid', buiten: 'Buiten en onderweg', kinderen: 'Kinderen, onderwijs en bezigheid',
-      vaardigheden: 'Vaardigheden buiten', techniek: 'Woning, techniek en herstel', samenleven: 'Samenleven en veiligheid', conflict: 'Oorlog en conflict',
-    } as Record<string, string>,
   },
   eerstehulp: {
     titel: 'Eerste hulp',
@@ -102,7 +94,7 @@ const nl = {
   meer: {
     titel: 'Meer',
     items: [
-      ['/app/wat-nu/', 'Wat nu?', 'Eerste stappen per situatie'],
+      ['/app/wat-nu/', 'Situaties', 'Uitval, noodweer, schuilen: wat je dan doet'],
       ['/app/kaart/', 'Kaart', 'Ziekenhuizen, politie, brandweer, water, AED'],
       ['/app/noodnummers/', 'Noodnummers', '112, 101, antigif, wachtdiensten'],
       ['/app/route/', 'Route', 'Van A naar B te voet, met de fiets of de auto, zonder internet'],
@@ -414,7 +406,7 @@ const fr: Teksten = {
     netTitel: 'Connexion et paquet',
     netStatus: 'État',
     hoofdmenu: "Menu principal de l'application",
-    tabs: { start: 'Accueil', watnu: 'Que faire ?', kaart: 'Carte', nummers: 'Numéros', meer: 'Plus' },
+    tabs: { start: 'Accueil', gidsen: 'Guides', kaart: 'Carte', eerstehulp: 'Secours', meer: 'Plus' },
     afdrukken: 'Imprimer',
     bron: 'source',
   },
@@ -449,8 +441,7 @@ const fr: Teksten = {
     andereTaal: 'Autre langue',
   },
   watnu: {
-    titel: 'Que faire ?',
-    uitleg: 'Choisissez la situation pour voir les premières mesures.',
+    titel: 'Situations',
     alle: 'Toutes les situations',
     eerste: 'Premières mesures',
     vermijden: 'À éviter',
@@ -459,15 +450,8 @@ const fr: Teksten = {
     titel: 'Guides',
     lead: 'Informations détaillées par sujet, rassemblées à partir de sources officielles et reconnues.',
     alle: 'Tous les guides',
-    leeg: 'Les guides sont en cours de rédaction.',
     lijstTitel: 'Guides détaillés',
     linksTitel: 'Plus de détails dans les guides',
-    modules: {
-      schuilen: "S'abriter", nucleair: 'Nucléaire et radiations', voorbereiding: 'Se préparer', water: 'Eau', voedsel: 'Nourriture',
-      warmte: 'Chaleur et fraîcheur', energie: 'Éclairage et énergie', hygiene: 'Hygiène et sanitaires', evacuatie: 'Évacuation',
-      communicatie: 'Communication et alerte', dieren: 'Animaux', gezondheid: 'Santé', buiten: 'Dehors et en déplacement', kinderen: 'Enfants, apprentissage et occupations',
-      vaardigheden: 'Techniques de plein air', techniek: 'Logement, technique et réparations', samenleven: 'Vivre ensemble et sécurité', conflict: 'Guerre et conflit',
-    },
   },
   eerstehulp: {
     titel: 'Premiers secours',
@@ -498,7 +482,7 @@ const fr: Teksten = {
   meer: {
     titel: 'Plus',
     items: [
-      ['/app/wat-nu/', 'Que faire ?', 'Premières mesures par situation'],
+      ['/app/wat-nu/', 'Situations', 'Pannes, intempéries, abri : que faire'],
       ['/app/kaart/', 'Carte', 'Hôpitaux, police, pompiers, eau, DEA'],
       ['/app/noodnummers/', "Numéros d'urgence", '112, 101, antipoisons, services de garde'],
       ['/app/route/', 'Itinéraire', 'De A à B à pied, à vélo ou en voiture, sans internet'],
@@ -808,7 +792,7 @@ const de: Teksten = {
     netTitel: 'Verbindung und Paket',
     netStatus: 'Status',
     hoofdmenu: 'Hauptmenü der App',
-    tabs: { start: 'Start', watnu: 'Was tun?', kaart: 'Karte', nummers: 'Nummern', meer: 'Mehr' },
+    tabs: { start: 'Start', gidsen: 'Ratgeber', kaart: 'Karte', eerstehulp: 'Erste Hilfe', meer: 'Mehr' },
     afdrukken: 'Drucken',
     bron: 'Quelle',
   },
@@ -843,8 +827,7 @@ const de: Teksten = {
     andereTaal: 'Andere Sprache',
   },
   watnu: {
-    titel: 'Was tun?',
-    uitleg: 'Wählen Sie die Lage, um die ersten Schritte zu sehen.',
+    titel: 'Lagen',
     alle: 'Alle Lagen',
     eerste: 'Erste Schritte',
     vermijden: 'Vermeiden',
@@ -853,15 +836,8 @@ const de: Teksten = {
     titel: 'Ratgeber',
     lead: 'Ausführliche Informationen je Thema, zusammengestellt aus offiziellen und anerkannten Quellen.',
     alle: 'Alle Ratgeber',
-    leeg: 'Die Ratgeber werden zusammengestellt.',
     lijstTitel: 'Ausführliche Ratgeber',
     linksTitel: 'Ausführlich in den Ratgebern',
-    modules: {
-      schuilen: 'Schutz suchen', nucleair: 'Nuklear und Strahlung', voorbereiding: 'Vorsorgen', water: 'Wasser', voedsel: 'Lebensmittel',
-      warmte: 'Wärme und Kühle', energie: 'Licht und Energie', hygiene: 'Hygiene und Sanitär', evacuatie: 'Evakuierung',
-      communicatie: 'Kommunikation und Warnung', dieren: 'Tiere', gezondheid: 'Gesundheit', buiten: 'Draußen und unterwegs', kinderen: 'Kinder, Lernen und Beschäftigung',
-      vaardigheden: 'Fertigkeiten im Freien', techniek: 'Wohnung, Technik und Reparatur', samenleven: 'Zusammenleben und Sicherheit', conflict: 'Krieg und Konflikt',
-    },
   },
   eerstehulp: {
     titel: 'Erste Hilfe',
@@ -895,7 +871,7 @@ const de: Teksten = {
   meer: {
     titel: 'Mehr',
     items: [
-      ['/app/wat-nu/', 'Was tun?', 'Erste Schritte je nach Lage'],
+      ['/app/wat-nu/', 'Lagen', 'Ausfall, Unwetter, Schutz: was Sie dann tun'],
       ['/app/kaart/', 'Karte', 'Krankenhäuser, Polizei, Feuerwehr, Wasser, AED'],
       ['/app/noodnummers/', 'Notrufnummern', '112, 101, Giftnotruf, Bereitschaftsdienste'],
       ['/app/route/', 'Route', 'Von A nach B zu Fuß, mit dem Rad oder dem Auto, ohne Internet'],
@@ -1205,7 +1181,7 @@ const en: Teksten = {
     netTitel: 'Connection and package',
     netStatus: 'Status',
     hoofdmenu: 'App main menu',
-    tabs: { start: 'Home', watnu: 'What now?', kaart: 'Map', nummers: 'Numbers', meer: 'More' },
+    tabs: { start: 'Home', gidsen: 'Guides', kaart: 'Map', eerstehulp: 'First aid', meer: 'More' },
     afdrukken: 'Print',
     bron: 'source',
   },
@@ -1240,8 +1216,7 @@ const en: Teksten = {
     andereTaal: 'Other language',
   },
   watnu: {
-    titel: 'What now?',
-    uitleg: 'Choose the situation to see the first steps.',
+    titel: 'Situations',
     alle: 'All situations',
     eerste: 'First steps',
     vermijden: 'Avoid',
@@ -1250,15 +1225,8 @@ const en: Teksten = {
     titel: 'Guides',
     lead: 'Detailed reference by topic, compiled from official and recognised sources.',
     alle: 'All guides',
-    leeg: 'The guides are being compiled.',
     lijstTitel: 'Detailed guides',
     linksTitel: 'More in the guides',
-    modules: {
-      schuilen: 'Shelter', nucleair: 'Nuclear and radiation', voorbereiding: 'Prepare', water: 'Water', voedsel: 'Food',
-      warmte: 'Heat and cold', energie: 'Light and energy', hygiene: 'Hygiene and sanitation', evacuatie: 'Evacuation',
-      communicatie: 'Communication and alerts', dieren: 'Animals', gezondheid: 'Health', buiten: 'Outdoors and on the move', kinderen: 'Children, learning and activities',
-      vaardigheden: 'Outdoor skills', techniek: 'Home, technology and repair', samenleven: 'Community and safety', conflict: 'War and conflict',
-    },
   },
   eerstehulp: {
     titel: 'First aid',
@@ -1289,7 +1257,7 @@ const en: Teksten = {
   meer: {
     titel: 'More',
     items: [
-      ['/app/wat-nu/', 'What now?', 'First steps for each situation'],
+      ['/app/wat-nu/', 'Situations', 'Outages, severe weather, shelter: what to do'],
       ['/app/kaart/', 'Map', 'Hospitals, police, fire service, water, AED'],
       ['/app/noodnummers/', 'Emergency numbers', '112, 101, poison centre, on-call services'],
       ['/app/route/', 'Route', 'From A to B on foot, by bike or by car, without internet'],

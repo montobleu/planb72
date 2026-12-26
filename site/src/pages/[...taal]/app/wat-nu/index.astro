@@ -11,7 +11,7 @@ const t = APP[taal].watnu;
 const groepen = await situatieGroepen(taal);
 const koppen = MENU[taal].situaties;
 ---
-<App taal={taal} titel={t.titel} tab="watnu">
+<App taal={taal} titel={t.titel} tab="start">
   <h1>{t.titel}</h1>
   <Filter taal={taal} soort="situatie" />
   {groepen.map(({ groep, items }) => (

@@ -1,6 +1,6 @@
 # PlanB72
 
-Gratis, open-source noodbibliotheek voor Europa die volledig werkt zonder internet: wat je moet doen bij een ramp, de noodnummers, een offline kaart met hulpposten en mogelijke schuilplekken, routeplanning op het toestel, en de nucleaire zones per land. De naam verwijst naar het Europese advies om 72 uur zelfredzaam te zijn.
+Gratis, open-source survivalgids voor Europa om op terug te vallen als stroom, internet, winkels, water of zorg dagen tot weken wegvallen. Alles staat op het toestel: gidsen per behoefte, eerste hulp, noodnummers, een offline kaart met hulpposten en mogelijke schuilplekken, routeplanning en de nucleaire zones per land. Wat erin hoort en wat niet, staat in [docs/schrijfwijzer.md](docs/schrijfwijzer.md), deel 0. De naam verwijst naar het Europese advies om 72 uur zelfredzaam te zijn.
 
 **Website:** [planb72.org](https://planb72.org) · **App:** [planb72.org/app](https://planb72.org/app/)
 
@@ -14,8 +14,8 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | --- | --- |
 | Website (start, download, meehelpen, bronnen, status, doneren, over) | gebouwd |
 | Web-app, installeerbaar en offline (service worker) | gebouwd |
-| Wat nu? — 34 scenariokaarten | concept, wacht op nazicht |
-| Gidsen — 79, in 18 rubrieken | concept, wacht op nazicht |
+| Situaties die een hele streek treffen — 18 | concept, wacht op nazicht |
+| Gidsen — 79, ingedeeld naar 12 behoeften | concept, wacht op nazicht |
 | Noodnummers en officiële kanalen België | gebouwd, bronnen gelinkt |
 | Landinfo Nederland, Luxemburg, Frankrijk, Duitsland | concept, wacht op nazicht door een landbeheerder |
 | Kaartlagen en kaartpakketten per land (overzicht, standaard, straatniveau per regio) | gebouwd |

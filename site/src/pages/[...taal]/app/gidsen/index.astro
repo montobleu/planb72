@@ -3,30 +3,26 @@ import App from '../../../../layouts/App.astro';
 import Filter from '../../../../components/Filter.astro';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
-import { inhoud } from '../../../../lib/inhoud';
+import { BEHOEFTE } from '../../../../i18n/behoeften';
+import { perBehoefte } from '../../../../lib/behoeften';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].gidsen;
-const VOLGORDE = ['schuilen', 'nucleair', 'voorbereiding', 'water', 'voedsel', 'warmte', 'energie', 'techniek', 'hygiene', 'gezondheid', 'evacuatie', 'conflict', 'samenleven', 'communicatie', 'dieren', 'kinderen', 'buiten', 'vaardigheden'];
-const gidsen = await inhoud('gidsen', taal);
-const module = (g: (typeof gidsen)[number]) => (g.origineel.data as { module?: string }).module;
+const naam = BEHOEFTE[taal].items;
+const groepen = await perBehoefte(taal);
 ---
-<App taal={taal} titel={t.titel} tab="meer">
+<App taal={taal} titel={t.titel} tab="gidsen">
   <h1>{t.titel}</h1>
   <p class="lead">{t.lead}</p>
   <Filter taal={taal} soort="gids" />
   <div class="onderwerpen">
-  {VOLGORDE.map((id) => {
-    const lijst = gidsen.filter((g) => module(g) === id);
-    return lijst.length > 0 && (
-      <details class="onderwerp" id={id} data-groep={t.modules[id]}>
-        <summary><h2>{t.modules[id]}</h2><span class="klein">{lijst.length}</span></summary>
-        <div class="raster">
-          {lijst.map((g) => <a class="tegel" href={pad(taal, `/app/gids/${g.id}/`)} lang={g.titelLang !== taal ? g.titelLang : undefined}><strong>{g.titel}</strong><span class="klein">{g.kort}</span></a>)}
-        </div>
-      </details>
-    );
-  })}
+  {groepen.map(({ id, gidsen }) => (
+    <details class="onderwerp" id={id} data-groep={naam[id][0]}>
+      <summary><h2>{naam[id][0]}</h2><span class="klein">{gidsen.length}</span></summary>
+      <div class="raster">
+        {gidsen.map((g) => <a class="tegel" href={pad(taal, `/app/gids/${g.id}/`)} lang={g.titelLang !== taal ? g.titelLang : undefined}><strong>{g.titel}</strong><span class="klein">{g.kort}</span></a>)}
+      </div>
+    </details>
+  ))}
   </div>
-  {gidsen.length === 0 && <p>{t.leeg}</p>}
 </App>

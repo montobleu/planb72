@@ -5,8 +5,8 @@ import type { Taal } from './talen';
 
 const nl = {
   meta: {
-    titel: 'PlanB72 — noodinformatie die werkt zonder internet',
-    beschrijving: 'Gratis, open-source noodbibliotheek die werkt zonder internet: wat nu te doen, noodnummers, offline kaarten en nucleaire informatie.',
+    titel: 'PlanB72: survivalgids zonder stroom of internet',
+    beschrijving: 'Gratis, open-source gids voor als stroom, internet, winkels of water dagen tot weken wegvallen: water, eten, warmte, licht, zorg, contact en offline kaarten.',
   },
   menu: { app: 'App', gidsen: 'Gidsen', download: 'Downloaden', meehelpen: 'Bijdragen', bronnen: 'Bronnen', over: 'Over PlanB72', licht: 'Licht', donker: 'Donker', taal: 'Taal', navigatie: 'Hoofdmenu' },
   voet: {
@@ -15,16 +15,16 @@ const nl = {
     links: { over: 'Over en principes', bronnen: 'Bronnenregister', status: 'Status van de bronnen', privacy: 'Privacy', nazicht: 'Hoe we nakijken', meehelpen: 'Bijdragen', doneren: 'Doneren en kosten', code: 'Broncode' },
   },
   home: {
-    titel: 'Noodinformatie die werkt zonder internet',
-    lead: 'PlanB72 bundelt officiële handelingsrichtlijnen, noodnummers en een offline kaart van hulpdiensten in één gratis app. Na installatie werkt ze zonder netwerkverbinding.',
+    titel: 'De gids voor als stroom en internet wegvallen',
+    lead: 'PlanB72 legt uit hoe u dagen tot weken zelf verder kunt: water, eten, warmte, licht, zorg en contact. Met een kaart en routes die op uw toestel staan. Gratis, en na installatie zonder netwerk.',
     open: 'App openen',
     download: 'Downloadopties',
     functiesTitel: 'Wat de app bevat',
     functies: [
-      ['Handelingsrichtlijnen', 'Eerste stappen bij 34 situaties, waaronder stroomuitval, overstroming en chemische of nucleaire incidenten, op basis van officiële richtlijnen.'],
+      ['Gidsen per behoefte', '79 gidsen over water, eten, warmte, licht, gezondheid, hygiëne, contact, huis, veiligheid, schuilen, onderweg en gezin. Met hoeveelheden, tijden en wat u doet als u iets niet hebt.'],
       ['Offline kaart', 'Ziekenhuizen, politie, brandweer, apotheken, AED-toestellen en drinkwaterpunten, met afstand en richting vanaf uw positie.'],
       ['Persoonlijke voorbereiding', 'Gezinsnoodplan, voorraadberekening en checklists. Alle gegevens blijven op het toestel; een account is niet nodig.'],
-      ['Gidsen en eerste hulp', '79 gidsen en 31 onderwerpen eerste hulp, van water en voedsel tot thuisonderwijs, buiten overleven en leven in een conflictgebied.'],
+      ['Eerste hulp en situaties', '31 onderwerpen eerste hulp, ook voor als er lang geen arts komt, en 18 situaties die een hele streek treffen.'],
       ['Hulpmiddelen', 'Onder meer sterrenkaart, kompas, coördinaten, medische kaart, reanimatieritme, water zuiveren en een taalgids met noodzinnen in 28 talen.'],
       ['Bibliotheek', 'Wikipedia en andere open naslagwerken om op het toestel te bewaren, te doorzoeken en zonder internet te lezen.'],
     ],
@@ -49,7 +49,7 @@ const nl = {
     ],
     achtergrondTitel: 'Achtergrond',
     achtergrond: 'De Europese Commissie adviseert burgers zich voor te bereiden op ten minste 72 uur zelfredzaamheid bij een grootschalige verstoring (Preparedness Union Strategy, maart 2025). PlanB72 is een onafhankelijk open-sourceproject dat daarbij ondersteunt. Het is geen overheidsdienst en vervangt de hulpdiensten niet.',
-    schermAlt: 'Schermafbeelding van de PlanB72-app: startscherm met een zoekveld, zes veelvoorkomende situaties en de onderdelen Eerste hulp, Noodnummers, Kaart en Route.',
+    schermAlt: 'Schermafbeelding van de PlanB72-app: startscherm met een zoekveld, de knop om te beginnen bij een lange uitval en twaalf behoeften, van water en eten tot gezin.',
   },
   download: {
     titel: 'Download',
@@ -163,8 +163,8 @@ type Teksten = typeof nl;
 
 const fr: Teksten = {
   meta: {
-    titel: 'PlanB72 — informations d\'urgence disponibles sans internet',
-    beschrijving: 'Bibliothèque d\'urgence gratuite et open source qui fonctionne sans internet : que faire, numéros d\'urgence, cartes hors ligne et informations nucléaires.',
+    titel: 'PlanB72 : guide de survie sans courant ni internet',
+    beschrijving: 'Guide gratuit et open source pour quand le courant, internet, les magasins ou l\'eau manquent des jours ou des semaines : eau, nourriture, chaleur, lumière, soins, contact et cartes hors ligne.',
   },
   menu: { app: 'Application', gidsen: 'Guides', download: 'Télécharger', meehelpen: 'Contribuer', bronnen: 'Sources', over: 'À propos', licht: 'Clair', donker: 'Sombre', taal: 'Langue', navigatie: 'Menu principal' },
   voet: {
@@ -173,16 +173,16 @@ const fr: Teksten = {
     links: { over: 'À propos et principes', bronnen: 'Registre des sources', status: 'État des sources', privacy: 'Vie privée', nazicht: 'Notre relecture', meehelpen: 'Contribuer', doneren: 'Dons et coûts', code: 'Code source' },
   },
   home: {
-    titel: 'Des informations d\'urgence qui fonctionnent sans internet',
-    lead: 'PlanB72 réunit les consignes officielles, les numéros d\'urgence et une carte hors ligne des services de secours dans une application gratuite. Une fois installée, elle fonctionne sans connexion.',
+    titel: 'Le guide pour quand le courant et internet tombent',
+    lead: 'PlanB72 explique comment tenir par vous-même des jours, voire des semaines : eau, nourriture, chaleur, lumière, soins et contact. Avec une carte et des itinéraires stockés sur votre appareil. Gratuit, et sans réseau une fois installé.',
     open: 'Ouvrir l\'application',
     download: 'Options de téléchargement',
     functiesTitel: 'Contenu de l\'application',
     functies: [
-      ['Consignes', 'Les premières mesures pour 34 situations, dont la panne de courant, l\'inondation et les incidents chimiques ou nucléaires, sur la base de consignes officielles.'],
+      ['Guides par besoin', '79 guides sur l\'eau, la nourriture, la chaleur, la lumière, la santé, l\'hygiène, le contact, la maison, la sécurité, l\'abri, les déplacements et la famille. Avec les quantités, les durées et que faire s\'il vous manque quelque chose.'],
       ['Carte hors ligne', 'Hôpitaux, police, pompiers, pharmacies, DEA et points d\'eau potable, avec distance et direction depuis votre position.'],
       ['Préparation personnelle', 'Plan d\'urgence familial, calcul des réserves et listes de contrôle. Toutes les données restent sur l\'appareil ; aucun compte n\'est nécessaire.'],
-      ['Guides et premiers secours', '79 guides et 31 sujets de premiers secours, de l\'eau et de la nourriture à l\'école à la maison, la survie en plein air et la vie en zone de conflit.'],
+      ['Premiers secours et situations', '31 sujets de premiers secours, aussi quand aucun médecin ne vient avant longtemps, et 18 situations qui touchent toute une région.'],
       ['Outils', 'Notamment carte du ciel, boussole, coordonnées, fiche médicale, rythme de réanimation, purification de l\'eau et un guide de phrases d\'urgence en 28 langues.'],
       ['Bibliothèque', 'Wikipédia et d\'autres ouvrages libres à conserver sur l\'appareil, à consulter et à lire sans internet.'],
     ],
@@ -207,7 +207,7 @@ const fr: Teksten = {
     ],
     achtergrondTitel: 'Contexte',
     achtergrond: 'La Commission européenne recommande aux citoyens de se préparer à une autonomie d\'au moins 72 heures en cas de perturbation majeure (Preparedness Union Strategy, mars 2025). PlanB72 est un projet open source indépendant qui y contribue. Ce n\'est pas un service public et il ne remplace pas les services de secours.',
-    schermAlt: 'Capture d\'écran de l\'application PlanB72 : écran d\'accueil avec un champ de recherche, six situations fréquentes et les rubriques Premiers secours, Numéros d\'urgence, Carte et Itinéraire.',
+    schermAlt: 'Capture d\'écran de l\'application PlanB72 : écran d\'accueil avec un champ de recherche, le bouton pour commencer lors d\'une longue panne et douze besoins, de l\'eau et la nourriture à la famille.',
   },
   download: {
     titel: 'Télécharger',
@@ -319,8 +319,8 @@ const fr: Teksten = {
 
 const de: Teksten = {
   meta: {
-    titel: 'PlanB72 — Notfallinformationen ohne Internet',
-    beschrijving: 'Kostenlose Open-Source-Notfallbibliothek, die ohne Internet funktioniert: was jetzt zu tun ist, Notrufnummern, Offline-Karten und Informationen zu Kernanlagen.',
+    titel: 'PlanB72: Überlebensratgeber ohne Strom und Internet',
+    beschrijving: 'Kostenloser Open-Source-Ratgeber für den Fall, dass Strom, Internet, Läden oder Wasser Tage bis Wochen ausfallen: Wasser, Essen, Wärme, Licht, Pflege, Kontakt und Offline-Karten.',
   },
   menu: { app: 'App', gidsen: 'Ratgeber', download: 'Download', meehelpen: 'Mitwirken', bronnen: 'Quellen', over: 'Über PlanB72', licht: 'Hell', donker: 'Dunkel', taal: 'Sprache', navigatie: 'Hauptmenü' },
   voet: {
@@ -329,16 +329,16 @@ const de: Teksten = {
     links: { over: 'Über und Grundsätze', bronnen: 'Quellenregister', status: 'Status der Quellen', privacy: 'Datenschutz', nazicht: 'Wie wir prüfen', meehelpen: 'Mitwirken', doneren: 'Spenden und Kosten', code: 'Quellcode' },
   },
   home: {
-    titel: 'Notfallinformationen, die ohne Internet funktionieren',
-    lead: 'PlanB72 bündelt offizielle Handlungsempfehlungen, Notrufnummern und eine Offline-Karte der Hilfsdienste in einer kostenlosen App. Nach der Installation funktioniert sie ohne Netzverbindung.',
+    titel: 'Der Ratgeber für den Fall, dass Strom und Internet ausfallen',
+    lead: 'PlanB72 erklärt, wie Sie Tage bis Wochen selbst zurechtkommen: Wasser, Essen, Wärme, Licht, Pflege und Kontakt. Mit einer Karte und Routen, die auf Ihrem Gerät liegen. Kostenlos und nach der Installation ohne Netz.',
     open: 'App öffnen',
     download: 'Download-Optionen',
     functiesTitel: 'Inhalt der App',
     functies: [
-      ['Handlungsempfehlungen', 'Erste Schritte in 34 Lagen, darunter Stromausfall, Hochwasser sowie chemische oder nukleare Vorfälle, auf Grundlage offizieller Empfehlungen.'],
+      ['Ratgeber nach Bedarf', '79 Ratgeber zu Wasser, Essen, Wärme, Licht, Gesundheit, Hygiene, Kontakt, Haus, Sicherheit, Schutz, unterwegs und Familie. Mit Mengen, Zeiten und dem, was Sie tun, wenn etwas fehlt.'],
       ['Offline-Karte', 'Krankenhäuser, Polizei, Feuerwehr, Apotheken, AEDs und Trinkwasserstellen, mit Entfernung und Richtung ab Ihrem Standort.'],
       ['Persönliche Vorsorge', 'Familien-Notfallplan, Vorratsberechnung und Checklisten. Alle Daten bleiben auf dem Gerät; ein Konto ist nicht erforderlich.'],
-      ['Ratgeber und Erste Hilfe', '79 Ratgeber und 31 Themen der Ersten Hilfe, von Wasser und Lebensmitteln bis zu Heimunterricht, Überleben im Freien und Leben im Konfliktgebiet.'],
+      ['Erste Hilfe und Lagen', '31 Themen der Ersten Hilfe, auch wenn lange kein Arzt kommt, und 18 Lagen, die eine ganze Region treffen.'],
       ['Werkzeuge', 'Unter anderem Sternkarte, Kompass, Koordinaten, medizinische Karte, Reanimationstakt, Wasseraufbereitung und ein Sprachführer mit Notfallsätzen in 28 Sprachen.'],
       ['Bibliothek', 'Wikipedia und andere freie Nachschlagewerke zum Speichern, Durchsuchen und Lesen ohne Internet.'],
     ],
@@ -363,7 +363,7 @@ const de: Teksten = {
     ],
     achtergrondTitel: 'Hintergrund',
     achtergrond: 'Die Europäische Kommission empfiehlt, sich bei einer großflächigen Störung auf mindestens 72 Stunden Selbstversorgung vorzubereiten (Preparedness Union Strategy, März 2025). PlanB72 ist ein unabhängiges Open-Source-Projekt, das dabei unterstützt. Es ist kein behördlicher Dienst und ersetzt nicht die Rettungsdienste.',
-    schermAlt: 'Bildschirmfoto der PlanB72-App: Startbildschirm mit Suchfeld, sechs häufigen Lagen und den Bereichen Erste Hilfe, Notrufnummern, Karte und Route.',
+    schermAlt: 'Bildschirmfoto der PlanB72-App: Startbildschirm mit Suchfeld, dem Einstieg für einen langen Ausfall und zwölf Bedürfnissen, von Wasser und Essen bis Familie.',
   },
   download: {
     titel: 'Download',
@@ -475,8 +475,8 @@ const de: Teksten = {
 
 const en: Teksten = {
   meta: {
-    titel: 'PlanB72 — emergency information that works offline',
-    beschrijving: 'Free, open-source emergency library that works without internet: what to do now, emergency numbers, offline maps and nuclear information.',
+    titel: 'PlanB72: survival guide without power or internet',
+    beschrijving: 'Free, open-source guide for when power, internet, shops or water fail for days or weeks: water, food, warmth, light, care, contact and offline maps.',
   },
   menu: { app: 'App', gidsen: 'Guides', download: 'Download', meehelpen: 'Contribute', bronnen: 'Sources', over: 'About', licht: 'Light', donker: 'Dark', taal: 'Language', navigatie: 'Main menu' },
   voet: {
@@ -485,16 +485,16 @@ const en: Teksten = {
     links: { over: 'About and principles', bronnen: 'Source register', status: 'Source status', privacy: 'Privacy', nazicht: 'How we review', meehelpen: 'Contribute', doneren: 'Donations and costs', code: 'Source code' },
   },
   home: {
-    titel: 'Emergency information that works without internet',
-    lead: 'PlanB72 brings together official guidance, emergency numbers and an offline map of emergency services in one free app. Once installed, it works without a network connection.',
+    titel: 'The guide for when power and internet fail',
+    lead: 'PlanB72 explains how to manage on your own for days or weeks: water, food, warmth, light, care and contact. With a map and routes stored on your device. Free, and once installed it needs no network.',
     open: 'Open the app',
     download: 'Download options',
     functiesTitel: 'What the app contains',
     functies: [
-      ['Guidance', 'First steps for 34 situations, including power cuts, floods and chemical or nuclear incidents, based on official guidance.'],
+      ['Guides by need', '79 guides on water, food, warmth, light, health, hygiene, contact, home, safety, shelter, travel and family. With quantities, times and what to do if you are missing something.'],
       ['Offline map', 'Hospitals, police, fire stations, pharmacies, AEDs and drinking water points, with distance and direction from your location.'],
       ['Personal preparation', 'Family emergency plan, supply calculator and checklists. All data stays on the device; no account is required.'],
-      ['Guides and first aid', '79 guides and 31 first aid topics, from water and food to home schooling, outdoor survival and life in a conflict zone.'],
+      ['First aid and situations', '31 first aid topics, including when no doctor comes for a long time, and 18 situations that hit a whole region.'],
       ['Tools', 'Including a star map, compass, coordinates, medical card, CPR rhythm, water purification and a phrasebook with emergency phrases in 28 languages.'],
       ['Library', 'Wikipedia and other open reference works to keep on the device, search and read without internet.'],
     ],
@@ -519,7 +519,7 @@ const en: Teksten = {
     ],
     achtergrondTitel: 'Background',
     achtergrond: 'The European Commission advises citizens to prepare for at least 72 hours of self-reliance in the event of a major disruption (Preparedness Union Strategy, March 2025). PlanB72 is an independent open-source project that supports this. It is not a government service and does not replace the emergency services.',
-    schermAlt: 'Screenshot of the PlanB72 app: home screen with a search field, six common situations and the sections First aid, Emergency numbers, Map and Route.',
+    schermAlt: 'Screenshot of the PlanB72 app: home screen with a search field, the button to start during a long outage and twelve needs, from water and food to family.',
   },
   download: {
     titel: 'Download',

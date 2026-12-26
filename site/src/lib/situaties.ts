@@ -1,4 +1,4 @@
-// De situaties ("Wat nu?") in hun groepen. Bouwt niet als een situatie nergens of twee keer staat.
+// De situaties in hun groepen. Bouwt niet als een situatie nergens of twee keer staat.
 import { inhoud, type Item } from './inhoud';
 import { SITUATIEGROEPEN } from '../i18n/menu';
 import type { Taal } from '../i18n/talen';

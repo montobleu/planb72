@@ -712,7 +712,7 @@ const P = {
   gif: EH + '12-vergiftiging-en-co', allergie: EH + '15-allergische-reactie', hart: EH + '16-beroerte-en-hartinfarct-herkennen', verdrink: EH + '14-verdrinking',
   stroom: EH + '13-elektrocutie', brandwond: EH + '07-brandwonden', hoofd: EH + '09-hoofd-nek-en-rugletsel', hitteslag: EH + '11-oververhitting-en-hitteslag',
   onderkoeld: EH + '10-onderkoeling-en-bevriezing', shock: EH + '06-shock', basis: EH + '01-levensreddend-handelen',
-  co: WN + 'co', gas: WN + 'gaslek', brand: WN + 'brand', chem: WN + 'chemisch', lucht: WN + 'luchtalarm', nucleair: WN + 'nucleair', water: WN + 'overstroming',
+  co: EH + '12-vergiftiging-en-co', gas: 'gids/huis-afsluiten', brand: 'gids/brandpreventie-en-blussen', chem: WN + 'chemisch', lucht: WN + 'luchtalarm', nucleair: WN + 'nucleair', water: WN + 'overstroming',
 };
 
 export const ACUUT: Record<Taal, [string, string][]> = {

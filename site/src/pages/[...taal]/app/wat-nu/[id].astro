@@ -16,6 +16,6 @@ export async function getStaticPaths() {
 }
 const { taal, item } = Astro.props as { taal: Taal; item: Item };
 ---
-<App taal={taal} titel={item.titel} tab="watnu">
+<App taal={taal} titel={item.titel} tab="start">
   <InhoudPagina taal={taal} item={item} terug="/app/wat-nu/" terugTekst={APP[taal].watnu.alle} />
 </App>

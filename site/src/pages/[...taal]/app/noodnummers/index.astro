@@ -11,7 +11,7 @@ const t = APP[taal].nummers;
 const landen = landenVoor(taal);
 const tl = APP[taal].landen;
 ---
-<App taal={taal} titel={t.titel} tab="nummers">
+<App taal={taal} titel={t.titel} tab="meer">
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg} <Fragment set:html={tl.welke(pad(taal, '/app/pakket/#landen'))} /></p>
   {landen.map((land) => (

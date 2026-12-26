@@ -1,8 +1,8 @@
 ---
 import { pad, type Taal } from '../i18n/talen';
 import { SITE } from '../i18n/site';
-import { MENU } from '../i18n/menu';
-import Veelvoorkomend from '../components/Veelvoorkomend.astro';
+import { BEHOEFTE } from '../i18n/behoeften';
+import Behoeften from '../components/Behoeften.astro';
 interface Props { taal: Taal }
 const { taal } = Astro.props;
 const h = SITE[taal].home;
@@ -27,8 +27,8 @@ const scherm = { licht: '/beelden/app-start-licht.jpg', donker: '/beelden/app-st
 
 <section class="sectie band">
   <div class="wrap">
-    <h2 class="eerste">{MENU[taal].start.kop}</h2>
-    <Veelvoorkomend taal={taal} />
+    <h2 class="eerste">{BEHOEFTE[taal].kop}</h2>
+    <Behoeften taal={taal} />
   </div>
 </section>
 

@@ -1,7 +1,8 @@
 ---
 import App from '../../../../layouts/App.astro';
 import InhoudPagina from '../../../../components/InhoudPagina.astro';
-import { APP } from '../../../../i18n/app';
+import { BEHOEFTE } from '../../../../i18n/behoeften';
+import { behoefteVan } from '../../../../lib/behoeften';
 import { TALEN, BRONTAAL, type Taal } from '../../../../i18n/talen';
 import { inhoud, type Item } from '../../../../lib/inhoud';
 
@@ -15,7 +16,8 @@ export async function getStaticPaths() {
   return paden;
 }
 const { taal, item } = Astro.props as { taal: Taal; item: Item };
+const b = behoefteVan(item.id);
 ---
-<App taal={taal} titel={item.titel} tab="meer">
-  <InhoudPagina taal={taal} item={item} terug="/app/gidsen/" terugTekst={APP[taal].gidsen.alle} />
+<App taal={taal} titel={item.titel} tab="gidsen">
+  <InhoudPagina taal={taal} item={item} terug={`/app/nodig/${b}/`} terugTekst={BEHOEFTE[taal].items[b][0]} />
 </App>
