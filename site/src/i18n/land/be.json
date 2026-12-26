@@ -55,12 +55,13 @@
       }
     },
     "nucleair": {
-      "opmerking": "Autour des centrales nucléaires, une zone d'extension jusqu'à 100 km s'applique pour la mise à l'abri et l'iode. Elle couvre en pratique toute la Belgique. Les zones doivent encore être vérifiées par rapport à l'arrêté royal du 16 juin 2024.",
-      "coordinaten_status": "approximatives, à vérifier auprès de l'AFCN et d'OpenStreetMap",
+      "opmerking": "Les zones viennent du plan d'urgence nucléaire et radiologique du 16 juin 2024. Autour de Doel, Tihange, Borssele et Chooz, les autorités peuvent étendre les mesures : mise à l'abri et iode jusqu'à 100 km, évacuation jusqu'à 20 km. Autour de Gravelines et de Cattenom, seule cette zone d'extension de 100 km s'applique. En pratique, cela couvre toute la Belgique. Autour du JRC à Geel, seule la mise à l'abri est prévue, sur le site et à proximité immédiate. En cas d'incident réel, la zone peut être plus petite ou plus grande.",
+      "coordinaten_status": "d'après OpenStreetMap (26-12-2026) : centre du terrain ; pour Mol-Dessel, le milieu entre le SCK CEN et Belgoprocess ; pour Fleurus, l'adresse de l'IRE",
       "soorten": {
         "Kerncentrale": "Centrale nucléaire",
         "Onderzoek en afval (SCK CEN, Belgoprocess)": "Recherche et déchets (SCK CEN, Belgoprocess)",
-        "Medische isotopen": "Isotopes médicaux"
+        "Medische isotopen": "Isotopes médicaux",
+        "Onderzoek (Joint Research Centre)": "Recherche (Joint Research Centre)"
       },
       "kernboodschap": "Rentrez et restez à l’intérieur. Suivez les recommandations des autorités. N’évacuez jamais de votre propre initiative. Attendez les instructions des autorités avant de prendre des comprimés d’iode. Ne le faites jamais de votre propre initiative.",
       "bron": "https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/incident-dans-une-centrale-nucleaire"
@@ -129,12 +130,13 @@
       }
     },
     "nucleair": {
-      "opmerking": "Rund um die Kernkraftwerke gilt eine Erweiterungszone bis 100 km für Schutz suchen und Jod. Sie deckt praktisch ganz Belgien ab. Die Zonen müssen noch mit dem Königlichen Erlass vom 16. Juni 2024 abgeglichen werden.",
-      "coordinaten_status": "ungefähr, mit FANC/AFCN und OpenStreetMap abzugleichen",
+      "opmerking": "Die Zonen stammen aus dem nuklearen und radiologischen Notfallplan vom 16. Juni 2024. Rund um Doel, Tihange, Borssele und Chooz können die Behörden die Maßnahmen ausweiten: Schutz suchen und Jod bis 100 km, Evakuierung bis 20 km. Rund um Gravelines und Cattenom gilt nur diese Erweiterungszone von 100 km. Das deckt praktisch ganz Belgien ab. Rund um das JRC in Geel ist nur Schutz suchen vorgesehen, auf dem Gelände und in unmittelbarer Nähe. Bei einem echten Ereignis kann das Gebiet kleiner oder größer sein.",
+      "coordinaten_status": "aus OpenStreetMap (26-12-2026): Mittelpunkt des Geländes; Mol-Dessel ist die Mitte zwischen SCK CEN und Belgoprocess, Fleurus die Adresse des IRE",
       "soorten": {
         "Kerncentrale": "Kernkraftwerk",
         "Onderzoek en afval (SCK CEN, Belgoprocess)": "Forschung und Abfall (SCK CEN, Belgoprocess)",
-        "Medische isotopen": "Medizinische Isotope"
+        "Medische isotopen": "Medizinische Isotope",
+        "Onderzoek (Joint Research Centre)": "Forschung (Joint Research Centre)"
       },
       "kernboodschap": "Begeben Sie sich nach drinnen und bleiben Sie dort. Befolgen Sie die Anweisungen der Behörden. Verlassen Sie das Haus nicht auf eigene Initiative. Warten Sie auf Anweisungen der Behörden, bevor Sie Jodtabletten einnehmen. Nehmen Sie sie nie aus eigener Initiative ein.",
       "bron": "https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/zwischenfall-einer-nuklearanlage"
@@ -203,12 +205,13 @@
       }
     },
     "nucleair": {
-      "opmerking": "Around the nuclear power plants, an extension zone of up to 100 km applies for sheltering and iodine. In practice it covers all of Belgium. The zones still have to be checked against the Royal Decree of 16 June 2024.",
-      "coordinaten_status": "approximate, to be checked against FANC and OpenStreetMap",
+      "opmerking": "The zones come from the nuclear and radiological emergency plan of 16 June 2024. Around Doel, Tihange, Borssele and Chooz, the authorities can extend the measures: sheltering and iodine up to 100 km, evacuation up to 20 km. Around Gravelines and Cattenom, only this 100 km extension zone applies. In practice this covers all of Belgium. Around JRC Geel, only sheltering is planned, on and right next to the site. In a real incident the area can be smaller or larger.",
+      "coordinaten_status": "from OpenStreetMap (26-12-2026): centre of the grounds; Mol-Dessel is the midpoint between SCK CEN and Belgoprocess, Fleurus the address of the IRE",
       "soorten": {
         "Kerncentrale": "Nuclear power plant",
         "Onderzoek en afval (SCK CEN, Belgoprocess)": "Research and waste (SCK CEN, Belgoprocess)",
-        "Medische isotopen": "Medical isotopes"
+        "Medische isotopen": "Medical isotopes",
+        "Onderzoek (Joint Research Centre)": "Research (Joint Research Centre)"
       },
       "kernboodschap": "Get inside and stay there. Follow the recommendations of the authorities. Never evacuate on your own initiative. Wait for instructions from the authorities before taking iodine tablets. Never do it on your own initiative.",
       "bron": "https://crisiscenter.be/en/risks-belgium/technological-risks/nuclear-plant-incident"

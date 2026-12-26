@@ -35,7 +35,7 @@ bronnen:
   - naam: "FANC: Food chain, drinking water, milk, foodstuffs and control meals"
     url: https://fanc.fgov.be/nl/dossiers/radioactiviteit-het-leefmilieu/voedselketen-drinkwater-melk-voedingsmiddelen-en
   - naam: "Telerad (FANC monitoring network)"
-    url: http://telerad.fgov.be
+    url: https://www.telerad.be
   - naam: "European Commission, JRC: EURDEP Advanced Map"
     url: https://remap.jrc.ec.europa.eu/Advanced.aspx
   - naam: "Suomi.fi: Radiation hazards"
@@ -186,14 +186,14 @@ PlanB72 does not show live measurements and gives no instructions for measuring 
 
 | Monitoring network | What it is | Where |
 | --- | --- | --- |
-| Telerad | The Belgian network of about 250 monitoring stations that check radioactivity in the air and in river water, with more stations around the nuclear installations. If a value is abnormal, they automatically send an alarm to the FANC experts | telerad.fgov.be |
+| Telerad | The Belgian network of about 250 monitoring stations that check radioactivity in the air and in river water, with more stations around the nuclear installations. If a value is abnormal, they automatically send an alarm to the FANC experts | telerad.be |
 | EURDEP | The European map of the European Commission (JRC) with hourly averages of the gamma dose rate, going back up to 35 days, from about 5,500 stations. Most data have not been validated | remap.jrc.ec.europa.eu |
 
 In addition to Telerad, a radiological surveillance programme regularly takes samples of water, air, soil and plant and animal products throughout Belgium, especially around nuclear sites.
 
 If too high a dose is measured in the air, the authorities advise going indoors or staying indoors. Follow the instructions of the authorities, not your own interpretation of a map.
 
-Source: [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq) · [Telerad](http://telerad.fgov.be) · [National Crisis Center: Incident at a nuclear power plant](https://crisiscenter.be/en/risks-belgium/technological-risks/nuclear-plant-incident) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
+Source: [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq) · [Telerad](https://www.telerad.be) · [National Crisis Center: Incident at a nuclear power plant](https://crisiscenter.be/en/risks-belgium/technological-risks/nuclear-plant-incident) · [EURDEP Advanced Map](https://remap.jrc.ec.europa.eu/Advanced.aspx)
 
 ## Health
 

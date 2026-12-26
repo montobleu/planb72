@@ -479,7 +479,7 @@ const fr: Teksten = {
       ]],
       ['Carte et risques', [
         ['/app/kaart/', 'Carte', 'Hôpitaux, police, pompiers, eau, DEA'],
-        ['/app/route/', 'Itinéraire', 'De A à B à pied, à vélo ou en voiture, sans internet (en néerlandais)'],
+        ['/app/route/', 'Itinéraire', 'De A à B à pied, à vélo ou en voiture, sans internet'],
         ['/app/nucleair/', 'Nucléaire', 'Sites, zones de planification d’urgence, distance'],
         ['/app/schuilen/', "S'abriter", 'Où aller selon la menace'],
       ]],
@@ -899,7 +899,7 @@ const de: Teksten = {
       ]],
       ['Karte und Risiken', [
         ['/app/kaart/', 'Karte', 'Krankenhäuser, Polizei, Feuerwehr, Wasser, AED'],
-        ['/app/route/', 'Route', 'Von A nach B zu Fuß, mit dem Rad oder dem Auto, ohne Internet (auf Niederländisch)'],
+        ['/app/route/', 'Route', 'Von A nach B zu Fuß, mit dem Rad oder dem Auto, ohne Internet'],
         ['/app/nucleair/', 'Nuklear', 'Standorte, Notfallplanungszonen, Entfernung'],
         ['/app/schuilen/', 'Schutz suchen', 'Wohin bei welcher Gefahr'],
       ]],
@@ -1322,7 +1322,7 @@ const en: Teksten = {
       ]],
       ['Map and risks', [
         ['/app/kaart/', 'Map', 'Hospitals, police, fire service, water, AED'],
-        ['/app/route/', 'Route', 'From A to B on foot, by bike or by car, without internet (in Dutch)'],
+        ['/app/route/', 'Route', 'From A to B on foot, by bike or by car, without internet'],
         ['/app/nucleair/', 'Nuclear', 'Sites, emergency planning zones, distance'],
         ['/app/schuilen/', 'Shelter', 'Where to go for which threat'],
       ]],

@@ -97,6 +97,9 @@ def controleer():
     bronnen = register if isinstance(register, list) else register.get("bronnen", [])
     bekende = {domein(b["url"]) for b in bronnen}
     register_urls = {url_sleutel(b["url"]) for b in bronnen}
+    ids = [b["id"] for b in bronnen]
+    for dubbel in sorted({i for i in ids if ids.count(i) > 1}):
+        fouten.append(f"data/bronnen/register.json: id {dubbel} staat er meer dan één keer in")
 
     paden = []
     for map_ in ("scenarios", "gidsen", "eerstehulp"):

@@ -3,7 +3,8 @@
 
 import {
   type Graaf, K, VOET, FIETS, AUTO, EENR_AUTO, EENR_FIETS, ROTONDE, FIETSINFRA, ONVERHARD,
-} from './routegraaf';
+} from './routegraaf.ts';
+import type { AanwijzingTekst, Bocht, Weg } from '../i18n/tools/route-aanwijzingen.ts';
 
 export type Modus = 'voet' | 'fiets' | 'auto';
 export type Punt = { lon: number; lat: number };
@@ -232,12 +233,12 @@ export function maakGeheugen(g: Graaf): Geheugen {
 
 type Stuk = { e: number; vooruit: boolean; van: number; tot: number }; // van/tot: fractie van het segment
 
-export function bereken(g: Graaf, r: Raster, mem: Geheugen, van: Punt, naar: Punt, m: Modus): Route | { fout: string } {
+export function bereken(g: Graaf, r: Raster, mem: Geheugen, van: Punt, naar: Punt, m: Modus, t: AanwijzingTekst): Route | { fout: string } {
   const begin = performance.now();
   const A = knoopAan(g, r, van, m);
-  if (!A) return { fout: 'Punt A ligt niet in de buurt van een weg voor deze vervoerswijze, of buiten de routepakketten op dit toestel.' };
+  if (!A) return { fout: t.fout.geenWeg('A') };
   const B = knoopAan(g, r, naar, m);
-  if (!B) return { fout: 'Punt B ligt niet in de buurt van een weg voor deze vervoerswijze, of buiten de routepakketten op dit toestel.' };
+  if (!B) return { fout: t.fout.geenWeg('B') };
 
   const ronde = ++mem.teller;
   const { kost, vorige, klaar } = mem;
@@ -292,7 +293,7 @@ export function bereken(g: Graaf, r: Raster, mem: Geheugen, van: Punt, naar: Pun
       zet(v, ku + gewicht(g, e, m), vooruit ? e * 2 : e * 2 + 1);
     }
   }
-  if (besteKost === Infinity) return { fout: 'Geen route gevonden tussen A en B met deze vervoerswijze in de routepakketten op dit toestel.' };
+  if (besteKost === Infinity) return { fout: t.fout.geenRoute };
 
   // Pad terug opbouwen.
   const stukken: Stuk[] = [];
@@ -322,7 +323,7 @@ export function bereken(g: Graaf, r: Raster, mem: Geheugen, van: Punt, naar: Pun
     afstand += g.lengte[s.e] * f;
     duur += tijd(g, s.e, m) * f;
   }
-  const { lijn, stappen } = beschrijf(g, stukken, m, naar);
+  const { lijn, stappen } = beschrijf(g, stukken, m, naar, t);
   return {
     modus: m, afstand, duur, lijn, stappen, bezocht,
     rekentijd: performance.now() - begin,
@@ -370,34 +371,33 @@ function koersBij(lijn: [number, number][], einde: boolean) {
   }
   return einde ? koers(b, a) : koers(a, b);
 }
-const WINDSTREKEN = ['het noorden', 'het noordoosten', 'het oosten', 'het zuidoosten', 'het zuiden', 'het zuidwesten', 'het westen', 'het noordwesten'];
 
-const NAAMLOOS: Record<number, string> = {
-  [K.cycleway]: 'het fietspad', [K.footway]: 'het voetpad', [K.path]: 'het pad', [K.steps]: 'de trap', [K.track]: 'de veldweg',
-  [K.service]: 'de toegangsweg', [K.pedestrian]: 'de voetgangerszone', [K.bridleway]: 'het ruiterpad', [K.living_street]: 'het woonerf',
-  [K.motorway_link]: 'de op- of afrit', [K.trunk_link]: 'de verbindingsweg', [K.primary_link]: 'de verbindingsweg',
-  [K.secondary_link]: 'de verbindingsweg', [K.tertiary_link]: 'de verbindingsweg', [K.motorway]: 'de autosnelweg',
+const NAAMLOOS: Record<number, keyof AanwijzingTekst['wegen']> = {
+  [K.cycleway]: 'fietspad', [K.footway]: 'voetpad', [K.path]: 'pad', [K.steps]: 'trap', [K.track]: 'veldweg',
+  [K.service]: 'toegangsweg', [K.pedestrian]: 'voetgangerszone', [K.bridleway]: 'ruiterpad', [K.living_street]: 'woonerf',
+  [K.motorway_link]: 'afrit', [K.trunk_link]: 'verbindingsweg', [K.primary_link]: 'verbindingsweg',
+  [K.secondary_link]: 'verbindingsweg', [K.tertiary_link]: 'verbindingsweg', [K.motorway]: 'autosnelweg',
 };
-function naamVan(g: Graaf, e: number) {
-  let n = g.namen[g.naam[e]];
-  if (n?.startsWith('richting ')) {
+// Zo zet pipeline/routegraaf.py richtingborden in de namen; dit is data, geen tekst voor de gebruiker.
+const BORD = 'richting ';
+function wegVan(g: Graaf, e: number, t: AanwijzingTekst): Weg {
+  const n = g.namen[g.naam[e]];
+  if (n?.startsWith(BORD)) {
     // Richtingborden: per rijstrook gescheiden met |; dubbels weg, hoogstens drie bestemmingen.
-    const doelen = [...new Set(n.slice(9).split(/\s*[|/]\s*/).filter(Boolean))];
-    n = `richting ${doelen.slice(0, 3).join(', ')}`;
+    const doelen = [...new Set(n.slice(BORD.length).split(/\s*[|/]\s*/).filter(Boolean))];
+    return { vorm: 'bord', naam: doelen.slice(0, 3).join(', ') };
   }
-  return n || NAAMLOOS[g.klasse[e]] || 'de weg';
+  return n ? { vorm: 'straat', naam: n } : { vorm: 'soort', naam: t.wegen[NAAMLOOS[g.klasse[e]] ?? 'weg'] };
 }
+const zelfdeWeg = (a: Weg, b: Weg) => a.vorm === b.vorm && a.naam === b.naam;
 
-function bocht(hoek: number): { tekst: string; soort: string } {
+function bocht(hoek: number): Bocht {
   const a = Math.abs(hoek);
   const kant = hoek < 0 ? 'links' : 'rechts';
-  if (a < 25) return { tekst: 'Ga rechtdoor', soort: 'rechtdoor' };
-  if (a < 60) return { tekst: `Houd ${kant} aan`, soort: `flauw-${kant}` };
-  if (a < 135) return { tekst: `Sla ${kant}af`, soort: kant };
-  return { tekst: `Sla scherp ${kant}af`, soort: `scherp-${kant}` };
+  return a < 25 ? 'rechtdoor' : a < 60 ? `flauw-${kant}` : a < 135 ? kant : `scherp-${kant}`;
 }
 
-function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt) {
+function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt, t: AanwijzingTekst) {
   const lijn: [number, number][] = [];
   const lijnen = stukken.map((s) => stukLijn(g, s));
   for (const l of lijnen) for (const p of l) {
@@ -406,25 +406,25 @@ function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt) {
   }
 
   // Groepen: opeenvolgende stukken met dezelfde naam, of één rotonde.
-  type Groep = { naam: string; van: number; tot: number; rotonde: boolean; afstand: number };
+  type Groep = { weg: Weg; van: number; tot: number; rotonde: boolean; afstand: number };
   const groepen: Groep[] = [];
   const isAfrit = (e: number) => g.klasse[e] === K.motorway_link || g.klasse[e] === K.trunk_link;
   stukken.forEach((s, i) => {
-    const naam = naamVan(g, s.e);
+    const weg = wegVan(g, s.e, t);
     const rot = !!(g.vlag[s.e] & ROTONDE);
     const lengte = g.lengte[s.e] * Math.abs(s.tot - s.van);
     const laatste = groepen[groepen.length - 1];
     // Een reeks op- en afritten (knooppunt) is één aanwijzing, met het eerste richtingbord.
     const afrit = laatste && !rot && !laatste.rotonde && isAfrit(s.e) && isAfrit(stukken[laatste.tot].e);
-    if (laatste && laatste.rotonde === rot && (rot || afrit || laatste.naam === naam)) {
-      if (afrit && !laatste.naam.startsWith('richting ') && naam.startsWith('richting ')) laatste.naam = naam;
+    if (laatste && laatste.rotonde === rot && (rot || afrit || zelfdeWeg(laatste.weg, weg))) {
+      if (afrit && laatste.weg.vorm !== 'bord' && weg.vorm === 'bord') laatste.weg = weg;
       laatste.tot = i; laatste.afstand += lengte;
-    } else groepen.push({ naam, van: i, tot: i, rotonde: rot, afstand: lengte });
+    } else groepen.push({ weg, van: i, tot: i, rotonde: rot, afstand: lengte });
   });
   // Korte tussenstukken (tot 30 m) tussen twee delen van dezelfde straat samenvoegen.
   for (let i = 1; i < groepen.length - 1; i++) {
     const [a, b, c] = [groepen[i - 1], groepen[i], groepen[i + 1]];
-    if (!b.rotonde && !a.rotonde && !c.rotonde && b.afstand <= 30 && a.naam === c.naam) {
+    if (!b.rotonde && !a.rotonde && !c.rotonde && b.afstand <= 30 && zelfdeWeg(a.weg, c.weg)) {
       a.tot = c.tot; a.afstand += b.afstand + c.afstand; groepen.splice(i, 2); i--;
     }
   }
@@ -444,9 +444,9 @@ function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt) {
     const eerste = lijnen[gr.van][0];
     if (i === 0) {
       const k = (koersBij(lijnen[gr.van], false) + 360) % 360;
-      const ws = WINDSTREKEN[Math.round(k / 45) % 8];
-      const via = gr.naam.startsWith('richting ') ? 'de op- of afrit' : gr.naam;
-      stappen.push({ tekst: `Vertrek via ${via} richting ${ws}`, afstand: gr.afstand, lon: eerste[0], lat: eerste[1], soort: 'vertrek' });
+      const ws = t.windstreken[Math.round(k / 45) % 8];
+      const via = gr.weg.vorm === 'bord' ? t.wegen.afrit : gr.weg.naam;
+      stappen.push({ tekst: t.vertrek(via, ws), afstand: gr.afstand, lon: eerste[0], lat: eerste[1], soort: 'vertrek' });
       if (!gr.rotonde) return;
     }
     if (gr.rotonde) {
@@ -463,8 +463,7 @@ function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt) {
         }
       }
       const volgende = groepen[i + 1];
-      const doel = volgende ? (volgende.naam.startsWith('richting ') ? ` ${volgende.naam}` : ` naar ${volgende.naam}`) : '';
-      const tekst = `Neem op de rotonde de ${Math.max(1, afslagen)}e afslag${doel}`;
+      const tekst = t.rotonde(Math.max(1, afslagen), volgende?.weg ?? null);
       stappen.push({ tekst, afstand: gr.afstand + (volgende?.afstand ?? 0), lon: eerste[0], lat: eerste[1], soort: 'rotonde' });
       if (volgende) (volgende as any).opgenomen = true;
       return;
@@ -474,14 +473,10 @@ function beschrijf(g: Graaf, stukken: Stuk[], m: Modus, naar: Punt) {
     const hoek = ((koersBij(lijnen[gr.van], false) - koersBij(vorigeLijn, true) + 540) % 360) - 180;
     const b = bocht(hoek);
     const opAf = g.klasse[stukken[gr.van].e] === K.motorway_link;
-    const bord = gr.naam.startsWith('richting ');
-    const tekst = opAf
-      ? `Neem de op- of afrit${bord ? ` ${gr.naam}` : gr.naam === NAAMLOOS[K.motorway_link] ? '' : ` ${gr.naam}`}`
-      : bord ? `${b.tekst} ${gr.naam}`
-      : b.soort === 'rechtdoor' ? `Ga rechtdoor op ${gr.naam}` : `${b.tekst} naar ${gr.naam}`;
-    stappen.push({ tekst, afstand: gr.afstand, lon: eerste[0], lat: eerste[1], soort: b.soort });
+    const tekst = opAf ? t.afrit(gr.weg.vorm === 'soort' ? null : gr.weg) : t.bocht(b, gr.weg);
+    stappen.push({ tekst, afstand: gr.afstand, lon: eerste[0], lat: eerste[1], soort: b });
   });
   const eind = lijn[lijn.length - 1];
-  stappen.push({ tekst: 'Aankomst bij B', afstand: 0, lon: eind?.[0] ?? naar.lon, lat: eind?.[1] ?? naar.lat, soort: 'aankomst' });
+  stappen.push({ tekst: t.aankomst, afstand: 0, lon: eind?.[0] ?? naar.lon, lat: eind?.[1] ?? naar.lat, soort: 'aankomst' });
   return { lijn, stappen };
 }

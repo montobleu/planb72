@@ -2,22 +2,24 @@
 // ook niet op oude telefoons. Alles komt van het toestel (routepakketten in OPFS,
 // kaartlagen uit de cache van de service worker).
 
-import { leesNetwerkdeel, leesZoekdeel, voegSamen, type Graaf, type Netwerkdeel, type Zoekdeel } from './routegraaf';
+import { leesNetwerkdeel, leesZoekdeel, PakketFout, voegSamen, type Graaf, type Netwerkdeel, type Zoekdeel } from './routegraaf';
 import { bereken, maakGeheugen, maakRaster, type Geheugen, type Modus, type Punt, type Raster } from './route';
+import { AANWIJZINGEN } from '../i18n/tools/route-aanwijzingen';
+import type { Taal } from '../i18n/talen';
 
 export type Vraag =
+  // De taal van de pagina, als eerste bericht.
+  | { soort: 'taal'; taal: Taal }
   | { soort: 'pakketten'; pakketten: { id: string; bbox: [number, number, number, number]; bestand: Blob }[] }
   | { soort: 'route'; nr: number; van: Punt; naar: Punt; modus: Modus }
   | { soort: 'zoek'; nr: number; tekst: string; nabij?: Punt };
 
 export type Treffer = { naam: string; context: string; soort: string; lon: number; lat: number };
 
-const SOORT = ['straat', 'stad', 'gemeente', 'dorp', 'gehucht', 'wijk', 'buurt'];
-const LAGEN = [
-  ['ziekenhuizen', 'ziekenhuis'], ['schuilplekken', 'mogelijke schuilplek'], ['drinkwater', 'drinkwater'],
-  ['politie', 'politie'], ['brandweer', 'brandweer'], ['apotheken', 'apotheek'], ['medisch', 'medische post'],
-  ['overheid', 'gemeentehuis'], ['aed', 'AED'],
-] as const;
+const LAGEN = ['ziekenhuizen', 'schuilplekken', 'drinkwater', 'politie', 'brandweer', 'apotheken', 'medisch', 'overheid', 'aed'] as const;
+
+let taal: Taal = 'nl';
+let t = AANWIJZINGEN[taal];
 
 type Pakket = { id: string; bbox: [number, number, number, number]; bestand: Blob };
 let pakketten: Pakket[] = [];
@@ -46,7 +48,8 @@ async function laadZoekdelen() {
 async function laadPunten() {
   if (punten) return punten;
   const uit: Kaartpunt[] = [];
-  for (const [laag, soort] of LAGEN) {
+  for (const laag of LAGEN) {
+    const algemeen = t.lagen[laag];
     try {
       const r = await fetch(`/data/be/${laag}.geojson`);
       if (!r.ok) continue;
@@ -55,9 +58,10 @@ async function laadPunten() {
         const p = f.properties ?? {};
         const [lon, lat] = f.geometry?.coordinates ?? [];
         if (typeof lon !== 'number') continue;
-        const naam = String(p.naam || p.soort || soort);
-        const context = [p.soort && p.soort !== naam ? p.soort : soort, p.adres || p.plaats].filter(Boolean).join(', ');
-        uit.push({ naam, context, soort, lon, lat, sleutel: normaliseer(`${naam} ${soort} ${context}`) });
+        const soort = p.soort && (t.soorten[p.soort] ?? p.soort);
+        const naam = String(p.naam || soort || algemeen);
+        const context = [soort && soort !== naam ? soort : algemeen, p.adres || p.plaats].filter(Boolean).join(', ');
+        uit.push({ naam, context, soort: algemeen, lon, lat, sleutel: normaliseer(`${naam} ${algemeen} ${context}`) });
       }
     } catch {}
   }
@@ -95,7 +99,7 @@ async function zoek(tekst: string, nabij?: Punt): Promise<Treffer[]> {
       let score = soort === 0 ? 30 : soort * 3;
       if (naam === q) score -= 40; else if (naam.startsWith(q)) score -= 20;
       score += Math.min(20, afstand(lon, lat) * 20);
-      kandidaten.push({ naam: echt, context, soort: SOORT[soort] ?? 'plaats', lon, lat, score });
+      kandidaten.push({ naam: echt, context, soort: t.plaatsen[soort] ?? t.plaats, lon, lat, score });
     }
   }
   for (const p of await laadPunten()) {
@@ -105,7 +109,7 @@ async function zoek(tekst: string, nabij?: Punt): Promise<Treffer[]> {
     score += Math.min(20, afstand(p.lon, p.lat) * 20);
     kandidaten.push({ naam: p.naam, context: p.context, soort: p.soort, lon: p.lon, lat: p.lat, score });
   }
-  kandidaten.sort((a, b) => a.score - b.score || a.naam.localeCompare(b.naam, 'nl'));
+  kandidaten.sort((a, b) => a.score - b.score || a.naam.localeCompare(b.naam, taal));
   return kandidaten.slice(0, 12).map(({ score, ...t }) => t);
 }
 
@@ -150,7 +154,11 @@ async function netwerk(regios: string[]) {
 self.onmessage = async (ev: MessageEvent<Vraag>) => {
   const v = ev.data;
   try {
-    if (v.soort === 'pakketten') {
+    if (v.soort === 'taal') {
+      taal = v.taal;
+      t = AANWIJZINGEN[taal];
+      punten = null;
+    } else if (v.soort === 'pakketten') {
       pakketten = v.pakketten;
       for (const id of [...zoekdelen.keys()]) if (!pakketten.some((p) => p.id === id)) zoekdelen.delete(id);
       for (const id of [...netwerken.keys()]) if (!pakketten.some((p) => p.id === id)) netwerken.delete(id);
@@ -160,16 +168,16 @@ self.onmessage = async (ev: MessageEvent<Vraag>) => {
       post({ soort: 'zoek', nr: v.nr, treffers: await zoek(v.tekst, v.nabij) });
     } else if (v.soort === 'route') {
       const nodig = nodigeRegios(v.van, v.naar);
-      if (!pakketten.length) throw new Error('Er staat geen routepakket op dit toestel. Download een regio via Instellingen.');
+      if (!pakketten.length) throw new Error(t.fout.geenPakket);
       if (!nodig.vanGedekt || !nodig.naarGedekt)
-        throw new Error(`Punt ${!nodig.vanGedekt ? 'A' : 'B'} ligt buiten de routepakketten op dit toestel. Download de regio via Instellingen.`);
-      post({ soort: 'voortgang', nr: v.nr, tekst: `Netwerk laden (${nodig.regios.length} ${nodig.regios.length === 1 ? 'regio' : "regio's"})` });
+        throw new Error(t.fout.buiten(!nodig.vanGedekt ? 'A' : 'B'));
+      post({ soort: 'voortgang', nr: v.nr, tekst: t.laden(nodig.regios.length) });
       const n = await netwerk(nodig.regios);
-      const uit = bereken(n.g, n.r, n.mem, v.van, v.naar, v.modus);
+      const uit = bereken(n.g, n.r, n.mem, v.van, v.naar, v.modus, t);
       if ('fout' in uit) throw new Error(uit.fout);
       post({ soort: 'route', nr: v.nr, route: uit, laadtijd: n.laadtijd, regios: nodig.regios, knopen: n.g.n });
     }
   } catch (e) {
-    post({ soort: 'fout', nr: (v as { nr?: number }).nr ?? 0, tekst: (e as Error).message || String(e) });
+    post({ soort: 'fout', nr: (v as { nr?: number }).nr ?? 0, tekst: e instanceof PakketFout ? t.fout[e.reden] : (e as Error).message || String(e) });
   }
 };

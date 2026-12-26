@@ -72,6 +72,15 @@ export type Graaf = {
   buur: Uint32Array;
 };
 
+/** Een routepakket dat de app niet kan lezen; de worker zet de reden om in tekst. */
+export class PakketFout extends Error {
+  reden: 'beschadigd' | 'versie';
+  constructor(reden: 'beschadigd' | 'versie') {
+    super(`Routepakket: ${reden}`);
+    this.reden = reden;
+  }
+}
+
 async function pak(blok: Blob): Promise<ArrayBuffer> {
   const stroom = blok.stream().pipeThrough(new DecompressionStream('gzip'));
   return new Response(stroom).arrayBuffer();
@@ -98,9 +107,9 @@ function secties(buf: ArrayBuffer): { kop: Kop; s: Record<string, ArrayBufferVie
 async function delen(bestand: Blob) {
   const kop = new DataView(await bestand.slice(0, 20).arrayBuffer());
   const magie = new TextDecoder().decode(new Uint8Array(kop.buffer, 0, 8));
-  if (magie !== 'PB72PAK1') throw new Error('Geen routepakket');
+  if (magie !== 'PB72PAK1') throw new PakketFout('beschadigd');
   const versie = kop.getUint32(8, true);
-  if (versie !== 1) throw new Error(`Routepakket versie ${versie} wordt niet ondersteund; werk de app bij`);
+  if (versie !== 1) throw new PakketFout('versie');
   const zoek = kop.getUint32(12, true);
   const netwerk = kop.getUint32(16, true);
   return { zoek: bestand.slice(20, 20 + zoek), netwerk: bestand.slice(20 + zoek, 20 + zoek + netwerk) };

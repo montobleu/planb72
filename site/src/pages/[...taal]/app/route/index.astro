@@ -1,21 +1,26 @@
 ---
-import App from '../../../layouts/App.astro';
+import App from '../../../../layouts/App.astro';
+import { ROUTE } from '../../../../i18n/tools/route';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = ROUTE[taal];
 ---
-<App taal="nl" titel="Route" tab="kaart" volledig>
+<App taal={taal} titel={t.titel} tab="kaart" volledig>
   <main id="inhoud" class="kaart-pagina route-pagina">
-    <h1 class="sr-only">Route plannen</h1>
-    <div id="kaart" role="region" aria-label="Kaart voor de route. Lang drukken of rechtsklikken kiest A of B."></div>
+    <h1 class="sr-only">{t.h1}</h1>
+    <div id="kaart" role="region" aria-label={t.kaart}></div>
     <div id="vizier" class="vizier" hidden aria-hidden="true"></div>
     <div id="kiesbalk" class="kiesbalk niet-afdrukken" hidden role="group" aria-labelledby="kiesbalk-tekst">
-      <p id="kiesbalk-tekst">Tik op de kaart, of verschuif de kaart tot het kruis op de plek staat.</p>
+      <p id="kiesbalk-tekst">{t.kies.tekst}</p>
       <div class="kiesbalk-knoppen">
-        <button type="button" class="knop hoofd klein-knop" id="kies-hier">Hier kiezen</button>
-        <button type="button" class="knop klein-knop" id="kies-annuleer">Annuleren</button>
+        <button type="button" class="knop hoofd klein-knop" id="kies-hier">{t.kies.hier}</button>
+        <button type="button" class="knop klein-knop" id="kies-annuleer">{t.kies.annuleren}</button>
       </div>
     </div>
     <div class="kaart-paneel route-paneel niet-afdrukken">
       <details id="paneel" open>
-        <summary class="paneel-kop">Route plannen</summary>
+        <summary class="paneel-kop">{t.h1}</summary>
 
         <form id="routeform" novalidate>
           <!-- 1. Van en naar: het gekozen punt staat in het veld zelf. -->
@@ -24,31 +29,31 @@ import App from '../../../layouts/App.astro';
               {(['a', 'b'] as const).map((k) => (
                 <div class={`veld veld-${k}`}>
                   <span class={`badge ${k}`} aria-hidden="true">{k.toUpperCase()}</span>
-                  <label class="sr-only" for={`zoek-${k}`}>{k === 'a' ? 'Vertrekpunt (A)' : 'Bestemming (B)'}</label>
+                  <label class="sr-only" for={`zoek-${k}`}>{t.veld.label[k]}</label>
                   <search>
                     <input id={`zoek-${k}`} type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
-                      placeholder={k === 'a' ? 'Van: plaats of straat' : 'Naar: plaats of straat'}
+                      placeholder={t.veld.hint[k]}
                       aria-controls={`treffers-${k}`} />
                   </search>
-                  <button type="button" class="icoonknop" data-kies={k} aria-label={k === 'a' ? 'Vertrekpunt kiezen op de kaart' : 'Bestemming kiezen op de kaart'} title="Kiezen op de kaart"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></button>
-                  <ul id={`treffers-${k}`} class="treffers" hidden aria-label={k === 'a' ? 'Zoekresultaten voor het vertrekpunt' : 'Zoekresultaten voor de bestemming'}></ul>
+                  <button type="button" class="icoonknop" data-kies={k} aria-label={t.veld.opKaart[k]} title={t.veld.opKaartTitel}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></button>
+                  <ul id={`treffers-${k}`} class="treffers" hidden aria-label={t.veld.treffers[k]}></ul>
                 </div>
               ))}
             </div>
-            <button type="button" class="icoonknop wisselknop" id="wissel" aria-label="Vertrekpunt en bestemming wisselen" title="Wisselen"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 4v15m0 0-4-4m4 4 4-4M16 20V5m0 0-4 4m4-4 4 4"/></svg></button>
+            <button type="button" class="icoonknop wisselknop" id="wissel" aria-label={t.wissel} title={t.wisselTitel}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 4v15m0 0-4-4m4 4 4-4M16 20V5m0 0-4 4m4-4 4 4"/></svg></button>
           </div>
           <div class="punten-extra">
-            <button type="button" class="tekstknop" id="mijn-positie" hidden>Mijn laatst bekende positie als vertrekpunt</button>
-            <button type="button" class="tekstknop" id="wis" hidden>Wissen</button>
+            <button type="button" class="tekstknop" id="mijn-positie" hidden>{t.positieKnop}</button>
+            <button type="button" class="tekstknop" id="wis" hidden>{t.wissen}</button>
           </div>
 
           <!-- 2. Vervoerswijze -->
           <fieldset class="modi">
-            <legend class="sr-only">Vervoerswijze</legend>
+            <legend class="sr-only">{t.vervoer}</legend>
             <div class="modi-knoppen">
-              <label><input type="radio" name="modus" value="voet" checked />Te voet</label>
-              <label><input type="radio" name="modus" value="fiets" />Fiets</label>
-              <label><input type="radio" name="modus" value="auto" />Auto</label>
+              <label><input type="radio" name="modus" value="voet" checked />{t.modi.voet}</label>
+              <label><input type="radio" name="modus" value="fiets" />{t.modi.fiets}</label>
+              <label><input type="radio" name="modus" value="auto" />{t.modi.auto}</label>
             </div>
           </fieldset>
         </form>
@@ -57,13 +62,13 @@ import App from '../../../layouts/App.astro';
         <section id="status" class="status" data-toestand="leeg" aria-labelledby="status-titel" hidden>
           <p id="status-titel" class="status-titel"></p>
           <p id="status-tekst" class="status-tekst"></p>
-          <progress id="laden" hidden aria-label="Bezig"></progress>
+          <progress id="laden" hidden aria-label={t.bezig}></progress>
           <div id="status-acties" class="status-acties"></div>
         </section>
 
         <!-- 4. Aanwijzingen -->
         <section id="uitkomst" class="uitkomst" hidden aria-labelledby="aanwijzingen-kop">
-          <h2 id="aanwijzingen-kop" class="blok-kop">Aanwijzingen</h2>
+          <h2 id="aanwijzingen-kop" class="blok-kop">{t.aanwijzingen}</h2>
           <ol id="stappen" class="aanwijzingen"></ol>
           <p id="technisch" class="toelichting"></p>
         </section>
@@ -71,25 +76,25 @@ import App from '../../../layouts/App.astro';
         <!-- 5. Toelichting -->
         <div class="paneel-voet">
           <details class="instellingen">
-            <summary>Instellingen</summary>
-            <label class="vink"><input type="checkbox" id="positieknop" /> Knop tonen om mijn laatst bekende positie als vertrekpunt te gebruiken</label>
-            <p class="toelichting">Uit: PlanB72 vraagt nooit je positie. Aan: alleen als je op de knop tikt, één keer, zonder je te volgen.</p>
+            <summary>{t.instellingen}</summary>
+            <label class="vink"><input type="checkbox" id="positieknop" /> {t.positieVink}</label>
+            <p class="toelichting">{t.positieUitleg}</p>
           </details>
           <p id="kaart-status" class="toelichting" hidden></p>
-          <p class="toelichting">Routes worden op dit toestel berekend uit OpenStreetMap, ook zonder internet, als het routepakket van de regio gedownload is.</p>
-          <p class="toelichting"><a href="/app/pakket/#routes-kop">Routepakketten</a> · <a href="/app/kaart/">Kaart</a></p>
+          <p class="toelichting">{t.uitleg}</p>
+          <p class="toelichting"><a href={pad(taal, '/app/pakket/#routes-kop')}>{t.pakketten}</a> · <a href={pad(taal, '/app/kaart/')}>{t.kaartLink}</a></p>
         </div>
       </details>
       <p id="melding" class="sr-only" role="status"></p>
     </div>
 
     <section id="afdruk" class="alleen-afdruk" aria-labelledby="afdruk-kop">
-      <h2 id="afdruk-kop">Route</h2>
+      <h2 id="afdruk-kop">{t.afdruk.kop}</h2>
       <p id="afdruk-punten"></p>
       <p id="afdruk-samenvatting"></p>
       <img id="afdruk-kaart" alt="" />
       <ol id="afdruk-stappen" class="aanwijzingen"></ol>
-      <p class="klein">PlanB72 · berekend zonder internet uit OpenStreetMap (© OpenStreetMap-bijdragers, ODbL).</p>
+      <p class="klein">{t.afdruk.voet}</p>
     </section>
   </main>
 </App>
@@ -226,15 +231,22 @@ import App from '../../../layouts/App.astro';
 <script>
   import 'maplibre-gl/dist/maplibre-gl.css';
   import * as maplibregl from 'maplibre-gl';
-  import { volgStraatniveau } from '../../../lib/straatniveau';
-  import { basiskaart, herlaadBijKleurwissel, kaartfoutTekst } from '../../../lib/basiskaart';
-  import { routeOverzicht, routesOpToestel, downloadRoute, type Routepakket } from '../../../lib/routepakketten';
-  import { lees, bewaar, km, vraagBlijvendeOpslag, afstandKm, richting } from '../../../lib/app';
-  import { mb } from '../../../lib/kaarten';
-  import type { Modus, Punt, Route } from '../../../lib/route';
-  import type { Treffer } from '../../../lib/route.worker';
+  import { volgStraatniveau } from '../../../../lib/straatniveau';
+  import { basiskaart, herlaadBijKleurwissel, kaartfoutTekst } from '../../../../lib/basiskaart';
+  import { routeOverzicht, routesOpToestel, downloadRoute, type Routepakket, regionaam } from '../../../../lib/routepakketten';
+  import { lees, bewaar, km, vraagBlijvendeOpslag, afstandKm, richting } from '../../../../lib/app';
+  import { mb } from '../../../../lib/kaarten';
+  import type { Modus, Punt, Route } from '../../../../lib/route';
+  import type { Treffer } from '../../../../lib/route.worker';
 
-  type Gekozen = Punt & { naam: string };
+  import { ROUTE, type VasteNaam } from '../../../../i18n/tools/route';
+  import { appPad, paginaTaal } from '../../../../i18n/klant';
+
+  const taal = paginaTaal();
+  const t = ROUTE[taal];
+  /** Een punt zonder eigen naam draagt een vaste naam, die de taal van de pagina volgt. */
+  type Gekozen = Punt & { naam: string; vast?: VasteNaam };
+  const vastPunt = (lon: number, lat: number, vast: VasteNaam): Gekozen => ({ lon, lat, vast, naam: t.vast[vast] });
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const melding = $('#melding');
   const laden = $<HTMLProgressElement>('#laden');
@@ -260,14 +272,13 @@ import App from '../../../layouts/App.astro';
     return b;
   }
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-  const MODUS_NAAM: Record<Modus, string> = { voet: 'te voet', fiets: 'met de fiets', auto: 'met de auto' };
 
   if (matchMedia('(max-width: 640px)').matches && lees('route-paneel-dicht', false)) $<HTMLDetailsElement>('#paneel').open = false;
   $<HTMLDetailsElement>('#paneel').addEventListener('toggle', (e) => bewaar('route-paneel-dicht', !(e.target as HTMLDetailsElement).open));
 
   // ---------- Kaart ----------
   herlaadBijKleurwissel();
-  const basis = await basiskaart();
+  const basis = await basiskaart(taal);
   if (basis.melding) { $('#kaart-status').textContent = basis.melding; $('#kaart-status').hidden = false; }
   const bewaardBeeld = lees<{ c: [number, number]; z: number } | null>('kaartbeeld', null);
   const kaart = new maplibregl.Map({
@@ -278,10 +289,11 @@ import App from '../../../layouts/App.astro';
     maxZoom: 18,
     attributionControl: { compact: true },
     fadeDuration: 0,
+    locale: t.maplibre,
   });
   (window as any).__kaart = kaart;
   // Met verbinding: regio's op straatniveau (met straatnamen) laden zodra ze in beeld komen.
-  volgStraatniveau(kaart, { pakketten: basis.pakketten, aanwezig: new Set(basis.zichtbaar.map((p) => p.id)), licht: basis.licht, taal: 'nl' });
+  volgStraatniveau(kaart, { pakketten: basis.pakketten, aanwezig: new Set(basis.zichtbaar.map((p) => p.id)), licht: basis.licht, taal });
   kaart.on('error', (e) => {
     console.error('Kaartfout', e.error);
     $('#kaart-status').textContent = kaartfoutTekst(e.error, basis.lokaal);
@@ -289,8 +301,13 @@ import App from '../../../layouts/App.astro';
   });
   kaart.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   kaart.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-right');
+  // Wat de kaart toont; hier al, want de stijl kan klaar zijn voor de rest van dit script.
+  let laatsteRoute: Route | null = null;
+  let laatsteVogelvlucht: [Punt, Punt] | null = null;
   const routeKleur = basis.licht ? '#12385c' : '#9cc3e8';
-  kaart.on('load', () => {
+  // Niet op 'load' wachten: dat komt niet altijd als een kaartpakket ontbreekt of onbereikbaar is,
+  // en dan zou de route nooit op de kaart komen.
+  kaart.once('style.load', () => {
     kaart.addSource('route', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
     kaart.addLayer({ id: 'route-rand', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: { 'line-color': basis.licht ? '#ffffff' : '#0e1318', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 5, 16, 11] } });
@@ -308,7 +325,8 @@ import App from '../../../layouts/App.astro';
   });
 
   // ---------- Rekenwerk in een Web Worker ----------
-  const werker = new Worker(new URL('../../../lib/route.worker.ts', import.meta.url), { type: 'module' });
+  const werker = new Worker(new URL('../../../../lib/route.worker.ts', import.meta.url), { type: 'module' });
+  werker.postMessage({ soort: 'taal', taal });
   let vraagNr = 0;
   const wachtend = new Map<number, { ok: (v: any) => void; nee: (e: Error) => void }>();
   werker.onmessage = (ev) => {
@@ -340,8 +358,6 @@ import App from '../../../layouts/App.astro';
   const punten: Record<'a' | 'b', Gekozen | null> = { a: null, b: null };
   const markers: Record<'a' | 'b', maplibregl.Marker | null> = { a: null, b: null };
   let modus: Modus = 'voet';
-  let laatsteRoute: Route | null = null;
-  let laatsteVogelvlucht: [Punt, Punt] | null = null;
 
   const graden = (p: Punt) => `${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`;
 
@@ -358,7 +374,7 @@ import App from '../../../layouts/App.astro';
       const m = new maplibregl.Marker({ element: el, draggable: true }).setLngLat([p.lon, p.lat]).addTo(kaart);
       m.on('dragend', () => {
         const ll = m.getLngLat();
-        zetPunt(k, { lon: ll.lng, lat: ll.lat, naam: 'Punt op de kaart' });
+        zetPunt(k, vastPunt(ll.lng, ll.lat, 'kaart'));
       });
       markers[k] = m;
       // Het gekozen punt staat in het zoekveld zelf; typen of × wist het.
@@ -371,7 +387,7 @@ import App from '../../../layouts/App.astro';
   }
 
   // Kiezen op de kaart: na de kaartknop één tik op de kaart, of de kaart verschuiven tot het
-  // kruis op de plek staat en "Hier kiezen". Lang drukken of rechtsklikken kan altijd.
+  // kruis op de plek staat en de knop "Hier kiezen". Lang drukken of rechtsklikken kan altijd.
   let kiesModus: 'a' | 'b' | null = null;
   const kiesbalk = $('#kiesbalk');
   const vizier = $('#vizier');
@@ -387,7 +403,7 @@ import App from '../../../layouts/App.astro';
     document.querySelector('.route-pagina')!.classList.toggle('kiezen', !!k);
     vizier.hidden = !k && !kaartEl.matches(':focus-within');
     if (k) {
-      $('#kiesbalk-tekst').textContent = `${k === 'a' ? 'Vertrekpunt' : 'Bestemming'}: tik op de kaart, of verschuif de kaart tot het kruis op de plek staat.`;
+      $('#kiesbalk-tekst').textContent = t.kies.voor[k];
       // Op een smal scherm verbergt de CSS het paneel (.kiezen), zodat de kaart vrij is.
       $('#kies-hier').focus();
       melding.textContent = $('#kiesbalk-tekst').textContent!;
@@ -400,14 +416,14 @@ import App from '../../../layouts/App.astro';
     if (!kiesModus) return;
     const k = kiesModus;
     zetKiesModus(null);
-    zetPunt(k, { lon: e.lngLat.lng, lat: e.lngLat.lat, naam: 'Punt op de kaart' });
+    zetPunt(k, vastPunt(e.lngLat.lng, e.lngLat.lat, 'kaart'));
   });
   $('#kies-hier').addEventListener('click', () => {
     if (!kiesModus) return;
     const k = kiesModus;
     const c = kaart.getCenter();
     zetKiesModus(null);
-    zetPunt(k, { lon: c.lng, lat: c.lat, naam: 'Punt op de kaart' });
+    zetPunt(k, vastPunt(c.lng, c.lat, 'kaart'));
   });
   $('#kies-annuleer').addEventListener('click', () => zetKiesModus(null));
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && kiesModus) zetKiesModus(null); });
@@ -421,10 +437,10 @@ import App from '../../../layouts/App.astro';
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'knop klein-knop';
-      b.textContent = k === 'a' ? 'Vertrek hier (A)' : 'Bestemming hier (B)';
+      b.textContent = t.kies.popup[k];
       b.addEventListener('click', () => {
         keuzePopup?.remove();
-        zetPunt(k, { lon: ll.lng, lat: ll.lat, naam: 'Punt op de kaart' });
+        zetPunt(k, vastPunt(ll.lng, ll.lat, 'kaart'));
       });
       doos.append(b);
     }
@@ -451,11 +467,11 @@ import App from '../../../layouts/App.astro';
   positieKnop.hidden = !positieVink.checked;
   positieVink.addEventListener('change', () => { bewaar('route-positieknop', positieVink.checked); positieKnop.hidden = !positieVink.checked; });
   positieKnop.addEventListener('click', () => {
-    if (!('geolocation' in navigator)) { toonStatus('fout', 'Dit toestel geeft geen positie', 'Kies het vertrekpunt op de kaart of zoek een plaats.'); return; }
-    toonStatus('rekenen', 'Laatst bekende positie opvragen');
+    if (!('geolocation' in navigator)) { toonStatus('fout', t.geenPositie.toestel, t.geenPositie.tip); return; }
+    toonStatus('rekenen', t.geenPositie.zoeken);
     navigator.geolocation.getCurrentPosition(
-      (p) => zetPunt('a', { lon: p.coords.longitude, lat: p.coords.latitude, naam: 'Mijn laatst bekende positie' }, { vlieg: true }),
-      () => toonStatus('fout', 'Geen positie beschikbaar', 'Kies het vertrekpunt op de kaart of zoek een plaats.'),
+      (p) => zetPunt('a', vastPunt(p.coords.longitude, p.coords.latitude, 'positie'), { vlieg: true }),
+      () => toonStatus('fout', t.geenPositie.nu, t.geenPositie.tip),
       { enableHighAccuracy: false, maximumAge: Infinity, timeout: 15000 }
     );
   });
@@ -467,9 +483,9 @@ import App from '../../../layouts/App.astro';
     const veld = $<HTMLInputElement>(`#zoek-${k}`);
     const lijst = $<HTMLUListElement>(`#treffers-${k}`);
     let treffers: Treffer[] = [];
-    const kies = (t: Treffer) => {
+    const kies = (x: Treffer) => {
       lijst.hidden = true;
-      zetPunt(k, { lon: t.lon, lat: t.lat, naam: t.context ? `${t.naam}, ${t.context}` : t.naam }, { vlieg: true });
+      zetPunt(k, { lon: x.lon, lat: x.lat, naam: x.context ? `${x.naam}, ${x.context}` : x.naam }, { vlieg: true });
       veld.focus();
     };
     veld.addEventListener('input', () => {
@@ -484,12 +500,12 @@ import App from '../../../layouts/App.astro';
           const uit = await vraag<{ treffers: Treffer[] }>({ soort: 'zoek', tekst, nabij: { lon: c.lng, lat: c.lat } });
           if (veld.value.trim() !== tekst) return;
           treffers = uit.treffers;
-          lijst.replaceChildren(...treffers.map((t) => {
+          lijst.replaceChildren(...treffers.map((x) => {
             const li = document.createElement('li');
             const b = document.createElement('button');
             b.type = 'button';
-            b.innerHTML = `<strong>${esc(t.naam)}</strong><span class="klein">${esc([t.soort, t.context].filter(Boolean).join(' · '))}</span>`;
-            b.addEventListener('click', () => kies(t));
+            b.innerHTML = `<strong>${esc(x.naam)}</strong><span class="klein">${esc([x.soort, x.context].filter(Boolean).join(' · '))}</span>`;
+            b.addEventListener('click', () => kies(x));
             b.addEventListener('keydown', (e) => {
               const knoppen = [...lijst.querySelectorAll('button')];
               const i = knoppen.indexOf(b);
@@ -505,11 +521,11 @@ import App from '../../../layouts/App.astro';
           clearTimeout(meldTimer);
           meldTimer = window.setTimeout(() => {
             melding.textContent = treffers.length
-              ? `${treffers.length} resultaten. Pijl omlaag om te kiezen.`
-              : opToestel.size ? 'Niets gevonden in de routepakketten op dit toestel.' : 'Niets gevonden. Download een routepakket om op straat en plaats te zoeken.';
+              ? t.zoeken.aantal(treffers.length)
+              : opToestel.size ? t.zoeken.niets : t.zoeken.nietsZonderPakket;
           }, 700);
         } catch (e) {
-          toonStatus('fout', 'Zoeken lukt niet', (e as Error).message);
+          toonStatus('fout', t.zoeken.mislukt, (e as Error).message);
         }
       }, 180);
     });
@@ -547,15 +563,14 @@ import App from '../../../layouts/App.astro';
     zetPunt('b', null, { rekenen: false });
     wisRoute();
     toonBasisStatus();
-    melding.textContent = 'Vertrekpunt en bestemming gewist.';
+    melding.textContent = t.gewist;
     $<HTMLInputElement>('#zoek-a').focus();
   });
 
   // ---------- Route ----------
   function duur(s: number) {
     const min = Math.max(1, Math.round(s / 60));
-    if (min < 60) return `${min} min`;
-    return `${Math.floor(min / 60)} u ${String(min % 60).padStart(2, '0')} min`;
+    return t.duur(Math.floor(min / 60), min % 60);
   }
 
   const LEGE_DATA = { type: 'FeatureCollection' as const, features: [] };
@@ -573,10 +588,9 @@ import App from '../../../layouts/App.astro';
     });
   }
 
-  const WINDSTREEK: Record<string, string> = { N: 'noord', NO: 'noordoost', O: 'oost', ZO: 'zuidoost', Z: 'zuid', ZW: 'zuidwest', W: 'west', NW: 'noordwest' };
   function vogelvlucht(a: Punt, b: Punt) {
     const d = afstandKm(a.lat, a.lon, b.lat, b.lon);
-    return { afstand: km(d), richting: WINDSTREEK[richting(a.lat, a.lon, b.lat, b.lon).windstreek] };
+    return { afstand: km(d), richting: t.windstreken[Math.round(richting(a.lat, a.lon, b.lat, b.lon).graden / 45) % 8] };
   }
   function tekenVogelvlucht([a, b]: [Punt, Punt]) {
     // Lijn en één label in het midden (een label langs de lijn zou per kaarttegel herhaald worden).
@@ -584,7 +598,7 @@ import App from '../../../layouts/App.astro';
       type: 'FeatureCollection',
       features: [
         { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [[a.lon, a.lat], [b.lon, b.lat]] } },
-        { type: 'Feature', properties: { label: `${vogelvlucht(a, b).afstand} in vogelvlucht, geen route` },
+        { type: 'Feature', properties: { label: t.vogelvluchtLabel(vogelvlucht(a, b).afstand) },
           geometry: { type: 'Point', coordinates: [(a.lon + b.lon) / 2, (a.lat + b.lat) / 2] } },
       ],
     });
@@ -609,9 +623,8 @@ import App from '../../../layouts/App.astro';
     if (a && b) return;
     // Zonder routepakket uitleggen wat de kaart dan wel toont; anders spreken de velden voor zich.
     if (!opToestel.size) {
-      toonStatus('leeg', 'Nog geen routepakket op dit toestel',
-        'Zonder routepakket toont de kaart A, B en de afstand in vogelvlucht. Download de regio in Instellingen voor routes langs de wegen, ook zonder internet.',
-        [Object.assign(document.createElement('a'), { href: '/app/pakket/#routes-kop', className: 'knop klein-knop', textContent: 'Routepakketten' })]);
+      toonStatus('leeg', t.geenPakket, t.geenPakketTekst,
+        [Object.assign(document.createElement('a'), { href: appPad('/app/pakket/#routes-kop'), className: 'knop klein-knop', textContent: t.pakketten })]);
       return;
     }
     statusDoos.hidden = true;
@@ -622,7 +635,7 @@ import App from '../../../layouts/App.astro';
     const { a, b } = punten;
     if (!a || !b) { wisRoute(); toonBasisStatus(); return; }
     const nr = ++rekenNr;
-    toonStatus('rekenen', 'Route berekenen', 'Op dit toestel, zonder internet.');
+    toonStatus('rekenen', t.rekenen, t.rekenenTekst);
     try {
       const uit = await vraag<{ route: Route; laadtijd: number; regios: string[]; knopen: number }>({ soort: 'route', van: a, naar: b, modus });
       if (nr !== rekenNr) return;
@@ -642,43 +655,42 @@ import App from '../../../layouts/App.astro';
     tekenVogelvlucht([a, b]);
     toonInBeeld([[a.lon, a.lat], [b.lon, b.lat]]);
     const v = vogelvlucht(a, b);
-    const vv = `In vogelvlucht ${v.afstand} richting ${v.richting}; de stippellijn op de kaart is geen route.`;
+    const vv = t.vogelvlucht(v.afstand, v.richting);
     const buiten = [a, b].filter((p) => !overzicht.some((o) => opToestel.has(o.id) && binnen(p, o.bbox)));
     if (!buiten.length) {
       // Pakketten zijn er, maar er is geen weg of verbinding gevonden.
-      toonStatus('fout', 'Geen route gevonden', `${fout} ${vv}`);
+      toonStatus('fout', t.nietGevonden, `${fout} ${vv}`);
       return;
     }
     const nodig = overzicht.filter((o) => !opToestel.has(o.id) && buiten.some((p) => binnen(p, o.bbox)));
     if (!nodig.length) {
-      toonStatus('vogelvlucht', 'Geen route: dit gebied heeft nog geen routepakket', vv);
+      toonStatus('vogelvlucht', t.gebiedZonderPakket, vv);
       return;
     }
     // Per punt één regio aanbieden (de kleinste die het punt bevat).
     const opp = (o: Routepakket) => (o.bbox[2] - o.bbox[0]) * (o.bbox[3] - o.bbox[1]);
     const aanbod = [...new Set(buiten.map((p) => nodig.filter((o) => binnen(p, o.bbox)).sort((x, y) => opp(x) - opp(y))[0]).filter(Boolean))];
-    const namen = aanbod.map((o) => o.naam).join(' en ');
-    const tekst = `Voor een route langs de wegen is het routepakket ${namen} nodig. ${vv}`;
+    const tekst = `${t.nodig(aanbod.map(regionaam))} ${vv}`;
     if (!navigator.onLine) {
-      toonStatus('vogelvlucht', 'Geen route: routepakket ontbreekt', `${tekst} Download het pakket zodra je verbinding hebt.`);
+      toonStatus('vogelvlucht', t.pakketOntbreekt, `${tekst} ${t.laterDownloaden}`);
       return;
     }
-    const knoppen = aanbod.map((o) => knop(`${o.naam} downloaden (${mb(o.bytes)})`, () => downloadPakket(o), true));
-    toonStatus('vogelvlucht', 'Geen route: routepakket ontbreekt', tekst, knoppen);
+    const knoppen = aanbod.map((o) => knop(t.downloadKnop(regionaam(o), mb(o.bytes)), () => downloadPakket(o), true));
+    toonStatus('vogelvlucht', t.pakketOntbreekt, tekst, knoppen);
   }
 
   async function downloadPakket(o: Routepakket) {
-    if (!navigator.onLine) { toonStatus('fout', 'Geen verbinding', 'Download het pakket later, hier of in Instellingen.'); return; }
+    if (!navigator.onLine) { toonStatus('fout', t.geenVerbinding, t.geenVerbindingTekst); return; }
     await vraagBlijvendeOpslag();
-    toonStatus('rekenen', `${o.naam} downloaden`, `${mb(o.bytes)}. Daarna werkt de route ook zonder internet.`);
+    toonStatus('rekenen', t.downloaden(regionaam(o)), t.downloadenTekst(mb(o.bytes)));
     laden.removeAttribute('value');
     try {
       await downloadRoute(o, (f) => (laden.value = f));
       await meldPakketten();
-      melding.textContent = `Routepakket ${o.naam} staat op dit toestel.`;
+      melding.textContent = t.gedownload(regionaam(o));
       rekenUit();
     } catch {
-      toonStatus('fout', `Download van ${o.naam} mislukt`, 'Controleer de verbinding en probeer opnieuw.', [knop('Opnieuw proberen', () => downloadPakket(o), true)]);
+      toonStatus('fout', t.downloadMislukt(regionaam(o)), t.controleer, [knop(t.opnieuw, () => downloadPakket(o), true)]);
     } finally {
       laden.removeAttribute('value');
     }
@@ -689,20 +701,21 @@ import App from '../../../layouts/App.astro';
     laatsteVogelvlucht = null;
     (kaart.getSource('vogelvlucht') as maplibregl.GeoJSONSource | undefined)?.setData(LEGE_DATA);
     tekenRoute(r);
+    const modusZin = t.modusZin[r.modus];
     const samenvatting = `${km(r.afstand / 1000)} · ${duur(r.duur)}`;
-    toonStatus('route', samenvatting, `${MODUS_NAAM[r.modus][0].toUpperCase()}${MODUS_NAAM[r.modus].slice(1)}, langs de wegen. Geschatte duur zonder wachttijden.`, [
-      knop('Hele route tonen', () => toonInBeeld(r.lijn)),
-      knop('Afdrukken', () => print()),
+    toonStatus('route', samenvatting, t.routeUitleg(modusZin[0].toUpperCase() + modusZin.slice(1)), [
+      knop(t.heleRoute, () => toonInBeeld(r.lijn)),
+      knop(t.afdrukken, () => print()),
     ]);
-    melding.textContent = `Route berekend: ${km(r.afstand / 1000)}, ${duur(r.duur)} ${MODUS_NAAM[r.modus]}. ${r.stappen.length} aanwijzingen.`;
-    const namen = info.regios.map((id) => overzicht.find((o) => o.id === id)?.naam ?? id).join(', ');
-    $('#technisch').textContent = `Berekend op dit toestel in ${Math.round(r.rekentijd + info.laadtijd)} ms met het routepakket ${namen}.`;
+    melding.textContent = t.berekend(`${km(r.afstand / 1000)}, ${duur(r.duur)} ${modusZin}`, r.stappen.length);
+    const namen = info.regios.map((id) => { const o = overzicht.find((x) => x.id === id); return o ? regionaam(o) : id; });
+    $('#technisch').textContent = t.technisch(Math.round(r.rekentijd + info.laadtijd), namen);
     const items = r.stappen.map((s, i) => {
       const li = document.createElement('li');
       const b = document.createElement('button');
       b.type = 'button';
       b.innerHTML = `${esc(s.tekst)}${s.afstand >= 1 ? ` <span class="afstand">${esc(km(s.afstand / 1000))}</span>` : ''}`;
-      b.setAttribute('aria-label', `${s.tekst}${s.afstand >= 1 ? `, ${km(s.afstand / 1000)}` : ''}. Toon op de kaart.`);
+      b.setAttribute('aria-label', t.toonStap(`${s.tekst}${s.afstand >= 1 ? `, ${km(s.afstand / 1000)}` : ''}`));
       b.addEventListener('click', () => kaart.flyTo({ center: [s.lon, s.lat], zoom: Math.max(kaart.getZoom(), 16) }));
       li.append(b);
       li.dataset.stap = String(i);
@@ -713,8 +726,8 @@ import App from '../../../layouts/App.astro';
 
     // Afdrukversie.
     const beschrijf = (p: Gekozen | null, standaard: string) => (p ? `${p.naam} (${graden(p)})` : standaard);
-    $('#afdruk-punten').textContent = `Van ${beschrijf(punten.a, 'A')} naar ${beschrijf(punten.b, 'B')}`;
-    $('#afdruk-samenvatting').textContent = `${samenvatting} ${MODUS_NAAM[r.modus]}`;
+    $('#afdruk-punten').textContent = t.afdruk.vanNaar(beschrijf(punten.a, 'A'), beschrijf(punten.b, 'B'));
+    $('#afdruk-samenvatting').textContent = `${samenvatting} ${modusZin}`;
     $('#afdruk-stappen').replaceChildren(...r.stappen.map((s) => {
       const li = document.createElement('li');
       li.textContent = `${s.tekst}${s.afstand >= 1 ? ` — ${km(s.afstand / 1000)}` : ''}`;
@@ -730,18 +743,22 @@ import App from '../../../layouts/App.astro';
 
   // ---------- Begintoestand: link (?van=lat,lon&naar=lat,lon&naam=...), anders bewaard ----------
   const q = new URLSearchParams(location.search);
-  const leesPunt = (s: string | null, naam: string): Gekozen | null => {
+  const leesPunt = (s: string | null, naam: string | null, vast: VasteNaam): Gekozen | null => {
     const m = /^(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)$/.exec(s ?? '');
-    return m ? { lat: Number(m[1]), lon: Number(m[2]), naam } : null;
+    if (!m) return null;
+    const lat = Number(m[1]), lon = Number(m[2]);
+    return naam ? { lon, lat, naam } : vastPunt(lon, lat, vast);
   };
   const bewaard = lees<Record<'a' | 'b', Gekozen | null>>('route-punten', { a: null, b: null });
+  // Bewaard in een andere taal: een vaste naam volgt de taal van deze pagina.
+  for (const p of [bewaard.a, bewaard.b]) if (p?.vast && t.vast[p.vast]) p.naam = t.vast[p.vast];
   const qModus = q.get('modus');
   if (qModus === 'voet' || qModus === 'fiets' || qModus === 'auto') {
     modus = qModus;
     modusVelden.forEach((v) => (v.checked = v.value === modus));
   }
-  const startA = leesPunt(q.get('van'), q.get('vannaam') || 'Gekozen vertrekpunt') ?? (q.has('naar') ? null : bewaard.a);
-  const startB = leesPunt(q.get('naar'), q.get('naam') || 'Gekozen bestemming') ?? bewaard.b;
+  const startA = leesPunt(q.get('van'), q.get('vannaam'), 'vertrek') ?? (q.has('naar') ? null : bewaard.a);
+  const startB = leesPunt(q.get('naar'), q.get('naam'), 'bestemming') ?? bewaard.b;
   // Niet op de kaart wachten: markeringen en rekenwerk werken ook als de kaart nog tekent.
   {
     zetPunt('a', startA, { rekenen: false });
@@ -750,7 +767,7 @@ import App from '../../../layouts/App.astro';
     else if (startB && !bewaardBeeld) kaart.jumpTo({ center: [startB.lon, startB.lat], zoom: 14 });
     else if (startB) kaart.flyTo({ center: [startB.lon, startB.lat], zoom: Math.max(kaart.getZoom(), 13) });
     if (!(startA && startB)) toonBasisStatus();
-    if (startB && !startA) melding.textContent = 'Bestemming gekozen. Kies nu een vertrekpunt.';
+    if (startB && !startA) melding.textContent = t.kiesVertrek;
   }
   kaart.on('moveend', () => bewaar('kaartbeeld', { c: kaart.getCenter().toArray(), z: kaart.getZoom() }));
 </script>

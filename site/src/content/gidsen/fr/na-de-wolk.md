@@ -186,7 +186,7 @@ PlanB72 n'affiche pas de mesures en direct et ne donne pas d'instructions pour m
 
 | Réseau de mesure | Ce que c'est | Où |
 | --- | --- | --- |
-| Telerad | Le réseau de mesure belge d'environ 250 stations qui contrôlent la radioactivité dans l'air et dans l'eau des rivières, avec davantage de stations autour des installations nucléaires. En cas de valeur anormale, elles envoient automatiquement une alarme aux experts de l'AFCN | telerad.fgov.be |
+| Telerad | Le réseau de mesure belge d'environ 250 stations qui contrôlent la radioactivité dans l'air et dans l'eau des rivières, avec davantage de stations autour des installations nucléaires. En cas de valeur anormale, elles envoient automatiquement une alarme aux experts de l'AFCN | telerad.be |
 | EURDEP | La carte européenne de la Commission européenne (JRC) avec les moyennes horaires du débit de dose gamma, jusqu'à 35 jours en arrière, d'environ 5 500 stations. La plupart des données ne sont pas validées | remap.jrc.ec.europa.eu |
 
 Outre Telerad, un programme de surveillance radiologique prélève régulièrement des échantillons d'eau, d'air, de sol et de produits végétaux et animaux dans toute la Belgique, surtout autour des sites nucléaires.

@@ -479,7 +479,7 @@ def _tekst(x):
 
 @bron("be-vl-vkbo-dierenartsen", "BE", ["dierenarts"], "VKBO: ondernemingen en vestigingen met NACE 75.000 (veterinaire diensten)",
       "Digitaal Vlaanderen (Vlaamse Kruispuntbank voor Ondernemingen, uit de KBO)", "Modellicentie gratis hergebruik",
-      "https://www.vlaanderen.be/datavindplaats/catalogus/vkbo", kort="VKBO (Digitaal Vlaanderen)")
+      "https://www.vlaanderen.be/DataCatalogRecord/5c874565-a669-4744-93ef-0bc00df722a6", kort="VKBO (Digitaal Vlaanderen)")
 def _vkbo_vet(b, vernieuw):
     """Rechtspersonen met hoofdactiviteit 75.000 en hun vestigingseenheden, in Vlaanderen.
 

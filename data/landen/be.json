@@ -63,26 +63,27 @@
   ],
   "nucleair": {
     "kernboodschap": "Ga binnen en blijf binnen. Luister naar de instructies van de overheid. Evacueer nooit op eigen initiatief. Neem jodiumtabletten alleen wanneer de overheid dat zegt.",
-    "bron": "https://crisiscentrum.be/en/risks-belgium/technological-risks/nuclear",
+    "bron": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale",
     "uitbreidingszone_km": 100,
-    "opmerking": "Rond de kerncentrales geldt een uitbreidingszone tot 100 km voor schuilen en jodium. Die dekt in de praktijk heel België. De zones moeten nog getoetst worden aan het koninklijk besluit van 16 juni 2024.",
-    "coordinaten_status": "benaderend, te controleren tegen FANC en OpenStreetMap",
+    "opmerking": "De zones komen uit het nucleair en radiologisch noodplan van 16 juni 2024. Rond Doel, Tihange, Borssele en Chooz kan de overheid de maatregelen uitbreiden: schuilen en jodium tot 100 km, evacuatie tot 20 km. Rond Gravelines en Cattenom geldt alleen die uitbreidingszone van 100 km. Dat dekt in de praktijk heel België. Rond JRC Geel is alleen schuilen voorzien, op en vlak bij de site. Bij een echt incident kan het gebied kleiner of groter zijn.",
+    "coordinaten_status": "uit OpenStreetMap (26-12-2026): middelpunt van het terrein; Mol-Dessel is het midden tussen SCK CEN en Belgoprocess, Fleurus het adres van het IRE",
     "sites": [
-      { "id": "doel", "naam": "Doel", "soort": "Kerncentrale", "land": "BE", "lat": 51.3247, "lon": 4.2594, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
-      { "id": "tihange", "naam": "Tihange", "soort": "Kerncentrale", "land": "BE", "lat": 50.5347, "lon": 5.2725, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
-      { "id": "mol-dessel", "naam": "Mol-Dessel", "soort": "Onderzoek en afval (SCK CEN, Belgoprocess)", "land": "BE", "lat": 51.2178, "lon": 5.0920, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 4 },
-      { "id": "fleurus", "naam": "Fleurus (IRE)", "soort": "Medische isotopen", "land": "BE", "lat": 50.4435, "lon": 4.5440, "schuilen_km": 10, "jodium_km": 10, "evacuatie_km": null },
-      { "id": "borssele", "naam": "Borssele", "soort": "Kerncentrale", "land": "NL", "lat": 51.4308, "lon": 3.7183, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
-      { "id": "chooz", "naam": "Chooz", "soort": "Kerncentrale", "land": "FR", "lat": 50.0903, "lon": 4.7894, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
-      { "id": "gravelines", "naam": "Gravelines", "soort": "Kerncentrale", "land": "FR", "lat": 51.0153, "lon": 2.1361, "schuilen_km": null, "jodium_km": null, "evacuatie_km": null },
-      { "id": "cattenom", "naam": "Cattenom", "soort": "Kerncentrale", "land": "FR", "lat": 49.4158, "lon": 6.2181, "schuilen_km": null, "jodium_km": null, "evacuatie_km": null }
+      { "id": "doel", "naam": "Doel", "soort": "Kerncentrale", "land": "BE", "lat": 51.3248, "lon": 4.2560, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
+      { "id": "tihange", "naam": "Tihange", "soort": "Kerncentrale", "land": "BE", "lat": 50.5335, "lon": 5.2739, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
+      { "id": "mol-dessel", "naam": "Mol-Dessel", "soort": "Onderzoek en afval (SCK CEN, Belgoprocess)", "land": "BE", "lat": 51.2211, "lon": 5.0904, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 4 },
+      { "id": "fleurus", "naam": "Fleurus (IRE)", "soort": "Medische isotopen", "land": "BE", "lat": 50.4512, "lon": 4.5360, "schuilen_km": 10, "jodium_km": 10, "evacuatie_km": null },
+      { "id": "geel-jrc", "naam": "Geel (JRC)", "soort": "Onderzoek (Joint Research Centre)", "land": "BE", "lat": 51.1967, "lon": 5.0415, "schuilen_km": null, "jodium_km": null, "evacuatie_km": null },
+      { "id": "borssele", "naam": "Borssele", "soort": "Kerncentrale", "land": "NL", "lat": 51.4314, "lon": 3.7200, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
+      { "id": "chooz", "naam": "Chooz", "soort": "Kerncentrale", "land": "FR", "lat": 50.0908, "lon": 4.7924, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
+      { "id": "gravelines", "naam": "Gravelines", "soort": "Kerncentrale", "land": "FR", "lat": 51.0153, "lon": 2.1376, "schuilen_km": null, "jodium_km": null, "evacuatie_km": null },
+      { "id": "cattenom", "naam": "Cattenom", "soort": "Kerncentrale", "land": "FR", "lat": 49.4171, "lon": 6.2197, "schuilen_km": null, "jodium_km": null, "evacuatie_km": null }
     ],
-    "zones_bron": "https://crisiscentrum.be/sites/default/files/documents/files/2021-04/fr_fiches_confpresse.pdf"
+    "zones_bron": "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf"
   },
   "schuilen": {
     "officieel_netwerk": false,
     "advies": "België heeft voor zover bekend geen netwerk van openbare schuilkelders. Het officiële advies bij een nucleair of chemisch incident is: ga binnen, sluit ramen en deuren, zet de ventilatie uit en luister naar de radio.",
-    "bron": "https://crisiscentrum.be/en/risks-belgium/technological-risks/nuclear"
+    "bron": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/incident-een-kerncentrale"
   },
   "voorraad": {
     "water_liter_pp_per_dag": 3,

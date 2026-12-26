@@ -76,6 +76,7 @@ export function volgStraatniveau(kaart: maplibregl.Map, { pakketten, aanwezig, l
   }
 
   kaart.on('moveend', bijwerken);
-  if (kaart.loaded()) bijwerken();
-  else kaart.once('load', bijwerken);
+  // 'style.load' en niet 'load': dat laatste blijft uit zolang er één tegel niet binnenkomt.
+  if (kaart.isStyleLoaded()) bijwerken();
+  else kaart.once('style.load', bijwerken);
 }

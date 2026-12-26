@@ -5,9 +5,9 @@
   "lagen": {
     "nucleair": {
       "naam": "Nucleaire sites en zones",
-      "aantal": 8,
+      "aantal": 9,
       "zones": 17,
-      "bytes": 24641,
+      "bytes": 24873,
       "bron": "data/landen/be.json"
     },
     "ziekenhuizen": {
