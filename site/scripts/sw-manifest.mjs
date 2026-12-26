@@ -30,6 +30,7 @@ const hoortBijKern = (rel) =>
   (rel.startsWith('pagefind/') && !/^pagefind\/(pagefind-(component-ui|modular-ui|ui|highlight)\.|wasm\.unknown\.)/.test(rel)) ||
   rel.startsWith('kaart/') ||
   rel.startsWith('icons/') ||
+  rel.startsWith('fonts/') ||
   rel === 'favicon.svg' ||
   rel === 'data/kaarten.json' ||
   rel === 'data/routes.json' ||
