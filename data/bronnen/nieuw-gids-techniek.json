@@ -1,0 +1,977 @@
+[
+  {
+    "id": "gt-ready-skills",
+    "naam": "Ready.gov: Safety Skills",
+    "eigenaar": "FEMA (Amerikaanse federale overheid)",
+    "url": "https://www.ready.gov/safety-skills",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fluvius-gas",
+    "naam": "Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek",
+    "eigenaar": "Fluvius",
+    "url": "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fluvius-meter",
+    "naam": "Fluvius: Stappenplan digitale aardgasmeter terug inschakelen",
+    "eigenaar": "Fluvius",
+    "url": "https://www.fluvius.be/sites/fluvius/files/2024-05/stappenplan-inschakelen-digitale-aardgasmeter-flonidan.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-energuide-gas",
+    "naam": "Energuide: Ma chaudière à gaz ne fonctionne plus après des travaux",
+    "eigenaar": "Sibelga",
+    "url": "https://www.energuide.be/fr/chauffage-et-climatisation/chaudieres/ma-chaudiere-a-gaz-ne-fonctionne-plus-apres-des-travaux-sur-le-reseau-de-gaz-que-dois-je-faire",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-sibelga-regl",
+    "naam": "Sibelga: Règlement (coupure et réouverture des installations de gaz)",
+    "eigenaar": "Sibelga",
+    "url": "https://www.sibelga.be/asset/file/a23227d4-dfb9-11ee-b74d-005056970ffd",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-dwg-winter",
+    "naam": "De Watergroep: Wintertips",
+    "eigenaar": "De Watergroep",
+    "url": "https://www.dewatergroep.be/nl-be/drinkwater/weetjes-en-tips/wintertips",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-swde-vorst",
+    "naam": "SWDE: How can you protect your meter and pipes from freezing",
+    "eigenaar": "Société wallonne des eaux",
+    "url": "https://www.swde.be/en/how-can-you-protect-your-meter-and-pipes-freezing",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-waterlink-vorst",
+    "naam": "water-link: Vorst",
+    "eigenaar": "water-link",
+    "url": "https://water-link.be/tips-advies/vorst",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-kbc-vorst",
+    "naam": "KBC: Preventietips bij vorst",
+    "eigenaar": "KBC",
+    "url": "https://www.kbc.be/particulieren/nl/verzekeren/wonen/preventietips-bij-vorst.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ciw",
+    "naam": "CIW: Overstromingsveilig bouwen en wonen",
+    "eigenaar": "Coördinatiecommissie Integraal Waterbeleid",
+    "url": "https://www.integraalwaterbeleid.be/nl/publicaties/documenten/Overstromingsveilig%20bouwen%20en%20wonen%20-%20CIW.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-tank",
+    "naam": "Vlaanderen.be: Controle en onderhoud van de stookolietank van een woning",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/controle-en-onderhoud-van-de-stookolietank-van-een-woning",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ergon-pv",
+    "naam": "Ergon Energy: Solar PV safety",
+    "eigenaar": "Ergon Energy",
+    "url": "https://www.qff.org.au/wp-content/uploads/2017/01/EGE1023-solar-pv-safety-during-floods-brochure-r6.pdf",
+    "soort": "pdf",
+    "land": "AU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-doe-pv",
+    "naam": "U.S. Department of Energy: Preventing and Mitigating Flood Damage to Solar Photovoltaic Systems",
+    "eigenaar": "U.S. Department of Energy",
+    "url": "https://www.energy.gov/cmei/femp/preventing-and-mitigating-flood-damage-solar-photovoltaic-systems",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-batterij",
+    "naam": "Vlaanderen.be: Thuisbatterij",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/groene-energie/zonnepanelen/thuisbatterij",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ndsu",
+    "naam": "NDSU: Cleaning and Repairing Flooded Basements",
+    "eigenaar": "North Dakota State University",
+    "url": "https://www.ndsu.edu/agriculture/ag-hub/cleaning-and-repairing-flooded-basements",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-arc-structuur",
+    "naam": "American Red Cross: Checking Your Home, Structural Elements",
+    "eigenaar": "American Red Cross",
+    "url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/home-structural-elements.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-osha-ladder",
+    "naam": "OSHA: Portable Ladder Safety",
+    "eigenaar": "Occupational Safety and Health Administration (Amerikaanse federale overheid)",
+    "url": "https://www.osha.gov/sites/default/files/publications/PORTABLE_LADDER_QC.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-basc-zeil",
+    "naam": "U.S. Department of Energy, Building America: Installing Roof, Window, and Door Tarps",
+    "eigenaar": "Pacific Northwest National Laboratory",
+    "url": "https://basc.pnnl.gov/sites/default/files/video-transcripts/Flooded%20Homes_%20Installing%20Roof%2C%20Window%2C%20and%20Door%20Tarps.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ovam",
+    "naam": "OVAM: Hoe uw woning asbestveilig maken",
+    "eigenaar": "OVAM",
+    "url": "https://ovam.vlaanderen.be/documents/d/nl/20251013_brochure-asbest-algemeen-web",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ovam-maat",
+    "naam": "OVAM: Voorzorgsmaatregelen bij asbestverwijdering",
+    "eigenaar": "OVAM",
+    "url": "https://ovam.vlaanderen.be/voorzorgsmaatregelen-bij-asbestverwijdering",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-asbest",
+    "naam": "Vlaanderen.be: Asbest",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/asbest",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-1722",
+    "naam": "Vlaanderen.be: Niet-dringende interventies van de brandweer bij extreem weer",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/niet-dringende-interventies-van-de-brandweer-bij-extreem-weer",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vrt-schade",
+    "naam": "VRT NWS: Schade na het noodweer",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/05/31/onweer-storm-schade-verzekering-wat-moet-je-doen/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-radar-afvoer",
+    "naam": "Radar: Afvoer ontstoppen",
+    "eigenaar": "AVROTROS",
+    "url": "https://radar.avrotros.nl/artikel/afvoer-ontstoppen-van-je-wc-douche-gootsteen-of-wastafel-zo-doe-je-het-27463",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-agc-ontstoppers",
+    "naam": "Antigifcentrum: Ontstoppers",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/ontstoppers-2/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-agc-chemisch",
+    "naam": "Antigifcentrum: Voorkom vergiftiging door chemische producten",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/app/uploads/2026/06/Voorkom-vergiftiging-door-chemische-producten.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fema-pomp",
+    "naam": "FEMA: Don't Pump Out Basements Too Early or Too Fast",
+    "eigenaar": "FEMA (Amerikaanse federale overheid)",
+    "url": "https://www.fema.gov/press-release/20250602/dont-pump-out-basements-too-early-or-too-fast",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cdc-flood",
+    "naam": "CDC: Safety Guidelines, Reentering Your Flooded Home",
+    "eigenaar": "CDC (Amerikaanse federale overheid)",
+    "url": "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-epa-flood",
+    "naam": "EPA: Text Version of the Flooded Home",
+    "eigenaar": "EPA (Amerikaanse federale overheid)",
+    "url": "https://www.epa.gov/emergencies-iaq/text-version-flooded-home",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-wtcb",
+    "naam": "Buildwise (WTCB): Contact 2021/5, speciale uitgave Overstromingen",
+    "eigenaar": "Buildwise",
+    "url": "https://www.buildwise.be/media/a1yp0mue/wtcb_contact_5_2021.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-wal-guide",
+    "naam": "Contrats de Rivière de Wallonie: Guide d'autodiagnostic de mon habitation face aux inondations",
+    "eigenaar": "Service public de Wallonie",
+    "url": "https://www.chaudfontaine.be/wp-content/uploads/2026/03/Guide_inondation_03_2026.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-dh-mazout",
+    "naam": "La DH: Ce qu'il faut savoir en cas de présence de mazout dans les caves (recommandations du SPW)",
+    "eigenaar": "IPM Group",
+    "url": "https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-dummies-lek",
+    "naam": "Dummies: Quick Fixes for Burst Pipes",
+    "eigenaar": "John Wiley & Sons",
+    "url": "https://www.dummies.com/article/quick-fixes-for-burst-pipes-184055/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-nara",
+    "naam": "U.S. National Archives: Records Emergency Information, Flood Damage",
+    "eigenaar": "National Archives (Amerikaanse federale overheid)",
+    "url": "https://www.archives.gov/preservation/conservation/flood-damage.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-nvwa-deken",
+    "naam": "NVWA: Factsheet Blusdekens",
+    "eigenaar": "Nederlandse Voedsel- en Warenautoriteit",
+    "url": "https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-usfa-blus",
+    "naam": "U.S. Fire Administration: Fire extinguishers",
+    "eigenaar": "U.S. Fire Administration (FEMA)",
+    "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-portland",
+    "naam": "Portland Fire & Rescue: Portable Fire Extinguisher Guide",
+    "eigenaar": "City of Portland",
+    "url": "https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-securex",
+    "naam": "Securex: Blustoestellen en hun gebruik",
+    "eigenaar": "Securex",
+    "url": "https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anpi",
+    "naam": "ANPI: Brandblussers",
+    "eigenaar": "ANPI",
+    "url": "https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-nipv-accu",
+    "naam": "NIPV: Thuisbatterijen en brandveiligheid",
+    "eigenaar": "Nederlands Instituut Publieke Veiligheid",
+    "url": "https://nipv.nl/wp-content/uploads/2025/02/20241210-NIPV-Thuisbatterijen-en-brandveiligheid.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-kassa-accu",
+    "naam": "Kassa: Veilig omgaan met je oplaadbare accu",
+    "eigenaar": "BNNVARA",
+    "url": "https://www.bnnvara.nl/kassa/artikelen/voorkom-brand-in-huis-zo-ga-je-veilig-om-met-je-oplaadbare-accu",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-accu",
+    "naam": "ANWB: Fietsaccu's en veiligheid",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-stekker",
+    "naam": "Vlaanderen.be: Stekkerzonnepanelen en stekkerbatterijen",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/groene-energie/zonnepanelen/stekkerzonnepanelen-en-stekkerbatterijen-in-vlaanderen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-v2l",
+    "naam": "Vlaanderen.be: Uw elektrische wagen als thuisbatterij",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-doe-uitval",
+    "naam": "U.S. Department of Energy: The Road to Resilience with Rooftop Solar",
+    "eigenaar": "U.S. Department of Energy",
+    "url": "https://www.energy.gov/cmei/systems/articles/road-resilience-rooftop-solar",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-doe-basis",
+    "naam": "U.S. Department of Energy: Solar and Resilience Basics",
+    "eigenaar": "U.S. Department of Energy",
+    "url": "https://www.energy.gov/cmei/systems/solar-and-resilience-basics",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vic-dc",
+    "naam": "Victron Energy: Wiring Unlimited, DC wiring",
+    "eigenaar": "Victron Energy",
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/dc-wiring.html",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vic-bat",
+    "naam": "Victron Energy: Wiring Unlimited, Battery bank wiring",
+    "eigenaar": "Victron Energy",
+    "url": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/battery-bank-wiring.html",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-pip",
+    "naam": "Parked in Paradise: Camper van electrical wiring",
+    "eigenaar": "Parked in Paradise",
+    "url": "https://www.parkedinparadise.com/wiring/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-hse-accu",
+    "naam": "HSE: Using electric storage batteries safely",
+    "eigenaar": "Health and Safety Executive",
+    "url": "https://www.hse.gov.uk/PUBNS/indg139.pdf",
+    "soort": "pdf",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ps-lfp",
+    "naam": "Practical Sailor: LFP Battery Temperature Limits",
+    "eigenaar": "Practical Sailor",
+    "url": "https://www.practical-sailor.com/systems-propulsion/electrical/lfp-battery-temperature-limits/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cpsc-gen",
+    "naam": "CPSC: Portable Generator Hazards",
+    "eigenaar": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bipt-vrij",
+    "naam": "BIPT: Vrij radiogebruik",
+    "eigenaar": "BIPT",
+    "url": "https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bipt-amateur",
+    "naam": "BIPT: Radioamateurs",
+    "eigenaar": "BIPT",
+    "url": "https://www.bipt.be/consumers/radioamateurs",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bipt-scanner",
+    "naam": "BIPT: Standpunt inzake scanners",
+    "eigenaar": "BIPT",
+    "url": "https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-undac",
+    "naam": "Preparecenter: Radio communication procedures",
+    "eigenaar": "Global Disaster Preparedness Center",
+    "url": "https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fm2419",
+    "naam": "U.S. Army FM 24-19: Radio Operator's Handbook, Antennas",
+    "eigenaar": "U.S. Army",
+    "url": "https://www.globalsecurity.org/military/library/policy/army/fm/24-19/Ch32.HTM",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-rsgb",
+    "naam": "RSGB: Your first antenna, the half-wave dipole",
+    "eigenaar": "Radio Society of Great Britain",
+    "url": "https://rsgb.org/main/?p=3606",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-sws-hf",
+    "naam": "Bureau of Meteorology: Introduction to HF Radio Propagation",
+    "eigenaar": "Bureau of Meteorology (Australië)",
+    "url": "https://www.sws.bom.gov.au/Educational/5/2/2",
+    "soort": "pagina",
+    "land": "AU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-mesh-lora",
+    "naam": "Meshtastic: LoRa Configuration",
+    "eigenaar": "Meshtastic",
+    "url": "https://meshtastic.org/docs/configuration/radio/lora/",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-mesh-faq",
+    "naam": "Meshtastic: FAQs",
+    "eigenaar": "Meshtastic",
+    "url": "https://meshtastic.org/docs/faq/",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vrt-2031",
+    "naam": "VRT NWS: 1 januari 2031 richtdatum einde FM",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-pv-maand",
+    "naam": "Solease: Welke maanden meeste opbrengst zonnepanelen",
+    "eigenaar": "Solease",
+    "url": "https://www.solease.nl/veelgestelde-vragen/welke-maanden-meeste-opbrengst-zonnepanelen/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ccrane",
+    "naam": "C. Crane: AM Reception Tips",
+    "eigenaar": "C. Crane",
+    "url": "https://news.ccrane.com/2013/08/27/am-reception-tips-part-2-how-to-improve-am-reception-and-boost-the-signal-by-dan-van-hoy-k7dan/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-pmr-bereik",
+    "naam": "PD1E: PMR446, frequenties en bereik",
+    "eigenaar": "PD1E",
+    "url": "https://www.qsl.net/p/pd1e//PMR%20freqs.htm",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  }
+]
