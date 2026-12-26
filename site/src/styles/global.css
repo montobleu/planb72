@@ -354,13 +354,13 @@ legend + * { clear: both; }
 .hoogte-legende .balk { block-size: 10px; border-radius: 5px; border: 1px solid var(--rand); }
 .beeldkeuze p { margin: 0 0 6px; }
 /* Korte meldingen boven de knoppen onderaan de kaart. */
-.kaart-meldingen { position: absolute; z-index: 4; inset-inline: 10px; bottom: 78px; display: grid; justify-items: center; gap: 6px; pointer-events: none; }
+.kaart-meldingen { position: absolute; z-index: 4; inset-inline: 10px; bottom: 106px; display: grid; justify-items: center; gap: 6px; pointer-events: none; }
 .kaart-melding { pointer-events: auto; margin: 0; max-width: 34rem; padding: 8px 14px; background: var(--bg); color: var(--tekst); border-radius: var(--radius); box-shadow: 0 2px 14px rgb(0 0 0 / 0.28); }
 .kaart-melding:is([hidden], :empty) { display: none; }
 /* De twee dingen die je op de kaart meestal wilt: wat is het dichtst bij, en hoe kom ik er. */
-.kaart-acties { position: absolute; z-index: 5; inset-inline: 10px; bottom: 18px; margin-inline: auto; inline-size: fit-content; max-inline-size: calc(100% - 20px); display: flex; gap: 8px; }
-/* Op een telefoon boven de bronvermelding van de kaart. */
-@media (max-width: 899px) { .kaart-acties { bottom: 48px; } .kaart-meldingen { bottom: 106px; } }
+.kaart-acties { position: absolute; z-index: 5; inset-inline: 10px; bottom: 48px; margin-inline: auto; inline-size: fit-content; max-inline-size: calc(100% - 20px); display: flex; gap: 8px; }
+/* Boven de bronvermelding van de kaart, ook als die lang is (satelliet, hoogte). */
+@media (max-width: 899px) { .kaart-acties { bottom: 80px; } .kaart-meldingen { bottom: 138px; } }
 .kaart-acties .knop { box-shadow: 0 2px 14px rgb(0 0 0 / 0.28); white-space: nowrap; }
 /* Staat een paneel open, dan zijn de knoppen eronder even weg (op een smal scherm liggen ze erop). */
 @media (max-width: 899px) { .kaart-paneel:has(> details[open]) ~ :is(.kaart-acties, .kaart-meldingen) { visibility: hidden; } }
