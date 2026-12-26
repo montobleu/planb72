@@ -71,14 +71,24 @@ export class Koppeling {
   }
 
   private async beschrijf(soort: 'aanbod' | 'antwoord'): Promise<string> {
+    // Adressen uit de gebeurtenissen verzamelen: in Safari staan ze niet altijd al in localDescription
+    // op het moment dat het zoeken klaar is.
+    const adressen: string[] = [];
     const klaar = new Promise<void>((ok) => {
-      const kijk = () => { if (this.pc.iceGatheringState === 'complete') ok(); };
-      this.pc.addEventListener('icegatheringstatechange', kijk);
-      setTimeout(ok, 4000); // liever een code met de adressen tot nu toe dan blijven wachten
+      const begin = Date.now();
+      const klok = setInterval(() => {
+        // Liever een code met de adressen tot nu toe dan blijven wachten. Het registreren van een verborgen
+        // adres (mDNS) kan op een traag toestel wel enkele seconden duren: zonder adres dus langer wachten.
+        const klaarMetZoeken = this.pc.iceGatheringState === 'complete' && (adressen.length > 0 || Date.now() - begin > 3000);
+        if (!klaarMetZoeken && Date.now() - begin < (adressen.length ? 4000 : 20000)) return;
+        clearInterval(klok);
+        ok();
+      }, 100);
     });
+    this.pc.addEventListener('icecandidate', (e) => { if (e.candidate?.candidate) adressen.push(`a=${e.candidate.candidate}`); });
     await this.pc.setLocalDescription();
     await klaar;
-    const s = uitSdp(this.pc.localDescription?.sdp ?? '', soort, this.nummer);
+    const s = uitSdp([this.pc.localDescription?.sdp.trimEnd() ?? '', ...adressen, ''].join('\r\n'), soort, this.nummer);
     if (!s.kandidaten.length) throw new GeenNetwerk();
     return pakIn(s);
   }
