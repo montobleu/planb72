@@ -749,7 +749,167 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-visregl",
+    "naam": "Natuur en Bos: Reglement openbare visserij",
+    "eigenaar": "Agentschap voor Natuur en Bos",
+    "url": "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-visverlof",
+    "naam": "Vlaanderen.be: Visverlof",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/visverlof",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-vrtmossel",
+    "naam": "VRT NWS: Wilde mosselen eten is geen goed idee",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-vliz",
+    "naam": "VLIZ, De Grote Rede: Wat mag en niet mag op zee",
+    "eigenaar": "Vlaams Instituut voor de Zee",
+    "url": "https://vliz.be/imisdocs/publications/137309.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-cdczee",
+    "naam": "CDC Yellow Book: Food Poisoning from Marine Toxins",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-gwtrich",
+    "naam": "Gezondheid en Wetenschap: Trichinellose",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-npstul",
+    "naam": "National Park Service: Tularemia",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/articles/tularemia.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-favv",
+    "naam": "FAVV: Aanbevelingen bij vogelgriep in de wilde fauna",
+    "eigenaar": "Risk Assessment Group (RAG-V-EZ), via FAVV",
+    "url": "https://favv-afsca.be/sites/default/files/2025-12/aanbevelingen-circulatie-wilde-fauna_NL.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-jacht",
+    "naam": "Vlaamse Codex: Jachtvoorwaardenbesluit",
+    "eigenaar": "Vlaamse overheid (Vlaamse Codex)",
+    "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-jverlof",
+    "naam": "Vlaanderen.be: Jachtverlof en jachtvergunning",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-nsw",
