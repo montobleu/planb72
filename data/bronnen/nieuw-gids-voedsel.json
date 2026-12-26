@@ -1,0 +1,797 @@
+[
+  {
+    "id": "gv-cdc-conserven",
+    "naam": "CDC: Home-Canned Foods",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-botulisme",
+    "naam": "CDC: Symptoms of Botulism",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/botulism/signs-symptoms/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-rivm-botulisme",
+    "naam": "RIVM: Botulisme",
+    "eigenaar": "RIVM",
+    "url": "https://www.rivm.nl/botulisme",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-veilig",
+    "naam": "NCHFP: Ensuring Safe Canned Foods",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-zuur",
+    "naam": "NCHFP: Tomato Acidification Directions",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/tomato-acidification-directions/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-tomaat",
+    "naam": "NCHFP: Crushed Tomatoes",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/crushed-tomatoes-with-no-added-liquid/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-appel",
+    "naam": "NCHFP: Apples, Sliced",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/apples-sliced/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-appelmoes",
+    "naam": "NCHFP: Applesauce",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/applesauce/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-pruim",
+    "naam": "NCHFP: Plums, Halved or Whole",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/plums-halved-or-whole/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-ketel",
+    "naam": "NCHFP: Recommended Canners",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/general-information/recommended-canners/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-deksel",
+    "naam": "NCHFP: Cooling Jars and Testing Jar Seals",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/can/general-information/cooling-jars-and-testing-jar-seals/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-zuurkool",
+    "naam": "NCHFP: Sauerkraut",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/ferment/recipes/sauerkraut/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-augurk",
+    "naam": "NCHFP: Dill Pickles",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/ferment/recipes/dill-pickles/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-ferment",
+    "naam": "NCHFP: General Information on Fermenting",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/general-information-on-fermenting/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-droogopslag",
+    "naam": "NCHFP: Packaging and Storing Dried Foods",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-zon",
+    "naam": "NCHFP: Sun Drying",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/dry/drying-general/sun-drying/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nchfp-jerky",
+    "naam": "NCHFP: Jerky",
+    "eigenaar": "NCHFP",
+    "url": "https://nchfp.uga.edu/how/dry/recipes/jerky/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-csu-groente",
+    "naam": "Colorado State University: Drying Vegetables",
+    "eigenaar": "Colorado State University Extension",
+    "url": "https://extension.colostate.edu/resource/drying-vegetables/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-csu-fruit",
+    "naam": "Colorado State University: Drying Fruits",
+    "eigenaar": "Colorado State University Extension",
+    "url": "https://extension.colostate.edu/resource/drying-fruits/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-purdue-kuil",
+    "naam": "Purdue University: Storing Vegetables and Fruits at Home",
+    "eigenaar": "Purdue Extension",
+    "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-125-w.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-govuk-bewaren",
+    "naam": "GOV.UK: Food preservation at home",
+    "eigenaar": "Food Standards Agency",
+    "url": "https://www.gov.uk/guidance/consumer-advice-for-food-preservation-at-home",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-bfr-botulisme",
+    "naam": "BfR: Questions and answers about botulism",
+    "eigenaar": "Bundesinstitut für Risikobewertung",
+    "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/rare-but-avoidable-questions-and-answers-about-botulism/",
+    "soort": "pagina",
+    "land": "DE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-canada-bonen",
+    "naam": "Health Canada: Lectins in dry legumes",
+    "eigenaar": "Health Canada",
+    "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-peace-kooktoestel",
+    "naam": "Peace Corps: Improved Cookstoves Handbook",
+    "eigenaar": "Peace Corps",
+    "url": "https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-sussex-hooikist",
+    "naam": "West Sussex County Council: DIY thermal cookers",
+    "eigenaar": "West Sussex County Council",
+    "url": "https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-parks-bannock",
+    "naam": "Parks Canada: Bannock",
+    "eigenaar": "Parks Canada",
+    "url": "https://parks.canada.ca/culture/gourmand-gourmet/recette-recipe66",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-foodhero-granen",
+    "naam": "Food Hero: Grains",
+    "eigenaar": "Oregon State University",
+    "url": "https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-uaf-bonen",
+    "naam": "University of Alaska Fairbanks: Beans, Peas and Lentils",
+    "eigenaar": "UAF Cooperative Extension",
+    "url": "https://www.uaf.edu/ces/publications/database/food/beans-peas-and-lentils.php",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-bushwalk-brandstof",
+    "naam": "Bushwalk.com: Stove efficiency",
+    "eigenaar": "Bushwalk.com",
+    "url": "https://faq.bushwalk.com/FAQ_Efficiency.htm",
+    "soort": "pagina",
+    "land": "AU",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-fss-rijst",
+    "naam": "Food Standards Scotland: Rice",
+    "eigenaar": "Food Standards Scotland",
+    "url": "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-sphere",
+    "naam": "Sphere: Food security and nutrition",
+    "eigenaar": "Sphere",
+    "url": "https://emergency.unhcr.org/sites/default/files/2024-05/SphereFS%2BN.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-scheurbuik",
+    "naam": "WHO: Scurvy and its prevention and control in major emergencies",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/publications/i/item/WHO-NHD-99.11",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-scheurbuik",
+    "naam": "NHS: Scurvy",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/conditions/scurvy/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-bmj-refeeding",
+    "naam": "BMJ: Refeeding syndrome",
+    "eigenaar": "BMJ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440847",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-efsa-eiwit",
+    "naam": "EFSA: Population reference intakes for protein",
+    "eigenaar": "EFSA",
+    "url": "https://www.efsa.europa.eu/en/press/news/120209",
+    "soort": "pagina",
+    "land": "EU",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-babyvoeding",
+    "naam": "WHO: Infant and young child feeding",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-enn-kunstvoeding",
+    "naam": "IFE Core Group: Supporting infants dependent on artificial feeding",
+    "eigenaar": "Emergency Nutrition Network",
+    "url": "https://ennonline.net/sites/default/files/Supporting-Infants-Dependent-on-Artificial-Feeding-during-emergencies-%28ENGLISH%29.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-enn-publiek",
+    "naam": "IFE Core Group: Infant feeding in emergencies, guide for the public",
+    "eigenaar": "Emergency Nutrition Network",
+    "url": "https://ennonline.net/sites/default/files/ife-guide-general-public.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-kopje",
+    "naam": "CDC: Cup feeding",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/cup-feeding.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-voeding-faq",
+    "naam": "CDC: Infant Feeding in Emergencies, questions",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/faqs.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-flesvoeding",
+    "naam": "CDC: Infant Formula Preparation and Storage",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-flesreinigen",
+    "naam": "CDC: Clean, Sanitize and Store Infant Feeding Items",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-relactatie",
+    "naam": "CDC: Relactation",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/relactation/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-hse-relactatie",
+    "naam": "HSE: Relactation",
+    "eigenaar": "Health Service Executive",
+    "url": "https://www.hse.ie/babies-children/breastfeeding/common-challenges/relactation/",
+    "soort": "pagina",
+    "land": "IE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-keg-fles",
+    "naam": "Kind en Gezin: Flesvoeding",
+    "eigenaar": "Opgroeien",
+    "url": "https://publicaties.vlaanderen.be/view-file/56440",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-fda-zelfgemaakt",
+    "naam": "FDA: Do not make or feed homemade infant formula",
+    "eigenaar": "FDA",
+    "url": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-parents-and-caregivers-not-make-or-feed-homemade-infant-formula-infants",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-koorts",
+    "naam": "Gezondheid en Wetenschap: Koorts bij een kind",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/koorts-bij-een-kind",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-pellagra",
+    "naam": "MedlinePlus: Pellagra",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/article/000342.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-beriberi",
+    "naam": "MedlinePlus: Beriberi",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/article/000339.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-riboflavine",
+    "naam": "MedlinePlus: Riboflavin",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/article/002411.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-ijzer",
+    "naam": "MedlinePlus: Iron in diet",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/article/002422.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-kolven",
+    "naam": "NHS: Expressing breast milk",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-vermijden",
+    "naam": "CDC: Foods and Drinks to Avoid or Limit",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  }
+]
