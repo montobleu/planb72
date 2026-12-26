@@ -276,7 +276,7 @@ export function startNabij() {
         op('plak-form').hidden = true;
         staat(t.direct.verbindt);
         clearTimeout(klok);
-        klok = setTimeout(() => { stopWachten(); fout(t.direct.fouten.mislukt); op<HTMLDetailsElement>('hulp').open = true; }, 45000);
+        klok = setTimeout(() => { stopWachten(); fout(t.direct.fouten.mislukt); op<HTMLDetailsElement>('hulp').open = true; }, 60000);
         return;
       }
       if (wachtend) return fout(t.direct.fouten.verwachtAntwoord);
