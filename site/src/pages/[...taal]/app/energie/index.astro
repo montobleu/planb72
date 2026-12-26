@@ -67,7 +67,7 @@ const maanden = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2026, i, 
 </App>
 <style is:global>
   .erbij > div { display: flex; gap: 8px; flex-wrap: wrap; }
-  .erbij select { flex: 1 1 14rem; inline-size: auto; }
+  .erbij select { flex: 1 1 14rem; inline-size: auto; min-inline-size: 0; max-inline-size: 100%; }
   .invul { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
   .invul label { margin: 0; font-size: 0.875rem; font-weight: 400; color: var(--tekst-2); }
   .invul input { inline-size: 5.75rem; display: block; color: var(--tekst); }

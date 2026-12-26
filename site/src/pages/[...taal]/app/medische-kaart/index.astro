@@ -22,7 +22,7 @@ const GROEPEN = ['O-', 'O+', 'A-', 'A+', 'B-', 'B+', 'AB-', 'AB+'];
       <button class="knop" type="button" id="drukalle" hidden>{t.alleAfdrukken}</button>
       <button class="knop" type="button" id="qrknop" hidden>{t.qr}</button>
     </div>
-    <form id="kaart" autocomplete="off">
+    <form id="medischform" autocomplete="off">
       {VELDEN.map((v) => {
         const hulp = t.hulp[v];
         const beschrijving = hulp ? `${v}-hulp` : undefined;
@@ -89,7 +89,7 @@ const GROEPEN = ['O-', 'O+', 'A-', 'A+', 'B-', 'B+', 'AB-', 'AB+'];
   const t = teksten(MEDISCH);
   const g = teksten(GEMEEN);
   const taal = paginaTaal();
-  const form = $<HTMLFormElement>('kaart');
+  const form = $<HTMLFormElement>('medischform');
   const venster = $<HTMLDialogElement>('venster');
   const wakker = new SchermWakker();
 
