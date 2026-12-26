@@ -1,0 +1,109 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { OMREKEN } from '../../../../i18n/tools/omrekenen';
+import { LOCALE, taalPaden, taalVan } from '../../../../i18n/talen';
+import { EENHEDEN, huishoud, DICHTHEID, type Grootheid, type Ingredient } from '../../../../lib/omrekenen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = OMREKEN[taal];
+const g = (i: Ingredient, m: 'tl' | 'el' | 'kop') => { const x = huishoud(i, 1, m, 'g')!; return `${(x < 10 ? Math.round(x * 2) / 2 : x < 100 ? Math.round(x) : Math.round(x / 5) * 5).toLocaleString(LOCALE[taal])} g`; };
+const ingredienten = Object.keys(DICHTHEID) as Ingredient[];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <form novalidate>
+    <label for="soort">{t.soort}</label>
+    <select id="soort">{(Object.keys(EENHEDEN) as Grootheid[]).map((x) => <option value={x}>{t.grootheden[x]}</option>)}</select>
+    <div class="velden">
+      <div><label for="waarde">{t.waarde}</label><input id="waarde" type="text" inputmode="decimal" autocomplete="off" value="1" aria-describedby="fout" /></div>
+      <div><label for="van">{t.van}</label><select id="van"></select></div>
+      <div><label for="naar">{t.naar}</label><select id="naar"></select></div>
+      <div><button class="knop" type="button" id="wissel">{t.wissel}</button></div>
+    </div>
+    <p class="fout" id="fout" role="status"></p>
+  </form>
+  <div class="uitkomst" id="uitkomst" role="status"></div>
+  <details class="meer"><summary>{t.alles}</summary>
+    <table class="waarden" id="alles"><tbody></tbody></table>
+  </details>
+
+  <h2>{t.keukenTitel}</h2>
+  <form novalidate>
+    <div class="velden">
+      <div><label for="ingredient">{t.ingredient}</label><select id="ingredient">{ingredienten.map((i) => <option value={i}>{t.ingredienten[i]}</option>)}</select></div>
+      <div><label for="hoeveel">{t.hoeveel}</label><input id="hoeveel" type="text" inputmode="decimal" autocomplete="off" value="100" aria-describedby="kfout" /></div>
+      <div><label for="kvan">{t.van}</label><select id="kvan">{Object.entries(t.maten).map(([k, v]) => <option value={k}>{v}</option>)}</select></div>
+    </div>
+    <p class="fout" id="kfout" role="status"></p>
+  </form>
+  <div class="uitkomst" id="kuitkomst" role="status"></div>
+  <h3 id="kt">{t.keukenTabel}</h3>
+  <div class="tabel-wrap" tabindex="0" role="region" aria-labelledby="kt"><table class="waarden">
+    <thead><tr>{t.keukenKop.map((k) => k ? <th scope="col">{k}</th> : <td></td>)}</tr></thead>
+    <tbody>{ingredienten.map((i) => <tr><th scope="row">{t.ingredienten[i]}</th><td>{g(i, 'tl')}</td><td>{g(i, 'el')}</td><td>{g(i, 'kop')}</td></tr>)}</tbody>
+  </table></div>
+  <p>{t.keukenUitleg}</p>
+  <p>{t.bestek}</p>
+  <p class="melding waarschuwing">{t.baby}</p>
+  <h3>{t.zonder}</h3>
+  <ul>{t.zonderTips.map((x) => <li>{x}</li>)}</ul>
+  <GidsLinks taal={taal} ids={['voedsel-zonder-stroom', 'water', 'licht-en-energie']} />
+  <Bronnenlijst taal={taal} bronnen={['https://www.nist.gov/pml/special-publication-811', 'https://fdc.nal.usda.gov/', 'https://www.rivm.nl/documenten/huishoudelijke-maten-portie-online']} />
+</App>
+<script>
+  import { OMREKEN } from '../../../../i18n/tools/omrekenen';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { EENHEDEN, huishoud, reken, type Grootheid, type Ingredient, type Maat } from '../../../../lib/omrekenen';
+  import { el, fmt, fmtB, getal, id, meldFout, nietVerzenden, taal } from '../../../../lib/tools-dom';
+  const t = OMREKEN[taal()];
+  const soort = id<HTMLSelectElement>('soort'), waarde = id<HTMLInputElement>('waarde'), van = id<HTMLSelectElement>('van'), naar = id<HTMLSelectElement>('naar');
+  const STANDAARD: Record<Grootheid, [string, string]> = { lengte: ['mi', 'km'], oppervlakte: ['ha', 'm²'], volume: ['galUS', 'l'], gewicht: ['lb', 'kg'], temperatuur: ['°F', '°C'], druk: ['bar', 'psi'], energie: ['kWh', 'MJ'], snelheid: ['m/s', 'km/h'], verbruik: ['l/100 km', 'km/l'] };
+  /** Symbool zoals het geschreven wordt; codes met een landaanduiding hebben geen eigen symbool. */
+  const symbool = (e: string) => (/^(pint|gal|floz|mpg|zeemijl|knoop|are$|stone|acre)/.test(e) ? '' : e === 'km/h' && taal() === 'nl' ? 'km/u' : e);
+  const naam = (e: string) => { const n = t.eenheden[e], s = symbool(e); return s && s !== n ? `${n} (${s})` : n; };
+  const schrijf = (x: number) => (x !== 0 && (Math.abs(x) >= 1e12 || Math.abs(x) < 1e-6) ? x.toExponential(3).replace('.', fmt(1.5, 1)[1]) : fmtB(x, Math.abs(x) >= 1000 ? 7 : 5));
+  const metEenheid = (x: number, e: string) => `${schrijf(x)} ${symbool(e) || t.eenheden[e]}`;
+
+  function vulEenheden(a?: string, b?: string) {
+    const g = soort.value as Grootheid, opties = () => EENHEDEN[g].map((e) => new Option(naam(e.id), e.id));
+    van.replaceChildren(...opties()); naar.replaceChildren(...opties());
+    van.value = a ?? STANDAARD[g][0]; naar.value = b ?? STANDAARD[g][1];
+    if (!van.value) van.value = STANDAARD[g][0];
+    if (!naar.value) naar.value = STANDAARD[g][1];
+  }
+  function toon() {
+    const g = soort.value as Grootheid, x = getal(waarde), r = reken(g, x, van.value, naar.value), u = id('uitkomst');
+    meldFout(waarde, id('fout'), Number.isNaN(x) ? t.fout : r === null ? t.kanNiet : '');
+    u.hidden = r === null;
+    id<HTMLTableElement>('alles').tBodies[0].replaceChildren();
+    bewaar('omrekenen', [g, waarde.value, van.value, naar.value]);
+    if (r === null) return;
+    u.replaceChildren(el('p', `${metEenheid(x, van.value)} =`), el('p', metEenheid(r, naar.value), 'groot'));
+    id<HTMLTableElement>('alles').tBodies[0].append(...EENHEDEN[g].map((e) => { const tr = el('tr'), th = el('th', naam(e.id)); th.scope = 'row'; tr.append(th, el('td', schrijf(reken(g, x, van.value, e.id)!))); return tr; }));
+  }
+  soort.addEventListener('change', () => { vulEenheden(); toon(); });
+  [waarde, van, naar].forEach((v) => v.addEventListener('input', toon));
+  id('wissel').addEventListener('click', () => { [van.value, naar.value] = [naar.value, van.value]; toon(); });
+  const oud = lees<string[]>('omrekenen', []);
+  if (oud.length === 4 && oud[0] in EENHEDEN) { soort.value = oud[0]; waarde.value = oud[1]; vulEenheden(oud[2], oud[3]); } else vulEenheden();
+  toon();
+
+  const wat = id<HTMLSelectElement>('ingredient'), hoeveel = id<HTMLInputElement>('hoeveel'), kvan = id<HTMLSelectElement>('kvan');
+  /** Lepels en koppen op twee cijfers, gram en milliliter op hele getallen. */
+  const rond = (x: number, m: string) => (m === 'g' || m === 'ml' ? fmt(x, x < 10 ? 1 : 0) : fmtB(x, 2));
+  function keuken() {
+    const x = getal(hoeveel), u = id('kuitkomst'), goed = x >= 0;
+    meldFout(hoeveel, id('kfout'), goed ? '' : t.fout);
+    u.hidden = !goed;
+    if (!goed) return;
+    const lijst = (Object.keys(t.maten) as Maat[]).filter((m) => m !== kvan.value).map((m) => [m, huishoud(wat.value as Ingredient, x, kvan.value as Maat, m)!] as const).filter(([m, r]) => m === 'g' || m === 'ml' || (r >= 0.25 && r < 100));
+    const ul = el('ul'); ul.append(...lijst.map(([m, r]) => { const li = el('li'), b = el('strong', rond(r, m)); li.append(b, ` ${t.maten[m]}`); return li; }));
+    u.replaceChildren(el('p', `${fmt(x, 2)} ${t.maten[kvan.value]} ${taal() === 'de' ? t.ingredienten[wat.value as Ingredient] : t.ingredienten[wat.value as Ingredient].toLowerCase()} =`), ul);
+  }
+  [wat, hoeveel, kvan].forEach((v) => v.addEventListener('input', keuken));
+  keuken(); nietVerzenden();
+</script>

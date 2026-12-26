@@ -1,0 +1,72 @@
+---
+// Plaatskeuze voor de hulpmiddelen (sterren, zon en maan). Eén keer per pagina. Zie src/lib/plaats.ts.
+import { PLAATS } from '../i18n/tools/plaats';
+import { PLAATSEN } from '../lib/plaatsen-data';
+import { stadNaam, stadSleutel } from '../lib/plaats';
+import type { Taal } from '../i18n/talen';
+interface Props { taal: Taal }
+const { taal } = Astro.props;
+const t = PLAATS[taal];
+const landnaam = new Intl.DisplayNames([taal], { type: 'region' });
+const landen = [...new Set(PLAATSEN.map((p) => p[0]))].map((c) => ({ c, naam: landnaam.of(c) ?? c, steden: PLAATSEN.filter((p) => p[0] === c) }));
+---
+<section class="plaatskeuze niet-afdrukken" aria-label={t.titel}>
+  <p class="nu"><strong id="plaats-naam"></strong> <span class="klein" id="plaats-tz"></span></p>
+  <details class="meer" id="plaats-details" data-pagefind-ignore>
+    <summary>{t.andere}</summary>
+    <div class="knoppen dicht"><button class="knop" type="button" id="plaats-gps">{t.gps}</button></div>
+    <p class="fout" id="plaats-gpsfout" role="status"></p>
+    <label for="plaats-stad">{t.kiesStad}</label>
+    <select id="plaats-stad">
+      <option value="">{t.stad}</option>
+      {landen.map((l) => <optgroup label={l.naam}>{l.steden.map((p) => <option value={stadSleutel(p)}>{stadNaam(p, taal)}</option>)}</optgroup>)}
+    </select>
+    <form id="plaats-form" novalidate>
+      <label for="plaats-hand">{t.handVeld}</label>
+      <input id="plaats-hand" type="text" autocomplete="off" spellcheck="false" aria-describedby="plaats-hint plaats-fout" />
+      <p class="hint" id="plaats-hint">{t.handVoorbeeld}</p>
+      <p class="fout" id="plaats-fout" role="status"></p>
+      <div class="knoppen dicht"><button class="knop" type="submit">{t.toepassen}</button></div>
+    </form>
+  </details>
+</section>
+<style>
+  .nu { margin: 0.5rem 0; }
+</style>
+<script>
+  import { PLAATS } from '../i18n/tools/plaats';
+  import { bewaarPlaats, laatstePlaats, PLAATS_EVENT, toestelPlaats, vanCoordinaten, vanStad, type Plaats } from '../lib/plaats';
+  import { herken } from '../lib/geodesie';
+  import { fmt, id, meldFout, taal } from '../lib/tools-dom';
+  const t = PLAATS[taal()];
+  const stad = id<HTMLSelectElement>('plaats-stad'), hand = id<HTMLInputElement>('plaats-hand');
+  function toon(p: Plaats) {
+    const plek = `${fmt(p.lat, 3)} / ${fmt(p.lon, 3)}`;
+    if (p.soort === 'stad') stad.value = p.stad ?? '';
+    id('plaats-naam').textContent = p.soort === 'stad' ? stad.selectedOptions[0].textContent : `${p.soort === 'gps' ? t.gpsNaam : t.handNaam}: ${plek}`;
+    id('plaats-tz').textContent = `${t.tijden(p.tz)}.`;
+    if (p.soort !== 'stad') stad.value = '';
+  }
+  function zet(p: Plaats) {
+    bewaarPlaats(p); toon(p);
+    id('plaats-gpsfout').textContent = '';
+    id<HTMLDetailsElement>('plaats-details').open = false;
+    document.dispatchEvent(new CustomEvent(PLAATS_EVENT, { detail: p }));
+  }
+  toon(laatstePlaats());
+  id('plaats-gps').addEventListener('click', async (e) => {
+    const knop = e.currentTarget as HTMLButtonElement;
+    knop.textContent = t.zoeken;
+    const p = await toestelPlaats();
+    knop.textContent = t.gps;
+    if (p) zet({ lat: p.lat, lon: p.lon, soort: 'gps', tz: p.tz }); else id('plaats-gpsfout').textContent = t.geenGps;
+  });
+  stad.addEventListener('change', () => { const p = vanStad(stad.value); if (p) zet(p); });
+  hand.addEventListener('input', () => meldFout(hand, id('plaats-fout'), ''));
+  id('plaats-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const h = herken(hand.value, taal() === 'fr');
+    if (!h) { meldFout(hand, id('plaats-fout'), t.fout); hand.focus(); return; }
+    zet(vanCoordinaten(h.punt.lat, h.punt.lon, 'hand'));
+  });
+</script>
