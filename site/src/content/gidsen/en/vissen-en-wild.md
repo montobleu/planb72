@@ -2,22 +2,14 @@
 titel: "Fishing and game"
 module: vaardigheden
 volgorde: 12
-kort: "Fishing with simple tackle, shellfish and their dangers, cleaning fish, poultry and game, cooking and preserving safely, recognising diseases and what the law allows."
+kort: "Fishing with simple tackle, shellfish and their dangers, cleaning fish, poultry and game, cooking safely and recognising diseases."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be: Fishing permit"
     url: "https://www.vlaanderen.be/visverlof"
-  - naam: "Natuur en Bos: Public fishing regulations"
-    url: "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf"
-  - naam: "Wallonie.be: Fishing permit for open waters in Wallonia"
-    url: "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie"
-  - naam: "VLIZ, De Grote Rede: What is and is not allowed at sea"
-    url: "https://vliz.be/imisdocs/publications/137309.pdf"
   - naam: "Vlaanderen.be: Hunting permit and licence"
     url: "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning"
-  - naam: "Vlaamse Codex: Hunting Conditions Decree"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157"
   - naam: "US Army FM 21-76 Survival Manual"
     url: "https://archive.org/details/fm-21-76-survival-manual"
   - naam: "US Army ATP 3-50.21 Survival"
@@ -34,21 +26,13 @@ bronnen:
     url: "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose"
   - naam: "Sciensano: Echinococcosis"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
+  - naam: "Ready.gov: food"
+    url: "https://www.ready.gov/food"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-## What is allowed and what is not
-
-- **Fishing in public inland waters** in Flanders is allowed only with a fishing permit. There are minimum sizes, closed periods and a maximum number of fish you may keep. In Wallonia you need a Walloon permit.
-- **Fishing in the sea with a rod** from the coast is allowed without a permit, with rules on place, species and quantity.
-- **Taking mussels and oysters** from groynes and harbour walls is not allowed.
-- **Hunting** is allowed only with a hunting licence, after an exam and with insurance, in season and on land where you hold the hunting rights.
-- **Poaching and setting snares are forbidden.** You may not use spring traps or even have them at home. This guide does not explain how to catch animals.
-
-A disaster does not set these rules aside unless the authorities say so. For food, rely on a store: see [Emergency supply](/en/app/gids/noodvoorraad/). Fish and game are an extra at most, because catching them often costs more energy than they give.
-
-Source: [Vlaanderen.be: Fishing permit](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Public fishing regulations](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be: Fishing permit for open waters in Wallonia](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede: What is and is not allowed at sea](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Hunting permit and licence](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Hunting Conditions Decree](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
+Fish and game are an extra to your supplies at most: catching them often costs more energy than they give. Start with what you have at home, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/), and go fishing if the water is close and you have the time.
 
 ## Fishing with simple tackle
 
@@ -59,7 +43,7 @@ Source: [Vlaanderen.be: Fishing permit](https://www.vlaanderen.be/visverlof) · 
 - **Weight:** a nut or small stone, a hand's width above the hook.
 - **Float:** a cork or dry twig.
 - **Rod:** 2 to 3 m long, flexible.
-- **Bait:** worms from damp soil, insects, bread. Artificial lures are allowed all year. In Flanders live and dead bait fish are forbidden for part of the spring.
+- **Bait:** worms from damp soil, insects, bread.
 
 **Where and when**
 
@@ -79,7 +63,7 @@ Never wrap a line round your hand. Take someone with you and return undersized f
 
 **Do not fish** in water near factories, discharges or landfills, or in still water with blue-green scum, and not after a leak or flood. Cooking does not remove chemicals.
 
-Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Natuur en Bos: Public fishing regulations](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Is this fish still good?
 
@@ -120,7 +104,7 @@ Mussels from groynes and harbour walls on the Belgian coast contain too many gut
 
 **Signs of algal poison:** tingling or numbness in the face, lips, tongue and fingers, usually after 30 to 60 minutes, sometimes only after several hours. Vomiting, paralysis and difficulty breathing may follow. **Call 112.** If you can't get through, take the person to a hospital at once and watch their breathing. If it stops, start [resuscitation](/en/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Source: [VRT NWS: Eating wild mussels is not a good idea](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [VLIZ, De Grote Rede: What is and is not allowed at sea](https://vliz.be/imisdocs/publications/137309.pdf) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source: [VRT NWS: Eating wild mussels is not a good idea](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Diseases: what you do not touch
 
@@ -138,7 +122,7 @@ Source: [FASFC: Recommendations on avian influenza in wildlife](https://favv-afs
 
 ## Cleaning game and poultry
 
-This applies to animals obtained legally, for example from a hunter, or to your own chickens and rabbits.
+This applies to an animal you get from a hunter, and to your own chickens and rabbits. How to slaughter a chicken or rabbit is in [Chickens and small livestock](/en/app/gids/kippen-en-kleinvee/).
 
 **Before you start**
 
@@ -170,17 +154,18 @@ Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 ## Cooking and preserving
 
 - **Cook game to above 80 °C at the core.** Without a thermometer: no pink meat, clear juices and meat that comes off the bone. Stewing or boiling is safest, and you drink the broth too.
-- Eat it the same day. Reheat leftovers every day until they bubble.
+- Eat it the same day. Throw away leftovers that have been out of the cold for 2 hours or more.
+- **More than you can eat?** Cook everything at once and share it with the neighbours. In freezing weather you can let meat freeze outdoors in a closed box. That preserves it but does not kill germs.
+- **Drying, cold smoking or salting raw meat is not safe.** How to dry meat after heating it first is in [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
+- No way of preserving makes meat from wild boar or sick animals safe.
+- If meat smells sour, feels sticky or has mould on it, throw it away.
 
-**Preserving without a fridge**
+For the fire itself, see [Cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 
-1. **Drying:** cut lean meat into 6 mm strips along the grain. Hang them in sun and wind, not touching and covered against flies, until they are dry and brittle.
-2. **Smoking:** hang thin slices without fat about 60 cm above smouldering hardwood, under a tarp. Do not use resinous wood or conifers. One night of smoking gives about a week, two full days two to four weeks. Do this outdoors: indoors it produces carbon monoxide.
-3. **Salting:** cover the meat completely with strong salt water or rub it thickly with salt. Rinse off the salt before cooking.
-4. **Freezing** in winter air preserves meat but does not kill germs.
+Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellosis](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose) · [Ready.gov: food](https://www.ready.gov/food)
 
-Drying, smoking and salting do **not** make meat from wild boar or sick animals safe. If the meat smells sour, feels sticky or has mould on it, throw it away.
+## Prepare in advance
 
-For cooking without power, see [Food without electricity](/en/app/gids/voedsel-zonder-stroom/).
+Keep line, hooks, weights and a knife together, and learn to fish before you need to. In normal times you need a fishing licence for that, and a hunting licence for hunting. Setting snares is forbidden, and this guide does not explain it.
 
-Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellosis](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose)
+Source: [Vlaanderen.be: Fishing permit](https://www.vlaanderen.be/visverlof) · [Vlaanderen.be: Hunting permit and licence](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning)

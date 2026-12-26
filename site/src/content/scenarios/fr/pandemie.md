@@ -1,196 +1,141 @@
 ---
 titel: Maladie contagieuse
 volgorde: 15
-kort: "Épidémie d'une maladie contagieuse, comme la grippe ou un nouveau virus, dans votre entourage ou dans tout le pays."
+kort: "Une grippe grave ou un nouveau virus rend beaucoup de gens malades en même temps. Médecins et hôpitaux sont débordés et vous soignez des malades à la maison pendant des semaines."
 stappen:
-  - "Suivez les mesures des services de santé et des autorités."
-  - "Lavez-vous souvent les mains à l'eau et au savon, pendant au moins 20 secondes."
-  - "Toussez et éternuez dans un mouchoir en papier ou dans votre coude. Jetez le mouchoir dans une poubelle fermée."
-  - "Si vous êtes malade : restez à la maison, à l'écart de l'école, du travail et des lieux publics. Portez un masque si vous devez être en présence d'autres personnes."
-  - "Appelez votre médecin généraliste si vous êtes malade ou ne vous sentez pas bien. Ne vous présentez pas sans prévenir, sauf en cas d'urgence."
-  - "Aérez régulièrement votre logement."
-  - "Appelez le 112 en cas de détresse respiratoire ou de douleur dans la poitrine. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
+  - "Donnez au malade sa propre chambre, son gobelet, son essuie et son seau. Gardez la porte fermée et la fenêtre ouverte."
+  - "Choisissez une seule personne en bonne santé pour soigner. Le malade et cette personne portent un masque quand ils sont ensemble dans la chambre."
+  - "Lavez-vous les mains au savon, au moins 20 secondes, chaque fois que vous quittez la chambre et avant de manger."
+  - "Ouvrez chaque jour les fenêtres dans toutes les pièces, de deux côtés si possible."
+  - "Laissez le malade se reposer et boire souvent. Vérifiez les signes d'alarme au moins deux fois par jour."
+  - "En cas de difficulté à respirer, de douleur dans la poitrine, de confusion ou de lèvres bleues : appelez le 112. Si l'appel ne passe pas, amenez le malade à l'hôpital ou demandez de l'aide dans votre quartier (voir Numéros d'urgence, Si l'appel ne passe pas)."
 niet:
-  - "Ne touchez pas aux oiseaux sauvages morts ou malades."
-  - "Ne partagez pas de verres ou d'assiettes avec une personne malade."
-  - "Ne diffusez pas d'informations non confirmées."
+  - "Ne laissez pas un enfant malade seul dans une chambre fermée : restez avec lui avec un masque."
+  - "Ne mettez pas de masque à un enfant de moins de 2 ans ou à quelqu'un qui respire difficilement."
+  - "N'allez pas malade au travail, à l'école, à la garderie ou chez les voisins."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Centre de crise National : maladies contagieuses"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses
-  - naam: "Centre de crise National : kit d'urgence à la maison"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
-  - naam: "Departement Zorg : maladies infectieuses et vaccinations"
-    url: https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties
-  - naam: "Ville de Gand : services de garde"
-    url: https://stad.gent/nl/samenleven-welzijn-gezondheid/gezondheid/wachtdiensten
+  - naam: "Ready.gov : Pandemic"
+    url: "https://www.ready.gov/pandemic"
+  - naam: "Centre de crise National : Maladies contagieuses"
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses"
+  - naam: "OMS : Home care for families and caregivers"
+    url: "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers"
+  - naam: "CDC : Preventing Spread of Respiratory Viruses When You're Sick"
+    url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
+  - naam: "OMS : Measles"
+    url: "https://www.who.int/news-room/fact-sheets/detail/measles"
+  - naam: "Gezondheid en Wetenschap : grippe"
+    url: "https://www.gezondheidenwetenschap.be/richtlijnen/griep"
   - naam: "Agentschap Natuur en Bos : lettre vigilance grippe aviaire (novembre 2025)"
-    url: https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf
-  - naam: "Ready.gov: Pandemic"
-    url: https://www.ready.gov/pandemic
-  - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
-    url: https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html
-  - naam: "CDC: About Handwashing"
-    url: https://www.cdc.gov/clean-hands/about/index.html
-  - naam: "Centre de crise National : informations pendant une situation d'urgence"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence
-  - naam: "Centre de crise National : un plan à la maison"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-la-maison
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
-  - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+    url: "https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf"
+  - naam: "Centre de crise National : Un kit d'urgence chez vous"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+## Ce qui s'arrête
 
-Les virus se propagent d'une personne à l'autre, par des objets, et aussi par des personnes qui sont infectées mais n'ont pas de symptômes.
+- **Les soins.** Médecins généralistes, urgences et pharmacies peuvent avoir des jours de retard. Vous évaluez et soignez vous-même plus longtemps.
+- **Les gens.** Le personnel est malade. Magasins, transports et écoles tournent au ralenti ou ferment.
+- **L'aide des autres.** Ceux qui aident d'habitude restent justement à l'écart pour ne contaminer personne.
 
-**Les symptômes d'une infection respiratoire** sont notamment : fièvre, frissons, fatigue, toux, nez qui coule et maux de tête. Sont aussi possibles : gêne dans la poitrine, perte d'appétit, diarrhée, douleurs musculaires ou corporelles, perte soudaine du goût ou de l'odorat, éternuements, mal de gorge, vomissements, faiblesse et respiration sifflante.
+Un virus se transmet par l'air, par les gouttelettes et par les mains. Même une personne qui n'a pas encore de symptômes peut le transmettre.
 
-**Signaux d'alarme.** Cherchez immédiatement une aide médicale urgente en cas de problèmes respiratoires ou de douleur dans la poitrine. Appelez le 112. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas).
+Source : [Ready.gov : Pandemic](https://www.ready.gov/pandemic) · [Centre de crise National : Maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses)
 
-**Comment vous êtes informé d'une épidémie.** Suivez les canaux officiels : les autorités, les services de santé et votre médecin généraliste. Les autorités informent via la radio et la télévision et, si le réseau fonctionne, aussi via BE-Alert, les sites web et les réseaux sociaux. En Flandre, le Departement Zorg publie sur son site web la situation épidémiologique et le code couleur du Respi-radar.
+## Premières heures
 
-Source : [Ready.gov](https://www.ready.gov/pandemic) · [CDC : si vous êtes malade](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Departement Zorg](https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties) · [Centre de crise National : informations pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+**Si quelqu'un tombe malade à la maison**
 
-## Se préparer
+1. **Mettez le malade à part** dans une chambre avec une fenêtre. Porte fermée, fenêtre ouverte aussi souvent que possible. S'il n'y a qu'une pièce, couchez le malade près de la fenêtre, le plus loin possible des autres, avec un drap comme écran.
+2. **Donnez-lui ses propres affaires :** gobelet, assiette, essuie, sac-poubelle et un seau.
+3. **Choisissez une seule personne pour soigner,** en bonne santé et sans risque élevé.
+4. **Mettez près de la porte** des masques, du savon et de l'eau ou du gel pour les mains.
+5. **Notez** quand cela a commencé, la température, la vitesse à laquelle le malade respire et combien il boit.
+6. **Prévenez ceux qui ont eu un contact ces derniers jours.** Ils surveillent les symptômes et restent loin des personnes fragiles.
 
-**Des habitudes qui aident toujours.**
+Si le téléphone fonctionne, appelez votre médecin généraliste avant de vous y rendre.
 
-- Lavez-vous régulièrement les mains. Vous évitez ainsi le contact avec les agents pathogènes.
-- Aérez régulièrement les pièces partagées ou veillez à une bonne ventilation.
-- Évitez les contacts étroits avec les personnes malades.
-- Faites-vous vacciner contre les maladies concernées, sur avis de votre médecin généraliste.
-- Informez-vous sur les risques pour la santé, surtout avant de partir en voyage. Consultez les conseils aux voyageurs du SPF Affaires étrangères s'il y a une épidémie à votre destination.
+Comment isoler avec peu de place et quel masque protège se trouve dans [Prévenir les maladies infectieuses](/fr/app/gids/infectieziekten-voorkomen/).
 
-**Une réserve.**
+**Signes d'alarme**
 
-- Constituez progressivement une réserve de produits de nettoyage, de nourriture de longue conservation, d'eau et de vos médicaments prescrits pour quelques jours à quelques semaines. Achetez calmement, pour que chacun puisse obtenir ce dont il a besoin.
-- Faites en sorte d'être autonome pendant au moins 3 jours. Pensez à l'eau potable (3 litres par personne et par jour), à la nourriture de longue conservation, aux mouchoirs en papier, aux lingettes humides, au papier toilette, aux serviettes hygiéniques, au gel désinfectant pour les mains et à une trousse de premiers secours.
-- Gardez une réserve de vos médicaments indispensables pour au moins 72 heures dans votre sac d'urgence.
+| Adultes | Enfants |
+| --- | --- |
+| respire difficilement, essoufflé au repos | respire vite ou difficilement |
+| douleur ou pression dans la poitrine | ne boit plus, le bébé n'arrive pas à téter |
+| confus, ne peut plus parler ou bouger | somnolent, ne réagit pas quand il est éveillé |
+| lèvres ou visage bleus | lèvres ou visage bleus |
 
-**Un plan.**
+Si vous voyez un de ces signes, c'est une urgence. Appelez le 112. Si l'appel ne passe pas, amenez le malade à l'hôpital, les fenêtres de la voiture ouvertes. Ceux qui l'accompagnent portent un masque.
 
-- Préparez-vous à la fermeture des écoles, des lieux de travail et des lieux de rencontre. Organisez la manière de travailler à domicile et la manière dont les enfants peuvent suivre les cours.
-- Faites un plan familial : que faites-vous, de quoi avez-vous besoin, qui s'occupe de qui si quelqu'un tombe malade.
-- Notez le numéro de votre médecin généraliste et du service de garde de médecine générale sur une liste papier de personnes de contact.
-- Vérifiez ce que couvre votre assurance maladie, y compris les consultations à distance.
-- Conservez une copie numérique sécurisée de vos documents importants. Méfiez-vous des escroqueries et des fraudes.
+Source : [OMS : Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [CDC : Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Ready.gov : Pandemic](https://www.ready.gov/pandemic)
 
-Source : [Centre de crise National : maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Ready.gov](https://www.ready.gov/pandemic) · [Centre de crise National : un plan à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-la-maison)
+## Premiers jours
 
-## Pendant
+**Chaque jour, à ce rythme**
 
-### À la maison
+1. Aérez toute la maison le matin, le midi et le soir. Dans une pièce avec plusieurs personnes, ouvrez les fenêtres 5 à 10 minutes toutes les heures.
+2. Nettoyez ce que tout le monde touche : poignées, robinets, toilettes, table, téléphones. Faites la chambre du malade en dernier. Voyez [Nettoyer et désinfecter](/fr/app/gids/schoonmaken-en-ontsmetten/).
+3. Mettez à boire à portée de main du malade et faites-lui prendre souvent de petites gorgées.
+4. Vérifiez les signes d'alarme matin et soir et remplissez la feuille.
+5. Parlez à travers la porte ou la fenêtre, pour que le malade ne soit pas seul.
 
-**Se laver les mains, en cinq étapes.**
+La fièvre, la boisson, la toilette et le changement de position au lit se trouvent dans [Soigner un malade ou un blessé à la maison](/fr/app/gids/thuis-verzorgen/). Si vous ne pouvez joindre aucun médecin, utilisez [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/).
 
-1. Mouillez vos mains avec de l'eau courante propre, fermez le robinet et prenez du savon.
-2. Faites mousser, aussi sur le dos des mains, entre les doigts et sous les ongles.
-3. Frottez pendant au moins 20 secondes. Fredonnez deux fois une chanson pour mesurer le temps.
-4. Rincez bien sous l'eau courante propre.
-5. Séchez avec un essuie propre ou un sèche-mains.
+**Combien de temps à part ?** Jusqu'à ce que les symptômes s'améliorent depuis au moins 24 heures, sans fièvre et sans médicament contre la fièvre. Portez ensuite encore 5 jours un masque près des autres et gardez vos distances. Si la fièvre revient, recommencez. Si les autorités disent autre chose pour cette maladie, suivez-les.
 
-S'il n'y a pas d'eau ni de savon, utilisez un gel pour les mains contenant au moins 60 pour cent d'alcool. L'eau et le savon restent dans la plupart des cas le meilleur choix.
+Source : [CDC : Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [OMS : Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [OMS : Measles](https://www.who.int/news-room/fact-sheets/detail/measles)
 
-**Quand.** Lavez-vous les mains avant, pendant et après la préparation des repas, avant et après avoir mangé, avant et après avoir soigné une personne malade qui vomit ou a la diarrhée, avant et après avoir soigné une plaie, après être allé aux toilettes ou avoir changé un lange, après vous être mouché, avoir toussé ou éternué, et après un contact avec des animaux, de la nourriture pour animaux ou des déchets.
+## Au-delà de trois jours
 
-**Si vous êtes vous-même malade.**
+- **Limitez les contacts.** Envoyez une seule personne en bonne santé chercher nourriture, eau et médicaments. Lavez-vous les mains en rentrant.
+- **Convenez d'un système avec les voisins :** les courses devant la porte, et chaque jour un signe, comme un rideau qui s'ouvre. S'il reste fermé, quelqu'un va voir.
+- **Prévoyez une deuxième personne pour soigner,** qui prend le relais. La personne qui soigne dort à part et se repose chaque jour.
+- **Économisez les masques :** utilisez-les d'abord dans la chambre du malade. Remplacez un masque quand il est mouillé ou sale.
+- **Nourriture et combustible :** achetez ou échangez calmement avant que tout soit épuisé. Voyez [Pénurie alimentaire et magasins vides](/fr/app/wat-nu/voedseltekort/).
+- **Si quelqu'un meurt à la maison** et qu'aucune aide ne vient, lisez [Décès pendant une crise](/fr/app/gids/overlijden-in-een-crisis/).
 
-- Consultez votre médecin généraliste si vous avez des symptômes grippaux ou ne vous sentez pas bien. Téléphonez d'abord.
-- En dehors des heures de votre médecin généraliste, vous pouvez vous adresser au service de garde de médecine générale. À Gand, appelez pour cela le 1733.
-- Si l'appel ne passe pas et que c'est urgent, voir Numéros d'urgence, Si l'appel ne passe pas.
-- Restez à l'écart de l'école, du travail et des lieux publics tant que vous êtes malade.
-- À la maison aussi, restez autant que possible à l'écart des personnes qui ne sont pas malades.
-- Portez un masque si vous êtes en présence d'autres personnes ou si vous devez sortir.
-- Toussez ou éternuez dans un mouchoir en papier ou dans votre bras. Jetez le mouchoir dans une poubelle fermée. Lavez-vous ensuite les mains.
-- Buvez suffisamment : 1,5 litre par jour.
-- Aérez régulièrement votre logement.
+Source : [Ready.gov : Pandemic](https://www.ready.gov/pandemic) · [CDC : Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Centre de crise National : Maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses)
 
-**Quand vous pouvez ressortir.** Suivez les règles des services de santé pour la maladie concernée. Règle générale pour les infections respiratoires : reprenez vos activités lorsque vos symptômes s'améliorent depuis au moins 24 heures et que vous n'avez pas eu de fièvre pendant ces 24 heures, sans médicaments contre la fièvre. Prenez ensuite encore pendant 5 jours des précautions supplémentaires avec les autres : air frais, hygiène, masque bien ajusté, distance. Vous pouvez alors encore transmettre le virus. Si vous avez de nouveau de la fièvre ou vous sentez plus mal, restez de nouveau à la maison.
+## Qui a besoin d'une aide supplémentaire
 
-**Si une personne de votre foyer ou un ami est malade.**
+- **Les personnes âgées, les femmes enceintes, les malades chroniques et les personnes aux défenses affaiblies** tombent plus vite très malades. Faites-les dormir dans une autre pièce que le malade, et ne les laissez pas soigner.
+- **Les enfants** ne s'isolent pas seuls. Un parent reste avec l'enfant, avec un masque.
+- **Les personnes qui vivent seules :** faites frapper ou appeler quelqu'un deux fois par jour.
+- **Médicaments habituels :** allez les chercher à temps et n'attendez pas qu'ils soient épuisés. Voyez [Médicaments et soins en situation d'urgence](/fr/app/gids/medicatie-en-zorg/).
 
-- Lavez-vous régulièrement les mains à l'eau et au savon.
-- Ne partagez pas de verres ou d'assiettes avec la personne malade.
-- Évitez les contacts étroits.
-- Envisagez de porter un masque.
-- Aérez régulièrement les pièces partagées.
-- Désinfectez les surfaces souvent touchées, comme les poignées de porte et les robinets.
-- Lavez le linge de la personne malade à 60 °C ou plus.
+Source : [OMS : Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [CDC : Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
 
-### À l'extérieur ou en déplacement
+## Quand c'est terminé
 
-- Gardez vos distances avec les personnes en dehors de votre foyer, comme le recommandent les services de santé.
-- Portez un masque dans les lieux publics si les autorités le demandent.
-- Ne touchez pas vos yeux, votre nez et votre bouche avec des mains non lavées.
-- Emportez du gel pour les mains au cas où il n'y aurait pas d'eau ni de savon.
-- Si vous partez en voyage, consultez à l'avance les conseils aux voyageurs.
+- Lavez la literie et les essuies du malade à 60 °C, ou faites-les bouillir. Aérez bien la chambre.
+- La toux et la fatigue peuvent durer plus longtemps que la maladie elle-même. Reprenez lentement.
+- Complétez tout de suite masques, savon et médicaments. Une nouvelle vague peut venir.
 
-### En voiture
-
-- Si vous devez aller chez un médecin, téléphonez d'abord.
-- En cas d'urgence médicale, appelez le 112. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas). Restez où vous êtes, avec un masque si possible, jusqu'à l'arrivée des secours.
-
-### Au travail ou à l'école
-
-- Restez à la maison si vous êtes malade. N'allez pas travailler ni à l'école.
-- Les employeurs peuvent prévoir le télétravail et des congés de maladie et pour soins souples, pour que les personnes malades ou qui s'occupent d'un membre de la famille malade puissent rester à la maison.
-- Les enfants malades restent à la maison et ne vont ni à l'école ni à la garderie.
-
-### Enfants
-
-- Les règles valent aussi pour les enfants : bien se laver les mains, tousser dans le coude, rester à la maison en cas de maladie.
-- Pour les petits enfants, incluez des langes, de l'alimentation pour bébé et des vêtements de rechange dans votre réserve.
-
-### Personnes vulnérables
-
-- Certaines personnes courent plus de risques de maladie grave. Prenez des précautions supplémentaires quand vous êtes avec elles, surtout dans les 5 jours après avoir été vous-même malade.
-- Les personnes dont l'immunité est affaiblie peuvent continuer longtemps à transmettre un virus.
-- Veillez à ce qu'elles aient une réserve suffisante de leurs médicaments habituels.
-
-### Animaux domestiques et autres animaux
-
-- Lavez-vous les mains après un contact avec des animaux, de la nourriture pour animaux et des excréments.
-- La grippe aviaire peut infecter d'autres espèces animales, y compris l'être humain, même si cela arrive rarement. Des mammifères sauvages, comme des renards, ont aussi déjà été infectés en mangeant des oiseaux malades et morts.
-- Ne touchez pas aux oiseaux sauvages morts ou malades.
-- Si le téléphone fonctionne, signalez les oiseaux morts et les renards morts à la ligne influenza gratuite de l'AFSCA : 0800 99 777. Ce numéro n'est joignable que le matin en semaine. Vous pouvez aussi vous adresser au centre de revalidation pour oiseaux (VOC) désigné par la province, joignable de 8 à 22 heures, aussi le week-end et les jours fériés.
-- Tenez les animaux domestiques à l'écart des oiseaux morts et malades.
-
-Source : [Centre de crise National : maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [CDC : se laver les mains](https://www.cdc.gov/clean-hands/about/index.html) · [CDC : si vous êtes malade](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Ready.gov](https://www.ready.gov/pandemic) · [Ville de Gand](https://stad.gent/nl/samenleven-welzijn-gezondheid/gezondheid/wachtdiensten) · [Agentschap Natuur en Bos](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Après
-
-- Gardez les bonnes habitudes : restez à la maison si vous êtes malade, suivez l'avis de votre médecin, toussez dans votre coude et lavez-vous les mains.
-- Revoyez et améliorez votre plan familial. Qu'est-ce qui s'est bien passé, de quoi aviez-vous besoin ?
-- Reconstituez votre réserve.
-- Prenez soin de votre santé mentale. Il est normal de vous sentir inquiet. Restez en contact avec les autres, même à distance, et parlez à quelqu'un si vous êtes bouleversé.
-
-Source : [Centre de crise National : maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Ready.gov](https://www.ready.gov/pandemic)
+Source : [Centre de crise National : Maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Gezondheid en Wetenschap : grippe](https://www.gezondheidenwetenschap.be/richtlijnen/griep) · [Ready.gov : Pandemic](https://www.ready.gov/pandemic)
 
 ## À ne pas faire
 
-- N'allez pas malade au travail, à l'école ou dans des lieux publics.
-- N'allez pas chez le médecin généraliste sans prévenir. Téléphonez d'abord, sauf en cas d'urgence.
-- Ne partagez pas de verres ou d'assiettes avec une personne malade.
-- N'utilisez pas de mouchoir en tissu. Jetez immédiatement les mouchoirs en papier.
-- Ne faites pas de stocks excessifs. Achetez progressivement, pour que chacun en ait assez.
-- Ne touchez pas aux oiseaux sauvages morts ou malades.
-- Ne diffusez pas d'informations inexactes. Elles peuvent causer des dommages et de la stigmatisation.
+- Ne gardez pas la chambre d'un malade fermée et chaude : l'air frais réduit la contamination.
+- Ne secouez pas le linge d'un malade.
+- Ne partagez ni gobelets, ni couverts, ni essuies.
+- Ne prenez pas d'antibiotiques contre un virus. Ils n'agissent pas.
+- Ne touchez pas d'oiseaux sauvages morts ou malades : ils peuvent porter la grippe aviaire.
+- Ne transmettez pas de messages non confirmés.
 
-Source : [Centre de crise National : maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Ready.gov](https://www.ready.gov/pandemic) · [Agentschap Natuur en Bos](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf)
+Source : [CDC : Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [OMS : Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [Centre de crise National : Maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Gezondheid en Wetenschap : grippe](https://www.gezondheidenwetenschap.be/richtlijnen/griep) · [Agentschap Natuur en Bos : lettre vigilance grippe aviaire (novembre 2025)](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf)
 
-## Plus d'informations
+## À préparer à l'avance
 
-À lire à l'avance, ou quand Internet fonctionne :
+- Des masques, du savon, du gel pour les mains avec au moins 60 pour cent d'alcool, de l'eau de Javel, des gants et des mouchoirs en papier.
+- Un thermomètre qui fonctionne sans pile.
+- Des sachets de SRO, et vos médicaments habituels pour quelques semaines.
+- De la nourriture de longue conservation et de l'eau potable pour au moins deux semaines, pour pouvoir rester chez vous.
+- Un plan : quelle pièce devient la chambre du malade, qui soigne, qui s'occupe des enfants.
+- Des vaccins en ordre, pour toute la famille.
 
-- Risque et conseils : [Centre de crise National : maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses)
-- Maladies infectieuses et Respi-radar en Flandre : [Departement Zorg](https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties)
-- Conseils aux voyageurs : [SPF Affaires étrangères](https://diplomatie.belgium.be/fr)
-- Grippe aviaire chez les animaux sauvages : [natuurenbos.be/vogelgriep](https://www.natuurenbos.be/vogelgriep)
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses)
+Source : [Centre de crise National : Maladies contagieuses](https://centredecrise.be/fr/risques-en-belgique/risques-sanitaires/maladies-infectieuses) · [Ready.gov : Pandemic](https://www.ready.gov/pandemic) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)

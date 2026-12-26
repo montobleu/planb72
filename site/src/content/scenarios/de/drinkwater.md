@@ -1,197 +1,142 @@
 ---
 titel: Trinkwasser nicht sicher
 volgorde: 16
-kort: "Der Wasserversorger meldet, dass Leitungswasser nicht trinkbar ist, oder die Wasserversorgung fällt aus."
+kort: "Es kommt kein Wasser mehr aus dem Hahn, oder die Behörden oder Ihr Wasserversorger sagen, dass Sie es nicht ohne Weiteres trinken dürfen."
 stappen:
-  - "Lesen Sie die Mitteilung Ihres Wasserversorgers im Briefkasten genau. Dürfen Sie das Wasser nach dem Abkochen trinken oder überhaupt nicht? Hören Sie auch Radio. Funktioniert das Internet, sehen Sie auch auf der Website Ihres Wasserversorgers nach."
-  - "Verwenden Sie Flaschenwasser oder abgekochtes Wasser zum Trinken, zum Kochen, für Fläschchennahrung und für Eiswürfel."
-  - "Abkochen: Lassen Sie das Wasser sprudelnd kochen, mindestens 1 Minute oder so lange, wie Ihr Wasserversorger sagt. Lassen Sie es in einem sauberen, verschlossenen Gefäß abkühlen."
-  - "Abkochen hilft nicht bei chemischer oder radioaktiver Verunreinigung. Verwenden Sie dann nur Flaschenwasser."
-  - "Fällt das Wasser aus: Verwenden Sie Ihren Vorrat. Trinken Sie, was Sie brauchen, und sparen Sie Wasser für alles andere. Der Wasserversorger kann Verteilstellen mit Wasser einrichten, und die Behörden können Flaschenwasser verteilen lassen."
-  - "Ist das Wasser nach der Störung braun oder trüb, lassen Sie den Hahn einige Minuten laufen."
+  - "Läuft der Hahn noch und ist das Wasser in Ordnung: Füllen Sie jetzt Flaschen, Töpfe, Eimer und die Badewanne."
+  - "Hören Sie eine Abkochempfehlung: Lassen Sie Wasser mindestens 5 Minuten sprudelnd kochen, bevor Sie es trinken, damit kochen oder sich die Zähne putzen."
+  - "Ist das Wasser mit Kraftstoff, chemischen oder radioaktiven Stoffen verunreinigt: Abkochen hilft nicht. Verwenden Sie nur Flaschenwasser, Ihren Vorrat oder das Wasser in Ihrem Boiler, wenn er rechtzeitig abgesperrt war."
+  - "Ist der Hahn trocken: Nutzen Sie zuerst Ihren Vorrat, dann die Leitungen und den Boiler."
+  - "Halten Sie 3 Liter sicheres Wasser pro Person und Tag zum Trinken und Kochen bereit. Verwenden Sie anderes Wasser für die Toilette und zum Putzen."
+  - "Hören Sie im Radio, welche Verunreinigung es ist und wo Wasser verteilt wird."
 niet:
-  - "Verwenden Sie nie Wasser aus der Heizung oder dem Boiler zum Trinken oder Kochen."
-  - "Rationieren Sie Trinkwasser nicht, es sei denn, die Behörden fordern dazu auf."
+  - "Trinken Sie nie Wasser aus Heizkörpern oder aus dem Heizkessel."
+  - "Rationieren Sie Trinkwasser nicht, außer wenn die Behörden darum bitten."
+  - "Bereiten Sie keine Flaschennahrung mit Wasser zu, dem Sie nicht trauen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
+  - naam: "SWDE: Wasserqualität, nicht trinkbares Wasser"
+    url: "https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser"
+  - naam: "CDC: How to Make Water Safe in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/about/index.html"
+  - naam: "RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser"
+    url: "https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater"
   - naam: "Nationales Krisenzentrum: Störung der Trinkwasserversorgung"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung
-  - naam: "Nationales Krisenzentrum: Notfallpaket für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "SWDE: water quality, non-potable water"
-    url: https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser
-  - naam: "RIVM: Erläuterung zum Abkochgebot für Trinkwasser"
-    url: https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater
-  - naam: "CDC: Making Water Safe in an Emergency"
-    url: https://www.cdc.gov/water-emergency/about/index.html
-  - naam: "CDC: Creating and Storing an Emergency Water Supply"
-    url: https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung"
+  - naam: "VRT NWS: Abkochempfehlung von De Watergroep (20. März 2026)"
+    url: "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
+  - naam: "CDC: How to Find Clean Water in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
   - naam: "Ready.gov: Water"
-    url: https://www.ready.gov/water
+    url: "https://www.ready.gov/water"
+  - naam: "CDC: How to Create an Emergency Water Supply"
+    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+  - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
+    url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
+  - naam: "Installationsanleitung für einen elektrischen Warmwasserspeicher"
+    url: "https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
   - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Erkennen
+## Was wegfällt
 
-**Wie Sie davon erfahren.** Ihr Wasserversorger meldet ein Problem mit einer Mitteilung im Briefkasten und auf seiner Website. In einer Notsituation informieren die Behörden auch über Radio, Fernsehen und Lautsprecherwagen der Polizei. Funktioniert das Netz, dann auch über BE-Alert, Websites und soziale Medien.
+Ohne sicheres Leitungswasser können Sie nicht einfach trinken, kochen, sich die Hände waschen oder die Toilette spülen. Zuerst müssen Sie wissen, welches Problem Sie haben.
 
-**Arten von Meldungen.** Die wallonische Wassergesellschaft SWDE verwendet drei Farben für die Mitteilung im Briefkasten:
+| Was Sie hören oder sehen | Trinken? | Was Sie tun |
+| --- | --- | --- |
+| Abkochempfehlung, bei der SWDE eine orange Meldung | nach dem Abkochen | kochen Sie alles ab, was in Ihren Mund kommt |
+| Verbot, bei der SWDE eine rote Meldung | nein, auch nicht nach dem Abkochen | nur Flaschen oder anderes sicheres Wasser |
+| Fremder Geruch, fremde Farbe, Öl auf dem Wasser | nein, auch nicht nach dem Abkochen | schließen Sie den Haupthahn und warnen Sie die Nachbarn |
+| Braun oder trüb, nach einer Störung | noch nicht | einige Minuten laufen lassen, bis es klar ist |
+| Kein Druck | kein Wasser | nutzen Sie Vorrat, Leitungen und Boiler |
 
-- **Orange:** Das Wasser ist nicht trinkbar, aber Sie dürfen es verwenden, wenn Sie es vorher abkochen.
-- **Rot:** Das Wasser ist vorübergehend nicht trinkbar, auch nicht nach dem Abkochen. Sie dürfen es nicht zum Trinken verwenden.
-- **Grün:** Der Zwischenfall ist vorbei. Das Wasser ist wieder trinkbar.
+**Sie wissen nicht, was los ist?** Fragen Sie die Nachbarn und hören Sie Radio. Bis Sie es wissen, trinken Sie aus Flaschen. Haben Sie keine, kochen Sie das Wasser ab. Riecht es nach Kraftstoff oder Chemikalien, trinken Sie es nicht.
 
-Andere Wasserversorger können andere Begriffe verwenden. Lesen Sie die Meldung Ihres Wasserversorgers genau und befolgen Sie, was dort steht.
+Quelle: [SWDE: Wasserqualität, nicht trinkbares Wasser](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung)
 
-**Warum ein Abkochgebot.** Ein Wasserversorger gibt ein Abkochgebot heraus, wenn er Darmbakterien wie E. coli oder Enterokokken im Wasser findet. Das weist auf eine Verunreinigung mit Ausscheidungen von Mensch oder Tier hin. Es ist eine Vorsichtsmaßnahme. Gesunde Menschen werden von diesen Bakterien meist nicht krank, aber andere Bakterien, Viren und Parasiten aus Ausscheidungen können Magen-Darm-Erkrankungen verursachen.
+## Erste Stunden
 
-**Chemische Verunreinigung.** Ist das Wasser mit Kraftstoff, giftigen Stoffen oder radioaktiven Stoffen verunreinigt, machen Abkochen oder Desinfizieren es nicht sicher. Verwenden Sie dann nur anderes Wasser, etwa Flaschenwasser.
+**Bei einer Abkochempfehlung**
 
-**Kein Wasser.** Die Versorgung kann auch ausfallen oder der Druck kann sinken.
+1. Kochen Sie Wasser ab zum Trinken, Kochen, Gemüsewaschen, Zähneputzen, für Eiswürfel, Wunden und Flaschennahrung. Lassen Sie es mindestens 5 Minuten sprudelnd kochen, oder so lange, wie Ihr Wasserversorger sagt.
+2. Lassen Sie es mit Deckel abkühlen und bewahren Sie es in sauberen, geschlossenen Flaschen auf. Hängen Sie einen Zettel an jeden Hahn.
+3. Werfen Sie Eiswürfel weg, die Sie in den letzten Tagen gemacht haben.
+4. Hände waschen, abwaschen und duschen dürfen Sie mit Leitungswasser, wenn der Wasserversorger das sagt. Wissen Sie es nicht, nehmen Sie auch dafür abgekochtes Wasser und schlucken Sie unter der Dusche nichts.
 
-**Wie lange.** Ein Abkochgebot gilt, bis Kontrollen zeigen, dass das Wasser nicht mehr verunreinigt ist. Eine feste Dauer lässt sich vorher nicht angeben.
+**Dürfen Sie das Wasser gar nicht trinken**
 
-Quelle: [SWDE](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [RIVM](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [CDC](https://www.cdc.gov/water-emergency/about/index.html) · [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
+1. Drehen Sie den Haupthahn zu, dann bleibt sauberes Wasser in Leitungen und Boiler. Tun Sie das nur, wenn die Verunreinigung noch nicht im Haus sein kann.
+2. Zählen Sie Ihre Flaschen und anderen Getränke und teilen Sie sie durch die Zahl der Menschen und Tage.
+3. Waschen Sie sich nicht mit Wasser, das nach Kraftstoff oder Chemikalien riecht.
 
-## Vorbereiten
+**Kommt kein Wasser mehr**
 
-### Wie viel Wasser
+1. Spülen Sie die Toilette nicht mehr mit trinkbarem Wasser.
+2. Entleeren Sie Leitungen und Boiler wie in [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
+3. Richten Sie einen Handwaschplatz und eine Nottoilette ein, siehe [Hygiene und Sanitär ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/).
 
-- Rechnen Sie mit 3 Litern pro Person und Tag, zum Trinken und Kochen. Ein Erwachsener trinkt selbst 1,5 bis 2 Liter. Mehr, wenn Sie können, für Waschen und Toilette.
-- Halten Sie einen Vorrat für mindestens 3 Tage, besser länger.
-- Planen Sie mehr ein für schwangere Frauen, Kranke, Kinder, stillende Frauen, Haustiere und bei warmem Wetter. Bei großer Hitze kann sich der Bedarf verdoppeln.
-- Legen Sie auch Wasser beiseite, das nicht zum Trinken ist, zum Waschen und Putzen.
+Quelle: [VRT NWS: Abkochempfehlung von De Watergroep (20. März 2026)](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [SWDE: Wasserqualität, nicht trinkbares Wasser](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [CDC: How to Find Clean Water in an Emergency](https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html) · [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater)
 
-### Welches Wasser und wie aufbewahren
+## Erste Tage
 
-**Beste Wahl: Flaschenwasser aus dem Geschäft.** Das lässt sich am sichersten aufbewahren. Lassen Sie es verschlossen in der Originalverpackung. Bewahren Sie es kühl und dunkel auf. Achten Sie auf das Mindesthaltbarkeitsdatum: Es liegt oft bei nur einem Jahr.
+- **Holen Sie jeden Tag Wasser,** solange es eine Ausgabestelle, einen Brunnen oder einen Nachbarn mit Wasser gibt. Nehmen Sie saubere, verschließbare Behälter mit. Ein Liter wiegt ein Kilo.
+- **Trinken Sie, was Sie heute brauchen.** Bewegen Sie sich bei Hitze wenig.
+- **Fangen Sie Regen auf** für die Toilette und zum Waschen. Kochen Sie ihn ab, wenn Sie ihn trinken müssen, siehe [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
+- **Wählen Sie, wie Sie aufbereiten:** abkochen, wenn Sie Brennstoff haben, Chlor, wenn Sie Bleichmittel mit bekannter Stärke haben. Die Hilfe [Wasser aufbereiten](/de/app/water-zuiveren/) zeigt, was mit dem geht, was Sie im Haus haben.
+- **Achten Sie auf Durchfall und Erbrechen.** Das ist das erste Zeichen, dass Wasser oder Hygiene nicht in Ordnung ist. Siehe [Durchfall, Erbrechen und Austrocknung](/de/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
 
-**Gute Wahl: selbst gefüllte Flaschen oder Kanister.**
+Quelle: [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [SWDE: Wasserqualität, nicht trinkbares Wasser](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser)
 
-- Verwenden Sie saubere, leere Flaschen oder einen Kanister, am besten lebensmittelecht.
-- Wählen Sie einen stabilen, unzerbrechlichen Behälter (kein Glas) mit einem gut schließenden Verschluss und einem schmalen Hals.
-- Verwenden Sie nie einen Behälter, in dem giftige Stoffe waren, wie Bleichmittel oder Pestizide.
-- Waschen Sie den Behälter mit Spülmittel und spülen Sie ihn gut aus. Desinfizieren Sie ihn danach: 1 Teelöffel geruchloses Bleichmittel (5 bis 9 Prozent Natriumhypochlorit) in etwa 1 Liter Wasser, gut schütteln, damit alle Innenseiten nass werden, mindestens 30 Sekunden warten, ausgießen und trocknen lassen.
-- Füllen Sie sauberes Wasser ein und verschließen Sie gut.
-- Schreiben Sie "Trinkwasser" und das Datum auf den Behälter. Ersetzen Sie selbst gefülltes Wasser alle 6 Monate.
-- Lagern Sie es bei etwa 10 bis 21 °C, außerhalb der Sonne und entfernt von Benzin und Pestiziden.
-- Berühren Sie das Wasser und die Innenseite des Behälters nicht mit den Händen. Verwenden Sie jedes Mal eine saubere Schöpfkelle.
+## Länger als drei Tage
 
-### Informationen ohne Netz
+- Finden Sie einen festen Rhythmus: morgens Wasser holen und absetzen lassen, einmal am Tag abkochen oder desinfizieren, abends die Flaschen füllen.
+- Sprechen Sie sich mit den Nachbarn ab. Gemeinsam abkochen und gemeinsam Wasser holen spart Brennstoff und Kraft.
+- Benutzen Sie eine Nottoilette. So sparen Sie pro Person einige Liter am Tag.
+- Essen Sie, was wenig Wasser braucht: Dosen, Brot und Eintöpfe, deren Kochwasser Sie mitessen.
+- Lassen Sie Trinkwasser nie offen stehen und gießen Sie, statt zu schöpfen.
 
-- Halten Sie ein batteriebetriebenes Radio oder ein Kurbelradio bereit, möglichst mit DAB+ und UKW.
-- Schreiben Sie die Nummer des Kundendienstes Ihres Wasserversorgers auf Ihre Papierliste mit wichtigen Telefonnummern.
+Quelle: [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
 
-### Wasser sparen, immer
+## Wer zusätzliche Hilfe braucht
 
-- Duschen Sie, statt zu baden.
-- Fangen Sie Regenwasser auf und verwenden Sie es für den Garten.
-- Verwenden Sie Restwasser für die Pflanzen.
-- Lassen Sie Lecks schnell reparieren.
-- Verwenden Sie Trinkwasser nur, wo es nötig ist.
+- **Babys:** Stillen geht einfach weiter. Für Flaschennahrung siehe [Babynahrung in der Not](/de/app/gids/babyvoeding-in-nood/).
+- **Kleine Kinder, ältere Menschen, Schwangere und Menschen mit schwacher Abwehr** können durch verunreinigtes Wasser schwer krank werden. Geben Sie ihnen zuerst die Flaschen.
+- **Wer nicht tragen oder keine Treppen steigen kann:** Bringen Sie jeden Tag Wasser und nehmen Sie Müll mit.
+- **Tiere:** Geben Sie auch ihnen kein verunreinigtes Wasser. Siehe [Tiere in einer Notsituation](/de/app/gids/dieren/).
 
-Quelle: [Nationales Krisenzentrum: Trinkwasser](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [CDC: Wasser aufbewahren](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [Ready.gov](https://www.ready.gov/water) · [Nationales Krisenzentrum: Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+Quelle: [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
 
-## Während
+## Wenn es vorbei ist
 
-### Zu Hause
+1. Warten Sie auf die Meldung, dass das Wasser wieder trinkbar ist. Bei der SWDE ist das eine grüne Meldung.
+2. Lassen Sie jeden Hahn einige Minuten laufen, auch den warmen, bis das Wasser klar ist.
+3. Werfen Sie altes Eis weg und waschen Sie Behälter und Flaschen aus.
+4. War der Boiler leer, füllen Sie ihn zuerst und schalten Sie erst danach den Strom wieder ein.
+5. Füllen Sie Ihren Vorrat auf.
 
-**Bei einem Abkochgebot (Orange).**
-
-Verwenden Sie Flaschenwasser oder abgekochtes Wasser zum Trinken, Geschirrspülen, Zähneputzen, zum Waschen und Zubereiten von Lebensmitteln, zum Händewaschen, für Eiswürfel und für Fläschchennahrung. Gibt Ihr Wasserversorger einen anderen Rat, befolgen Sie diesen.
-
-So kochen Sie Wasser ab:
-
-1. Ist das Wasser trüb, filtern Sie es durch ein sauberes Tuch, Küchenpapier oder einen Kaffeefilter. Oder lassen Sie es sich absetzen und schöpfen Sie das klare Wasser ab.
-2. Bringen Sie das Wasser zum Kochen und lassen Sie es mindestens 1 Minute sprudelnd kochen. Gibt Ihr Wasserversorger eine Dauer an, befolgen Sie diese.
-3. Lassen Sie es abkühlen.
-4. Bewahren Sie es in sauberen, gut verschlossenen Gefäßen oder Flaschen auf.
-5. Schmeckt es fade, gießen Sie es ein paarmal von einem Gefäß in ein anderes um oder lassen Sie es einige Stunden stehen.
-
-**Wasser nicht trinkbar, auch nicht abgekocht (Rot).**
-
-- Verwenden Sie nur Flaschenwasser oder Wasser aus Ihrem Vorrat.
-- Der Wasserversorger richtet Verteilstellen ein. Funktioniert das Internet, steht bei der SWDE in der Meldung auf der Website, wo diese sind. Funktioniert das Telefon, weiß es auch der Kundendienst.
-
-**Chemische oder radioaktive Verunreinigung.** Abkochen und Desinfizieren helfen nicht. Verwenden Sie Flaschenwasser oder eine andere Quelle. Befolgen Sie den Rat der Gesundheitsdienste.
-
-**Kein Wasser aus dem Hahn.**
-
-- Verwenden Sie Ihren Vorrat. Trinken Sie zuerst das Wasser, von dem Sie sicher wissen, dass es unbedenklich ist.
-- Die Behörden können Flaschenwasser verteilen lassen. Hören Sie Radio und achten Sie auf Mitteilungen im Briefkasten und Lautsprecherwagen.
-- Rationieren Sie Trinkwasser nicht, es sei denn, die Behörden fordern dazu auf. Trinken Sie heute, was Sie brauchen, und suchen Sie Wasser für morgen.
-- Begrenzen Sie körperliche Anstrengung und bleiben Sie kühl, damit Sie weniger Wasser brauchen.
-- Trinken Sie keinen Alkohol und kein Koffein anstelle von Wasser. Dadurch verlieren Sie mehr Wasser.
-- Halten Sie Trinkwasser getrennt von Wasser zum Waschen und Putzen.
-
-### Notlösungen, wenn Sie kein sicheres Wasser haben
-
-Verwenden Sie diese nur, wenn Sie kein Flaschenwasser und keinen Vorrat mehr haben. Können Sie Wasser nicht aufbereiten, warten Sie so lange wie möglich, bevor Sie zweifelhaftes Wasser trinken, aber lassen Sie es nicht zu einer Austrocknung kommen.
-
-- **Abkochen** ist die sicherste Methode, um Krankheitserreger abzutöten.
-- **Bleichmittel.** Verwenden Sie gewöhnliches, geruchloses Bleichmittel. Sehen Sie zuerst auf das Etikett: Stehen dort Anweisungen zur Wasserdesinfektion, befolgen Sie diese. Für Bleichmittel mit 5 bis 9 Prozent Natriumhypochlorit: 2 Tropfen (0,1 ml) pro Liter Wasser. Für Bleichmittel mit 1 Prozent: 10 Tropfen (0,5 ml) pro Liter. Ist das Wasser trüb, verfärbt oder sehr kalt, verwenden Sie die doppelte Menge. Rühren Sie gut um und warten Sie mindestens 30 Minuten, bevor Sie trinken. Belgisches Bleichmittel kann eine andere Stärke haben: Lesen Sie immer das Etikett.
-- **Tabletten oder Tropfen.** Befolgen Sie die Anweisungen auf der Verpackung. Chlordioxid tötet den Parasiten Cryptosporidium ab, wenn Sie es richtig anwenden. Jod- und Chlortabletten töten diesen Parasiten nicht ab. Wer schwanger ist oder Schilddrüsenprobleme hat, trinkt besser kein Wasser, das mit Jod desinfiziert wurde. Niemand trinkt solches Wasser länger als einige Wochen.
-- **Filter.** Tragbare Filter entfernen keine Viren. Für Bakterien muss die Porengröße 0,3 Mikrometer oder kleiner sein, für Parasiten 1 Mikrometer oder kleiner. Desinfizieren Sie das Wasser nach dem Filtern noch mit einem Mittel.
-- **Sonnenlicht.** Wirkt nur bei klarem Wasser. Füllen Sie saubere, durchsichtige Plastikflaschen, legen Sie sie auf die Seite in die Sonne: 6 Stunden bei Sonne, 2 Tage bei Bewölkung. Ein dunkler Untergrund hilft.
-- **Destillieren** entfernt auch Schwermetalle, Salze und die meisten chemischen Stoffe. Füllen Sie einen Topf zur Hälfte mit Wasser, hängen Sie eine Tasse so an den Griff des Deckels, dass sie das Wasser nicht berührt, und kochen Sie 20 Minuten. Das Wasser, das in die Tasse tropft, ist destilliert.
-
-### Draußen oder unterwegs
-
-- Wasser aus Bächen oder Teichen trinken Sie nur nach Aufbereitung. Filtern Sie es zuerst und kochen Sie es danach ab, oder verwenden Sie eine der oben genannten Notlösungen.
-
-### Kinder
-
-- Bereiten Sie Fläschchennahrung nie mit Wasser zu, das nicht sicher ist. Verwenden Sie Flaschenwasser oder abgekochtes und abgekühltes Wasser.
-- Für kleine Kinder kann eine Magen- oder Darminfektion schwerwiegend sein.
-- Kinder brauchen manchmal mehr Wasser.
-- Nehmen Sie Babynahrung und Windeln in Ihren Vorrat auf.
-
-### Schutzbedürftige Personen
-
-- Ältere Menschen, schwangere Frauen und Menschen mit einer geschwächten Abwehr können durch verunreinigtes Wasser schwer krank werden. Geben Sie ihnen Flaschenwasser oder abgekochtes Wasser.
-- Kranke, schwangere Frauen und stillende Frauen brauchen mehr Wasser.
-
-### Haustiere und Tiere
-
-- Planen Sie in Ihrem Vorrat zusätzliches Wasser für Haustiere ein, mit Futter, Wasser und Näpfen für 72 Stunden.
-
-Quelle: [SWDE](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [RIVM](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [CDC](https://www.cdc.gov/water-emergency/about/index.html) · [CDC: Wasser aufbewahren](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [Ready.gov](https://www.ready.gov/water) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Trinkwasser](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
-
-## Danach
-
-- Warten Sie auf die Meldung Ihres Wasserversorgers, dass das Wasser wieder trinkbar ist. Bei der SWDE ist das eine grüne Mitteilung im Briefkasten.
-- Ist das Wasser nach der Störung braun oder trüb, lassen Sie den Hahn einige Minuten laufen.
-- Ist der Wasserdruck niedrig, stellt er sich nach und nach wieder her.
-- Sparen Sie weiter Wasser. Verschwenden Sie es nicht.
-- Füllen Sie Ihren Vorrat wieder auf.
-
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [SWDE](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [CDC: Wasser aufbewahren](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
+Quelle: [SWDE: Wasserqualität, nicht trinkbares Wasser](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser) · [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [Installationsanleitung für einen elektrischen Warmwasserspeicher](https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf)
 
 ## Nicht tun
 
-- Trinken Sie bei einer roten Meldung kein Leitungswasser, auch nicht abgekocht.
-- Glauben Sie nicht, dass Abkochen gegen chemische Verunreinigung hilft.
-- Verwenden Sie nie Wasser aus der Heizung oder dem Boiler zum Trinken, Kochen oder Waschen.
-- Verwenden Sie keinen Behälter, in dem chemische Stoffe waren.
-- Berühren Sie gelagertes Wasser nicht mit den Händen.
-- Rationieren Sie Trinkwasser nicht, es sei denn, die Behörden fordern dazu auf.
-- Verwenden Sie koffeinhaltige Limonade oder Alkohol nicht als Ersatz für Wasser.
+- Glauben Sie nicht, dass klares Wasser sicher ist.
+- Stellen Sie kein Wasser auf das Feuer, das nach Kraftstoff oder Chemikalien riecht.
+- Verwenden Sie keine Behälter, in denen je Chemikalien waren.
+- Ersetzen Sie Wasser nicht durch Alkohol oder viel Koffein.
+- Kochen Sie nicht im Haus auf einem Grill, Holzkohle oder einem Campingkocher: Kohlenmonoxid ist tödlich.
 
-Quelle: [CDC](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov](https://www.ready.gov/water) · [SWDE](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser)
+Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
 
-## Mehr Informationen
+## Vorab bereitlegen
 
-Vorab zu lesen, oder wenn das Internet funktioniert:
+- Trinkwasser für mindestens 3 Tage, am besten eine Woche: 3 Liter pro Person und Tag.
+- Leere Kanister oder Flaschen, Bleichmittel ohne Duftstoffe mit der Stärke auf dem Etikett, und eine Pipette.
+- Einen Kocher mit Brennstoff und ein Radio mit Batterien.
+- Einen Zettel, wo der Haupthahn sitzt und wie Sie den Boiler entleeren.
 
-- Risiko und Tipps: [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung)
-- Meldungen über nicht trinkbares Wasser in der Wallonie: [SWDE](https://www.swde.be/de/wasserqualitaet-nicht-trinkbares-wasser)
-- Aktuelle Meldungen für Ihre Gemeinde finden Sie bei Ihrem eigenen Wasserversorger.
-- Siehe auch die Karten **Stromausfall** und **Hitze**.
-
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung)
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)

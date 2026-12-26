@@ -122,8 +122,6 @@ Mushrooms give few calories and the mistake cannot be undone. **There is no tric
 - A book or a photo is not a safe way to identify them.
 - One wrong mushroom in the basket makes the whole meal dangerous.
 
-In Flanders and Brussels, picking in public woods and parks is forbidden. In Wallonia the owner has to allow it.
-
 Source: [Belgian Poison Centre: Tips for mushroom pickers](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/) · [Belgian Poison Centre: Mushroom brochure](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf)
 
 ## The most dangerous mushrooms

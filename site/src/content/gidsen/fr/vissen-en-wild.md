@@ -2,22 +2,14 @@
 titel: "Pêche et gibier"
 module: vaardigheden
 volgorde: 12
-kort: "Pêcher avec du matériel simple, les coquillages et leurs dangers, nettoyer poisson, volaille et gibier, bien cuire et conserver, reconnaître les maladies et ce que la loi permet."
+kort: "Pêcher avec du matériel simple, les coquillages et leurs dangers, nettoyer poisson, volaille et gibier, bien cuire et reconnaître les maladies."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be : Permis de pêche"
     url: "https://www.vlaanderen.be/visverlof"
-  - naam: "Natuur en Bos : règlement de la pêche publique"
-    url: "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf"
-  - naam: "Wallonie.be : Permis de pêche pour les eaux libres de Wallonie"
-    url: "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie"
-  - naam: "VLIZ, De Grote Rede : ce qui est permis ou non en mer"
-    url: "https://vliz.be/imisdocs/publications/137309.pdf"
   - naam: "Vlaanderen.be : Permis et licence de chasse"
     url: "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning"
-  - naam: "Vlaamse Codex : arrêté sur les conditions de chasse"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157"
   - naam: "US Army FM 21-76 Survival Manual"
     url: "https://archive.org/details/fm-21-76-survival-manual"
   - naam: "US Army ATP 3-50.21 Survival"
@@ -34,21 +26,13 @@ bronnen:
     url: "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose"
   - naam: "Sciensano : Échinococcose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
+  - naam: "Ready.gov: food"
+    url: "https://www.ready.gov/food"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-## Ce qui est permis et ce qui ne l'est pas
-
-- **Pêcher dans les eaux intérieures publiques** en Flandre n'est permis qu'avec un permis de pêche. Il y a des tailles minimales, des périodes de fermeture et un maximum de poissons que vous pouvez garder. En Wallonie, il vous faut un permis wallon.
-- **Pêcher en mer à la canne** depuis la côte est permis sans permis de pêche, avec des règles sur le lieu, l'espèce et la quantité.
-- **Prendre des moules et des huîtres** sur les brise-lames et les murs de port est interdit.
-- **Chasser** n'est permis qu'avec un permis de chasse, après un examen et avec une assurance, pendant la saison et sur un terrain où vous avez le droit de chasse.
-- **Le braconnage et la pose de collets sont interdits.** Les pièges à ressort, vous ne pouvez ni les utiliser ni même en avoir chez vous. Ce guide n'explique pas comment attraper des animaux.
-
-Une catastrophe ne suspend pas ces règles, sauf si les autorités le disent. Pour la nourriture, comptez sur une réserve : voyez [Réserve d'urgence](/fr/app/gids/noodvoorraad/). Poisson et gibier sont tout au plus un complément, car les attraper coûte souvent plus d'énergie qu'ils n'en apportent.
-
-Source : [Vlaanderen.be : Permis de pêche](https://www.vlaanderen.be/visverlof) · [Natuur en Bos : règlement de la pêche publique](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be : Permis de pêche pour les eaux libres de Wallonie](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede : ce qui est permis ou non en mer](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be : Permis et licence de chasse](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex : arrêté sur les conditions de chasse](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
+Poisson et gibier sont tout au plus un complément à votre réserve : les attraper coûte souvent plus d'énergie qu'ils n'en apportent. Commencez par ce que vous avez à la maison, voir [Réserve d'urgence : eau et nourriture pour 72 heures et plus](/fr/app/gids/noodvoorraad/), et allez pêcher si l'eau est proche et que vous avez le temps.
 
 ## Pêcher avec du matériel simple
 
@@ -59,7 +43,7 @@ Source : [Vlaanderen.be : Permis de pêche](https://www.vlaanderen.be/visverlof)
 - **Poids :** un écrou ou un petit caillou, une largeur de main au-dessus de l'hameçon.
 - **Flotteur :** un bouchon ou une brindille sèche.
 - **Canne :** 2 à 3 m de long, souple.
-- **Appât :** vers de terre humide, insectes, pain. Les leurres artificiels sont permis toute l'année. En Flandre, les poissons appâts, vivants ou morts, sont interdits une partie du printemps.
+- **Appât :** vers de terre humide, insectes, pain.
 
 **Où et quand**
 
@@ -79,7 +63,7 @@ N'enroulez jamais une ligne autour de votre main. Emmenez quelqu'un et remettez 
 
 **Ne pêchez pas** près d'usines, de rejets ou de décharges, ni dans une eau stagnante couverte d'une couche bleu-vert, ni après une fuite ou une inondation. La cuisson n'enlève pas les substances chimiques.
 
-Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Natuur en Bos : règlement de la pêche publique](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Ce poisson est-il encore bon ?
 
@@ -120,7 +104,7 @@ Les moules des brise-lames et des murs de port de la côte belge contiennent tro
 
 **Signes d'un poison d'algues :** picotements ou engourdissement du visage, des lèvres, de la langue et des doigts, le plus souvent après 30 à 60 minutes, parfois seulement après quelques heures. Vomissements, paralysie et difficultés à respirer peuvent suivre. **Appelez le 112.** Si l'appel ne passe pas, amenez aussitôt la personne à un hôpital et surveillez sa respiration. Si elle s'arrête, commencez la [réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Source : [VRT NWS : manger des moules sauvages n’est pas une bonne idée](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [VLIZ, De Grote Rede : ce qui est permis ou non en mer](https://vliz.be/imisdocs/publications/137309.pdf) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source : [VRT NWS : manger des moules sauvages n’est pas une bonne idée](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Maladies : ce que vous ne touchez pas
 
@@ -138,7 +122,7 @@ Source : [AFSCA : recommandations en cas de grippe aviaire dans la faune sauvage
 
 ## Nettoyer gibier et volaille
 
-Ceci vaut pour des animaux obtenus légalement, par exemple d'un chasseur, ou pour vos propres poules et lapins.
+Ceci vaut pour un animal reçu d'un chasseur et pour vos propres poules et lapins. Comment abattre une poule ou un lapin : voir [Poules et petit élevage](/fr/app/gids/kippen-en-kleinvee/).
 
 **Avant de commencer**
 
@@ -170,17 +154,18 @@ Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76
 ## Cuire et conserver
 
 - **Cuisez le gibier à plus de 80 °C à cœur.** Sans thermomètre : plus de viande rose, un jus clair et une chair qui se détache de l'os. Mijoter ou bouillir est le plus sûr, et vous buvez le bouillon avec.
-- Mangez-le le jour même. Réchauffez les restes chaque jour jusqu'à ce qu'ils bouillonnent.
+- Mangez-le le jour même. Jetez les restes qui n'ont pas été réfrigérés pendant 2 heures ou plus.
+- **Plus que vous ne pouvez manger ?** Cuisez tout immédiatement et partagez avec les voisins. Par temps de gel, vous pouvez laisser la viande geler dehors dans un bac fermé. Cela conserve, mais ne tue pas les germes.
+- **Sécher, fumer à froid ou saler de la viande crue n'est pas sûr.** Comment sécher la viande en la chauffant d'abord : voir [Conserver les aliments sans électricité](/fr/app/gids/voedsel-bewaren/).
+- Aucune méthode de conservation ne rend sûre la viande de sanglier ou d'animaux malades.
+- Si la viande sent l'aigre, colle aux doigts ou moisit, jetez-la.
 
-**Conserver sans réfrigérateur**
+Pour le feu lui-même, voir [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 
-1. **Sécher :** coupez la viande maigre en lanières de 6 mm dans le sens des fibres. Suspendez-les au soleil et au vent, séparées et protégées des mouches, jusqu'à ce qu'elles soient sèches et cassantes.
-2. **Fumer :** suspendez de fines tranches sans graisse à environ 60 cm au-dessus de bois de feuillu qui couve, sous une bâche. N'utilisez pas de résineux. Une nuit de fumage donne environ une semaine, deux jours complets deux à quatre semaines. Faites-le dehors : à l'intérieur, cela dégage du monoxyde de carbone.
-3. **Saler :** plongez entièrement la viande dans de l'eau très salée ou frottez-la d'une épaisse couche de sel. Rincez le sel avant de cuire.
-4. **Congeler** à l'air d'hiver conserve, mais ne tue pas les germes.
+Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap : Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose) · [Ready.gov: food](https://www.ready.gov/food)
 
-Sécher, fumer et saler ne rendent **pas** sûre la viande de sanglier ou d'animaux malades. Si la viande sent l'aigre, colle aux doigts ou moisit, jetez-la.
+## À préparer à l'avance
 
-Pour cuisiner sans électricité, voyez [La nourriture sans électricité](/fr/app/gids/voedsel-zonder-stroom/).
+Rangez ensemble ligne, hameçons, plombs et couteau, et apprenez à pêcher avant d'en avoir besoin. En temps normal, il vous faut pour cela un permis de pêche, et pour chasser un permis de chasse. Poser des collets est interdit, et ce guide ne l'explique pas.
 
-Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap : Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose)
+Source : [Vlaanderen.be : Permis de pêche](https://www.vlaanderen.be/visverlof) · [Vlaanderen.be : Permis et licence de chasse](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning)

@@ -2,354 +2,300 @@
 titel: "Trinkwasser: lagern, finden und aufbereiten"
 module: water
 volgorde: 1
-kort: "Wie viel Wasser Sie brauchen, wie Sie es aufbewahren, wo Sie im und um das Haus noch Wasser finden und wie Sie es sicher machen, mit jeder Methode Schritt für Schritt."
+kort: "Was Sie in der ersten Stunde tun, solange noch Druck auf dem Hahn ist, wie Sie das Wasser verteilen, den Boiler entleeren, trübes Wasser klären und aufbereiten, auch mit wenig Brennstoff."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Ein Notfallpaket zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Störung der Trinkwasserversorgung"
-    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung"
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "VRT NWS: Abkochempfehlung von De Watergroep in Roeselare (20. März 2026)"
-    url: "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
-  - naam: "RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser"
-    url: "https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater"
+  - naam: "Grant County Emergency Management: Power Outage"
+    url: "https://www.in.gov/counties/grant/county-offices/emergency-management-agency/planning-and-preparedness/power-outage/"
+  - naam: "CDC: How to Find Clean Water in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html"
   - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
     url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BZL Ernährungsvorsorge: So kann Mineralwasser gelagert werden"
-    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-kann-mineralwasser-gelagert-werden"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
-    url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
-  - naam: "CDC: How to Make Water Safe in an Emergency"
-    url: "https://www.cdc.gov/water-emergency/about/index.html"
-  - naam: "Ready.gov: Water"
-    url: "https://www.ready.gov/water"
-  - naam: "FEMA: What are emergency water sources if I'm running out of clean water?"
-    url: "https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water"
   - naam: "Regional Water Providers Consortium: Emergency Water Sources"
     url: "https://regionalh2o.org/node/39"
-  - naam: "Ready.gov: Food"
-    url: "https://www.ready.gov/food"
-  - naam: "Nationales Krisenzentrum: Ein Notfallpaket unterwegs"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort"
-  - naam: "BZL Ernährungsvorsorge: Vorratskalkulator"
-    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/vorratskalkulator"
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
+  - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
+  - naam: "Open University: Water, sanitation and hygiene in emergencies"
+    url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1"
+  - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
+    url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
+  - naam: "Ready.gov: Water"
+    url: "https://www.ready.gov/water"
+  - naam: "US Army TC 4-02.3: Field Hygiene and Sanitation"
+    url: "https://www.armywriter.com/board/references/TC4-02x3.pdf"
+  - naam: "NHS: Dehydration"
+    url: "https://www.nhs.uk/conditions/dehydration/"
+  - naam: "Installationsanleitung für einen elektrischen Warmwasserspeicher"
+    url: "https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf"
+  - naam: "Servicehandbuch für einen Warmwasserspeicher"
+    url: "https://shop.gaslozewoningen.nl/wp-content/uploads/2023/12/Service_manual_PAW-DHW100_150W-1_1-1.pdf"
+  - naam: "Dovidka.info (Ukraine): winter without electricity, gas and water"
+    url: "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/"
+  - naam: "FEMA: What are emergency water sources if I'm running out of clean water?"
+    url: "https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water"
+  - naam: "Nationales Krisenzentrum: Störung der Trinkwasserversorgung"
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung"
+  - naam: "WHO EMRO: Guide to household water treatment"
+    url: "https://applications.emro.who.int/dsaf/dsa605.pdf"
+  - naam: "CDC: How to Make Water Safe in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/about/index.html"
+  - naam: "VRT NWS: Abkochempfehlung von De Watergroep (20. März 2026)"
+    url: "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
+  - naam: "CDC Yellow Book: Water Disinfection for Travelers"
+    url: "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html"
+  - naam: "EPA: Emergency Disinfection of Drinking Water"
+    url: "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+  - naam: "CDC: How to Create an Emergency Water Supply"
+    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+  - naam: "US Army ATP 3-50.21 Survival"
+    url: "https://archive.org/details/survival-atp-3-50-21"
+  - naam: "RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser"
+    url: "https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater"
+  - naam: "BZL Ernährungsvorsorge: So kann Mineralwasser gelagert werden"
+    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-kann-mineralwasser-gelagert-werden"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Wasser ist wichtiger als Nahrung. Ohne Wasser aus dem Hahn können Sie nicht trinken, nicht kochen, sich nicht die Hände waschen und die Toilette nicht spülen. Dieser Leitfaden folgt der Reihenfolge, in der Sie es brauchen: zuerst wissen, wie viel, dann lagern, dann Wasser finden, wenn der Vorrat aufgebraucht ist, und erst zuletzt Wasser selbst sicher machen.
+Wasser ist wichtiger als Essen. Kommt noch Wasser aus dem Hahn, fangen Sie sofort mit dem Füllen an. Ist der Hahn schon trocken, lesen Sie zuerst den Teil „Wasser im Haus, wenn der Hahn trocken ist“.
 
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+## Die erste Stunde: Füllen Sie alles
 
-## Wie viel Wasser pro Person und Tag
+Die Pumpen des Wassernetzes laufen mit Strom. Der Druck kann also schnell abfallen, und hoch im Gebäude zuerst: manchmal schon ab dem dritten Stock. Warten Sie nicht ab.
 
-Rechnen Sie mit 3 Litern pro Person und Tag zum Trinken und Kochen. Ein Erwachsener trinkt davon jeden Tag 1,5 bis 2 Liter. Sehen Sie mehr vor, wenn Sie können, bis zu 10 Liter pro Person und Tag, um sich zu waschen und die Toilette zu spülen. Halten Sie mindestens 3 Tage Vorrat, besser länger.
+1. **Zuerst Trinkwasser.** Füllen Sie saubere Flaschen, Kannen und Kochtöpfe. Verschließen Sie sie mit einem Verschluss, einem Deckel oder einem Teller. Rechnen Sie mit 3 Litern pro Person und Tag. Für 3 Tage sind das 9 Liter pro Person, für eine Woche 21 Liter.
+2. **Dann Waschwasser.** Füllen Sie Eimer, Waschbecken und die Badewanne. Dieses Wasser ist zum Waschen und zum Spülen der Toilette, nicht zum Trinken. Halten Sie das Badezimmer verschlossen, wenn kleine Kinder da sind: Sie können in einer Badewanne oder einem Eimer ertrinken.
+3. **Spülen Sie die Toilette nicht mehr aus Gewohnheit.** Eine Spülung kostet viele Liter. Im Spülkasten ist noch eine Spülung.
+4. **Schalten Sie den Boiler aus,** am Sicherungskasten, und lassen Sie ihn voll. Das ist Ihre Reserve.
+5. **Schreiben Sie auf jeden Behälter** „trinken“ oder „waschen“.
+6. **Melden die Behörden, dass das Wasser verunreinigt ist, oder riecht es fremd oder hat es eine fremde Farbe,** hören Sie auf zu füllen und drehen Sie den Haupthahn zu. So bleibt das Wasser in Ihren Leitungen und im Boiler sauber.
 
-Mehr Wasser brauchen:
+Helfen Sie danach einem Nachbarn, der nicht tragen kann oder zu spät dran war.
 
-- Kinder, stillende Frauen und Kranke.
-- Menschen mit einem medizinischen Problem.
-- Alle bei warmem Wetter oder schwerer körperlicher Anstrengung. Bei sehr hohen Temperaturen kann sich der Bedarf verdoppeln.
-- Ihre Haustiere. Siehe den Leitfaden über Tiere.
+Quelle: [Grant County Emergency Management: Power Outage](https://www.in.gov/counties/grant/county-offices/emergency-management-agency/planning-and-preparedness/power-outage/) · [CDC: How to Find Clean Water in an Emergency](https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html) · [Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Regional Water Providers Consortium: Emergency Water Sources](https://regionalh2o.org/node/39) · [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)
 
-Rationieren Sie Trinkwasser nicht, es sei denn, die Behörden verlangen es. Trinken Sie, was Sie heute brauchen, und suchen Sie mehr für morgen. Bewegen Sie sich wenig und bleiben Sie kühl, dann braucht Ihr Körper weniger. Trinken Sie keine kohlensäurehaltigen oder koffeinhaltigen Getränke anstelle von Wasser: Koffein und Alkohol lassen den Körper Flüssigkeit verlieren.
+## Verteilen: wie viel und wofür
 
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Water](https://www.ready.gov/water)
-
-## Wasser lagern
-
-### Beste Wahl: gekauftes Flaschenwasser
-
-Wasser in Flaschen aus dem Geschäft ist am sichersten für die Lagerung: geringere Gefahr einer Verunreinigung mit Bakterien und länger haltbar. Bewahren Sie es in der ursprünglichen, verschlossenen Verpackung auf.
-
-- Bewahren Sie es an einem kühlen, dunklen Ort auf.
-- Prüfen Sie das Mindesthaltbarkeitsdatum. Es beträgt oft nur ein Jahr.
-- In einer verschlossenen Flasche ist Mineralwasser nahezu unbegrenzt haltbar. Hersteller geben für Glasflaschen meist ein Mindesthaltbarkeitsdatum von zwei Jahren an, für PET-Flaschen von einem Jahr, weil PET weniger dicht ist.
-- Lagern Sie PET-Flaschen nicht in der prallen Sonne oder im Auto. Dann kann ein Stoff aus der Flasche ins Wasser gelangen, der Geschmack und Geruch beeinträchtigt. Dieser Stoff ist gesundheitlich unbedenklich.
-
-### Gute Wahl: Leitungswasser in eigenen Behältern
-
-So lagern Sie selbst Wasser:
-
-1. Kaufen Sie lebensmittelgeeignete Behälter.
-2. Waschen Sie sie gründlich mit Spülmittel.
-3. Desinfizieren Sie sie, bevor Sie sie füllen, mit einer Lösung aus einem Teelöffel unparfümiertem flüssigem Haushaltsbleichmittel auf etwa einen Liter Wasser.
-4. Füllen Sie sie mit Wasser aus dem öffentlichen Netz.
-5. Ersetzen Sie selbst gelagertes Wasser alle sechs Monate.
-
-Verwenden Sie saubere Behälter oder Eimer mit gut schließendem Deckel und stellen Sie sie an einen kühlen, dunklen Ort. Ein Eimer mit weiter Öffnung lässt sich leicht reinigen. Ein Zapfhahn am Behälter verhindert, dass Hände und Becher ins Wasser kommen.
-
-### Zusätzlich: Flaschen im Gefrierschrank
-
-Legen Sie Plastikflaschen mit Wasser in den Gefrierschrank. Bei einem Stromausfall dienen sie als Kühlelemente. Wenn das Eis geschmolzen ist, können Sie das Wasser trinken. Füllen Sie die Flaschen nicht bis zum Rand, sonst können sie platzen.
-
-### Wo im Haus
-
-- Wählen Sie einen trockenen, kühlen und dunklen Ort, etwa einen Schuppen oder Flurschrank. Keller und Garage sind kühl, aber anfälliger für Überschwemmungen.
-- In einer Wohnung können Sie mit den Bewohnern des Gebäudes gemeinsam ein Notfallpaket anlegen, zum Beispiel in einem Keller oder einem anderen Gemeinschaftsraum.
-
-### Im Voraus oder im letzten Moment
-
-Droht eine Unterbrechung, halten Sie auch einige leere, saubere Flaschen oder einen Kanister bereit und sehen Sie zusätzliches Nicht-Trinkwasser zum Waschen und Putzen vor. Fangen Sie Regenwasser für den Garten auf, damit Sie kein Trinkwasser verschwenden.
-
-Quelle: [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov: Water](https://www.ready.gov/water) · [BZL: So kann Mineralwasser gelagert werden](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-kann-mineralwasser-gelagert-werden) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## Reihenfolge der Verwendung
-
-1. Trinken Sie zuerst Wasser, von dem Sie wissen, dass es nicht verunreinigt ist.
-2. Ist das aufgebraucht, verwenden Sie zweifelhaftes Wasser (trübes Wasser aus dem Hahn, Wasser aus Bächen oder Teichen) erst, nachdem Sie es behandelt haben.
-3. Können Sie es nicht behandeln, schieben Sie das Trinken von zweifelhaftem Wasser so lange wie möglich hinaus, aber trocknen Sie nicht aus.
-
-Behandeln Sie Wasser unsicherer Qualität für alles, was in Ihren Mund gelangt: Trinken, Lebensmittel waschen oder zubereiten, Geschirr spülen, Zähne putzen und Eiswürfel herstellen. Bereiten Sie auch keine Babynahrung mit unsicherem Wasser zu und waschen Sie sich nicht die Hände damit.
-
-Quelle: [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
-
-## Wasser finden im und um das Haus
-
-### Im Haus
-
-| Quelle | Verwendbar für | Was Sie wissen müssen |
+| Verwendung | Pro Person und Tag | Welches Wasser |
 | --- | --- | --- |
-| Warmwassergerät mit Speicher (Boiler) | Trinken, Kochen, Hygiene | Nur wenn der Speicher Teil Ihres Trinkwassersystems ist und nicht der Zentralheizung. Ein Durchlauferhitzer ohne Speicher liefert dies nicht. |
-| Wasser in den Leitungen | Trinken, Kochen | Nach dem Schließen des Hauptwasserhahns können Sie das Wasser aus den Leitungen ablaufen lassen (siehe unten). Stellen Sie zuerst sicher, dass die Wasserquelle nicht verunreinigt ist. |
-| Geschmolzene Eiswürfel | Trinken | Nur wenn das Eis aus nicht verunreinigtem Wasser hergestellt wurde. Sonst zuerst behandeln. |
-| Flaschen im Gefrierschrank | Trinken | Nach dem Schmelzen trinkbar. |
-| Getränke und Konserven im Haus | Trinken | Verschlossen verpackte Getränke und die Flüssigkeit aus Gemüse- oder Obstkonserven, am besten in Wasser eingelegt. Koffein und Alkohol in großen Mengen lassen Sie Flüssigkeit verlieren. Nichts aus Verpackungen verwenden, die in Hochwasser gelegen haben. |
+| Trinken | 1,5 bis 2 Liter | sicheres Wasser |
+| Kochen | der Rest der 3 Liter | sicheres Wasser |
+| Hände, Körper, Zähne und Abwasch | 2 bis 6 Liter | sauberes Wasser, und sicheres Wasser für Zähne und Abwasch |
+| Toilette mit einem Eimer spülen | 3 bis 5 Liter | jedes Wasser ohne Fett oder Essensreste |
 
-**Wasser aus den Leitungen**
+**Zu wenig für alles?** Streichen Sie in dieser Reihenfolge:
 
-1. Prüfen Sie, ob die Wasserquelle nicht verunreinigt ist.
-2. Schließen Sie den Hauptwasserhahn der Wohnung.
-3. Lassen Sie Luft in die Leitungen, indem Sie den Hahn an der höchsten Stelle der Wohnung öffnen.
-4. Zapfen Sie Wasser am Hahn an der tiefsten Stelle ab.
+1. Das Spülen der Toilette. Eine [Nottoilette](/de/app/gids/hygiene-en-sanitair/) braucht kein Wasser.
+2. Die Wäsche, außer Unterwäsche und Windeln.
+3. Das Waschen des Körpers, bis auf etwa 1 Liter pro Tag mit einem Waschlappen.
+4. Nie das Trinken, und nie die Hände nach der Toilette und vor dem Essen.
 
-In einer Wohnung befindet sich der Hauptwasserhahn oft nicht in Ihrer Wohnung. Wie viel Wasser Sie dann bekommen, hängt von Ihrem Stockwerk ab und davon, wie viele andere gleichzeitig Wasser aus den Leitungen entnehmen.
+**Verwenden Sie Wasser zweimal.** Fangen Sie das Wasser von Händen, Gemüse und Wäsche in einem Eimer auf und spülen Sie damit die Toilette.
 
-**Wasser aus dem Warmwassergerät**
+**Trinken Sie genug.** Rationieren Sie Trinkwasser nicht, außer wenn die Behörden darum bitten. Trinken Sie heute, was Sie brauchen, und suchen Sie inzwischen Wasser für morgen. Wenig Wasserlassen und dunkler Urin bedeuten, dass Sie zu wenig trinken. Bewegen Sie sich weniger und bleiben Sie kühl, dann brauchen Sie weniger. Durch Alkohol und viel Koffein verlieren Sie Flüssigkeit.
 
-1. Schalten Sie die Energiezufuhr des Geräts aus. Bei einem elektrischen Gerät über die richtige Sicherung im Sicherungskasten. Bei einem Gasgerät stellen Sie den Knopf auf Zündflamme.
-2. Schließen Sie die Wasserzufuhr des Geräts.
-3. Lassen Sie Luft hinein, über das Überdruckventil oder indem Sie einen Warmwasserhahn im Haus öffnen.
-4. Stellen Sie einen Behälter unter den Ablasshahn unten am Speicher und zapfen Sie ab, was Sie brauchen.
+**Mehr brauchen** Kinder, stillende Frauen, Kranke und alle, die schwer arbeiten. Bei großer Hitze kann sich der Bedarf verdoppeln. Rechnen Sie auch Ihre [Haustiere](/de/app/gids/dieren/) mit.
 
-Das Wasser kann sehr heiß sein. Tragen Sie Handschuhe und eine Schutzbrille.
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Open University: Water, sanitation and hygiene in emergencies](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Ready.gov: Water](https://www.ready.gov/water) · [US Army TC 4-02.3: Field Hygiene and Sanitation](https://www.armywriter.com/board/references/TC4-02x3.pdf) · [NHS: Dehydration](https://www.nhs.uk/conditions/dehydration/)
+
+## Wasser im Haus, wenn der Hahn trocken ist
+
+Nutzen Sie diese Quellen in dieser Reihenfolge:
+
+1. **Flaschen und geschlossene Getränke.** Nehmen Sie nichts aus Verpackungen, die unter Hochwasser lagen.
+2. **Eiswürfel** und Flaschen aus dem Gefrierschrank, wenn das Eis aus sauberem Wasser ist.
+3. **Wasser in den Leitungen**: einige Liter.
+4. **Der Boiler**: Dutzende Liter.
+5. **Flüssigkeit aus Dosen** mit Gemüse und Obst.
+6. **Der Spülkasten der Toilette, nie die Schüssel.** Nur wenn das Wasser klar ist und nie ein Duftstein oder Farbmittel darin hing. Kochen Sie es ab.
+
+Vermuten Sie, dass das Netz verunreinigt war, bevor der Druck abfiel, kochen Sie auch das Wasser aus Leitungen und Boiler ab.
+
+### Die Leitungen entleeren
+
+1. Drehen Sie den Haupthahn zu.
+2. Öffnen Sie den höchsten Hahn der Wohnung. So kommt Luft in die Leitungen.
+3. Fangen Sie das Wasser am tiefsten Hahn auf, zum Beispiel im Keller oder in der Garage.
+
+In einer Wohnung im Mehrfamilienhaus sitzt der Haupthahn oft außerhalb Ihrer Wohnung, und Sie teilen die Leitungen mit den Nachbarn. Dann bleibt weniger übrig.
+
+### Den Boiler entleeren
+
+Ein Boiler ist ein Behälter, der warmes Leitungswasser speichert. Ein Durchlauferhitzer hat keinen Behälter. Das Wasser in Heizkörpern und im Heizkessel ist etwas anderes: **Trinken Sie das nie.**
+
+1. **Schalten Sie die Sicherung des Boilers aus,** auch wenn kein Strom da ist. Kommt der Strom zurück, während der Behälter leer ist, geht der Boiler kaputt. Stellen Sie ein Gasgerät auf die Zündflamme.
+2. **Drehen Sie den Kaltwasserhahn des Boilers zu.** Er sitzt an der Leitung zum Behälter.
+3. **Lassen Sie das Wasser abkühlen** oder tragen Sie Handschuhe. Über 60 °C verbrüht es die Haut.
+4. **Öffnen Sie einen Warmwasserhahn im Haus.** Ohne Luft läuft der Behälter nicht leer.
+5. **Stellen Sie einen Topf oder halten Sie einen Schlauch unter den Entleerungshahn** unten am Behälter und öffnen Sie ihn. Gibt es keinen Entleerungshahn, öffnen Sie das Ventil der Sicherheitsgruppe. Das ist der kleine Hahn mit einem Ablauftrichter, der unter den meisten Boilern hängt.
+6. **Nehmen Sie, was Sie brauchen,** und schließen Sie den Hahn. Ist das erste Wasser trüb, heben Sie es für die Toilette auf.
+
+**Es läuft nichts?** Prüfen Sie, ob der Warmwasserhahn noch offen ist, und öffnen Sie einen zweiten.
+
+**Wieder füllen:** Schließen Sie den Entleerungshahn, öffnen Sie den Kaltwasserhahn und warten Sie, bis Wasser ohne Luft aus dem Warmwasserhahn läuft. Schalten Sie erst dann die Sicherung wieder ein.
 
 ### Nicht zum Trinken
 
-| Quelle | Warum nicht | Verwendbar für |
+| Wasser | Wofür doch |
+| --- | --- |
+| Heizkörper und Heizkessel | nichts |
+| Toilettenschüssel | nichts |
+| Schwimmbad und Teich mit chemischen Mitteln | Toilette, Putzen |
+| Whirlpool und Wasserbett | Toilette |
+| Hochwasser | nichts, auch nicht nach Behandlung |
+| Wasser mit treibendem Schmutz, fremdem Geruch oder fremder Farbe, Öl oder Kraftstoff | nichts, auch nicht nach Behandlung |
+
+Ist im Haus nichts mehr, finden Sie in [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/), wie Sie Regen auffangen und Brunnen und Bäche nutzen. Verteilen die Behörden Wasser, nehmen Sie saubere, verschließbare Behälter mit. Wo das ist, hören Sie im Radio.
+
+Quelle: [CDC: How to Find Clean Water in an Emergency](https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html) · [Regional Water Providers Consortium: Emergency Water Sources](https://regionalh2o.org/node/39) · [Installationsanleitung für einen elektrischen Warmwasserspeicher](https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf) · [Servicehandbuch für einen Warmwasserspeicher](https://shop.gaslozewoningen.nl/wp-content/uploads/2023/12/Service_manual_PAW-DHW100_150W-1_1-1.pdf) · [Dovidka.info (Ukraine): winter without electricity, gas and water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [FEMA: What are emergency water sources if I'm running out of clean water?](https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water) · [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung)
+
+## Trübes Wasser klären
+
+Krankheitserreger verstecken sich in Schmutz. Abkochen, Chlor und Sonne wirken deshalb besser bei klarem Wasser. **Klar ist noch nicht sicher:** Behandeln Sie es danach immer.
+
+1. **Lassen Sie es absetzen.** Geben Sie das Wasser in einen tiefen Eimer mit Deckel. Nach einer Stunde ist der meiste Sand gesunken, nach einer Nacht viel mehr.
+2. **Nehmen Sie das klare Wasser ab,** ohne den Schmutz aufzuwirbeln. Schöpfen Sie mit einem Becher oder nutzen Sie einen Schlauch als Heber: Füllen Sie ihn mit sauberem Wasser, halten Sie beide Enden zu, hängen Sie das eine in den höheren Eimer und das andere in einen tieferen Behälter, und lassen Sie los.
+3. **Sieben Sie es** durch ein sauberes, dicht gewebtes Tuch in mehreren Lagen, etwa ein Geschirrtuch oder einen Kissenbezug. Ein Kaffeefilter oder Küchenpapier geht auch. Spannen Sie das Tuch mit einem Gummiband über den Topf.
+4. **Immer noch trüb?** Sieben Sie noch einmal, oder bauen Sie einen [Filter mit Sand und Holzkohle](/de/app/gids/regenwater-en-putten/). Verwenden Sie bei Chlor die doppelte Menge.
+
+**Jeden Tag klares Wasser mit drei Behältern.** Gießen Sie jeden Tag das klare Wasser aus Behälter 2 in Behälter 3, das aus Behälter 1 in Behälter 2, und füllen Sie Behälter 1 mit neuem Wasser. Nehmen Sie nur Wasser aus Behälter 3: Es stand dann zwei Tage. Spülen Sie den Bodensatz aus Behälter 1 und 2 jedes Mal weg.
+
+Quelle: [WHO EMRO: Guide to household water treatment](https://applications.emro.who.int/dsaf/dsa605.pdf) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
+
+## Abkochen, auch mit wenig Brennstoff
+
+Abkochen ist der sicherste Weg, Krankheitserreger zu töten.
+
+1. Klären Sie trübes Wasser zuerst.
+2. Bringen Sie es mit dem Deckel auf dem Topf zum Kochen.
+3. Lassen Sie es mindestens 5 Minuten sprudelnd kochen.
+4. Lassen Sie es mit Deckel abkühlen. Geben Sie kein Eis und kein ungekochtes Wasser dazu.
+
+**Wenn Sie wenig Brennstoff haben**
+
+- **1 Minute sprudelnd kochen reicht auch.** Die 5 Minuten sind ein großzügiger Spielraum.
+- **Noch sparsamer:** Erhitzen Sie das Wasser, bis kleine Blasen vom Boden aufsteigen. Nehmen Sie es vom Feuer und lassen Sie es 30 Minuten mit Deckel stehen. Wickeln Sie den Topf in eine Decke, damit er heiß bleibt.
+- **Kochen Sie das Essen direkt in klarem, unbehandeltem Wasser,** wenn das Gericht ohnehin lange durchkocht, wie Reis, Kartoffeln oder Suppe. Sie müssen dieses Wasser nicht vorher getrennt abkochen.
+- **Kochen Sie einmal am Tag** für alle, und bewahren Sie einen Teil in einer Thermosflasche auf.
+- **Sparen Sie Brennstoff mit Chlor oder Sonne** beim Trinkwasser, und nutzen Sie das Feuer für das Essen.
+
+Wie Sie ohne Netz Wärme machen, steht in [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/). **Verwenden Sie nie einen Grill, Holzkohle oder einen Campingkocher im Haus:** Kohlenmonoxid riechen Sie nicht, und es ist tödlich.
+
+**Schmeckt es fade?** Gießen Sie es ein paar Mal von einem sauberen Topf in einen anderen, oder geben Sie eine Prise Salz pro Liter dazu.
+
+Quelle: [VRT NWS: Abkochempfehlung von De Watergroep (20. März 2026)](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [CDC Yellow Book: Water Disinfection for Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html) · [WHO EMRO: Guide to household water treatment](https://applications.emro.who.int/dsaf/dsa605.pdf) · [Ready.gov: Water](https://www.ready.gov/water)
+
+## Chlor aus gewöhnlichem Bleichmittel
+
+So desinfizieren Sie viel Wasser ohne Brennstoff. Nehmen Sie nur gewöhnliches flüssiges Bleichmittel (Javelwasser, Natriumhypochlorit), ohne Duftstoffe, ohne Farbschutz und ohne zugesetztes Reinigungsmittel.
+
+**Sehen Sie auf dem Etikett nach, wie stark es ist.** Stehen dort Anweisungen für Trinkwasser, folgen Sie diesen.
+
+| Wasser | Bleichmittel mit 5 bis 9 Prozent | Bleichmittel mit 1 Prozent |
 | --- | --- | --- |
-| Heizkörper und Heizkessel der Zentralheizung | niemals zum Trinken, Kochen oder für die Hygiene verwenden | nichts |
-| Toilettenbecken und Spülkasten | nicht sicher zum Trinken, auch nicht nach dem Behandeln | Toilette spülen, putzen |
-| Schwimmbecken, Gartenteich, Whirlpool | nicht zum Trinken | Sanitärzwecke (Schwimmbecken, Gartenteich) |
-| Wasserbett | nicht sicher zum Trinken | Sanitärzwecke |
-| Hochwasser | nicht sicher, auch nicht nach dem Behandeln | nichts |
-| Wasser mit treibendem Schmutz, ungewöhnlichem Geruch oder ungewöhnlicher Farbe | nicht sicher, auch nicht nach dem Behandeln | nichts |
-| Wasser, das möglicherweise mit Treibstoff, Schwermetallen oder giftigen Stoffen verunreinigt ist | Abkochen oder Desinfizieren macht es nicht sicher | nichts |
+| 1 Liter | 2 Tropfen (0,1 ml) | 10 Tropfen (0,5 ml) |
+| 5 Liter | 10 Tropfen (0,5 ml) | 50 Tropfen (2,5 ml) |
+| 10 Liter | 20 Tropfen (1 ml) | 100 Tropfen (5 ml, ein Teelöffel) |
+| 19 Liter | 2,5 ml, ein halber Teelöffel | 12,5 ml, 2,5 Teelöffel |
 
-### Um das Haus
+Ist das Wasser trüb, gefärbt oder sehr kalt, nehmen Sie das Doppelte. Haben Sie keine Pipette, behandeln Sie 19 Liter auf einmal und messen Sie mit einem Teelöffel. **Liegt die Stärke zwischen 1 und 5 Prozent oder kennen Sie sie nicht, gibt es keine offizielle Menge: Kochen Sie das Wasser ab.** Die Rechenhilfe steht bei [Wasser aufbereiten](/de/app/water-zuiveren/).
 
-- **Regenwasser.** Trinken Sie aufgefangenes Regenwasser nicht: Es ist nicht sauber genug. Verwenden Sie es zum Waschen, Putzen, Spülen der Toilette und Gießen des Gartens, damit Sie Trinkwasser sparen. Haustiere, die nach draußen gehen, können Regenwasser trinken.
-- **Bäche, Flüsse, Teiche, Seen, Quellen.** Nur nach dem Behandeln oder Filtern. Vermeiden Sie bei einem langen Stromausfall den Kontakt mit Wasser aus Gräben und Kanälen, weil Abwasser dann weniger gut gereinigt wird.
-- **Wasser von den Behörden.** Bei Knappheit kann der Bürgermeister, der Gouverneur oder der Minister Wasser in Flaschen verteilen lassen. Gemeinden können auch Wassertanks aufstellen. Bringen Sie dafür selbst saubere Behälter mit. Wo und wann Wasser verteilt wird, erfahren Sie über das Radio und die anderen Kanäle der Behörden, etwa Lautsprecherwagen der Polizei, Informationstafeln, Faltblätter oder von Tür zu Tür.
+1. Klären Sie das Wasser.
+2. Geben Sie das Bleichmittel dazu und rühren Sie gut um.
+3. Warten Sie mindestens 30 Minuten.
+4. Riechen Sie daran. Es muss leicht nach Chlor riechen. Riechen Sie nichts, geben Sie noch einmal dieselbe Menge dazu und warten Sie 15 Minuten.
+5. Riechen Sie immer noch nichts, gießen Sie das Wasser weg. Es ist zu schmutzig, oder Ihr Bleichmittel ist zu alt.
 
-Quelle: [FEMA: emergency water sources](https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water) · [Regional Water Providers Consortium: Emergency Water Sources](https://regionalh2o.org/node/39) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+Bleichmittel verliert an Kraft: Verwenden Sie eine Flasche, die weniger als ein Jahr alt ist. Ist der Chlorgeschmack stark, gießen Sie das Wasser um und lassen Sie es einige Stunden stehen. Chlor tötet die meisten Bakterien und Viren, aber nicht den Parasiten Cryptosporidium. Kochen Sie Wasser aus Bächen und Teichen also ab, wenn es geht.
 
-## Wasser aufbereiten: Überblick über die Methoden
+Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water) · [EPA: Emergency Disinfection of Drinking Water](https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water)
 
-Keine Methode kann alles. Eine Kombination ist oft die beste Lösung. Die gewöhnlichen Methoden im Haushalt entfernen Schmutz und Krankheitserreger, aber keine chemische Verunreinigung. Nur Destillieren entfernt die meisten chemischen Stoffe.
+## Andere Wege der Aufbereitung
 
-| Methode | Tötet Bakterien und Viren | Parasiten wie Cryptosporidium | Entfernt chemische Stoffe, Salze, Schwermetalle | Benötigt |
-| --- | --- | --- | --- | --- |
-| Abkochen | ja | ja | nein | Brennstoff, Topf |
-| Chlor (Bleichmittel) | ja, die meisten | Cryptosporidium ist resistent | nein | unparfümiertes Bleichmittel, Tropfer |
-| Tabletten mit Chlordioxid | ja | ja, wenn Sie sie genau nach Anleitung verwenden | nein | Tabletten |
-| Tabletten mit Chlor oder Jod | ja | nein, nicht gegen Cryptosporidium | nein | Tabletten |
-| Tragbarer Filter | Bakterien (Poren 0,3 Mikron oder kleiner), keine Viren | ja (Poren 1 Mikron oder kleiner) | nein | Filter |
-| Solare Desinfektion (SODIS) | ja | nicht angegeben | nein | durchsichtige Plastikflaschen, Sonne |
-| UV-Gerät | ja, bei kleinen Mengen klaren Wassers | nicht angegeben | nein | Gerät, Batterien |
-| Destillieren | ja | ja | ja, die meisten | Brennstoff, Topf, Becher |
-
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
-
-## Schritt 0: trübes Wasser zuerst klären
-
-Fast jede Methode wirkt besser oder nur bei klarem Wasser.
-
-- **Absetzen lassen.** Lassen Sie trübes Wasser stehen, damit größere Teilchen auf den Boden sinken. Auch nach dem Absetzen müssen Sie es noch behandeln. Zwei Tage Aufbewahrung verringert die Verunreinigung weiter.
-- **Sieben.** Gießen Sie es durch einen Kaffeefilter, Küchenpapier oder einige Lagen sauberes Tuch, oder lassen Sie es absetzen und schöpfen Sie das klare Wasser ab.
-- **Belüften.** So lassen Sie Eisen und Mangan ausfallen und verbessern Geruch und Geschmack: Schütteln Sie einen halb vollen Behälter etwa fünf Minuten kräftig und lassen Sie ihn danach 30 Minuten stehen.
-
-Quelle: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water)
-
-## Methode 1: Abkochen (beste Wahl)
-
-Abkochen ist die sicherste Methode. Es kostet allerdings viel Brennstoff.
-
-**Wie lange.** Lassen Sie das Wasser mindestens 5 Minuten sprudelnd kochen. Gilt eine Abkochempfehlung Ihres Trinkwasserversorgers, folgen Sie dieser. Sie erfahren sie über das Radio; funktioniert das Netz, auch über BE-Alert und die offiziellen Websites.
-
-**Vorgehen**
-
-1. Klären Sie trübes Wasser zuerst (siehe Schritt 0).
-2. Bringen Sie das Wasser in einem großen Topf oder Kessel zum Kochen, bis es kräftig sprudelt.
-3. Lassen Sie es mindestens 5 Minuten kochen oder so lange, wie die Abkochempfehlung sagt. Etwas Wasser verdampft dabei.
-4. Lassen Sie es abkühlen.
-5. Bewahren Sie es in sauberen, desinfizierten Behältern mit gut schließendem Deckel auf.
-
-**Geschmack verbessern.** Abgekochtes Wasser schmeckt fade. Gießen Sie es ein paar Mal zwischen zwei sauberen Behältern hin und her und lassen Sie es ein paar Stunden stehen, schütteln Sie das abgekühlte Wasser kräftig in einem geschlossenen Behälter, oder geben Sie eine Prise Salz pro Liter hinzu.
-
-**Bei einer offiziellen Abkochempfehlung.** Die Abkochempfehlung sagt, wofür Sie abgekochtes Wasser brauchen. Bei der Abkochempfehlung von De Watergroep in Roeselare (März 2026) hieß das: zuerst alle Hähne mindestens 2 Minuten laufen lassen, danach Wasser abkochen zum Trinken, für die Zubereitung von Speisen, die Wundversorgung und das Zähneputzen. Waschen, Geschirrspülen, die Toilette spülen und Putzen durfte man mit nicht abgekochtem Leitungswasser. Babyfläschchen sollten weiterhin sterilisiert werden.
-
-**Wenn es nicht geht.** Haben Sie keinen Brennstoff oder keine Kochmöglichkeit, gehen Sie zu Chlor über (Methode 2).
-
-Quelle: [VRT NWS: Abkochempfehlung De Watergroep](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
-
-## Methode 2: Chlor aus Haushaltsbleichmittel
-
-Sie können Wasser mit gewöhnlichem flüssigem Haushaltsbleichmittel (Natriumhypochlorit) desinfizieren.
-
-**Welches Bleichmittel**
-
-- Unparfümiert. Kein Bleichmittel mit Duft, kein farbschonendes Bleichmittel, kein Bleichmittel mit zugesetzten Reinigungsmitteln.
-- Folgen Sie zuerst den Anweisungen für Trinkwasser auf dem Etikett, falls vorhanden.
-- Stehen sie nicht darauf, suchen Sie den Prozentsatz Natriumhypochlorit auf dem Etikett und verwenden Sie die Tabelle unten.
-
-**Wie viel**
-
-| Stärke des Bleichmittels | Pro Liter klares Wasser | Pro 5 Liter klares Wasser (fünfmal die Menge pro Liter) |
+| Methode | So geht es | Tötet nicht |
 | --- | --- | --- |
-| 5 bis 9 Prozent Natriumhypochlorit | 2 Tropfen (0,1 ml) | 10 Tropfen |
-| 1 Prozent Natriumhypochlorit | 10 Tropfen (0,5 ml) | 50 Tropfen |
+| Tabletten mit Chlordioxid | nach der Packung | nichts, wenn Sie sie richtig anwenden |
+| Tabletten mit Chlor oder Jod | nach der Packung | Cryptosporidium |
+| Tragbarer Filter | Poren von 0,3 Mikron oder kleiner, danach noch desinfizieren | Viren |
+| Sonne | siehe unten | nicht zuverlässig bei trübem Wasser |
 
-Ist das Wasser trüb, gefärbt oder sehr kalt: Verwenden Sie die doppelte Menge.
+**Trinken Sie kein Wasser mit Jod,** wenn Sie schwanger sind, ein Schilddrüsenproblem haben oder überempfindlich gegen Jod sind. Niemand trinkt es länger als einige Wochen.
 
-**Vorgehen**
+**Sonne, wenn es weder Brennstoff noch Chlor gibt:**
 
-1. Machen Sie das Wasser so klar wie möglich (Schritt 0).
-2. Geben Sie die richtige Menge hinzu.
-3. Rühren Sie gut um.
-4. Lassen Sie es mindestens 30 Minuten stehen.
-5. Riechen Sie daran. Das Wasser muss leicht nach Chlor riechen. Riecht es nicht danach, geben Sie noch einmal dieselbe Menge hinzu und warten Sie 15 Minuten. Riecht es dann immer noch nicht nach Chlor, schütten Sie es weg und suchen Sie eine andere Quelle.
-6. Bewahren Sie es in sauberen, desinfizierten Behältern mit gut schließendem Deckel auf.
+1. Füllen Sie saubere, durchsichtige Plastikflaschen von 1 oder 2 Litern mit klarem Wasser. Entfernen Sie das Etikett.
+2. Legen Sie sie auf die Seite in die volle Sonne, am besten auf einen dunklen Untergrund.
+3. Lassen Sie sie mindestens 24 Stunden liegen, oder 48 Stunden bei Bewölkung. Lieber länger, wenn die Sonne tief steht. Verlassen Sie sich im Winter nicht darauf.
 
-**Grenzen**
+Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC Yellow Book: Water Disinfection for Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html)
 
-- Chlor tötet die meisten Viren und Bakterien. Manche Parasiten, vor allem Cryptosporidium, sind dagegen resistent.
-- Chlor hilft nicht gegen chemische Verunreinigung.
-- Chlorprodukte sind unterschiedlich stark. Verwenden Sie sie immer nach den Anweisungen des Herstellers und bewahren Sie sie in der Originalverpackung auf. Wie viel Sie brauchen, können Sie dem Produkt nicht ansehen.
+## Was sich nicht trinkbar machen lässt
 
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Water](https://www.ready.gov/water) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+**Kraftstoff, Schwermetalle, giftige oder radioaktive Stoffe verschwinden nicht** durch Abkochen, Chlor, Sonne oder Filtern. Trinken Sie solches Wasser nicht und waschen Sie sich nicht damit. Suchen Sie anderes Wasser.
 
-## Methode 3: Tabletten und Tropfen
+Destillieren entfernt Salze, Schwermetalle und die meisten chemischen Stoffe. Es braucht viel Brennstoff für wenig Wasser:
 
-Folgen Sie den Anweisungen auf der Verpackung. Jedes Produkt ist für eine bestimmte Wassermenge gedacht.
+1. Füllen Sie einen Topf halb mit Wasser.
+2. Binden Sie eine Tasse aufrecht an den Griff des Deckels. Legen Sie den Deckel umgekehrt auf den Topf. Die Tasse darf das Wasser nicht berühren.
+3. Kochen Sie 20 Minuten. Das Wasser, das in die Tasse tropft, ist destilliert.
 
-| Produkt | Tötet | Tötet nicht | Achtung |
-| --- | --- | --- | --- |
-| Chlordioxid | Viren, Bakterien, Cryptosporidium (wenn Sie es genau nach Anleitung verwenden) | | |
-| Chlortabletten | Viren, Bakterien | Cryptosporidium | |
-| Jod und Jodtabletten | Viren, Bakterien | Cryptosporidium | Nicht verwenden, wenn Sie schwanger sind, Schilddrüsenprobleme haben oder überempfindlich auf Jod reagieren. Niemand darf Wasser mit Jod länger als ein paar Wochen am Stück trinken. |
+Bei einem Nuklear- oder Chemieunfall folgen Sie dem, was die Behörden im Radio über das Leitungswasser sagen. Siehe [Nach der Wolke](/de/app/gids/na-de-wolk/).
 
-Es gibt auch Produkte, die gleichzeitig Teilchen ausfällen und das Wasser mit Chlor desinfizieren.
+Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [CDC: How to Find Clean Water in an Emergency](https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html) · [Ready.gov: Water](https://www.ready.gov/water)
 
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+## Tragen und aufbewahren
 
-## Methode 4: Filtern
+Ein Liter wiegt ein Kilo. Eine vierköpfige Familie braucht pro Tag 12 Liter zum Trinken und Kochen: 12 kg. Holen Sie jeden Tag etwas, solange es noch geht.
 
-**Tragbare Filter**
+| Art | Wann |
+| --- | --- |
+| Schubkarre, Bollerwagen, Buggy oder Fahrrad mit Taschen | mehr als 20 Liter |
+| Zwei Behälter mit 10 Litern, einer in jeder Hand | kurze Strecke |
+| Rucksack mit Flaschen, dicht am Rücken | Treppen und lange Strecke |
+| Eimer mit einem sauberen, zugeknoteten Beutel darin | Notlösung, verschüttet weniger |
 
-- Wählen Sie einen Filter mit einer absoluten Porengröße von 1 Mikron oder kleiner, um Parasiten wie Giardia und Cryptosporidium zurückzuhalten.
-- Wählen Sie 0,3 Mikron oder kleiner, um Bakterien zurückzuhalten.
-- Tragbare Filter halten keine Viren zurück. Desinfizieren Sie das gefilterte Wasser deshalb zusätzlich mit Chlor, Jod oder Chlordioxid.
+**So bleibt sicheres Wasser sicher:**
 
-**Andere Filter**
+1. Verwenden Sie nur Behälter, in denen nie Bleichmittel, Kraftstoff oder andere Chemikalien waren.
+2. Waschen Sie den Behälter mit Spülmittel und spülen Sie ihn gut. Geben Sie 1 Teelöffel Bleichmittel in etwa 1 Liter Wasser hinein, verschließen und schütteln Sie. Warten Sie 30 Sekunden, leeren Sie ihn und lassen Sie ihn trocknen.
+3. **Gießen, nicht schöpfen.** Ein enger Hals oder ein kleiner Hahn hält Hände und Becher aus dem Wasser. Müssen Sie doch schöpfen, nehmen Sie immer dieselbe saubere Kelle mit langem Stiel.
+4. Bewahren Sie behandeltes und noch zu behandelndes Wasser in verschiedenen Behältern auf, mit Beschriftung.
+5. Stellen Sie alles kühl, dunkel und verschlossen, weg von Kraftstoff und Farbe.
+6. Trinken Sie abgekochtes Wasser am besten innerhalb eines Tages. Stand es länger, kochen Sie es erneut ab. In Wasser mit Chlor vermehren sich Keime langsamer.
 
-- **Keramikfilter (Kerzenfilter).** Das Wasser läuft langsam durch eine Keramikkerze. Manche sind mit Silber behandelt, das Bakterien tötet; dann muss das Wasser nach dem Filtern nicht abgekocht werden. Bürsten Sie den Schmutz auf der Kerze regelmäßig unter fließendem Wasser ab. Keramikfilter sind lange haltbar, Sie können sie also im Voraus anschaffen.
-- **Membranfilter.** Können sehr wirksam sein, manche auch gegen kleinere Organismen wie Viren. Folgen Sie den Anweisungen des Herstellers; sie müssen oft gereinigt werden.
-- **Sandfilter.** Ein Behälter mit Schichten aus Sand und Kies, durch die das Wasser fließt.
+**Bei Frost:** Füllen Sie Behälter nicht bis zum Rand. Stellen Sie einen Kanister draußen auf den Kopf, den Verschluss gut zugedreht. Wasser gefriert von oben nach unten, also bleibt die Öffnung am längsten frei.
 
-Gehen Sie davon aus, dass ein Filter keine Viren zurückhält, es sei denn, der Hersteller sagt ausdrücklich etwas anderes, und desinfizieren Sie nach dem Filtern.
+Quelle: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [CDC Yellow Book: Water Disinfection for Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
 
-**Kein Filter im Haus.** Ein Tuch, ein Kaffeefilter oder Küchenpapier macht Wasser klarer, aber nicht sicher (Schritt 0). Kochen Sie es danach ab oder desinfizieren Sie es.
+## Wer besondere Aufmerksamkeit braucht
 
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+- **Babys.** Bereiten Sie Flaschennahrung nie mit unsicherem Wasser zu. Wie es geht, steht in [Babynahrung in der Not](/de/app/gids/babyvoeding-in-nood/).
+- **Kleine Kinder, ältere Menschen, Schwangere und Menschen mit schwacher Abwehr** werden durch schmutziges Wasser schneller schwer krank. Geben Sie ihnen die Flaschen und trinken Sie selbst das abgekochte Wasser.
+- **Ältere Menschen** sagen nicht immer, dass sie Durst haben. Stellen Sie eine volle Flasche bereit und sehen Sie abends nach, ob sie leer ist.
+- **Durchfall?** Siehe [Durchfall, Erbrechen und Austrocknung](/de/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
 
-## Methode 5: solare Desinfektion (SODIS)
+Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [NHS: Dehydration](https://www.nhs.uk/conditions/dehydration/)
 
-Die UV-Strahlung der Sonne tötet Krankheitserreger im Wasser.
+## Wenn das Wasser zurückkommt
 
-**Vorgehen**
+- Lassen Sie braunes oder trübes Wasser einige Minuten ablaufen. Fangen Sie es für die Toilette auf.
+- Kommt nur wenig, baut sich der Druck noch auf.
+- Trinken Sie es erst, wenn keine Abkochempfehlung gilt, oder kochen Sie es ab. Siehe [Trinkwasser nicht sicher](/de/app/wat-nu/drinkwater/).
+- Füllen Sie den Boiler, bevor Sie die Sicherung wieder einschalten.
+- Füllen Sie sofort Ihren Vorrat auf. Das Wasser kann erneut ausfallen.
 
-1. Machen Sie das Wasser klar: Filtern Sie es oder lassen Sie es absetzen und schöpfen Sie das klare Wasser ab.
-2. Füllen Sie saubere, durchsichtige Plastikflaschen von ein oder zwei Litern mit dem klaren Wasser.
-3. Legen Sie die Flaschen auf die Seite in die volle Sonne. Ein dunkler Untergrund hilft.
-4. Lassen Sie sie so lange liegen wie nötig (siehe unten).
-5. Lassen Sie das Wasser abkühlen und schütteln Sie es vor der Verwendung kräftig.
+Quelle: [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [RIVM: Erläuterung zur Abkochempfehlung für Trinkwasser](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [Installationsanleitung für einen elektrischen Warmwasserspeicher](https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf)
 
-**Wie lange.** Lassen Sie die Flaschen mindestens 24 Stunden in der Sonne liegen, oder 48 Stunden, wenn es bewölkt ist. Das sind die Zeiten für sonnige Länder am Äquator. In Belgien ist die Sonne schwächer: Lassen Sie sie also lieber länger liegen. Wie lange es wirklich dauert, hängt von der Durchsichtigkeit der Flasche, der Stärke der Sonne und der Klarheit des Wassers ab.
+## Einen Vorrat anlegen
 
-**Wann nicht.** Bei trübem Wasser, das Sie nicht klar bekommen. Bei chemischer Verunreinigung.
+Haben Sie mindestens 3 Tage Wasser im Haus, am besten eine Woche oder mehr: 3 Liter pro Person und Tag. Haben Sie Platz, rechnen Sie mit bis zu 10 Litern, auch zum Waschen und Spülen.
 
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+- **Flaschen aus dem Geschäft** sind am einfachsten. Lassen Sie sie geschlossen und stellen Sie sie kühl und dunkel. In einer geschlossenen Flasche bleibt Mineralwasser fast unbegrenzt gut. Das Datum auf Plastikflaschen, oft ein Jahr, betrifft vor allem den Geschmack.
+- **Selbst gefüllte Kanister** reinigen Sie wie oben. Schreiben Sie das Datum darauf und erneuern Sie das Wasser alle 6 Monate.
+- **Flaschen im Gefrierschrank** halten bei einem Ausfall Ihr Essen kühl und geben danach Trinkwasser. Füllen Sie sie nicht bis zum Rand.
+- **Legen Sie bereit:** leere Kanister, Bleichmittel ohne Duftstoffe, eine Pipette, einen Schlauch und eine Handpumpe, wenn Sie eine Zisterne haben.
+- **Finden Sie jetzt heraus,** wo Ihr Haupthahn sitzt, welche Sicherung zum Boiler gehört und wie Sie ihn entleeren. Hängen Sie einen Zettel an das Gerät.
+- Verteilen Sie den Vorrat auf zwei Orte. Ein Keller kann unter Wasser laufen.
 
-## Methode 6: UV-Gerät
-
-UV-Geräte wirken nur bei kleinen Mengen klaren Wassers. Filtern Sie trübes Wasser zuerst. Folgen Sie den Anweisungen des Geräts. Ein UV-Gerät braucht Strom oder Batterien; siehe den Leitfaden über Licht und Energie.
-
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
-
-## Methode 7: Destillieren
-
-Abkochen und Chlor töten die meisten Mikroben. Destillieren entfernt auch Mikroben, die dagegen widerstandsfähig sind, und außerdem Schwermetalle, Salze und die meisten anderen chemischen Stoffe. Sie kochen das Wasser und fangen nur den Dampf auf, der wieder flüssig wird.
-
-**Vorgehen**
-
-1. Füllen Sie einen Topf zur Hälfte mit Wasser.
-2. Binden Sie einen Becher so an den Griff des Deckels, dass der Becher aufrecht hängt, wenn Sie den Deckel umgedreht auf den Topf legen. Der Becher darf nicht ins Wasser hängen.
-3. Legen Sie den Deckel umgedreht auf den Topf.
-4. Kochen Sie das Wasser 20 Minuten.
-5. Das Wasser, das vom Deckel in den Becher tropft, ist destilliert.
-
-Sie erhalten so wenig Wasser für viel Brennstoff. Es ist die einzige Methode im Haushalt, die die meisten chemischen Stoffe entfernt.
-
-Quelle: [Ready.gov: Water](https://www.ready.gov/water)
-
-## Was gegen chemische Verunreinigung nicht hilft
-
-- Wasser mit Treibstoff, Schwermetallen, giftigen chemischen Stoffen oder radioaktiven Stoffen wird durch Abkochen, Desinfizieren oder Filtern nicht sicher. Verwenden Sie Flaschenwasser oder eine andere Quelle und wenden Sie sich, wenn das Netz funktioniert, an den Gesundheitsdienst.
-- Nur Destillieren entfernt die meisten chemischen Stoffe (siehe Methode 7).
-
-Bei einem Unfall mit gefährlichen Stoffen oder einem nuklearen Zwischenfall folgen Sie den Anweisungen der Behörden zur Verwendung von Leitungswasser. Diese kommen unter anderem über Radio, Fernsehen und Lautsprecherwagen der Polizei. Siehe die Szenariokarten und die Leitfäden über Schutzsuchen und nukleare Notfälle.
-
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Regional Water Providers Consortium: Emergency Water Sources](https://regionalh2o.org/node/39) · [Ready.gov: Water](https://www.ready.gov/water) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
-
-## Nach der Unterbrechung
-
-- Kommt braunes oder trübes Wasser aus dem Hahn, lassen Sie es einige Minuten laufen.
-- Kommt wenig Wasser aus dem Hahn, muss sich der Druck noch wieder aufbauen. Er nimmt langsam zu.
-- Gehen Sie weiterhin sparsam mit Wasser um. Verschwenden Sie es nicht.
-- Nach einer Überschwemmung: Hören Sie auf die Empfehlungen der Behörden zur Verwendung von Leitungswasser, zum Beispiel über ein batteriebetriebenes Radio.
-- Eine Abkochempfehlung bleibt gültig, bis Kontrollen zeigen, dass das Wasser nicht mehr verunreinigt ist.
-
-Quelle: [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [RIVM: Erläuterung zur Abkochempfehlung](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
-
-## Nach Person und Situation
-
-- **Babys.** Bereiten Sie keine Babynahrung mit unsicherem Wasser zu. Verwenden Sie am besten trinkfertige Flaschennahrung; müssen Sie doch Pulver anrühren, verwenden Sie Flaschenwasser oder als letzten Ausweg abgekochtes Wasser. Sterilisieren Sie Babyfläschchen weiterhin, auch bei einer Abkochempfehlung. Siehe auch den Leitfaden über Lebensmittel ohne Strom.
-- **Schwangere und Menschen mit Schilddrüsenproblemen.** Kein Wasser mit Jod.
-- **Ältere Menschen.** Rechnen Sie für Menschen ab 65 mit 2 Litern Trinkmenge pro Tag statt 1,5 Litern (siehe den Leitfaden über den Notvorrat).
-- **Kranke und Menschen mit kleinen Kindern.** Brauchen mehr Wasser. Verunreinigtes Trinkwasser kann schwere Folgen für kleine Kinder, ältere Menschen, Schwangere und Menschen mit geschwächtem Immunsystem haben.
-- **Hoch oben in einem Wohnhaus.** Bei einem Stromausfall kann schon im dritten Stock kein Wasser mehr aus dem Hahn kommen, weil Pumpen stillstehen. Legen Sie hier also im Voraus einen Vorrat an.
-- **Unterwegs oder im Auto.** Legen Sie Wasserfläschchen ins Handschuhfach oder in den Kofferraum, im Sommer zusätzliche.
-
-Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Food](https://www.ready.gov/food) · [VRT NWS: Abkochempfehlung De Watergroep](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [RIVM: Erläuterung zur Abkochempfehlung](https://www.rivm.nl/drinkwater/toelichting-kookadvies-drinkwater) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Nationales Krisenzentrum: Ein Notfallpaket unterwegs](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-vor-ort) · [BZL: Vorratskalkulator](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/vorratskalkulator)
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Störung der Trinkwasserversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-trinkwasserversorgung) · [BZL Ernährungsvorsorge: So kann Mineralwasser gelagert werden](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-kann-mineralwasser-gelagert-werden) · [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)

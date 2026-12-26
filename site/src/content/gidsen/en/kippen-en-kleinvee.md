@@ -2,7 +2,7 @@
 titel: "Chickens and small livestock"
 module: voedsel
 volgorde: 7
-kort: "Keeping chickens, rabbits and goats for eggs, meat and milk: space, feed, storing eggs, heating milk, diseases, registration and what you may and may not slaughter at home."
+kort: "Keeping chickens, rabbits and goats for eggs, meat and milk: space, feed, storing eggs, heating milk, recognising diseases and slaughtering an animal without making it suffer."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -30,14 +30,14 @@ bronnen:
     url: "https://www.cdc.gov/food-safety/foods/raw-milk.html"
   - naam: "Kind en Gezin: Flesvoeding"
     url: "https://publicaties.vlaanderen.be/view-file/56440"
-  - naam: "Vlaanderen.be: Dieren houden"
-    url: "https://www.vlaanderen.be/dieren-houden"
-  - naam: "FAVV: Types slachtingen pluimvee"
-    url: "https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf"
-  - naam: "Vlaanderen.be: Slachtaangifte voor thuisslachting"
-    url: "https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting"
   - naam: "CDC: Preventing Food Poisoning"
     url: "https://www.cdc.gov/food-safety/prevention/index.html"
+  - naam: "GOV.UK: Slaughtering poultry, rabbits and hares"
+    url: "https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers"
+  - naam: "Regulation 1099/2009, Annex I: stunning methods"
+    url: "https://www.legislation.gov.uk/eur/2009/1099/annex/I"
+  - naam: "Virginia Tech: small-scale poultry slaughter"
+    url: "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -50,11 +50,11 @@ Animals provide food, but need feed, water and care every day, also in a crisis.
 | --- | --- | --- | --- |
 | Chicken | eggs, later meat for soup | little space, grain and water every day | beginners, a garden of a few dozen m² |
 | Rabbit | meat, manure | hutch, plenty of hay and greens | people willing to slaughter |
-| Goat | milk, after giving birth | pasture, shed, at least two animals, registration | people with experience and land |
+| Goat | milk, after giving birth | pasture, shed, at least two animals | people with experience and land |
 
 **Best choice for most families:** 3 to 6 young laying hens. Do not take more animals than you can feed for 1 month without a shop. Store that month of feed dry and mouse-proof.
 
-First ask your municipality whether you may keep animals and where the coop may stand. You do not need a cockerel for eggs, and he soon causes trouble with the neighbours.
+You do not need a cockerel for eggs, and he soon causes trouble with the neighbours.
 
 Source: [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer konijn](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/konijn) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
@@ -133,30 +133,25 @@ Source: [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdieri
 **Watch for** an animal that does not eat, sits apart, pants, has diarrhoea, suddenly lays less or has a swollen head. Separate it and tend to it last.
 
 - **Chickens:** at night, look in the cracks of the coop for red mites, tiny red creatures that suck blood. Empty the coop, scrub it and let it dry. Scaly leg, worms and coccidiosis need a remedy from the vet.
-- **Sudden deaths among chickens** may be bird flu. Do not touch dead animals with bare hands, let no one into the run and notify a vet or the Food Agency. Keep chickens indoors or under a net if asked to.
+- **Sudden deaths among chickens** may be bird flu. Do not touch dead animals with bare hands, let no one into the run. Keep the other chickens indoors or under a net, and notify a vet if you can.
 - **Keep yourself safe:** wash your hands after every contact. Do not let children under 5 years touch chickens or chicks. No animals in the kitchen.
 
 Never eat an animal that was sick or died by itself.
 
 Source: [CDC: Backyard Poultry](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) · [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
-## Registration and slaughter: the rules
+## Slaughtering
 
-**Registration in Flanders**
+Only slaughter an animal that was healthy. Leave a goat to someone who has learned how to do it. You can do a chicken or rabbit yourself, calmly and in this order:
 
-- Chickens: not for private individuals, as long as you have fewer than 200 and sell nothing at a market or to the food chain.
-- Goats: always, from the first animal. You need a herd number and each animal wears ear tags.
-- Rabbits: only if they are intended for the food chain.
+1. **Stun first.** Hold the animal firmly with its head down and give one hard blow to the head with a heavy piece of wood. For a rabbit, aim at the base of the skull.
+2. **Check.** If it is still breathing regularly, strike again at once.
+3. **Let it bleed.** Straight afterwards, cut both arteries in the neck with a sharp knife, before the animal comes round. Let it bleed out for at least 90 seconds with its head down.
+4. **Wait until it is certainly dead** before you dip it in hot water, pluck it or skin it.
+5. Clean it as described in [Fishing and game](/en/app/gids/vissen-en-wild/).
 
-**Slaughter at home in Flanders**
+Only break the neck without stunning if there is really no other way, and by hand only with an animal under 3 kg.
 
-- You may slaughter poultry and rabbits at home for your own household, without a declaration. You must be capable of it, and the animal is always stunned first.
-- Since 1 January 2025 you may no longer slaughter sheep, goats and pigs at home. There is an exception for active farmers and people with a certificate, with a declaration to the municipality.
-- Cattle and horses may never be slaughtered at home.
-- The meat is only for your own household. You do not sell it.
+**Learn it beforehand** from someone with experience. A badly performed slaughter causes suffering. Keep the intestines and gall away from the meat, and cool the carcass as quickly as possible, below 4 °C. If you cannot cool it, only slaughter what you will cook and eat the same day. Chicken meat must reach at least 74 °C inside.
 
-Wallonia and Brussels have their own rules. Ask your municipality before you buy animals.
-
-**If you have never done it,** learn it beforehand from someone with experience. A badly performed slaughter causes suffering. Work cleanly, keep the intestines and gall away from the meat, and cool the carcass as quickly as possible, below 4 °C. If you cannot cool it, only slaughter what you will cook and eat the same day. Chicken meat must reach at least 74 °C inside.
-
-Source: [Vlaanderen.be: Dieren houden](https://www.vlaanderen.be/dieren-houden) · [FAVV: Types slachtingen pluimvee](https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf) · [Vlaanderen.be: Slachtaangifte voor thuisslachting](https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)
+Source: [GOV.UK: Slaughtering poultry, rabbits and hares](https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers) · [Regulation 1099/2009, Annex I: stunning methods](https://www.legislation.gov.uk/eur/2009/1099/annex/I) · [Virginia Tech: small-scale poultry slaughter](https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)

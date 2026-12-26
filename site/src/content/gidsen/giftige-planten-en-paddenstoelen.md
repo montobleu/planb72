@@ -120,8 +120,6 @@ Paddenstoelen leveren weinig calorieën en de fout is niet te herstellen. **Er b
 - Een boek of een foto is geen veilige manier om te determineren.
 - Eén verkeerde in een mand maakt de hele maaltijd gevaarlijk.
 
-In Vlaanderen en Brussel is plukken in openbare bossen en parken verboden. In Wallonië moet de eigenaar het toestaan.
-
 Bron: [Antigifcentrum: Tips voor paddenstoelenplukkers](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/) · [Antigifcentrum: Brochure Paddenstoelen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf)
 
 ## De gevaarlijkste paddenstoelen

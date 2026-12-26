@@ -48,10 +48,6 @@ bronnen:
     url: "https://www.ecopedia.be/planten/sleedoorn"
   - naam: "Santé.fr : Marrons et châtaignes, comment éviter les confusions"
     url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions"
-  - naam: "Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
-  - naam: "Wallonie.be : Circuler en forêt en Wallonie"
-    url: "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie"
   - naam: "Sciensano : Échinococcose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
   - naam: "Centre Antipoisons : Intoxication par les plantes"
@@ -70,7 +66,7 @@ Les feuilles et les baies donnent des vitamines, du goût et de la variété, ma
 - Ce texte est un aide-mémoire. Il n'a pas de photos et ne suffit pas à lui seul pour reconnaître une plante la première fois.
 - **Ne mangez pas de champignons sauvages.** Ils nourrissent peu et les espèces mortelles ressemblent aux comestibles.
 
-Voyez aussi [Plantes et champignons toxiques](/fr/app/gids/giftige-planten-en-paddenstoelen/) et [La nourriture sans électricité](/fr/app/gids/voedsel-zonder-stroom/).
+Voyez aussi [Plantes et champignons toxiques](/fr/app/gids/giftige-planten-en-paddenstoelen/) et [Pêche et gibier](/fr/app/gids/vissen-en-wild/).
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Centre Antipoisons : Conseils aux cueilleurs de champignons](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/)
 
@@ -175,9 +171,7 @@ Source : [Ecopedia : Framboisier](https://www.ecopedia.be/planten/framboos) · [
 - Lavez-vous les mains après la cueillette et avant de manger.
 - Vermifugez tous les deux mois les chiens en contact avec des renards ou leurs excréments. Mettez une clôture d'au moins 1 mètre autour du potager.
 
-**La loi.** En Flandre, on ne peut cueillir ni plantes, ni fruits, ni champignons dans les bois et réserves naturelles, sauf si la gestion du site le permet. En Wallonie, il faut en forêt l'accord du propriétaire. Dans votre propre jardin c'est permis, et chez autrui si le propriétaire est d'accord.
-
-Source : [Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Wallonie.be : Circuler en forêt en Wallonie](https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie) · [Sciensano : Échinococcose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source : [Sciensano : Échinococcose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Préparer et conserver
 

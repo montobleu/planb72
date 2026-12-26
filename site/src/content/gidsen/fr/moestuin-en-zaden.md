@@ -30,11 +30,24 @@ bronnen:
     url: "https://lancaster.unl.edu/saving-and-storing-garden-seeds"
   - naam: "Voedingscentrum: Kiemgroenten"
     url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20boodshappen/Veilig%20eten/Nieuwe%20kaarten%202014/5x%20kiemgroenten.pdf"
+  - naam: "Clemson University: Watering the Vegetable Garden"
+    url: "https://hgic.clemson.edu/watering-the-vegetable-garden/"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 Un potager complète votre réserve, mais ne la remplace pas. La première récolte arrive après 3 à 8 semaines et se compose de feuilles et de radis : bon pour les vitamines, presque pas d'énergie. Les pommes de terre, les haricots, le potiron et les choux nourrissent davantage, mais demandent 3 à 6 mois. Commencez donc à semer avant d'en avoir besoin.
+
+## Commencer aujourd'hui : que semer selon la saison
+
+- **Printemps :** radis, petits pois et pommes de terre.
+- **Été :** haricots, betterave, bette et chou frisé.
+- **Fin d'été :** pourpier d'hiver, mâche et chou chinois.
+- **Hiver :** graines germées à l'intérieur, et préparer le sol pour mars.
+
+Sans semences, commencez avec ce qu'il y a dans la cuisine : en cas de besoin, vous pouvez planter des pommes de terre saines et germées. Les distances et les dates figurent dans le calendrier plus loin.
+
+Source : [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Ce qu'un jardin rapporte vraiment
 
@@ -84,8 +97,6 @@ Pour la Belgique, en pleine terre sauf indication contraire. En Ardenne, commenc
 | Chou chinois | mi-juillet à mi-août | 40 cm | mi-septembre à mi-novembre |
 | Mâche, pourpier d'hiver | août et septembre | rangs de 15 cm | octobre à mars |
 
-**La crise commence en cours d'année ?** Au printemps : radis, petits pois et pommes de terre. En été : haricots, betterave, bette et chou frisé. En fin d'été : pourpier d'hiver, mâche et chou chinois. En hiver : graines germées à l'intérieur, et préparer le mois de mars.
-
 Source : [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Cultiver les légumes nourrissants
@@ -126,12 +137,13 @@ Source : [University of Maryland: Growing Vegetables in Containers](https://www.
 - **Le compost** est le meilleur engrais : restes de légumes, herbe, feuilles et carton en couches, humides comme une éponge essorée.
 - **Le fumier frais** de poule, de lapin, de vache ou de cheval s'incorpore en automne. Entre le fumier frais et la récolte, il faut au moins 120 jours pour les légumes qui touchent le sol, et 90 jours pour les autres. N'utilisez jamais d'excréments humains, de chien ou de chat.
 - **Changez de place chaque année,** pour que les maladies ne s'installent pas. En hiver, couvrez le sol de feuilles ou de paille.
+- **L'eau pendant les semaines sèches :** comptez 25 litres par m² et par semaine, pluie comprise. Pour 20 m², cela fait 500 litres. La terre doit être humide sur 15 à 20 cm de profondeur : creusez avec une petite pelle pour vérifier. L'eau compte le plus pendant la floraison et la croissance des fruits. Utilisez de l'eau de pluie, pas l'eau potable dont vous avez besoin. Voir [Eau de pluie et puits](/fr/app/gids/regenwater-en-putten/).
 - **Limaces et chenilles :** ramassez-les le soir, et tendez un filet fin sur les choux.
 - **Après un accident nucléaire ou une inondation,** ne mangez rien du jardin avant que les autorités l'autorisent. Voir [Après le nuage](/fr/app/gids/na-de-wolk/).
 
 Lavez-vous les mains après le travail. Lavez bien les légumes, épluchez les légumes-racines et jetez les feuilles extérieures.
 
-Source : [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/)
+Source : [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/) · [Clemson University: Watering the Vegetable Garden](https://hgic.clemson.edu/watering-the-vegetable-garden/)
 
 ## Récolter des semences
 

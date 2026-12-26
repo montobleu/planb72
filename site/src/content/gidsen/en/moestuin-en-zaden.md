@@ -30,11 +30,24 @@ bronnen:
     url: "https://lancaster.unl.edu/saving-and-storing-garden-seeds"
   - naam: "Voedingscentrum: Kiemgroenten"
     url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20boodshappen/Veilig%20eten/Nieuwe%20kaarten%202014/5x%20kiemgroenten.pdf"
+  - naam: "Clemson University: Watering the Vegetable Garden"
+    url: "https://hgic.clemson.edu/watering-the-vegetable-garden/"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 A vegetable garden adds to your supplies but does not replace them. The first harvest comes after 3 to 8 weeks and consists of leaves and radishes: good for vitamins, almost no energy. Potatoes, beans, pumpkin and cabbages are filling, but take 3 to 6 months. So start sowing before you need it.
+
+## Starting today: what to sow in each season
+
+- **Spring:** radishes, peas and potatoes.
+- **Summer:** beans, beetroot, chard and kale.
+- **Late summer:** winter purslane, lamb's lettuce and Chinese cabbage.
+- **Winter:** sprouts indoors, and preparing the soil for March.
+
+If you have no seed, start with what is in the kitchen: in an emergency you can plant sound, sprouting potatoes. Spacing and dates are in the calendar further on.
+
+Source: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## What a garden really yields
 
@@ -84,8 +97,6 @@ For Belgium, outdoors unless stated otherwise. In the Ardennes, start 2 to 3 wee
 | Chinese cabbage | mid-July to mid-August | 40 cm | mid-September to mid-November |
 | Lamb's lettuce, winter purslane | August and September | rows 15 cm | October to March |
 
-**Does the crisis start partway through the year?** In spring: radishes, peas and potatoes. In summer: beans, beetroot, chard and kale. In late summer: winter purslane, lamb's lettuce and Chinese cabbage. In winter: sprouts indoors, and plans for March.
-
 Source: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Growing the filling crops
@@ -126,12 +137,13 @@ Source: [University of Maryland: Growing Vegetables in Containers](https://www.e
 - **Compost** is the best fertiliser: vegetable scraps, grass, leaves and cardboard in layers, as damp as a wrung-out sponge.
 - **Fresh manure** from chickens, rabbits, cows or horses is dug in during autumn. Allow at least 120 days between fresh manure and harvest for vegetables that touch the soil, and 90 days for others. Never use droppings from people, dogs or cats.
 - **Move crops every year,** so that diseases do not settle in. In winter, cover the soil with leaves or straw.
+- **Water in dry weeks:** allow 25 litres per m² per week, rain included. For 20 m² that is 500 litres. The soil should be damp to a depth of 15 to 20 cm: dig with a trowel to check. Water matters most during flowering and while the fruits are growing. Use rainwater, not drinking water you need yourself. See [Rainwater and wells](/en/app/gids/regenwater-en-putten/).
 - **Slugs and caterpillars:** pick them off in the evening, and stretch a fine net over cabbages.
 - **After a nuclear accident or flood,** eat nothing from the garden until the authorities say you may. See [After the cloud](/en/app/gids/na-de-wolk/).
 
 Wash your hands after working. Wash vegetables well, peel root vegetables and discard the outer leaves.
 
-Source: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/)
+Source: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/) · [Clemson University: Watering the Vegetable Garden](https://hgic.clemson.edu/watering-the-vegetable-garden/)
 
 ## Saving seeds
 

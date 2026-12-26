@@ -12,8 +12,6 @@ bronnen:
     url: "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice"
   - naam: "Peace Corps: Improved Cookstoves Handbook"
     url: "https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf"
-  - naam: "West Sussex County Council: DIY thermal cookers"
-    url: "https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers"
   - naam: "Health Canada: Lectins in dry legumes"
     url: "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html"
   - naam: "University of Alaska Fairbanks: Beans, Peas and Lentils"
@@ -26,12 +24,12 @@ vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-With one pan, a lid and a small flame you can make complete meals from the cupboard. This guide picks dishes that need little water and fuel. First choose a safe stove and a safe place: never cook indoors on a barbecue or campfire. See [Food without electricity](/en/app/gids/voedsel-zonder-stroom/). For what to keep at home, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/).
+With one pan, a lid and a small flame you can make complete meals from the cupboard. This guide picks dishes that need little water and fuel. First choose a safe stove and a safe place: never cook indoors on a barbecue or campfire. All the methods are in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/). For what to keep at home, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/).
 
 ## How to save water and fuel
 
 - Allow about 15 g of gas or 30 g of methylated spirit for every litre of water you bring to the boil. Wind and a pan without a lid quickly make that much more.
-- Always cook with a lid, in a wide pan, out of the wind, with a flame that does not climb up the sides.
+- Always cook with a lid, in a wide pan and out of the wind. More ways to save fuel are in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 - Soak what can be soaked: pasta, rice and pulses then cook faster.
 - Turn the heat off as soon as you can. Couscous cooks off the heat, under the lid.
 - Cook one large pan a day for everyone, preferably together with the neighbours.
@@ -41,31 +39,6 @@ With one pan, a lid and a small flame you can make complete meals from the cupbo
 A cup in this guide is 250 ml. All dishes are for four people unless stated otherwise.
 
 Source: [Bushwalk.com: Stove efficiency](https://faq.bushwalk.com/FAQ_Efficiency.htm) · [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice)
-
-## The hay box: cooking without fire
-
-A hay box is a crate, carton or cool box full of insulation. You bring the food to the boil and let it finish cooking inside. For dishes with a long cooking time this saves most of the fuel.
-
-<svg viewBox="0 0 560 220" role="img" aria-label="Cross-section of a hay box: a full pan with a lid, surrounded by insulation on all sides and on top, in a closed box." style="max-width:32rem;width:100%;height:auto" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" font-family="inherit" font-size="14"><path d="M36 62V204H242V62"/><path d="M28 50H250V62H28Z"/><path d="M52 75l8 6l8 -6"/><path d="M80 75l8 6l8 -6"/><path d="M110 75l8 6l8 -6"/><path d="M140 75l8 6l8 -6"/><path d="M170 75l8 6l8 -6"/><path d="M200 75l8 6l8 -6"/><path d="M48 105l8 6l8 -6"/><path d="M48 130l8 6l8 -6"/><path d="M48 155l8 6l8 -6"/><path d="M214 105l8 6l8 -6"/><path d="M214 130l8 6l8 -6"/><path d="M214 155l8 6l8 -6"/><path d="M52 185l8 6l8 -6"/><path d="M82 185l8 6l8 -6"/><path d="M112 185l8 6l8 -6"/><path d="M142 185l8 6l8 -6"/><path d="M172 185l8 6l8 -6"/><path d="M202 185l8 6l8 -6"/><path d="M84 108H194V170H84Z"/><path d="M78 108H200M130 108V100H148V108M84 122H194"/><path d="M250 56H285M230 110H285M190 150H285"/><text x="290" y="61" text-anchor="start" fill="currentColor" stroke="none">lid of the box</text><text x="290" y="114" text-anchor="start" fill="currentColor" stroke="none">insulation, also below and above</text><text x="290" y="154" text-anchor="start" fill="currentColor" stroke="none">full pan, lid on</text></svg>
-
-1. Use a sturdy pan with a tight-fitting lid. Fill it as full as possible: a half-full pan cools too fast.
-2. Put a thick layer of insulation below, around and on top: hay, straw, blankets, cushions or a sleeping bag.
-3. Let the dish boil properly, see the table. Put the pan in the box at once and close it.
-4. Do not open the box in between. If you did, first bring the pan back to the boil.
-5. Bring the dish back to the boil before serving if it is no longer steaming hot.
-
-| Dish | On the heat | Then in the box |
-| --- | --- | --- |
-| Rice | 8 minutes | 25 minutes |
-| Pasta | 5 minutes | 20 minutes |
-| Vegetable stew | 10 minutes | 30 minutes |
-| Chicken stew | 20 minutes | 35 minutes |
-| Beef stew | 1 hour 10 minutes | 50 minutes |
-| Soaked beans | 1 hour 30 minutes | 3 hours |
-
-Leave food in the box for 4 hours at most. If you have a kitchen thermometer: it must not be below 61 °C for more than 2 hours.
-
-Source: [Peace Corps: Improved Cookstoves Handbook](https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf) · [West Sussex County Council: DIY thermal cookers](https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers)
 
 ## Dried beans: always soak and boil hard
 
@@ -137,6 +110,8 @@ Source: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/d
 Source: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf)
 
 ## Longer cooking, with the hay box
+
+A hay box is a box full of blankets or straw in which a pan goes on cooking without fire. How to make one, and how long each dish has to stay in it, is in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/). No box? Then let the pan simmer gently.
 
 **14. Rice and beans.** Cook 2 cups of white rice for 8 minutes in 4 cups of water with a stock cube. Stir in 2 tins of beans, bring back to the boil and put in the box for 25 minutes.
 

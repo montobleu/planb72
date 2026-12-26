@@ -14,6 +14,8 @@ bronnen:
     url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
   - naam: "CDC: Cholera, Infection Control"
     url: "https://www.cdc.gov/cholera/hcp/infection-control/"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
   - naam: "CDC: Chlorine"
     url: "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html"
   - naam: "Hesperian: How to Take Care of a Sick Person"
@@ -60,7 +62,7 @@ Prenez de l'eau de Javel ordinaire, sans parfum et sans détergent ajouté. Les 
 | --- | --- | --- |
 | Plan de travail et vaisselle après une inondation | 4 ml, une petite cuillère à café | après le lavage, laisser sécher |
 | Boîtes de conserve intactes, sols durs après une inondation | 13 ml, une grande cuillère à soupe | après le lavage, laisser sécher |
-| Poignées, toilettes, table quand quelqu'un est malade | 20 ml, 4 cuillères à café | garder mouillé au moins 1 minute |
+| Poignées, toilettes, table quand quelqu'un est malade | 20 ml, 4 cuillères à café | garder mouillé au moins 1 minute, en cas de vomissements ou de diarrhée 5 minutes |
 | Toilettes, sol, linge et cuisine en cas de choléra | 40 ml | voir le guide sur les maladies infectieuses |
 | Moisissures sur surfaces dures | 63 ml | fenêtre ouverte, avec des gants |
 | Vomissures et selles en cas de choléra | solution forte : 2 parts d'eau de Javel pour 3 parts d'eau | verser dessus, laisser agir un moment, puis ramasser |
@@ -108,14 +110,14 @@ Source : [CDC: Chlorine](https://www.cdc.gov/chemical-emergencies/chemical-fact-
 2. Posez du papier, un vieux linge, du sable ou de la sciure sur la saleté et ramassez le tout, de l'extérieur vers l'intérieur.
 3. Mettez dans un sac, nouez-le et placez-le dans un deuxième sac.
 4. Lavez l'endroit à l'eau et au savon.
-5. Désinfectez avec 20 ml d'eau de Javel par litre et gardez mouillé au moins 1 minute.
+5. Désinfectez avec 20 ml d'eau de Javel par litre et gardez mouillé au moins 5 minutes. Lavez ensuite encore une fois au savon et à l'eau chaude.
 6. Retirez les gants sans toucher l'extérieur et lavez-vous les mains au savon.
 
 **Matelas ou fauteuil :** ramassez, tamponnez à l'eau savonneuse, laissez sécher au soleil. Placez ensuite une housse en plastique sous le drap.
 
 **Après une inondation,** considérez comme sale tout ce qui a été mouillé. Jetez les matelas, le carton, les planches à découper en bois et les tétines. Lavez les objets durs et désinfectez-les. Portez des bottes, des gants et une protection des yeux.
 
-Source : [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html)
+Source : [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
 ## Laver le linge sans machine
 

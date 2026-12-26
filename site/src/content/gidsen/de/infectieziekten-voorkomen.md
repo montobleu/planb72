@@ -50,7 +50,7 @@ Nach einer Katastrophe werden Menschen durch schmutziges Wasser, schlechte Hygie
 3. Halten Sie Ausscheidungen von Wasser, Essen und Fliegen fern.
 4. Erhitzen Sie Essen durch und durch, essen Sie es heiß und bewahren Sie ohne Kühlung keine Reste auf.
 5. Öffnen Sie Fenster auf zwei Seiten, jede Stunde 5 bis 10 Minuten, wenn Sie mit vielen zusammen sind.
-6. Lassen Sie Impfungen auffrischen, bevor eine Krise da ist. Nehmen Sie Ihren Impfausweis in der Fluchttasche mit.
+6. Lassen Sie Impfungen auffrischen, bevor eine Krise da ist.
 
 Wer Durchfall hat oder erbricht, kocht nicht für andere, bis 48 Stunden nach den letzten Beschwerden. Handgel wirkt schlecht gegen Norovirus: Waschen Sie dann mit Wasser und Seife.
 
@@ -137,7 +137,7 @@ Cholera kommt in Belgien fast nicht vor, kann aber auftreten, wo sich Abwasser u
 
 1. Beginnen Sie sofort mit ORS und geben Sie es weiter, auch nachts.
 2. Gehen Sie so schnell wie möglich in ein Krankenhaus: Schwere Fälle brauchen eine Infusion.
-3. Melden Sie es einem Arzt oder Ihrer Gemeinde, damit andere gewarnt werden.
+3. Warnen Sie die Nachbarn und alle, die dasselbe Wasser trinken, und sagen Sie es einem Arzt.
 4. Fangen Sie Stuhl und Erbrochenes in einem Eimer auf. Gießen Sie im Freien eine starke Lösung darüber, 2 Teile Chlorbleiche auf 3 Teile Wasser, und vergraben Sie alles weit weg von Wasser.
 5. Desinfizieren Sie Toilette, Boden, Küche und Wäsche mit 40 ml Chlorbleiche pro Liter.
 6. Trinken und kochen Sie nur mit abgekochtem oder desinfiziertem Wasser. Eine angesteckte Person kann bis zu 10 Tage Keime ausscheiden, auch ohne Beschwerden.
@@ -189,6 +189,6 @@ In einer Notunterkunft oder bei Nachbarn, die zusammenziehen, geht eine Anstecku
 - Fragen Sie alle Neuankömmlinge nach Fieber, Durchfall, Ausschlag und Husten, ohne zu beschuldigen.
 - Vereinbaren Sie vorab, welches Zimmer das Krankenzimmer wird.
 - Notieren Sie, wer wann und mit welchen Beschwerden krank wurde. Werden mehrere am selben Tag nach derselben Mahlzeit oder aus derselben Wassertonne krank, verwenden Sie diese nicht mehr.
-- Melden Sie eine Gruppe von Kranken einem Arzt oder der Gemeinde.
+- Sagen Sie es einem Arzt, wenn mehrere Menschen gleichzeitig krank werden.
 
 Quelle: [WHO: Cholera](https://www.who.int/news-room/fact-sheets/detail/cholera) · [WHO: Measles](https://www.who.int/news-room/fact-sheets/detail/measles) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)

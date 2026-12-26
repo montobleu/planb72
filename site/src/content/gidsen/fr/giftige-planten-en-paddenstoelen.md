@@ -122,8 +122,6 @@ Les champignons apportent peu de calories et l'erreur est irréparable. **Il n'e
 - Un livre ou une photo n'est pas un moyen sûr d'identifier.
 - Un seul mauvais champignon dans le panier rend tout le repas dangereux.
 
-En Flandre et à Bruxelles, la cueillette est interdite dans les bois et parcs publics. En Wallonie, le propriétaire doit la permettre.
-
 Source : [Centre Antipoisons : Conseils aux cueilleurs de champignons](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/) · [Centre Antipoisons : brochure Champignons](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf)
 
 ## Les champignons les plus dangereux

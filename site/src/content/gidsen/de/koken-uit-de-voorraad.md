@@ -12,8 +12,6 @@ bronnen:
     url: "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice"
   - naam: "Peace Corps: Improved Cookstoves Handbook"
     url: "https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf"
-  - naam: "West Sussex County Council: DIY thermal cookers"
-    url: "https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers"
   - naam: "Health Canada: Lectins in dry legumes"
     url: "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html"
   - naam: "University of Alaska Fairbanks: Beans, Peas and Lentils"
@@ -26,12 +24,12 @@ vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-Mit einem Topf, einem Deckel und einer kleinen Flamme bereiten Sie vollwertige Mahlzeiten aus dem Schrank zu. Dieser Ratgeber wählt Gerichte, die wenig Wasser und Brennstoff brauchen. Wählen Sie zuerst ein sicheres Kochgerät und einen sicheren Platz: Kochen Sie nie drinnen auf einem Grill oder Lagerfeuer. Siehe [Lebensmittel ohne Strom](/de/app/gids/voedsel-zonder-stroom/). Was Sie einlagern, steht in [Notvorrat: Wasser und Lebensmittel für 72 Stunden und länger](/de/app/gids/noodvoorraad/).
+Mit einem Topf, einem Deckel und einer kleinen Flamme bereiten Sie vollwertige Mahlzeiten aus dem Schrank zu. Dieser Ratgeber wählt Gerichte, die wenig Wasser und Brennstoff brauchen. Wählen Sie zuerst ein sicheres Kochgerät und einen sicheren Platz: Kochen Sie nie drinnen auf einem Grill oder Lagerfeuer. Alle Möglichkeiten stehen in [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/). Was Sie einlagern, steht in [Notvorrat: Wasser und Lebensmittel für 72 Stunden und länger](/de/app/gids/noodvoorraad/).
 
 ## So sparen Sie Wasser und Brennstoff
 
 - Rechnen Sie pro Liter Wasser, den Sie zum Kochen bringen, mit etwa 15 g Gas oder 30 g Spiritus. Wind und ein Topf ohne Deckel machen daraus schnell viel mehr.
-- Kochen Sie immer mit Deckel, in einem breiten Topf, windgeschützt und mit einer Flamme, die nicht am Topf hochschlägt.
+- Kochen Sie immer mit Deckel, in einem breiten Topf und windgeschützt. Weitere Wege, Brennstoff zu sparen, stehen in [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
 - Weichen Sie ein, was sich einweichen lässt: Nudeln, Reis und Hülsenfrüchte garen dann schneller.
 - Schalten Sie die Flamme aus, sobald es geht. Couscous gart abseits vom Feuer unter dem Deckel.
 - Kochen Sie einmal am Tag einen großen Topf für alle, am besten gemeinsam mit den Nachbarn.
@@ -41,31 +39,6 @@ Mit einem Topf, einem Deckel und einer kleinen Flamme bereiten Sie vollwertige M
 Eine Tasse in diesem Ratgeber fasst 250 ml. Alle Gerichte sind für vier Personen, wenn nichts anderes angegeben ist.
 
 Quelle: [Bushwalk.com: Stove efficiency](https://faq.bushwalk.com/FAQ_Efficiency.htm) · [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice)
-
-## Die Kochkiste: garen ohne Feuer
-
-Eine Kochkiste ist eine Kiste, ein Karton oder eine Kühlbox voller Dämmmaterial. Sie bringen das Essen zum Kochen und lassen es darin fertig garen. Das spart bei Gerichten mit langer Kochzeit den größten Teil des Brennstoffs.
-
-<svg viewBox="0 0 560 220" role="img" aria-label="Querschnitt einer Kochkiste: ein voller Topf mit Deckel, auf allen Seiten und oben von Dämmung umgeben, in einer geschlossenen Kiste." style="max-width:32rem;width:100%;height:auto" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" font-family="inherit" font-size="14"><path d="M36 62V204H242V62"/><path d="M28 50H250V62H28Z"/><path d="M52 75l8 6l8 -6"/><path d="M80 75l8 6l8 -6"/><path d="M110 75l8 6l8 -6"/><path d="M140 75l8 6l8 -6"/><path d="M170 75l8 6l8 -6"/><path d="M200 75l8 6l8 -6"/><path d="M48 105l8 6l8 -6"/><path d="M48 130l8 6l8 -6"/><path d="M48 155l8 6l8 -6"/><path d="M214 105l8 6l8 -6"/><path d="M214 130l8 6l8 -6"/><path d="M214 155l8 6l8 -6"/><path d="M52 185l8 6l8 -6"/><path d="M82 185l8 6l8 -6"/><path d="M112 185l8 6l8 -6"/><path d="M142 185l8 6l8 -6"/><path d="M172 185l8 6l8 -6"/><path d="M202 185l8 6l8 -6"/><path d="M84 108H194V170H84Z"/><path d="M78 108H200M130 108V100H148V108M84 122H194"/><path d="M250 56H285M230 110H285M190 150H285"/><text x="290" y="61" text-anchor="start" fill="currentColor" stroke="none">Deckel der Kiste</text><text x="290" y="114" text-anchor="start" fill="currentColor" stroke="none">Dämmung, auch unten und oben</text><text x="290" y="154" text-anchor="start" fill="currentColor" stroke="none">voller Topf mit Deckel</text></svg>
-
-1. Nehmen Sie einen stabilen Topf mit gut schließendem Deckel. Füllen Sie ihn so voll wie möglich: Ein halb voller Topf kühlt zu schnell ab.
-2. Legen Sie unten, rundum und obenauf eine dicke Schicht Dämmung: Heu, Stroh, Decken, Kissen oder einen Schlafsack.
-3. Lassen Sie das Gericht kräftig kochen, siehe Tabelle. Stellen Sie den Topf sofort in die Kiste und schließen Sie sie.
-4. Öffnen Sie die Kiste nicht zwischendurch. Haben Sie es doch getan, bringen Sie den Topf zuerst wieder zum Kochen.
-5. Bringen Sie das Gericht vor dem Servieren erneut zum Kochen, wenn es nicht mehr dampfend heiß ist.
-
-| Gericht | Auf dem Feuer | Danach in der Kiste |
-| --- | --- | --- |
-| Reis | 8 Minuten | 25 Minuten |
-| Nudeln | 5 Minuten | 20 Minuten |
-| Gemüseeintopf | 10 Minuten | 30 Minuten |
-| Eintopf mit Huhn | 20 Minuten | 35 Minuten |
-| Eintopf mit Rindfleisch | 1 Stunde 10 Minuten | 50 Minuten |
-| Eingeweichte Bohnen | 1 Stunde 30 Minuten | 3 Stunden |
-
-Lassen Sie Essen höchstens 4 Stunden in der Kiste. Haben Sie ein Küchenthermometer: Es darf nicht länger als 2 Stunden unter 61 °C liegen.
-
-Quelle: [Peace Corps: Improved Cookstoves Handbook](https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf) · [West Sussex County Council: DIY thermal cookers](https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers)
 
 ## Trockenbohnen: immer einweichen und stark kochen
 
@@ -137,6 +110,8 @@ Quelle: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/d
 Quelle: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf)
 
 ## Länger garen, mit der Kochkiste
+
+Eine Kochkiste ist eine Kiste voller Decken oder Stroh, in der ein Topf ohne Feuer weitergart. Wie Sie sie bauen und wie lange jedes Gericht darin bleibt, steht in [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/). Keine Kiste? Dann lassen Sie den Topf sanft weiterkochen.
 
 **14. Reis mit Bohnen.** Kochen Sie 2 Tassen weißen Reis 8 Minuten in 4 Tassen Wasser mit einem Brühwürfel. Rühren Sie 2 Dosen Bohnen unter, bringen Sie alles wieder zum Kochen und stellen Sie es 25 Minuten in die Kiste.
 

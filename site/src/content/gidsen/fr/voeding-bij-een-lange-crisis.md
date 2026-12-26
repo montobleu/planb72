@@ -156,7 +156,7 @@ Source : [BMJ: Refeeding syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC2440
 
 ## Quand la réserve touche à sa fin
 
-1. Signalez-vous à votre commune et à vos voisins. Demandez où des repas ou des colis sont distribués, et qui a un moyen de transport.
+1. Renseignez-vous avant que la réserve soit épuisée : auprès des voisins, d'une école, d'une église ou d'une salle de sport. Où distribue-t-on des repas ou des colis, et qui a un moyen de transport ?
 2. Partez à temps, pas quand vous êtes déjà trop faible pour marcher.
 3. Au point de distribution, dites tout de suite qui a un bébé, une grossesse, une maladie ou un régime.
 4. Échangez et partagez : celui qui a du sel, de la levure ou du combustible peut aider celui qui a des céréales.

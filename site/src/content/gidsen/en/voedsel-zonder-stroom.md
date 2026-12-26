@@ -2,20 +2,14 @@
 titel: "Food without electricity"
 module: voedsel
 volgorde: 1
-kort: "What to do with the fridge and freezer during a power cut, what to keep and what to throw away, how to cook safely without electricity and how to feed babies."
+kort: "What to do with the fridge and freezer when the power fails, what to eat first, what to keep and throw away, and how to eat for weeks without refrigeration."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: Disruption of electricity"
     url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply"
   - naam: "National Crisis Center: OFF ON, tips for electricity shortages"
     url: "https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf"
-  - naam: "National Crisis Center: An emergency kit at home"
-    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
-  - naam: "National Crisis Center: Disruption of the food supply"
-    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply"
-  - naam: "Poison Centre: brochure Preventing CO poisoning"
-    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
   - naam: "FoodSafety.gov: Food Safety During Power Outage (printout Porter County Health Department)"
     url: "https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf"
   - naam: "Ready.gov: Food"
@@ -24,10 +18,6 @@ bronnen:
     url: "https://www.ready.gov/power-outages"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
-  - naam: "BZL Ernährungsvorsorge: So können Lebensmittel gelagert werden"
-    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-koennen-lebensmittel-gelagert-werden"
   - naam: "BZL Ernährungsvorsorge: So pflegen Sie Ihren Lebensmittelvorrat"
     url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat"
   - naam: "MCF (Sweden): In case of crisis or war"
@@ -36,36 +26,17 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/index.html"
   - naam: "CDC: About Handwashing"
     url: "https://www.cdc.gov/clean-hands/about/index.html"
-  - naam: "VRT NWS: De Watergroep boil water advice in Roeselare (20 March 2026)"
-    url: "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
-  - naam: "Denk vooruit: information booklet Prepare for an emergency"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Ready.gov: Water"
-    url: "https://www.ready.gov/water"
+  - naam: "Purdue University: Preparing Foods During a Power Failure"
+    url: "https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582"
+  - naam: "Washington State Department of Health: Food Safety During Power Outages"
+    url: "https://doh.wa.gov/emergencies/be-prepared-be-safe/power-outages/food-safety"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Without electricity, the fridge, freezer, electric cooker, oven and microwave stop working. This guide deals with three questions: how do you keep what is cold cold for as long as possible, what can you still eat afterwards, and how do you prepare food safely. Which supplies you should keep at home is covered in the guide on emergency supplies.
+Without electricity, the fridge and freezer stop working. This guide covers what to eat first, what you can still eat and how to manage afterwards without refrigeration. How to make hot food is in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 
 Source: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
-
-## Before the interruption
-
-If you know in advance that the electricity will go off, for example because of works or a load-shedding plan:
-
-- Have food ready that you can eat cold.
-- Have hot water ready in vacuum flasks, for example for baby bottles.
-- Keep your freezer firmly closed.
-- Put a bag of ice cubes in the freezer. That way you can check afterwards whether the food has thawed.
-
-Even without advance notice, you can prepare:
-
-- Put plastic bottles of water in the freezer. They work as ice packs during a power cut; when the ice has melted, you drink the water. Do not fill them to the brim, or they will burst.
-- Use a thermometer for the fridge and freezer, so that you know how cold it is inside.
-- Have an alternative way of cooking and fuel in the house.
-
-Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [National Crisis Center: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## During the interruption: doors closed
 
@@ -84,11 +55,25 @@ How long it stays cold:
 - Put perishable food in a cool box with ice.
 - Dry ice: about 11 kilos of dry ice keeps a freezer of about 280 litres below freezing for three to four days. Do not let dry ice come into direct contact with food. Wear dry, thick gloves. Find out in advance where you can get dry ice.
 
-**Other appliances.** Unplug sensitive electrical appliances, to avoid damage from excessive voltage when the power comes back on.
+**Other appliances.** Switch off hobs and the oven, so that they do not come on by themselves when the power returns. Unplug sensitive electrical appliances, to avoid damage from excessive voltage when the power comes back on.
 
 Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
 
-## After the interruption: the basic rules
+## Eat what spoils first
+
+Take everything you need out of the fridge in one go and close the door again. Eat in this order:
+
+1. **The first hours: the fridge.** Start with meat, fish, milk, fresh dairy and leftovers.
+2. **Next: the cool box.** What is still fridge cold goes in with the ice. Keep the lid closed.
+3. **Then the freezer.** Keep it closed as long as you have other food. After about a day, take out what is thawing, meal by meal. Cook it thoroughly straight away and eat it at the same meal. You will not finish a freezer full of meat on your own: cook together with the neighbours.
+4. **Then what keeps without refrigeration:** bread, fruit, vegetables, butter and hard cheese.
+5. **Last, the store cupboard:** tins, dry products and nuts.
+
+**Is it freezing outside?** Do not simply put food on the balcony or in the snow: the temperature varies, the sun thaws it and it attracts animals. Fill containers and bottles with water, let them freeze outside and use them to cool your cool box. Snow works too.
+
+Source: [Washington State Department of Health: Food Safety During Power Outages](https://doh.wa.gov/emergencies/be-prepared-be-safe/power-outages/food-safety) · [FoodSafety.gov: Food Safety During Power Outage (printout Porter County Health Department)](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
+
+## What can you still eat: the basic rules
 
 **Check the freezer first**
 
@@ -189,6 +174,16 @@ First column: the food still contains ice crystals and feels fridge cold. Second
 
 Source: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
+## Weeks without refrigeration
+
+- Do not cook more per meal than will be eaten. Throw away leftovers that have been at room temperature for 2 hours.
+- Only open tins and jars that you will finish in one meal. So buy and store small ones rather than large ones.
+- Use milk powder instead of milk and mix it by the glass with drinking water. Drink it straight away.
+- Hard cheese, butter, bread, uncut vegetables and fruit, jam, peanut butter, mustard, ketchup and gherkins do not need a fridge. Keep them cool and dark.
+- Meat or vegetables left over? Dry, ferment or preserve them while they are still good. See [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
+
+Source: [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage (printout Porter County Health Department)](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
+
 ## Supplies without refrigeration: what to eat and what not to eat
 
 - You can eat commercially tinned food straight from the tin without heating it.
@@ -202,94 +197,13 @@ Source: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/loc
 
 Source: [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 
-## Cooking without electricity: the options
-
-Remember this distinction: some appliances may be used indoors, others only outdoors.
-
-| Appliance | Indoors or outdoors | For what |
-| --- | --- | --- |
-| Gas cooker on the mains gas network | indoors, if it works without electricity | normal cooking |
-| Tea-light food warmer | indoors | heating food, for example ready-made soup |
-| Fondue set with fuel paste | indoors | bringing small amounts to the boil |
-| Candle warmer, chafing dish, fondue pot | indoors | heating up |
-| Gas stove approved for indoor use | indoors | cooking |
-| Open fireplace | indoors | cooking |
-| Camping stove with gas cartridge | outdoors only | small meals |
-| Gas or charcoal barbecue | outdoors only, on a terrace or balcony | cooking |
-
-**Rules for indoors**
-
-- Indoors, only use appliances that are approved for that purpose. They have special safety features.
-- Be careful with open fire indoors. If there is too little oxygen, carbon monoxide (CO) is produced. CO poisoning is life-threatening.
-- Fit tested and approved CO alarms.
-- Ventilate regularly.
-
-**Rules for outdoors**
-
-- Do not use a barbecue or camping stove inside the home: there is a risk of suffocation.
-- Only use barbecues and camping stoves outdoors, at least 6 metres from windows.
-- Do not bring a barbecue into the house for warmth. The smouldering coals release a lot of CO, even with the garage door open.
-- Do not use a gas cooker or oven to heat your home.
-
-**Saving fuel.** Choose food that cooks with little energy, so that your fuel lasts longer, and food that you can eat cold. Print out or write down recipes with long-life food in advance: without the internet you can no longer look them up.
-
-**If electricity is limited but not gone.** In case of electricity shortages, use as few hobs as possible, the microwave instead of the ordinary oven, and preferably use electrical appliances after 22:00.
-
-You can find more about CO in the guide on heat and cold.
-
-Source: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Poison Centre: Preventing CO poisoning](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [National Crisis Center: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## Per type of home
-
-- **Flat without a terrace or balcony.** You have no safe place for a barbecue or camping stove. Rely on food you eat cold and on appliances approved for indoor use, such as a food warmer or fondue set.
-- **Flat with a balcony.** A gas or charcoal barbecue can go on the balcony. Keep your distance from windows and doors.
-- **House with a garden.** Cook outdoors, far from windows, doors and an attached garage.
-- **House with a gas cooker.** It can often keep working normally. Do not use it for heating.
-
-Source: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
-
 ## Food safety without tap water
 
-- Wash your hands with soap and clean water before, during and after preparing food and before eating. If there is no soap and water, use hand gel with at least 60 per cent alcohol. See the guide on hygiene.
-- Only wash food and dishes with safe water. Treat water of uncertain quality first. See the guide on water.
+- Wash your hands with soap and clean water before, during and after preparing food and before eating. If there is no soap and water, use hand gel with at least 60 per cent alcohol. See [Hygiene and sanitation without tap water](/en/app/gids/hygiene-en-sanitair/).
+- Only wash food and dishes with safe water. Treat water of uncertain quality first. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
 - Do not use water from floods, radiators or the central heating.
 
 Source: [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
-
-## Baby food
-
-**Formula**
-
-- Preferably use ready-to-feed formula. If you have to make up powder, use bottled water, or boiled water as a last resort.
-- Do not make baby formula with unsafe water.
-- Throw away opened formula that has been in the fridge at 4 °C or warmer for more than 2 hours.
-- When an interruption is announced, have vacuum flasks with hot water ready, for example for baby bottles.
-- Keep sterilising baby bottles, also during a boil water advice.
-
-**What belongs in your supplies**
-
-- A reserve supply of baby food and formula powder.
-- Bottles.
-- Porridge, oats and baby food.
-
-**Breastfeeding.** Breastfeeding women need more water.
-
-Source: [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [National Crisis Center: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [VRT NWS: De Watergroep boil water advice](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## During a long interruption
-
-The time limits at a glance:
-
-| Moment | What to do |
-| --- | --- |
-| First hours | keep the fridge and freezer closed; an interruption of 3 to 4 hours does not make frozen food thaw |
-| After about 4 hours | the fridge no longer keeps food safely cool; put perishable food in a cool box with ice |
-| After 24 to 36 hours | a closed freezer can no longer hold out, a half-full freezer even sooner |
-| After that | eat from your long-life supplies; cook outdoors or on an appliance approved for indoor use |
-
-If there is too little food: be sparing and make sure that children and older people have enough nutritious food.
-
-Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [National Crisis Center: Disruption of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## When the electricity comes back
 
@@ -298,3 +212,13 @@ Source: [National Crisis Center: Disruption of electricity](https://crisiscenter
 - Top up your emergency supplies again.
 
 Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [National Crisis Center: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
+
+## Prepare in advance
+
+- A bag of ice cubes in the freezer. That way you can check afterwards whether the food has thawed.
+- Plastic bottles of water in the freezer. They work as ice packs, and when the ice has melted, you drink the water. Do not fill them to the brim, or they will burst.
+- A cool box, and a thermometer for the fridge and freezer.
+- If you know the power will go off: food that you can eat cold and vacuum flasks of hot water.
+- A supply that does not need refrigeration. See [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/).
+
+Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [National Crisis Center: OFF ON, tips for electricity shortages](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)

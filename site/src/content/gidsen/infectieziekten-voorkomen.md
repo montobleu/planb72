@@ -48,7 +48,7 @@ Na een ramp worden mensen ziek door vuil water, slechte hygiëne en leven op wei
 3. Hou uitwerpselen weg van water, eten en vliegen.
 4. Verhit eten door en door, eet het warm en bewaar geen resten zonder koeling.
 5. Zet ramen aan twee kanten open, elk uur 5 tot 10 minuten als je met velen samen bent.
-6. Laat vaccins bijwerken voor er een crisis is. Neem je vaccinatiekaart mee in je vluchttas.
+6. Laat vaccins bijwerken voor er een crisis is.
 
 Wie diarree heeft of braakt, kookt niet voor anderen tot 48 uur na de laatste klachten. Handgel werkt slecht tegen norovirus: was dan met water en zeep.
 
@@ -135,7 +135,7 @@ Cholera komt in België bijna niet voor, maar kan opduiken waar riolen en drinkw
 
 1. Start meteen met ORS en blijf geven, ook 's nachts.
 2. Ga zo snel mogelijk naar een ziekenhuis: ernstige gevallen hebben een infuus nodig.
-3. Meld het aan een arts of je gemeente, zodat anderen gewaarschuwd worden.
+3. Waarschuw de buren en wie hetzelfde water drinkt, en zeg het tegen een arts.
 4. Vang stoelgang en braaksel op in een emmer. Giet er in de open lucht een sterke oplossing op, 2 delen bleekwater op 3 delen water, en begraaf ver van water.
 5. Ontsmet toilet, vloer, keuken en linnen met 40 ml bleekwater per liter.
 6. Drink en kook alleen met gekookt of ontsmet water. Een besmette persoon kan tot 10 dagen kiemen verspreiden, ook zonder klachten.
@@ -187,6 +187,6 @@ In een opvangplek of bij buren die samenwonen gaat besmetting snel.
 - Vraag aan elke nieuwkomer naar koorts, diarree, uitslag en hoest, zonder te beschuldigen.
 - Spreek vooraf af welke kamer de ziekenkamer wordt.
 - Noteer wie wanneer ziek werd en met welke klachten. Worden er meerdere mensen op dezelfde dag ziek na dezelfde maaltijd of uit dezelfde waterton, gebruik die dan niet meer.
-- Meld een groep zieken aan een arts of de gemeente.
+- Zeg het tegen een arts als meerdere mensen tegelijk ziek worden.
 
 Bron: [WHO: Cholera](https://www.who.int/news-room/fact-sheets/detail/cholera) · [WHO: Measles](https://www.who.int/news-room/fact-sheets/detail/measles) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)

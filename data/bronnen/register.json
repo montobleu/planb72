@@ -20408,5 +20408,341 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "id": "gv-bulex-boiler",
+    "naam": "Installatievoorschrift elektrische boiler (SDN, SDC wandmodel)",
+    "eigenaar": "Bulex",
+    "url": "https://www.bulex.be/downloads/documentatie/documenten/installatievoorschrift/installatievoorschrift-sdn-sdc-wand-613678.pdf",
+    "land": "BE",
+    "soort": "pagina",
+    "licentie": "Auteursrechtelijk beschermd",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in gidsen: water; scenarios: drinkwater. Boiler aftappen en vullen."
+  },
+  {
+    "id": "gv-gzw-warmwatervat",
+    "naam": "Servicehandleiding warmwatervat (PAW-DHW100)",
+    "eigenaar": "Gasloze Woningen",
+    "url": "https://shop.gaslozewoningen.nl/wp-content/uploads/2023/12/Service_manual_PAW-DHW100_150W-1_1-1.pdf",
+    "land": "NL",
+    "soort": "pagina",
+    "licentie": "Auteursrechtelijk beschermd",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: water. Vat legen via de veiligheidsgroep."
+  },
+  {
+    "id": "gv-us-army-tc-4-02-3",
+    "naam": "US Army TC 4-02.3: Field Hygiene and Sanitation (2015)",
+    "eigenaar": "US Army",
+    "url": "https://www.armywriter.com/board/references/TC4-02x3.pdf",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Publiek domein (werk van de Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: water, hygiene-en-sanitair. Kopie op een site van derden."
+  },
+  {
+    "id": "gv-wa-doh-bleekwater",
+    "naam": "Washington State Department of Health: Dangers of Mixing Bleach with Cleaners",
+    "eigenaar": "Washington State Department of Health",
+    "url": "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Auteursrechtelijk beschermd",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: hygiene-en-sanitair. Bleekwater en urine niet mengen."
+  },
+  {
+    "id": "gv-ifrc-wasbaar-verband",
+    "naam": "IFRC: Tips for your monthly period, reusable pads",
+    "eigenaar": "IFRC",
+    "url": "https://wash.ifrc.org/wp-content/uploads/2025/06/ifrc-mhm-iec-flyer-reusable-pads-english_pr.pdf",
+    "land": "INT",
+    "soort": "pagina",
+    "licentie": "Auteursrechtelijk beschermd",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: hygiene-en-sanitair. Wasbaar maandverband weken en wassen."
+  },
+  {
+    "id": "us-aprovecho-kooktest",
+    "naam": "Aprovecho Research Center: Test Results of Cook Stove Performance",
+    "eigenaar": "Aprovecho Research Center",
+    "url": "https://www.waterportal.rwb.rw/sites/default/files/inline-files/Cookstoves%20USAID%20test%20report.pdf",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "de-miele-gaskookplaat",
+    "naam": "Miele: Using the gas hob",
+    "eigenaar": "Miele",
+    "url": "https://www.manualslib.com/manual/528515/Miele-Km-405.html?page=16",
+    "land": "DE",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-ge-gasbranders-stroomuitval",
+    "naam": "GE Appliances: Lighting Electric Ignition Burners During a Power Failure",
+    "eigenaar": "GE Appliances",
+    "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19226",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "se-trangia-spiritusbrander",
+    "naam": "Trangia: Spirit burner",
+    "eigenaar": "Trangia",
+    "url": "https://trangia.se/en/support/guides/all-about-our-burners/guide-spirit-burner/",
+    "land": "SE",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "at-friesach-notkochstelle",
+    "naam": "Stadt Friesach: Kochen ohne Strom, Notkochstelle",
+    "eigenaar": "Stadt Friesach",
+    "url": "https://friesach.gv.at/fileadmin/friesach/Neuigkeiten/Kochen_ohne_Strom__Notkochstelle.pdf",
+    "land": "AT",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-beready-utah-binnen-koken",
+    "naam": "Be Ready Utah: Safely cooking indoors",
+    "eigenaar": "Be Ready Utah",
+    "url": "https://beready.utah.gov/?p=6347",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-urbansurvivalsite-houtbrander",
+    "naam": "Urban Survival Site: How to Build a Rocket Stove",
+    "eigenaar": "Urban Survival Site",
+    "url": "https://urbansurvivalsite.com/how-to-build-a-rocket-stove",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "ke-giz-bakstenen-houtbrander",
+    "naam": "GIZ Kenya: Brick rocket stove builder's manual",
+    "eigenaar": "GIZ Kenya",
+    "url": "https://energypedia.info/images/8/8d/En-GIZ_Kenya_brick-rocket-stove-builder's-manual-2011.pdf",
+    "land": "KE",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-umn-tin-can-cookery",
+    "naam": "University of Minnesota 4-H: Tin Can Cookery",
+    "eigenaar": "University of Minnesota",
+    "url": "https://conservancy.umn.edu/server/api/core/bitstreams/36f78a0b-9ebd-4144-b39c-a3c59ab4a0a4/content",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-minidoka-koken-in-nood",
+    "naam": "Minidoka County: Emergency Cooking and Food Preservation",
+    "eigenaar": "Minidoka County",
+    "url": "https://minidokacounty.id.gov/274/Emergency-Cooking-Food-Preservation",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "de-nuernberg-kaarsen",
+    "naam": "Feuerwehr Nürnberg: Kerzen und Teelichter",
+    "eigenaar": "Feuerwehr Nürnberg",
+    "url": "https://www.nuernberg.de/internet/feuerwehr/kerzen_teelichter.html",
+    "land": "DE",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-purdue-koken-stroomuitval",
+    "naam": "Purdue University: Preparing Foods During a Power Failure",
+    "eigenaar": "Purdue University",
+    "url": "https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-wadoh-voedsel-stroomuitval",
+    "naam": "Washington State Department of Health: Food Safety During Power Outages",
+    "eigenaar": "Washington State Department of Health",
+    "url": "https://doh.wa.gov/emergencies/be-prepared-be-safe/power-outages/food-safety",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-clemson-moestuin-water",
+    "naam": "Clemson University: Watering the Vegetable Garden",
+    "eigenaar": "Clemson University",
+    "url": "https://hgic.clemson.edu/watering-the-vegetable-garden/",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gb-legislation-1099-2009-verdoven",
+    "naam": "Regulation 1099/2009, Annex I: stunning methods",
+    "eigenaar": "The National Archives",
+    "url": "https://www.legislation.gov.uk/eur/2009/1099/annex/I",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gb-govuk-slachten-klein",
+    "naam": "GOV.UK: Slaughtering poultry, rabbits and hares",
+    "eigenaar": "Food Standards Agency / GOV.UK",
+    "url": "https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "us-vt-pluimvee-slachten",
+    "naam": "Virginia Tech: small-scale poultry slaughter",
+    "eigenaar": "Virginia Cooperative Extension",
+    "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]

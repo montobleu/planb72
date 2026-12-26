@@ -65,7 +65,7 @@ Source: [IFE Core Group: Supporting infants dependent on artificial feeding](htt
 - **Honey** before 1 year.
 - **A prepared bottle or cup that has already been standing for two hours.**
 
-If you run out of milk, look for help the same day: from other parents, a pharmacy, a hospital maternity ward, a midwife, Kind en Gezin or ONE, or the municipality.
+If you run out of milk, look for help the same day: from other parents, a pharmacy, a hospital maternity ward or a midwife.
 
 Source: [FDA: Do not make or feed homemade infant formula](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-parents-and-caregivers-not-make-or-feed-homemade-infant-formula-infants) · [Kind en Gezin: Flesvoeding](https://publicaties.vlaanderen.be/view-file/56440) · [IFE Core Group: Supporting infants dependent on artificial feeding](https://ennonline.net/sites/default/files/Supporting-Infants-Dependent-on-Artificial-Feeding-during-emergencies-%28ENGLISH%29.pdf) · [CDC: Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
 
@@ -95,7 +95,7 @@ This is possible even weeks after stopping, and sometimes later still. The first
 4. Meanwhile give the usual amount of formula, preferably with a cup. A thin tube along the nipple lets the baby drink milk while sucking.
 5. Only reduce the formula once there are enough wet nappies every day and weight is going up. Have the baby weighed at least every week.
 
-A midwife or lactation consultant greatly improves the chance of success. Ask in your neighbourhood, at Kind en Gezin or ONE, or in a hospital.
+A midwife or lactation consultant greatly improves the chance of success. Ask in your neighbourhood or in a hospital.
 
 Source: [CDC: Relactation](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/relactation/index.html) · [HSE: Relactation](https://www.hse.ie/babies-children/breastfeeding/common-challenges/relactation/)
 
@@ -113,7 +113,7 @@ Powder is not sterile. Hot water kills the germs that may be in it.
 
 Water at 70 °C matters most for babies under 2 months, premature babies and babies with weak immunity.
 
-**No fire or electricity?** In this order: ready-to-use liquid formula, then powder with bottled water, then powder with water you have boiled for 1 minute. Water you could only disinfect with chlorine is the last choice. See [Drinking water: storing, finding and purifying](/en/app/gids/water/). Boil water once a day and keep it hot in a clean vacuum flask. Carry powder and water separately and only mix at the last moment.
+**No fire or electricity?** In this order: ready-to-use liquid formula, then powder with bottled water, then powder with water you have boiled for at least 5 minutes. Water you could only disinfect with chlorine is the last choice. See [Drinking water: storing, finding and purifying](/en/app/gids/water/). Boil water once a day and keep it hot in a clean vacuum flask. Carry powder and water separately and only mix at the last moment.
 
 **Guide amount per day:**
 

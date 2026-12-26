@@ -14,6 +14,8 @@ bronnen:
     url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
   - naam: "CDC: Cholera, Infection Control"
     url: "https://www.cdc.gov/cholera/hcp/infection-control/"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
   - naam: "CDC: Chlorine"
     url: "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html"
   - naam: "Hesperian: How to Take Care of a Sick Person"
@@ -58,7 +60,7 @@ Neem gewoon bleekwater zonder parfum en zonder toegevoegd schoonmaakmiddel. De h
 | --- | --- | --- |
 | Werkblad en vaat na overstroming | 4 ml, een kleine theelepel | na het wassen, laten drogen |
 | Blikken zonder schade, harde vloeren na overstroming | 13 ml, een grote eetlepel | na het wassen, laten drogen |
-| Klinken, toilet, tafel bij ziekte in huis | 20 ml, 4 theelepels | minstens 1 minuut nat laten |
+| Klinken, toilet, tafel bij ziekte in huis | 20 ml, 4 theelepels | minstens 1 minuut nat laten, bij braken of diarree 5 minuten |
 | Toilet, vloer, linnen en keuken bij cholera | 40 ml | zie de gids infectieziekten |
 | Schimmel op harde oppervlakken | 63 ml | met raam open, handschoenen aan |
 | Braaksel en ontlasting bij cholera | sterke oplossing: 2 delen bleekwater op 3 delen water | overgieten, even laten staan, dan opruimen |
@@ -106,14 +108,14 @@ Bron: [CDC: Chlorine](https://www.cdc.gov/chemical-emergencies/chemical-fact-she
 2. Leg papier, een oude doek, zand of zaagsel op het vuil en schep alles op, van buiten naar binnen.
 3. Doe het in een zak, knoop dicht en doe er een tweede zak rond.
 4. Was de plek met zeep en water.
-5. Ontsmet met 20 ml bleekwater per liter en laat minstens 1 minuut nat.
+5. Ontsmet met 20 ml bleekwater per liter en laat minstens 5 minuten nat. Was daarna nog eens met zeep en warm water.
 6. Trek de handschoenen uit zonder de buitenkant aan te raken, en was je handen met zeep.
 
 **Matras of zetel:** schep op, dep met zeepsop, laat drogen in de zon. Leg daarna een plastic hoes onder het laken.
 
 **Na een overstroming** beschouw je alles wat nat werd als vuil. Gooi matrassen, karton, houten snijplanken en babyspenen weg. Was harde spullen en ontsmet ze. Draag laarzen, handschoenen en oogbescherming.
 
-Bron: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html)
+Bron: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
 ## Wassen zonder machine
 

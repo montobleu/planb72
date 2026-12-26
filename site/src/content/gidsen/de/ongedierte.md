@@ -67,7 +67,7 @@ Quelle: [Vlaanderen.be: Overlast door ongewenste dieren](https://www.vlaanderen.
 4. Stellen Sie gleich mehrere auf, mit einigen Metern Abstand. Halten Sie sie von Kindern und Haustieren fern.
 5. Kontrollieren Sie jeden Tag.
 
-Von Klebefallen und Lebendfallen raten wir ab: Die Tiere urinieren aus Angst und verbreiten so Keime. Rattengift ist gefährlich für Kinder und Haustiere. Überlassen Sie das Ihrer Gemeinde oder einem Fachbetrieb. Melden Sie Ratten Ihrer Gemeinde, sobald das möglich ist.
+Von Klebefallen und Lebendfallen raten wir ab: Die Tiere urinieren aus Angst und verbreiten so Keime. Rattengift ist gefährlich für Kinder und Haustiere. Streuen Sie es nicht selbst aus. Vereinbaren Sie mit den Nachbarn, dass alle gleichzeitig Fallen aufstellen und Müll verschließen, sonst kommen sie zurück.
 
 **Aufräumen**
 

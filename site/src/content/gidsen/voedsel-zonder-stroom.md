@@ -2,20 +2,14 @@
 titel: "Voedsel zonder stroom"
 module: voedsel
 volgorde: 1
-kort: "Wat je doet met koelkast en diepvries bij een stroomonderbreking, wat je bewaart en wat je weggooit, hoe je veilig kookt zonder stroom en hoe je baby's voedt."
+kort: "Wat je doet met koelkast en diepvries als de stroom uitvalt, wat je eerst opeet, wat je bewaart en weggooit, en hoe je weken zonder koeling eet."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: Verstoring van elektriciteit"
     url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit"
   - naam: "Nationaal Crisiscentrum: OFF ON, tips bij elektriciteitsschaarste"
     url: "https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf"
-  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
-  - naam: "Nationaal Crisiscentrum: Verstoring van de voedselbevoorrading"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-voedselbevoorrading"
-  - naam: "Antigifcentrum: brochure CO-vergiftiging voorkomen"
-    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
   - naam: "FoodSafety.gov: Food Safety During Power Outage (afdruk Porter County Health Department)"
     url: "https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf"
   - naam: "Ready.gov: Food"
@@ -24,10 +18,6 @@ bronnen:
     url: "https://www.ready.gov/power-outages"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
-  - naam: "BZL Ernährungsvorsorge: So können Lebensmittel gelagert werden"
-    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-koennen-lebensmittel-gelagert-werden"
   - naam: "BZL Ernährungsvorsorge: So pflegen Sie Ihren Lebensmittelvorrat"
     url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat"
   - naam: "MCF (Zweden): In case of crisis or war"
@@ -36,34 +26,15 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/index.html"
   - naam: "CDC: About Handwashing"
     url: "https://www.cdc.gov/clean-hands/about/index.html"
-  - naam: "VRT NWS: kookadvies De Watergroep in Roeselare (20 maart 2026)"
-    url: "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
-  - naam: "Denk vooruit: informatieboekje Bereid je voor op een noodsituatie"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Ready.gov: Water"
-    url: "https://www.ready.gov/water"
+  - naam: "Purdue University: Preparing Foods During a Power Failure"
+    url: "https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582"
+  - naam: "Washington State Department of Health: Food Safety During Power Outages"
+    url: "https://doh.wa.gov/emergencies/be-prepared-be-safe/power-outages/food-safety"
 ---
 
-Zonder stroom vallen koelkast, diepvries, elektrisch fornuis, oven en microgolfoven uit. Deze gids gaat over drie vragen: hoe hou je wat koud is zo lang mogelijk koud, wat mag je daarna nog eten, en hoe maak je veilig eten klaar. Welke voorraad je best in huis hebt, staat in de gids over de noodvoorraad.
+Zonder stroom vallen koelkast en diepvries uit. Deze gids gaat over wat je eerst opeet, wat je nog mag eten en hoe je het daarna zonder koeling redt. Hoe je warm eten maakt, staat in [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
 
 Bron: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
-
-## Voor de onderbreking
-
-Als je vooraf weet dat de stroom uitvalt, bijvoorbeeld bij werken of bij een afschakelplan:
-
-- Voorzie eten dat je koud kunt eten.
-- Voorzie warm water in thermosflessen, bijvoorbeeld voor babyflesjes.
-- Hou je diepvries goed gesloten.
-- Leg een zak ijsblokjes in de diepvries. Zo kun je achteraf controleren of het eten ontdooid is geweest.
-
-Ook zonder aankondiging kun je vooraf:
-
-- Plastic flessen water in de diepvries leggen. Ze werken als koelelementen bij een stroomonderbreking; als het ijs gesmolten is, drink je het water. Vul ze niet tot de rand, anders barsten ze.
-- Een thermometer voor koelkast en diepvries gebruiken, zodat je weet hoe koud het binnenin is.
-- Een alternatieve kookgelegenheid en brandstof in huis hebben.
-
-Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [Nationaal Crisiscentrum: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Tijdens de onderbreking: deuren dicht
 
@@ -82,11 +53,25 @@ Hoe lang blijft het koud:
 - Leg bederfbaar voedsel in een koelbox met ijs.
 - Droogijs: ongeveer 11 kilo droogijs houdt een diepvries van ongeveer 280 liter drie tot vier dagen onder het vriespunt. Laat droogijs niet rechtstreeks met voedsel in contact komen. Draag droge, dikke handschoenen. Weet vooraf waar je droogijs kunt krijgen.
 
-**Andere apparaten.** Trek gevoelige elektrische toestellen uit, om schade te vermijden door een te hoge spanning bij de heropstart.
+**Andere apparaten.** Zet kookplaten en oven uit, zodat ze niet vanzelf aanspringen als de stroom terugkomt. Trek gevoelige elektrische toestellen uit, om schade te vermijden door een te hoge spanning bij de heropstart.
 
 Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
 
-## Na de onderbreking: de basisregels
+## Eerst opeten wat bederft
+
+Haal in één keer uit de koelkast wat je nodig hebt en doe de deur weer dicht. Eet in deze volgorde:
+
+1. **De eerste uren: de koelkast.** Begin met vlees, vis, melk, verse zuivel en restjes.
+2. **Daarna: de koelbox.** Wat nog koelkastkoud is, gaat bij het ijs. Laat het deksel dicht.
+3. **Dan de diepvries.** Laat hem dicht zolang je ander eten hebt. Na ongeveer een dag haal je er per maaltijd uit wat ontdooit. Kook het meteen helemaal gaar en eet het dezelfde maaltijd op. Een diepvries vol vlees krijg je niet alleen op: kook samen met de buren.
+4. **Dan wat zonder koeling goed blijft:** brood, fruit, groenten, boter en harde kaas.
+5. **Als laatste de voorraadkast:** blikken, droge producten en noten.
+
+**Vriest het buiten?** Leg eten niet zomaar op het balkon of in de sneeuw: de temperatuur schommelt, de zon ontdooit het en dieren komen erop af. Vul bakjes en flessen met water, laat ze buiten bevriezen en koel daarmee je koelbox. Sneeuw kan ook.
+
+Bron: [Washington State Department of Health: Food Safety During Power Outages](https://doh.wa.gov/emergencies/be-prepared-be-safe/power-outages/food-safety) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
+
+## Wat mag je nog eten: de basisregels
 
 **Controleer eerst de diepvries**
 
@@ -187,6 +172,16 @@ Eerste kolom: het voedsel bevat nog ijskristallen en voelt koelkastkoud aan. Twe
 
 Bron: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
+## Weken zonder koeling
+
+- Kook per maaltijd niet meer dan er opgaat. Restjes die 2 uur op kamertemperatuur stonden, gooi je weg.
+- Open alleen de blikken en potten die je in één maaltijd leeg eet. Koop en bewaar daarom liever kleine dan grote.
+- Neem melkpoeder in plaats van melk en maak het per glas aan met drinkwater. Drink het meteen op.
+- Harde kaas, boter, brood, ongesneden groenten en fruit, confituur, pindakaas, mosterd, ketchup en augurken hebben geen koelkast nodig. Leg ze koel en donker.
+- Vlees of groenten over? Droog, fermenteer of bewaar ze in bokalen zolang ze nog goed zijn. Zie [Voedsel bewaren zonder stroom](/app/gids/voedsel-bewaren/).
+
+Bron: [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
+
 ## Voorraad zonder koeling: wat je wel en niet eet
 
 - Commercieel ingeblikt voedsel kun je zonder opwarmen uit het blik eten.
@@ -200,94 +195,13 @@ Bron: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/local
 
 Bron: [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 
-## Koken zonder stroom: de opties
-
-Onthoud dit onderscheid: sommige toestellen mogen binnen, andere alleen buiten.
-
-| Toestel | Binnen of buiten | Waarvoor |
-| --- | --- | --- |
-| Gasfornuis op het aardgasnet | binnen, als het zonder stroom werkt | gewoon koken |
-| Réchaud met theelichtje | binnen | eten opwarmen, bijvoorbeeld kant-en-klare soep |
-| Fonduestel met brandpasta | binnen | kleine hoeveelheden aan de kook brengen |
-| Kaarsenwarmer, chafing dish, fonduepan | binnen | opwarmen |
-| Gasbrander die toegelaten is voor binnen | binnen | koken |
-| Open haard | binnen | koken |
-| Kampeerbrander met gaspatroon | alleen buiten | kleine maaltijden |
-| Gas- of houtskoolbarbecue | alleen buiten, op een terras of balkon | koken |
-
-**Regels voor binnen**
-
-- Gebruik binnen alleen toestellen die daarvoor zijn toegelaten. Ze hebben speciale beveiligingen.
-- Let op met open vuur binnen. Als er te weinig zuurstof is, ontstaat koolstofmonoxide (CO). CO-vergiftiging is levensgevaarlijk.
-- Hang geteste en toegelaten CO-melders op.
-- Verlucht regelmatig.
-
-**Regels voor buiten**
-
-- Gebruik barbecue en kampeerbrander niet in de woning: er is verstikkingsgevaar.
-- Gebruik barbecues en kampeerbranders alleen buiten, minstens 6 meter van ramen.
-- Haal een barbecue niet in huis om te verwarmen. De smeulende kolen geven veel CO vrij, zelfs met een open garagepoort.
-- Gebruik geen gasfornuis of oven om je huis te verwarmen.
-
-**Brandstof sparen.** Kies voedsel dat met weinig energie gaart, zodat je brandstof langer meegaat, en voedsel dat je koud kunt eten. Print of schrijf vooraf recepten met houdbaar eten op: zonder internet kun je ze niet meer opzoeken.
-
-**Als stroom beperkt is maar niet weg.** Gebruik bij elektriciteitsschaarste zo weinig mogelijk kookplaten, de microgolfoven in plaats van de gewone oven, en elektrische toestellen bij voorkeur na 22 uur.
-
-Meer over CO vind je in de gids over warmte en koelte.
-
-Bron: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Antigifcentrum: CO-vergiftiging voorkomen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Nationaal Crisiscentrum: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [Denk vooruit: informatieboekje](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## Per woning
-
-- **Appartement zonder terras of balkon.** Je hebt geen veilige plek voor een barbecue of kampeerbrander. Reken op voedsel dat je koud eet en op toestellen die binnen toegelaten zijn, zoals een réchaud of fondueset.
-- **Appartement met balkon.** Een gas- of houtskoolbarbecue kan op het balkon. Hou afstand van ramen en deuren.
-- **Huis met tuin.** Kook buiten, ver van ramen, deuren en een aangebouwde garage.
-- **Huis met gasfornuis.** Kan vaak gewoon blijven werken. Gebruik het niet om te verwarmen.
-
-Bron: [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
-
 ## Voedselveiligheid zonder kraanwater
 
-- Was je handen met zeep en schoon water voor, tijdens en na het bereiden van voedsel en voor het eten. Is er geen zeep en water, gebruik dan handgel met minstens 60 procent alcohol. Zie de gids over hygiëne.
-- Was voedsel en afwas alleen met veilig water. Behandel water van onzekere kwaliteit eerst. Zie de gids over water.
+- Was je handen met zeep en schoon water voor, tijdens en na het bereiden van voedsel en voor het eten. Is er geen zeep en water, gebruik dan handgel met minstens 60 procent alcohol. Zie [Hygiëne en sanitair zonder kraanwater](/app/gids/hygiene-en-sanitair/).
+- Was voedsel en afwas alleen met veilig water. Behandel water van onzekere kwaliteit eerst. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
 - Gebruik geen water uit overstromingen, radiatoren of de centrale verwarming.
 
 Bron: [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
-
-## Babyvoeding
-
-**Flesvoeding**
-
-- Gebruik liefst kant-en-klare flesvoeding. Moet je poeder aanmaken, gebruik dan flessenwater, of gekookt water als laatste uitweg.
-- Maak geen babyvoeding met onveilig water.
-- Geopende flesvoeding die meer dan 2 uur op 4 °C of warmer in de koelkast stond, gooi je weg.
-- Voorzie bij een aangekondigde onderbreking thermosflessen met warm water, bijvoorbeeld voor babyflesjes.
-- Blijf babyflesjes steriliseren, ook bij een kookadvies.
-
-**Wat in de voorraad hoort**
-
-- Een reservevoorraad babyvoeding en poeder voor flesvoeding.
-- Flesjes.
-- Pap, havermout en babyvoeding.
-
-**Borstvoeding.** Wie borstvoeding geeft, heeft meer water nodig.
-
-Bron: [Ready.gov: Food](https://www.ready.gov/food) · [Ready.gov: Water](https://www.ready.gov/water) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [Nationaal Crisiscentrum: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [VRT NWS: kookadvies De Watergroep](https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Bij een lange onderbreking
-
-De tijdsgrenzen op een rij:
-
-| Moment | Wat je doet |
-| --- | --- |
-| Eerste uren | hou koelkast en diepvries dicht; een onderbreking van 3 à 4 uur laat diepvriesvoedsel niet ontdooien |
-| Na ongeveer 4 uur | de koelkast houdt voedsel niet langer veilig koel; leg bederfbaar voedsel in een koelbox met ijs |
-| Na 24 tot 36 uur | een gesloten diepvries houdt het niet langer, een halfvolle diepvries al eerder |
-| Daarna | eet uit je houdbare voorraad; kook buiten of op een toestel dat binnen toegelaten is |
-
-Is er te weinig voedsel: wees spaarzaam en zorg dat kinderen en ouderen voldoende voedzaam eten hebben.
-
-Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [Nationaal Crisiscentrum: Verstoring van de voedselbevoorrading](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-voedselbevoorrading) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
 ## Als de stroom terugkomt
 
@@ -296,3 +210,13 @@ Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscent
 - Vul je noodvoorraad opnieuw aan.
 
 Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [Nationaal Crisiscentrum: OFF ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
+
+## Vooraf klaarleggen
+
+- Een zak ijsblokjes in de diepvries. Zo kun je achteraf controleren of het eten ontdooid is geweest.
+- Plastic flessen water in de diepvries. Ze werken als koelelementen, en als het ijs gesmolten is, drink je het water. Vul ze niet tot de rand, anders barsten ze.
+- Een koelbox, en een thermometer voor koelkast en diepvries.
+- Weet je dat de stroom uitvalt: eten dat je koud kunt eten en thermosflessen met heet water.
+- Een voorraad die geen koeling nodig heeft. Zie [Noodvoorraad: water en voedsel voor 72 uur en langer](/app/gids/noodvoorraad/).
+
+Bron: [Nationaal Crisiscentrum: Verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [Nationaal Crisiscentrum: OFF ON, tips bij elektriciteitsschaarste](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)

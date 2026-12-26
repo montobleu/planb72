@@ -65,7 +65,7 @@ Quelle: [IFE Core Group: Supporting infants dependent on artificial feeding](htt
 - **Honig** vor 1 Jahr.
 - **Ein zubereitetes Fläschchen oder ein Becher, der schon zwei Stunden steht.**
 
-Ist die Milch aufgebraucht, suchen Sie noch am selben Tag Hilfe: bei anderen Eltern, einer Apotheke, der Entbindungsstation eines Krankenhauses, einer Hebamme, bei Kaleido oder der Gemeinde.
+Ist die Milch aufgebraucht, suchen Sie noch am selben Tag Hilfe: bei anderen Eltern, einer Apotheke, der Entbindungsstation eines Krankenhauses oder einer Hebamme.
 
 Quelle: [FDA: Do not make or feed homemade infant formula](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-parents-and-caregivers-not-make-or-feed-homemade-infant-formula-infants) · [Kind en Gezin: Flesvoeding](https://publicaties.vlaanderen.be/view-file/56440) · [IFE Core Group: Supporting infants dependent on artificial feeding](https://ennonline.net/sites/default/files/Supporting-Infants-Dependent-on-Artificial-Feeding-during-emergencies-%28ENGLISH%29.pdf) · [CDC: Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
 
@@ -95,7 +95,7 @@ Das geht auch Wochen nach dem Abstillen, manchmal noch später. Die erste Milch 
 4. Geben Sie in der Zwischenzeit die übliche Menge Säuglingsnahrung, am besten mit einem Becher. Mit einem dünnen Schlauch entlang der Brustwarze trinkt das Baby Milch, während es saugt.
 5. Verringern Sie die Säuglingsnahrung erst, wenn es jeden Tag genug nasse Windeln gibt und das Gewicht steigt. Lassen Sie das Baby mindestens jede Woche wiegen.
 
-Eine Hebamme oder Stillberaterin erhöht die Aussicht auf Erfolg deutlich. Fragen Sie in Ihrer Nachbarschaft, bei Kaleido oder in einem Krankenhaus.
+Eine Hebamme oder Stillberaterin erhöht die Aussicht auf Erfolg deutlich. Fragen Sie in Ihrer Nachbarschaft oder in einem Krankenhaus.
 
 Quelle: [CDC: Relactation](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/relactation/index.html) · [HSE: Relactation](https://www.hse.ie/babies-children/breastfeeding/common-challenges/relactation/)
 
@@ -113,7 +113,7 @@ Pulver ist nicht steril. Heißes Wasser tötet die Keime, die darin sein können
 
 Wasser mit 70 °C ist am wichtigsten für Babys unter 2 Monaten, Frühgeborene und Babys mit schwacher Abwehr.
 
-**Kein Feuer und kein Strom?** In dieser Reihenfolge: trinkfertige flüssige Nahrung, dann Pulver mit Flaschenwasser, dann Pulver mit Wasser, das Sie 1 Minute gekocht haben. Wasser, das Sie nur mit Chlor desinfizieren konnten, ist die letzte Wahl. Siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/). Kochen Sie einmal am Tag Wasser und bewahren Sie es heiß in einer sauberen Thermosflasche auf. Nehmen Sie Pulver und Wasser getrennt mit und mischen Sie erst im letzten Moment.
+**Kein Feuer und kein Strom?** In dieser Reihenfolge: trinkfertige flüssige Nahrung, dann Pulver mit Flaschenwasser, dann Pulver mit Wasser, das Sie mindestens 5 Minuten gekocht haben. Wasser, das Sie nur mit Chlor desinfizieren konnten, ist die letzte Wahl. Siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/). Kochen Sie einmal am Tag Wasser und bewahren Sie es heiß in einer sauberen Thermosflasche auf. Nehmen Sie Pulver und Wasser getrennt mit und mischen Sie erst im letzten Moment.
 
 **Richtmenge pro Tag:**
 

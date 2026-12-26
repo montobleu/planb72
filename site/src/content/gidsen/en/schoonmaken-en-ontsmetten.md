@@ -14,6 +14,8 @@ bronnen:
     url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
   - naam: "CDC: Cholera, Infection Control"
     url: "https://www.cdc.gov/cholera/hcp/infection-control/"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
   - naam: "CDC: Chlorine"
     url: "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html"
   - naam: "Hesperian: How to Take Care of a Sick Person"
@@ -60,7 +62,7 @@ Use ordinary bleach without fragrance and without added detergent. The amounts a
 | --- | --- | --- |
 | Worktop and dishes after a flood | 4 ml, a small teaspoon | after washing, leave to dry |
 | Undamaged tins, hard floors after a flood | 13 ml, a large tablespoon | after washing, leave to dry |
-| Handles, toilet, table when someone is ill | 20 ml, 4 teaspoons | keep wet for at least 1 minute |
+| Handles, toilet, table when someone is ill | 20 ml, 4 teaspoons | keep wet for at least 1 minute, with vomiting or diarrhoea 5 minutes |
 | Toilet, floor, linen and kitchen with cholera | 40 ml | see the guide on infectious diseases |
 | Mould on hard surfaces | 63 ml | with a window open, wearing gloves |
 | Vomit and stools with cholera | strong solution: 2 parts bleach to 3 parts water | pour over, leave briefly, then clear up |
@@ -108,14 +110,14 @@ Source: [CDC: Chlorine](https://www.cdc.gov/chemical-emergencies/chemical-fact-s
 2. Put paper, an old cloth, sand or sawdust on the mess and scoop everything up, from the outside in.
 3. Put it in a bag, tie it shut and put a second bag around it.
 4. Wash the spot with soap and water.
-5. Disinfect with 20 ml of bleach per litre and keep wet for at least 1 minute.
+5. Disinfect with 20 ml of bleach per litre and keep wet for at least 5 minutes. Then wash once more with soap and warm water.
 6. Take off the gloves without touching the outside, and wash your hands with soap.
 
 **Mattress or armchair:** scoop up, dab with soapy water, dry in the sun. Then put a plastic cover under the sheet.
 
 **After a flood,** treat everything that got wet as dirty. Throw away mattresses, cardboard, wooden chopping boards and baby teats. Wash hard items and disinfect them. Wear boots, gloves and eye protection.
 
-Source: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html)
+Source: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
 ## Washing clothes without a machine
 

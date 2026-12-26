@@ -12,8 +12,6 @@ bronnen:
     url: "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice"
   - naam: "Peace Corps: Improved Cookstoves Handbook"
     url: "https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf"
-  - naam: "West Sussex County Council: DIY thermal cookers"
-    url: "https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers"
   - naam: "Health Canada: Lectins in dry legumes"
     url: "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html"
   - naam: "University of Alaska Fairbanks: Beans, Peas and Lentils"
@@ -24,12 +22,12 @@ bronnen:
     url: "https://parks.canada.ca/culture/gourmand-gourmet/recette-recipe66"
 ---
 
-Met een pan, een deksel en een klein vuur maak je volwaardige maaltijden uit de kast. Deze gids kiest gerechten die weinig water en brandstof vragen. Kies eerst een veilig kooktoestel en een veilige plek: kook nooit binnen op een barbecue of kampvuur. Zie [Voedsel zonder stroom](/app/gids/voedsel-zonder-stroom/). Voor wat je in huis haalt, zie [Noodvoorraad: water en voedsel voor 72 uur en langer](/app/gids/noodvoorraad/).
+Met een pan, een deksel en een klein vuur maak je volwaardige maaltijden uit de kast. Deze gids kiest gerechten die weinig water en brandstof vragen. Kies eerst een veilig kooktoestel en een veilige plek: kook nooit binnen op een barbecue of kampvuur. Alle manieren staan in [Koken zonder stroom](/app/gids/koken-zonder-stroom/). Voor wat je in huis haalt, zie [Noodvoorraad: water en voedsel voor 72 uur en langer](/app/gids/noodvoorraad/).
 
 ## Zo spaar je water en brandstof
 
 - Reken per liter water die je aan de kook brengt op ongeveer 15 g gas of 30 g spiritus. Wind en een pan zonder deksel maken dat snel veel meer.
-- Kook altijd met een deksel, in een brede pan, uit de wind, met een vlam die niet langs de pan omhoogkomt.
+- Kook altijd met een deksel, in een brede pan en uit de wind. Meer manieren om brandstof te sparen staan in [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
 - Week wat kan weken: pasta, rijst en peulvruchten garen dan sneller.
 - Zet het vuur uit zodra het kan. Couscous gaart buiten het vuur, onder het deksel.
 - Kook één keer per dag een grote pan voor iedereen, liefst samen met de buren.
@@ -39,31 +37,6 @@ Met een pan, een deksel en een klein vuur maak je volwaardige maaltijden uit de 
 Een kopje in deze gids is 250 ml. Alle gerechten zijn voor vier personen, tenzij anders vermeld.
 
 Bron: [Bushwalk.com: Stove efficiency](https://faq.bushwalk.com/FAQ_Efficiency.htm) · [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice)
-
-## De hooikist: garen zonder vuur
-
-Een hooikist is een kist, doos of koelbox vol isolatie. Je brengt het eten aan de kook en laat het daarin verder garen. Dat spaart het grootste deel van de brandstof bij gerechten met een lange kooktijd.
-
-<svg viewBox="0 0 560 220" role="img" aria-label="Doorsnede van een hooikist: een volle pan met deksel, aan alle kanten en bovenaan omringd door isolatie, in een gesloten kist." style="max-width:32rem;width:100%;height:auto" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" font-family="inherit" font-size="14"><path d="M36 62V204H242V62"/><path d="M28 50H250V62H28Z"/><path d="M52 75l8 6l8 -6"/><path d="M80 75l8 6l8 -6"/><path d="M110 75l8 6l8 -6"/><path d="M140 75l8 6l8 -6"/><path d="M170 75l8 6l8 -6"/><path d="M200 75l8 6l8 -6"/><path d="M48 105l8 6l8 -6"/><path d="M48 130l8 6l8 -6"/><path d="M48 155l8 6l8 -6"/><path d="M214 105l8 6l8 -6"/><path d="M214 130l8 6l8 -6"/><path d="M214 155l8 6l8 -6"/><path d="M52 185l8 6l8 -6"/><path d="M82 185l8 6l8 -6"/><path d="M112 185l8 6l8 -6"/><path d="M142 185l8 6l8 -6"/><path d="M172 185l8 6l8 -6"/><path d="M202 185l8 6l8 -6"/><path d="M84 108H194V170H84Z"/><path d="M78 108H200M130 108V100H148V108M84 122H194"/><path d="M250 56H285M230 110H285M190 150H285"/><text x="290" y="61" text-anchor="start" fill="currentColor" stroke="none">deksel van de kist</text><text x="290" y="114" text-anchor="start" fill="currentColor" stroke="none">isolatie, ook onder en boven</text><text x="290" y="154" text-anchor="start" fill="currentColor" stroke="none">volle pan, deksel erop</text></svg>
-
-1. Neem een stevige pan met goed sluitend deksel. Vul ze zo vol mogelijk: een halfvolle pan koelt te snel af.
-2. Leg onderaan, rondom en bovenop een dikke laag isolatie: hooi, stro, dekens, kussens of een slaapzak.
-3. Laat het gerecht stevig doorkoken, zie de tabel. Zet de pan meteen in de kist en sluit.
-4. Open de kist niet tussendoor. Deed je dat toch, breng de pan dan eerst weer aan de kook.
-5. Breng het gerecht opnieuw aan de kook voor je het opdient als het niet meer dampend heet is.
-
-| Gerecht | Op het vuur | Daarna in de kist |
-| --- | --- | --- |
-| Rijst | 8 minuten | 25 minuten |
-| Pasta | 5 minuten | 20 minuten |
-| Groentestoofpot | 10 minuten | 30 minuten |
-| Stoofpot met kip | 20 minuten | 35 minuten |
-| Stoofpot met rundvlees | 1 uur 10 minuten | 50 minuten |
-| Geweekte bonen | 1 uur 30 minuten | 3 uur |
-
-Laat eten hoogstens 4 uur in de kist. Heb je een keukenthermometer: het mag niet langer dan 2 uur onder 61 °C zitten.
-
-Bron: [Peace Corps: Improved Cookstoves Handbook](https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf) · [West Sussex County Council: DIY thermal cookers](https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers)
 
 ## Droge bonen: altijd weken en hard koken
 
@@ -135,6 +108,8 @@ Bron: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/doc
 Bron: [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf)
 
 ## Langer garen, met de hooikist
+
+Een hooikist is een doos vol dekens of stro waarin een pan verder gaart zonder vuur. Hoe je ze maakt, en hoelang elk gerecht erin moet, staat in [Koken zonder stroom](/app/gids/koken-zonder-stroom/). Geen kist? Laat de pan dan zacht verder koken.
 
 **14. Rijst met bonen.** Kook 2 kopjes witte rijst 8 minuten in 4 kopjes water met een bouillonblokje. Roer er 2 blikken bonen door, breng opnieuw aan de kook en zet 25 minuten in de kist.
 

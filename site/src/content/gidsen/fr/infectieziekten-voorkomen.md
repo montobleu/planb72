@@ -50,7 +50,7 @@ Après une catastrophe, les gens tombent malades à cause d'eau souillée, d'une
 3. Tenez les excréments loin de l'eau, de la nourriture et des mouches.
 4. Chauffez les aliments à cœur, mangez-les chauds et ne gardez pas de restes sans réfrigération.
 5. Ouvrez les fenêtres de deux côtés, 5 à 10 minutes chaque heure si vous êtes nombreux.
-6. Faites mettre vos vaccins à jour avant une crise. Emportez votre carte de vaccination dans votre sac d'évacuation.
+6. Faites mettre vos vaccins à jour avant une crise.
 
 Une personne qui a la diarrhée ou qui vomit ne cuisine pas pour les autres jusqu'à 48 heures après les derniers symptômes. Le gel pour les mains agit mal contre le norovirus : lavez-vous alors à l'eau et au savon.
 
@@ -137,7 +137,7 @@ Le choléra est très rare en Belgique, mais peut apparaître là où les égout
 
 1. Commencez tout de suite les SRO et continuez, aussi la nuit.
 2. Allez le plus vite possible à l'hôpital : les cas graves ont besoin d'une perfusion.
-3. Signalez le cas à un médecin ou à votre commune, pour que d'autres soient avertis.
+3. Prévenez les voisins et ceux qui boivent la même eau, et dites-le à un médecin.
 4. Recueillez les selles et les vomissures dans un seau. Versez dessus, en plein air, une solution forte, 2 parts d'eau de Javel pour 3 parts d'eau, et enterrez loin de l'eau.
 5. Désinfectez les toilettes, le sol, la cuisine et le linge avec 40 ml d'eau de Javel par litre.
 6. Ne buvez et ne cuisinez qu'avec de l'eau bouillie ou désinfectée. Une personne contaminée peut répandre des microbes jusqu'à 10 jours, même sans symptômes.
@@ -189,6 +189,6 @@ Dans un centre d'accueil ou chez des voisins qui se regroupent, la contagion va 
 - Demandez à chaque nouvel arrivant s'il a de la fièvre, de la diarrhée, une éruption ou de la toux, sans accuser.
 - Décidez à l'avance quelle pièce devient la chambre des malades.
 - Notez qui est tombé malade, quand et avec quels symptômes. Si plusieurs personnes tombent malades le même jour après le même repas ou avec l'eau du même tonneau, ne les utilisez plus.
-- Signalez un groupe de malades à un médecin ou à la commune.
+- Dites-le à un médecin si plusieurs personnes tombent malades en même temps.
 
 Source : [WHO: Cholera](https://www.who.int/news-room/fact-sheets/detail/cholera) · [WHO: Measles](https://www.who.int/news-room/fact-sheets/detail/measles) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)

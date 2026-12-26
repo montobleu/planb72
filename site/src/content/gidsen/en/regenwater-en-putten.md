@@ -2,7 +2,7 @@
 titel: "Rainwater and wells"
 module: vaardigheden
 volgorde: 13
-kort: "Collecting rainwater, using the household rainwater tank without power, building a filter, judging wells and springs, carrying and storing water."
+kort: "Collecting rainwater, using the household rainwater tank without power, building a filter, judging wells and springs."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -26,8 +26,6 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
   - naam: "Ondernemersplein (Netherlands): Working in confined spaces"
     url: "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/"
-  - naam: "CDC: How to Create an Emergency Water Supply"
-    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +43,7 @@ Water from the sky, a well or a stream is not drinking water until you have trea
 | Spring, stream, pond | Cleaning, toilet | Filter and boil |
 | Water that smells of fuel or chemicals, or has a strange colour | Nothing | Never |
 
-**Boiling for at least 5 minutes kills germs, but does not remove fuel, pesticides, nitrate or heavy metals.** All the ways to purify water are in [Water](/en/app/gids/water/).
+**Boiling for at least 5 minutes kills germs, but does not remove fuel, pesticides, nitrate or heavy metals.** All the ways to purify water are in [Water](/en/app/gids/water/). It also explains how to carry and store water.
 
 Never give water you do not trust to babies, pregnant women or sick people while there is still bottled water. They fall ill from it soonest.
 
@@ -75,6 +73,7 @@ Water from a roof carries bird droppings, dust and bacteria, and sometimes lead,
 3. **Collect in a sturdy barrel** on flat, firm ground. A full barrel of 200 litres weighs more than 200 kg and must not be able to tip over.
 4. **Cover the barrel** with a lid or fine mesh. That keeps out leaves, animals, children and mosquitoes. If you cannot, empty the barrel at least every 10 days.
 5. Draw water from a tap a few centimetres above the bottom. That leaves the sediment where it is.
+6. Empty the barrel and hoses before it freezes.
 
 If you eat the vegetables raw, water them with drinkable water and not with water from the roof.
 
@@ -109,7 +108,7 @@ Source: [Vlaanderen.be: Connecting rainwater safely](https://www.vlaanderen.be/b
 
 A home-made filter makes water clear and removes smells. **It does not make it safe.** Always boil the water afterwards.
 
-**First let cloudy water settle**, from a few hours to 12 hours, and carefully pour off the clear part. Often that is already enough.
+**First let cloudy water settle**, from a few hours to 12 hours, and carefully pour off the clear part. Often it is then already clear enough to boil.
 
 **What you need:** a plastic bottle of 1.5 or 2 litres or a bucket with small holes, a clean cloth, sand, gravel and charcoal from your own wood fire. Do not use briquettes or ash.
 
@@ -136,7 +135,7 @@ Well water can be contaminated without you seeing, smelling or tasting it.
 - it has been under water;
 - the water turns cloudy after rain.
 
-**If you drink from it in normal times**, have the water tested before first use, then at least every ten years and preferably every year. Do so after a flood as well. In Flanders only a recognised drilling company may drill a new well.
+**If you drink from it in normal times**, have the water tested every year, and after a flood as well. Then you know where you stand in a crisis.
 
 **After a flood**
 
@@ -161,33 +160,3 @@ Source: [VMM: Have your well water tested](https://publicaties.vlaanderen.be/vie
 **A hole in the bank.** If the water is muddy, dig a hole about one metre from the edge until water seeps into it. The soil holds back the coarse dirt. Empty the hole a few times until the water turns clear, and then boil it. Do not dig a deep hole in sand: the walls collapse.
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Carrying water
-
-One litre weighs one kilo. Spread the weight and rather walk twice.
-
-| Method | When |
-| --- | --- |
-| Wheelbarrow, cart or bicycle with panniers | Best choice for more than 20 litres |
-| Two jerrycans of 10 litres, one in each hand | Short distance, stairs |
-| Rucksack with bottles or a water bag, close to your back | Longer distance |
-| Bucket with a clean bag inside, tied shut | Makeshift solution, spills less |
-
-- Use only containers that never held chemicals, fuel or cleaning products.
-- **Mark them:** "drinking" and "not for drinking". Do not mix them up.
-- Close every container while carrying it and keep hands and cups out of the water.
-- Put heavy containers at the bottom and tie them down.
-
-Source: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
-
-## Storing
-
-1. Wash the container with washing-up liquid, rinse it and disinfect it as described in [Water](/en/app/gids/water/).
-2. Choose a container with a narrow neck and a good cap, so that you can pour instead of scoop.
-3. Write the date on it and keep it cool and dark, away from fuel and paint.
-4. Drink water you collected and boiled yourself as soon as possible, preferably within a day. Otherwise boil it again.
-5. Replace stored tap water every six months.
-
-**In frost:** do not fill containers to the brim. Stand a jerrycan outside upside down, with the cap closed tightly. Water freezes from top to bottom, so the opening stays free longest. Empty barrels and hoses before winter.
-
-Source: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

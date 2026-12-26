@@ -2,22 +2,14 @@
 titel: "Fischen und Wild"
 module: vaardigheden
 volgorde: 12
-kort: "Fischen mit einfachem Material, Muscheln und ihre Gefahren, Fisch, Geflügel und Wild ausnehmen, sicher garen und haltbar machen, Krankheiten erkennen und was das Gesetz erlaubt."
+kort: "Fischen mit einfachem Material, Muscheln und ihre Gefahren, Fisch, Geflügel und Wild ausnehmen, sicher garen und Krankheiten erkennen."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be: Angelschein"
     url: "https://www.vlaanderen.be/visverlof"
-  - naam: "Natuur en Bos: Regelung der öffentlichen Fischerei"
-    url: "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf"
-  - naam: "Wallonie.be: Angelschein für die offenen Gewässer der Wallonie"
-    url: "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie"
-  - naam: "VLIZ, De Grote Rede: Was auf See erlaubt ist und was nicht"
-    url: "https://vliz.be/imisdocs/publications/137309.pdf"
   - naam: "Vlaanderen.be: Jagdschein und Jagderlaubnis"
     url: "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning"
-  - naam: "Vlaamse Codex: Erlass über die Jagdbedingungen"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157"
   - naam: "US Army FM 21-76 Survival Manual"
     url: "https://archive.org/details/fm-21-76-survival-manual"
   - naam: "US Army ATP 3-50.21 Survival"
@@ -34,21 +26,13 @@ bronnen:
     url: "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose"
   - naam: "Sciensano: Echinokokkose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
+  - naam: "Ready.gov: food"
+    url: "https://www.ready.gov/food"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-## Was erlaubt ist und was nicht
-
-- **Fischen in öffentlichen Binnengewässern** ist in Flandern nur mit einem Angelschein erlaubt. Es gelten Mindestmaße, Schonzeiten und eine Höchstmenge an Fisch, die Sie behalten dürfen. In der Wallonie brauchen Sie einen wallonischen Schein.
-- **Fischen im Meer mit der Angel** von der Küste aus ist ohne Angelschein erlaubt, mit Regeln zu Ort, Art und Menge.
-- **Muscheln und Austern** von Buhnen und Hafenmauern zu holen ist verboten.
-- **Jagen** ist nur mit einem Jagdschein erlaubt, nach einer Prüfung und mit einer Versicherung, in der Saison und auf Gelände, wo Sie das Jagdrecht haben.
-- **Wildern und das Legen von Schlingen sind verboten.** Fallen mit Federn dürfen Sie nicht benutzen und nicht einmal zu Hause haben. Dieser Ratgeber erklärt nicht, wie man Tiere fängt.
-
-Eine Katastrophe setzt diese Regeln nicht außer Kraft, es sei denn, die Behörden sagen es. Verlassen Sie sich beim Essen auf einen Vorrat: siehe [Notvorrat](/de/app/gids/noodvoorraad/). Fisch und Wild sind höchstens eine Ergänzung, denn der Fang kostet oft mehr Energie, als er bringt.
-
-Quelle: [Vlaanderen.be: Angelschein](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Regelung der öffentlichen Fischerei](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be: Angelschein für die offenen Gewässer der Wallonie](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede: Was auf See erlaubt ist und was nicht](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Jagdschein und Jagderlaubnis](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Erlass über die Jagdbedingungen](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
+Fisch und Wild sind höchstens eine Ergänzung zu Ihrem Vorrat: Der Fang kostet oft mehr Energie, als er bringt. Beginnen Sie mit dem, was Sie im Haus haben, siehe [Notvorrat: Wasser und Lebensmittel für 72 Stunden und länger](/de/app/gids/noodvoorraad/), und gehen Sie fischen, wenn das Wasser nah ist und Sie Zeit haben.
 
 ## Fischen mit einfachem Material
 
@@ -59,7 +43,7 @@ Quelle: [Vlaanderen.be: Angelschein](https://www.vlaanderen.be/visverlof) · [Na
 - **Gewicht:** eine Schraubenmutter oder ein Steinchen, eine Handbreit über dem Haken.
 - **Schwimmer:** ein Korken oder trockener Zweig.
 - **Rute:** 2 bis 3 m lang, biegsam.
-- **Köder:** Würmer aus feuchter Erde, Insekten, Brot. Kunstköder sind das ganze Jahr erlaubt. Lebende und tote Köderfische sind in Flandern einen Teil des Frühjahrs verboten.
+- **Köder:** Würmer aus feuchter Erde, Insekten, Brot.
 
 **Wo und wann**
 
@@ -79,7 +63,7 @@ Wickeln Sie eine Schnur nie um die Hand. Nehmen Sie jemanden mit und setzen Sie 
 
 **Nicht fischen** in Wasser bei Fabriken, Einleitungen, Deponien oder in stehendem Wasser mit blaugrünem Belag, und nicht nach einem Leck oder einer Überschwemmung. Kochen entfernt keine chemischen Stoffe.
 
-Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Natuur en Bos: Regelung der öffentlichen Fischerei](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Ist dieser Fisch noch gut?
 
@@ -120,7 +104,7 @@ Muscheln von Buhnen und Hafenmauern an der belgischen Küste enthalten zu viele 
 
 **Zeichen von Algengift:** Kribbeln oder Taubheit in Gesicht, Lippen, Zunge und Fingern, meist nach 30 bis 60 Minuten, manchmal erst nach einigen Stunden. Danach können Erbrechen, Lähmung und Atemnot folgen. **Rufen Sie 112.** Kommt der Anruf nicht durch, bringen Sie die Person sofort in ein Krankenhaus und achten Sie auf die Atmung. Setzt sie aus, beginnen Sie mit der [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Quelle: [VRT NWS: Wilde Muscheln essen ist keine gute Idee](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [VLIZ, De Grote Rede: Was auf See erlaubt ist und was nicht](https://vliz.be/imisdocs/publications/137309.pdf) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Quelle: [VRT NWS: Wilde Muscheln essen ist keine gute Idee](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Krankheiten: was Sie nicht anfassen
 
@@ -138,7 +122,7 @@ Quelle: [FASNK: Empfehlungen bei Vogelgrippe in der Wildfauna](https://favv-afsc
 
 ## Wild und Geflügel ausnehmen
 
-Dies gilt für Tiere, die Sie rechtmäßig bekommen haben, etwa von einem Jäger, oder für Ihre eigenen Hühner und Kaninchen.
+Dies gilt für ein Tier, das Sie von einem Jäger bekommen, und für Ihre eigenen Hühner und Kaninchen. Wie Sie ein Huhn oder Kaninchen schlachten, steht in [Hühner und Kleinvieh](/de/app/gids/kippen-en-kleinvee/).
 
 **Bevor Sie beginnen**
 
@@ -170,17 +154,18 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 ## Garen und haltbar machen
 
 - **Garen Sie Wild bis in den Kern auf über 80 °C.** Ohne Thermometer: kein rosa Fleisch, klarer Saft und Fleisch, das sich vom Knochen löst. Schmoren oder Kochen ist am sichersten, und Sie trinken den Sud mit.
-- Essen Sie es am selben Tag. Erhitzen Sie Reste jeden Tag neu, bis sie brodeln.
+- Essen Sie es am selben Tag. Reste, die 2 Stunden oder länger nicht gekühlt waren, werfen Sie weg.
+- **Mehr, als Sie essen können?** Garen Sie alles sofort und teilen Sie mit den Nachbarn. Bei Frost können Sie Fleisch draußen in einer geschlossenen Kiste einfrieren lassen. Das macht haltbar, tötet aber keine Krankheitserreger.
+- **Rohes Fleisch zu trocknen, kalt zu räuchern oder zu salzen ist nicht sicher.** Wie Sie Fleisch trocknen, nachdem Sie es zuerst erhitzt haben, steht in [Lebensmittel ohne Strom haltbar machen](/de/app/gids/voedsel-bewaren/).
+- Fleisch von Wildschwein oder kranken Tieren wird durch keine Art der Haltbarmachung sicher.
+- Riecht Fleisch sauer, fühlt es sich klebrig an oder schimmelt es, werfen Sie es weg.
 
-**Ohne Kühlschrank haltbar machen**
+Zum Feuer selbst siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
 
-1. **Trocknen:** Schneiden Sie mageres Fleisch mit der Faser in Streifen von 6 mm. Hängen Sie sie in Sonne und Wind, einzeln und gegen Fliegen abgedeckt, bis sie trocken und brüchig sind.
-2. **Räuchern:** Hängen Sie dünne Scheiben ohne Fett etwa 60 cm über schwelendes Laubholz, unter eine Plane. Verwenden Sie kein harziges Holz oder Nadelholz. Eine Nacht Räuchern hält etwa eine Woche, zwei volle Tage zwei bis vier Wochen. Tun Sie das draußen: Im Haus entsteht Kohlenmonoxid.
-3. **Salzen:** Legen Sie das Fleisch ganz in starkes Salzwasser oder reiben Sie es dick mit Salz ein. Spülen Sie das Salz vor dem Kochen ab.
-4. **Einfrieren** in der Winterluft macht haltbar, tötet aber keine Krankheitserreger.
+Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose) · [Ready.gov: food](https://www.ready.gov/food)
 
-Trocknen, Räuchern und Salzen machen Fleisch von Wildschwein oder kranken Tieren **nicht** sicher. Riecht das Fleisch sauer, fühlt es sich klebrig an oder schimmelt es, werfen Sie es weg.
+## Vorab bereitlegen
 
-Zum Kochen ohne Strom siehe [Lebensmittel ohne Strom](/de/app/gids/voedsel-zonder-stroom/).
+Legen Sie Schnur, Haken, Gewichte und ein Messer zusammen und lernen Sie fischen, bevor Sie es brauchen. In normalen Zeiten brauchen Sie dafür einen Fischereischein und zum Jagen einen Jagdschein. Schlingen zu legen ist verboten, und dieser Ratgeber erklärt es nicht.
 
-Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose)
+Quelle: [Vlaanderen.be: Angelschein](https://www.vlaanderen.be/visverlof) · [Vlaanderen.be: Jagdschein und Jagderlaubnis](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning)

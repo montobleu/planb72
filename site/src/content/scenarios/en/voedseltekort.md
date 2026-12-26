@@ -22,54 +22,46 @@ origineel_datum: "2026-12-26"
 datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: failure of the food supply"
-    url: https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply
+    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply"
   - naam: "Ernährungsvorsorge: Notvorrat"
-    url: https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/
+    url: "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/"
   - naam: "National Crisis Center: an emergency kit at home"
-    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
   - naam: "Ready.gov: food"
-    url: https://www.ready.gov/food
+    url: "https://www.ready.gov/food"
   - naam: "National Crisis Center: a plan in your neighbourhood"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club"
   - naam: "National Crisis Center: failure of the oil supply"
-    url: https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply
+    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply"
   - naam: "National Crisis Center: a plan for animals"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/animals
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/animals"
   - naam: "FASFC: African swine fever"
-    url: https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest
+    url: "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest"
 ---
 
-## Recognise
+## What stops working
 
 - **Empty shelves, shops open.** Usually people are hoarding or a delivery is late. This often recovers within a few days.
 - **Shops closed.** Without power or payment systems, shops cannot sell, even if they have stock. See [Power cut](/en/app/wat-nu/stroomuitval/).
 - **Long shortage.** Supplies falter because of war, disease in crops or animals, or transport problems. Supplies will return, but for some products it takes longer.
 
-In its worst scenario the National Crisis Center allows for a shortage lasting months. A stock gets you through the first period. After that, sharing and cooperation count.
+A long shortage can last for months. Your stock gets you through the first period. After that, sharing, cooking together and growing your own food count.
 
 Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/)
 
-## Prepare
-
-- Build up a stock for at least 72 hours, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/). Then extend it to 10 days if you have the space.
-- Allow about 2,200 kcal per adult per day.
-- Each time, buy one extra product of what you already eat. Use the oldest first.
-- Also choose food that can be eaten cold, and keep a tin opener that works without power.
-- Keep some cash in small notes at home.
-- Have seeds and pots ready if you have a garden or terrace. Radishes, lettuce and cress grow fastest.
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Ready.gov: food](https://www.ready.gov/food)
-
-## During
-
-### At home
-
-**Day 1: count and plan**
+## First hours
 
 1. Write everything down: product, quantity, shelf life.
 2. Count the water too. Dry pasta, rice and pulses need cooking water and fuel.
 3. Divide the stock by the number of people and days. Plan for 10 days first.
 4. Put the plan up so that everyone knows what is for whom.
+5. If the power is off too, keep the fridge and freezer closed. A closed fridge stays cold for about 4 hours. See [Food without electricity](/en/app/gids/voedsel-zonder-stroom/).
+
+Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Ready.gov: food](https://www.ready.gov/food)
+
+## First days
+
+**Eat in this order**
 
 | Order | What to eat first |
 |---|---|
@@ -88,65 +80,48 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 | Emergency solution | Too little food: limit heavy work, stay warm, keep drinking and give vulnerable people priority |
 
 - Never economise on drinking water. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
-- Cook once a day for everyone. Let rice and pasta finish cooking covered beside the fire, which saves fuel. Always boil dried beans until fully cooked.
+- Cook once a day for everyone. Let rice and pasta finish cooking covered beside the fire, which saves fuel. Always boil dried beans until fully cooked. Ways to cook without mains power are in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 - Throw away prepared food that has been at room temperature for 2 hours or more.
 - Food from an undamaged tin may be eaten cold.
 
-**If the power or network fails.** Keep the fridge and freezer closed: a closed fridge stays cold for about 4 hours. Follow [Food without electricity](/en/app/gids/voedsel-zonder-stroom/). Check the notice board at the town hall or school for where food is being handed out.
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Ready.gov: food](https://www.ready.gov/food)
-
-### Outdoors or on the move
+**Going out for food**
 
 - Go early, in pairs, with a list and cash. Turn back if there is a crush or a fight: no product is worth that. See [Safety and burglary](/en/app/gids/veiligheid-en-inbraak/).
 - Also ask farmers, bakers and markets nearby.
-- Fishing, hunting and foraging have rules and risks. Do not eat anything you do not know, see [Hazards in nature](/en/app/gids/gevaren-in-de-natuur/).
+- Drive only if you know there is something to be had, and bring something back for the neighbours too. Keep food out of sight in the car.
+- Do not eat wild plants you do not know. What is possible is in [Edible plants](/en/app/gids/eetbare-planten/) and [Fishing and game](/en/app/gids/vissen-en-wild/). Do not count on it: it provides little energy.
+
+Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Ready.gov: food](https://www.ready.gov/food) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
+
+## Longer than three days
+
+- **Count again every week** how many days your stock will still last. Cut back early and lightly, not only when it is almost gone. How much each person needs and which deficiencies appear first is in [Nutrition in a long crisis](/en/app/gids/voeding-bij-een-lange-crisis/).
+- **Cook together.** One large pot for a few families saves fuel. A school or company with a kitchen can cook for the whole neighbourhood. See [Organising help in your neighbourhood](/en/app/gids/buurthulp-organiseren/).
+- **Swap** what you have too much of: salt, yeast, fuel, seeds, work.
+- **Sow straight away.** Radishes, lettuce and cress grow fastest, potatoes and beans are the most filling. See [Vegetable garden and seeds](/en/app/gids/moestuin-en-zaden/).
+- **Preserve fresh food** before it goes off, see [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
 
 Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club)
 
-### In the car
-
-- Drive only if you know there is something to be had. Bring shopping back for neighbours, which saves fuel.
-- Keep food out of sight in the car.
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
-
-### At work or at school
-
-- A school or company with a kitchen can cook for the neighbourhood. Offer this to the municipality.
-- Keep water and dry food for one day ready for those who cannot get home.
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club)
-
-### Children
+## Who needs extra help
 
 - Give children priority and fixed mealtimes. They do better on small portions, more often in the day.
 - Breastfeeding: carry on. Anyone breastfeeding eats and drinks extra.
-- Make formula with the amount of powder stated on the packaging and with safe water. If there is no bottled water, boil the water first.
-- If baby formula is running out, ask a pharmacy, GP or hospital for help at once.
-
-Source: [Ready.gov: food](https://www.ready.gov/food) · [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply)
-
-### Vulnerable people
-
+- Make formula with the amount of powder stated on the packaging and with safe water. If there is no bottled water, boil the water for at least 5 minutes.
+- If baby formula is running out, ask a pharmacy, GP or hospital for help at once. See [Feeding a baby in an emergency](/en/app/gids/babyvoeding-in-nood/).
 - Visit older or sick neighbours every day. Check that they have food and drink and can prepare it.
 - With diabetes, kidney disease or an allergy: eat according to your own schedule and ask your doctor or pharmacy how to do that with your stock. See [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club)
-
-### Pets and animals
-
-- Build up a separate stock of feed and water. Do not give pets chocolate, onion or grapes as leftovers.
+- Do not give pets chocolate, onion or grapes as leftovers.
 - For chickens and livestock: do not cut feed suddenly, and do not give kitchen waste to pigs.
 
-Source: [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals) · [FASFC: African swine fever](https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest)
+Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ready.gov: food](https://www.ready.gov/food) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals) · [FASFC: African swine fever](https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest)
 
-## Afterwards
+## When it is over
 
 1. Buy normal quantities after the shortage too. The shelves then fill up faster.
 2. Top up your stock step by step, one product at a time.
 3. Write down what you missed and what was left over. Adjust your stock accordingly.
-4. If you have lost weight or feel weak, eat small portions for the first few days and see your GP.
+4. If you have lost weight or feel weak, eat small portions for the first few days and see your GP. If someone has eaten almost nothing for more than 5 days, first read how to start again safely in [Nutrition in a long crisis](/en/app/gids/voeding-bij-een-lange-crisis/).
 5. Throw away anything you doubt was stored properly.
 
 Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Ready.gov: food](https://www.ready.gov/food)
@@ -161,11 +136,14 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 
 Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ready.gov: food](https://www.ready.gov/food)
 
-## More information
+## Prepare in advance
 
-To read beforehand, or when the internet works:
+- Build up a stock for at least 72 hours, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/). Then extend it to 10 days if you have the space.
+- Allow about 2,200 kcal per adult per day.
+- Each time, buy one extra product of what you already eat. Use the oldest first.
+- Also choose food that can be eaten cold, and keep a tin opener that works without power.
+- Keep some cash in small notes at home.
+- Have seeds and pots ready if you have a garden or terrace. Radishes, lettuce and cress grow fastest.
+- Set aside separate feed and water for pets.
 
-- National Crisis Center: failure of the food supply.
-- [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/) and [Food without electricity](/en/app/gids/voedsel-zonder-stroom/) in this app.
-
-Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/)
+Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Ready.gov: food](https://www.ready.gov/food) · [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals)

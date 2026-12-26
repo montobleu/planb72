@@ -30,9 +30,22 @@ bronnen:
     url: "https://lancaster.unl.edu/saving-and-storing-garden-seeds"
   - naam: "Voedingscentrum: Kiemgroenten"
     url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20boodshappen/Veilig%20eten/Nieuwe%20kaarten%202014/5x%20kiemgroenten.pdf"
+  - naam: "Clemson University: Watering the Vegetable Garden"
+    url: "https://hgic.clemson.edu/watering-the-vegetable-garden/"
 ---
 
 Een moestuin vult je voorraad aan, maar vervangt ze niet. De eerste oogst komt na 3 tot 8 weken en bestaat uit blad en radijs: goed voor vitaminen, bijna geen energie. Aardappelen, bonen, pompoen en kolen vullen wel, maar vragen 3 tot 6 maanden. Begin dus met zaaien voor je het nodig hebt.
+
+## Vandaag beginnen: wat je per seizoen zaait
+
+- **Voorjaar:** radijs, erwten en aardappelen.
+- **Zomer:** bonen, biet, warmoes en boerenkool.
+- **Late zomer:** winterpostelein, veldsla en Chinese kool.
+- **Winter:** kiemgroenten binnen, en de bodem klaarmaken voor maart.
+
+Heb je geen zaad, begin dan met wat in de keuken ligt: gave, kiemende aardappelen kan je in nood poten. De afstanden en data staan in de kalender verderop.
+
+Bron: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Wat een tuin echt opbrengt
 
@@ -82,8 +95,6 @@ Voor België, buiten, tenzij anders vermeld. In de Ardennen begin je 2 tot 3 wek
 | Chinese kool | half juli tot half augustus | 40 cm | half september tot half november |
 | Veldsla, winterpostelein | augustus en september | rijen 15 cm | oktober tot maart |
 
-**Start je crisis midden in het jaar?** In het voorjaar: radijs, erwten en aardappelen. In de zomer: bonen, biet, warmoes en boerenkool. In de late zomer: winterpostelein, veldsla en Chinese kool. In de winter: kiemgroenten binnen, en plannen maken voor maart.
-
 Bron: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Zo teel je de vullers
@@ -124,12 +135,13 @@ Bron: [University of Maryland: Growing Vegetables in Containers](https://www.ext
 - **Compost** is de beste mest: groenteresten, gras, blad en karton in lagen, vochtig als een uitgeknepen spons.
 - **Verse mest** van kip, konijn, koe of paard werk je in de herfst in. Tussen verse mest en oogst zit minstens 120 dagen voor groenten die de grond raken, en 90 dagen voor andere. Gebruik nooit uitwerpselen van mensen, honden of katten.
 - **Wissel elk jaar van plaats,** zodat ziekten niet blijven hangen. Bedek in de winter de grond met blad of stro.
+- **Water in droge weken:** reken op 25 liter per m² per week, regen meegeteld. Voor 20 m² is dat 500 liter. De grond hoort 15 tot 20 cm diep nat te zijn: graaf met een schepje om het te zien. Water telt het meest tijdens de bloei en als de vruchten groeien. Gebruik regenwater, geen drinkwater dat je zelf nodig hebt. Zie [Regenwater en putten](/app/gids/regenwater-en-putten/).
 - **Slakken en rupsen:** raap ze 's avonds af, en span een fijn net over kolen.
 - **Na een kernongeval of overstroming** eet je niets uit de tuin tot de overheid zegt dat het mag. Zie [Na de wolk](/app/gids/na-de-wolk/).
 
 Was je handen na het werk. Was groenten goed, schil wortelgroenten en gooi de buitenste bladeren weg.
 
-Bron: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/)
+Bron: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/) · [Clemson University: Watering the Vegetable Garden](https://hgic.clemson.edu/watering-the-vegetable-garden/)
 
 ## Zaden winnen
 

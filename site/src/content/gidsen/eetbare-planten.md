@@ -48,10 +48,6 @@ bronnen:
     url: "https://www.ecopedia.be/planten/sleedoorn"
   - naam: "Santé.fr: Marrons et châtaignes"
     url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions"
-  - naam: "Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
-  - naam: "Wallonie.be: Circuler en forêt en Wallonie"
-    url: "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie"
   - naam: "Sciensano: Echinokokkose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
   - naam: "Antigifcentrum: Vergiftiging door planten"
@@ -68,7 +64,7 @@ Bladeren en bessen geven vitamines, smaak en afwisseling, maar **weinig calorie�
 - Deze tekst is een geheugensteun. Hij heeft geen foto's en is op zichzelf niet genoeg om een plant voor het eerst te herkennen.
 - **Eet geen wilde paddenstoelen.** Ze leveren weinig voeding en de dodelijke soorten lijken op de eetbare.
 
-Zie ook [Giftige planten en paddenstoelen](/app/gids/giftige-planten-en-paddenstoelen/) en [Voedsel zonder stroom](/app/gids/voedsel-zonder-stroom/).
+Zie ook [Giftige planten en paddenstoelen](/app/gids/giftige-planten-en-paddenstoelen/) en [Vissen en wild](/app/gids/vissen-en-wild/).
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Antigifcentrum: Tips voor paddenstoelenplukkers](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/)
 
@@ -173,9 +169,7 @@ Bron: [Ecopedia: Framboos](https://www.ecopedia.be/planten/framboos) · [Ecopedi
 - Was je handen na het plukken en voor het eten.
 - Ontworm honden die met vossen of hun uitwerpselen in aanraking komen om de twee maanden. Zet een hek van minstens 1 meter rond de moestuin.
 
-**De wet.** In Vlaanderen mag je in bossen en natuurgebieden geen planten, vruchten of paddenstoelen plukken, tenzij het beheer het toestaat. In Wallonië heb je in het bos de toestemming van de eigenaar nodig. In je eigen tuin mag het, en bij een ander als de eigenaar het goed vindt.
-
-Bron: [Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Wallonie.be: Circuler en forêt en Wallonie](https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie) · [Sciensano: Echinokokkose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Bron: [Sciensano: Echinokokkose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Bereiden en bewaren
 

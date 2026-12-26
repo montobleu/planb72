@@ -48,10 +48,6 @@ bronnen:
     url: "https://www.ecopedia.be/planten/sleedoorn"
   - naam: "Santé.fr: Marrons et châtaignes"
     url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions"
-  - naam: "Vlaanderen.be: Was dürfen Sie als Besucher in der flämischen Natur tun?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
-  - naam: "Wallonie.be: Circuler en forêt en Wallonie"
-    url: "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie"
   - naam: "Sciensano: Echinokokkose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
   - naam: "Giftnotrufzentrale: Vergiftung durch Pflanzen"
@@ -70,7 +66,7 @@ Blätter und Beeren geben Vitamine, Geschmack und Abwechslung, aber **wenig Kalo
 - Dieser Text ist eine Gedächtnisstütze. Er hat keine Fotos und genügt allein nicht, um eine Pflanze zum ersten Mal zu erkennen.
 - **Essen Sie keine wilden Pilze.** Sie liefern wenig Nahrung, und die tödlichen Arten ähneln den essbaren.
 
-Siehe auch [Giftige Pflanzen und Pilze](/de/app/gids/giftige-planten-en-paddenstoelen/) und [Lebensmittel ohne Strom](/de/app/gids/voedsel-zonder-stroom/).
+Siehe auch [Giftige Pflanzen und Pilze](/de/app/gids/giftige-planten-en-paddenstoelen/) und [Fischen und Wild](/de/app/gids/vissen-en-wild/).
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Giftnotrufzentrale: Tipps für Pilzsammler](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/)
 
@@ -175,9 +171,7 @@ Quelle: [Ecopedia: Himbeere](https://www.ecopedia.be/planten/framboos) · [Ecope
 - Waschen Sie sich nach dem Pflücken und vor dem Essen die Hände.
 - Entwurmen Sie Hunde, die mit Füchsen oder deren Kot in Berührung kommen, alle zwei Monate. Setzen Sie einen Zaun von mindestens 1 Meter um den Gemüsegarten.
 
-**Das Gesetz.** In Flandern dürfen Sie in Wäldern und Naturgebieten keine Pflanzen, Früchte oder Pilze pflücken, außer wenn die Verwaltung des Gebiets es erlaubt. In der Wallonie brauchen Sie im Wald die Zustimmung des Eigentümers. Im eigenen Garten ist es erlaubt, und bei anderen, wenn der Eigentümer einverstanden ist.
-
-Quelle: [Vlaanderen.be: Was dürfen Sie als Besucher in der flämischen Natur tun?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Wallonie.be: Circuler en forêt en Wallonie](https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie) · [Sciensano: Echinokokkose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Quelle: [Sciensano: Echinokokkose](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Zubereiten und aufbewahren
 

@@ -30,11 +30,24 @@ bronnen:
     url: "https://lancaster.unl.edu/saving-and-storing-garden-seeds"
   - naam: "Voedingscentrum: Kiemgroenten"
     url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Consumenten/Mijn%20boodshappen/Veilig%20eten/Nieuwe%20kaarten%202014/5x%20kiemgroenten.pdf"
+  - naam: "Clemson University: Watering the Vegetable Garden"
+    url: "https://hgic.clemson.edu/watering-the-vegetable-garden/"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 Ein Gemüsegarten ergänzt Ihren Vorrat, ersetzt ihn aber nicht. Die erste Ernte kommt nach 3 bis 8 Wochen und besteht aus Blättern und Radieschen: gut für Vitamine, fast keine Energie. Kartoffeln, Bohnen, Kürbis und Kohl machen satt, brauchen aber 3 bis 6 Monate. Beginnen Sie also mit dem Säen, bevor Sie es nötig haben.
+
+## Heute beginnen: was Sie je nach Jahreszeit säen
+
+- **Frühjahr:** Radieschen, Erbsen und Kartoffeln.
+- **Sommer:** Bohnen, Rote Bete, Mangold und Grünkohl.
+- **Spätsommer:** Winterportulak, Feldsalat und Chinakohl.
+- **Winter:** Keimsprossen drinnen, und den Boden für den März vorbereiten.
+
+Haben Sie kein Saatgut, beginnen Sie mit dem, was in der Küche liegt: Gesunde, keimende Kartoffeln können Sie im Notfall pflanzen. Abstände und Termine stehen weiter unten im Kalender.
+
+Quelle: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## Was ein Garten wirklich bringt
 
@@ -84,8 +97,6 @@ Für Belgien, im Freien, wenn nichts anderes angegeben ist. In den Ardennen begi
 | Chinakohl | Mitte Juli bis Mitte August | 40 cm | Mitte September bis Mitte November |
 | Feldsalat, Winterportulak | August und September | Reihen 15 cm | Oktober bis März |
 
-**Die Krise beginnt mitten im Jahr?** Im Frühjahr: Radieschen, Erbsen und Kartoffeln. Im Sommer: Bohnen, Rote Bete, Mangold und Grünkohl. Im Spätsommer: Winterportulak, Feldsalat und Chinakohl. Im Winter: Keimsprossen drinnen und Pläne für den März.
-
 Quelle: [Leefmilieu Brussel: Gemakkelijke groenten](https://document.environnement.brussels/opac_css/elecfile/IF%20Moestuin%2006%20Gemakkelijke%20groenten%20NL) · [Velt: Moestuinkalender](https://velt.nu/system/files/media/documenten/schoolmoestuinkalender-bij-uitgebreid-zadenpakket_invulbaar_2025.pdf) · [GoodPlanet: Zaaikalender](https://www.goodplanet.be/docs/zzg-rlp/01_KVD-moestuin-ZZG-kalender-NL.pdf)
 
 ## So bauen Sie Sättigendes an
@@ -126,12 +137,13 @@ Quelle: [University of Maryland: Growing Vegetables in Containers](https://www.e
 - **Kompost** ist der beste Dünger: Gemüsereste, Gras, Laub und Karton in Schichten, feucht wie ein ausgedrückter Schwamm.
 - **Frischen Mist** von Huhn, Kaninchen, Kuh oder Pferd arbeiten Sie im Herbst ein. Zwischen frischem Mist und Ernte liegen mindestens 120 Tage bei Gemüse, das den Boden berührt, und 90 Tage bei anderem. Verwenden Sie nie Kot von Menschen, Hunden oder Katzen.
 - **Wechseln Sie jedes Jahr den Platz,** damit sich Krankheiten nicht festsetzen. Bedecken Sie den Boden im Winter mit Laub oder Stroh.
+- **Wasser in trockenen Wochen:** Rechnen Sie mit 25 Litern pro m² und Woche, Regen eingerechnet. Für 20 m² sind das 500 Liter. Der Boden soll 15 bis 20 cm tief feucht sein: Graben Sie mit einer kleinen Schaufel nach, um es zu prüfen. Am wichtigsten ist Wasser während der Blüte und wenn die Früchte wachsen. Nehmen Sie Regenwasser, kein Trinkwasser, das Sie selbst brauchen. Siehe [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
 - **Schnecken und Raupen:** Sammeln Sie sie abends ab und spannen Sie ein feines Netz über Kohl.
 - **Nach einem Kernunfall oder einer Überschwemmung** essen Sie nichts aus dem Garten, bis die Behörden es freigeben. Siehe [Nach der Wolke](/de/app/gids/na-de-wolk/).
 
 Waschen Sie nach der Arbeit die Hände. Waschen Sie Gemüse gut, schälen Sie Wurzelgemüse und werfen Sie die äußeren Blätter weg.
 
-Quelle: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/)
+Quelle: [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502) · [Vlaanderen.be: Zelf groenten kweken of kippen houden](https://www.vlaanderen.be/zelf-groenten-kweken-of-kippen-houden) · [University of Wisconsin: Safely Using Manure in the Garden](https://hort.extension.wisc.edu/articles/safely-using-manure-garden/) · [Clemson University: Watering the Vegetable Garden](https://hgic.clemson.edu/watering-the-vegetable-garden/)
 
 ## Saatgut gewinnen
 

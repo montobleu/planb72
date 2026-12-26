@@ -2,7 +2,7 @@
 titel: "Regenwater en putten"
 module: vaardigheden
 volgorde: 13
-kort: "Regenwater opvangen, de regenput van het huis gebruiken zonder stroom, een filter bouwen, putten en bronnen beoordelen, water dragen en bewaren."
+kort: "Regenwater opvangen, de regenput van het huis gebruiken zonder stroom, een filter bouwen, putten en bronnen beoordelen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -26,8 +26,6 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
   - naam: "Ondernemersplein: Werken in besloten ruimten"
     url: "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/"
-  - naam: "CDC: How to Create an Emergency Water Supply"
-    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
 ---
 
 ## Welk water waarvoor
@@ -43,7 +41,7 @@ Water uit de lucht, een put of een beek is geen drinkwater tot je het behandeld 
 | Bron, beek, vijver | Schoonmaken, toilet | Filteren en koken |
 | Water dat naar brandstof of chemische stoffen ruikt, of met een vreemde kleur | Niets | Nooit |
 
-**Minstens 5 minuten koken doodt ziektekiemen, maar haalt geen brandstof, pesticiden, nitraat of zware metalen weg.** Alle manieren om water te zuiveren staan in [Water](/app/gids/water/).
+**Minstens 5 minuten koken doodt ziektekiemen, maar haalt geen brandstof, pesticiden, nitraat of zware metalen weg.** Alle manieren om water te zuiveren staan in [Water](/app/gids/water/). Daar staat ook hoe je water draagt en bewaart.
 
 Geef water dat je niet vertrouwt nooit aan baby's, zwangere vrouwen en zieken als er nog flessenwater is. Zij worden er het snelst ziek van.
 
@@ -73,6 +71,7 @@ Water van een dak neemt vogelpoep, stof en bacteriën mee, en soms lood, koper o
 3. **Vang op in een stevige ton** op een vlakke, vaste ondergrond. Een volle ton van 200 liter weegt meer dan 200 kg en mag niet kunnen kantelen.
 4. **Dek de ton af** met een deksel of fijn gaas. Dat houdt bladeren, dieren en kinderen eruit en muggen weg. Kan dat niet, maak de ton dan minstens om de 10 dagen leeg.
 5. Tap af met een kraantje, een paar centimeter boven de bodem. Zo blijft het bezinksel liggen.
+6. Maak ton en slangen leeg voor het vriest.
 
 Eet je de groenten rauw, geef ze dan drinkbaar water en geen water van het dak.
 
@@ -107,7 +106,7 @@ Bron: [Vlaanderen.be: Regenwater veilig aansluiten](https://www.vlaanderen.be/bo
 
 Een zelfgebouwde filter maakt water helder en haalt geur weg. **Hij maakt het niet veilig.** Kook het water daarna altijd.
 
-**Laat troebel water eerst bezinken**, enkele uren tot 12 uur, en giet het heldere deel voorzichtig af. Vaak is dat al genoeg.
+**Laat troebel water eerst bezinken**, enkele uren tot 12 uur, en giet het heldere deel voorzichtig af. Vaak is dat al helder genoeg om te koken.
 
 **Wat je nodig hebt:** een plastic fles van 1,5 of 2 liter of een emmer met gaatjes, een schone doek, zand, grind en houtskool uit je eigen houtvuur. Gebruik geen briketten en geen as.
 
@@ -134,7 +133,7 @@ Putwater kan besmet zijn zonder dat je het ziet, ruikt of proeft.
 - hij onder water heeft gestaan;
 - het water na regen troebel wordt.
 
-**Drink je er in gewone tijden van**, laat het water dan controleren voor het eerste gebruik, daarna minstens om de tien jaar en het best elk jaar. Doe het ook na een overstroming. Een nieuwe put laten boren mag in Vlaanderen alleen door een erkend boorbedrijf.
+**Drink je er in gewone tijden van**, laat het water dan elk jaar controleren, en ook na een overstroming. Zo weet je in een crisis waar je aan toe bent.
 
 **Na een overstroming**
 
@@ -159,33 +158,3 @@ Bron: [VMM: Laat je putwater controleren](https://publicaties.vlaanderen.be/view
 **Kuil in de oever.** Is het water modderig, graaf dan ongeveer een meter van de rand een kuil tot er water in sijpelt. De grond houdt het grove vuil tegen. Schep de kuil een paar keer leeg tot het water helder wordt en kook het daarna. Graaf geen diepe kuil in zand: de wanden storten in.
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Water dragen
-
-Eén liter weegt één kilo. Verdeel het gewicht en loop liever twee keer.
-
-| Manier | Wanneer |
-| --- | --- |
-| Kruiwagen, bolderkar of fiets met tassen | Beste keuze voor meer dan 20 liter |
-| Twee jerrycans van 10 liter, één in elke hand | Korte afstand, trappen |
-| Rugzak met flessen of een waterzak, dicht tegen je rug | Langere afstand |
-| Emmer met een schone zak erin, dichtgeknoopt | Noodoplossing, morst minder |
-
-- Gebruik alleen bakken waar nooit chemische stoffen, brandstof of schoonmaakmiddel in zat.
-- **Merk ze:** "drinken" en "niet drinken". Gebruik ze niet door elkaar.
-- Sluit elke bak af tijdens het dragen en laat geen handen of bekers in het water.
-- Zet zware bakken onderaan en maak ze vast.
-
-Bron: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
-
-## Bewaren
-
-1. Was de bak met afwasmiddel, spoel en ontsmet hem zoals beschreven in [Water](/app/gids/water/).
-2. Kies een bak met een nauwe hals en een goede dop, zodat je kunt gieten in plaats van scheppen.
-3. Schrijf de datum erop en zet hem koel en donker, weg van brandstof en verf.
-4. Drink zelf opgevangen en gekookt water zo snel mogelijk op, het liefst binnen een dag. Kook het anders opnieuw.
-5. Vervang bewaard kraanwater om de zes maanden.
-
-**Bij vorst:** vul bakken niet tot de rand. Zet een jerrycan buiten ondersteboven, met de dop goed dicht. Water bevriest van boven naar onder, dus blijft de opening het langst vrij. Maak tonnen en slangen leeg voor de winter.
-
-Bron: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

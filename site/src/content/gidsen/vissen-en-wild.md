@@ -2,22 +2,14 @@
 titel: "Vissen en wild"
 module: vaardigheden
 volgorde: 12
-kort: "Vissen met eenvoudig materiaal, schelpdieren en hun gevaren, vis, gevogelte en wild schoonmaken, veilig garen en bewaren, ziekten herkennen en wat de wet toelaat."
+kort: "Vissen met eenvoudig materiaal, schelpdieren en hun gevaren, vis, gevogelte en wild schoonmaken, veilig garen en ziekten herkennen."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Vlaanderen.be: Visverlof"
     url: "https://www.vlaanderen.be/visverlof"
-  - naam: "Natuur en Bos: Reglement openbare visserij"
-    url: "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf"
-  - naam: "Wallonie.be: Visvergunning voor de open wateren van Wallonië"
-    url: "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie"
-  - naam: "VLIZ, De Grote Rede: Wat mag en niet mag op zee"
-    url: "https://vliz.be/imisdocs/publications/137309.pdf"
   - naam: "Vlaanderen.be: Jachtverlof en jachtvergunning"
     url: "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning"
-  - naam: "Vlaamse Codex: Jachtvoorwaardenbesluit"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157"
   - naam: "US Army FM 21-76 Survival Manual"
     url: "https://archive.org/details/fm-21-76-survival-manual"
   - naam: "US Army ATP 3-50.21 Survival"
@@ -34,19 +26,11 @@ bronnen:
     url: "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose"
   - naam: "Sciensano: Echinokokkose"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
+  - naam: "Ready.gov: food"
+    url: "https://www.ready.gov/food"
 ---
 
-## Wat mag en wat niet
-
-- **Vissen in openbare binnenwateren** in Vlaanderen mag alleen met een visverlof. Er gelden minimummaten, gesloten periodes en een maximum aan vis die je mag houden. In Wallonië heb je een Waalse vergunning nodig.
-- **Vissen met de hengel in zee** vanaf de kust mag zonder visverlof, met regels over plaats, soort en hoeveelheid.
-- **Mosselen en oesters** van strandhoofden en havenmuren halen mag niet.
-- **Jagen** mag alleen met een jachtverlof, na een examen en met een verzekering, in het seizoen en op terrein waar je het jachtrecht hebt.
-- **Stropen en strikken zetten is verboden.** Klemmen met een veer mag je niet gebruiken en zelfs niet in huis hebben. Deze gids legt niet uit hoe je dieren vangt.
-
-Een ramp zet deze regels niet opzij, tenzij de overheid dat zegt. Reken voor je voedsel op een voorraad: zie [Noodvoorraad](/app/gids/noodvoorraad/). Vis en wild zijn hoogstens een aanvulling, want het vangen kost vaak meer energie dan het oplevert.
-
-Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Reglement openbare visserij](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be: Visvergunning voor de open wateren van Wallonië](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede: Wat mag en niet mag op zee](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Jachtverlof en jachtvergunning](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Jachtvoorwaardenbesluit](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
+Vis en wild zijn hoogstens een aanvulling op je voorraad: het vangen kost vaak meer energie dan het oplevert. Begin bij wat je in huis hebt, zie [Noodvoorraad: water en voedsel voor 72 uur en langer](/app/gids/noodvoorraad/), en ga vissen als het water dichtbij is en je de tijd hebt.
 
 ## Vissen met eenvoudig materiaal
 
@@ -57,7 +41,7 @@ Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Natuur
 - **Gewicht:** een moer of steentje, een handbreedte boven de haak.
 - **Dobber:** een kurk of droog takje.
 - **Stok:** 2 tot 3 m lang, buigzaam.
-- **Aas:** wormen uit vochtige grond, insecten, brood. Kunstaas mag het hele jaar. Levende en dode aasvisjes zijn in Vlaanderen een deel van het voorjaar verboden.
+- **Aas:** wormen uit vochtige grond, insecten, brood.
 
 **Waar en wanneer**
 
@@ -77,7 +61,7 @@ Wikkel een lijn nooit om je hand. Neem een maatje mee en zet te kleine vis voorz
 
 **Niet vissen** in water bij fabrieken, lozingen, stortplaatsen of stilstaand water met blauwgroene drab, en niet na een lek of overstroming. Koken haalt chemische stoffen niet weg.
 
-Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Natuur en Bos: Reglement openbare visserij](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Is deze vis nog goed?
 
@@ -118,7 +102,7 @@ Mosselen van strandhoofden en havenmuren aan de Belgische kust bevatten te veel 
 
 **Tekenen van algengif:** tintelen of een doof gevoel in gezicht, lippen, tong en vingers, meestal na 30 tot 60 minuten, soms pas na enkele uren. Daarna kunnen braken, verlamming en moeite met ademen volgen. **Bel 112.** Lukt bellen niet, breng de persoon dan meteen naar een ziekenhuis en let op de ademhaling. Stopt die, begin dan met [reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Bron: [VRT NWS: Wilde mosselen eten is geen goed idee](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [VLIZ, De Grote Rede: Wat mag en niet mag op zee](https://vliz.be/imisdocs/publications/137309.pdf) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Bron: [VRT NWS: Wilde mosselen eten is geen goed idee](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Ziekten: wat je niet aanraakt
 
@@ -136,7 +120,7 @@ Bron: [FAVV: Aanbevelingen bij vogelgriep in de wilde fauna](https://favv-afsca.
 
 ## Wild en gevogelte schoonmaken
 
-Dit geldt voor dieren die wettig verkregen zijn, zoals van een jager, of voor je eigen kippen en konijnen.
+Dit geldt voor een dier dat je van een jager krijgt, en voor je eigen kippen en konijnen. Hoe je een kip of konijn slacht, staat in [Kippen en kleinvee](/app/gids/kippen-en-kleinvee/).
 
 **Voor je begint**
 
@@ -168,17 +152,18 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 ## Garen en bewaren
 
 - **Gaar wild tot in de kern boven 80 °C.** Zonder thermometer: geen roze vlees, helder vocht en vlees dat van het bot loskomt. Stoven of koken is het zekerst en je drinkt het kookvocht mee.
-- Eet het dezelfde dag. Verhit restjes elke dag opnieuw tot ze borrelen.
+- Eet het dezelfde dag. Restjes die 2 uur of langer niet gekoeld waren, gooi je weg.
+- **Meer dan je op krijgt?** Gaar alles meteen en deel met de buren. In vriesweer kan je vlees buiten laten bevriezen in een dichte bak. Dat bewaart, maar doodt geen ziektekiemen.
+- **Rauw vlees drogen, koud roken of zouten is niet veilig.** Hoe je vlees wel droogt, met eerst verhitten, staat in [Voedsel bewaren zonder stroom](/app/gids/voedsel-bewaren/).
+- Vlees van everzwijn of zieke dieren maak je op geen enkele manier van bewaren veilig.
+- Ruikt vlees zuur, voelt het plakkerig of zit er schimmel op, gooi het dan weg.
 
-**Zonder koelkast bewaren**
+Voor het vuur zelf, zie [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
 
-1. **Drogen:** snij mager vlees in reepjes van 6 mm met de draad mee. Hang ze in zon en wind, los van elkaar en afgedekt tegen vliegen, tot ze droog en breekbaar zijn.
-2. **Roken:** hang dunne plakken zonder vet ongeveer 60 cm boven smeulend loofhout, onder een zeil. Gebruik geen hars- of naaldhout. Eén nacht roken geeft ongeveer een week, twee volle dagen twee tot vier weken. Doe dit buiten: in huis geeft het koolstofmonoxide.
-3. **Zouten:** leg het vlees volledig onder sterk zout water of wrijf het dik in met zout. Spoel het zout af voor je kookt.
-4. **Vriezen** in de winterlucht bewaart, maar doodt geen ziektekiemen.
+Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose) · [Ready.gov: food](https://www.ready.gov/food)
 
-Drogen, roken en zouten maken vlees van everzwijn of zieke dieren **niet** veilig. Ruikt het vlees zuur, voelt het plakkerig of zit er schimmel op, gooi het dan weg.
+## Vooraf klaarleggen
 
-Voor koken zonder stroom, zie [Voedsel zonder stroom](/app/gids/voedsel-zonder-stroom/).
+Leg lijn, haken, gewichten en een mes samen, en leer vissen voor je het nodig hebt. In gewone tijden heb je daarvoor een visverlof nodig en voor jagen een jachtverlof. Strikken zetten is verboden, en deze gids legt het niet uit.
 
-Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Gezondheid en Wetenschap: Trichinellose](https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose)
+Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Vlaanderen.be: Jachtverlof en jachtvergunning](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning)

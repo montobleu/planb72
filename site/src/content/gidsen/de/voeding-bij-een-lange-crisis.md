@@ -156,7 +156,7 @@ Quelle: [BMJ: Refeeding syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC24408
 
 ## Wenn der Vorrat fast aufgebraucht ist
 
-1. Melden Sie sich bei Ihrer Gemeinde und bei Ihren Nachbarn. Fragen Sie, wo Mahlzeiten oder Pakete verteilt werden und wer ein Fahrzeug hat.
+1. Fragen Sie herum, bevor der Vorrat zu Ende ist: bei Nachbarn, in einer Schule, einer Kirche oder einer Sporthalle. Wo werden Mahlzeiten oder Pakete verteilt, und wer hat ein Fahrzeug?
 2. Gehen Sie rechtzeitig, nicht erst, wenn Sie zum Gehen zu schwach sind.
 3. Sagen Sie an einer Verteilstelle sofort, wer ein Baby, eine Schwangerschaft, eine Krankheit oder eine Diät hat.
 4. Tauschen und teilen Sie: Wer Salz, Hefe oder Brennstoff hat, kann jemandem mit Getreide helfen.

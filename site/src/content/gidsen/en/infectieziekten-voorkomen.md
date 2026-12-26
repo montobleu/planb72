@@ -50,7 +50,7 @@ After a disaster, people fall ill from dirty water, poor hygiene and living in c
 3. Keep human waste away from water, food and flies.
 4. Heat food right through, eat it hot and keep no leftovers without refrigeration.
 5. Open windows on two sides, for 5 to 10 minutes every hour when there are many of you.
-6. Have vaccinations brought up to date before a crisis. Take your vaccination card in your go bag.
+6. Have vaccinations brought up to date before a crisis.
 
 Anyone with diarrhoea or vomiting does not cook for others until 48 hours after the last symptoms. Hand gel works poorly against norovirus: wash with soap and water instead.
 
@@ -137,7 +137,7 @@ Cholera is almost unknown in Belgium, but can appear where sewage and drinking w
 
 1. Start ORS at once and keep giving it, also at night.
 2. Go to a hospital as fast as possible: severe cases need a drip.
-3. Report it to a doctor or your municipality so that others are warned.
+3. Warn the neighbours and anyone who drinks the same water, and tell a doctor.
 4. Collect stools and vomit in a bucket. In the open air, pour a strong solution over it, 2 parts bleach to 3 parts water, and bury it far from water.
 5. Disinfect toilet, floor, kitchen and linen with 40 ml of bleach per litre.
 6. Only drink and cook with boiled or disinfected water. An infected person can shed germs for up to 10 days, even without symptoms.
@@ -189,6 +189,6 @@ In a shelter or when neighbours move in together, infection spreads quickly.
 - Ask every newcomer about fever, diarrhoea, rash and cough, without blaming.
 - Agree in advance which room will be the sickroom.
 - Write down who fell ill, when and with which symptoms. If several people fall ill on the same day after the same meal or from the same water barrel, stop using it.
-- Report a group of sick people to a doctor or the municipality.
+- Tell a doctor if several people fall ill at the same time.
 
 Source: [WHO: Cholera](https://www.who.int/news-room/fact-sheets/detail/cholera) · [WHO: Measles](https://www.who.int/news-room/fact-sheets/detail/measles) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)

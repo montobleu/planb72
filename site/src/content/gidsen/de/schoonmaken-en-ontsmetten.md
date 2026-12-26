@@ -14,6 +14,8 @@ bronnen:
     url: "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
   - naam: "CDC: Cholera, Infection Control"
     url: "https://www.cdc.gov/cholera/hcp/infection-control/"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
   - naam: "CDC: Chlorine"
     url: "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html"
   - naam: "Hesperian: How to Take Care of a Sick Person"
@@ -60,7 +62,7 @@ Nehmen Sie gewöhnliche Chlorbleiche ohne Duft und ohne zugesetztes Reinigungsmi
 | --- | --- | --- |
 | Arbeitsfläche und Geschirr nach Hochwasser | 4 ml, ein kleiner Teelöffel | nach dem Waschen, trocknen lassen |
 | Unbeschädigte Dosen, harte Böden nach Hochwasser | 13 ml, ein großer Esslöffel | nach dem Waschen, trocknen lassen |
-| Klinken, Toilette, Tisch bei Krankheit im Haus | 20 ml, 4 Teelöffel | mindestens 1 Minute nass halten |
+| Klinken, Toilette, Tisch bei Krankheit im Haus | 20 ml, 4 Teelöffel | mindestens 1 Minute nass halten, bei Erbrechen oder Durchfall 5 Minuten |
 | Toilette, Boden, Wäsche und Küche bei Cholera | 40 ml | siehe Ratgeber zu Infektionskrankheiten |
 | Schimmel auf harten Flächen | 63 ml | bei offenem Fenster, mit Handschuhen |
 | Erbrochenes und Stuhl bei Cholera | starke Lösung: 2 Teile Chlorbleiche auf 3 Teile Wasser | übergießen, kurz einwirken lassen, dann aufnehmen |
@@ -108,14 +110,14 @@ Quelle: [CDC: Chlorine](https://www.cdc.gov/chemical-emergencies/chemical-fact-s
 2. Legen Sie Papier, ein altes Tuch, Sand oder Sägemehl darauf und nehmen Sie alles auf, von außen nach innen.
 3. Geben Sie es in einen Beutel, knoten Sie ihn zu und stecken Sie ihn in einen zweiten Beutel.
 4. Waschen Sie die Stelle mit Wasser und Seife.
-5. Desinfizieren Sie mit 20 ml Chlorbleiche pro Liter und halten Sie die Stelle mindestens 1 Minute nass.
+5. Desinfizieren Sie mit 20 ml Chlorbleiche pro Liter und halten Sie die Stelle mindestens 5 Minuten nass. Waschen Sie sie danach noch einmal mit Seife und warmem Wasser.
 6. Ziehen Sie die Handschuhe aus, ohne die Außenseite zu berühren, und waschen Sie die Hände mit Seife.
 
 **Matratze oder Sessel:** aufnehmen, mit Seifenlauge abtupfen, in der Sonne trocknen lassen. Legen Sie danach eine Kunststoffhülle unter das Laken.
 
 **Nach einem Hochwasser** gilt alles, was nass wurde, als schmutzig. Werfen Sie Matratzen, Karton, Holzbrettchen und Babysauger weg. Waschen Sie harte Gegenstände und desinfizieren Sie sie. Tragen Sie Stiefel, Handschuhe und Augenschutz.
 
-Quelle: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html)
+Quelle: [CDC: Cleaning and Disinfecting with Bleach](https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html) · [CDC: Clean and Sanitize with Bleach after an Emergency](https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html) · [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
 ## Wäsche waschen ohne Maschine
 

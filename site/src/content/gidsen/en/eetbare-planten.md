@@ -48,10 +48,6 @@ bronnen:
     url: "https://www.ecopedia.be/planten/sleedoorn"
   - naam: "Santé.fr: Marrons et châtaignes"
     url: "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions"
-  - naam: "Vlaanderen.be: What may you do as a visitor in Flemish nature?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
-  - naam: "Wallonie.be: Circuler en forêt en Wallonie"
-    url: "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie"
   - naam: "Sciensano: Echinococcosis"
     url: "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf"
   - naam: "Belgian Poison Centre: Poisoning by plants"
@@ -70,7 +66,7 @@ Leaves and berries give vitamins, flavour and variety, but **few calories**. Nut
 - This text is a memory aid. It has no photos and is not enough on its own to recognise a plant for the first time.
 - **Do not eat wild mushrooms.** They give little nourishment and the deadly species look like the edible ones.
 
-See also [Poisonous plants and mushrooms](/en/app/gids/giftige-planten-en-paddenstoelen/) and [Food without electricity](/en/app/gids/voedsel-zonder-stroom/).
+See also [Poisonous plants and mushrooms](/en/app/gids/giftige-planten-en-paddenstoelen/) and [Fishing and game](/en/app/gids/vissen-en-wild/).
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Belgian Poison Centre: Tips for mushroom pickers](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/)
 
@@ -175,9 +171,7 @@ Source: [Ecopedia: Raspberry](https://www.ecopedia.be/planten/framboos) · [Ecop
 - Wash your hands after picking and before eating.
 - Deworm dogs that come into contact with foxes or their droppings every two months. Put a fence of at least 1 metre round the vegetable garden.
 
-**The law.** In Flanders you may not pick plants, fruits or mushrooms in woods and nature areas, unless the management of the site allows it. In Wallonia you need the owner's permission in a forest. In your own garden it is allowed, and on someone else's land if the owner agrees.
-
-Source: [Vlaanderen.be: What may you do as a visitor in Flemish nature?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Wallonie.be: Circuler en forêt en Wallonie](https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie) · [Sciensano: Echinococcosis](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+Source: [Sciensano: Echinococcosis](https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
 ## Preparing and storing
 

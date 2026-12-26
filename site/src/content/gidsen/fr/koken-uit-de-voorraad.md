@@ -12,8 +12,6 @@ bronnen:
     url: "https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice"
   - naam: "Peace Corps: Improved Cookstoves Handbook"
     url: "https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf"
-  - naam: "West Sussex County Council: DIY thermal cookers"
-    url: "https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers"
   - naam: "Health Canada: Lectins in dry legumes"
     url: "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html"
   - naam: "University of Alaska Fairbanks: Beans, Peas and Lentils"
@@ -26,12 +24,12 @@ vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-Avec une casserole, un couvercle et un petit feu, vous préparez des repas complets à partir du placard. Ce guide choisit des plats qui demandent peu d'eau et de combustible. Choisissez d'abord un appareil de cuisson sûr et un endroit sûr : ne cuisinez jamais à l'intérieur sur un barbecue ou un feu de camp. Voir [La nourriture sans électricité](/fr/app/gids/voedsel-zonder-stroom/). Pour ce que vous achetez à l'avance, voir [Réserve d'urgence : eau et nourriture pour 72 heures et plus](/fr/app/gids/noodvoorraad/).
+Avec une casserole, un couvercle et un petit feu, vous préparez des repas complets à partir du placard. Ce guide choisit des plats qui demandent peu d'eau et de combustible. Choisissez d'abord un appareil de cuisson sûr et un endroit sûr : ne cuisinez jamais à l'intérieur sur un barbecue ou un feu de camp. Tous les moyens figurent dans [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/). Pour ce que vous achetez à l'avance, voir [Réserve d'urgence : eau et nourriture pour 72 heures et plus](/fr/app/gids/noodvoorraad/).
 
 ## Économiser l'eau et le combustible
 
 - Pour chaque litre d'eau porté à ébullition, comptez environ 15 g de gaz ou 30 g d'alcool à brûler. Le vent et une casserole sans couvercle augmentent vite cette quantité.
-- Cuisinez toujours avec un couvercle, dans une casserole large, à l'abri du vent, avec une flamme qui ne remonte pas le long de la casserole.
+- Cuisinez toujours avec un couvercle, dans une casserole large et à l'abri du vent. D'autres façons d'économiser le combustible figurent dans [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 - Faites tremper ce qui peut l'être : les pâtes, le riz et les légumes secs cuisent alors plus vite.
 - Éteignez le feu dès que possible. Le couscous gonfle hors du feu, sous le couvercle.
 - Cuisinez une fois par jour une grande casserole pour tout le monde, de préférence avec les voisins.
@@ -41,31 +39,6 @@ Avec une casserole, un couvercle et un petit feu, vous préparez des repas compl
 Une tasse dans ce guide fait 250 ml. Tous les plats sont prévus pour quatre personnes, sauf indication contraire.
 
 Source : [Bushwalk.com: Stove efficiency](https://faq.bushwalk.com/FAQ_Efficiency.htm) · [Food Standards Scotland: Rice](https://www.foodstandards.gov.scot/consumers/food-safety/at-home/rice)
-
-## La marmite norvégienne : cuire sans feu
-
-Une marmite norvégienne est une caisse, une boîte ou une glacière remplie d'isolant. Vous portez le plat à ébullition et le laissez finir de cuire dedans. Pour les plats à cuisson longue, cela économise la plus grande partie du combustible.
-
-<svg viewBox="0 0 560 220" role="img" aria-label="Coupe d'une marmite norvégienne : une casserole pleine avec couvercle, entourée d'isolant de tous les côtés et au-dessus, dans une caisse fermée." style="max-width:32rem;width:100%;height:auto" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" font-family="inherit" font-size="14"><path d="M36 62V204H242V62"/><path d="M28 50H250V62H28Z"/><path d="M52 75l8 6l8 -6"/><path d="M80 75l8 6l8 -6"/><path d="M110 75l8 6l8 -6"/><path d="M140 75l8 6l8 -6"/><path d="M170 75l8 6l8 -6"/><path d="M200 75l8 6l8 -6"/><path d="M48 105l8 6l8 -6"/><path d="M48 130l8 6l8 -6"/><path d="M48 155l8 6l8 -6"/><path d="M214 105l8 6l8 -6"/><path d="M214 130l8 6l8 -6"/><path d="M214 155l8 6l8 -6"/><path d="M52 185l8 6l8 -6"/><path d="M82 185l8 6l8 -6"/><path d="M112 185l8 6l8 -6"/><path d="M142 185l8 6l8 -6"/><path d="M172 185l8 6l8 -6"/><path d="M202 185l8 6l8 -6"/><path d="M84 108H194V170H84Z"/><path d="M78 108H200M130 108V100H148V108M84 122H194"/><path d="M250 56H285M230 110H285M190 150H285"/><text x="290" y="61" text-anchor="start" fill="currentColor" stroke="none">couvercle de la caisse</text><text x="290" y="114" text-anchor="start" fill="currentColor" stroke="none">isolant, aussi dessous et dessus</text><text x="290" y="154" text-anchor="start" fill="currentColor" stroke="none">casserole pleine, couverte</text></svg>
-
-1. Prenez une casserole solide avec un couvercle qui ferme bien. Remplissez-la le plus possible : une casserole à moitié pleine refroidit trop vite.
-2. Placez dessous, tout autour et au-dessus une couche épaisse d'isolant : foin, paille, couvertures, coussins ou sac de couchage.
-3. Laissez bouillir franchement le plat, voir le tableau. Mettez aussitôt la casserole dans la caisse et fermez.
-4. N'ouvrez pas la caisse entre-temps. Si vous l'avez fait, reportez d'abord la casserole à ébullition.
-5. Reportez le plat à ébullition avant de servir s'il n'est plus fumant.
-
-| Plat | Sur le feu | Ensuite dans la caisse |
-| --- | --- | --- |
-| Riz | 8 minutes | 25 minutes |
-| Pâtes | 5 minutes | 20 minutes |
-| Ragoût de légumes | 10 minutes | 30 minutes |
-| Ragoût de poulet | 20 minutes | 35 minutes |
-| Ragoût de bœuf | 1 heure 10 minutes | 50 minutes |
-| Haricots trempés | 1 heure 30 minutes | 3 heures |
-
-Laissez le plat au maximum 4 heures dans la caisse. Si vous avez un thermomètre de cuisine : il ne peut pas rester plus de 2 heures en dessous de 61 °C.
-
-Source : [Peace Corps: Improved Cookstoves Handbook](https://files.peacecorps.gov/documents/M0091_ANNEX_Cookstoves_TP_ICS_5a_Improved-Cookstoves-Handbook.pdf) · [West Sussex County Council: DIY thermal cookers](https://westsussex.gov.uk/land-waste-and-housing/waste-and-recycling/recycling-and-waste-prevention/waste-prevention-blog/diy-thermal-cookers)
 
 ## Haricots secs : toujours tremper et bouillir fort
 
@@ -137,6 +110,8 @@ Source : [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/
 Source : [Food Hero: Grains](https://www.foodhero.org/sites/foodhero-prod/files/documents/GrainsInfoSheet_100622.pdf)
 
 ## Cuisson plus longue, avec la marmite norvégienne
+
+Une marmite norvégienne est une caisse remplie de couvertures ou de paille dans laquelle une casserole finit de cuire sans feu. Comment la fabriquer, et combien de temps chaque plat doit y rester, figure dans [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/). Pas de caisse ? Laissez alors la casserole mijoter.
 
 **14. Riz aux haricots.** Faites cuire 2 tasses de riz blanc 8 minutes dans 4 tasses d'eau avec un cube de bouillon. Ajoutez 2 boîtes de haricots, reportez à ébullition et mettez 25 minutes dans la caisse.
 
