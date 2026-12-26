@@ -1035,6 +1035,306 @@
     ]
   },
   {
+    "id": "gv-cdc-bleek",
+    "naam": "CDC: Cleaning and Disinfecting with Bleach",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-huis",
+    "naam": "CDC: When and How to Clean and Disinfect Your Home",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-your-home.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-ramp-bleek",
+    "naam": "CDC: Clean and Sanitize with Bleach after an Emergency",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-cholera-ipc",
+    "naam": "CDC: Cholera, Infection Control",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/cholera/hcp/infection-control/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-chloor",
+    "naam": "CDC: Chlorine",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-handen",
+    "naam": "WHO: Handwashing alternatives",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/docs/default-source/wpro---documents/emergency/covid19/covid-ipc/handwashing-alternatives-20200608.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nps-zeep",
+    "naam": "National Park Service: Soap making",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/fosc/learn/education/laundress7.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-hesperian-zorg",
+    "naam": "Hesperian: How to Take Care of a Sick Person",
+    "eigenaar": "Hesperian Health Guides",
+    "url": "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-dicht",
+    "naam": "CDC: Seal Up to Prevent Rodents",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-val",
+    "naam": "CDC: Trap Up to Remove Rodents",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/rodent-control/trap-up.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-opruimen",
+    "naam": "CDC: Clean Up After Rodents",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-vl-overlast",
+    "naam": "Vlaanderen.be: Overlast door ongewenste dieren",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/overlast-door-ongewenste-dieren-ratten-muizen-wespen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-vl-tijgermug",
+    "naam": "Vlaanderen: Folder tijgermug",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://publicaties.vlaanderen.be/view-file/74938",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-luizen",
+    "naam": "Gezondheid en Wetenschap: Luizen",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/luizen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-schurft",
+    "naam": "Gezondheid en Wetenschap: Schurft",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/schurft",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-kleerluis",
+    "naam": "CDC: About Body Lice",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/lice/about/body-lice.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-schurft",
+    "naam": "CDC: Treatment of Scabies",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/scabies/treatment/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-epa-bedwants",
+    "naam": "EPA: Do-it-yourself Bed Bug Control",
+    "eigenaar": "EPA",
+    "url": "https://www.epa.gov/bedbugs/do-it-yourself-bed-bug-control",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-tamu-vliegen",
+    "naam": "Texas A&M: Controlling houseflies",
+    "eigenaar": "Texas A&M AgriLife Extension",
+    "url": "https://texashelp.tamu.edu/controlling-houseflies",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-uc-kakkerlak",
+    "naam": "University of California: Cockroaches",
+    "eigenaar": "UC IPM",
+    "url": "https://ipm.ucanr.edu/home-and-landscape/cockroaches/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
     "id": "gv-gw-koorts",
     "naam": "Gezondheid en Wetenschap: Koorts bij een kind",
     "eigenaar": "Gezondheid en Wetenschap",
