@@ -33,7 +33,7 @@ const n = (x: number) => x.toLocaleString(LOCALE[taal]);
       <div><label for="ding">{t.bekend.wat}</label><select id="ding">{t.bekend.dingen.map(([naam, h]) => <option value={h}>{naam} ({n(h)} m)</option>)}<option value="">{t.bekend.zelf}</option></select></div>
       <div><label for="bh">{t.bekend.hoogte}</label><input id="bh" type="text" inputmode="decimal" autocomplete="off" value={n(1.7)} /></div>
     </div>
-    <fieldset class="keuzerij"><legend class="label">{t.bekend.manier}</legend><div>
+    <fieldset class="keuzerij"><legend>{t.bekend.manier}</legend><div>
       <label><input type="radio" name="manier" value="lat" checked />{t.bekend.lat}</label><label><input type="radio" name="manier" value="hoek" />{t.bekend.hoek}</label>
     </div></fieldset>
     <div data-manier="lat"><label for="mm">{t.bekend.mm}</label><input id="mm" class="kort" type="text" inputmode="decimal" autocomplete="off" /></div>
@@ -160,7 +160,7 @@ const n = (x: number) => x.toLocaleString(LOCALE[taal]);
     v.value = eigen[v.id] || STANDAARD[v.id];
     v.addEventListener('input', () => { eigen[v.id] = v.value; bewaar('meten', eigen); });
   });
-  const zet = (n: string, m: number | null) => { const e = id(n); e.textContent = m === null || !Number.isFinite(m) || m <= 0 ? t.invullen : t.ongeveer(meter(m)); };
+  const zet = (n: string, m: number | null) => { const e = id(n), leeg = m === null || !Number.isFinite(m) || m <= 0; e.classList.toggle('leeg', leeg); e.textContent = leeg ? t.invullen : t.ongeveer(meter(m)); };
   const duur = (u: number) => { const m = Math.round(u * 12) * 5; return t.looptijd.duur(Math.floor(m / 60), m % 60); }; // op vijf minuten
   function reken() {
     zet('u-duim', pos(w('sprong'), w('arm'), w('ogen')) ? duimsprong(w('sprong'), w('arm') / 100, w('ogen') / 1000) : null);
@@ -174,6 +174,7 @@ const n = (x: number) => x.toLocaleString(LOCALE[taal]);
     const km = w('lkm'), op = w('lop') || 0, af = w('laf') || 0, v = w('lv');
     const goed = pos(km, v) && op >= 0 && af >= 0;
     id('u-aankomst').hidden = !goed;
+    id('u-loop').classList.toggle('leeg', !goed);
     if (!goed) { id('u-loop').textContent = t.invullen; return; }
     const r = looptijd({ km, stijgen: op, dalen: af, snelheid: v, terrein: getal(id<HTMLSelectElement>('lt').value) });
     const [a, b] = [duur(r.vlot), duur(r.rustig)], uur = (u: number) => new Date(Date.now() + u * 3600000).toLocaleTimeString(locale(), { hour: '2-digit', minute: '2-digit' });

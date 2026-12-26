@@ -8,7 +8,7 @@ import { taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
-const t = STERREN_T[taal];
+const t = STERREN_T[taal], uur = { nl: 'u', fr: 'h', de: 'Std.', en: 'h' }[taal];
 ---
 <App taal={taal} titel={t.titel} tab="meer">
   <h1>{t.titel}</h1>
@@ -18,13 +18,13 @@ const t = STERREN_T[taal];
   <p class="melding" id="licht" role="status" hidden><span></span> <button class="knop" type="button" id="donker">{t.naarDonker}</button></p>
   <div class="hemel">
     <p class="kijk" id="kijk" aria-live="polite"></p>
-    <canvas id="kaart" role="img" aria-label={t.kaart}></canvas>
+    <canvas id="hemelkaart" role="img" aria-label={t.kaart}></canvas>
   </div>
   <div class="bediening niet-afdrukken">
     <div class="tijdrij">
-      <button class="knop" type="button" id="vroeger" aria-label={t.vroeger}>−1 h</button>
+      <button class="knop" type="button" id="vroeger" aria-label={t.vroeger}>−1 {uur}</button>
       <div><label class="sr-only" for="moment">{t.tijd}</label><input type="datetime-local" id="moment" min="1950-01-01T00:00" max="2100-12-31T23:59" /></div>
-      <button class="knop" type="button" id="later" aria-label={t.later}>+1 h</button>
+      <button class="knop" type="button" id="later" aria-label={t.later}>+1 {uur}</button>
       <button class="knop" type="button" id="nu">{t.nu}</button>
     </div>
     <label for="richting">{t.draaien}</label>
@@ -67,7 +67,7 @@ const t = STERREN_T[taal];
   .bediening { max-width: 640px; margin: 0 auto; }
   .tijdrij { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 8px; align-items: center; margin-top: 1rem; }
   .tijdrij .knop { padding: 0 12px; }
-  @media (max-width: 480px) { .tijdrij { grid-template-columns: auto minmax(0, 1fr) auto; } #nu { grid-column: 1 / -1; } }
+  @media (max-width: 480px) { .tijdrij { grid-template-columns: 1fr 1fr 1fr; } .tijdrij > div { grid-column: 1 / -1; grid-row: 1; } #nu { order: 1; } #later { order: 2; } }
   .knop[aria-pressed="true"] { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
   #licht .knop { margin-top: 0.5rem; }
 </style>
@@ -92,7 +92,7 @@ const t = STERREN_T[taal];
   import { volgPlaats, type Plaats } from '../../../../lib/plaats';
   import { el, fmt, id, sensorToestemming, taal, volgKompas } from '../../../../lib/tools-dom';
   const t = STERREN_T[taal()], letters = klant().windstreken;
-  const canvas = id<HTMLCanvasElement>('kaart'), c = canvas.getContext('2d')!;
+  const canvas = id<HTMLCanvasElement>('hemelkaart'), c = canvas.getContext('2d')!;
   const moment = id<HTMLInputElement>('moment'), schuif = id<HTMLInputElement>('richting');
   let plaats: Plaats, vast: number | null = null; // vast: gekozen tijdstip; null = nu
   let kijk = lees<number>('sterren-kijk', 180), namen = lees<boolean>('sterren-namen', true), h: Hemel;
@@ -101,7 +101,11 @@ const t = STERREN_T[taal];
 
   function tekst(s: string, x: number, y: number, kleur: string, vakken: number[][], verplicht = false, px = 12) {
     c.font = `600 ${px}px Plex, system-ui, sans-serif`;
-    const b = c.measureText(s).width / 2 + 3, v = [x - b, y - px / 2 - 2, x + b, y + px / 2 + 2];
+    const b = c.measureText(s).width / 2 + 3;
+    // Binnen de cirkel houden: de naam schuift naar het midden als ze over de rand zou vallen.
+    const m = canvas.clientWidth / 2, koorde = Math.sqrt(Math.max(0, (m - 26) ** 2 - (Math.abs(y - m) + px / 2) ** 2));
+    if (b < koorde) x = Math.max(m - koorde + b, Math.min(m + koorde - b, x)); else if (!verplicht) return;
+    const v = [x - b, y - px / 2 - 2, x + b, y + px / 2 + 2];
     if (!verplicht && (vakken.some((w) => v[0] < w[2] && v[2] > w[0] && v[1] < w[3] && v[3] > w[1]))) return;
     vakken.push(v);
     c.lineWidth = 3; c.strokeStyle = '#050a14'; c.strokeText(s, x, y);

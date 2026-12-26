@@ -18,7 +18,7 @@ const th = [26, 28, 30, 32, 34, 36, 38, 40], rh = [30, 40, 50, 60, 70, 80];
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <form novalidate>
-    <fieldset class="keuzerij"><legend class="label">{t.keuze}</legend><div>
+    <fieldset class="keuzerij"><legend>{t.keuze}</legend><div>
       <label><input type="radio" name="soort" value="koud" checked />{t.koud}</label>
       <label><input type="radio" name="soort" value="warm" />{t.warm}</label>
     </div></fieldset>
@@ -36,7 +36,7 @@ const th = [26, 28, 30, 32, 34, 36, 38, 40], rh = [30, 40, 50, 60, 70, 80];
   <div data-soort="koud"><p class="klein">{t.huidNb}</p></div>
   <div data-soort="warm" hidden><p class="klein">{t.zon}</p></div>
   <p>{t.kwetsbaar}</p>
-  <p class="knoppen">{Object.entries(t.ehLinks).map(([id, naam]) => <a class="knop" href={pad(taal, `/app/eerste-hulp/${id}/`)}>{t.eh}: {naam}</a>)}</p>
+  <p class="knoppen">{Object.entries(t.ehLinks).map(([id, naam]) => <a class="knop" href={pad(taal, `/app/eerste-hulp/${id}/`)}>{t.eh}{taal === 'fr' ? '\u00a0: ' : ': '}{naam}</a>)}</p>
 
   <section data-soort="koud">
     <h2 id="tk">{t.tabelKoud}</h2>
@@ -93,12 +93,12 @@ const th = [26, 28, 30, 32, 34, 36, 38, 40], rh = [30, 40, 50, 60, 70, 80];
       if (g === null) return zet(0, el('p', t.buitenKou));
       const k = kouklasse(g), [naam, raad] = t.koudKlassen[k.id];
       const huid = k.minuten ? [el('p', `${k.minuten[0] ? t.huid(fmt(k.minuten[0]), fmt(k.minuten[1])) : t.huidKort(fmt(k.minuten[1]))} ${t.huidWind}`)] : [];
-      return zet(NIVEAU[k.id], el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'label'), ...huid, el('p', raad));
+      return zet(NIVEAU[k.id], el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'klasse'), ...huid, el('p', raad));
     }
     const g = hitteIndex(T, R);
     if (g === null) return zet(0, el('p', t.buitenHitte));
     const k = hitteklasse(g), [naam, raad] = t.warmKlassen[k];
-    zet(NIVEAU[k], g > HITTE_MAX ? el('p', t.boven, 'label') : el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'label'), el('p', raad));
+    zet(NIVEAU[k], g > HITTE_MAX ? el('p', t.boven, 'klasse') : el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'klasse'), el('p', raad));
   }
   const alles = () => { bewaar('gevoel', { soort: gekozen('soort'), temp: temp.value, wind: wind.value, rv: rv.value }); reken(); };
   [temp, wind, rv].forEach((v) => v.addEventListener('input', alles));

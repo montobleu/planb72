@@ -17,11 +17,11 @@ const ritmes: Ritme[] = ['drie', 'alpen', 'sos', 'antwoord'], klanken: Klank[] =
   <p class="melding">{t.echt}</p>
   <p class="melding waarschuwing" id="batterij" role="status" hidden></p>
   <form>
-    <fieldset class="keuzerij"><legend class="label">{t.ritme}</legend><div>
+    <fieldset class="keuzerij"><legend>{t.ritme}</legend><div>
       {ritmes.map((r, i) => <label><input type="radio" name="ritme" value={r} checked={i === 0} aria-describedby="ritme-uitleg" />{t.ritmes[r][0]}</label>)}
     </div></fieldset>
     <p class="hint" id="ritme-uitleg">{t.ritmes.drie[1]}</p>
-    <fieldset class="keuzerij"><legend class="label">{t.klank}</legend><div>
+    <fieldset class="keuzerij"><legend>{t.klank}</legend><div>
       {klanken.map((k, i) => <label><input type="radio" name="klank" value={k} checked={i === 0} />{t.klanken[k]}</label>)}
     </div></fieldset>
     <label for="volume">{t.volume}</label>

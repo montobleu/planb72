@@ -2,6 +2,7 @@
 
 .velden { display: grid; gap: 0 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); align-items: end; }
 .velden > div { min-width: 0; }
+.velden > div > .knop { margin-top: 12px; }
 :is(input[type="date"], input[type="time"], input[type="datetime-local"]) {
   width: 100%; min-height: 46px; padding: 10px 12px; background: var(--bg); color: var(--tekst);
   border: 1px solid var(--rand-sterk); border-radius: var(--radius); font: inherit; min-inline-size: 0;
@@ -13,7 +14,7 @@ input[type="range"] { width: 100%; min-height: 44px; margin: 0; }
 
 /* Keuzerij: gewone keuzerondjes, als knoppen getoond. */
 .keuzerij { border: 0; padding: 0; margin: 1rem 0; min-width: 0; }
-.keuzerij legend { padding: 0; margin-bottom: 0.3rem; }
+.keuzerij legend { font-weight: 600; padding: 0; margin-bottom: 0.3rem; }
 .keuzerij > div { display: flex; flex-wrap: wrap; gap: 8px; }
 .keuzerij label { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 46px; min-width: 46px; padding: 6px 16px; margin: 0; border: 1px solid var(--rand-sterk); border-radius: var(--radius); font-weight: 600; cursor: pointer; }
 .keuzerij input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
@@ -28,6 +29,9 @@ input[type="range"] { width: 100%; min-height: 44px; margin: 0; }
 .uitkomst > :last-child { margin-bottom: 0; }
 .groot { font-size: clamp(1.6rem, 1.2rem + 2.2vw, 2.4rem); font-weight: 700; line-height: 1.2; margin: 0.2rem 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .uitkomst .groot:empty { display: none; }
+/* Nog niets ingevuld: gewone tekst in plaats van grote cijfers. */
+.groot.leeg { font-size: 1rem; font-weight: 400; color: var(--tekst-2); }
+.klasse { font-size: 1.15rem; font-weight: 700; margin: 0.4rem 0; }
 .niveau-1 { border-left-color: var(--ok); }
 .niveau-2 { border-left-color: var(--waarschuwing); background: var(--waarschuwing-bg); }
 .niveau-3, .niveau-4 { border-left-color: var(--gevaar); background: var(--gevaar-bg); }
@@ -60,3 +64,6 @@ details.meer > summary::-webkit-details-marker { display: none; }
 @media (forced-colors: active) {
   .keuzerij label:has(:checked) { forced-color-adjust: none; background: Highlight; color: HighlightText; }
 }
+
+/* De vaste kop- en onderbalk mogen een veld of knop met de focus niet bedekken. */
+html { scroll-padding-block: 80px calc(90px + env(safe-area-inset-bottom)); }

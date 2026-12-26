@@ -19,7 +19,7 @@ const t = COORD[taal];
     <p class="hint" id="punt-status" role="status"></p>
     <div class="knoppen dicht">
       <button class="knop hoofd" type="button" id="mijn">{t.mijn}</button>
-      <button class="knop" type="button" id="kaart" disabled>{t.kaart}</button>
+      <button class="knop" type="button" id="naar-kaart" disabled>{t.kaart}</button>
       <button class="knop" type="button" id="wis">{t.wis}</button>
     </div>
   </form>
@@ -122,7 +122,7 @@ const t = COORD[taal];
     meldFout(punt, s, punt.value.trim() && !h ? t.fout : '');
     if (h) s.textContent = status ?? t.herkend(t.stelsels[h.formaat][0]);
     id('uitkomst').hidden = !een;
-    id<HTMLButtonElement>('kaart').disabled = !een;
+    id<HTMLButtonElement>('naar-kaart').disabled = !een;
     if (een) id('rijen').replaceChildren(...stelsels(een).map(([i, w]) => {
       const [naam, uitleg] = t.stelsels[i], tr = el('tr'), th = el('th', naam), td = el('td'), acties = el('div', '', 'acties');
       th.scope = 'row'; th.append(el('small', uitleg));
@@ -173,7 +173,7 @@ const t = COORD[taal];
     toon(t.gps(fmt(Math.max(1, p.nauwkeurig))));
   });
   // De kaart opent op het beeld dat ze zelf het laatst bewaarde: zet dat op dit punt.
-  id('kaart').addEventListener('click', () => { if (een) { bewaar('kaartbeeld', { c: [een.lon, een.lat], z: 15 }); location.href = appPad('/app/kaart/'); } });
+  id('naar-kaart').addEventListener('click', () => { if (een) { bewaar('kaartbeeld', { c: [een.lon, een.lat], z: 15 }); location.href = appPad('/app/kaart/'); } });
   nietVerzenden();
   const oud = lees<string[]>('coordinaten', []);
   punt.value = oud[0] ?? ''; twee.value = oud[1] ?? '';

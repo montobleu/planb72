@@ -30,7 +30,7 @@ const nl = {
     lang: 'Lange zijde', kort: 'Korte zijde', beeld: 'Luchtbel van de waterpas',
   },
   liniaal: {
-    titel: 'Liniaal', open: 'Liniaal openen', ijk: 'IJken met een bankkaart', sluit: 'Sluiten', klaar: 'Klaar', nietGeijkt: 'Nog niet geijkt: de streepjes kunnen tot 20 % afwijken.', geijkt: 'Geijkt voor dit scherm.',
+    titel: 'Liniaal', open: 'Liniaal openen', ijk: 'IJken met een bankkaart', sluit: 'Sluiten', klaar: 'Klaar', nietGeijkt: 'Nog niet geijkt: de streepjes kunnen flink afwijken.', geijkt: 'Geijkt voor dit scherm.',
     uitleg: 'Elk scherm toont een andere maat. IJk de liniaal eerst met een bankkaart, identiteitskaart of rijbewijs. Die hebben allemaal dezelfde grootte: 85,6 bij 54 mm.',
     stap: 'Leg de korte zijde van de kaart op het vlak. Verschuif tot de breedte precies past.', breedte: 'Breedte van het vlak', smaller: 'Smaller', breder: 'Breder', beeld: (c: string) => `Liniaal van ${c} cm`,
   },
@@ -79,7 +79,7 @@ export const METEN: Record<Taal, MetenTekst> = {
       lang: 'Grand côté', kort: 'Petit côté', beeld: 'Bulle du niveau',
     },
     liniaal: {
-      titel: 'Règle', open: 'Ouvrir la règle', ijk: 'Étalonner avec une carte bancaire', sluit: 'Fermer', klaar: 'Terminé', nietGeijkt: "Pas encore étalonnée : les graduations peuvent s'écarter de 20 %.", geijkt: 'Étalonnée pour cet écran.',
+      titel: 'Règle', open: 'Ouvrir la règle', ijk: 'Étalonner avec une carte bancaire', sluit: 'Fermer', klaar: 'Terminé', nietGeijkt: "Pas encore étalonnée : les graduations peuvent être nettement fausses.", geijkt: 'Étalonnée pour cet écran.',
       uitleg: "Chaque écran affiche une taille différente. Étalonnez d'abord la règle avec une carte bancaire, une carte d'identité ou un permis de conduire. Tous ont la même taille : 85,6 sur 54 mm.",
       stap: 'Posez le petit côté de la carte sur la zone. Ajustez jusqu’à ce que la largeur corresponde exactement.', breedte: 'Largeur de la zone', smaller: 'Moins large', breder: 'Plus large', beeld: (c) => `Règle de ${c} cm`,
     },
@@ -124,7 +124,7 @@ export const METEN: Record<Taal, MetenTekst> = {
       lang: 'Lange Seite', kort: 'Kurze Seite', beeld: 'Libelle der Wasserwaage',
     },
     liniaal: {
-      titel: 'Lineal', open: 'Lineal öffnen', ijk: 'Mit einer Bankkarte kalibrieren', sluit: 'Schließen', klaar: 'Fertig', nietGeijkt: 'Noch nicht kalibriert: Die Striche können bis zu 20 % abweichen.', geijkt: 'Für diesen Bildschirm kalibriert.',
+      titel: 'Lineal', open: 'Lineal öffnen', ijk: 'Mit einer Bankkarte kalibrieren', sluit: 'Schließen', klaar: 'Fertig', nietGeijkt: 'Noch nicht kalibriert: Die Striche können deutlich abweichen.', geijkt: 'Für diesen Bildschirm kalibriert.',
       uitleg: 'Jeder Bildschirm zeigt eine andere Größe. Kalibrieren Sie das Lineal zuerst mit einer Bankkarte, einem Personalausweis oder einem Führerschein. Sie sind alle gleich groß: 85,6 mal 54 mm.',
       stap: 'Legen Sie die kurze Seite der Karte auf die Fläche. Verschieben Sie, bis die Breite genau passt.', breedte: 'Breite der Fläche', smaller: 'Schmaler', breder: 'Breiter', beeld: (c) => `Lineal von ${c} cm`,
     },
@@ -169,7 +169,7 @@ export const METEN: Record<Taal, MetenTekst> = {
       lang: 'Long side', kort: 'Short side', beeld: 'Bubble of the level',
     },
     liniaal: {
-      titel: 'Ruler', open: 'Open ruler', ijk: 'Calibrate with a bank card', sluit: 'Close', klaar: 'Done', nietGeijkt: 'Not calibrated yet: the marks can be up to 20% off.', geijkt: 'Calibrated for this screen.',
+      titel: 'Ruler', open: 'Open ruler', ijk: 'Calibrate with a bank card', sluit: 'Close', klaar: 'Done', nietGeijkt: 'Not calibrated yet: the marks can be well off.', geijkt: 'Calibrated for this screen.',
       uitleg: 'Every screen shows a different size. First calibrate the ruler with a bank card, identity card or driving licence. They are all the same size: 85.6 by 54 mm.',
       stap: 'Lay the short side of the card on the area. Adjust until the width fits exactly.', breedte: 'Width of the area', smaller: 'Narrower', breder: 'Wider', beeld: (c) => `Ruler of ${c} cm`,
     },

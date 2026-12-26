@@ -17,7 +17,7 @@ const nl = {
   buiten: 'Lambert staat alleen in de lijst voor punten in en rond België, RD voor punten in en rond Nederland. UTM en MGRS gelden tussen 80° zuid en 84° noord.',
   kopieer: 'Kopiëren', gekopieerd: 'Gekopieerd', kopieFout: 'Kopiëren lukt niet. Selecteer de tekst zelf.', lees: 'Voorlezen', kaart: 'Toon op de kaart',
   leesTitel: 'Voorlezen', leesUitleg: 'Zeg eerst welk stelsel je gebruikt. Lees daarna cijfer per cijfer en laat de ander herhalen.',
-  cijfers: ['nul', 'een', 'twee', 'drie', 'vier', 'vijf', 'zes', 'zeven', 'acht', 'negen'], tekens: { '.': 'punt', ',': 'komma', '-': 'min', '°': 'graden', '′': 'minuten', '″': 'seconden' } as Record<string, string>,
+  cijfers: ['nul', 'één', 'twee', 'drie', 'vier', 'vijf', 'zes', 'zeven', 'acht', 'negen'], tekens: { '.': 'punt', ',': 'komma', '-': 'min', '°': 'graden', '′': 'minuten', '″': 'seconden' } as Record<string, string>,
   sluit: 'Sluiten',
   tweeTitel: 'Afstand en richting', twee: 'Tweede punt', tweeHint: 'De afstand geldt in vogelvlucht, van de positie bovenaan naar dit punt.',
   afstand: 'Afstand', heen: 'Richting erheen', terug: 'Richting terug', wissel: 'Punten omwisselen', zelfde: 'Beide punten zijn gelijk.',

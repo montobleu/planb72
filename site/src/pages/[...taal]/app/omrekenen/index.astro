@@ -93,8 +93,8 @@ const ingredienten = Object.keys(DICHTHEID) as Ingredient[];
   toon();
 
   const wat = id<HTMLSelectElement>('ingredient'), hoeveel = id<HTMLInputElement>('hoeveel'), kvan = id<HTMLSelectElement>('kvan');
-  /** Lepels en koppen op een kwart, gram en milliliter op hele getallen. */
-  const rond = (x: number, m: string) => (m === 'g' || m === 'ml' ? fmt(x, x < 10 ? 1 : 0) : x >= 10 ? fmt(x) : fmt(Math.round(x * 4) / 4, 2));
+  /** Lepels en koppen op twee cijfers, gram en milliliter op hele getallen. */
+  const rond = (x: number, m: string) => (m === 'g' || m === 'ml' ? fmt(x, x < 10 ? 1 : 0) : fmtB(x, 2));
   function keuken() {
     const x = getal(hoeveel), u = id('kuitkomst'), goed = x >= 0;
     meldFout(hoeveel, id('kfout'), goed ? '' : t.fout);

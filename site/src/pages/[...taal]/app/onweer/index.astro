@@ -77,7 +77,7 @@ const t = ONWEER[taal];
     id('klok').hidden = !donder || rest < -BINNEN_MS;
     const min = Math.ceil(rest / 60000);
     id('klok').className = `uitkomst niveau-${rest > 0 ? 2 : 1}`;
-    id('klok-groot').textContent = rest > 0 ? t.klok(`${min} min`) : t.klokKlaar;
+    id('klok-groot').textContent = rest > 0 ? t.klok(`${min}\u00a0min`) : t.klokKlaar;
     id('klok-uitleg').textContent = rest > 0 ? `${t.klokTot(uur(donder + BINNEN_MS))} ${t.klokUitleg}` : t.klokKlaarUitleg;
   }
   function hoorDonder() { donder = Date.now(); bewaar('onweer-donder', donder); toonKlok(); }
