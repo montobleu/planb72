@@ -77,7 +77,38 @@ De pakketten komen in `pipeline/out/raster/`, de bronbestanden in `pipeline/out/
 opdrachten voor R2 in `pipeline/out/raster/r2-sleutels.txt`. Zet eerst de bestanden in R2 en publiceer
 daarna de site: tot dan meldt de kaart dat er geen beeld is, en mislukt een download.
 
-@@GROOTTES@@
+Gebouwd op 26 december 2026 (sleutel in bucket `planb72-pakketten` = bestandsnaam):
+
+| Pakket | Zoom | Grootte |
+|---|---|---|
+| `be-hoogte.pmtiles` | 5 tot 12 | 96 MB |
+| `be-satelliet.pmtiles` | 5 tot 13 | 135 MB |
+| `lu-hoogte.pmtiles` | 5 tot 12 | 10 MB |
+| `lu-satelliet.pmtiles` | 5 tot 13 | 8 MB |
+| `nl-hoogte.pmtiles` | 5 tot 12 | 95 MB |
+| `nl-satelliet.pmtiles` | 5 tot 13 | 145 MB |
+
+### Frankrijk en Duitsland: nog niet gebouwd
+
+De scripts kennen de regio's al (22 Franse, 16 Duitse; `--lijst` toont ze). Schatting op basis van
+één proef, de Elzas (satelliet 16 MB in 3 minuten, hoogte 15 MB in 100 seconden), omgerekend naar
+het aantal tegels:
+
+| | Satelliet | Hoogte |
+|---|---|---|
+| Frankrijk | ± 1 GB, ± 3 uur | ± 0,9 GB, ± 2 uur |
+| Duitsland | ± 0,75 GB, ± 2,5 uur | ± 0,7 GB, ± 1,5 uur |
+
+De satellietbron is ± 100 GB download; `--opruimen` wist elk bronbestand zodra het niet meer nodig is.
+
+```sh
+uv run pipeline/satelliet.py fr de --opruimen
+uv run pipeline/hoogte.py fr de
+python3 pipeline/catalogus.py
+```
+
+Eén regio kan ook: `uv run pipeline/satelliet.py de-hessen`. Leg `kaarten.json` pas vast als alle
+regio's van een land er zijn: de keuzehulp biedt het land anders half aan.
 
 Formaat: PMTiles, tegels van 512 px. Satelliet: webp, tot zoom 13 (Frankrijk en Duitsland 12), de kaart
 vergroot verder uit. Hoogte: terrarium in verliesvrije webp, tot zoom 12 (Frankrijk en Duitsland 11),
