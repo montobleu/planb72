@@ -7,12 +7,12 @@ stappen:
   - "From a distance, look for fire, smoke, leaking liquid, power cables and orange plates. If there is danger, stay away."
   - "Warn other traffic. On a motorway, place the warning triangle at least 100 metres behind your car."
   - "Call 112 with the location, number of vehicles and number of injured people. If that does not work, have someone else call or ask for help nearby (see Emergency numbers, If you cannot call)."
-  - "Leave injured people in the vehicle, except in case of fire, smoke or other direct danger."
+  - "Leave injured people in the vehicle, except in case of fire, smoke or other direct danger, or if they are not breathing normally."
   - "Stop severe bleeding, check breathing and keep everyone still and warm."
   - "Car stuck on a level crossing: everyone out and away from the tracks, then call 1711."
 niet:
   - "Do not stand on the carriageway or between the vehicles."
-  - "Do not pull injured people out of a vehicle unless there is direct danger."
+  - "Do not pull injured people who are breathing normally out of a vehicle unless there is direct danger."
   - "Do not smoke or light a fire near the vehicles."
   - "Do not go closer to read an orange plate."
   - "Do not drive along the rescue lane and do not turn round in a tunnel."
@@ -111,13 +111,13 @@ Source: [Wegen en Verkeer (Flanders): road accidents](https://wegenenverkeer.be/
 1. Park beyond or beside the accident in a safe place.
 2. Ask who can help. Divide the tasks: one person calls, one warns traffic, one looks after the injured.
 3. Tell 112: where and in which direction of travel, what happened, how many vehicles and injured people, who is trapped, and whether a vehicle runs on gas, electricity or hydrogen.
-4. Go to those who are silent first. If someone does not respond and is not breathing normally, start [CPR and AED](/en/app/eerste-hulp/02-reanimatie-en-aed/).
+4. Go to those who are silent first. If someone does not respond and is not breathing normally, start [CPR and AED](/en/app/eerste-hulp/02-reanimatie-en-aed/). You cannot resuscitate properly in a vehicle: follow what 112 says to get the person out. If you cannot reach 112, get the person out yourself and begin.
 5. Press hard on severe bleeding, see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/).
 6. Ask anyone who is awake to keep their own head and neck still, see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/). Do not tilt the head back.
 7. Leave a motorcyclist's helmet on and open the visor. If the person is not breathing and you cannot resuscitate them that way, breathing comes first.
 8. Cover the injured, also underneath if that is possible without moving them.
 
-**Direct danger.** Only move someone in case of fire, thick smoke, water or a risk of explosion. Release the belt and drag the person in one straight line along the shortest safe route.
+**Direct danger.** In case of fire, thick smoke, water or a risk of explosion, move the person away if you can do so safely. Release the belt and drag the person in one straight line along the shortest safe route.
 
 **Orange plate or a strange smell**
 
@@ -178,7 +178,7 @@ Source: [FPS Interior: manual of the 112 centre, fire service](https://www.civie
 ## Do not
 
 - Do not stand on the carriageway or between the vehicles.
-- Do not pull injured people out of a vehicle unless there is direct danger.
+- Do not pull injured people who are breathing normally out of a vehicle unless there is direct danger.
 - Do not smoke or light a fire near the vehicles.
 - Do not go closer to read an orange plate.
 - Do not drive along the rescue lane and do not turn round in a tunnel.

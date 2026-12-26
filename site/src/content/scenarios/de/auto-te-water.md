@@ -45,8 +45,8 @@ bronnen:
 
 **Die Reihenfolge: Gurt, Scheibe, raus.**
 
-- Ein Auto schwimmt meist zuerst kurz, mit dem schweren Motor nach unten. In einem Versuch schwamm ein Auto etwa 2 Minuten und war nach 3 bis 4 Minuten ganz unter Wasser. Verlassen Sie sich nicht auf diese Zeit.
-- Die Tür lässt sich wegen des Wasserdrucks nicht öffnen, solange innen Luft ist. Im selben Versuch gelang es erst, als das Auto voll Wasser war, und das dauerte viel zu lange, um die Luft anzuhalten.
+- Ein Auto schwimmt meist zuerst kurz, mit dem schweren Motor nach unten. In einem Versuch schwamm ein Auto etwa 2 Minuten und war nach weniger als 3 Minuten ganz unter Wasser. Verlassen Sie sich nicht auf diese Zeit.
+- Die Tür lässt sich wegen des Wasserdrucks nicht öffnen, solange innen Luft ist. In einem anderen Versuch gelang es erst, als schon viel Wasser im Auto stand, und der Kopf des Fahrers war da schon viel zu lange unter Wasser.
 - Elektrische Fenster funktionieren am Anfang oft noch. Nutzen Sie diese ersten Sekunden.
 - Auf einer überfluteten Straße können rund 30 cm strömendes Wasser ein Auto schon mitreißen. Sie sehen nicht, ob die Straße darunter noch da ist.
 
@@ -54,7 +54,7 @@ Quelle: [ANWB (Niederlande): Auto im Wasser](https://www.anwb.nl/auto/rijden/aut
 
 ## Vorbereiten
 
-- Befestigen Sie einen Nothammer mit Gurtschneider in Reichweite der fahrenden Person, nicht im Handschuhfach oder Kofferraum. Ein Federkörner funktioniert auch unter Wasser.
+- Befestigen Sie einen Nothammer mit Gurtschneider in Reichweite der fahrenden Person, nicht im Handschuhfach oder Kofferraum. Ein Federkörner funktioniert noch besser.
 - Sehen Sie in der Anleitung nach oder fragen Sie Ihre Werkstatt, aus welchem Glas die Seitenscheiben sind. Einscheibensicherheitsglas bricht. Verbundglas, wie bei der Windschutzscheibe, bekommen Sie nicht kaputt. Die Heckscheibe ist meist nicht aus Verbundglas.
 - Üben Sie in Gedanken mit allen, die oft mitfahren: Gurt, Scheibe, raus. Vereinbaren Sie, wer welchem Kind hilft.
 - Fahren Sie langsam an Wasser ohne Leitplanke entlang, vor allem bei Nebel, Glatteis oder nachts.
@@ -77,7 +77,7 @@ Quelle: [VNA (Niederlande): Fahrzeug im Wasser](https://www.vna-lease.nl/uploads
 | Beste | Seitenscheibe mit Knopf oder Kurbel öffnen |
 | Gute | Seitenscheibe aus Einscheibensicherheitsglas in einer Ecke einschlagen |
 | Gute | Heckscheibe einschlagen, wenn die Seitenscheiben aus Verbundglas sind, oder das Schiebedach benutzen |
-| Notlösung | Ist alles gescheitert und das Auto fast voll, holen Sie ein letztes Mal Luft und drücken Sie fest gegen die Tür |
+| Notlösung | Ist alles gescheitert und das Auto fast voll, holen Sie ein letztes Mal Luft und drücken Sie fest gegen die Tür. Die Chance ist gering: Verlassen Sie sich nie darauf |
 
 **Wenn es vorne nicht gelingt.** Das Heck des Autos bleibt am längsten über Wasser. Klettern Sie dann sofort nach hinten und schlagen Sie die Heckscheibe ein. Das kostet viel Kraft, warten Sie also nicht.
 
@@ -102,7 +102,7 @@ Quelle: [VNA (Niederlande): Fahrzeug im Wasser](https://www.vna-lease.nl/uploads
 2. Rufen Sie den Insassen zu: Gurt los, Fenster auf, raus.
 3. Merken Sie sich die Stelle, an der das Auto verschwindet, mit einem Orientierungspunkt an beiden Ufern.
 4. Werfen Sie einen Rettungsring, ein Seil oder etwas Schwimmendes. In strömendem Wasser werfen Sie flussaufwärts der Person.
-5. Gehen Sie nicht selbst in tiefes, kaltes oder strömendes Wasser. Schwimmen Sie gut und ist es ruhig und flach, lassen Sie sich von jemandem am Ufer mit einem Seil sichern.
+5. Gehen Sie nicht selbst in tiefes, kaltes oder strömendes Wasser. Ist das Wasser ruhig und flach, lassen Sie sich von jemandem am Ufer mit einem Seil sichern, bevor Sie hineingehen.
 
 Quelle: [FÖD Inneres: Handbuch der Notrufzentrale 112, Feuerwehr](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf) · [VNA (Niederlande): Fahrzeug im Wasser](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking)
 

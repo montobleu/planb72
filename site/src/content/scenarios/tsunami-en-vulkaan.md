@@ -3,7 +3,7 @@ titel: "Tsunami en vulkaan op reis"
 volgorde: 33
 kort: "Je bent op reis aan zee of bij een vulkaan, bijvoorbeeld aan de Middellandse Zee, op de Canarische Eilanden, in IJsland of in Italië."
 stappen:
-  - "Beeft de aarde aan zee, bescherm je dan eerst: ga op je knieën, bedek hoofd en nek en hou je vast tot het stopt."
+  - "Beeft de aarde aan zee, bescherm je dan eerst: ga op je knieën, bedek hoofd en nek en hou je vast tot het stopt. Was de beving sterk of lang, vertrek dan meteen naar hoog terrein."
   - "Trekt de zee zich terug, stijgt ze plots of hoor je een zwaar gerommel: ga meteen te voet naar hoog terrein, zo ver mogelijk van de kust."
   - "Ga naar minstens 30 meter hoogte of 1,6 km landinwaarts. Lukt dat niet, ga dan naar de hoogste verdieping van een stevig gebouw."
   - "Blijf boven tot de overheid zegt dat het veilig is. Er komen meer golven en de eerste is niet altijd de grootste."
@@ -88,7 +88,7 @@ Bron: [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/
 - **As:** sluit ramen en deuren, leg natte handdoeken voor kieren en zet de airco uit. Gebruik één ingang. Zie [Luchtvervuiling en rook](/app/wat-nu/luchtvervuiling-en-rook/).
 - **Bevel om te vertrekken:** ga meteen, met je tas. Zet gas en stroom uit als dat geen tijd kost.
 
-**Als de stroom of het netwerk uitvalt.** Wacht niet op een bericht. De natuurlijke tekens zijn je waarschuwing. Vraag bewoners waar het hoog en veilig is, zij kennen de weg. Spreek met je reisgenoten een plek op hoogte af en ga daar elk apart naartoe als je elkaar kwijt bent. Lukt bellen naar 112 niet, probeer dan een ander toestel of een andere plaats, of laat anderen bellen. Krijg je 112 niet maar lukken andere oproepen wel, probeer dan 101. Werkt geen enkele oproep, help dan met wie in de buurt is, of haal hulp bij het dichtstbijzijnde politiekantoor, een brandweerkazerne of een ziekenhuis (zie Noodnummers, Als bellen niet lukt).
+**Als de stroom of het netwerk uitvalt.** Wacht niet op een bericht. De natuurlijke tekens zijn je waarschuwing. Vraag bewoners waar het hoog en veilig is, zij kennen de weg. Spreek met je reisgenoten een plek op hoogte af en ga daar elk apart naartoe als je elkaar kwijt bent. Lukt bellen naar 112 niet, probeer dan een ander toestel of een andere plaats, of laat anderen bellen. Werkt geen enkele oproep, help dan met wie in de buurt is, of haal hulp bij het dichtstbijzijnde politiekantoor, een brandweerkazerne of een ziekenhuis (zie Noodnummers, Als bellen niet lukt).
 
 Bron: [Protezione Civile: maremoto, cosa fare](https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf) · [Ready.gov: tsunamis](https://www.ready.gov/tsunamis) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: volcanoes](https://www.ready.gov/volcanoes) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

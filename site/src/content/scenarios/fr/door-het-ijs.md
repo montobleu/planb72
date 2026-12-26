@@ -57,7 +57,7 @@ Source : [KNMI (Pays-Bas) : épaisseur de la glace](https://www.knmi.nl/kennis-e
 
 - N'allez que sur une glace autorisée par la commune ou le gestionnaire.
 - N'y allez jamais seul ni dans l'obscurité. Dites chez vous où vous êtes.
-- Emportez une corde, un sifflet et deux poinçons à glace ou longs clous. Portez-les autour du cou, pas dans un sac.
+- Emportez une corde, un sifflet et deux poinçons à glace ou longs clous. Portez le sifflet et les poinçons autour du cou, pas dans un sac. Ne mettez jamais la corde autour du cou.
 - Repérez où se trouve une bouée ou une échelle.
 - Mettez des vêtements secs, une couverture et une boisson chaude dans un sac qui reste sur la rive.
 

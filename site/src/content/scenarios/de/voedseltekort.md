@@ -56,7 +56,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Lebensmittelversorgung](https://k
 - Kaufen Sie jedes Mal ein Produkt mehr von dem, was Sie ohnehin essen. Verbrauchen Sie das älteste zuerst.
 - Wählen Sie auch Essen, das kalt genießbar ist, und legen Sie einen Dosenöffner bereit, der ohne Strom funktioniert.
 - Haben Sie etwas Bargeld in kleinen Scheinen zu Hause.
-- Legen Sie Samen und Töpfe bereit, wenn Sie Garten oder Terrasse haben. Radieschen, Salat und Sprossen wachsen am schnellsten.
+- Legen Sie Samen und Töpfe bereit, wenn Sie Garten oder Terrasse haben. Radieschen, Salat und Kresse wachsen am schnellsten.
 
 Quelle: [Nationales Krisenzentrum: Ausfall der Lebensmittelversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-lebensmittelversorgung) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Nationales Krisenzentrum: ein Notfallset für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov: food](https://www.ready.gov/food)
 
@@ -88,7 +88,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Lebensmittelversorgung](https://k
 | Notlösung | Zu wenig Essen: Beschränken Sie schwere Arbeit, bleiben Sie warm, trinken Sie weiter und geben Sie Schutzbedürftigen Vorrang |
 
 - Sparen Sie nie am Trinkwasser. Siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
-- Kochen Sie einmal am Tag für alle. Lassen Sie Reis und Bohnen zugedeckt neben dem Feuer fertig garen, das spart Brennstoff.
+- Kochen Sie einmal am Tag für alle. Lassen Sie Reis und Nudeln zugedeckt neben dem Feuer fertig garen, das spart Brennstoff. Kochen Sie getrocknete Bohnen immer ganz durch.
 - Werfen Sie zubereitetes Essen weg, das 2 Stunden oder länger bei Raumtemperatur stand.
 - Essen aus einer unbeschädigten Dose darf kalt gegessen werden.
 

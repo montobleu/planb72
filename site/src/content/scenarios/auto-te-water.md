@@ -43,8 +43,8 @@ bronnen:
 
 **De volgorde: gordel, ruit, eruit.**
 
-- Een auto drijft meestal eerst even, met de zware motor naar beneden. In een proef bleef een auto ongeveer 2 minuten drijven en was hij na 3 tot 4 minuten helemaal onder water. Reken niet op die tijd.
-- Het portier gaat door de waterdruk niet open zolang er binnen lucht is. In dezelfde proef lukte het pas toen de auto vol water stond, en dat duurde veel te lang om de adem in te houden.
+- Een auto drijft meestal eerst even, met de zware motor naar beneden. In een proef bleef een auto ongeveer 2 minuten drijven en was hij na minder dan 3 minuten helemaal onder water. Reken niet op die tijd.
+- Het portier gaat door de waterdruk niet open zolang er binnen lucht is. In een andere proef lukte het pas toen er al veel water in de auto stond, en zat de bestuurder intussen veel te lang met het hoofd onder water.
 - Elektrische ruiten werken in het begin vaak nog. Gebruik die eerste seconden.
 - Op een overstroomde weg kan zo'n 30 cm stromend water een auto al meenemen. Je ziet niet of de weg eronder nog bestaat.
 
@@ -52,7 +52,7 @@ Bron: [ANWB: auto te water](https://www.anwb.nl/auto/rijden/auto-te-water) · [V
 
 ## Voorbereiden
 
-- Leg een veiligheidshamer met gordelsnijder vast binnen armbereik van de bestuurder, niet in het handschoenkastje of de koffer. Een hamer met veer werkt ook onder water.
+- Leg een veiligheidshamer met gordelsnijder vast binnen armbereik van de bestuurder, niet in het handschoenkastje of de koffer. Een hamer met een veer werkt nog beter.
 - Zoek in de handleiding of bij je garage op welk glas je zijruiten hebben. Gehard glas breekt. Gelaagd glas, net als de voorruit, krijg je niet stuk. De achterruit is meestal niet gelaagd.
 - Oefen in gedachten, met iedereen die vaak meerijdt: gordel, ruit, eruit. Spreek af wie welk kind helpt.
 - Rij traag langs water zonder vangrail, zeker bij mist, ijzel of 's nachts.
@@ -75,7 +75,7 @@ Bron: [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3
 | Beste | Zijruit openen met de knop of hendel |
 | Goede | Zijruit van gehard glas stukslaan in een hoek |
 | Goede | Achterruit stukslaan als de zijruiten gelaagd zijn, of het open dak gebruiken |
-| Noodoplossing | Is alles mislukt en staat de auto bijna vol, neem dan een laatste ademteug en duw hard tegen het portier |
+| Noodoplossing | Is alles mislukt en staat de auto bijna vol, neem dan een laatste ademteug en duw hard tegen het portier. De kans is klein: reken er nooit op |
 
 **Lukt het vooraan niet.** De achterkant van de auto blijft het langst boven water. Kruip dan meteen naar achter en sla de achterruit stuk. Dat kost veel kracht, dus wacht niet.
 
@@ -100,7 +100,7 @@ Bron: [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3
 2. Roep naar de inzittenden: gordel los, raam open, eruit.
 3. Onthoud de plaats waar de auto verdwijnt, met een herkenningspunt op beide oevers.
 4. Gooi een reddingsboei, touw of iets dat drijft. In stromend water gooi je stroomopwaarts van de persoon.
-5. Ga zelf niet in diep, koud of stromend water. Ben je een goede zwemmer en is het rustig en ondiep, laat dan iemand op de kant je met een touw zekeren.
+5. Ga zelf niet in diep, koud of stromend water. Is het water rustig en ondiep, laat je dan door iemand op de kant met een touw zekeren voor je erin stapt.
 
 Bron: [FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf) · [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Gezondheid en Wetenschap: verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking)
 

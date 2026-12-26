@@ -57,7 +57,7 @@ Source: [KNMI (Netherlands): ice thickness](https://www.knmi.nl/kennis-en-datace
 
 - Only go onto ice that the municipality or site manager has declared open.
 - Never go alone or in the dark. Tell people at home where you are.
-- Take a rope, a whistle and two ice picks or long nails. Wear them round your neck, not in a bag.
+- Take a rope, a whistle and two ice picks or long nails. Wear the whistle and picks round your neck, not in a bag. Never put the rope round your neck.
 - See where a lifebuoy or ladder is kept.
 - Put dry clothing, a blanket and a hot drink in a bag that stays on the bank.
 

@@ -45,8 +45,8 @@ bronnen:
 
 **The order: seat belt, window, out.**
 
-- A car usually floats for a moment first, with the heavy engine down. In one test a car floated for about 2 minutes and was completely under water after 3 to 4 minutes. Do not count on that time.
-- Water pressure keeps the door from opening as long as there is air inside. In the same test it only opened once the car was full of water, and that took far too long to hold your breath.
+- A car usually floats for a moment first, with the heavy engine down. In one test a car floated for about 2 minutes and was completely under water after less than 3 minutes. Do not count on that time.
+- Water pressure keeps the door from opening as long as there is air inside. In another test it only opened once there was already a lot of water in the car, and by then the driver's head had been under water for far too long.
 - Electric windows often still work at the start. Use those first seconds.
 - On a flooded road, about 30 cm of flowing water can already carry a car away. You cannot see whether the road is still there underneath.
 
@@ -54,7 +54,7 @@ Source: [ANWB (Netherlands): car in the water](https://www.anwb.nl/auto/rijden/a
 
 ## Prepare
 
-- Fix a safety hammer with a belt cutter within arm's reach of the driver, not in the glove compartment or boot. A spring-loaded hammer also works under water.
+- Fix a safety hammer with a belt cutter within arm's reach of the driver, not in the glove compartment or boot. A spring-loaded hammer works even better.
 - Look in the manual or ask your garage what glass your side windows are made of. Toughened glass breaks. Laminated glass, as in the windscreen, will not give way. The rear window is usually not laminated.
 - Practise in your mind with everyone who often travels with you: seat belt, window, out. Agree who helps which child.
 - Drive slowly beside water without a crash barrier, especially in fog, on black ice or at night.
@@ -77,7 +77,7 @@ Source: [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploa
 | Best | Open the side window with the button or handle |
 | Good | Break a toughened side window in a corner |
 | Good | Break the rear window if the side windows are laminated, or use the sunroof |
-| Emergency solution | If everything has failed and the car is almost full, take a last breath and push hard against the door |
+| Emergency solution | If everything has failed and the car is almost full, take a last breath and push hard against the door. The chance is small: never count on it |
 
 **If it does not work at the front.** The back of the car stays above water longest. Then climb to the back at once and break the rear window. This takes a lot of strength, so do not wait.
 
@@ -102,7 +102,7 @@ Source: [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploa
 2. Shout to the occupants: belt off, window open, get out.
 3. Remember the spot where the car disappears, with a landmark on both banks.
 4. Throw a lifebuoy, rope or something that floats. In flowing water, throw upstream of the person.
-5. Do not go into deep, cold or flowing water yourself. If you are a good swimmer and the water is calm and shallow, have someone on the bank secure you with a rope.
+5. Do not go into deep, cold or flowing water yourself. If the water is calm and shallow, have someone on the bank secure you with a rope before you step in.
 
 Source: [FPS Interior: manual of the 112 centre, fire service](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf) · [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Gezondheid en Wetenschap: drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking)
 

@@ -56,7 +56,7 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 - Each time, buy one extra product of what you already eat. Use the oldest first.
 - Also choose food that can be eaten cold, and keep a tin opener that works without power.
 - Keep some cash in small notes at home.
-- Have seeds and pots ready if you have a garden or terrace. Radishes, lettuce and sprouts grow fastest.
+- Have seeds and pots ready if you have a garden or terrace. Radishes, lettuce and cress grow fastest.
 
 Source: [National Crisis Center: failure of the food supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-food-supply) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Ready.gov: food](https://www.ready.gov/food)
 
@@ -88,7 +88,7 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 | Emergency solution | Too little food: limit heavy work, stay warm, keep drinking and give vulnerable people priority |
 
 - Never economise on drinking water. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
-- Cook once a day for everyone. Let rice and beans finish cooking covered beside the fire, which saves fuel.
+- Cook once a day for everyone. Let rice and pasta finish cooking covered beside the fire, which saves fuel. Always boil dried beans until fully cooked.
 - Throw away prepared food that has been at room temperature for 2 hours or more.
 - Food from an undamaged tin may be eaten cold.
 

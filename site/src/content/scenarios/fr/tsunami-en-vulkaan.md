@@ -3,7 +3,7 @@ titel: "Tsunami et volcan en voyage"
 volgorde: 33
 kort: "Vous voyagez au bord de la mer ou près d'un volcan, par exemple en Méditerranée, aux îles Canaries, en Islande ou en Italie."
 stappen:
-  - "Si la terre tremble au bord de la mer, protégez-vous d'abord : mettez-vous à genoux, couvrez la tête et la nuque et tenez-vous jusqu'à l'arrêt."
+  - "Si la terre tremble au bord de la mer, protégez-vous d'abord : mettez-vous à genoux, couvrez la tête et la nuque et tenez-vous jusqu'à l'arrêt. Si le séisme était fort ou long, partez aussitôt vers un terrain élevé."
   - "Si la mer se retire, monte soudainement ou si vous entendez un grondement sourd : montez tout de suite à pied vers un terrain élevé, le plus loin possible de la côte."
   - "Allez à au moins 30 mètres d'altitude ou à 1,6 km à l'intérieur des terres. Sinon, montez au dernier étage d'un bâtiment solide."
   - "Restez en hauteur jusqu'à ce que les autorités disent que c'est sûr. D'autres vagues suivent et la première n'est pas toujours la plus grande."
@@ -90,7 +90,7 @@ Source : [SPF Affaires étrangères : Belges en détresse](https://diplomatie.be
 - **Cendres :** fermez fenêtres et portes, posez des serviettes humides devant les fentes et coupez la climatisation. Utilisez une seule entrée. Voir [Pollution de l'air et fumée](/fr/app/wat-nu/luchtvervuiling-en-rook/).
 - **Ordre de départ :** partez tout de suite, avec votre sac. Coupez le gaz et le courant si cela ne prend pas de temps.
 
-**Si le courant ou le réseau tombe en panne.** N'attendez pas de message. Les signes naturels sont votre alerte. Demandez aux habitants où c'est haut et sûr, ils connaissent le chemin. Convenez avec vos compagnons d'un lieu en hauteur et allez-y chacun de votre côté si vous vous perdez. Si l'appel au 112 ne passe pas, essayez un autre appareil ou un autre endroit, ou faites appeler d'autres personnes. Si le 112 reste injoignable mais que d'autres appels passent, essayez le 101. Si aucun appel ne passe, aidez-vous des personnes proches, ou allez chercher de l'aide au bureau de police, à la caserne de pompiers ou à l'hôpital le plus proche (voir Numéros d'urgence, Si l'appel ne passe pas).
+**Si le courant ou le réseau tombe en panne.** N'attendez pas de message. Les signes naturels sont votre alerte. Demandez aux habitants où c'est haut et sûr, ils connaissent le chemin. Convenez avec vos compagnons d'un lieu en hauteur et allez-y chacun de votre côté si vous vous perdez. Si l'appel au 112 ne passe pas, essayez un autre appareil ou un autre endroit, ou faites appeler d'autres personnes. Si aucun appel ne passe, aidez-vous des personnes proches, ou allez chercher de l'aide au bureau de police, à la caserne de pompiers ou à l'hôpital le plus proche (voir Numéros d'urgence, Si l'appel ne passe pas).
 
 Source : [Protezione Civile: maremoto, cosa fare](https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf) · [Ready.gov: tsunamis](https://www.ready.gov/tsunamis) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: volcanoes](https://www.ready.gov/volcanoes) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

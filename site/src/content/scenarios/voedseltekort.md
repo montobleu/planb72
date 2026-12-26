@@ -54,7 +54,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de voedselbevoorrading](https://c
 - Koop telkens één product extra van wat je toch al eet. Gebruik het oudste eerst.
 - Kies ook eten dat je koud kunt eten, en leg een blikopener klaar die zonder stroom werkt.
 - Hou wat cash in kleine briefjes in huis.
-- Leg zaden en potten klaar als je een tuin of terras hebt. Radijs, sla en kiemgroenten groeien het snelst.
+- Leg zaden en potten klaar als je een tuin of terras hebt. Radijs, sla en tuinkers groeien het snelst.
 
 Bron: [Nationaal Crisiscentrum: verstoring van de voedselbevoorrading](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-voedselbevoorrading) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Nationaal Crisiscentrum: een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Ready.gov: food](https://www.ready.gov/food)
 
@@ -86,7 +86,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de voedselbevoorrading](https://c
 | Noodoplossing | Te weinig eten: beperk zwaar werk, blijf warm, blijf drinken en geef wie kwetsbaar is voorrang |
 
 - Bespaar nooit op drinkwater. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
-- Kook één keer per dag voor iedereen. Laat rijst en bonen afgedekt gaar worden naast het vuur, dat spaart brandstof.
+- Kook één keer per dag voor iedereen. Laat rijst en pasta afgedekt gaar worden naast het vuur, dat spaart brandstof. Kook gedroogde bonen altijd volledig door.
 - Gooi bereid eten weg dat 2 uur of langer op kamertemperatuur stond.
 - Eten uit een gaaf blik mag koud gegeten worden.
 

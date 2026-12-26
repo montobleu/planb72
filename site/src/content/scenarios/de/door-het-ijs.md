@@ -57,7 +57,7 @@ Quelle: [KNMI (Niederlande): Eisdicke](https://www.knmi.nl/kennis-en-datacentrum
 
 - Gehen Sie nur auf Eis, das die Gemeinde oder der Betreiber freigegeben hat.
 - Gehen Sie nie allein und nicht im Dunkeln. Sagen Sie zu Hause, wo Sie sind.
-- Nehmen Sie ein Seil, eine Pfeife und zwei Eispickel oder lange Nägel mit. Tragen Sie sie um den Hals, nicht in einer Tasche.
+- Nehmen Sie ein Seil, eine Pfeife und zwei Eispickel oder lange Nägel mit. Tragen Sie Pfeife und Eispickel um den Hals, nicht in einer Tasche. Legen Sie das Seil nie um den Hals.
 - Schauen Sie, wo ein Rettungsring oder eine Leiter hängt.
 - Packen Sie trockene Kleidung, eine Decke und ein warmes Getränk in eine Tasche, die am Ufer bleibt.
 

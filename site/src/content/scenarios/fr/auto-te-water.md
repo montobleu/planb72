@@ -45,8 +45,8 @@ bronnen:
 
 **L'ordre : ceinture, vitre, dehors.**
 
-- Une voiture flotte en général d'abord un moment, le moteur lourd vers le bas. Lors d'un essai, une voiture a flotté environ 2 minutes et était entièrement sous l'eau après 3 à 4 minutes. Ne comptez pas sur ce délai.
-- La pression de l'eau empêche d'ouvrir la portière tant qu'il y a de l'air à l'intérieur. Dans le même essai, elle ne s'est ouverte qu'une fois la voiture remplie, et cela a duré bien trop longtemps pour retenir son souffle.
+- Une voiture flotte en général d'abord un moment, le moteur lourd vers le bas. Lors d'un essai, une voiture a flotté environ 2 minutes et était entièrement sous l'eau après moins de 3 minutes. Ne comptez pas sur ce délai.
+- La pression de l'eau empêche d'ouvrir la portière tant qu'il y a de l'air à l'intérieur. Dans un autre essai, elle ne s'est ouverte que lorsqu'il y avait déjà beaucoup d'eau dans la voiture, et le conducteur avait alors la tête sous l'eau depuis bien trop longtemps.
 - Les vitres électriques fonctionnent souvent encore au début. Utilisez ces premières secondes.
 - Sur une route inondée, environ 30 cm d'eau courante peuvent déjà emporter une voiture. Vous ne voyez pas si la route existe encore en dessous.
 
@@ -54,7 +54,7 @@ Source : [ANWB (Pays-Bas) : voiture à l'eau](https://www.anwb.nl/auto/rijden/au
 
 ## Se préparer
 
-- Fixez un marteau de sécurité avec coupe-ceinture à portée de main du conducteur, pas dans la boîte à gants ni dans le coffre. Un marteau à ressort fonctionne aussi sous l'eau.
+- Fixez un marteau de sécurité avec coupe-ceinture à portée de main du conducteur, pas dans la boîte à gants ni dans le coffre. Un marteau à ressort fonctionne encore mieux.
 - Cherchez dans le manuel ou demandez à votre garage de quel verre sont faites vos vitres latérales. Le verre trempé se brise. Le verre feuilleté, comme le pare-brise, ne cède pas. La lunette arrière n'est en général pas feuilletée.
 - Répétez mentalement, avec tous ceux qui voyagent souvent avec vous : ceinture, vitre, dehors. Convenez de qui aide quel enfant.
 - Roulez lentement le long de l'eau sans glissière, surtout par brouillard, verglas ou la nuit.
@@ -77,7 +77,7 @@ Source : [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/
 | Meilleur | Ouvrir la vitre latérale avec le bouton ou la manivelle |
 | Bon | Briser dans un coin une vitre latérale en verre trempé |
 | Bon | Briser la lunette arrière si les vitres latérales sont feuilletées, ou utiliser le toit ouvrant |
-| Solution d'urgence | Si tout a échoué et que la voiture est presque pleine, prenez une dernière inspiration et poussez fort la portière |
+| Solution d'urgence | Si tout a échoué et que la voiture est presque pleine, prenez une dernière inspiration et poussez fort la portière. La chance est faible : n'y comptez jamais |
 
 **Si cela échoue à l'avant.** L'arrière de la voiture reste le plus longtemps hors de l'eau. Passez alors tout de suite à l'arrière et brisez la lunette. Cela demande beaucoup de force : n'attendez pas.
 
@@ -102,7 +102,7 @@ Source : [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/
 2. Criez aux occupants : détachez la ceinture, ouvrez la fenêtre, sortez.
 3. Mémorisez l'endroit où la voiture disparaît, avec un point de repère sur les deux rives.
 4. Lancez une bouée, une corde ou un objet flottant. Dans une eau courante, lancez en amont de la personne.
-5. N'entrez pas vous-même dans une eau profonde, froide ou vive. Si vous nagez bien et que l'eau est calme et peu profonde, faites-vous assurer par une corde tenue depuis la rive.
+5. N'entrez pas vous-même dans une eau profonde, froide ou vive. Si l'eau est calme et peu profonde, faites-vous assurer par une corde tenue depuis la rive avant d'y entrer.
 
 Source : [SPF Intérieur : manuel de la centrale 112, pompiers](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf) · [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Gezondheid en Wetenschap : noyade](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking)
 

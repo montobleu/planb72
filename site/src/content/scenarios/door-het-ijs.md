@@ -55,7 +55,7 @@ Bron: [KNMI: ijsdikte en schaatsijs](https://www.knmi.nl/kennis-en-datacentrum/u
 
 - Ga alleen op ijs dat de gemeente of beheerder heeft vrijgegeven.
 - Ga nooit alleen en niet in het donker. Zeg thuis waar je bent.
-- Neem een touw, een fluitje en twee ijspriemen of lange spijkers mee. Draag die om je nek, niet in een tas.
+- Neem een touw, een fluitje en twee ijspriemen of lange spijkers mee. Hang het fluitje en de priemen om je nek, niet in een tas. Hang nooit het touw om je nek.
 - Kijk waar een reddingsboei of ladder hangt.
 - Steek droge kleding, een deken en een warme drank in een tas die aan de kant blijft.
 

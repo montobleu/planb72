@@ -3,7 +3,7 @@ titel: "Tsunami and volcano when travelling"
 volgorde: 33
 kort: "You are travelling by the sea or near a volcano, for example on the Mediterranean, in the Canary Islands, in Iceland or in Italy."
 stappen:
-  - "If the ground shakes by the sea, protect yourself first: drop to your knees, cover your head and neck and hold on until it stops."
+  - "If the ground shakes by the sea, protect yourself first: drop to your knees, cover your head and neck and hold on until it stops. If the quake was strong or long, leave for high ground at once."
   - "If the sea draws back, suddenly rises or you hear a deep roar: go at once on foot to high ground, as far from the coast as possible."
   - "Go to at least 30 metres above sea level or 1.6 km inland. If you cannot, go to the top floor of a sturdy building."
   - "Stay up high until the authorities say it is safe. More waves will come and the first is not always the largest."
@@ -90,7 +90,7 @@ Source: [FPS Foreign Affairs: Belgians in distress](https://diplomatie.belgium.b
 - **Ash:** close windows and doors, put wet towels against gaps and switch off the air conditioning. Use one entrance. See [Air pollution and smoke](/en/app/wat-nu/luchtvervuiling-en-rook/).
 - **Order to leave:** go at once, with your bag. Switch off gas and electricity if that takes no time.
 
-**If the power or network fails.** Do not wait for a message. The natural signs are your warning. Ask local people where it is high and safe, they know the way. Agree on a high place with your travel companions and each go there separately if you lose each other. If you cannot get through to 112, try another phone or another place, or have others call. If 112 cannot be reached but other calls work, try 101. If no calls work at all, help together with the people nearby, or get help at the nearest police station, fire station or hospital (see Emergency numbers, If you cannot call).
+**If the power or network fails.** Do not wait for a message. The natural signs are your warning. Ask local people where it is high and safe, they know the way. Agree on a high place with your travel companions and each go there separately if you lose each other. If you cannot get through to 112, try another phone or another place, or have others call. If no calls work at all, help together with the people nearby, or get help at the nearest police station, fire station or hospital (see Emergency numbers, If you cannot call).
 
 Source: [Protezione Civile: maremoto, cosa fare](https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf) · [Ready.gov: tsunamis](https://www.ready.gov/tsunamis) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: volcanoes](https://www.ready.gov/volcanoes) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

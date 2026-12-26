@@ -3,7 +3,7 @@ titel: "Tsunami und Vulkan auf Reisen"
 volgorde: 33
 kort: "Sie sind auf Reisen am Meer oder bei einem Vulkan, zum Beispiel am Mittelmeer, auf den Kanarischen Inseln, in Island oder in Italien."
 stappen:
-  - "Bebt am Meer die Erde, schützen Sie sich zuerst: Gehen Sie auf die Knie, bedecken Sie Kopf und Nacken und halten Sie sich fest, bis es aufhört."
+  - "Bebt am Meer die Erde, schützen Sie sich zuerst: Gehen Sie auf die Knie, bedecken Sie Kopf und Nacken und halten Sie sich fest, bis es aufhört. War das Beben stark oder lang, gehen Sie danach sofort auf hohes Gelände."
   - "Zieht sich das Meer zurück, steigt es plötzlich oder hören Sie ein dumpfes Grollen: Gehen Sie sofort zu Fuß auf hohes Gelände, so weit wie möglich von der Küste weg."
   - "Gehen Sie auf mindestens 30 Meter Höhe oder 1,6 km landeinwärts. Geht das nicht, gehen Sie ins oberste Geschoss eines festen Gebäudes."
   - "Bleiben Sie oben, bis die Behörden Entwarnung geben. Es kommen weitere Wellen und die erste ist nicht immer die größte."
@@ -90,7 +90,7 @@ Quelle: [FÖD Auswärtige Angelegenheiten: Belgier in Notsituationen](https://di
 - **Asche:** Schließen Sie Fenster und Türen, legen Sie nasse Handtücher vor Spalten und schalten Sie die Klimaanlage aus. Benutzen Sie nur einen Eingang. Siehe [Luftverschmutzung und Rauch](/de/app/wat-nu/luchtvervuiling-en-rook/).
 - **Anordnung zu gehen:** Gehen Sie sofort, mit Ihrer Tasche. Stellen Sie Gas und Strom ab, wenn das keine Zeit kostet.
 
-**Wenn Strom oder Netz ausfällt.** Warten Sie nicht auf eine Meldung. Die natürlichen Zeichen sind Ihre Warnung. Fragen Sie Einheimische, wo es hoch und sicher ist, sie kennen den Weg. Vereinbaren Sie mit Ihren Mitreisenden einen Ort in der Höhe und gehen Sie einzeln dorthin, wenn Sie sich verlieren. Kommt der Anruf bei der 112 nicht zustande, versuchen Sie ein anderes Gerät oder einen anderen Ort, oder lassen Sie andere anrufen. Ist die 112 nicht erreichbar, andere Anrufe aber schon, versuchen Sie die 101. Ist kein Anruf möglich, helfen Sie zusammen mit den Menschen in der Nähe oder holen Sie Hilfe bei der nächsten Polizeidienststelle, Feuerwache oder im nächsten Krankenhaus (siehe Notrufnummern, Wenn kein Anruf möglich ist).
+**Wenn Strom oder Netz ausfällt.** Warten Sie nicht auf eine Meldung. Die natürlichen Zeichen sind Ihre Warnung. Fragen Sie Einheimische, wo es hoch und sicher ist, sie kennen den Weg. Vereinbaren Sie mit Ihren Mitreisenden einen Ort in der Höhe und gehen Sie einzeln dorthin, wenn Sie sich verlieren. Kommt der Anruf bei der 112 nicht zustande, versuchen Sie ein anderes Gerät oder einen anderen Ort, oder lassen Sie andere anrufen. Ist kein Anruf möglich, helfen Sie zusammen mit den Menschen in der Nähe oder holen Sie Hilfe bei der nächsten Polizeidienststelle, Feuerwache oder im nächsten Krankenhaus (siehe Notrufnummern, Wenn kein Anruf möglich ist).
 
 Quelle: [Protezione Civile: maremoto, cosa fare](https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf) · [Ready.gov: tsunamis](https://www.ready.gov/tsunamis) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: volcanoes](https://www.ready.gov/volcanoes) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

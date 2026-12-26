@@ -7,12 +7,12 @@ stappen:
   - "Achten Sie aus der Entfernung auf Feuer, Rauch, auslaufende Flüssigkeit, Stromkabel und orangefarbene Tafeln. Bei Gefahr bleiben Sie weg."
   - "Warnen Sie den Verkehr. Stellen Sie das Warndreieck auf einer Autobahn mindestens 100 Meter hinter Ihrem Auto auf."
   - "Rufen Sie die 112 an, mit Ort, Zahl der Fahrzeuge und Zahl der Verletzten. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
-  - "Lassen Sie Verletzte im Fahrzeug sitzen, außer bei Feuer, Rauch oder anderer unmittelbarer Gefahr."
+  - "Lassen Sie Verletzte im Fahrzeug sitzen, außer bei Feuer, Rauch oder anderer unmittelbarer Gefahr oder wenn sie nicht normal atmen."
   - "Stillen Sie starke Blutungen, prüfen Sie die Atmung und halten Sie alle ruhig und warm."
   - "Auto auf einem Bahnübergang festgefahren: alle raus und weg von den Gleisen, dann die 1711 anrufen."
 niet:
   - "Nicht auf der Fahrbahn oder zwischen den Fahrzeugen stehen bleiben."
-  - "Keine Verletzten ohne unmittelbare Gefahr aus einem Fahrzeug ziehen."
+  - "Keine Verletzten, die normal atmen, ohne unmittelbare Gefahr aus einem Fahrzeug ziehen."
   - "Bei den Fahrzeugen nicht rauchen und kein Feuer machen."
   - "Nicht näher herangehen, um eine orangefarbene Tafel zu lesen."
   - "Nicht durch die Rettungsgasse fahren und in einem Tunnel nicht wenden."
@@ -111,13 +111,13 @@ Quelle: [Wegen en Verkeer (Flandern): Unfälle auf der Straße](https://wegenenv
 1. Parken Sie hinter oder neben dem Unfall an einer sicheren Stelle.
 2. Fragen Sie, wer helfen kann. Verteilen Sie Aufgaben: Eine Person ruft an, eine warnt den Verkehr, eine kümmert sich um die Verletzten.
 3. Sagen Sie der 112: Ort und Fahrtrichtung, was geschah, wie viele Fahrzeuge und Verletzte, wer eingeklemmt ist und ob ein Fahrzeug mit Gas, Strom oder Wasserstoff fährt.
-4. Gehen Sie zuerst zu denen, die still sind. Reagiert jemand nicht und atmet nicht normal, beginnen Sie mit [Wiederbelebung und AED](/de/app/eerste-hulp/02-reanimatie-en-aed/).
+4. Gehen Sie zuerst zu denen, die still sind. Reagiert jemand nicht und atmet nicht normal, beginnen Sie mit [Wiederbelebung und AED](/de/app/eerste-hulp/02-reanimatie-en-aed/). In einem Fahrzeug können Sie nicht gut wiederbeleben: Folgen Sie den Anweisungen der 112, um die Person herauszuholen. Erreichen Sie die 112 nicht, holen Sie die Person selbst heraus und beginnen Sie.
 5. Drücken Sie fest auf eine starke Blutung, siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
 6. Bitten Sie wache Personen, Kopf und Hals selbst ruhig zu halten, siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/). Überstrecken Sie den Kopf nicht.
 7. Lassen Sie den Helm einer Motorradfahrerin oder eines Motorradfahrers auf und öffnen Sie das Visier. Atmet die Person nicht und können Sie sie so nicht wiederbeleben, geht das Atmen vor.
 8. Decken Sie Verletzte zu, auch von unten, wenn das ohne Bewegen geht.
 
-**Unmittelbare Gefahr.** Nur bei Feuer, dichtem Rauch, Wasser oder Explosionsgefahr bringen Sie jemanden weg. Lösen Sie den Gurt und ziehen Sie die Person in einer geraden Linie auf dem kürzesten sicheren Weg.
+**Unmittelbare Gefahr.** Bei Feuer, dichtem Rauch, Wasser oder Explosionsgefahr bringen Sie jemanden weg, wenn Sie das selbst sicher können. Lösen Sie den Gurt und ziehen Sie die Person in einer geraden Linie auf dem kürzesten sicheren Weg.
 
 **Orangefarbene Tafel oder seltsamer Geruch**
 
@@ -178,7 +178,7 @@ Quelle: [FÖD Inneres: Handbuch der Notrufzentrale 112, Feuerwehr](https://www.c
 ## Nicht tun
 
 - Nicht auf der Fahrbahn oder zwischen den Fahrzeugen stehen bleiben.
-- Keine Verletzten ohne unmittelbare Gefahr aus einem Fahrzeug ziehen.
+- Keine Verletzten, die normal atmen, ohne unmittelbare Gefahr aus einem Fahrzeug ziehen.
 - Bei den Fahrzeugen nicht rauchen und kein Feuer machen.
 - Nicht näher herangehen, um eine orangefarbene Tafel zu lesen.
 - Nicht durch die Rettungsgasse fahren und in einem Tunnel nicht wenden.

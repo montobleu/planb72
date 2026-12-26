@@ -56,7 +56,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en denr
 - Achetez chaque fois un produit de plus parmi ceux que vous mangez déjà. Utilisez d'abord le plus ancien.
 - Choisissez aussi des aliments qui se mangent froids, et gardez un ouvre-boîte qui fonctionne sans courant.
 - Gardez un peu d'argent liquide en petites coupures à la maison.
-- Prévoyez des graines et des pots si vous avez un jardin ou une terrasse. Les radis, la salade et les graines germées poussent le plus vite.
+- Prévoyez des graines et des pots si vous avez un jardin ou une terrasse. Les radis, la salade et le cresson poussent le plus vite.
 
 Source : [Centre de crise National : défaillance de l'approvisionnement en denrées alimentaires](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-denrees-alimentaires) · [Ernährungsvorsorge: Notvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/) · [Centre de crise National : un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Ready.gov: food](https://www.ready.gov/food)
 
@@ -88,7 +88,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en denr
 | Solution d'urgence | Trop peu à manger : limitez les gros travaux, restez au chaud, continuez à boire et donnez la priorité aux personnes vulnérables |
 
 - N'économisez jamais sur l'eau potable. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
-- Cuisinez une fois par jour pour tout le monde. Laissez le riz et les haricots finir de cuire à couvert hors du feu, cela économise du combustible.
+- Cuisinez une fois par jour pour tout le monde. Laissez le riz et les pâtes finir de cuire à couvert hors du feu, cela économise du combustible. Faites toujours cuire complètement les haricots secs à l'eau bouillante.
 - Jetez les plats préparés restés 2 heures ou plus à température ambiante.
 - Le contenu d'une boîte intacte peut se manger froid.
 

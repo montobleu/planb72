@@ -7,12 +7,12 @@ stappen:
   - "Regardez à distance s'il y a du feu, de la fumée, un liquide qui fuit, des câbles électriques ou des panneaux orange. En cas de danger, restez à l'écart."
   - "Avertissez les autres usagers. Placez le triangle de danger à au moins 100 mètres derrière votre voiture sur une autoroute."
   - "Appelez le 112 avec le lieu, le nombre de véhicules et le nombre de blessés. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
-  - "Laissez les blessés dans le véhicule, sauf en cas de feu, de fumée ou d'un autre danger direct."
+  - "Laissez les blessés dans le véhicule, sauf en cas de feu, de fumée ou d'un autre danger direct, ou s'ils ne respirent pas normalement."
   - "Arrêtez les hémorragies, contrôlez la respiration et gardez chacun immobile et au chaud."
   - "Voiture bloquée sur un passage à niveau : tout le monde dehors et loin des voies, puis appelez le 1711."
 niet:
   - "Ne pas rester sur la chaussée ou entre les véhicules."
-  - "Ne pas tirer de blessés hors d'un véhicule sans danger direct."
+  - "Ne pas tirer hors d'un véhicule des blessés qui respirent normalement, sans danger direct."
   - "Ne pas fumer ni faire de feu près des véhicules."
   - "Ne pas s'approcher pour lire un panneau orange."
   - "Ne pas rouler sur le couloir de secours et ne pas faire demi-tour dans un tunnel."
@@ -111,13 +111,13 @@ Source : [Wegen en Verkeer (Flandre) : accidents de la route](https://wegenenver
 1. Garez-vous après l'accident ou à côté, à un endroit sûr.
 2. Demandez qui peut aider. Répartissez les tâches : une personne appelle, une avertit la circulation, une s'occupe des blessés.
 3. Dites au 112 : le lieu et le sens de circulation, ce qui s'est passé, le nombre de véhicules et de blessés, qui est coincé, et si un véhicule roule au gaz, à l'électricité ou à l'hydrogène.
-4. Allez d'abord vers les personnes silencieuses. Si l'une d'elles ne réagit pas et ne respire pas normalement, commencez [Réanimation et DEA](/fr/app/eerste-hulp/02-reanimatie-en-aed/).
+4. Allez d'abord vers les personnes silencieuses. Si l'une d'elles ne réagit pas et ne respire pas normalement, commencez [Réanimation et DEA](/fr/app/eerste-hulp/02-reanimatie-en-aed/). On ne peut pas bien réanimer dans un véhicule : suivez les instructions du 112 pour sortir la personne. Si vous ne joignez pas le 112, sortez-la vous-même et commencez.
 5. Appuyez fort sur une hémorragie, voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/).
 6. Demandez aux personnes éveillées de tenir elles-mêmes la tête et le cou immobiles, voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/). Ne basculez pas la tête en arrière.
 7. Laissez le casque d'un motard et ouvrez la visière. Si la personne ne respire pas et que vous ne pouvez pas la réanimer ainsi, la respiration passe avant tout.
 8. Couvrez les blessés, aussi par-dessous si c'est possible sans les bouger.
 
-**Danger direct.** Ne déplacez quelqu'un qu'en cas de feu, de fumée épaisse, d'eau ou de risque d'explosion. Détachez la ceinture et tirez la personne en ligne droite, par le chemin sûr le plus court.
+**Danger direct.** En cas de feu, de fumée épaisse, d'eau ou de risque d'explosion, éloignez la personne si vous pouvez le faire sans danger. Détachez la ceinture et tirez la personne en ligne droite, par le chemin sûr le plus court.
 
 **Panneau orange ou odeur étrange**
 
@@ -178,7 +178,7 @@ Source : [SPF Intérieur : manuel de la centrale 112, pompiers](https://www.civi
 ## À ne pas faire
 
 - Ne pas rester sur la chaussée ou entre les véhicules.
-- Ne pas tirer de blessés hors d'un véhicule sans danger direct.
+- Ne pas tirer hors d'un véhicule des blessés qui respirent normalement, sans danger direct.
 - Ne pas fumer ni faire de feu près des véhicules.
 - Ne pas s'approcher pour lire un panneau orange.
 - Ne pas rouler sur le couloir de secours et ne pas faire demi-tour dans un tunnel.

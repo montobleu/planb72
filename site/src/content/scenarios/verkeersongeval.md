@@ -7,12 +7,12 @@ stappen:
   - "Kijk van een afstand naar brand, rook, lekkende vloeistof, elektriciteitskabels en oranje borden. Is er gevaar, blijf dan weg."
   - "Waarschuw ander verkeer. Zet de gevarendriehoek op minstens 100 meter achter je auto op een snelweg."
   - "Bel 112 met plaats, aantal voertuigen en aantal gewonden. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt)."
-  - "Laat gewonden in het voertuig zitten, behalve bij brand, rook of ander direct gevaar."
+  - "Laat gewonden in het voertuig zitten, behalve bij brand, rook of ander direct gevaar, of als ze niet normaal ademen."
   - "Stop hevige bloedingen, controleer de ademhaling en hou iedereen stil en warm."
   - "Auto vast op een overweg: iedereen eruit en weg van de sporen, bel dan 1711."
 niet:
   - "Niet op de rijbaan of tussen de wagens blijven staan."
-  - "Geen gewonden uit een voertuig trekken zonder direct gevaar."
+  - "Geen gewonden die normaal ademen uit een voertuig trekken zonder direct gevaar."
   - "Niet roken of vuur maken bij de voertuigen."
   - "Niet dichterbij gaan om een oranje bord te lezen."
   - "Niet over de reddingsstrook rijden en in een tunnel niet omkeren."
@@ -109,13 +109,13 @@ Bron: [Wegen en Verkeer: ongevallen op de weg](https://wegenenverkeer.be/ongeval
 1. Parkeer voorbij of naast het ongeval op een veilige plek.
 2. Vraag wie kan helpen. Verdeel taken: een belt, een waarschuwt het verkeer, een zorgt voor de gewonden.
 3. Zeg aan 112: waar en in welke rijrichting, wat er gebeurde, hoeveel voertuigen en gewonden, wie vastzit, en of een voertuig op gas, elektriciteit of waterstof rijdt.
-4. Ga eerst naar wie stil is. Reageert die niet en ademt die niet normaal, start dan [Reanimatie en AED](/app/eerste-hulp/02-reanimatie-en-aed/).
+4. Ga eerst naar wie stil is. Reageert die niet en ademt die niet normaal, start dan [Reanimatie en AED](/app/eerste-hulp/02-reanimatie-en-aed/). In een voertuig kun je niet goed reanimeren: volg wat 112 zegt om de persoon eruit te halen. Krijg je 112 niet, haal de persoon er dan zelf uit en begin.
 5. Druk hard op een hevige bloeding, zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/).
 6. Vraag wie wakker is om hoofd en nek zelf stil te houden, zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/). Kantel het hoofd niet achterover.
 7. Laat de helm van een motorrijder op en open het vizier. Ademt die persoon niet en kun je zo niet reanimeren, dan gaat ademen voor.
 8. Dek gewonden toe, ook van onderen als dat zonder bewegen kan.
 
-**Direct gevaar.** Alleen bij brand, dichte rook, water of explosiegevaar haal je iemand weg. Maak de gordel los en sleep de persoon in één rechte lijn, langs de kortste veilige weg.
+**Direct gevaar.** Bij brand, dichte rook, water of explosiegevaar haal je iemand weg, als je dat zelf veilig kunt. Maak de gordel los en sleep de persoon in één rechte lijn, langs de kortste veilige weg.
 
 **Oranje bord of een vreemde geur**
 
@@ -176,7 +176,7 @@ Bron: [FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer](https://
 ## Niet doen
 
 - Niet op de rijbaan of tussen de wagens blijven staan.
-- Geen gewonden uit een voertuig trekken zonder direct gevaar.
+- Geen gewonden die normaal ademen uit een voertuig trekken zonder direct gevaar.
 - Niet roken of vuur maken bij de voertuigen.
 - Niet dichterbij gaan om een oranje bord te lezen.
 - Niet over de reddingsstrook rijden en in een tunnel niet omkeren.
