@@ -18,12 +18,18 @@ bronnen:
     url: "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/identiteitsbewijzen/betaalkaart-identiteitsbewijs-of-rijbewijs-verloren-of-gestolen"
   - naam: "Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie"
     url: "https://www.rodekruis.be/storage/main/checklist-vakantie.pdf"
+  - naam: "CDC: Traveling Abroad with Medicine"
+    url: "https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine"
+  - naam: "Ready.gov: Tsunamis"
+    url: "https://www.ready.gov/tsunamis"
   - naam: "Ready.gov: Safety Skills"
     url: "https://www.ready.gov/safety-skills"
   - naam: "Europese Unie: Consulaire bescherming buiten de EU"
     url: "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/indexamp_nl.htm"
   - naam: "Your Europe: Air passenger rights"
     url: "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/faq/index_en.htm"
+  - naam: "CDC: After Travel Tips"
+    url: "https://wwwnc.cdc.gov/travel/page/after-trip"
 ---
 
 Op reis ken je de taal, de alarmsignalen en de weg niet, en je voorraad staat thuis. Een uur voorbereiding vangt dat grotendeels op. Reken er in een crisis op dat je je de eerste dagen zelf moet redden: een ambassade kan niet iedereen tegelijk helpen.
@@ -73,9 +79,9 @@ Bron: [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/
 ## Reisapotheek
 
 - Je eigen geneesmiddelen voor de hele reis plus minstens een week extra, in de originele verpakking. Verdeel ze over twee tassen. Neem ze in het vliegtuig mee in de handbagage.
-- Een lijst van je arts met de stofnaam van elk middel, niet alleen de merknaam, in het Engels of een andere wereldtaal.
+- Een lijst van je arts met de stofnaam en de dosering van elk middel, niet alleen de merknaam, in het Engels of een andere wereldtaal. Laat een kopie thuis.
 - Een doktersattest als je veel geneesmiddelen of naalden bij je hebt. Sommige landen zijn zeer streng, ook voor middelen die hier gewoon zijn. Vraag het na bij de ambassade van dat land.
-- Middelen tegen pijn, koorts, diarree en insectenbeten. Vraag je apotheker welke bij jou passen.
+- Middelen tegen pijn, koorts, diarree en insectenbeten. Vraag je apotheker welke bij jou passen. Koop onderweg geen geneesmiddelen op straat of zonder verpakking: ze zijn soms vals.
 - Vocht en zouten om aan te vullen na diarree.
 - Steriele kompressen, pleisters, schaar, pincet en thermometer. Zie [EHBO-koffer](/app/gids/ehbo-koffer/).
 - Zonnecrème, insectenwerend middel, ontsmettende gel.
@@ -84,7 +90,7 @@ Bron: [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/
 
 Moet een geneesmiddel koel blijven, lees dan [medicatie en zorg](/app/gids/medicatie-en-zorg/).
 
-Bron: [FOD Buitenlandse Zaken: Gezondheid en hygiëne voor het vertrek](https://diplomatie.belgium.be/nl/reisadviezen/gezondheid-en-hygiene/voor-het-vertrek) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
+Bron: [FOD Buitenlandse Zaken: Gezondheid en hygiëne voor het vertrek](https://diplomatie.belgium.be/nl/reisadviezen/gezondheid-en-hygiene/voor-het-vertrek) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [CDC: Traveling Abroad with Medicine](https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine)
 
 ## Aankomen: 10 minuten verkennen
 
@@ -95,7 +101,7 @@ Bron: [FOD Buitenlandse Zaken: Gezondheid en hygiëne voor het vertrek](https://
 5. Zet schoenen, zaklamp en papieren naast je bed.
 6. Koop water voor een dag extra.
 
-Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/how-to-deal-with-a-crisis-overseas) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
+Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/how-to-deal-with-a-crisis-overseas) · [Ready.gov: Tsunamis](https://www.ready.gov/tsunamis) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
 
 ## Een ramp of onrust op reis
 
@@ -111,7 +117,7 @@ Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/h
 | Wat gebeurt er | Meteen doen |
 | --- | --- |
 | Aardbeving | laag bij de grond, onder een stevige tafel, vasthouden. Reken op naschokken |
-| Lang of hevig schudden aan de kust, of zee die zich terugtrekt | direct te voet naar hoger gelegen terrein, niet wachten op een alarm |
+| Lang of hevig schudden aan de kust, of zee die zich terugtrekt | bescherm je eerst tegen de aardbeving. Ga daarna direct zo hoog en zo ver mogelijk landinwaarts, zonder op een alarm te wachten |
 | Orkaan of tyfoon | binnen, weg van ramen, lage kustgebieden vooraf verlaten |
 | Bosbrand | vroeg vertrekken, weg van de rook, over een grote weg |
 | Overstroming | naar hoger gelegen terrein, niet door water rijden of lopen |
@@ -119,7 +125,7 @@ Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/h
 
 Drink na een ramp geen kraantjeswater voor je weet dat het veilig is. Meer per dreiging in [Wat nu](/app/wat-nu/aardbeving/).
 
-Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/how-to-deal-with-a-crisis-overseas) · [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/reisadviezen/belgen-nood) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
+Bron: [GOV.UK: How to deal with a crisis overseas](https://www.gov.uk/guidance/how-to-deal-with-a-crisis-overseas) · [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/reisadviezen/belgen-nood) · [Ready.gov: Tsunamis](https://www.ready.gov/tsunamis) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
 
 ## Wat de ambassade doet
 
@@ -170,11 +176,11 @@ Bron: [FOD Buitenlandse Zaken: Belgen in nood](https://diplomatie.belgium.be/nl/
 ## Terug thuis
 
 - Laat weten dat je terug bent aan familie en, als je hulp vroeg, aan de ambassade.
-- Koorts, bloederige diarree of huiduitslag na een verre reis: bel je huisarts en zeg waar je was. Bij koorts na een malariagebied nog dezelfde dag.
+- Word je ziek na een verre reis, vooral met koorts, bel dan meteen je huisarts en zeg waar je was. Dat geldt ook weken na je terugkeer.
 - Een teruggevonden kaart of paspoort dat je hebt gemeld, is niet meer geldig.
 - Dien de kosten in bij je verzekering, met bonnen en aangifte.
 
-Bron: [FOD Buitenlandse Zaken: Gezondheid en hygiëne voor het vertrek](https://diplomatie.belgium.be/nl/reisadviezen/gezondheid-en-hygiene/voor-het-vertrek) · [Vlaanderen.be: Betaalkaart, identiteitsbewijs of rijbewijs verloren of gestolen](https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/identiteitsbewijzen/betaalkaart-identiteitsbewijs-of-rijbewijs-verloren-of-gestolen)
+Bron: [CDC: After Travel Tips](https://wwwnc.cdc.gov/travel/page/after-trip) · [Vlaanderen.be: Betaalkaart, identiteitsbewijs of rijbewijs verloren of gestolen](https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/identiteitsbewijzen/betaalkaart-identiteitsbewijs-of-rijbewijs-verloren-of-gestolen)
 
 ## Checklist
 

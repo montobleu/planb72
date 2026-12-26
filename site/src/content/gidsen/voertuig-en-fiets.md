@@ -130,7 +130,7 @@ Alleen op een vlakke, harde ondergrond, weg van het verkeer.
 5. Neem de bouten en het wiel weg. Zit het vast, klop dan met je voet links en rechts tegen de band.
 6. Zet het reservewiel op en draai alle bouten met de hand aan.
 7. Laat de auto zakken en draai de bouten kruiselings vast.
-8. Controleer de spanning en draai de bouten na ongeveer 50 kilometer opnieuw aan.
+8. Controleer de bandenspanning en kijk na een korte rit na of de bouten nog vast zitten. Laat ze door een garage op het juiste moment aandraaien.
 
 Een smal noodwiel mag hoogstens 80 km/u. **Geen reservewiel:** een herstelset werkt alleen bij een klein gat in het loopvlak, niet bij een scheur in de zijkant. Rij daarna traag naar een garage.
 
@@ -147,7 +147,7 @@ Wil je toch een reserve, hou ze dan klein:
 - Weg van vlammen, vonken, verwarming en elektrische toestellen.
 - Niet voller dan de maat op het etiket.
 - Zet de jerrycan op de grond om te vullen of te gieten, met de motor uit en afgekoeld.
-- Verbruik benzine binnen het half jaar en vul opnieuw.
+- Giet de reserve regelmatig in je tank en vul de jerrycan opnieuw. Oude benzine doet een motor slecht starten.
 
 Hoeveel je mag bewaren en vervoeren, verschilt per gemeente en gebouw. Vraag het aan de brandweer en aan je verzekeraar.
 
@@ -185,7 +185,7 @@ Bron: [ANWB: Elektrische auto in de winter](https://www.anwb.nl/auto/elektrisch-
 1. Gordel los.
 2. Open meteen de zijruit. De deur gaat door de druk niet open. Wacht niet tot de auto vol water staat.
 3. Lukt de ruit niet, sla dan met de noodhamer in een hoek. Breekt ze niet, neem dan de achterruit.
-4. Help kleine kinderen eerst los en duw ze naar buiten. Ga zelf door de ruit. De eerste minuut telt.
+4. Maak kleine kinderen los en help ze door de ruit naar buiten. Ga er zelf achteraan. De eerste minuut telt.
 
 **Sneeuw en ijzel**
 

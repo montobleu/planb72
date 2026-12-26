@@ -480,36 +480,6 @@
     ]
   },
   {
-    "id": "gt-dummies-lek",
-    "naam": "Dummies: Quick Fixes for Burst Pipes",
-    "eigenaar": "John Wiley & Sons",
-    "url": "https://www.dummies.com/article/quick-fixes-for-burst-pipes-184055/",
-    "soort": "pagina",
-    "land": "US",
-    "licentie": "Na te kijken",
-    "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ]
-  },
-  {
-    "id": "gt-nara",
-    "naam": "U.S. National Archives: Records Emergency Information, Flood Damage",
-    "eigenaar": "National Archives (Amerikaanse federale overheid)",
-    "url": "https://www.archives.gov/preservation/conservation/flood-damage.html",
-    "soort": "pagina",
-    "land": "US",
-    "licentie": "publiek domein (Amerikaanse federale overheid)",
-    "toestemming": "vrij",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ]
-  },
-  {
     "id": "gt-nvwa-deken",
     "naam": "NVWA: Factsheet Blusdekens",
     "eigenaar": "Nederlandse Voedsel- en Warenautoriteit",
@@ -921,51 +891,6 @@
     "url": "https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/",
     "soort": "pagina",
     "land": "BE",
-    "licentie": "Na te kijken",
-    "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ]
-  },
-  {
-    "id": "gt-pv-maand",
-    "naam": "Solease: Welke maanden meeste opbrengst zonnepanelen",
-    "eigenaar": "Solease",
-    "url": "https://www.solease.nl/veelgestelde-vragen/welke-maanden-meeste-opbrengst-zonnepanelen/",
-    "soort": "pagina",
-    "land": "NL",
-    "licentie": "Na te kijken",
-    "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ]
-  },
-  {
-    "id": "gt-ccrane",
-    "naam": "C. Crane: AM Reception Tips",
-    "eigenaar": "C. Crane",
-    "url": "https://news.ccrane.com/2013/08/27/am-reception-tips-part-2-how-to-improve-am-reception-and-boost-the-signal-by-dan-van-hoy-k7dan/",
-    "soort": "pagina",
-    "land": "US",
-    "licentie": "Na te kijken",
-    "toestemming": "na te zien",
-    "route": "nazicht",
-    "frequentie": "wekelijks",
-    "gebruikt_in": [
-      "gidsen"
-    ]
-  },
-  {
-    "id": "gt-pmr-bereik",
-    "naam": "PD1E: PMR446, frequenties en bereik",
-    "eigenaar": "PD1E",
-    "url": "https://www.qsl.net/p/pd1e//PMR%20freqs.htm",
-    "soort": "pagina",
-    "land": "NL",
     "licentie": "Na te kijken",
     "toestemming": "na te zien",
     "route": "nazicht",
@@ -1560,6 +1485,141 @@
     ]
   },
   {
+    "id": "gt-jrk-rug",
+    "naam": "Jeugd Rode Kruis: Inhoud eerstehulprugzak",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://jeugd.rodekruis.be/storage/jrk/20170616-inf-inhoud-eerstehulprugzak-v1.00.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-secx-doos",
+    "naam": "Securex: Verbanddoos",
+    "eigenaar": "Securex",
+    "url": "https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-stj-verb",
+    "naam": "Hato Hone St John: Dressings and Bandages",
+    "eigenaar": "Hato Hone St John",
+    "url": "https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/",
+    "soort": "pagina",
+    "land": "NZ",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-besw-nood",
+    "naam": "Beswic: Intern noodplan",
+    "eigenaar": "FOD Werkgelegenheid, Arbeid en Sociaal Overleg",
+    "url": "https://beswic.be/sites/default/files/public/content/download/files/NL/helder_handig/fiche_9_intern_noodplan.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-codex-br",
+    "naam": "FOD Werkgelegenheid: Codex welzijn op het werk, brandpreventie",
+    "eigenaar": "FOD Werkgelegenheid, Arbeid en Sociaal Overleg",
+    "url": "https://werk.belgie.be/sites/default/files/content/documents/Welzijn%20op%20het%20werk/Regelgeving/Codex%20boek%20III%20titel%203%20Brandpreventie%20op%20de%20arbeidsplaatsen.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-opgr",
+    "naam": "Opgroeien: Aanpak bij crisis in de kinderopvang",
+    "eigenaar": "Opgroeien",
+    "url": "https://www.opgroeien.be/sites/default/files/documenten/crisis-kinderopvang-aanpak.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-klasse",
+    "naam": "Klasse: Crisis op school? Denk vooruit met je noodplan",
+    "eigenaar": "Vlaams Ministerie van Onderwijs en Vorming",
+    "url": "https://www.klasse.be/7586/noodplan-op-school-bij-crisis/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cc-leid",
+    "naam": "Nationaal Crisiscentrum: Leidraad crisiscommunicatie",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/sites/default/files/documents/files/2021-03/leidraad_nl.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cdc-reun",
+    "naam": "CDC: Reunification with Children After a Disaster",
+    "eigenaar": "Centers for Disease Control and Prevention (Amerikaanse federale overheid)",
+    "url": "https://www.cdc.gov/children-and-school-preparedness/before-during-after/reunification.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
     "id": "gt-wegcode",
     "naam": "Wegcode: koninklijk besluit van 1 december 1975",
     "eigenaar": "Vias institute",
@@ -1658,6 +1718,141 @@
     "land": "GB",
     "licentie": "Na te kijken",
     "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ohio",
+    "naam": "Ohio School Safety Center: Family Reunification Guide",
+    "eigenaar": "Ohio School Safety Center",
+    "url": "https://dam.assets.ohio.gov/image/upload/ohioschoolsafetycenter.ohio.gov/Family%20Reunification%20Guide.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-dummies-lek",
+    "naam": "Dummies: Quick Fixes for Burst Pipes",
+    "eigenaar": "John Wiley & Sons",
+    "url": "https://www.dummies.com/article/quick-fixes-for-burst-pipes-184055/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-nara",
+    "naam": "U.S. National Archives: Records Emergency Information, Flood Damage",
+    "eigenaar": "National Archives (Amerikaanse federale overheid)",
+    "url": "https://www.archives.gov/preservation/conservation/flood-damage.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-pv-maand",
+    "naam": "Solease: Welke maanden meeste opbrengst zonnepanelen",
+    "eigenaar": "Solease",
+    "url": "https://www.solease.nl/veelgestelde-vragen/welke-maanden-meeste-opbrengst-zonnepanelen/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ccrane",
+    "naam": "C. Crane: AM Reception Tips",
+    "eigenaar": "C. Crane",
+    "url": "https://news.ccrane.com/2013/08/27/am-reception-tips-part-2-how-to-improve-am-reception-and-boost-the-signal-by-dan-van-hoy-k7dan/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-pmr-bereik",
+    "naam": "PD1E: PMR446, frequenties en bereik",
+    "eigenaar": "PD1E",
+    "url": "https://www.qsl.net/p/pd1e//PMR%20freqs.htm",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cdc-med",
+    "naam": "CDC: Traveling Abroad with Medicine",
+    "eigenaar": "Centers for Disease Control and Prevention (Amerikaanse federale overheid)",
+    "url": "https://wwwnc.cdc.gov/travel/page/travel-abroad-with-medicine",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cdc-na",
+    "naam": "CDC: After Travel Tips",
+    "eigenaar": "Centers for Disease Control and Prevention (Amerikaanse federale overheid)",
+    "url": "https://wwwnc.cdc.gov/travel/page/after-trip",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-rdy-tsu",
+    "naam": "Ready.gov: Tsunamis",
+    "eigenaar": "FEMA (Amerikaanse federale overheid)",
+    "url": "https://www.ready.gov/tsunamis",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
     "route": "nazicht",
     "frequentie": "wekelijks",
     "gebruikt_in": [
