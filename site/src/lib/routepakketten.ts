@@ -2,6 +2,7 @@
 // Zelfde werkwijze als de kaartpakketten: OPFS waar het kan, anders de Cache API.
 
 import { bewaarBestand, opfsMap } from './kaarten';
+import { pakketTekst } from '../i18n/klant';
 
 export type Routepakket = {
   id: string;
@@ -20,6 +21,12 @@ export type Routepakket = {
 const MAP = 'routes';
 const CACHE = 'pb72-pakket-routes';
 const naam = (id: string) => `${id}.pb72r`;
+
+/** Naam van de regio in de taal van de pagina: dezelfde als bij het kaartpakket op straatniveau, zonder het niveau. */
+export function regionaam(p: Routepakket): string {
+  const [n] = pakketTekst({ id: `${p.id}-z15`, naam: p.naam, omschrijving: '' });
+  return n === p.naam ? n : n.replace(/, [^,]*$/, '');
+}
 
 export async function routeOverzicht(): Promise<Routepakket[]> {
   try {
