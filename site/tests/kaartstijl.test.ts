@@ -1,3 +1,4 @@
+// @ts-nocheck: draait met node --test; de types van node zitten niet in dit project.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { beeldLagen, pakketLagen, smaakVan } from '../src/lib/kaartstijl.ts';

@@ -1,3 +1,4 @@
+// @ts-nocheck: draait met node --test; de types van node zitten niet in dit project.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { bereik, hoogteIn, kiesInterval, kleurstops, tegelVan, uitTerrarium, verplaats, zoekHoger } from '../src/lib/hoogte.ts';
