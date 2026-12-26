@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "sl-vlaanderen-overlijdensaangifte",
+    "naam": "Vlaanderen: overlijdensaangifte",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/overlijdensaangifte",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-american-academy-of-pediatrics-je-kinderen-terugvinden-na-ee",
+    "naam": "American Academy of Pediatrics: je kinderen terugvinden na een ramp",
+    "eigenaar": "American Academy of Pediatrics",
+    "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/vermist-en-herenigen, scenarios/aanslag, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-icrc-staying-alive",
+    "naam": "ICRC: Staying alive",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/mijnen-en-munitie, gidsen/veiligheid-en-inbraak, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-belgium-be-begraven",
+    "naam": "Belgium.be: begraven",
+    "eigenaar": "Belgium.be",
+    "url": "https://www.belgium.be/nl/familie/overlijden/begraven",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-besafe-omzendbrief-buurtinformatienetwerken",
+    "naam": "BeSafe: omzendbrief buurtinformatienetwerken",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-besafe-folder-buurtinformatienetwerk",
+    "naam": "BeSafe: folder buurtinformatienetwerk",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-cdc-letsels-door-ontploffingen",
+    "naam": "CDC: letsels door ontploffingen",
+    "eigenaar": "CDC",
+    "url": "https://stacks.cdc.gov/view/cdc/28987/cdc_28987_DS1.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-cisa-controlelijst-bij-een-bommelding",
+    "naam": "CISA: controlelijst bij een bommelding",
+    "eigenaar": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-the-brussels-times-contant-geld-thuis-nationale-bank",
+    "naam": "The Brussels Times: contant geld thuis (Nationale Bank)",
+    "eigenaar": "The Brussels Times",
+    "url": "https://www.brusselstimes.com/2463001/belgian-households-advised-to-keep-cash-at-home-for-payment-outages",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-cdc-hygi-ne-in-opvangcentra",
+    "naam": "CDC: hygiëne in opvangcentra",
+    "eigenaar": "CDC",
+    "url": "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-fema-cert-handboek-zoeken-en-redden",
+    "naam": "FEMA: CERT-handboek, zoeken en redden",
+    "eigenaar": "FEMA",
+    "url": "https://www.cert-la.com/downloads/manuals/CERT_PM_Unit5_Jan2011.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-child-focus-weglopen-voor-ouders",
+    "naam": "Child Focus: weglopen, voor ouders",
+    "eigenaar": "Child Focus",
+    "url": "https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-icrc-humanitaire-corridors",
+    "naam": "ICRC: humanitaire corridors",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/how-humanitarian-corridors-work",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-marie-curie-zorg-na-het-overlijden",
+    "naam": "Marie Curie: zorg na het overlijden",
+    "eigenaar": "Marie Curie",
+    "url": "https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-ready-gov-cyberveiligheid",
+    "naam": "Ready.gov: cyberveiligheid",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/cybersecurity",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-the-debunking-handbook-2020",
+    "naam": "The Debunking Handbook 2020",
+    "eigenaar": "The Debunking Handbook 2020",
+    "url": "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-cisa-een-conflict-laten-afkoelen",
+    "naam": "CISA: een conflict laten afkoelen",
+    "eigenaar": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-nederlandse-defensie-explosief-of-verdacht-pakketje",
+    "naam": "Nederlandse Defensie: explosief of verdacht pakketje",
+    "eigenaar": "Nederlandse Defensie",
+    "url": "https://www.defensie.nl/onderwerpen/t/taken-in-nederland/explosieven-ruimen/explosief-of-verdacht-pakketje",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-vrt-nws-een-dief-op-heterdaad-betrappen",
+    "naam": "VRT NWS: een dief op heterdaad betrappen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-de-nederlandsche-bank-contant-geld-in-je-noodpakket",
+    "naam": "De Nederlandsche Bank: contant geld in je noodpakket",
+    "eigenaar": "De Nederlandsche Bank",
+    "url": "https://www.dnb.nl/en/payments/cash-in-your-emergency-kit/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-vrt-nws-dovo-raap-nooit-zelf-een-obus-op",
+    "naam": "VRT NWS: DOVO, raap nooit zelf een obus op",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-denk-vooruit-elektronisch-betalingsverkeer",
+    "naam": "Denk vooruit: Elektronisch betalingsverkeer",
+    "eigenaar": "Denk vooruit",
+    "url": "https://english.denkvooruit.nl/risks/overview/electronic-payments",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-dienst-vreemdelingenzaken-tijdelijke-bescherming",
+    "naam": "Dienst Vreemdelingenzaken: tijdelijke bescherming",
+    "eigenaar": "Dienst Vreemdelingenzaken",
+    "url": "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-child-focus-eerste-hulp-bij-verdwijningen",
+    "naam": "Child Focus: Eerste Hulp Bij Verdwijningen",
+    "eigenaar": "Child Focus",
+    "url": "https://ehbv.be/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-icrc-de-emblemen",
+    "naam": "ICRC: de emblemen",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/emblems",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-factchecking",
+    "naam": "Nationaal Crisiscentrum: Factchecking",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-fedasil-huishoudelijk-reglement-van-de-opvang",
+    "naam": "Fedasil: huishoudelijk reglement van de opvang",
+    "eigenaar": "Fedasil",
+    "url": "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-vrt-nws-fraudstop-bij-bankfraude",
+    "naam": "VRT NWS: Fraudstop bij bankfraude",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/06/19/fraudstop-phishing-telefoonnummer-bank",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-full-fact-ai-beelden-herkennen",
+    "naam": "Full Fact: AI-beelden herkennen",
+    "eigenaar": "Full Fact",
+    "url": "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-gichd-markering-van-mijnenvelden",
+    "naam": "GICHD: markering van mijnenvelden",
+    "eigenaar": "GICHD",
+    "url": "https://gichd.org/fileadmin/uploads/gichd/Publications/Marking-and-Fencing-2008.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-natural-hazards-center-veiligheid-in-openbare-opvang",
+    "naam": "Natural Hazards Center: veiligheid in openbare opvang",
+    "eigenaar": "Natural Hazards Center",
+    "url": "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-wet-van-20-juli-1990-over-de-voorlopige-hechtenis-belgisch-s",
+    "naam": "Wet van 20 juli 1990 over de voorlopige hechtenis (Belgisch Staatsblad)",
+    "eigenaar": "Wet van 20 juli 1990 over de voorlopige hechtenis (Belgisch Staatsblad)",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-hoe-werkt-desinformatie",
+    "naam": "Nationaal Crisiscentrum: Hoe werkt desinformatie",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-canadian-virtual-hospice-zorg-voor-het-lichaam",
+    "naam": "Canadian Virtual Hospice: zorg voor het lichaam",
+    "eigenaar": "Canadian Virtual Hospice",
+    "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-hybride-dreigingen",
+    "naam": "Nationaal Crisiscentrum: Hybride dreigingen",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-icrc-de-regels-van-de-oorlog",
+    "naam": "ICRC: de regels van de oorlog",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-besafe-inbraakpreventie",
+    "naam": "BeSafe: inbraakpreventie",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-vrt-nws-inbrekers-betrappen",
+    "naam": "VRT NWS: inbrekers betrappen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-vlaanderen-gemeentelijke-vrijwilligerskorpsen",
+    "naam": "Vlaanderen: gemeentelijke vrijwilligerskorpsen",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/lokaal-bestuur/gemeentelijke-vrijwilligerskorpsen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren."
+  },
+  {
+    "id": "sl-libanees-leger-waarschuwingstekens",
+    "naam": "Libanees leger: waarschuwingstekens",
+    "eigenaar": "Libanees leger",
+    "url": "https://www.lebarmy.gov.lb/en/node/973",
+    "soort": "pagina",
+    "land": "LB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-les-over-terrorisme",
+    "naam": "Nationaal Crisiscentrum: les over terrorisme",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/sites/default/files/documents/files/beready_3_les_terrorisme.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-besafe-diefstal-met-list",
+    "naam": "BeSafe: diefstal met list",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-who-paho-icrc-ifrc-management-of-dead-bodies-after-disasters",
+    "naam": "WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters",
+    "eigenaar": "WHO, PAHO, ICRC, IFRC",
+    "url": "https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-nederlands-jeugdinstituut-verlies-en-rouw-in-het-gezin",
+    "naam": "Nederlands Jeugdinstituut: verlies en rouw in het gezin",
+    "eigenaar": "Nederlands Jeugdinstituut",
+    "url": "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-vrt-nws-oproep-van-de-politie-over-obussen",
+    "naam": "VRT NWS: oproep van de politie over obussen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/05/07/obussen-westhoek-oproep-politie-na-nieuwe-vondst/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-desinformatie-wat-ouders-en-leerkrac",
+    "naam": "Nationaal Crisiscentrum: Desinformatie, wat ouders en leerkrachten kunnen doen",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-protectuk-verdachte-voorwerpen",
+    "naam": "ProtectUK: verdachte voorwerpen",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/unattended-and-suspicious-items",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-vlaanderen-regelingen-bij-een-overlijden",
+    "naam": "Vlaanderen: regelingen bij een overlijden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/regelingen-bij-een-overlijden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-icrc-familiebanden-herstellen",
+    "naam": "ICRC: familiebanden herstellen",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/what-we-do/restoring-family-links",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-protectuk-run-hide-tell",
+    "naam": "ProtectUK: Run Hide Tell",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-rode-kruis-vlaanderen-internationaal-humanitair-recht-in-vra",
+    "naam": "Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-strafwetboek-boek-1-belgisch-staatsblad",
+    "naam": "Strafwetboek, boek 1 (Belgisch Staatsblad)",
+    "eigenaar": "Strafwetboek, boek 1 (Belgisch Staatsblad)",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-nhs-wirral-de-laatste-dagen-voor-familie",
+    "naam": "NHS Wirral: de laatste dagen, voor familie",
+    "eigenaar": "NHS Wirral",
+    "url": "https://www.wchc.nhs.uk/?p=28722",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-britse-overheid-community-emergency-plan-toolkit",
+    "naam": "Britse overheid: Community Emergency Plan Toolkit",
+    "eigenaar": "Britse overheid",
+    "url": "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf",
+    "soort": "pdf",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/desinformatie."
+  },
+  {
+    "id": "sl-europese-commissie-tijdelijke-bescherming",
+    "naam": "Europese Commissie: tijdelijke bescherming",
+    "eigenaar": "Europese Commissie",
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en",
+    "soort": "pagina",
+    "land": "EU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-vrt-nws-desinformatie-met-ai",
+    "naam": "VRT NWS: desinformatie met AI",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-unhcr-onderdak-in-noodsituaties",
+    "naam": "UNHCR: onderdak in noodsituaties",
+    "eigenaar": "UNHCR",
+    "url": "https://emergency.unhcr.org/node/620",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-unicef-kinderen-en-mijnveiligheid",
+    "naam": "UNICEF: kinderen en mijnveiligheid",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children",
+    "soort": "pagina",
+    "land": "UA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-unicef-ontheemde-kinderen-beschermen",
+    "naam": "UNICEF: ontheemde kinderen beschermen",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-unicef-gescheiden-gezinnen-in-een-crisis",
+    "naam": "UNICEF: gescheiden gezinnen in een crisis",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/protection/family-separation-during-crisis",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-uz-leuven-kinderen-betrekken-bij-afscheid",
+    "naam": "UZ Leuven: kinderen betrekken bij afscheid",
+    "eigenaar": "UZ Leuven",
+    "url": "https://uzleuven.be/nl/brochure/701659",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-fod-justitie-verboden-wapens",
+    "naam": "FOD Justitie: verboden wapens",
+    "eigenaar": "FOD Justitie",
+    "url": "https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-aanval-op-een-vitale-infrastructuur",
+    "naam": "Nationaal Crisiscentrum: Aanval op een vitale infrastructuur",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-vitale-infrastructuur",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-vlaanderen-begeleiding-van-tijdelijk-ontheemden",
+    "naam": "Vlaanderen: begeleiding van tijdelijk ontheemden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-cisa-aanrijding-met-een-voertuig-als-wapen",
+    "naam": "CISA: aanrijding met een voertuig als wapen",
+    "eigenaar": "CISA",
+    "url": "https://cisa.gov/sites/default/files/2024-12/CISA_Vehicle_Ramming_Action_Guide_20241205_508.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-vrt-nws-wat-mag-en-moet-als-iemand-sterft",
+    "naam": "VRT NWS: wat mag en moet als iemand sterft",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-protectuk-aanval-met-wapens",
+    "naam": "ProtectUK: aanval met wapens",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/stay-safe-weapons-and-firearms-attack",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-wat-is-misinformatie-en-desinformati",
+    "naam": "Nationaal Crisiscentrum: Wat is misinformatie en desinformatie",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-who-en-rode-kruis-gezondheidsrisico-van-overledenen",
+    "naam": "WHO en Rode Kruis: gezondheidsrisico van overledenen",
+    "eigenaar": "WHO en Rode Kruis",
+    "url": "https://www.who.int/news/item/15-09-2023-dead-bodies-from-natural-disasters-and-conflict-do-not-generally-pose-health-risks--red-cross-and-who-say",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-who-vragen-over-overledenen-na-een-ramp",
+    "naam": "WHO: vragen over overledenen na een ramp",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-dovidka-info-winter-zonder-stroom-gas-en-water",
+    "naam": "dovidka.info: winter zonder stroom, gas en water",
+    "eigenaar": "dovidka.info",
+    "url": "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/",
+    "soort": "pagina",
+    "land": "UA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-besafe-veilig-wonen",
+    "naam": "BeSafe: veilig wonen",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  }
+]
