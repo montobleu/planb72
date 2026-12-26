@@ -25,8 +25,11 @@ export const tempoVan = (t: number) => Math.min(TEMPO.max, Math.max(TEMPO.min, M
 /** Duur van een blok van n beademingen, tot de eerste compressie erna. */
 export const ademBlok = (n: number) => ADEM.aanloop + n * ADEM.stap;
 
-/** Oneindige reeks slagen vanaf t = begin. Elke tijd wordt uit het blokbegin berekend, zodat afrondingen niet optellen. */
-export function* slagen(inst: Instelling, begin = 0, metStart = true): Generator<Slag> {
+/**
+ * Oneindige reeks slagen vanaf t = begin. Elke tijd wordt uit het blokbegin berekend, zodat afrondingen niet optellen.
+ * `vanaf` telt verder in de lopende reeks compressies (na een ander tempo).
+ */
+export function* slagen(inst: Instelling, begin = 0, metStart = true, vanaf = 1): Generator<Slag> {
   const stap = 60 / tempoVan(inst.tempo);
   let t = begin;
   if (metStart && inst.kind && inst.stand !== 'alleen') {
@@ -34,12 +37,12 @@ export function* slagen(inst: Instelling, begin = 0, metStart = true): Generator
     t += 5 * ADEM.stap;
   }
   if (inst.stand === 'alleen') {
-    for (let i = 0; ; i++) yield { t: t + i * stap, soort: 'druk', nr: i + 1, van: 0 };
+    for (let i = 0; ; i++) yield { t: t + i * stap, soort: 'druk', nr: vanaf + i, van: 0 };
   }
   const n = inst.stand === '15:2' ? 15 : 30;
-  for (;;) {
-    for (let i = 0; i < n; i++) yield { t: t + i * stap, soort: 'druk', nr: i + 1, van: n };
-    t += (n - 1) * stap;
+  for (let eerste = vanaf <= n ? vanaf : 1; ; eerste = 1) {
+    for (let nr = eerste; nr <= n; nr++) yield { t: t + (nr - eerste) * stap, soort: 'druk', nr, van: n };
+    t += (n - eerste) * stap;
     for (let i = 0; i < 2; i++) yield { t: t + ADEM.aanloop + i * ADEM.stap, soort: 'adem', nr: i + 1, van: 2 };
     t += ademBlok(2);
   }

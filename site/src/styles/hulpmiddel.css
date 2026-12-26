@@ -1,0 +1,49 @@
+/* Gedeeld door de hulpmiddelen voor zorg, toezicht en voorraad. Aanvulling op global.css. */
+
+.veldenrij { display: grid; gap: 0 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); align-items: end; }
+.knoppen.dicht { margin: 0.75rem 0; gap: 8px; }
+.knop.klein-knop { min-height: 44px; padding: 0 14px; font-size: 0.95rem; color: var(--tekst); }
+.knop[aria-pressed="true"], .knop:has(> input:checked) { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
+.uitkomst-groot { font-size: 1.6rem; font-weight: 700; line-height: 1.25; margin: 0; font-variant-numeric: tabular-nums; }
+input[type="time"], input[type="datetime-local"] {
+  width: 100%; min-height: 46px; padding: 10px 12px; background: var(--bg); color: var(--tekst);
+  border: 1px solid var(--rand-sterk); border-radius: var(--radius); font: inherit;
+}
+.getal { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Keuzes als knoppen: echte radio's of vinkvakjes, het hele vlak is aantikbaar. */
+.keuzes { border: 0; padding: 0; margin: 1rem 0; min-inline-size: 0; }
+.keuzes legend { padding: 0; margin-bottom: 0.4rem; }
+.keuzes > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.keuzes label {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 6px 14px; margin: 0;
+  border: 1px solid var(--rand-sterk); border-radius: var(--radius); cursor: pointer;
+}
+.keuzes label:has(input:checked) { border-color: var(--merk); background: var(--bg-3); box-shadow: inset 0 0 0 1px var(--merk); }
+.keuzes label:has(input:focus-visible) { outline: 3px solid var(--merk); outline-offset: 2px; }
+.keuzes input { inline-size: 20px; block-size: 20px; margin: 0; flex: none; }
+
+/* Lijst met regels die je kunt verwijderen. */
+.regels { list-style: none; padding: 0; margin: 0.75rem 0; max-width: none; border-top: 1px solid var(--rand); }
+.regels > li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 0; border-bottom: 1px solid var(--rand); }
+.regels > li > .vul { flex: 1 1 12rem; min-inline-size: 0; }
+.regels > li > input[type="number"], .regels > li > input[type="text"] { inline-size: 6.5rem; flex: none; }
+
+/* Venster over het hele scherm, om aan iemand te tonen. */
+.venster {
+  inline-size: 100vw; max-inline-size: none; block-size: 100dvh; max-block-size: none; margin: 0; padding: 16px 20px calc(24px + env(safe-area-inset-bottom));
+  border: 0; background: var(--bg); color: var(--tekst); overflow: auto; overscroll-behavior: contain;
+}
+.venster-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: -16px; margin: -16px -20px 0; padding: 12px 20px; background: var(--bg); border-bottom: 1px solid var(--rand); z-index: 1; }
+.venster-kop h2 { margin: 0; font-size: 1.1rem; }
+html:has(dialog.venster[open]) { overflow: hidden; }
+
+.alleen-afdruk { display: none; }
+@media print {
+  .alleen-afdruk { display: block; }
+  main.wrap { padding: 0; max-width: none; }
+  .bronvermelding { display: none; }
+}
+@media (forced-colors: active) {
+  .knop[aria-pressed="true"], .keuzes label:has(input:checked) { outline: 2px solid Highlight; }
+}
