@@ -1,0 +1,69 @@
+---
+// Een vraag in gewone taal, beantwoord met letterlijke passages uit de gidsen. Alles op het toestel. Zie docs/vraag.md.
+import App from '../../../../layouts/App.astro';
+import { VRAAG } from '../../../../i18n/tools/vraag';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = VRAAG[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.lead}</p>
+  <search class="niet-afdrukken">
+    <form id="vraagformulier">
+      <label for="vraag">{t.label}</label>
+      <div class="vraagrij">
+        <input id="vraag" type="search" name="vraag" autocomplete="off" enterkeyhint="search" maxlength="300" placeholder={t.voorbeeld} aria-describedby="vraag-uitleg" />
+        <button class="knop hoofd" type="submit">{t.knop}</button>
+      </div>
+      <p class="klein" id="vraag-uitleg">{t.privacy}</p>
+    </form>
+  </search>
+  <noscript><p class="melding">{t.zonderScript}</p></noscript>
+  <section id="voorbeelden" class="niet-afdrukken" data-pagefind-ignore>
+    <h2 class="klein">{t.probeer}</h2>
+    <div class="knoppen">{t.voorbeelden.map((v) => <button class="knop" type="button" data-voorbeeld>{v}</button>)}</div>
+  </section>
+  <p class="klein" id="vraagstatus" role="status"></p>
+  <div id="antwoord" data-pagefind-ignore></div>
+  <template id="nietgevonden">
+    <div class="melding">
+      <p><strong>{t.nietGevonden}</strong></p>
+      <p>{t.nietGevondenTip}</p>
+      <div class="knoppen">
+        <a class="knop" href={pad(taal, '/app/eerste-hulp/')}>{t.links.eerstehulp}</a>
+        <a class="knop" href={pad(taal, '/app/wat-nu/')}>{t.links.watnu}</a>
+        <a class="knop" href={pad(taal, '/app/gidsen/')}>{t.links.gidsen}</a>
+        <a class="knop" href={pad(taal, '/app/zoeken/')}>{t.links.zoeken}</a>
+      </div>
+    </div>
+  </template>
+</App>
+<style is:global>
+  .vraagrij { display: flex; flex-wrap: wrap; gap: 10px; max-width: var(--regel); }
+  .vraagrij input { flex: 1 1 16rem; min-width: 0; }
+  #voorbeelden h2 { margin: 1.5rem 0 0; }
+  #voorbeelden .knoppen { margin: 0.5rem 0 1.5rem; gap: 8px; }
+  #voorbeelden .knop { font-weight: 400; font-size: 0.95rem; padding-inline: 14px; }
+  .passage { border: 1px solid var(--rand); border-left: 4px solid var(--info); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin: 14px 0; scroll-margin-top: 80px; }
+  .passage.dringend { border-left-color: var(--gevaar); }
+  .passage > h3 { margin: 0 0 0.5rem; }
+  .passage .soort { display: block; font-size: 0.8rem; font-weight: 600; color: var(--tekst-2); letter-spacing: normal; }
+  .passage .tekst > :first-child { margin-top: 0; }
+  .passage .tekst > :last-child { margin-bottom: 0; }
+  .passage .tekst h2, .passage .tekst h3 { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+  .passage .tekst p, .passage .tekst li { max-width: var(--regel); }
+  .passage .tekst .tabel-wrap { margin: 0.75rem 0; }
+  .passage .tekst mark { background: var(--waarschuwing-bg); color: inherit; border-radius: 2px; }
+  .passage .verder { margin: 0.9rem 0 0; }
+  .passage .verder a { display: inline-block; padding: 10px 0; }
+  .passage .tekst.ingekort { max-block-size: 24rem; overflow: hidden; mask-image: linear-gradient(#000 75%, transparent); }
+  #verwant summary { padding: 11px 0; cursor: pointer; font-weight: 600; }
+  #vraagstatus { scroll-margin-top: 80px; }
+  @media print { .passage .tekst.ingekort { max-block-size: none; mask-image: none; } .passage .meer { display: none; } }
+</style>
+<script>
+  import { startVraag } from '../../../../lib/vraag/pagina';
+  startVraag();
+</script>
