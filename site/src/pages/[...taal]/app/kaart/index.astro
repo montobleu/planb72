@@ -506,7 +506,9 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     new maplibregl.Popup({ maxWidth: '280px' }).setLngLat((f.geometry as Point).coordinates as [number, number]).setHTML(regels.join('<br>')).addTo(kaart);
   }
 
-  kaart.on('load', async () => {
+  // Niet op 'load' wachten: dat komt pas als alle tegels er zijn. Op een netwerk dat niet antwoordt, zouden
+  // de hulpdiensten dan nooit verschijnen, terwijl hun gegevens wel op het toestel staan.
+  kaart.once('style.load', async () => {
     if (hoogteStand.modus !== 'kaart' || hoogteStand.relief || hoogteStand.kleuren || hoogteStand.lijnen) zetBeeld();
     for (const v of vinkjes) await zetLaag(v.dataset.laag!, v.checked);
     if (vraag === 'nucleair') {
