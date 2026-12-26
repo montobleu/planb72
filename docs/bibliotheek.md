@@ -43,6 +43,10 @@ Een ZIM-bestand van schijf of USB-stick wordt rechtstreeks gelezen, zonder kopie
 
 Een artikel wordt met `DOMParser` gelezen, wat niets uitvoert, en daarna knoop voor knoop overgezet naar een shadow root. Alleen elementen en attributen op de lijst in `bibliotheek-artikel.ts` komen mee. Scripts, frames, formulieren en gebeurtenisattributen dus niet. Afbeeldingen en stijlen komen uit het ZIM-bestand. Wat naar buiten wijst, wordt niet geladen. Voor het donkere schema krijgt elke vaste kleur een donkere tegenhanger met dezelfde tint.
 
+### Wat iemand leest, blijft privé
+
+De bezoekersstatistiek (Nvivio) stuurt het volledige adres van de pagina mee, ook het deel na `#`. Links naar artikels zijn `#/pakket/artikel`, maar de app haalt dat deel meteen uit de adresbalk en bewaart het in `history.state`. Een klein script in de pagina doet dat ook bij het laden, vóór de statistiek start. Kliks op het oorspronkelijke artikel bereiken de statistiek niet. Laat dat zo bij wijzigingen aan de route.
+
 ## Catalogus bijwerken
 
 ```

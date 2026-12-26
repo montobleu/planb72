@@ -12,6 +12,8 @@ const t = BIBLIOTHEEK[taal];
 const l = t.lezer;
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  {/* Vóór de statistiek (defer) draait: welk artikel iemand opent, blijft uit het adres. Zie route() in bibliotheek-pagina.ts. */}
+  <script is:inline>if (location.hash.startsWith('#/')) history.replaceState({ plek: location.hash }, '', location.pathname + location.search);</script>
   <div id="bib-lijst" class="rubriek-naslag">
     <h1>{t.titel}</h1>
     <p class="dempen">{t.lead}</p>

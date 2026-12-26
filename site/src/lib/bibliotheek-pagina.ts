@@ -563,7 +563,7 @@ let zoekTijd = 0;
 function zoekNu() {
   const veld = $<HTMLInputElement>('bib-vraag'), vak = $('bib-treffers'), stand = $('bib-stand');
   const tekst = veld.value.trim();
-  const boek = uitHash(location.hash)?.pak;
+  const boek = plekNu?.pak;
   if (!tekst || !boek) { vak.hidden = true; return; }
   const wacht = setTimeout(() => { stand.textContent = tl.bezig; vak.hidden = false; }, 300);
   return vraag('zoek', { sleutel: boek, tekst, max: 40 }).then((r) => {
@@ -583,15 +583,34 @@ function sluitZoek() {
 
 // ---------- Route ----------
 
+/**
+ * Een link naar een artikel is een gewoon adres (#/pakket/artikel), maar dat blijft niet in de adresbalk staan:
+ * de bezoekersstatistiek leest het adres van de pagina, en wat iemand opzoekt gaat niemand aan. De plaats
+ * verhuist meteen naar history.state. Bij het laden doet een klein script in de pagina hetzelfde.
+ */
+type Stap = { bib?: number; plek?: string };
+let plekNu: Plek | null = null;
+let getoond = '';
+
 async function route() {
-  const plek = uitHash(location.hash);
-  const staat = history.state as { bib?: number } | null;
-  if (typeof staat?.bib === 'number') stapNr = staat.bib;
+  const staat = (history.state ?? {}) as Stap;
+  const hash = location.hash;
+  if (hash && !hash.startsWith('#/')) {
+    // Een gewoon anker, zoals de link naar de inhoud: we blijven waar we zijn.
+    if (staat.bib === undefined) history.replaceState({ ...staat, bib: stapNr, plek: plekNu ? naarHash(plekNu.pak, plekNu.pad, plekNu.anker) : '' }, '');
+    return;
+  }
+  const adres = hash || staat.plek || '';
+  if (typeof staat.bib === 'number') stapNr = staat.bib;
   else {
     stapNr = hoogsteStap = stapNr + 1;
     for (const k of plaatsen.keys()) if (k >= stapNr) plaatsen.delete(k);
-    history.replaceState({ ...staat, bib: stapNr }, '');
   }
+  if (hash || staat.bib === undefined) history.replaceState({ ...staat, bib: stapNr, plek: adres }, '', location.pathname + location.search);
+  // Eén stap geeft soms twee gebeurtenissen (popstate en hashchange).
+  if (getoond === `${stapNr} ${adres}`) return;
+  getoond = `${stapNr} ${adres}`;
+  const plek = (plekNu = uitHash(adres));
   hoogsteStap = Math.max(hoogsteStap, stapNr);
   $<HTMLButtonElement>('bib-terug').disabled = stapNr <= 1;
   $<HTMLButtonElement>('bib-vooruit').disabled = stapNr >= hoogsteStap;
@@ -625,7 +644,7 @@ export async function startBibliotheek() {
 
   $('bib-terug').addEventListener('click', () => history.back());
   $('bib-vooruit').addEventListener('click', () => history.forward());
-  const pak = () => uitHash(location.hash)?.pak;
+  const pak = () => plekNu?.pak;
   $('bib-hoofd').addEventListener('click', () => { const p = pak(); if (p) naar(p); });
   $('bib-toeval').addEventListener('click', async () => {
     const p = pak();
@@ -672,5 +691,8 @@ export async function startBibliotheek() {
   if (typeof (globalThis as any).FileSystemFileHandle === 'undefined' || !(await navigator.storage?.getDirectory?.().catch(() => null))) melding(t.geenOpslag, true);
   await ververs();
   addEventListener('hashchange', () => void route());
+  addEventListener('popstate', () => void route());
+  // Een klik op het oorspronkelijke artikel hoort evenmin in de statistiek.
+  $('bib-voet').addEventListener('click', (e) => e.stopPropagation());
   await route();
 }

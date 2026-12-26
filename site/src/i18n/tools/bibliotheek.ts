@@ -49,7 +49,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     ruimte: (v) => `Vrije ruimte voor deze app: ongeveer ${v}.`,
     eigen: 'Eigen bestand openen', eigenUitleg: 'Heb je een ZIM-bestand op je schijf of op een USB-stick, dan lees je het hier rechtstreeks. Het bestand blijft staan waar het staat. Is het in delen geknipt (.zimaa, .zimab, ...), kies dan alle delen tegelijk.',
     eigenKnop: 'Bestand kiezen', eigenKiwix: 'Meer dan duizend andere ZIM-bestanden vind je in de bibliotheek van Kiwix. Kijk daar zelf na wat je ermee mag doen.',
-    herkomst: 'Waar de naslagwerken vandaan komen', herkomstUitleg: 'De bestanden zijn gemaakt door Kiwix en openZIM. Ze komen via onze eigen server naar dit toestel, dus Kiwix ziet niet wie ze ophaalt. Na de download wordt het hele bestand gecontroleerd. De teksten zijn niet door PlanB72 nagelezen. Volg bij eerste hulp en gevaar de gidsen van PlanB72.',
+    herkomst: 'Waar de naslagwerken vandaan komen', herkomstUitleg: 'De bestanden zijn gemaakt door Kiwix en openZIM. Ze komen via onze eigen server naar dit toestel, dus Kiwix ziet niet wie ze ophaalt. Wat je opzoekt en leest, blijft op dit toestel. Na de download wordt het hele bestand gecontroleerd. De teksten zijn niet door PlanB72 nagelezen. Volg bij eerste hulp en gevaar de gidsen van PlanB72.',
     soort: {
       wikipedia: ['Wikipedia', 'Algemene encyclopedie'],
       geneeskunde: ['Geneeskunde', 'De medische artikels van Wikipedia'],
@@ -114,7 +114,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     ruimte: (v) => `Espace libre pour cette application : environ ${v}.`,
     eigen: 'Ouvrir votre propre fichier', eigenUitleg: 'Si vous avez un fichier ZIM sur votre disque ou sur une clé USB, vous pouvez le lire directement ici. Le fichier reste où il est. S’il est découpé (.zimaa, .zimab, ...), choisissez toutes les parties en même temps.',
     eigenKnop: 'Choisir un fichier', eigenKiwix: 'La bibliothèque de Kiwix propose plus de mille autres fichiers ZIM. Vérifiez-y vous-même ce que vous pouvez en faire.',
-    herkomst: 'Origine des ouvrages', herkomstUitleg: 'Les fichiers sont produits par Kiwix et openZIM. Ils arrivent sur cet appareil par notre propre serveur : Kiwix ne voit donc pas qui les télécharge. Après le téléchargement, le fichier entier est vérifié. PlanB72 n’a pas relu ces textes. Pour les premiers secours et en cas de danger, suivez les guides de PlanB72.',
+    herkomst: 'Origine des ouvrages', herkomstUitleg: 'Les fichiers sont produits par Kiwix et openZIM. Ils arrivent sur cet appareil par notre propre serveur : Kiwix ne voit donc pas qui les télécharge. Ce que vous cherchez et lisez reste sur cet appareil. Après le téléchargement, le fichier entier est vérifié. PlanB72 n’a pas relu ces textes. Pour les premiers secours et en cas de danger, suivez les guides de PlanB72.',
     soort: {
       wikipedia: ['Wikipédia', 'Encyclopédie générale'],
       geneeskunde: ['Médecine', 'Les articles médicaux de Wikipédia'],
@@ -179,7 +179,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     ruimte: (v) => `Freier Speicher für diese App: ungefähr ${v}.`,
     eigen: 'Eigene Datei öffnen', eigenUitleg: 'Wenn Sie eine ZIM-Datei auf der Festplatte oder einem USB-Stick haben, lesen Sie sie hier direkt. Die Datei bleibt, wo sie ist. Ist sie in Teile geteilt (.zimaa, .zimab, ...), wählen Sie alle Teile gleichzeitig.',
     eigenKnop: 'Datei wählen', eigenKiwix: 'Mehr als tausend weitere ZIM-Dateien finden Sie in der Bibliothek von Kiwix. Prüfen Sie dort selbst, was Sie damit tun dürfen.',
-    herkomst: 'Herkunft der Nachschlagewerke', herkomstUitleg: 'Die Dateien stammen von Kiwix und openZIM. Sie kommen über unseren eigenen Server auf dieses Gerät. Kiwix sieht also nicht, wer sie abruft. Nach dem Download wird die ganze Datei geprüft. PlanB72 hat die Texte nicht geprüft. Folgen Sie bei Erster Hilfe und Gefahr den Ratgebern von PlanB72.',
+    herkomst: 'Herkunft der Nachschlagewerke', herkomstUitleg: 'Die Dateien stammen von Kiwix und openZIM. Sie kommen über unseren eigenen Server auf dieses Gerät. Kiwix sieht also nicht, wer sie abruft. Was Sie suchen und lesen, bleibt auf diesem Gerät. Nach dem Download wird die ganze Datei geprüft. PlanB72 hat die Texte nicht geprüft. Folgen Sie bei Erster Hilfe und Gefahr den Ratgebern von PlanB72.',
     soort: {
       wikipedia: ['Wikipedia', 'Allgemeine Enzyklopädie'],
       geneeskunde: ['Medizin', 'Die medizinischen Artikel der Wikipedia'],
@@ -244,7 +244,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     ruimte: (v) => `Free space for this app: about ${v}.`,
     eigen: 'Open your own file', eigenUitleg: 'If you have a ZIM file on your drive or on a USB stick, you can read it here directly. The file stays where it is. If it is split into parts (.zimaa, .zimab, ...), choose all parts at once.',
     eigenKnop: 'Choose a file', eigenKiwix: 'The Kiwix library has more than a thousand other ZIM files. Check there what you may do with them.',
-    herkomst: 'Where the reference works come from', herkomstUitleg: 'The files are made by Kiwix and openZIM. They reach this device through our own server, so Kiwix does not see who fetches them. After the download the whole file is checked. PlanB72 has not reviewed the texts. For first aid and danger, follow the PlanB72 guides.',
+    herkomst: 'Where the reference works come from', herkomstUitleg: 'The files are made by Kiwix and openZIM. They reach this device through our own server, so Kiwix does not see who fetches them. What you search for and read stays on this device. After the download the whole file is checked. PlanB72 has not reviewed the texts. For first aid and danger, follow the PlanB72 guides.',
     soort: {
       wikipedia: ['Wikipedia', 'General encyclopaedia'],
       geneeskunde: ['Medicine', 'The medical articles of Wikipedia'],
