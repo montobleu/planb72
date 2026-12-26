@@ -1273,5 +1273,395 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "id": "gt-kbc-pech",
+    "naam": "KBC: Stappenplan voor pech onderweg",
+    "eigenaar": "KBC",
+    "url": "https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-kbc-uitr",
+    "naam": "KBC: Wat hoort er echt in je auto te liggen?",
+    "eigenaar": "KBC",
+    "url": "https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-eth-uitr",
+    "naam": "Ethias: Verplicht veiligheidstoebehoren in een voertuig",
+    "eigenaar": "Ethias",
+    "url": "https://www.ethias.be/pro/pdf/Verplicht-veiligheidstoebe-oren-in-een-voertuig.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-eth-band",
+    "naam": "Ethias: Wat te doen bij een lekke band op de snelweg?",
+    "eigenaar": "Ethias",
+    "url": "https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-mobilit",
+    "naam": "FOD Mobiliteit: Verkeersregels",
+    "eigenaar": "FOD Mobiliteit en Vervoer",
+    "url": "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-start",
+    "naam": "ANWB: Startkabels aansluiten",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/startkabels-aansluiten",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-wiel",
+    "naam": "ANWB: Lekke band en wiel verwisselen",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/banden/lekke-band-en-wiel-verwisselen",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-fiets",
+    "naam": "ANWB: Fietsband plakken",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/fiets/onderhoud/fietsband-plakken",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-mist",
+    "naam": "ANWB: Rijden bij mist",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/rijden/rijden-bij-mist",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-ev",
+    "naam": "ANWB: Elektrische auto in de winter",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/elektrisch-rijden/techniek-en-onderhoud/elektrische-auto-winter",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-rdy-car",
+    "naam": "Ready.gov: Car Safety",
+    "eigenaar": "FEMA (Amerikaanse federale overheid)",
+    "url": "https://www.ready.gov/car",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-nws-winter",
+    "naam": "National Weather Service: During a Winter Storm",
+    "eigenaar": "National Weather Service (Amerikaanse federale overheid)",
+    "url": "https://www.weather.gov/safety/winter-during",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bxl-kind",
+    "naam": "Brussels Hoofdstedelijk Gewest: Een kind veilig vervoeren",
+    "eigenaar": "Brussels Hoofdstedelijk Gewest",
+    "url": "https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/een-kind-veilig-vervoeren",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-omr-benz",
+    "naam": "Omroep Brabant: Brandweer waarschuwt voor het inslaan van brandstof",
+    "eigenaar": "Omroep Brabant",
+    "url": "https://www.omroepbrabant.nl/nieuws/6005512/brandstof-inslaan-door-stijgende-prijzen-brandweer-waarschuwt-voor-gevaren",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bz-nood",
+    "naam": "FOD Buitenlandse Zaken: Belgen in nood",
+    "eigenaar": "FOD Buitenlandse Zaken",
+    "url": "https://diplomatie.belgium.be/nl/reisadviezen/belgen-nood",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bz-11",
+    "naam": "FOD Buitenlandse Zaken: 11 tips wanneer u op reis gaat",
+    "eigenaar": "FOD Buitenlandse Zaken",
+    "url": "https://diplomatie.belgium.be/nl/beleid/beleidsthemas/uitgelicht/11-tips-wanneer-u-op-reis-gaat",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-bz-gez",
+    "naam": "FOD Buitenlandse Zaken: Gezondheid en hygiëne voor het vertrek",
+    "eigenaar": "FOD Buitenlandse Zaken",
+    "url": "https://diplomatie.belgium.be/nl/reisadviezen/gezondheid-en-hygiene/voor-het-vertrek",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-eu-cons",
+    "naam": "Europese Unie: Consulaire bescherming buiten de EU",
+    "eigenaar": "Europese Unie",
+    "url": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/indexamp_nl.htm",
+    "soort": "pagina",
+    "land": "EU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-rk-vak",
+    "naam": "Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://www.rodekruis.be/storage/main/checklist-vakantie.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-wegcode",
+    "naam": "Wegcode: koninklijk besluit van 1 december 1975",
+    "eigenaar": "Vias institute",
+    "url": "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-water",
+    "naam": "ANWB: Auto te water",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/rijden/auto-te-water",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-anwb-fcheck",
+    "naam": "ANWB: Fiets-vakantiecheck",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-hse-benz",
+    "naam": "HSE: If you store petrol at home",
+    "eigenaar": "Health and Safety Executive",
+    "url": "https://www.hse.gov.uk/fireandexplosion/petrol-storage-club-association.htm",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-essex-br",
+    "naam": "Essex County Fire and Rescue Service: Storing Fuel",
+    "eigenaar": "Essex County Fire and Rescue Service",
+    "url": "https://www.essex-fire.gov.uk/storing-fuel",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-eu-air",
+    "naam": "Your Europe: Air passenger rights",
+    "eigenaar": "Europese Unie",
+    "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/faq/index_en.htm",
+    "soort": "pagina",
+    "land": "EU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fcdo",
+    "naam": "GOV.UK: How to deal with a crisis overseas",
+    "eigenaar": "Foreign, Commonwealth and Development Office",
+    "url": "https://www.gov.uk/guidance/how-to-deal-with-a-crisis-overseas",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]
