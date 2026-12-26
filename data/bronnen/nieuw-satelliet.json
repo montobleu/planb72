@@ -1,0 +1,77 @@
+[
+ {
+  "id": "esa-worldcover-s2",
+  "naam": "ESA WorldCover, Sentinel-2-mediaanbeeld 2021 v200",
+  "eigenaar": "ESA WorldCover consortium (VITO)",
+  "url": "https://registry.opendata.aws/esa-worldcover-vito-composites/",
+  "soort": "dataset",
+  "land": "EU",
+  "licentie": "CC BY 4.0 (tag in de bestanden en AWS-register)",
+  "toestemming": "vrij",
+  "route": "nazicht",
+  "frequentie": "jaarlijks",
+  "gebruikt_in": [
+   "kaart: satellietbeeld"
+  ]
+ },
+ {
+  "id": "copernicus-dem-glo30",
+  "naam": "Copernicus DEM GLO-30",
+  "eigenaar": "Europese Unie en ESA (© DLR e.V., © Airbus Defence and Space GmbH)",
+  "url": "https://registry.opendata.aws/copernicus-dem/",
+  "soort": "dataset",
+  "land": "EU",
+  "licentie": "Copernicus WorldDEM-30: vrij gebruik en verspreiding met verplichte vermelding",
+  "toestemming": "vrij",
+  "route": "nazicht",
+  "frequentie": "jaarlijks",
+  "gebruikt_in": [
+   "kaart: hoogte"
+  ]
+ },
+ {
+  "id": "ahn-dtm",
+  "naam": "Actueel Hoogtebestand Nederland, terreinmodel",
+  "eigenaar": "Rijkswaterstaat en waterschappen, via PDOK",
+  "url": "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/atom/index.xml",
+  "soort": "dataset",
+  "land": "NL",
+  "licentie": "CC0 1.0",
+  "toestemming": "vrij",
+  "route": "nazicht",
+  "frequentie": "jaarlijks",
+  "gebruikt_in": [
+   "kaart: hoogte"
+  ]
+ },
+ {
+  "id": "dhmv2-dtm",
+  "naam": "Digitaal Hoogtemodel Vlaanderen II, terreinmodel 1 m",
+  "eigenaar": "Digitaal Vlaanderen",
+  "url": "https://geo.api.vlaanderen.be/DHMV/wcs?service=WCS&request=GetCapabilities",
+  "soort": "dataset",
+  "land": "BE",
+  "licentie": "Modellicentie gratis hergebruik (volledige tekst nog na te lezen)",
+  "toestemming": "vrij",
+  "route": "nazicht",
+  "frequentie": "jaarlijks",
+  "gebruikt_in": [
+   "kaart: hoogte"
+  ]
+ },
+ {
+  "id": "lu-lidar2024-mnt",
+  "naam": "BD-L-Lidar 2024, terreinmodel",
+  "eigenaar": "Administration du cadastre et de la topographie",
+  "url": "https://data.public.lu/fr/datasets/bd-l-lidar2024-releve-3d-du-territoire-luxembourgeois/",
+  "soort": "dataset",
+  "land": "LU",
+  "licentie": "CC0 1.0",
+  "toestemming": "vrij",
+  "route": "nazicht",
+  "frequentie": "jaarlijks",
+  "gebruikt_in": [
+   "kaart: hoogte"
+  ]
+ }
+]

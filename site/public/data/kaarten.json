@@ -4352,6 +4352,48 @@
       "sha256": "c5c0fac38ee6c0175a5072af8dab1ba7df84c9692f5494d38e072a9ef148888e",
       "build": "2021",
       "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
+    },
+    {
+      "id": "be-satelliet",
+      "naam": "België, satelliet",
+      "omschrijving": "Satellietbeeld, 10 m per beeldpunt",
+      "groep": "satelliet",
+      "land": "be",
+      "bbox": [
+        2.34,
+        49.49,
+        6.42,
+        51.6
+      ],
+      "maxzoom": 13,
+      "zak": false,
+      "bytes": 134612169,
+      "pad": "/data/be-satelliet.pmtiles",
+      "r2": "be-satelliet.pmtiles",
+      "sha256": "3b32d65838240940eb177e3fd78f3815dda0b38585716dd3bb93bbcf4756227c",
+      "build": "2021",
+      "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
+    },
+    {
+      "id": "lu-hoogte",
+      "naam": "Luxemburg, hoogte",
+      "omschrijving": "Reliëf, hoogtelijnen en hoogte op een punt",
+      "groep": "hoogte",
+      "land": "lu",
+      "bbox": [
+        5.73,
+        49.44,
+        6.54,
+        50.19
+      ],
+      "maxzoom": 12,
+      "zak": false,
+      "bytes": 14003963,
+      "pad": "/data/lu-hoogte.pmtiles",
+      "r2": "lu-hoogte.pmtiles",
+      "sha256": "0698ce3c696027d66cdcf9c4f8d0935d040e917dfbe02c82e090251899a87dd8",
+      "build": "20261226",
+      "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen; Luxemburg: Lidar 2024, ACT (CC0)"
     }
   ]
 }

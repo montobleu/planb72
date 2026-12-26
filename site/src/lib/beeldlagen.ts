@@ -42,9 +42,14 @@ class Bronnen {
     return this.lijst.filter((b) => b.lokaal || (navigator.onLine && Date.now() - b.weg > 30_000));
   }
 
-  /** Staat er iets voor dit punt? */
-  dekt(lon: number, lat: number) {
-    return this.bruikbaar().some(({ p: { bbox: b } }) => lon >= b[0] && lon <= b[2] && lat >= b[1] && lat <= b[3]);
+  /**
+   * Is er beeld voor dit punt op (ongeveer) dit zoomniveau? Kijkt naar de tegel zelf, niet naar de
+   * grenzen: net over de grens is er alleen een grove tegel, en een pakket kan nog niet online staan.
+   */
+  async dekt(lon: number, lat: number, zoom: number) {
+    const z = Math.max(MINZOOM, Math.min(Math.floor(zoom), Math.min(...this.lijst.map((b) => b.p.maxzoom))));
+    const t = tegelVan(lon, lat, z);
+    return this.lijst.length > 0 && this.tegel(z, t.x, t.y).then(() => true, () => false);
   }
 
   async tegel(z: number, x: number, y: number, signaal?: AbortSignal): Promise<ArrayBuffer> {
@@ -274,12 +279,12 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
         uit.interval = kiesInterval(r[1] - r[0], kaart.getZoom());
         if (stand.lijnen) zetLijnen(uit.interval);
       }
-      if (!h || !dem.dekt(c.lng, c.lat)) uit.ontbreekt.push('hoogte');
+      const er = await dem.dekt(c.lng, c.lat, z);
+      if (nr !== beurt) return;
+      if (!er) uit.ontbreekt.push('hoogte');
     }
     if (stand.modus !== 'kaart') {
-      // Dekking volgens de grenzen, en nagaan of de tegel er echt is (een pakket kan nog niet online staan).
-      const t = tegelVan(c.lng, c.lat, 8);
-      const er = sat.dekt(c.lng, c.lat) && await sat.tegel(8, t.x, t.y).then(() => true, () => false);
+      const er = await sat.dekt(c.lng, c.lat, kaart.getZoom());
       if (nr !== beurt) return;
       if (!er) uit.ontbreekt.push('satelliet');
     }

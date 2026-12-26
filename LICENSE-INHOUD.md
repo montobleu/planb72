@@ -7,6 +7,7 @@ PlanB72 gebruikt verschillende licenties voor verschillende delen van het projec
 | Broncode (site, app, Worker, pijplijn, startprogramma) | [GNU AGPL-3.0](LICENSE) | alle code in deze repository |
 | Eigen teksten en illustraties (scenario's, gidsen, eerste hulp, vertalingen, interfaceteksten) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.nl) | `site/src/content/`, `site/src/i18n/`, eigen illustraties |
 | Kaartgegevens en kaartlagen afgeleid van OpenStreetMap | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap-bijdragers | `site/public/data/`, kaartpakketten in R2 |
+| Satellietbeeld en hoogte (`<land>-satelliet.pmtiles`, `<land>-hoogte.pmtiles`) | CC BY 4.0 (satelliet), Copernicus WorldDEM-30, CC0 en modellicentie gratis hergebruik (hoogte) | `site/public/data/licenties/satelliet-hoogte.txt`, `docs/satelliet.md` |
 | Overgenomen inhoud van derden | de licentie van de bron | zie `data/bronnen/register.json` |
 
 ## Wat dat betekent

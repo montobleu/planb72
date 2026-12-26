@@ -14,8 +14,9 @@ de apps voor iOS en Android. Overal dezelfde vragen, altijd met het eigen land a
    - *Kies landen* (zelf aanvinken)
    - *Alles*: alle landen op straatniveau, met routes, uitgebreid Europa en alle talen
 3. **Per land**: detailniveau *overzicht*, *standaard* of *straatniveau*, en aan of uit:
-   *kaartlagen* (ziekenhuizen, politie, AED, schuilplekken, nucleaire zones …) en *routes en zoeken*
-   (waar beschikbaar). Standaard: eigen land *standaard* met lagen en routes, andere landen *overzicht* met lagen.
+   *kaartlagen* (ziekenhuizen, politie, AED, schuilplekken, nucleaire zones …), *routes en zoeken*,
+   *satellietbeeld* en *hoogte* (waar beschikbaar, zie `satelliet.md`). Standaard: eigen land *standaard* met
+   lagen en routes, andere landen *overzicht* met lagen. Satelliet en hoogte staan alleen bij *Alles* vanzelf aan.
 4. **Extra**: het uitgebreide overzicht van Europa.
 5. **Talen** van de app. De teksten zitten in de app zelf; niet gekozen talen blijven niet op het toestel.
 
@@ -68,8 +69,8 @@ python3 pipeline/catalogus.py
   "landen": [{ "code": "be", "naam": { "nl": "België", … }, "talen": ["nl", "fr", "de"], "buren": ["nl", "lu", "fr", "de"] }],
   "talen": ["nl", "fr", "de", "en"],
   "blokken": [{
-    "id": "be-straat",            // eu-z6, eu-z7, <land>-overzicht|standaard|straat, routes-<land>, lagen-<land>, inhoud-<taal>
-    "soort": "straat",            // basiskaart | straat | routes | lagen | inhoud
+    "id": "be-straat",            // eu-z6, eu-z7, <land>-overzicht|standaard|straat, routes-<land>, lagen-<land>, satelliet-<land>, hoogte-<land>, inhoud-<taal>
+    "soort": "straat",            // basiskaart | straat | routes | lagen | satelliet | hoogte | inhoud
     "niveau": "straat",           // europa | overzicht | standaard | straat
     "land": "be",
     "bytes": 1342519096,
@@ -96,7 +97,7 @@ zonder de standaardkaart.
 De website geeft de keuze mee naar de app in het `#`-deel van de link (gaat niet naar een server):
 
 ```
-/app/kiezen/#eigen=be&voorstel=buren&land=be_standaard_lagen.routes&land=nl_overzicht_lagen&talen=nl.fr.de
+/app/kiezen/#eigen=be&voorstel=buren&land=be_standaard_lagen.routes.satelliet.hoogte&land=nl_overzicht_lagen&talen=nl.fr.de
 ```
 
 `naarLink` en `uitLink` in `selectie.ts`; onbekende landen of niveaus vallen weg.
