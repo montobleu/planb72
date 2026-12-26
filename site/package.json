@@ -17,7 +17,8 @@
     "@protomaps/basemaps": "^5.7.2",
     "astro": "^7.4.12",
     "maplibre-gl": "^6.19.0",
-    "pmtiles": "^4.5.0"
+    "pmtiles": "^4.5.0",
+    "qr": "^0.7.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

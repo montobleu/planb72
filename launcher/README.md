@@ -6,7 +6,8 @@ veiligheidsredenen niet rechtstreeks van schijf lezen; via `http://127.0.0.1`
 wel, inclusief Range-aanvragen. Eén bestand per besturingssysteem, geen
 installatie, geen beheerdersrechten. Het programma luistert standaard alleen op
 het eigen toestel en schrijft niets naar schijf (geen logs, geen IP-adressen),
-behalve de pakketten die je zelf met `--pakketten` ophaalt.
+behalve de pakketten die je zelf met `--pakketten` ophaalt en, alleen als je dat
+met `--berichten-bewaren` vraagt, de berichten van het baken.
 
 ## Gebruik
 
@@ -34,14 +35,41 @@ naast de `.app` gezocht.
 |---|---|
 | `--map <pad>` | map met de site |
 | `--poort <n>` | poort (standaard 7272; als die bezet is de volgende vrije) |
-| `--hotspot` | luister op alle netwerkinterfaces en toon de LAN-adressen, zodat anderen in de buurt meelezen |
+| `--hotspot` | baken: luister op alle netwerkinterfaces, toon de LAN-adressen en een QR-code, en zet groepschat en prikbord aan |
+| `--berichten-bewaren <bestand>` | met `--hotspot`: bewaar de berichten in dit bestand, zodat ze een herstart overleven (standaard alleen in het geheugen) |
 | `--geen-browser` | open de browser niet automatisch |
 | `--pakketten <manifest>` | haal eerst de pakketten uit dit manifest op naar `<site>/data/`, start daarna zoals gewoonlijk |
 | `--bron-toestaan <host>` | extra toegestane downloadbron naast `planb72.org` (spiegel of testomgeving); herhaalbaar of komma-gescheiden |
 | `--alleen-ophalen` | met `--pakketten`: alleen ophalen en stoppen, niet starten (foutcode 1 als iets mislukte) |
 | `--help` | hulp (NL/EN) |
 
-Let op: met `--hotspot` kan iedereen op hetzelfde netwerk de site lezen.
+Let op: met `--hotspot` kan iedereen op hetzelfde netwerk de site en alle berichten lezen.
+
+## Baken: de site en berichten delen
+
+```
+planb72-start --hotspot
+```
+
+Zet eerst een netwerk op: de wifi van een router (ook zonder internet), de mobiele
+hotspot van Windows, internetdeling op macOS, een hotspot van NetworkManager op
+Linux, of de hotspot van een telefoon waarmee de computer verbonden is. Start
+daarna het programma. Het toont de adressen (het waarschijnlijkste eerst, VPN
+laatst) en een QR-code naar `http://<adres>:7272/app/nabij/`. Wie op hetzelfde
+netwerk zit, opent dat adres, leest de hele bibliotheek en gebruikt de groepschat
+en het prikbord. Vraagt de firewall van de computer toestemming voor inkomende
+verbindingen, sta die toe voor het netwerk waarop je het baken gebruikt.
+
+- **Beheerder** is wie de pagina op de computer zelf opent, via `http://127.0.0.1:7272`.
+  Die mag elk bericht verwijderen en alles wissen. Anderen verwijderen alleen hun eigen berichten.
+- **Limieten**: 1.000 tekens per bericht, 300 chatberichten, 200 briefjes (15 per toestel),
+  10 berichten na elkaar en daarna 20 per minuut per IP-adres, 250 open verbindingen (10 per toestel).
+  Is een lijst vol, dan valt het oudste bericht weg.
+- **Bewaren** doet het programma alleen met `--berichten-bewaren berichten.json`. Dat bestand mag niet in
+  de map met de site staan, bevat geen IP-adressen en is alleen leesbaar voor de eigen gebruiker.
+- **Beveiliging**: het verkeer is niet versleuteld en namen zijn niet gecontroleerd. De dienst weigert
+  aanvragen van andere websites (Origin, Sec-Fetch-Site) en onder vreemde namen (Host, tegen DNS-rebinding).
+  Zie `docs/nabij.md`.
 
 ## Pakketten ophalen
 
@@ -78,7 +106,9 @@ dat nog niet; zie `docs/downloaden.md`).
 
 Bouwt met `CGO_ENABLED=0 -trimpath -ldflags "-s -w"` naar `dist/` voor
 linux/amd64, linux/arm64 (Raspberry Pi), mac amd64/arm64 en windows
-amd64/arm64, en meldt de groottes. Testen: `go vet ./... && go test ./...`.
+amd64/arm64, en meldt de groottes. Testen: `go vet ./... && go test -race ./...`.
+`testdata/qr.json` is de gedeelde referentie met de QR-generator van de website
+(`site/src/lib/qr.ts`); bijwerken met `MAAK=1 node --test tests/nabij-qr-go.test.ts` in `site/`.
 
 ## Ondertekenen
 
