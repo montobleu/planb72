@@ -4346,10 +4346,10 @@
       ],
       "maxzoom": 13,
       "zak": false,
-      "bytes": 7775175,
+      "bytes": 13332934,
       "pad": "/data/lu-satelliet.pmtiles",
       "r2": "lu-satelliet.pmtiles",
-      "sha256": "c5c0fac38ee6c0175a5072af8dab1ba7df84c9692f5494d38e072a9ef148888e",
+      "sha256": "a064cff61a3118404719b561140b7282a63e0634026211beef6e6688dbacd914",
       "build": "2021",
       "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
     },

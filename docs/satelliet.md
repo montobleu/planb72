@@ -84,7 +84,7 @@ Gebouwd op 26 december 2026 (sleutel in bucket `planb72-pakketten` = bestandsnaa
 | `be-hoogte.pmtiles` | 5 tot 12 | 96 MB |
 | `be-satelliet.pmtiles` | 5 tot 13 | 135 MB |
 | `lu-hoogte.pmtiles` | 5 tot 12 | 10 MB |
-| `lu-satelliet.pmtiles` | 5 tot 13 | 8 MB |
+| `lu-satelliet.pmtiles` | 5 tot 13 | 13 MB |
 | `nl-hoogte.pmtiles` | 5 tot 12 | 95 MB |
 | `nl-satelliet.pmtiles` | 5 tot 13 | 145 MB |
 
