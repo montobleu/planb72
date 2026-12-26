@@ -9,17 +9,49 @@ const KERNBESTANDEN = __KERNBESTANDEN__;
 // Talen die de gebruiker in de keuzehulp koos (lib/downloaden.ts zetTalen). Pagina's van andere
 // talen blijven dan van het toestel; de offline-pagina en wat niet aan een taal hangt, altijd.
 const INSTELLINGEN = 'pb72-instellingen';
-const taalVanPad = (p) => /^\/(fr|de|en)\/app\//.exec(p)?.[1] ?? (p.startsWith('/app/') ? 'nl' : null);
+// Ook de zoekindex is per taal: /pagefind/fragment/nl_….pf_fragment, /pagefind/pagefind.fr_….pf_meta, /pagefind/wasm.de.pagefind.
+const taalVanPad = (p) => /^\/(fr|de|en)\/app\//.exec(p)?.[1]
+  ?? (p.startsWith('/app/') ? 'nl' : null)
+  ?? /^\/pagefind\/(?:(?:fragment|index)\/|pagefind\.|wasm\.)(nl|fr|de|en)[_.]/.exec(p)?.[1]
+  ?? null;
 const hoortErbij = (p, talen) => !talen || p === '/app/offline/' || !taalVanPad(p) || talen.includes(taalVanPad(p));
 
-async function gekozenTalen() {
+async function leesTalen(naam) {
   try {
-    const r = await (await caches.open(INSTELLINGEN)).match('/talen.json');
+    const r = await (await caches.open(INSTELLINGEN)).match(naam);
     const talen = r ? await r.json() : null;
     return Array.isArray(talen) && talen.length ? talen : null;
   } catch {
     return null;
   }
+}
+async function bewaarAutoTalen(talen) {
+  try {
+    await (await caches.open(INSTELLINGEN)).put('/talen-auto.json', new Response(JSON.stringify(talen), { headers: { 'Content-Type': 'application/json' } }));
+  } catch {}
+}
+
+/** De talen uit de keuzehulp. Nog niets gekozen: de taal van de geopende pagina's, zodat een eerste
+    bezoek niet alle talen ophaalt. Een andere taal komt erbij zodra iemand er een pagina van opent. */
+async function gekozenTalen() {
+  const vast = (await leesTalen('/talen.json')) ?? (await leesTalen('/talen-auto.json'));
+  if (vast) return vast;
+  const vensters = await self.clients.matchAll({ includeUncontrolled: true, type: 'window' }).catch(() => []);
+  const talen = [...new Set(vensters.map((v) => taalVanPad(new URL(v.url).pathname)).filter(Boolean))];
+  if (!talen.length) return null;
+  await bewaarAutoTalen(talen);
+  return talen;
+}
+
+/** Een pagina in een taal die nog niet op het toestel staat (alleen zolang niemand zelf koos). */
+async function voegTaalToe(pad) {
+  const taal = taalVanPad(pad);
+  if (!taal || (await leesTalen('/talen.json'))) return;
+  const auto = await leesTalen('/talen-auto.json');
+  if (!auto || auto.includes(taal)) return;
+  const talen = [...auto, taal];
+  await vulKern(talen);
+  await bewaarAutoTalen(talen);
 }
 
 async function vulKern(talen) {
@@ -124,7 +156,9 @@ self.addEventListener('fetch', (event) => {
     }
 
     try {
-      return await fetch(request);
+      const vers = await fetch(request);
+      if (request.mode === 'navigate' && vers.ok) event.waitUntil(voegTaalToe(url.pathname).catch(() => {}));
+      return vers;
     } catch (fout) {
       if (request.mode === 'navigate') {
         // De offline-pagina in de taal van de gevraagde pagina.
