@@ -64,7 +64,7 @@ Le service de déminage de la Défense, le SEDEE, reçoit en moyenne environ 10 
 | Elle se trouve près d'une habitation, d'une école ou d'une plaine de jeux | 112 |
 | Une personne est blessée ou l'a touchée et présente des symptômes | 112 |
 
-1. Arrêtez le travail : coupez la pelleteuse ou le tracteur et descendez de l'autre côté.
+1. Arrêtez le travail et laissez la pelleteuse ou le tracteur sur place.
 2. N'y touchez pas. Même si vous l'avez déjà déterrée.
 3. Éloignez-vous et emmenez tout le monde. Si elle fume ou sent, choisissez un côté où le vent chasse la fumée loin de vous.
 4. Retenez l'endroit à l'aide d'une route, d'un poteau, d'un arbre ou d'un numéro de maison. Une croix sur une carte fonctionne aussi sans réseau.

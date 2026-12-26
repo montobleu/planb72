@@ -64,7 +64,7 @@ The bomb disposal service of Belgian Defence, DOVO, receives about 10 calls a da
 | It is near a home, school or playground | 112 |
 | Someone is injured or has touched it and develops symptoms | 112 |
 
-1. Stop work: switch off the excavator or tractor and get out on the other side.
+1. Stop work and leave the excavator or tractor where it is.
 2. Do not touch it. Not even if you have already dug it up.
 3. Move away and take everyone with you. If it is smoking or smells, choose a side where the wind carries the smoke away from you.
 4. Remember the place by means of a road, a pole, a tree or a house number. A cross on a map also works without a network.

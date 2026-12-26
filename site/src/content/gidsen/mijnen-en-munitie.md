@@ -62,7 +62,7 @@ De ontmijningsdienst van Defensie, DOVO, krijgt gemiddeld ongeveer 10 oproepen p
 | Het ligt bij een woning, school of speelplein | 112 |
 | Iemand is gewond of heeft het aangeraakt en krijgt klachten | 112 |
 
-1. Leg het werk stil: zet de graafmachine of tractor af en stap uit aan de andere kant.
+1. Leg het werk stil en laat de graafmachine of tractor staan.
 2. Raak het niet aan. Ook niet als je het al opgegraven hebt.
 3. Ga weg en neem iedereen mee. Rookt of ruikt het, kies dan een kant waar de rook van je weg waait.
 4. Onthoud de plaats aan de hand van een weg, een paal, een boom of een huisnummer. Een kaart met een kruisje werkt ook zonder netwerk.

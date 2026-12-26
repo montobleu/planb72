@@ -64,7 +64,7 @@ Der Kampfmittelräumdienst der belgischen Streitkräfte, DOVO, erhält im Schnit
 | Es liegt bei einem Wohnhaus, einer Schule oder einem Spielplatz | 112 |
 | Jemand ist verletzt oder hat es berührt und bekommt Beschwerden | 112 |
 
-1. Stellen Sie die Arbeit ein: Schalten Sie Bagger oder Traktor ab und steigen Sie auf der anderen Seite aus.
+1. Stellen Sie die Arbeit ein und lassen Sie Bagger oder Traktor stehen.
 2. Berühren Sie es nicht. Auch nicht, wenn Sie es bereits ausgegraben haben.
 3. Gehen Sie weg und nehmen Sie alle mit. Raucht oder riecht es, wählen Sie eine Seite, auf der der Wind den Rauch von Ihnen wegweht.
 4. Merken Sie sich die Stelle anhand einer Straße, eines Mastes, eines Baumes oder einer Hausnummer. Ein Kreuz auf einer Karte funktioniert auch ohne Netz.
