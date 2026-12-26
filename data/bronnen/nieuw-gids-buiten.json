@@ -13,7 +13,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: beschutting-bouwen, knopen-en-touw. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: beschutting-bouwen, knopen-en-touw, bergen-en-lawines. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-fm5125",
@@ -30,6 +30,22 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-fm2118",
+    "naam": "US Army FM 21-18 Foot Marches",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/fm-21-18-foot-marches-1990",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-axman",
@@ -96,6 +112,54 @@
     "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-rk7",
+    "naam": "Rode Kruis-Vlaanderen: Eerste hulp, les 7 Huidwonden",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-wegcode",
+    "naam": "Vlaamse Codex: Verkeersreglement (KB van 1 december 1975)",
+    "eigenaar": "Vlaamse overheid (Vlaamse Codex)",
+    "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-nwsijs",
+    "naam": "US National Weather Service: Ice and Frost Safety",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/winter-ice-frost",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: winter-en-sneeuw-buiten. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-nwswinter",
     "naam": "US National Weather Service: Caught in a Winter Storm",
     "eigenaar": "National Weather Service (NOAA)",
@@ -109,7 +173,199 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in gidsen: beschutting-bouwen. Samengevat in eigen woorden."
+    "opmerking": "Gebruikt in gidsen: beschutting-bouwen, winter-en-sneeuw-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-nwskoud",
+    "naam": "US National Weather Service: Cold Water Hazards and Safety",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/coldwater",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: winter-en-sneeuw-buiten, kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-nwsbliksem",
+    "naam": "US National Weather Service: Lightning Safety Outdoors",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/lightning-outdoors",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines, kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-vrtijs",
+    "naam": "VRT NWS: Brandweer over door het ijs zakken",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: winter-en-sneeuw-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-kat",
+    "naam": "Kern-Ausbildungsteam (Zwitserland): Merkblatt Lawinenunfall",
+    "eigenaar": "Kern-Ausbildungsteam Lawinenprävention (Zwitserland)",
+    "url": "https://content.whiterisk.ch/assets/2020_kat_merkblatt_lawinenunfall_de.pdf",
+    "soort": "pdf",
+    "land": "CH",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-oest",
+    "naam": "oesterreich.gv.at: Verhalten bei Lawinenunfällen und Bergunfällen",
+    "eigenaar": "Oostenrijkse overheid (Bundesministerium für Inneres)",
+    "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500327",
+    "soort": "pagina",
+    "land": "AT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-cdchoogte",
+    "naam": "CDC Yellow Book: High-Altitude Travel and Altitude Illness",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-vrtzwem",
+    "naam": "VRT NWS: Kustreddingsdienst over veilig zwemmen in zee",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/07/16/zwemmen-in-de-zee-gevaarlijk-tips/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-zwem",
+    "naam": "Sport Vlaanderen: Factsheet openwaterzwemmen",
+    "eigenaar": "Sport Vlaanderen",
+    "url": "https://publicaties.vlaanderen.be/view-file/83689",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-mrcc",
+    "naam": "Agentschap MDK: MRCC Oostende",
+    "eigenaar": "Agentschap Maritieme Dienstverlening en Kust",
+    "url": "https://www.agentschapmdk.be/en/mrcc",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-mobuitr",
+    "naam": "FOD Mobiliteit: Uitrusting voor pleziervaartuigen",
+    "eigenaar": "FOD Mobiliteit en Vervoer",
+    "url": "https://mobilit.belgium.be/en/node/968",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-caboot",
+    "naam": "California State Parks: Boating Emergency Procedures",
+    "eigenaar": "California State Parks, Division of Boating and Waterways",
+    "url": "https://dbw.parks.ca.gov/pages/28702/files/ABC's_2016_EmergencyProcedures.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-gc",
+    "naam": "National Park Service: Hike Smart",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
   },
   {
     "id": "buiten-nsw",
@@ -126,5 +382,53 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-ripbasics",
+    "naam": "US National Weather Service: Rip Current Basics",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/media/safety/2021RipCurrentBasicsSlideNotes.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-hmmud",
+    "naam": "HM Coastguard: Mud and quicksand safety tips",
+    "eigenaar": "HM Coastguard (Verenigd Koninkrijk)",
+    "url": "https://hmcoastguard.uk/news/visiting-coast-dont-become-stick-mud",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-reach",
+    "naam": "US Army: Reach, throw, row, don't go",
+    "eigenaar": "US Army",
+    "url": "https://www.army.mil/article/51402/reach_throw_row_dont_go",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
   }
 ]
