@@ -10,6 +10,8 @@ bronnen:
     url: "https://www.vlaanderen.be/visverlof"
   - naam: "Natuur en Bos: Reglement openbare visserij"
     url: "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf"
+  - naam: "Wallonie.be: Visvergunning voor de open wateren van Wallonië"
+    url: "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie"
   - naam: "VLIZ, De Grote Rede: Wat mag en niet mag op zee"
     url: "https://vliz.be/imisdocs/publications/137309.pdf"
   - naam: "Vlaanderen.be: Jachtverlof en jachtvergunning"
@@ -36,15 +38,15 @@ bronnen:
 
 ## Wat mag en wat niet
 
-- **Vissen in openbare binnenwateren** in Vlaanderen mag alleen met een visverlof. Er gelden minimummaten, gesloten periodes en een maximum aan vis die je mag houden. Ook Wallonië en Brussel hebben eigen vergunningen.
+- **Vissen in openbare binnenwateren** in Vlaanderen mag alleen met een visverlof. Er gelden minimummaten, gesloten periodes en een maximum aan vis die je mag houden. In Wallonië heb je een Waalse vergunning nodig.
 - **Vissen met de hengel in zee** vanaf de kust mag zonder visverlof, met regels over plaats, soort en hoeveelheid.
 - **Mosselen en oesters** van strandhoofden en havenmuren halen mag niet.
-- **Jagen** mag alleen met een jachtverlof, na een examen en met een verzekering, in het seizoen en op eigen of toegewezen terrein.
+- **Jagen** mag alleen met een jachtverlof, na een examen en met een verzekering, in het seizoen en op terrein waar je het jachtrecht hebt.
 - **Stropen en strikken zetten is verboden.** Klemmen met een veer mag je niet gebruiken en zelfs niet in huis hebben. Deze gids legt niet uit hoe je dieren vangt.
 
 Een ramp zet deze regels niet opzij, tenzij de overheid dat zegt. Reken voor je voedsel op een voorraad: zie [Noodvoorraad](/app/gids/noodvoorraad/). Vis en wild zijn hoogstens een aanvulling, want het vangen kost vaak meer energie dan het oplevert.
 
-Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Reglement openbare visserij](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [VLIZ, De Grote Rede: Wat mag en niet mag op zee](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Jachtverlof en jachtvergunning](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Jachtvoorwaardenbesluit](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
+Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Reglement openbare visserij](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be: Visvergunning voor de open wateren van Wallonië](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede: Wat mag en niet mag op zee](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Jachtverlof en jachtvergunning](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Jachtvoorwaardenbesluit](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
 
 ## Vissen met eenvoudig materiaal
 
@@ -66,7 +68,7 @@ Bron: [Vlaanderen.be: Visverlof](https://www.vlaanderen.be/visverlof) · [Natuur
 **Zo doe je het**
 
 1. Knoop de haak vast en doe er aas op, zodat de punt net vrij blijft.
-2. Leg in vanaf een vaste oever. Sta laag en blijf stil: vis merkt trillingen en schaduw.
+2. Leg in vanaf een vaste oever. Blijf stil en laat je schaduw niet op het water vallen.
 3. Gaat de dobber onder, trek dan kort aan en haal rustig binnen.
 4. Dood de vis meteen met een stevige slag op de kop, net achter de ogen.
 5. Leg hem in de schaduw, in een natte doek.
@@ -93,7 +95,7 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 
 ## Vis schoonmaken en garen
 
-1. Maak de vis zo snel mogelijk schoon, bij warm weer binnen het uur.
+1. Maak de vis zo snel mogelijk schoon. Op een warme dag bederft ze snel.
 2. **Schubben:** schraap van staart naar kop met de rug van een mes.
 3. **Buik open** bij vissen langer dan 10 cm: snij van de aars tot de kop, niet diep. Haal alles eruit, ook het bloed langs de ruggengraat.
 4. Snij de kieuwen weg. Spoel met drinkbaar water.
@@ -110,12 +112,11 @@ Mosselen van strandhoofden en havenmuren aan de Belgische kust bevatten te veel 
 
 **Eet ze nooit:**
 
-- bij rood of bruin verkleurd zeewater of schuimende algen, en tot minstens 72 uur daarna;
+- bij rood of bruin verkleurd zeewater (algenbloei) of kort erna;
 - als ze boven de vloedlijn zitten;
-- uit havens, bij lozingen of na een overstroming;
-- als ze open staan en niet sluiten bij een tik, of na het koken dicht blijven.
+- uit havens, bij lozingen of na een overstroming.
 
-**Tekenen van algengif:** tintelen of een doof gevoel in lippen, tong en vingers, soms al na enkele minuten, dan zwakte en moeite met ademen. **Bel 112.** Lukt bellen niet, breng de persoon dan meteen naar een ziekenhuis en let op de ademhaling. Stopt die, begin dan met [reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/): wie door de verlamming heen beademd wordt, kan volledig herstellen.
+**Tekenen van algengif:** tintelen of een doof gevoel in gezicht, lippen, tong en vingers, meestal na 30 tot 60 minuten, soms pas na enkele uren. Daarna kunnen braken, verlamming en moeite met ademen volgen. **Bel 112.** Lukt bellen niet, breng de persoon dan meteen naar een ziekenhuis en let op de ademhaling. Stopt die, begin dan met [reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/).
 
 Bron: [VRT NWS: Wilde mosselen eten is geen goed idee](https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/) · [VLIZ, De Grote Rede: Wat mag en niet mag op zee](https://vliz.be/imisdocs/publications/137309.pdf) · [CDC Yellow Book: Food Poisoning from Marine Toxins](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 
@@ -125,7 +126,7 @@ Bron: [VRT NWS: Wilde mosselen eten is geen goed idee](https://www.vrt.be/vrtnws
 | --- | --- | --- |
 | **Vogelgriep** | Eenden, ganzen, meeuwen, zwanen, roofvogels en dieren die ze eten | Zieke of dode vogels **niet aanraken** en niet eten. Ook gezond ogende vogels kunnen besmet zijn |
 | **Tularemie** (hazenpest) | Hazen, konijnen, knaagdieren | Handschoenen, vlees goed garen. Invriezen helpt niet. Koorts of een zweer achteraf: naar een arts |
-| **Trichinella** (spierworm) | Everzwijn, vos, das | Nooit rauw, gerookt of gedroogd. Verhitten tot **boven 80 °C** in de kern |
+| **Trichinella** (spierworm) | Everzwijn en ander ongekeurd wild | Nooit rauw, gerookt of gedroogd. Verhitten tot **boven 80 °C** in de kern |
 | **Vossenlintworm** | Vos, hond | Vos niet aanraken zonder handschoenen, handen wassen |
 | **Teken** | Alle wild | Controleer jezelf na het villen |
 
@@ -141,7 +142,7 @@ Dit geldt voor dieren die wettig verkregen zijn, zoals van een jager, of voor je
 
 - Draag wegwerphandschoenen of handschoenen die je kunt wassen. Dek wondjes af.
 - Leg klaar: scherp mes, schone doeken, drinkbaar water, zeep, een emmer voor het afval.
-- Begin zo snel mogelijk. Warm vlees met de ingewanden erin bederft in enkele uren.
+- Begin zo snel mogelijk. De ingewanden bederven het vlees als ze te lang blijven zitten.
 
 **Konijn of haas**
 

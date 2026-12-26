@@ -1102,5 +1102,21 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-walp",
+    "naam": "Wallonie.be: Visvergunning voor de open wateren van Wallonië",
+    "eigenaar": "Waals Gewest (SPW)",
+    "url": "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
   }
 ]
