@@ -54,7 +54,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       water: ['Water', 'Vinden, bewaren, zuiveren en verdelen', [
         'Vul alles wat je hebt zolang er nog water uit de kraan komt: bad, emmers, flessen, kookpotten.',
         'Reken 3 liter per persoon per dag om te drinken en te koken. Hou dat apart van waswater.',
-        'Drink eerst het water waar je zeker van bent. Ander water maak je helder en kook je.',
+        'Drink eerst het water waar je zeker van bent. Ander water maak je helder en laat je minstens 5 minuten koken.',
         'De boiler en de regenput zijn je reserve. Regenwater zuiver je voor je het drinkt.',
       ]],
       eten: ['Eten en koken', 'Warm eten, bewaren en weken rondkomen', [
@@ -111,7 +111,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Hou cash in kleine biljetten en je papieren bij elkaar, droog en uit het zicht.',
       ]],
       schuilen: ['Schuilen', 'Straling, giftige wolk, aanval en oorlog', [
-        'Bij straling of een giftige wolk: ga naar binnen, sluit ramen, deuren en ventilatie en blijf binnen.',
+        'Bij straling of een giftige wolk: ga naar binnen, sluit ramen, deuren en ventilatie en blijf binnen. Ga bij een giftige wolk niet naar de kelder.',
         'Bij een aanval uit de lucht: ga naar een kelder of midden in het gebouw, weg van ramen, met minstens twee muren tussen jou en buiten.',
         'Was je buiten bij straling, trek dan aan de deur je bovenkleren uit en was je met water en zeep.',
         'Zet water, eten, licht, een radio en een emmer klaar op je schuilplek.',
@@ -140,7 +140,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       water: ['Eau', 'Trouver, conserver, purifier et répartir', [
         'Remplissez tout ce que vous avez tant que l’eau coule du robinet : baignoire, seaux, bouteilles, casseroles.',
         'Comptez 3 litres par personne et par jour pour boire et cuisiner. Gardez-les séparés de l’eau de lavage.',
-        'Buvez d’abord l’eau dont vous êtes sûr. Clarifiez et faites bouillir toute autre eau.',
+        'Buvez d’abord l’eau dont vous êtes sûr. Clarifiez toute autre eau et faites-la bouillir au moins 5 minutes.',
         'Le chauffe-eau et la citerne d’eau de pluie sont votre réserve. Purifiez l’eau de pluie avant de la boire.',
       ]],
       eten: ['Manger et cuisiner', 'Repas chauds, conservation et tenir des semaines', [
@@ -197,7 +197,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Gardez de l’argent liquide en petites coupures et vos papiers ensemble, au sec et hors de vue.',
       ]],
       schuilen: ['S’abriter', 'Radiation, nuage toxique, attaque et guerre', [
-        'En cas de radiation ou de nuage toxique : entrez, fermez fenêtres, portes et ventilation et restez à l’intérieur.',
+        'En cas de radiation ou de nuage toxique : entrez, fermez fenêtres, portes et ventilation et restez à l’intérieur. En cas de nuage toxique, n’allez pas à la cave.',
         'En cas d’attaque aérienne : allez dans une cave ou au centre du bâtiment, loin des fenêtres, avec au moins deux murs entre vous et l’extérieur.',
         'Si vous étiez dehors lors d’une radiation, ôtez vos vêtements de dessus à la porte et lavez-vous à l’eau et au savon.',
         'Préparez de l’eau, de la nourriture, de la lumière, une radio et un seau dans votre abri.',
@@ -226,7 +226,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       water: ['Wasser', 'Finden, lagern, reinigen und einteilen', [
         'Füllen Sie alles, was Sie haben, solange noch Wasser aus dem Hahn kommt: Badewanne, Eimer, Flaschen, Töpfe.',
         'Rechnen Sie mit 3 Litern pro Person und Tag zum Trinken und Kochen. Halten Sie sie vom Waschwasser getrennt.',
-        'Trinken Sie zuerst das Wasser, bei dem Sie sicher sind. Anderes Wasser klären Sie und kochen es ab.',
+        'Trinken Sie zuerst das Wasser, bei dem Sie sicher sind. Anderes Wasser klären Sie und lassen es mindestens 5 Minuten kochen.',
         'Boiler und Regenwasserzisterne sind Ihre Reserve. Reinigen Sie Regenwasser, bevor Sie es trinken.',
       ]],
       eten: ['Essen und Kochen', 'Warm essen, haltbar machen und Wochen auskommen', [
@@ -283,7 +283,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Bewahren Sie Bargeld in kleinen Scheinen und Ihre Papiere zusammen auf, trocken und außer Sicht.',
       ]],
       schuilen: ['Schutz suchen', 'Strahlung, giftige Wolke, Angriff und Krieg', [
-        'Bei Strahlung oder einer giftigen Wolke: Gehen Sie hinein, schließen Sie Fenster, Türen und Lüftung und bleiben Sie drinnen.',
+        'Bei Strahlung oder einer giftigen Wolke: Gehen Sie hinein, schließen Sie Fenster, Türen und Lüftung und bleiben Sie drinnen. Gehen Sie bei einer giftigen Wolke nicht in den Keller.',
         'Bei einem Luftangriff: Gehen Sie in einen Keller oder in die Mitte des Gebäudes, weg von Fenstern, mit mindestens zwei Wänden zwischen Ihnen und draußen.',
         'Waren Sie bei Strahlung draußen, ziehen Sie an der Tür die Oberbekleidung aus und waschen Sie sich mit Wasser und Seife.',
         'Stellen Sie Wasser, Essen, Licht, ein Radio und einen Eimer in Ihrem Schutzraum bereit.',
@@ -312,7 +312,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       water: ['Water', 'Finding, storing, purifying and sharing out', [
         'Fill everything you have while water still comes from the tap: bath, buckets, bottles, cooking pots.',
         'Allow 3 litres per person per day for drinking and cooking. Keep it apart from washing water.',
-        'Drink the water you are sure of first. Clear and boil any other water.',
+        'Drink the water you are sure of first. Clear any other water and boil it for at least 5 minutes.',
         'The hot water tank and the rainwater tank are your reserve. Purify rainwater before you drink it.',
       ]],
       eten: ['Food and cooking', 'Hot meals, preserving and lasting for weeks', [
@@ -369,7 +369,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Keep cash in small notes and your papers together, dry and out of sight.',
       ]],
       schuilen: ['Taking shelter', 'Radiation, toxic cloud, attack and war', [
-        'For radiation or a toxic cloud: go inside, close windows, doors and ventilation and stay inside.',
+        'For radiation or a toxic cloud: go inside, close windows, doors and ventilation and stay inside. For a toxic cloud, do not go to the cellar.',
         'For an air attack: go to a cellar or the middle of the building, away from windows, with at least two walls between you and the outside.',
         'If you were outside during radiation, take off your outer clothes at the door and wash with soap and water.',
         'Put water, food, light, a radio and a bucket ready in your shelter.',
