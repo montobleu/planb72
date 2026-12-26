@@ -15,8 +15,8 @@ Voor reliëfschaduw, hoogtelijnen en "hoogte op dit punt". Bronnen (licenties: d
 De overgang tussen terreinmodel en GLO-30 verloopt over ongeveer 400 m.
 
 Hoogtes in meter boven zeeniveau (NAP; TAW wordt met 2,33 m verlaagd, GLO-30 is EGM2008 en
-wijkt daar hoogstens enkele decimeters van af). Opgeslagen per 0,1 m tot 60 m hoogte, daarboven
-per 0,5 m, en boven 400 m per meter.
+wijkt daar hoogstens enkele decimeters van af). Opgeslagen per 0,2 m tot 60 m hoogte (onder
+zoom 12 per 0,5 m), daarboven per 0,5 m, en boven 200 m per meter.
 
 Gebruik (vanuit de root van de repository):
   uv run pipeline/hoogte.py be nl lu
@@ -42,7 +42,7 @@ from PIL import Image
 from rasterio.enums import Resampling
 from rasterio.transform import from_origin
 from rasterio.warp import reproject
-from scipy.ndimage import distance_transform_edt
+from scipy.ndimage import binary_dilation, distance_transform_edt
 
 import rasterpakket as rp
 from regiolijst import PAKKETTEN
@@ -189,9 +189,9 @@ TERREIN = {"nl": nederland, "be": vlaanderen, "lu": luxemburg}
 
 # ---------------------------------------------------------------- tegels
 
-def terrarium(h):
+def terrarium(h, z):
     """Hoogte naar terrarium-kleuren: h = R * 256 + G + B / 256 - 32768."""
-    stap = np.where(np.abs(h) < 60, 0.1, np.where(h < 400, 0.5, 1.0))
+    stap = np.where(h < 60, 0.2 if z >= 12 else 0.5, np.where(h < 200, 0.5, 1.0))
     v = np.round(h / stap) * stap + 32768
     heel = np.floor(v)
     rgb = np.dstack([heel // 256, heel % 256, np.minimum(255, np.round((v - heel) * 256))]).astype(np.uint8)
@@ -214,13 +214,19 @@ def hoogtevlak(glo_vrt, terreinen, z, x, y, n):
     transform, maat = rp.vlak(z, x, y, n, marge)
     a = lees(glo_vrt, transform, maat, Resampling.cubic if z >= 11 else Resampling.average)
     a[a <= LEEG + 1] = 0  # open zee
+    glo_hoogte = a
     grond = rp.resolutie(z) * 0.64
     for t in terreinen:
         b = lees(t, transform, maat, Resampling.average)
-        geldig = b > LEEG + 1
+        aanwezig = b > LEEG + 1
+        # Foute pieken en putten in de bron (bij Gent staat een vlek op 230 m): de grond kan niet ver boven
+        # het oppervlaktemodel liggen, en er niet verder onder dan een hoge toren hoog is.
+        fout = aanwezig & ((b > glo_hoogte + 20) | (b < glo_hoogte - 60) | (b < -12))
+        if fout.any():
+            fout = binary_dilation(fout, iterations=2)
+        geldig = aanwezig & ~fout
         if not geldig.any():
             continue
-        gewicht = np.clip(distance_transform_edt(geldig) * grond / OVERGANG, 0, 1)
         # Kleine gaten (water, gebouwen) in het terreinmodel: het dichtstbijzijnde gemeten punt, geen dak of boomkruin.
         afstand, plek = distance_transform_edt(~geldig, return_indices=True)
         gat = ~geldig & (afstand * grond < 250)
@@ -242,7 +248,7 @@ def blok(werk):
             for dx in range(n):
                 t = (z, bx * n + dx, by * n + dy)
                 if t in gewenst:
-                    uit.append((*t, terrarium(a[dy * rp.TEGEL:(dy + 1) * rp.TEGEL, dx * rp.TEGEL:(dx + 1) * rp.TEGEL])))
+                    uit.append((*t, terrarium(a[dy * rp.TEGEL:(dy + 1) * rp.TEGEL, dx * rp.TEGEL:(dx + 1) * rp.TEGEL], z)))
         if z > zb:
             a = (a[0::2, 0::2] + a[1::2, 0::2] + a[0::2, 1::2] + a[1::2, 1::2]) / 4
     return uit
@@ -250,7 +256,7 @@ def blok(werk):
 
 def los(werk):
     glo_vrt, t = werk
-    return [(*t, terrarium(hoogtevlak(glo_vrt, [], *t, 1)))]
+    return [(*t, terrarium(hoogtevlak(glo_vrt, [], *t, 1), t[0]))]
 
 
 def graden(tegels):

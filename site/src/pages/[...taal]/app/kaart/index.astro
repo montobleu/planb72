@@ -201,8 +201,9 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   const beeld = maakBeeldlagen(kaart, {
     pakketten, lokaal, aanwezig, taal, licht,
     attributie: {
-      satelliet: '© <a href="https://esa-worldcover.org">ESA WorldCover</a> 2021, Copernicus Sentinel',
-      hoogte: '© DLR e.V. 2010-2014, © Airbus Defence and Space GmbH 2014-2018 (Copernicus, EU, ESA) · AHN · Digitaal Vlaanderen · ACT Luxembourg',
+      satelliet: '© <a href="/data/licenties/satelliet-hoogte.txt">ESA WorldCover 2021, Copernicus Sentinel</a>',
+      // De volledige verplichte vermelding staat in het gelinkte bestand (zit in de app, ook offline).
+      hoogte: '<a href="/data/licenties/satelliet-hoogte.txt">Hoogte: © DLR e.V., © Airbus (Copernicus)</a>, AHN, Digitaal Vlaanderen, ACT',
     },
     bijStand: ({ ontbreekt, laag, hoog, interval }) => {
       const teksten = ontbreekt.map((s) => (s === 'satelliet'

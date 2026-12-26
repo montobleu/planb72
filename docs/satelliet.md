@@ -56,6 +56,8 @@ Kort in het attributieveld van de kaart, volledig in `site/public/data/licenties
 - Hoogtes staan ten opzichte van NAP. TAW is met 2,33 m verlaagd (verschil volgens het VLIZ). Een
   vergelijking bij Gent met GLO-30 (25e percentiel −2,17 m) past daarbij. Het verschil tussen EGM2008
   (GLO-30) en NAP, enkele decimeters, is niet verrekend.
+- Het Vlaamse terreinmodel bevat enkele foute pieken (bij Gent een vlek op 230 m). Waarden die meer dan
+  20 m boven of 60 m onder GLO-30 liggen, vallen weg en krijgen de hoogte van het dichtstbijzijnde goede punt.
 - Hoogte alleen zegt niet of een plek droog blijft: dijken en pompen staan er niet in.
 
 ## Pakketten bouwen
@@ -79,7 +81,7 @@ daarna de site: tot dan meldt de kaart dat er geen beeld is, en mislukt een down
 
 Formaat: PMTiles, tegels van 512 px. Satelliet: webp, tot zoom 13 (Frankrijk en Duitsland 12), de kaart
 vergroot verder uit. Hoogte: terrarium in verliesvrije webp, tot zoom 12 (Frankrijk en Duitsland 11),
-afgerond op 0,1 m onder 60 m hoogte, 0,5 m tot 400 m en 1 m daarboven. Elke tegel aan een grens is
+afgerond op 0,2 m onder 60 m hoogte (onder zoom 12 op 0,5 m), 0,5 m tot 200 m en 1 m daarboven. Elke tegel aan een grens is
 volledig gevuld en in beide landen gelijk; de kaart hoeft dus niets samen te voegen.
 
 ## Op de kaart

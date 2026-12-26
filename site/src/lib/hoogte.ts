@@ -81,11 +81,11 @@ export function bereik(waarden: number[]): [number, number] | null {
 }
 
 const STAPPEN = [1, 2, 5, 10, 20, 50, 100, 200];
-/** Afstand tussen hoogtelijnen: zo klein mogelijk, met hoogstens ongeveer 25 lijnen in beeld. */
+/** Afstand tussen hoogtelijnen: zo klein mogelijk, met hoogstens ongeveer 16 lijnen in beeld. */
 export function kiesInterval(verschil: number, zoom: number): number {
   // Ver uitgezoomd zijn lijnen om de meter één waas, ook in vlak land.
   const minst = zoom >= 13.5 ? 1 : zoom >= 12 ? 2 : zoom >= 10.5 ? 5 : zoom >= 9 ? 10 : 50;
-  return STAPPEN.find((s) => s >= minst && verschil / s <= 25) ?? 200;
+  return STAPPEN.find((s) => s >= minst && verschil / s <= 16) ?? 200;
 }
 
 /** Kleuren van laag naar hoog; ook in de legende. Ook bij kleurenblindheid van laag naar hoog te volgen. */

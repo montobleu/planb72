@@ -85,11 +85,14 @@ type Opties = {
   bijStand?: (s: { ontbreekt: Soort[]; laag?: number; hoog?: number; interval?: number }) => void;
 };
 
-/** Onder deze laag komt de basiskaart, erboven beeld en hoogte; zie lib/straatniveau.ts. */
-export const ANKER = 'anker-beeld';
-const ANKER_EIGEN = 'anker-eigen';
-/** Lege lagen die de volgorde vastleggen; achteraan in de basisstijl zetten. */
-export const ankers: maplibregl.LayerSpecification[] = [ANKER, ANKER_EIGEN].map((id) => ({ id, type: 'background', layout: { visibility: 'none' } }));
+/**
+ * Lege lagen die de volgorde vastleggen; achteraan in de basisstijl zetten. Van onder naar boven:
+ * basiskaart, satelliet, hoogtekleuren, schaduw, wegen op het beeld, hoogtelijnen, namen, eigen lagen.
+ * Elke laag komt vlak onder zijn anker. De basiskaart eindigt onder anker-beeld (lib/straatniveau.ts).
+ */
+const ANKERS = ['anker-beeld', 'anker-satelliet', 'anker-kleuren', 'anker-schaduw', 'anker-wegen', 'anker-lijnen', 'anker-namen'] as const;
+type Anker = (typeof ANKERS)[number];
+export const ankers: maplibregl.LayerSpecification[] = ANKERS.map((id) => ({ id, type: 'background', layout: { visibility: 'none' } }));
 
 export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
   const sat = new Bronnen(o.pakketten, o.lokaal, 'satelliet');
@@ -172,45 +175,46 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
     } as maplibregl.SourceSpecification);
   }
   const zicht = (id: string, aan: boolean) => { if (kaart.getLayer(id)) kaart.setLayoutProperty(id, 'visibility', aan ? 'visible' : 'none'); };
-  const erbij = (laag: maplibregl.LayerSpecification, voor = ANKER_EIGEN) => { if (!kaart.getLayer(laag.id)) kaart.addLayer(laag, voor); };
+  const erbij = (laag: maplibregl.LayerSpecification, anker: Anker) => { if (!kaart.getLayer(laag.id)) kaart.addLayer(laag, anker); };
 
-  /** Volgorde van onder naar boven: basiskaart, satelliet, kleuren, schaduw, wegen en namen op het beeld, hoogtelijnen, eigen lagen. */
   function zetSatelliet() {
     const beeld = stand.modus !== 'kaart';
     if (beeld) {
       bron('satelliet');
-      const boven = ['pb72-kleuren', 'pb72-schaduw', ...(kaart.getStyle().layers ?? []).filter((l) => l.id.includes('-beeld-')).map((l) => l.id), 'pb72-lijn'].find((id) => kaart.getLayer(id));
-      erbij({ id: 'pb72-satelliet', type: 'raster', source: 'pb72-satelliet', paint: { 'raster-fade-duration': 0 } }, boven ?? ANKER_EIGEN);
+      erbij({ id: 'pb72-satelliet', type: 'raster', source: 'pb72-satelliet', paint: { 'raster-fade-duration': 0 } }, 'anker-satelliet');
     }
     zicht('pb72-satelliet', beeld);
-    zetNamen();
   }
 
-  /** De namen van de basiskaart liggen onder het beeld: verbergen, en bij "met namen" witte namen erboven. */
+  /**
+   * Namen moeten boven beeld, kleuren en schaduw staan. Op de gewone kaart schuiven de namen van de
+   * basiskaart daarvoor omhoog; op een satellietbeeld gaan ze uit, en bij "met namen" komen er witte.
+   */
   function zetNamen() {
     const beeld = stand.modus !== 'kaart';
-    const lagen = kaart.getStyle().layers ?? [];
-    const anker = lagen.findIndex((l) => l.id === ANKER);
-    lagen.forEach((l, i) => { if (i < anker && l.type === 'symbol') zicht(l.id, !beeld); });
+    const opBeeld = (id: string) => id.includes('-beeld-');
+    const basis = (kaart.getStyle().layers ?? []).filter((l) => l.type === 'symbol' && !opBeeld(l.id) && o.aanwezig.has(l.source as string));
+    for (const l of basis) {
+      if (stand.relief || stand.kleuren || stand.lijnen) kaart.moveLayer(l.id, 'anker-namen');
+      zicht(l.id, !beeld);
+    }
     if (stand.modus === 'namen') {
-      const voor = kaart.getLayer('pb72-lijn') ? 'pb72-lijn' : ANKER_EIGEN;
       for (const id of o.aanwezig) {
         if (vectorlagen.has(id) || !kaart.getSource(id)) continue;
         vectorlagen.add(id);
-        for (const l of beeldLagen(id, o.taal)) erbij(l, voor);
+        for (const l of beeldLagen(id, o.taal)) erbij(l, l.type === 'line' ? 'anker-wegen' : 'anker-namen');
       }
     }
-    for (const l of kaart.getStyle().layers ?? []) if (l.id.includes('-beeld-')) zicht(l.id, stand.modus === 'namen');
+    for (const l of kaart.getStyle().layers ?? []) if (opBeeld(l.id)) zicht(l.id, stand.modus === 'namen');
   }
 
   function zetHoogte() {
-    const onderNamen = (kaart.getStyle().layers ?? []).find((l) => l.id.includes('-beeld-'))?.id;
     if (stand.kleuren) {
       bron('hoogte');
       erbij({
         id: 'pb72-kleuren', type: 'color-relief', source: 'pb72-hoogte',
         paint: { 'color-relief-opacity': 0.5, 'color-relief-color': kleurExpressie([0, 100]) },
-      } as maplibregl.LayerSpecification, kaart.getLayer('pb72-schaduw') ? 'pb72-schaduw' : onderNamen ?? (kaart.getLayer('pb72-lijn') ? 'pb72-lijn' : ANKER_EIGEN));
+      } as maplibregl.LayerSpecification, 'anker-kleuren');
     }
     if (stand.relief) {
       bron('hoogte');
@@ -220,9 +224,9 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
           'hillshade-method': 'igor',
           'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 6, 0.5, 11, 0.75, 14, 0.9],
           'hillshade-shadow-color': o.licht ? '#3b3226' : '#000000',
-          'hillshade-highlight-color': o.licht ? '#ffffff' : '#c9d6e6',
+          'hillshade-highlight-color': o.licht ? '#ffffff' : '#76838f',
         },
-      } as maplibregl.LayerSpecification, onderNamen ?? (kaart.getLayer('pb72-lijn') ? 'pb72-lijn' : ANKER_EIGEN));
+      } as maplibregl.LayerSpecification, 'anker-schaduw');
     }
     zicht('pb72-kleuren', stand.kleuren);
     zicht('pb72-schaduw', stand.relief);
@@ -243,12 +247,12 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
     erbij({
       id: 'pb72-lijn', type: 'line', source: 'pb72-lijnen', 'source-layer': 'lijnen',
       paint: { 'line-color': lijnkleur(opBeeld), 'line-width': ['match', ['get', 'niveau'], 1, 1.6, 0.8], 'line-opacity': ['match', ['get', 'niveau'], 1, 0.95, 0.65] },
-    });
+    }, 'anker-lijnen');
     erbij({
       id: 'pb72-lijn-tekst', type: 'symbol', source: 'pb72-lijnen', 'source-layer': 'lijnen', filter: ['>', ['get', 'niveau'], 0],
       layout: { 'symbol-placement': 'line', 'text-size': 11.5, 'text-field': ['concat', ['to-string', ['get', 'h']], ' m'], 'text-font': ['Noto Sans Medium'] },
       paint: { 'text-color': lijnkleur(opBeeld), 'text-halo-color': donker(opBeeld) ? '#14100a' : '#ffffff', 'text-halo-width': 1.6 },
-    });
+    }, 'anker-namen');
   }
   const donker = (opBeeld: boolean) => opBeeld || !o.licht;
   const lijnkleur = (opBeeld: boolean) => (donker(opBeeld) ? '#f0b878' : '#7a4310');
@@ -300,6 +304,7 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
       stand = { ...stand, ...nieuw };
       zetSatelliet();
       zetHoogte();
+      zetNamen();
       if (kaart.getLayer('pb72-lijn')) {
         const op = stand.modus !== 'kaart';
         kaart.setPaintProperty('pb72-lijn', 'line-color', lijnkleur(op));
@@ -311,7 +316,7 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
     /** lib/straatniveau.ts voegde een pakket toe of haalde er een weg. */
     basisGewijzigd(id: string, erbijGekomen: boolean) {
       if (!erbijGekomen) vectorlagen.delete(id);
-      if (stand.modus !== 'kaart') zetNamen();
+      if (stand.modus !== 'kaart' || stand.relief || stand.kleuren || stand.lijnen) zetNamen();
     },
     omgeving,
     heeft: { satelliet: o.pakketten.some((p) => p.groep === 'satelliet'), hoogte: o.pakketten.some((p) => p.groep === 'hoogte') },

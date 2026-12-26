@@ -44,8 +44,8 @@ test('hoger terrein: een losse boom telt niet, vlak land geeft niets, geen gegev
 test('hoogtelijnen: fijn in vlak land, grof in heuvels en ver weg', () => {
   assert.equal(kiesInterval(4, 14), 1);
   assert.equal(kiesInterval(4, 12), 2);
-  assert.equal(kiesInterval(200, 14), 10);
-  assert.equal(kiesInterval(500, 11), 20);
+  assert.equal(kiesInterval(200, 14), 20);
+  assert.equal(kiesInterval(500, 11), 50);
   assert.equal(kiesInterval(2, 7), 50);
 });
 
