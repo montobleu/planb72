@@ -30,7 +30,7 @@
       "gidsen",
       "scenarios"
     ],
-    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/aanslag, scenarios/gewapend-conflict."
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/vermist-en-herenigen, scenarios/aanslag, scenarios/gewapend-conflict."
   },
   {
     "id": "sl-icrc-staying-alive",
@@ -146,6 +146,22 @@
     "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
   },
   {
+    "id": "sl-cdc-hygi-ne-in-opvangcentra",
+    "naam": "CDC: hygiëne in opvangcentra",
+    "eigenaar": "CDC",
+    "url": "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
     "id": "sl-fema-cert-handboek-zoeken-en-redden",
     "naam": "FEMA: CERT-handboek, zoeken en redden",
     "eigenaar": "FEMA",
@@ -159,7 +175,23 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren."
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-child-focus-weglopen-voor-ouders",
+    "naam": "Child Focus: weglopen, voor ouders",
+    "eigenaar": "Child Focus",
+    "url": "https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
   },
   {
     "id": "sl-icrc-humanitaire-corridors",
@@ -240,7 +272,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/veiligheid-en-inbraak."
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
   },
   {
     "id": "sl-nederlandse-defensie-explosief-of-verdacht-pakketje",
@@ -324,6 +356,38 @@
     "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
   },
   {
+    "id": "sl-dienst-vreemdelingenzaken-tijdelijke-bescherming",
+    "naam": "Dienst Vreemdelingenzaken: tijdelijke bescherming",
+    "eigenaar": "Dienst Vreemdelingenzaken",
+    "url": "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "id": "sl-child-focus-eerste-hulp-bij-verdwijningen",
+    "naam": "Child Focus: Eerste Hulp Bij Verdwijningen",
+    "eigenaar": "Child Focus",
+    "url": "https://ehbv.be/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
     "id": "sl-icrc-de-emblemen",
     "naam": "ICRC: de emblemen",
     "eigenaar": "ICRC",
@@ -354,6 +418,22 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-fedasil-huishoudelijk-reglement-van-de-opvang",
+    "naam": "Fedasil: huishoudelijk reglement van de opvang",
+    "eigenaar": "Fedasil",
+    "url": "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
   },
   {
     "id": "sl-vrt-nws-fraudstop-bij-bankfraude",
@@ -417,7 +497,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/veiligheid-en-inbraak."
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
   },
   {
     "id": "sl-wet-van-20-juli-1990-over-de-voorlopige-hechtenis-belgisch-s",
@@ -449,7 +529,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie."
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/vermist-en-herenigen."
   },
   {
     "id": "sl-canadian-virtual-hospice-zorg-voor-het-lichaam",
@@ -610,7 +690,7 @@
     "gebruikt_in": [
       "gidsen"
     ],
-    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis."
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis, gidsen/vermist-en-herenigen."
   },
   {
     "id": "sl-nederlands-jeugdinstituut-verlies-en-rouw-in-het-gezin",
@@ -691,6 +771,22 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "id": "sl-icrc-familiebanden-herstellen",
+    "naam": "ICRC: familiebanden herstellen",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/what-we-do/restoring-family-links",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
   },
   {
     "id": "sl-protectuk-run-hide-tell",
@@ -774,6 +870,22 @@
     "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/desinformatie."
   },
   {
+    "id": "sl-europese-commissie-tijdelijke-bescherming",
+    "naam": "Europese Commissie: tijdelijke bescherming",
+    "eigenaar": "Europese Commissie",
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en",
+    "soort": "pagina",
+    "land": "EU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
     "id": "sl-vrt-nws-desinformatie-met-ai",
     "naam": "VRT NWS: desinformatie met AI",
     "eigenaar": "VRT NWS",
@@ -788,6 +900,22 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "id": "sl-unhcr-onderdak-in-noodsituaties",
+    "naam": "UNHCR: onderdak in noodsituaties",
+    "eigenaar": "UNHCR",
+    "url": "https://emergency.unhcr.org/node/620",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
   },
   {
     "id": "sl-unicef-kinderen-en-mijnveiligheid",
@@ -805,6 +933,38 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-unicef-ontheemde-kinderen-beschermen",
+    "naam": "UNICEF: ontheemde kinderen beschermen",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
+  },
+  {
+    "id": "sl-unicef-gescheiden-gezinnen-in-een-crisis",
+    "naam": "UNICEF: gescheiden gezinnen in een crisis",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/protection/family-separation-during-crisis",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
   },
   {
     "id": "sl-uz-leuven-kinderen-betrekken-bij-afscheid",
@@ -853,6 +1013,22 @@
       "scenarios"
     ],
     "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-vlaanderen-begeleiding-van-tijdelijk-ontheemden",
+    "naam": "Vlaanderen: begeleiding van tijdelijk ontheemden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
   },
   {
     "id": "sl-cisa-aanrijding-met-een-voertuig-als-wapen",
