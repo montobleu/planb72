@@ -1,3 +1,4 @@
+// @ts-nocheck: draait met node --test; de site zelf heeft geen typen van node nodig.
 // De Worker geeft alleen bestanden uit de catalogus door, langs toegelaten spiegels en met kloppende bereiken.
 import test from 'node:test';
 import assert from 'node:assert/strict';

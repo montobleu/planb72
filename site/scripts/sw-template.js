@@ -133,6 +133,10 @@ self.addEventListener('fetch', (event) => {
   // De beheeromgeving hoort niet bij de offline app: altijd rechtstreeks naar het netwerk.
   if (url.pathname === '/beheer' || url.pathname.startsWith('/beheer/')) return;
 
+  // Naslagwerken van de bibliotheek zijn tot gigabytes groot en gaan naar het bestandssysteem van de browser,
+  // nooit in een cache. Ze lopen daarom helemaal buiten de service worker om.
+  if (url.pathname.startsWith('/data/zim/')) return;
+
   // Bewust vers ophalen (pakket bijwerken): de cache overslaan.
   if (request.cache === 'no-store' && request.mode !== 'navigate') return;
 

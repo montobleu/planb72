@@ -144,6 +144,8 @@ function kandidaten(rest: string): [vorm: string, verbruikt: number][] {
   if (een) for (const c of een) uit.push([c, eerste.length]);
   else for (const c of new Set([eerste, eerste.toUpperCase()])) uit.push([c, eerste.length]);
   for (const c of v.get(rest.slice(0, 2)) ?? []) uit.push([c, 2]);
+  // De vraag eindigt midden in een lettergroep: "s" past ook op ß.
+  if (rest.length === 1) for (const [n, l] of v) if (n.length === 2 && n[0] === rest) for (const c of l) uit.push([c, 1]);
   return uit;
 }
 

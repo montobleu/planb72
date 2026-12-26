@@ -1,0 +1,157 @@
+---
+// Bibliotheek: naslagwerken (ZIM-bestanden) downloaden, openen, doorzoeken en lezen. Zie docs/bibliotheek.md.
+// De lijst en de lezer worden in de browser opgebouwd (lib/bibliotheek-pagina.ts): alles hangt af van wat er
+// op dit toestel staat. Het adres #/<pakket>/<artikel> bepaalt wat er te zien is.
+import App from '../../../../layouts/App.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { TALEN, TAALNAMEN, taalPaden, taalVan } from '../../../../i18n/talen';
+import { BIBLIOTHEEK } from '../../../../i18n/tools/bibliotheek';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = BIBLIOTHEEK[taal];
+const l = t.lezer;
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <div id="bib-lijst" class="rubriek-naslag">
+    <h1>{t.titel}</h1>
+    <p class="dempen">{t.lead}</p>
+    <noscript><p class="melding">{t.zonderScript}</p></noscript>
+    <div id="bib-melding" role="status"></div>
+
+    <h2 class="sectiekop">{t.toestel}</h2>
+    <p id="bib-leeg" class="dempen">{t.toestelLeeg}</p>
+    <ul id="bib-toestel" class="bib-lijst"></ul>
+
+    <h2 class="sectiekop">{t.catalogus}</h2>
+    <p>{t.catalogusUitleg} <span id="bib-ruimte"></span></p>
+    <label for="bib-taal">{t.taalVeld}</label>
+    <select id="bib-taal" class="bib-taal">{TALEN.map((c) => <option value={c} selected={c === taal}>{TAALNAMEN[c]}</option>)}</select>
+    <div id="bib-catalogus"></div>
+
+    <h2 class="sectiekop">{t.eigen}</h2>
+    <p>{t.eigenUitleg}</p>
+    <input type="file" id="bib-bestand" class="sr-only" multiple tabindex="-1" aria-hidden="true" />
+    <p><button class="knop" type="button" id="bib-kies">{t.eigenKnop}</button></p>
+    <p class="klein">{t.eigenKiwix}</p>
+
+    <h2 class="sectiekop">{t.herkomst}</h2>
+    <p>{t.herkomstUitleg}</p>
+    <Bronnenlijst taal={taal} bronnen={['https://library.kiwix.org/', 'https://download.kiwix.org/zim/', 'https://wiki.openzim.org/wiki/ZIM_file_format']} />
+  </div>
+
+  <div id="bib-lezer" hidden>
+    <div class="bib-balk niet-afdrukken">
+      <div class="bib-boven">
+        <a href="#" id="bib-alle">{l.alle}</a>
+        <strong id="bib-naam"></strong>
+      </div>
+      <div class="bib-zoekrij">
+        <button class="knop" type="button" id="bib-terug" aria-label={l.terug} title={l.terug}><span aria-hidden="true">‹</span></button>
+        <button class="knop" type="button" id="bib-vooruit" aria-label={l.vooruit} title={l.vooruit}><span aria-hidden="true">›</span></button>
+        <form id="bib-zoek" role="search">
+          <label for="bib-vraag" class="sr-only">{l.zoek}</label>
+          <input id="bib-vraag" type="search" placeholder={l.zoek} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+          <div id="bib-treffers" hidden>
+            <p id="bib-stand" class="klein" role="status"></p>
+            <ul></ul>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="bib-knoppen niet-afdrukken">
+      <button class="knop" type="button" id="bib-hoofd">{l.hoofdpagina}</button>
+      <button class="knop" type="button" id="bib-toeval">{l.willekeurig}</button>
+      <button class="knop" type="button" id="bib-bewaar">{l.bewaar}</button>
+      <button class="knop" type="button" id="bib-lijsten">{l.lijsten}</button>
+      <span class="bib-letters">
+        <button class="knop" type="button" id="bib-kleiner" aria-label={l.kleiner} title={l.kleiner}><span aria-hidden="true">A−</span></button>
+        <button class="knop" type="button" id="bib-groter" aria-label={l.groter} title={l.groter}><span aria-hidden="true">A+</span></button>
+      </span>
+    </div>
+    <p id="bib-stap" class="klein" role="status"></p>
+    <div id="bib-inhoud" tabindex="-1">
+      <article id="bib-artikel"></article>
+      <div id="bib-anders"></div>
+    </div>
+    <footer id="bib-voet" class="bron"></footer>
+  </div>
+
+  <dialog id="bib-verwijder" class="melden" aria-labelledby="bib-verwijder-kop">
+    <form method="dialog">
+      <h1 id="bib-verwijder-kop"></h1>
+      <p></p>
+      <div class="knoppen">
+        <button class="knop" value="" autofocus>{t.behouden}</button>
+        <button class="knop gevaar" value="ja">{t.verwijderen}</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="bib-merken" class="melden" aria-labelledby="bib-merken-kop">
+    <h1 id="bib-merken-kop">{l.bladwijzers}</h1>
+    <ul id="bib-bladwijzers" class="bib-merken"></ul>
+    <h2>{l.geschiedenis}</h2>
+    <ul id="bib-geschiedenis" class="bib-merken"></ul>
+    <form method="dialog" class="knoppen">
+      <button class="knop" autofocus>{l.sluit}</button>
+      <button class="knop" type="button" id="bib-wis">{l.wisGeschiedenis}</button>
+    </form>
+  </dialog>
+</App>
+<script>
+  import { startBibliotheek } from '../../../../lib/bibliotheek-pagina';
+  startBibliotheek();
+</script>
+<style is:global>
+  #bib-lijst .sectiekop { font-size: 1.05rem; letter-spacing: 0; text-transform: none; margin-top: 2.25rem; }
+  #bib-lijst h3 { margin-top: 1.75rem; }
+  #bib-lijst p { max-width: var(--regel); }
+  .bib-lijst { list-style: none; padding: 0; margin: 0.75rem 0; border-top: 1px solid var(--rand); }
+  .bib-lijst > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rand); }
+  .bib-lijst > li.aanbevolen { border: 1px solid var(--rand); border-left: 5px solid var(--info); background: var(--info-bg); padding: 14px 16px; }
+  .bib-lijst .tekst { display: grid; gap: 2px; }
+  .bib-lijst .acties { display: flex; flex-wrap: wrap; gap: 8px; justify-content: end; }
+  .bib-lijst .stand { grid-column: 1 / -1; margin: 0; }
+  .bib-lijst .stand progress { display: block; inline-size: 100%; block-size: 10px; margin-bottom: 4px; accent-color: var(--info); }
+  .bib-lijst .stand p { margin: 0; }
+  .bib-lijst .fout { color: var(--gevaar); font-weight: 600; }
+  .bib-taal { max-width: 20rem; }
+  @media (max-width: 640px) {
+    .bib-lijst > li { grid-template-columns: minmax(0, 1fr); }
+    .bib-lijst .acties { justify-content: start; }
+  }
+
+  .bib-balk { position: sticky; top: 64px; z-index: 10; background: var(--bg); padding: 6px 0 10px; border-bottom: 1px solid var(--rand); }
+  .app-body:has(#bib-lezer:not([hidden])) .kop { position: static; }
+  .app-body:has(#bib-lezer:not([hidden])) .bib-balk { top: 0; }
+  .bib-boven { display: flex; gap: 4px 16px; align-items: center; justify-content: space-between; }
+  .bib-boven a { min-block-size: 44px; display: inline-flex; align-items: center; flex: none; }
+  .bib-boven strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+  .bib-zoekrij { display: flex; gap: 8px; }
+  .bib-zoekrij .knop { inline-size: 46px; padding: 0; font-size: 1.6rem; line-height: 1; flex: none; }
+  .bib-zoekrij form { flex: 1; min-inline-size: 0; position: relative; }
+  #bib-treffers {
+    position: absolute; inset: calc(100% + 4px) 0 auto; max-block-size: min(60dvh, 32rem); overflow: auto; overscroll-behavior: contain;
+    background: var(--bg); border: 1px solid var(--rand-sterk); border-radius: var(--radius); box-shadow: 0 12px 40px rgb(0 0 0 / 0.35);
+  }
+  #bib-treffers p { margin: 0; padding: 8px 14px; }
+  #bib-treffers ul { list-style: none; margin: 0; padding: 0; }
+  #bib-treffers a { display: grid; padding: 10px 14px; min-block-size: 44px; align-content: center; color: var(--tekst); text-decoration: none; border-top: 1px solid var(--rand); }
+  #bib-treffers a:hover, #bib-treffers a:focus-visible { background: var(--bg-3); outline-offset: -3px; }
+  @media (max-width: 520px) { #bib-treffers { inset-inline-start: -108px; } }
+  .bib-knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .bib-knoppen .knop { min-height: 44px; padding: 0 14px; font-size: 0.92rem; }
+  .bib-letters { display: flex; gap: 8px; }
+  #bib-stap { margin: 0; }
+  #bib-stap:empty { display: none; }
+  #bib-inhoud { outline: none; max-inline-size: 62rem; }
+  #bib-inhoud iframe { inline-size: 100%; block-size: 80dvh; border: 1px solid var(--rand); background: #fff; }
+  #bib-inhoud > div > img { max-inline-size: 100%; background: #fff; }
+  .bib-merken { list-style: none; padding: 0; margin: 0; }
+  .bib-merken li { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--rand); }
+  .bib-merken a { flex: 1; min-inline-size: 0; padding: 10px 0; display: grid; text-decoration: none; }
+  .bib-merken button { inline-size: 44px; block-size: 44px; border: 0; background: none; color: var(--tekst-2); font: inherit; font-size: 1.3rem; cursor: pointer; }
+  #bib-merken h1, #bib-verwijder h1 { font-size: 1.2rem; margin-top: 0; }
+  #bib-verwijder .knoppen, #bib-merken .knoppen { margin-bottom: 0; }
+  @media print { #bib-lezer .bron { break-inside: avoid; } }
+</style>
