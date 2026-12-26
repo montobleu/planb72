@@ -598,5 +598,125 @@
     "gebruikt_in": [
       "scenarios"
     ]
+  },
+  {
+    "id": "gids-scenarios-infra",
+    "naam": "Infrabel: veiligheid aan overwegen",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/nl/veiligheid-aan-overwegen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-infra-fr",
+    "naam": "Infrabel : sécurité aux passages à niveau",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/fr/securite-aux-passages-niveau",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rkwervel",
+    "naam": "Rode Kruis Nederland: nek- en wervelletsel",
+    "eigenaar": "Rode Kruis Nederland",
+    "url": "https://www.rodekruis.nl/ehbo/ehbo-tips/nek-en-wervelletsel/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-spoor",
+    "naam": "Nationaal Crisiscentrum: spoorongeval",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/spoorongeval",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-crush",
+    "naam": "G. Keith Still: crowd risks",
+    "eigenaar": "G. Keith Still",
+    "url": "https://www.gkstill.com/ExpertWitness/CrowdRiskAnalysis.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-cgtn",
+    "naam": "CGTN: how to survive a crowd crush",
+    "eigenaar": "CGTN",
+    "url": "https://newsus.cgtn.com/news/2022-11-17/How-to-survive-a-crowd-crush-1f1abNkOhCU/index.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-cdcm",
+    "naam": "CDC: travel to mass gatherings",
+    "eigenaar": "CDC",
+    "url": "https://wwwnc.cdc.gov/travel/page/travel-to-mass-gatherings",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-massa",
+    "naam": "Nationaal Crisiscentrum: massa-evenement",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/massa-evenement",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
   }
 ]
