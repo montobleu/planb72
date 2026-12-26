@@ -46,7 +46,7 @@ origineel_datum: "2026-12-26"
 - **Hunting** is allowed only with a hunting licence, after an exam and with insurance, in season and on land where you hold the hunting rights.
 - **Poaching and setting snares are forbidden.** You may not use spring traps or even have them at home. This guide does not explain how to catch animals.
 
-A disaster does not set these rules aside unless the authorities say so. For food, rely on a store: see [Emergency supplies](/en/app/gids/noodvoorraad/). Fish and game are an extra at most, because catching them often costs more energy than they give.
+A disaster does not set these rules aside unless the authorities say so. For food, rely on a store: see [Emergency supply](/en/app/gids/noodvoorraad/). Fish and game are an extra at most, because catching them often costs more energy than they give.
 
 Source: [Vlaanderen.be: Fishing permit](https://www.vlaanderen.be/visverlof) · [Natuur en Bos: Public fishing regulations](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be: Fishing permit for open waters in Wallonia](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede: What is and is not allowed at sea](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be: Hunting permit and licence](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex: Hunting Conditions Decree](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
 

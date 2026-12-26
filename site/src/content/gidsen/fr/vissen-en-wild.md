@@ -46,7 +46,7 @@ origineel_datum: "2026-12-26"
 - **Chasser** n'est permis qu'avec un permis de chasse, après un examen et avec une assurance, pendant la saison et sur un terrain où vous avez le droit de chasse.
 - **Le braconnage et la pose de collets sont interdits.** Les pièges à ressort, vous ne pouvez ni les utiliser ni même en avoir chez vous. Ce guide n'explique pas comment attraper des animaux.
 
-Une catastrophe ne suspend pas ces règles, sauf si les autorités le disent. Pour la nourriture, comptez sur une réserve : voyez [Provisions d'urgence](/fr/app/gids/noodvoorraad/). Poisson et gibier sont tout au plus un complément, car les attraper coûte souvent plus d'énergie qu'ils n'en apportent.
+Une catastrophe ne suspend pas ces règles, sauf si les autorités le disent. Pour la nourriture, comptez sur une réserve : voyez [Réserve d'urgence](/fr/app/gids/noodvoorraad/). Poisson et gibier sont tout au plus un complément, car les attraper coûte souvent plus d'énergie qu'ils n'en apportent.
 
 Source : [Vlaanderen.be : Permis de pêche](https://www.vlaanderen.be/visverlof) · [Natuur en Bos : règlement de la pêche publique](https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf) · [Wallonie.be : Permis de pêche pour les eaux libres de Wallonie](https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie) · [VLIZ, De Grote Rede : ce qui est permis ou non en mer](https://vliz.be/imisdocs/publications/137309.pdf) · [Vlaanderen.be : Permis et licence de chasse](https://www.vlaanderen.be/jachtverlof-en-jachtvergunning) · [Vlaamse Codex : arrêté sur les conditions de chasse](https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157)
 

@@ -912,6 +912,54 @@
     "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-regen",
+    "naam": "Vlaanderen.be: Regenwater veilig aansluiten",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-stinkt",
+    "naam": "VMM: Mijn regenwater stinkt en heeft een kleurtje",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-put",
+    "naam": "VMM: Laat je putwater controleren",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://publicaties.vlaanderen.be/view-file/17791",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-nsw",
     "naam": "NSW Government: Construction of fibre rope",
     "eigenaar": "NSW Government",
@@ -1118,5 +1166,85 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-cdcregen",
+    "naam": "CDC: Collecting Rainwater and Your Health",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-cistern",
+    "naam": "CDC: Cistern Safety and Disasters",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-wells",
+    "naam": "CDC: How to Disinfect Wells After an Emergency",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-waterwin",
+    "naam": "VMM: Richtlijnen bij gebruik van grondwater voor drinkwater",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://publicaties.vlaanderen.be/view-file/74427",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-besloten",
+    "naam": "Ondernemersplein: Werken in besloten ruimten",
+    "eigenaar": "Rijksoverheid (Ondernemersplein)",
+    "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
   }
 ]
