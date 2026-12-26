@@ -1,0 +1,274 @@
+[
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-teek",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Een teek verwijderen",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-insect",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Insectenbeten en insectensteken",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-mens",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Mensenbeet",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kat",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Krab van een kat",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-rabies",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hondsdolheid",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hondsdolheid",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-erc25fa",
+    "naam": "European Resuscitation Council Guidelines 2025: First Aid",
+    "eigenaar": "European Resuscitation Council Guidelines 2025",
+    "url": "https://doi.org/10.1016/j.resuscitation.2025.110752",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken, 20-diabetes-te-lage-of-te-hoge-suiker. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-epilepsie",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Epilepsie",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-koortsstuip",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koortsstuipen",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-diabetes",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Diabetes",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-diarree",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Ernstige diarree",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oogvuil",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Vuiltje in het oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-bijtend",
+    "naam": "Antigifcentrum: Bijtende (corrosieve) producten",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oog",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Oogletsels",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oogvoorwerp",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Vreemd voorwerp in het oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-blauwoog",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Blauw oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-ammoniak",
+    "naam": "Antigifcentrum: Ammoniak en ammoniakoplossingen",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-oven",
+    "naam": "Antigifcentrum: Ovenreiniger en ontvetter",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+  }
+]
