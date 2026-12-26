@@ -1590,6 +1590,126 @@
     ]
   },
   {
+    "id": "gv-cdc-zwanger",
+    "naam": "CDC: Urgent Maternal Warning Signs",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-keg-zwanger",
+    "naam": "Kind en Gezin: Zwanger",
+    "eigenaar": "Opgroeien",
+    "url": "https://publicaties.vlaanderen.be/view-file/75084",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-bloedverlies",
+    "naam": "Gezondheid en Wetenschap: Bloedverlies na de bevalling",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/bloedverlies-na-de-bevalling-en-baarmoederslijmvliesontsteking",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-zwanger-ramp",
+    "naam": "CDC: Pregnancy and postpartum in an emergency",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-kangoeroe",
+    "naam": "WHO: Kangaroo mother care, clinical practice guide",
+    "eigenaar": "WHO",
+    "url": "https://cdn.who.int/media/docs/default-source/newborn-health/kangaroo_mother_care_a_clinical_practice_guide.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-pasgeboren",
+    "naam": "WHO: Newborn mortality",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-keg-slapen",
+    "naam": "Kind en Gezin: Veilig slapen",
+    "eigenaar": "Opgroeien",
+    "url": "https://publicaties.vlaanderen.be/view-file/39286",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-brussel-luiers",
+    "naam": "Leefmilieu Brussel: Wasbare luiers",
+    "eigenaar": "Leefmilieu Brussel",
+    "url": "https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
     "id": "gv-mlp-pellagra",
     "naam": "MedlinePlus: Pellagra",
     "eigenaar": "National Library of Medicine",
@@ -1777,6 +1897,51 @@
     "soort": "pdf",
     "land": "INT",
     "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-pcpnc",
+    "naam": "WHO: Pregnancy, Childbirth, Postpartum and Newborn Care",
+    "eigenaar": "WHO",
+    "url": "https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-geelzucht",
+    "naam": "NHS: Newborn jaundice",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/conditions/jaundice-newborn/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-plots",
+    "naam": "Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
     "toestemming": "na te zien",
     "route": "nazicht",
     "frequentie": "wekelijks",
