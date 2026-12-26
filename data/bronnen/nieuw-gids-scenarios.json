@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "gids-scenarios-kmib-fr",
+    "naam": "IRM : se protéger de la foudre",
+    "eigenaar": "IRM",
+    "url": "https://www.meteo.be/fr/infos/faq/comment-se-proteger-contre/comment-se-proteger-de-la-foudre",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nwso",
+    "naam": "National Weather Service: lightning outdoors",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/lightning-outdoors",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nwsl",
+    "naam": "National Weather Service: lightning tips",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/lightning-tips",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-faq112-de",
+    "naam": "112.be: Häufig gestellte Fragen",
+    "eigenaar": "112.be",
+    "url": "https://112.be/de/haeufig-gestellte-fragen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-faq112-en",
+    "naam": "112.be: Frequently asked questions",
+    "eigenaar": "112.be",
+    "url": "https://112.be/en/frequently-asked-questions",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-kmic-fr",
+    "naam": "IRM : explication des avertissements",
+    "eigenaar": "IRM",
+    "url": "https://www.meteo.be/fr/meteo/avertissements/explications-avertissements",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-kmic-de",
+    "naam": "KMI: Erklärung der Warnungen",
+    "eigenaar": "KMI",
+    "url": "https://www.meteo.be/de/wetter/warnungen/erklarung-warnungen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-kmic-en",
+    "naam": "RMI: explanation of the warnings",
+    "eigenaar": "RMI",
+    "url": "https://www.meteo.be/en/weather/warnings/info-warnings",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-kmit",
+    "naam": "KMI: windhoos in Sint-Katelijne-Waver en Putte",
+    "eigenaar": "KMI",
+    "url": "https://www.meteo.be/nl/info/nieuwsoverzicht/windhoos-in-sint-katelijne-waver-en-putte-gedetecteerd-op-radarbeelden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vrtt",
+    "naam": "VRT NWS: hoe uitzonderlijk is een windhoos",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2024/01/04/een-windhoos-of-tornado-hoe-uitzonderlijk-is-dat-en-kan-je-dat/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nwst",
+    "naam": "National Weather Service: during a tornado",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/tornado-during",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-s1722-fr",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/fr/index.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-s1722-de",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/de/index.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-s1722-en",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/en/index.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-fema",
+    "naam": "FEMA: snow load safety",
+    "eigenaar": "FEMA",
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nwsw",
+    "naam": "National Weather Service: during a winter storm",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/winter-during",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-leuven",
+    "naam": "Stad Leuven: sneeuw en ijzel",
+    "eigenaar": "Stad Leuven",
+    "url": "https://leuven.be/sneeuw",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-aard",
+    "naam": "Nationaal Crisiscentrum: aardverschuiving",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/aardverschuiving",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bodem",
+    "naam": "Nationaal Crisiscentrum: bodemverzakking",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bodemverzakking-en-opheffing",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-oever",
+    "naam": "Nationaal Crisiscentrum: erosie van rivieroevers",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/erosie-van-rivieroevers",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rland",
+    "naam": "Ready.gov: landslides",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/landslides-debris-flow",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-usgss",
+    "naam": "USGS: sinkholes",
+    "eigenaar": "USGS",
+    "url": "https://www.usgs.gov/water-science-school/science/sinkholes",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-usgsl",
+    "naam": "USGS: landslide preparedness",
+    "eigenaar": "USGS",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/landslide-preparedness",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-esn",
+    "naam": "Gemeente Esneux: wat te doen bij een bodeminstorting",
+    "eigenaar": "Gemeente Esneux",
+    "url": "https://www.esneux.be/uploads/Effondrement_sol_-_glissement_terrain_002.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-ifrcl",
+    "naam": "IFRC: landslide, what to do",
+    "eigenaar": "IFRC",
+    "url": "https://www.ifrc.org/sites/default/files/2021-06/14-LANDSLIDE-HR.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-wal",
+    "naam": "Wallonië: melding van een instorting of aardverschuiving",
+    "eigenaar": "Wallonië",
+    "url": "https://wallonie.be/fr/inondations/vous-etes-une-commune-sinistree/que-faire-en-cas-de-signalement-deffondrement-ou-de-glissement-de-terrain",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-awv",
+    "naam": "Wegen en Verkeer: ongevallen op de weg",
+    "eigenaar": "Wegen en Verkeer",
+    "url": "https://wegenenverkeer.be/ongevallen-op-de-weg",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-dijk",
+    "naam": "Nationaal Crisiscentrum: falen van een dijk",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dijk",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-dam",
+    "naam": "Nationaal Crisiscentrum: falen van een dam",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dam",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nwsf",
+    "naam": "National Weather Service: flooded roads",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-anwb",
+    "naam": "ANWB: auto te water",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/rijden/auto-te-water",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vna",
+    "naam": "VNA: gordel, ruit, eruit",
+    "eigenaar": "VNA",
+    "url": "https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-adac",
+    "naam": "ADAC: auto onder water",
+    "eigenaar": "ADAC",
+    "url": "https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/",
+    "soort": "pagina",
+    "land": "DE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-hb112",
+    "naam": "FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer",
+    "eigenaar": "FOD Binnenlandse Zaken",
+    "url": "https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-knmi",
+    "naam": "KNMI: ijsdikte en schaatsijs",
+    "eigenaar": "KNMI",
+    "url": "https://www.knmi.nl/kennis-en-datacentrum/uitleg/ijsdikte-en-schaatsijs",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-nosijs",
+    "naam": "NOS: door het ijs zakken",
+    "eigenaar": "NOS",
+    "url": "https://nos.nl/artikel/2219719-deze-schaatsers-zakten-door-het-ijs-wat-doe-je-als-het-jou-overkomt",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-weero",
+    "naam": "Weeronline: tips voor natuurijs",
+    "eigenaar": "Weeronline",
+    "url": "https://www.weeronline.nl/nieuws/negen-tips-schaatsen-op-natuurijs",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vrtijs",
+    "naam": "VRT NWS en Brandweerzone Centrum: door het ijs zakken",
+    "eigenaar": "VRT NWS en Brandweerzone Centrum",
+    "url": "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-anwbi",
+    "naam": "ANWB: schaatsen op natuurijs",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-chesh",
+    "naam": "Cheshire Fire and Rescue: ice safety",
+    "eigenaar": "Cheshire Fire and Rescue",
+    "url": "https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-infra",
+    "naam": "Infrabel: veiligheid aan overwegen",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/nl/veiligheid-aan-overwegen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-infra-fr",
+    "naam": "Infrabel : sécurité aux passages à niveau",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/fr/securite-aux-passages-niveau",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rkwervel",
+    "naam": "Rode Kruis Nederland: nek- en wervelletsel",
+    "eigenaar": "Rode Kruis Nederland",
+    "url": "https://www.rodekruis.nl/ehbo/ehbo-tips/nek-en-wervelletsel/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-spoor",
+    "naam": "Nationaal Crisiscentrum: spoorongeval",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/spoorongeval",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-crush",
+    "naam": "G. Keith Still: crowd risks",
+    "eigenaar": "G. Keith Still",
+    "url": "https://www.gkstill.com/ExpertWitness/CrowdRiskAnalysis.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-cgtn",
+    "naam": "CGTN: how to survive a crowd crush",
+    "eigenaar": "CGTN",
+    "url": "https://newsus.cgtn.com/news/2022-11-17/How-to-survive-a-crowd-crush-1f1abNkOhCU/index.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-cdcm",
+    "naam": "CDC: travel to mass gatherings",
+    "eigenaar": "CDC",
+    "url": "https://wwwnc.cdc.gov/travel/page/travel-to-mass-gatherings",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-massa",
+    "naam": "Nationaal Crisiscentrum: massa-evenement",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/massa-evenement",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-notv",
+    "naam": "Ernährungsvorsorge: Notvorrat",
+    "eigenaar": "Ernährungsvorsorge",
+    "url": "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/",
+    "soort": "pagina",
+    "land": "DE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-olie",
+    "naam": "Nationaal Crisiscentrum: verstoring van de olievoorziening",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-avp",
+    "naam": "FAVV: Afrikaanse varkenspest",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-avp-fr",
+    "naam": "AFSCA : peste porcine africaine",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/peste-porcine-africaine",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-iea",
+    "naam": "IEA: 10-Point Plan to Cut Oil Use",
+    "eigenaar": "IEA",
+    "url": "https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-lucht",
+    "naam": "Nationaal Crisiscentrum: luchtvervuiling",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/gezondheidsrisicos/chronische-luchtvervuiling",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bwrook",
+    "naam": "Brandweer Nederland: blijf uit de rook",
+    "eigenaar": "Brandweer Nederland",
+    "url": "https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-ggd",
+    "naam": "GGD Leefomgeving: rook- en roetoverlast bij brand",
+    "eigenaar": "GGD Leefomgeving",
+    "url": "https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-usgsa",
+    "naam": "USGS: protecting against volcanic ash",
+    "eigenaar": "USGS",
+    "url": "https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rvol",
+    "naam": "Ready.gov: volcanoes",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/volcanoes",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-isl",
+    "naam": "Ísland.is: volcanic eruption and health",
+    "eigenaar": "Ísland.is",
+    "url": "https://island.is/en/volcanic-eruption-health",
+    "soort": "pagina",
+    "land": "IS",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-itw",
+    "naam": "Protezione Civile: maremoto, cosa fare",
+    "eigenaar": "Protezione Civile",
+    "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf",
+    "soort": "pdf",
+    "land": "IT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rtsu",
+    "naam": "Ready.gov: tsunamis",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/tsunamis",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-tsunami",
+    "naam": "Nationaal Crisiscentrum: tsunami",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tsunami",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-can",
+    "naam": "Gobierno de Canarias: semáforo volcánico",
+    "eigenaar": "Gobierno de Canarias",
+    "url": "https://www.gobiernodecanarias.org/infovolcanlapalma/semaforo/",
+    "soort": "pagina",
+    "land": "ES",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-islg",
+    "naam": "Government of Iceland: volcanic activity in Reykjanes",
+    "eigenaar": "Government of Iceland",
+    "url": "https://www.government.is/topics/public-safety-and-security/volcanic-activity-in-reykjanes/",
+    "soort": "pagina",
+    "land": "IS",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bz",
+    "naam": "FOD Buitenlandse Zaken: Belgen in nood",
+    "eigenaar": "FOD Buitenlandse Zaken",
+    "url": "https://diplomatie.belgium.be/nl/reisadviezen/belgen-nood",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bz-fr",
+    "naam": "SPF Affaires étrangères : Belges en détresse",
+    "eigenaar": "SPF Affaires étrangères",
+    "url": "https://diplomatie.belgium.be/fr/conseils-aux-voyageurs/belges-en-detresse",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bz-de",
+    "naam": "FÖD Auswärtige Angelegenheiten: Belgier in Notsituationen",
+    "eigenaar": "FÖD Auswärtige Angelegenheiten",
+    "url": "https://diplomatie.belgium.be/de/reiseberatungen/belgier-notsituationen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-bz-en",
+    "naam": "FPS Foreign Affairs: Belgians in distress",
+    "eigenaar": "FPS Foreign Affairs",
+    "url": "https://diplomatie.belgium.be/en/travel-advice/belgians-distress",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-trav",
+    "naam": "Vlaanderen: Travellers Online",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/toerisme/registreer-uw-buitenlandse-reis-op-travellers-online",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vulkaan",
+    "naam": "Nationaal Crisiscentrum: vulkaanuitbarsting in het buitenland",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/vulkaanuitbarsting",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vogel",
+    "naam": "FAVV: vogelgriep",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/vogelgriep",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-vogel-fr",
+    "naam": "AFSCA : grippe aviaire",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/grippe-aviaire",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-mkz",
+    "naam": "FAVV: mond-en-klauwzeer",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/mond-en-klauwzeer",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-mkz-fr",
+    "naam": "AFSCA : fièvre aphteuse",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/fievre-aphteuse-fa",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rab",
+    "naam": "FAVV: hondsdolheid en reizen met gezelschapsdieren",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/hondsdolheid-en-reizen-met-gezelschapsdieren",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-rab-fr",
+    "naam": "AFSCA : rage et voyages avec des animaux de compagnie",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/la-rage-et-comment-voyager-sans-soucis",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-gwrab",
+    "naam": "Gezondheid en Wetenschap: hondsdolheid",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/vermoeden-van-hondsdolheid-rabies",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-dierz",
+    "naam": "Nationaal Crisiscentrum: ziekte onder dieren",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/gezondheidsrisicos/ziekte-onder-dieren",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-wanda",
+    "naam": "Wanda (Instituut voor Tropische Geneeskunde): rabiës",
+    "eigenaar": "Wanda (Instituut voor Tropische Geneeskunde)",
+    "url": "https://www.wanda.be/nl/a-z-index/rabies",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-wanda-fr",
+    "naam": "Wanda (Institut de Médecine Tropicale) : rage",
+    "eigenaar": "Wanda (Institut de Médecine Tropicale)",
+    "url": "https://www.wanda.be/fr/a-z-index/rage/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-wanda-en",
+    "naam": "Wanda (Institute of Tropical Medicine): rabies",
+    "eigenaar": "Wanda (Institute of Tropical Medicine)",
+    "url": "https://www.wanda.be/en/a-z-index/rabies/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "gids-scenarios-anb",
+    "naam": "Natuur en Bos: vogelgriep in Vlaanderen",
+    "eigenaar": "Natuur en Bos",
+    "url": "https://natuurenbos.be/dossiers/vogelgriep-vlaanderen-info-en-richtlijnen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  }
+]
