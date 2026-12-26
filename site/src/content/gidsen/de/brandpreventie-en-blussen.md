@@ -1,196 +1,247 @@
 ---
-titel: "Brände verhüten und löschen"
+titel: "Brand im Haus: löschen, flüchten und vorbeugen"
 module: techniek
 volgorde: 4
-kort: "Rauchmelder warten, einen Feuerlöscher wählen und Schritt für Schritt benutzen, Löschdecke und Deckel bei einem Küchenbrand, wann Sie nicht löschen, sondern gehen, Lithium-Akkus sicher laden und was Sie tun, wenn Kleidung brennt."
+kort: "Was Sie in den ersten Minuten tun, wenn es brennt und vielleicht keine Feuerwehr kommt: wann Sie selbst löschen und wie, wann Sie gehen, was Sie draußen ohne Telefon tun, und wie Sie ohne Brand kochen, heizen und Kerzen benutzen."
 status: concept
 datum: "2026-12-26"
-vertaling: machine
-origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov: Home Fires"
     url: "https://www.ready.gov/home-fires"
-  - naam: "U.S. Fire Administration: Fire extinguishers"
-    url: "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
-  - naam: "Speel niet met vuur: Rookmelders"
-    url: "https://speelnietmetvuur.be/rookmelders/"
-  - naam: "Speel niet met vuur: Vluchtplan"
-    url: "https://speelnietmetvuur.be/vluchtplan/"
-  - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
-  - naam: "Portland Fire & Rescue: Portable Fire Extinguisher Guide"
-    url: "https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide"
   - naam: "Speel niet met vuur: Brandveiligheid in de keuken"
     url: "https://speelnietmetvuur.be/brandveiligheid-keuken/"
-  - naam: "ANPI: Brandblussers"
-    url: "https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1"
+  - naam: "U.S. Fire Administration: Fire extinguishers"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
+  - naam: "Speel niet met vuur: Vluchtplan"
+    url: "https://speelnietmetvuur.be/vluchtplan/"
+  - naam: "Portland Fire & Rescue: Portable Fire Extinguisher Guide"
+    url: "https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide"
+  - naam: "Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek"
+    url: "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur"
   - naam: "Securex: Blustoestellen en hun gebruik"
     url: "https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf"
   - naam: "NVWA: Factsheet Blusdekens"
     url: "https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf"
   - naam: "U.S. Fire Administration: cooking fire safety"
     url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+  - naam: "Speel niet met vuur: Schouwbrand"
+    url: "https://speelnietmetvuur.be/schouwbrand/"
+  - naam: "Portland Fire & Rescue: chimney and wood stove safety"
+    url: "https://www.portland.gov/fire/your-safety/chimney-and-wood-stove-safety"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "ANPI: Brandblussers"
+    url: "https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1"
+  - naam: "Nationales Krisenzentrum: Evakuieren"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei CO-Vergiftung"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging"
+  - naam: "U.S. Fire Administration: After the Fire"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fa_46.pdf"
+  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
+  - naam: "U.S. Fire Administration: heating fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+  - naam: "U.S. Fire Administration: candle fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/"
+  - naam: "U.S. Fire Administration: fireplace and wood stove safety"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf"
+  - naam: "Energimyndigheten: Wärme im Haus bei Stromausfall"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "NIPV: Thuisbatterijen en brandveiligheid"
     url: "https://nipv.nl/wp-content/uploads/2025/02/20241210-NIPV-Thuisbatterijen-en-brandveiligheid.pdf"
   - naam: "Kassa: Veilig omgaan met je oplaadbare accu"
     url: "https://www.bnnvara.nl/kassa/artikelen/voorkom-brand-in-huis-zo-ga-je-veilig-om-met-je-oplaadbare-accu"
   - naam: "ANWB: Fietsaccu's en veiligheid"
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
+  - naam: "Speel niet met vuur: Rookmelders"
+    url: "https://speelnietmetvuur.be/rookmelders/"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-Was Sie tun, wenn Ihr Haus brennt, steht in der Szenariokarte [Brände verhüten und löschen](/de/app/gids/brandpreventie-en-blussen/). Dieser Leitfaden behandelt, was Sie vorher regeln, und die wenigen Minuten, in denen Löschen noch möglich ist. Bei einem Stromausfall steigt das Risiko: Menschen benutzen Kerzen, Kocher und Notheizungen, und die Feuerwehr ist möglicherweise später vor Ort.
+**Es brennt. Tun Sie jetzt dies.**
 
-Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
+1. Rufen Sie „Feuer“ und schicken Sie alle nach draußen. Wecken Sie alle, die schlafen.
+2. **Kleines Feuer in einem einzigen Gegenstand**, etwa einer Pfanne oder einem Papierkorb, und Sie können frei atmen: Löschen Sie es mit dem, was bereitsteht, mit dem Ausgang im Rücken. Gelingt es nicht beim ersten Versuch, gehen Sie.
+3. **Alles andere:** Gehen Sie nach draußen und schließen Sie jede Tür hinter sich. Eine geschlossene Tür hält Rauch bis zu 10 Minuten länger auf.
+4. Rauch? Kriechen Sie dicht am Boden. Dort lässt sich die Luft am längsten atmen.
+5. Gehen Sie nie wieder hinein, auch nicht wegen Sachen oder Tieren.
+6. Rufen Sie von draußen die 112 an. Gelingt der Anruf nicht, lassen Sie es jemand anderen versuchen oder schicken Sie jemanden zur nächsten Feuerwache. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
-## Rauchmelder
+Eine kleine Flamme kann in weniger als 30 Sekunden zu einem großen Brand werden. Nach 2 Minuten ist es lebensgefährlich, nach 5 Minuten kann das ganze Haus brennen. Rauch tötet mehr Menschen als Flammen.
 
-- Hängen Sie mindestens einen auf jede Etage, in den Flur zu den Schlafzimmern und in jedes Schlafzimmer. In Küche, Bad und Garage lösen sie Fehlalarm aus: Nehmen Sie dort einen Hitzemelder.
-- Drücken Sie jeden Monat die Testtaste. Hören Sie nichts oder piept der Melder jede Minute, ersetzen Sie Batterie oder Gerät.
-- Saugen Sie die Öffnungen einige Male im Jahr ab und überstreichen Sie einen Melder nie.
-- Ersetzen Sie das ganze Gerät nach 10 Jahren. Das Datum steht auf der Rückseite.
-- Ein Melder am Stromnetz braucht eine Ersatzbatterie. Testen Sie ihn auch bei ausgeschalteter Sicherung.
-- Wer gehörlos oder schwerhörig ist, nimmt einen Melder mit Blitzlicht und Vibrationskissen.
+**Brennende Pfanne: nie Wasser.** Schieben Sie einen Deckel darauf und schalten Sie den Herd aus.
 
-Quelle: [Speel niet met vuur: Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Ready.gov: Home Fires](https://www.ready.gov/home-fires)
+Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/)
 
-## Fluchtplan
+## Löschen oder gehen
 
-1. Zeichnen Sie für jeden Raum zwei Wege nach draußen: die Tür und ein Fenster, eine Terrasse oder ein Flachdach.
-2. Halten Sie Flure und Treppen frei. Keine Fahrräder, Schuhe oder Kartons.
-3. Lassen Sie den Schlüssel immer an derselben Stelle bei der Tür, auch im Dunkeln erreichbar.
-4. Vereinbaren Sie einen Sammelpunkt draußen.
-5. Schließen Sie die Türen, bevor Sie schlafen gehen: Eine geschlossene Tür hält Rauch und Hitze ab.
-6. Üben Sie zwei Mal im Jahr, einmal davon im Dunkeln.
+Löschen Sie nur, wenn Sie jede Frage mit Ja beantworten:
 
-Quelle: [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Home Fires](https://www.ready.gov/home-fires)
-
-## Wann Sie löschen und wann nicht
-
-Löschen Sie nur, wenn Sie alle diese Fragen mit Ja beantworten:
-
-- Wissen alle im Haus, dass es brennt, und gehen alle nach draußen?
-- Ist die Feuerwehr verständigt oder tut das gerade jemand? Rufen Sie 112 an. Gelingt der Anruf nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-- Ist das Feuer klein und auf einen Gegenstand begrenzt, etwa eine Pfanne oder einen Papierkorb?
+- Wissen alle im Haus Bescheid und gehen alle nach draußen?
+- Ist das Feuer klein und auf einen einzigen Gegenstand begrenzt?
 - Können Sie ohne Rauch atmen?
-- Haben Sie einen freien Ausgang im Rücken?
-- Haben Sie das richtige Löschmittel und wissen Sie, wie es funktioniert?
+- Ist der Ausgang hinter Ihnen frei?
+- Haben Sie das richtige Löschmittel in der Hand?
 
-**Gehen Sie sofort** bei einem einzigen Nein, bei Feuer in Decke, Wand oder Dach, bei einem brennenden Akku, bei Gasflaschen in der Nähe oder wenn das Feuer nach einem Löscher nicht aus ist. Ziehen Sie die Tür hinter sich zu und gehen Sie nicht zurück.
+**Gehen Sie sofort** bei einem einzigen Nein, und immer bei
 
-Quelle: [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Portland Fire & Rescue: Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
+- Feuer in Decke, Wand oder Dach;
+- einem brennenden Akku;
+- einer Gasflasche im Raum oder brennendem Gas: Lassen Sie das Feuer brennen und schließen Sie den Gashahn nur, wenn Sie ihn gefahrlos erreichen;
+- einem Feuerlöscher, der leer ist, während es noch brennt.
 
-## Welcher Löscher für welchen Brand
+Das gilt auch, wenn keine Feuerwehr kommt. Ein Haus können Sie verlieren, sich selbst nicht.
 
-Die Buchstaben auf dem Etikett sagen, wofür ein Gerät dient.
+Quelle: [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Portland Fire & Rescue: Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
 
-| Klasse | Was brennt | Geeignet |
+## Löschen mit dem, was Sie haben
+
+| Was brennt | Benutzen | Nie |
 | --- | --- | --- |
-| A | feste Stoffe: Holz, Papier, Textilien | Wasser, Schaum, ABC-Pulver |
-| B | Flüssigkeiten: Benzin, Farbe, Heizöl | Schaum, Pulver, CO₂ |
-| C | Gas | Pulver, aber schließen Sie zuerst den Gashahn |
-| D | Metalle | Spezialpulver, Arbeit für die Feuerwehr |
-| F | Frittieröl und Fett | Deckel, Löschdecke oder ein Gerät der Klasse F |
-
-Elektrizität hat keinen Buchstaben. Ein Symbol auf dem Etikett zeigt, ob und bis zu welcher Spannung Sie das Gerät an Strom führenden Teilen benutzen dürfen. Schalten Sie immer zuerst den Strom ab, wenn das geht. Wasser und einen Löschschlauch verwenden Sie nie bei Strom oder brennender Flüssigkeit.
-
-**Was Sie kaufen**
-
-- **Beste Wahl für das Haus:** ein Schaumlöscher mit 6 Liter im Flur, beim Ausgang, dazu eine Löschdecke in der Küche. Schaum macht weniger Schaden und Sie sehen weiter, wohin Sie gehen.
-- **Gute Wahl, vor allem für Garage und Auto:** ein Pulverlöscher. Pulver löscht fast alles, aber in der Wolke sehen und atmen Sie schlecht und es greift Geräte an.
-- **CO₂** passt zu elektrischen Geräten. In einem kleinen Raum verdrängt es den Sauerstoff. Halten Sie das Gerät nur am Handgriff: Das Gas ist −78 °C kalt.
-
-Achten Sie auf den Vermerk EN 3 und ein belgisches Prüfzeichen. Lassen Sie das Gerät jedes Jahr prüfen und kontrollieren Sie selbst jeden Monat, ob die Plombe heil ist und der Zeiger im grünen Bereich steht. Hängen Sie es sichtbar auf, nahe einem Ausgang und nie über dem Herd.
-
-Quelle: [ANPI: Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1) · [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Einen Feuerlöscher benutzen
-
-Ein Löscher ist schnell leer: oft nach 8 bis 30 Sekunden. Sehen Sie sich die Bilder auf dem Etikett jetzt an, nicht wenn es brennt.
-
-1. Nehmen Sie den Löscher mit an eine Stelle, an der der Ausgang hinter Ihnen liegt. Draußen stehen Sie mit dem Wind im Rücken.
-2. Halten Sie ihn aufrecht und ziehen Sie den Stift heraus.
-3. Geben Sie aus sicherer Entfernung einen kurzen Probestoß.
-4. Stellen Sie sich bei Pulver in 3 bis 4 m Abstand auf, bei CO₂ in 1,5 bis 2 m.
-5. Bücken Sie sich und zielen Sie auf den unteren Rand der Flammen, nicht auf die Flammen selbst.
-6. Drücken Sie und bewegen Sie von links nach rechts. Feste Stoffe: kurze Stöße. Flüssigkeiten: eine ununterbrochene Wolke, ohne die Flüssigkeit wegzuspritzen.
-7. Ist das Feuer aus, gehen Sie rückwärts weg und beobachten Sie weiter. Es kann wieder aufflammen.
-8. Ist das Gerät leer und brennt es noch, gehen Sie und schließen Sie die Tür.
-9. Lassen Sie die Feuerwehr immer prüfen, ob das Feuer wirklich aus ist, und lassen Sie das Gerät füllen, auch nach kurzem Gebrauch.
-
-Quelle: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Portland Fire & Rescue: Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Ohne Feuerlöscher
-
-- **Feste Stoffe** (Papier, Holz, Textilien): Wasser aus Eimer, Gartenschlauch oder Gießkanne oder ein nasser Wischlappen. Zuerst den Strom aus.
-- **Kleine brennende Flüssigkeit im Freien:** Sand oder Erde darauf schaufeln.
-- **Kerze oder Aschenbecher:** einen Topf oder Metalldeckel darüber.
-- **Schornsteinbrand:** Schließen Sie die Luftzufuhr des Ofens, ersticken Sie das Feuer im Ofen mit Sand, gießen Sie nie Wasser in den Schornstein, gehen Sie nach draußen und rufen Sie 112 an. Gelingt der Anruf nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-
-Stellen Sie beim Kochen oder Heizen mit Feuer immer vorher einen Eimer Wasser oder Sand bereit, neben einem Deckel.
-
-Quelle: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Küchenbrand
+| Papier, Holz, Textilien, Matratze | Wasser aus Eimer oder Gießkanne, nasse Wischlappen oder Decken | |
+| Fett oder Öl in einer Pfanne | Deckel, Backblech oder Löschdecke | Wasser |
+| Kerze, Aschenbecher | Metalldeckel oder umgedrehter Topf | Wasser auf geschmolzenem Wachs |
+| Benzin, Petroleum, Alkohol | Pulver- oder Schaumlöscher; draußen Sand oder Erde | Wasser |
+| Elektrisches Gerät | zuerst den Strom aus, dann löschen | Wasser, solange Strom darauf ist |
+| Schornstein | Sand oder Salz in den Ofen | Wasser |
+| Akku | nicht selbst löschen, nach draußen | |
 
 **Pfanne oder Fritteuse mit brennendem Fett**
 
-1. Nehmen Sie nie Wasser: Das Fett spritzt wie ein Feuerball heraus.
-2. Beste Wahl: Schieben Sie einen passenden Deckel oder ein Backblech von sich weg über die Pfanne. Schalten Sie den Herd aus.
-3. Gute Wahl: eine Löschdecke. Wickeln Sie den oberen Rand um Ihre Hände, halten Sie die Decke vor den Körper und legen Sie sie ruhig über die Pfanne, bis keine Luft mehr dazukommt. Schalten Sie den Herd aus.
-4. Lassen Sie alles mindestens 30 Minuten liegen. Schauen Sie nicht nach, ob es aus ist: Frische Luft entzündet das Fett wieder.
-5. Bewegen Sie die Pfanne nicht.
-6. Gelingt es nicht sofort, gehen Sie nach draußen und schließen Sie die Tür.
+1. Schieben Sie einen passenden Deckel oder ein Backblech von sich weg über die Pfanne. Schalten Sie den Herd aus.
+2. Kein Deckel: Nehmen Sie eine Löschdecke. Wickeln Sie den Rand um Ihre Hände, halten Sie die Decke vor den Körper und legen Sie sie ruhig über die Pfanne, bis keine Luft mehr dazukommt.
+3. Lassen Sie alles mindestens 30 Minuten liegen. Heben Sie den Deckel nicht an, um nachzusehen: Frische Luft entzündet das Fett wieder.
+4. Bewegen Sie die Pfanne nicht.
+5. Gelingt es nicht sofort, gehen Sie nach draußen und schließen Sie die Tür.
 
-Nicht jede Löschdecke hält einem großen Fettbrand stand. In einem Test von 11 Decken fingen 4 selbst Feuer. Vertrauen Sie bei einer vollen Fritteuse deshalb eher auf einen Deckel und gehen Sie weg, wenn die Flammen groß sind.
+Eine Löschdecke hält nicht jedem großen Fettbrand stand: In einem Test von 11 Decken fingen 4 selbst Feuer. Ein Deckel ist zuverlässiger.
 
-**Backofen oder Mikrowelle:** Lassen Sie die Tür zu und schalten Sie den Strom ab.
+**Kleidung brennt**
 
-**Vorbeugen:** Bleiben Sie beim Herd, halten Sie Handtücher und Verpackungen vom Feuer fern und drehen Sie Stiele nach innen.
+- Sie selbst: Bleiben Sie stehen, lassen Sie sich fallen, halten Sie die Hände vor das Gesicht und rollen Sie hin und her, bis die Flammen aus sind. Laufen Sie nicht.
+- Jemand anderes: Legen Sie die Person hin und ersticken Sie die Flammen mit einer Decke aus Wolle oder Baumwolle oder einer dicken Jacke. Wasser geht auch. Eine synthetische Decke schmilzt.
+- Kühlen Sie die Brandwunde danach 20 Minuten mit lauwarmem, sanft fließendem Wasser. Siehe [Brandwunden](/de/app/eerste-hulp/07-brandwonden/).
 
-Quelle: [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [NVWA: Factsheet Blusdekens](https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf) · [U.S. Fire Administration: cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/)
+**Schornsteinbrand**
 
-## Lithium-Akkus
+Sie hören ein dröhnendes oder saugendes Geräusch, aus dem Schornstein kommen Flammen oder Funken und das Rohr kann zittern.
 
-Ein brennender Lithium-Akku erhitzt sich selbst weiter, gibt giftigen Rauch ab und kann nach dem Löschen erneut zünden.
+1. Schicken Sie alle nach draußen und lassen Sie jemanden Hilfe holen.
+2. Löschen Sie das Feuer im Ofen mit Sand oder Salz. Schließen Sie danach die Klappe des Schornsteins und die Luftzufuhr.
+3. Räumen Sie Teppiche, Möbel und Holz vom Ofen weg.
+4. Gießen Sie kein Wasser in den Schornstein oder den Ofen: Der Dampf kann den Schornstein bersten lassen.
+5. Fühlen Sie auf jeder Etage und auf dem Dachboden an der Wand entlang des Schornsteins, solange kein Rauch da ist. Wird eine Stelle heiß oder sehen Sie Rauch, gehen Sie nach draußen.
+6. Benutzen Sie den Ofen nicht mehr, bis der Schornstein geprüft ist.
 
-**Sicher benutzen**
+Quelle: [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [NVWA: Factsheet Blusdekens](https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf) · [U.S. Fire Administration: cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/) · [Speel niet met vuur: Schouwbrand](https://speelnietmetvuur.be/schouwbrand/) · [Portland Fire & Rescue: chimney and wood stove safety](https://www.portland.gov/fire/your-safety/chimney-and-wood-stove-safety) · [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
-- Laden Sie mit dem Originalladegerät, auf einer harten, nicht brennbaren Unterlage, während Sie wach und zu Hause sind. Ziehen Sie das Ladegerät ab, wenn der Akku voll ist.
-- Laden Sie Fahrräder, Roller und große Akkus nicht im Flur oder auf der Treppe: Das ist Ihr Fluchtweg. Bester Platz: ein Abstellraum oder eine Garage, getrennt von den Schlafzimmern, mit Rauchmelder.
-- Laden Sie keinen Akku, der gefallen, aufgebläht, nass oder heiß ist. Legen Sie ihn nach draußen, weg vom Haus, und bringen Sie ihn zu einer Sammelstelle.
-- Laden Sie wenig benutzte Akkus alle drei Monate nach und lagern Sie sie kühl und trocken.
-- Ein Heimspeicher gehört in einen eigenen Raum mit Rauchmelder, nicht in den Wohnraum und nicht auf den Fluchtweg.
+## Einen Feuerlöscher benutzen
 
-**Rauch, Zischen, Aufblähen oder ein seltsamer Geruch**
+Ein Feuerlöscher ist nach 8 bis 30 Sekunden leer. Lesen Sie schon jetzt, was auf dem Etikett steht.
 
-1. Berühren Sie den Akku nicht und atmen Sie den Rauch nicht ein.
-2. Warnen Sie alle, gehen Sie nach draußen und schließen Sie die Tür.
-3. Rufen Sie 112 an und sagen Sie, dass es um einen Lithium-Akku geht. Gelingt der Anruf nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-4. Gehen Sie nicht zurück, auch wenn das Feuer aus zu sein scheint.
+1. Stellen Sie sich so hin, dass der Ausgang hinter Ihnen liegt. Draußen stehen Sie mit dem Wind im Rücken.
+2. Halten Sie ihn aufrecht und ziehen Sie den Stift heraus.
+3. Bleiben Sie bei Pulver auf 3 bis 4 m Abstand, bei CO₂ auf 1,5 bis 2 m. Halten Sie einen CO₂-Löscher nur am Handgriff: Das Gas ist −78 °C kalt.
+4. Bücken Sie sich und zielen Sie auf den unteren Rand der Flammen.
+5. Drücken Sie und bewegen Sie von links nach rechts. Feste Stoffe: kurze Stöße. Flüssigkeiten: eine einzige ununterbrochene Wolke.
+6. Ist das Feuer aus, gehen Sie rückwärts weg und beobachten Sie weiter.
+7. Ist der Löscher leer und brennt es noch, gehen Sie und schließen Sie die Tür.
 
-Ein kleines Gerät wie ein Handy, das zu rauchen beginnt und das Sie gefahrlos wegschieben können, schieben Sie mit einer Schaufel oder Zange nach draußen auf Stein oder Fliesen.
+| Buchstabe auf dem Etikett | Für |
+| --- | --- |
+| A | feste Stoffe: Holz, Papier, Textilien |
+| B | Flüssigkeiten: Benzin, Farbe, Heizöl |
+| C | Gas, nach dem Schließen des Hahns |
+| F | Frittieröl und Fett |
+
+Quelle: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Portland Fire & Rescue: Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [ANPI: Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1)
+
+## Sie können nicht nach draußen
+
+1. Fühlen Sie an Tür und Klinke, bevor Sie öffnen. Sind sie heiß oder kommt Rauch durch, lassen Sie die Tür zu und nehmen Sie einen anderen Ausweg.
+2. Gibt es keinen anderen Ausweg, gehen Sie in einen Raum ohne Rauch, am besten mit einem Fenster zur Straße. Schließen Sie alle Türen zwischen sich und dem Feuer.
+3. Stopfen Sie nasse Tücher oder Kleidung in die Ritzen der Tür und in die Lüftungsgitter.
+4. Öffnen Sie das Fenster. Winken Sie mit einem hellen Tuch oder einer Taschenlampe, rufen Sie und bleiben Sie am Fenster.
+5. Rufen Sie die 112 an, wenn das geht, und sagen Sie, wo Sie sind.
+
+Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/)
+
+## Draußen, ohne Telefon
+
+1. **Zählen Sie alle** am vereinbarten Platz. Fehlt jemand, gehen Sie nicht selbst hinein. Sagen Sie es sofort denen, die zu Hilfe kommen.
+2. **Schicken Sie zwei Personen Hilfe holen:** eine zur nächsten Feuerwache, eine zu den Nachbarn. Die Karte in der App zeigt Feuerwachen mit Am nächsten.
+3. **Warnen Sie die Nachbarn** links, rechts und hinter Ihnen, und in einem Wohnhaus alle über und neben Ihnen. Sie müssen nach draußen oder sich bereithalten.
+4. **Stellen Sie Gas und Strom ab**, nur wenn Sie von außen gefahrlos herankommen.
+5. **Schützen Sie die Nachbarhäuser.** Schließen Sie dort Fenster, Türen und Rollläden und räumen Sie Holz, Planen und Mülltonnen von der Fassade weg. Halten Sie Eimer mit Wasser und nasse Wischlappen für Funken bereit.
+6. **Bleiben Sie aus dem Rauch** und weit weg von der Fassade: Sie kann umstürzen.
+7. **Halten Sie alle warm.** Versorgen Sie Brandwunden. Hat jemand Rauch eingeatmet und hustet, ist kurzatmig oder benommen, bringen Sie die Person in ein Krankenhaus.
+
+Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging)
+
+## Wenn das Feuer aus ist
+
+- **Feuer kann wieder aufflammen**, auch nach Stunden. Ziehen Sie verbrannte Matratzen, Sessel und Kissen auseinander, machen Sie sie durch und durch nass und legen Sie sie nach draußen, weg vom Haus.
+- Schauen und fühlen Sie regelmäßig, ob es noch Rauch oder Hitze gibt, auch nachts. Lassen Sie immer jemanden wach bleiben.
+- Lüften Sie, bis der Rauch weg ist. Schlafen Sie in der ersten Nacht nicht in dem Raum, in dem es gebrannt hat.
+- Haben Decke, Boden oder eine Wand gebrannt, gehen Sie nicht mehr hinein. Das Haus kann einstürzen.
+- Schalten Sie Strom und Gas nicht selbst wieder ein, wenn Leitungen oder Kabel im Feuer waren.
+- Werfen Sie Lebensmittel und Medikamente weg, die in der Hitze oder im Rauch lagen.
+- Füllen Sie Eimer und Löschmittel sofort wieder auf.
+
+Quelle: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration: After the Fire](https://www.usfa.fema.gov/downloads/pdf/publications/fa_46.pdf) · [Ready.gov: Home Fires](https://www.ready.gov/home-fires)
+
+## Kochen ohne Brand
+
+- Kochen Sie wenn möglich draußen, auf einem ebenen, nicht brennbaren Untergrund, mindestens 3 Meter von Fassade, Zaun und überhängenden Ästen entfernt.
+- Kochen Sie drinnen mit einem Gerät, das dafür gemacht ist, stellen Sie es fest auf Stein oder Metall, weg von Vorhängen, und lüften Sie. Siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
+- Bleiben Sie dabei, solange das Feuer brennt. Drehen Sie Stiele nach innen, krempeln Sie die Ärmel hoch und binden Sie lange Haare zusammen.
+- Legen Sie vor dem Beginn einen passenden Deckel neben das Feuer und stellen Sie einen Eimer Wasser bereit.
+- Halten Sie Kinder und Tiere auf 1 Meter Abstand.
+- Frittieren Sie nicht auf einem Campingkocher oder Holzfeuer.
+- Wechseln Sie eine Gasflasche draußen, wenn alle Flammen aus sind. Lagern Sie keine Gasflaschen im Keller.
+
+Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration: cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+
+## Heizen und Kerzen ohne Brand
+
+- **1 Meter frei** rund um jeden Ofen und Kamin. Keine Wäsche, kein Holz, kein Sessel und kein Kinderbett innerhalb dieses Meters.
+- **30 cm frei** rund um jede Kerze. Stellen Sie sie in einen schweren Halter auf Stein, Metall oder einen Teller. Nicht in Schlafzimmern.
+- **Alles aus**, wenn Sie den Raum verlassen oder schlafen gehen.
+- **Asche** kommt in einen Metalleimer mit Deckel, draußen auf Stein, mindestens 3 Meter vom Haus entfernt. Nie in einen Karton, eine Plastiktüte oder eine Mülltonne.
+- **Holz** trocknen Sie nicht neben dem Ofen: Es kann Feuer fangen.
+- **Brennstoff** füllen Sie draußen nach, bei kaltem Ofen. Gießen Sie nie Benzin, Petroleum oder Alkohol auf ein Feuer.
+- **Schalten Sie elektrische Wärmegeräte aus**, sobald der Strom ausfällt. Sonst springen sie an, während niemand hinsieht.
+
+Sicheres Heizen und CO stehen in [Warm bleiben ohne Heizung](/de/app/gids/warmte-en-koelte/).
+
+Quelle: [U.S. Fire Administration: heating fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) · [U.S. Fire Administration: candle fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/) · [U.S. Fire Administration: fireplace and wood stove safety](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
+
+## Akkus
+
+Ein brennender Lithium-Akku erhitzt sich selbst, gibt giftigen Rauch ab und kann sich nach dem Löschen wieder entzünden.
+
+- Laden Sie tagsüber, während Sie dabei sind, auf Stein oder Fliesen und mit dem richtigen Ladegerät. Nicht auf dem Bett, im Flur oder auf der Treppe.
+- Laden Sie keinen Akku, der gefallen, aufgebläht, nass oder heiß ist. Legen Sie ihn nach draußen, weg vom Haus.
+
+**Rauch, Zischen oder ein seltsamer Geruch:** Berühren Sie den Akku nicht, atmen Sie den Rauch nicht ein, bringen Sie alle nach draußen und schließen Sie die Tür. Gehen Sie nicht zurück, auch wenn das Feuer aus zu sein scheint. Nur ein kleines Gerät, etwa ein Handy, das gerade erst zu rauchen beginnt und das Sie gefahrlos wegschieben können, schieben Sie mit einer Schaufel nach draußen auf Stein.
 
 Quelle: [NIPV: Thuisbatterijen en brandveiligheid](https://nipv.nl/wp-content/uploads/2025/02/20241210-NIPV-Thuisbatterijen-en-brandveiligheid.pdf) · [Kassa: Veilig omgaan met je oplaadbare accu](https://www.bnnvara.nl/kassa/artikelen/voorkom-brand-in-huis-zo-ga-je-veilig-om-met-je-oplaadbare-accu) · [ANWB: Fietsaccu's en veiligheid](https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid)
 
-## Kleidung brennt
+## Heute bereitstellen
 
-**Sie selbst:** Bleiben Sie stehen, lassen Sie sich fallen, bedecken Sie das Gesicht mit den Händen und rollen Sie hin und her, bis die Flammen aus sind. Laufen Sie nicht: Das facht das Feuer an.
+- [ ] Ein Eimer Wasser oder Sand bei jedem Feuer. Regenwasser oder gebrauchtes Waschwasser ist gut.
+- [ ] Ein Deckel neben der Kochstelle und eine Löschdecke in der Küche.
+- [ ] Ein Feuerlöscher beim Ausgang. Ein Schaumlöscher mit 6 Liter passt zu den meisten Bränden im Haus. Pulver löscht fast alles, aber in der Wolke sehen und atmen Sie schlecht.
+- [ ] Ein Rauchmelder auf jeder Etage, im Flur und in jedem Schlafzimmer. Drücken Sie jeden Monat die Testtaste, vor allem wenn der Strom ausfällt: Ein Melder am Stromnetz läuft dann mit seiner Reservebatterie. Ersetzen Sie ihn nach 10 Jahren.
+- [ ] Ohne Rauchmelder hält ein Erwachsener Wache, solange etwas brennt.
+- [ ] Zwei Auswege aus jedem Raum, ein freier Flur, der Schlüssel neben der Tür und eine Taschenlampe neben jedem Bett.
+- [ ] Ein Sammelplatz draußen, den alle kennen, auch die Kinder.
+- [ ] Eine Absprache mit den Nachbarn: wer Hilfe holt, wer Menschen hilft, die schlecht zu Fuß sind, was das Zeichen für Feuer ist.
+- [ ] Nachts alle Innentüren zu.
+- [ ] Der Schornstein in diesem Jahr gekehrt.
 
-**Jemand anderes:** Legen Sie die Person auf den Boden und ersticken Sie die Flammen mit einer Löschdecke, einer Wolldecke oder einer dicken Jacke, vom Kopf zu den Füßen. Wasser geht auch. Synthetische Decken schmelzen: Verwenden Sie sie nicht.
+Üben Sie einmal im Dunkeln, wie Sie nach draußen kommen.
 
-**Danach:** Kühlen Sie die Brandwunde 20 Minuten mit lauwarmem, sanft fließendem Wasser von etwa 20 °C. Ziehen Sie Kleidung aus, die nicht festklebt. Kühlen Sie nur die Wunde, damit die Person nicht unterkühlt. Mehr: [Verbrennungen](/de/app/eerste-hulp/).
-
-Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur: Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
-
-## Checkliste
-
-- [ ] Rauchmelder auf jeder Etage, jeden Monat getestet, jünger als 10 Jahre.
-- [ ] Fluchtplan mit zwei Auswegen pro Raum und einem Sammelpunkt.
-- [ ] Schaumlöscher beim Ausgang, jährlich geprüft.
-- [ ] Löschdecke in der Küche, passender Deckel neben dem Herd.
-- [ ] Alle haben das Etikett des Löschers gelesen.
-- [ ] Fester Ladeplatz für Akkus, nicht auf dem Fluchtweg.
-- [ ] Schornstein jedes Jahr gekehrt.
-- [ ] Eimer Wasser oder Sand bereit beim Kochen und Heizen mit Feuer.
-
-Quelle: [Speel niet met vuur: Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
+Quelle: [Speel niet met vuur: Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Speel niet met vuur: Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [ANPI: Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1) · [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Ready.gov: Home Fires](https://www.ready.gov/home-fires)

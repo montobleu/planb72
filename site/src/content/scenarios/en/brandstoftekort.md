@@ -1,165 +1,138 @@
 ---
 titel: "Fuel and gas shortage"
 volgorde: 31
-kort: "There is too little petrol, diesel, heating oil or natural gas for driving and heating."
+kort: "There is little or no petrol, diesel, heating oil or natural gas. Rationing what you have, staying warm, cooking and getting around without it."
 stappen:
-  - "Decide what is really necessary: work, care, school, food. Cancel the other trips."
-  - "Keep a reserve in your tank for an emergency trip to a doctor or hospital."
-  - "Share cars, use a bicycle or public transport and drive at least 10 km per hour slower on the motorway."
-  - "Turn the thermostat down, heat one room and use less hot water."
-  - "Save electricity too: part of it is made with gas."
-  - "Only heat with appliances made for indoor use, with a flue and a CO alarm."
-  - "If a CO alarm goes off, go outside and call 112. If that does not work, have someone else call or ask for help nearby (see Emergency numbers, If you cannot call). If you smell gas, also go outside and follow the gas leak card."
+  - "Count what you have: tank, jerrycans, heating oil, gas bottles, wood. Divide by the number of weeks you want to last."
+  - "Keep a reserve in your car for one emergency trip to a doctor or hospital and do not touch it."
+  - "Cancel every trip that is not necessary. Walk, cycle or share one car with more people."
+  - "Heat one room and live there together. Cook once a day for several families."
+  - "Only heat with an appliance made for indoor use, with fresh air and a CO alarm."
+  - "If the gas fails, close the valve at the meter and switch off all gas appliances."
+  - "Headache or dizziness near a fire, or a smell of gas: go outside with everyone. Call 112 from outside. If that does not work, get help nearby (see Emergency numbers, If you cannot call)."
 niet:
-  - "Do not hoard fuel or store it in a house, cellar or flat."
-  - "Do not heat with a gas hob, oven, barbecue or generator."
+  - "Do not hoard fuel and do not store fuel in a house, cellar or flat."
+  - "Do not heat with a gas cooker, oven, barbecue or generator."
   - "Do not siphon fuel by mouth."
   - "Do not put any fuel in your stove or boiler other than the one it was made for."
-  - "Do not open or repair the network operator's gas meter or valve yourself."
 status: concept
-vertaling: machine
-origineel_datum: "2026-12-26"
 datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: failure of the oil supply"
-    url: https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply
-  - naam: "National Crisis Center: failure of the natural gas supply"
-    url: https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply
-  - naam: "National Crisis Center: an emergency kit at home"
-    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
-  - naam: "Ready.gov: power outages"
-    url: https://www.ready.gov/power-outages
-  - naam: "112.be: Frequently asked questions"
-    url: https://112.be/en/frequently-asked-questions
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie"
+  - naam: "National Crisis Center: Disruption of natural gas supply"
+    url: "https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply"
+  - naam: "Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek"
+    url: "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur"
+  - naam: "National Crisis Center: A plan for people who need extra help"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help"
   - naam: "IEA: 10-Point Plan to Cut Oil Use"
-    url: https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use
-  - naam: "National Crisis Center: a plan in your neighbourhood"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club
+    url: "https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use"
+  - naam: "National Crisis Center: Cold wave"
+    url: "https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave"
+  - naam: "National Crisis Center: A plan for your neighbourhood or association"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CPSC: Portable Generator Hazards"
+    url: "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf"
+  - naam: "EPA Burn Wise: best wood-burning practices"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+  - naam: "Energimyndigheten: keeping a house warm in a power cut"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "National Crisis Center: a plan for animals"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/animals
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/animals"
+  - naam: "Poison Centre: brochure Preventing CO poisoning"
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
+  - naam: "National Crisis Center: An emergency kit at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-## Recognise
+## What stops working
 
-- **Oil:** filling stations have run out or sell limited quantities. Heating oil is delivered later. Belgium has a compulsory security stock that can cover the first needs.
-- **Natural gas:** the authorities ask people to use less and can declare an alarm phase or emergency. Households and care are protected for as long as possible.
-- **Effect on electricity:** less gas can also mean less electricity. Allow for [Power cut](/en/app/wat-nu/stroomuitval/).
-- **Effect on shops:** fewer lorries are running. See [Food shortage and empty shops](/en/app/wat-nu/voedseltekort/).
+- **Oil.** Filling stations are empty or sell small quantities. Heating oil is delivered later or not at all. Fewer lorries are running, so shops become emptier: see [food shortage](/en/app/wat-nu/voedseltekort/).
+- **Natural gas.** The pressure drops or fails. Homes and care are protected for as long as possible.
+- **Electricity.** Part of it is made with gas. Less gas can also mean a [power cut](/en/app/wat-nu/stroomuitval/).
+- **Transport.** Buses, home care and home deliveries run less often.
 
-Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
+Source: [National Crisis Center: failure of the oil supply](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
 
-## Prepare
+## First hours
 
-- Have your car and boiler serviced. Poor maintenance costs fuel.
-- Order heating oil before winter, not when the tank is almost empty.
-- Fill up when the tank is half empty. That way you always have a reserve, without hoarding.
-- Keep your bicycle ready to ride, with lights, bags and a repair kit.
-- Write down who you can share lifts with and who needs you.
-- Seal draughts, insulate pipes and keep blankets and warm clothing ready.
+1. **Measure your supply.** Dip the oil tank, weigh gas bottles (the empty weight is on the bottle), check how full the car is.
+2. **Turn the thermostat down**, lowest in empty rooms, but do not let pipes freeze.
+3. **Arrange what cannot wait:** medicines, care at home, dialysis. Agree now who will drive.
+4. **Pump up the bicycle tyres** and get lights and bags ready. See [vehicle and bicycle](/en/app/gids/voertuig-en-fiets/).
 
-Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
+**If the gas fails completely**
 
-## During
+1. Switch off the boiler, cooker and all other gas appliances.
+2. Close the gas valve at the meter. When the pressure returns, gas could otherwise flow out of an open appliance.
+3. Only open it again when the network operator says you may: see [shutting off gas, water and electricity](/en/app/gids/huis-afsluiten/).
 
-### At home
+Source: [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: failure of the oil supply](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [National Crisis Center: A plan for people who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help)
 
-| Choice | Heating with little fuel |
-|---|---|
-| Best | Thermostat lower, heat one room, doors closed, warm clothing in layers |
-| Good | A wood or pellet stove with a swept chimney and a CO alarm |
-| Good | An economical electric appliance in one room, as long as there is power |
-| Emergency solution | Sleep together in one small room, with blankets, hot-water bottles and a tent or canopy over the bed, or go to neighbours or a heated public building |
+## First days
 
-- Turn the thermostat down at night and in empty rooms, but do not let pipes freeze.
-- Take shorter showers and wash at a low temperature. Dry laundry on a line.
-- Cook with a lid and for several days at once.
-- Air the home briefly every day. You need that even when you heat very little.
+**Heating and cooking with little**
 
-For more ways without heating: [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/). For cold and hypothermia: [Cold wave](/en/app/wat-nu/kou/).
+- Live in one room with the doors closed and wear layers. How to go about it is covered in [staying warm without heating](/en/app/gids/warmte-en-koelte/).
+- Air the home for 10 minutes every day, even if you heat very little.
+- Cook with a lid, for more people at once, and let food finish cooking in a box with blankets: see [cooking without electricity](/en/app/gids/koken-zonder-stroom/).
+- Wash with a bowl of warm water and a flannel. Wash clothes cold and dry them on a line.
 
-**If the gas fails completely.** Switch off the boiler and all gas appliances and close the gas valve at the meter. Otherwise gas can flow from an open appliance when the pressure returns. Only switch appliances back on when the network operator says you may. If you smell gas, follow [Shutting off gas, water and electricity and turning them back on](/en/app/gids/huis-afsluiten/).
+**Getting around**
 
-**If the power or network fails.** Most boilers and pellet stoves do not work without power. A generator always stands outside, far from windows and doors. If you cannot get through to 112, try another phone or another place, or have others call. If 112 cannot be reached but other calls work, try 101. If no calls work at all, help together with the people nearby, or get help at the nearest police station, fire station or hospital (see Emergency numbers, If you cannot call).
+| Distance | Best choice |
+| --- | --- |
+| Up to 3 km | on foot, with a rucksack or wheelbarrow |
+| Up to 15 km | by bicycle, with bags or a trailer |
+| Further | together in one car, once a week, with a list for the whole street |
 
-Source: [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [Ready.gov: power outages](https://www.ready.gov/power-outages) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
+- Drive slowly: at least 10 km per hour slower on the motorway. Accelerate gently, brake early and switch off the engine when stationary.
+- Take the roof box and heavy items out of the car and keep the tyres at the right pressure.
+- Take cash, water and a torch with you. Pumps and payment terminals can fail.
+- At the pump: engine off, no smoking, and fill only the tank or an approved jerrycan.
 
-### Outdoors or on the move
+Source: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [National Crisis Center: failure of the oil supply](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: Cold wave](https://crisiscenter.be/en/risks-belgium/natural-risks/cold-wave)
 
-- Leave earlier and plan a second route on foot or by bicycle. Buses and trains are fuller.
-- Take water, rainwear, a torch and cash: charging points, pumps and payment terminals can fail.
+## Longer than three days
 
-Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
+**Ration per week, not per day.** Worked example: there are 30 litres in the tank and the car uses 6 litres per 100 km. Keep 10 litres aside for an emergency trip. With the other 20 litres you can drive about 330 km. Over 8 weeks that is just over 40 km per week.
 
-### In the car
+- **Share with the street.** One car drives, the other tanks are the reserve. Write down who contributed what.
+- **Set up a rota** for water, food and care, so that two half-empty cars are never on the road.
+- **Store fuel outside** in an approved, closed jerrycan, in the shade, away from fire, the house and children. Never use petrol to light a fire.
+- **Switch to wood** if you have a stove with a clear chimney. Only dry, untreated wood.
+- **Keep the generator for what is really necessary**, in one session a day: see [light and energy](/en/app/gids/licht-en-energie/).
 
-| Choice | Getting around |
-|---|---|
-| Best | Do not drive: work from home, walk, cycle |
-| Good | Public transport, or share a full car |
-| Emergency solution | Drive only for care and food, slowly, by the shortest safe route |
+Source: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [National Crisis Center: A plan for your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf) · [EPA Burn Wise: best wood-burning practices](https://www.epa.gov/burnwise/best-wood-burning-practices)
 
-- Accelerate gently, brake early and switch off the engine when stationary.
-- Take the roof box and heavy items out of the car.
-- Combine shopping in one trip and bring things back for neighbours.
-- At the pump: engine off, no smoking, and fill only the tank or an approved jerrycan as shown on the sign.
-- If you break down, follow the steps for breakdowns in [Vehicle and bicycle](/en/app/gids/voertuig-en-fiets/).
+## Who needs extra help
 
-Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
+- **Older people, babies and sick people** need more warmth, at least 18 °C in their room. If that is not possible, have them stay somewhere that is warm.
+- **Care at home or dialysis:** find two people now who can drive if the usual transport fails.
+- **Oxygen or another device that needs power:** see [medication and care](/en/app/gids/medicatie-en-zorg/).
+- **Animals:** have feed for at least a week and collect it together with others.
 
-### At work or at school
+Source: [Energimyndigheten: keeping a house warm in a power cut](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [National Crisis Center: A plan for people who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help) · [National Crisis Center: A plan for your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals)
 
-- Let those who can work from home, up to three days a week or more. Put meetings on the same day.
-- List the tasks that must continue and who has to drive for them.
-- Close rooms you do not use and bring people together in the warmest spaces.
+## When it is over
 
-Source: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
+1. Fill up and order normal quantities, so that there is enough for everyone.
+2. Open the gas according to the rules and switch appliances on one by one.
+3. If a gas appliance gives a yellow flame, switch it off until a professional has checked it.
+4. Turn the heating up step by step and check that nothing is leaking.
 
-### Children
+Source: [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: failure of the oil supply](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Poison Centre: brochure Preventing CO poisoning](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-- Dress children in layers and let them play together in the heated room.
-- Take children on foot or by bicycle, in a group with other parents.
+## Preparing in advance
 
-Source: [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
+- Fill up when the tank is half empty and order heating oil before the winter.
+- A bicycle in working order, with lights, bags and a repair kit.
+- Blankets, warm clothing, draught strips and a CO alarm.
+- A list of who can share lifts and who needs you.
 
-### Vulnerable people
-
-- Older people, babies and sick people need more warmth. Do not set the thermostat too low for them and visit every day.
-- If you have home care or dialysis, ask now how transport will continue during a shortage.
-- If you use oxygen or another device that needs power, see [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
-
-Source: [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club)
-
-### Pets and animals
-
-- Have feed for at least a week, so that you need to drive less.
-- Arrange with other keepers to collect feed and bedding together. Keep ventilation in animal housing running.
-
-Source: [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
-
-## Afterwards
-
-1. Fill up and order normal quantities, even when there is enough again.
-2. Have a professional check a gas appliance that starts badly or burns with a yellow flame.
-3. Turn the heating up in steps and check that pipes are not leaking.
-4. Keep the economical habits that worked well. They make the next shortage smaller.
-
-Source: [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply)
-
-## Do not
-
-- Do not hoard fuel or store it in a house, cellar or flat.
-- Do not heat with a gas hob, oven, barbecue or generator.
-- Do not siphon fuel by mouth.
-- Do not put any fuel in your stove or boiler other than the one it was made for.
-- Do not open or repair the network operator's gas meter or valve yourself.
-
-Source: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
-
-## More information
-
-To read beforehand, or when the internet works:
-
-- National Crisis Center: oil disruption and natural gas disruption.
-- [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/) and [Light and energy without mains electricity](/en/app/gids/licht-en-energie/) in this app.
-
-Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
+Source: [National Crisis Center: failure of the oil supply](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)

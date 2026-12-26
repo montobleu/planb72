@@ -1,196 +1,247 @@
 ---
-titel: "Prévenir et éteindre un incendie"
+titel: "Incendie à la maison : éteindre, fuir et prévenir"
 module: techniek
 volgorde: 4
-kort: "Entretenir les détecteurs de fumée, choisir un extincteur et l'utiliser étape par étape, couverture anti-feu et couvercle en cas de feu de cuisine, quand ne pas éteindre mais partir, charger en sécurité les batteries au lithium et que faire si des vêtements brûlent."
+kort: "Ce que vous faites dans les premières minutes quand il y a le feu et que les pompiers ne viendront peut-être pas : quand éteindre vous-même et comment, quand partir, que faire dehors sans téléphone, et comment cuisiner, vous chauffer et brûler des bougies sans incendie."
 status: concept
 datum: "2026-12-26"
-vertaling: machine
-origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov : Home Fires"
     url: "https://www.ready.gov/home-fires"
-  - naam: "U.S. Fire Administration : Fire extinguishers"
-    url: "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
-  - naam: "Speel niet met vuur : Rookmelders"
-    url: "https://speelnietmetvuur.be/rookmelders/"
-  - naam: "Speel niet met vuur : Vluchtplan"
-    url: "https://speelnietmetvuur.be/vluchtplan/"
-  - naam: "Centre de crise National : Évacuer"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer"
-  - naam: "Portland Fire & Rescue : Portable Fire Extinguisher Guide"
-    url: "https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide"
   - naam: "Speel niet met vuur : Brandveiligheid in de keuken"
     url: "https://speelnietmetvuur.be/brandveiligheid-keuken/"
-  - naam: "ANPI : Brandblussers"
-    url: "https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1"
+  - naam: "U.S. Fire Administration : Fire extinguishers"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
+  - naam: "Speel niet met vuur : Vluchtplan"
+    url: "https://speelnietmetvuur.be/vluchtplan/"
+  - naam: "Portland Fire & Rescue : Portable Fire Extinguisher Guide"
+    url: "https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide"
+  - naam: "Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek"
+    url: "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur"
   - naam: "Securex : Blustoestellen en hun gebruik"
     url: "https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf"
   - naam: "NVWA : Factsheet Blusdekens"
     url: "https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf"
   - naam: "U.S. Fire Administration : cooking fire safety"
     url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+  - naam: "Speel niet met vuur: Schouwbrand"
+    url: "https://speelnietmetvuur.be/schouwbrand/"
+  - naam: "Portland Fire & Rescue: chimney and wood stove safety"
+    url: "https://www.portland.gov/fire/your-safety/chimney-and-wood-stove-safety"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "ANPI : Brandblussers"
+    url: "https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1"
+  - naam: "Centre de crise National : Évacuer"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'intoxication au CO"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging"
+  - naam: "U.S. Fire Administration: After the Fire"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fa_46.pdf"
+  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
+  - naam: "U.S. Fire Administration: heating fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+  - naam: "U.S. Fire Administration: candle fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/"
+  - naam: "U.S. Fire Administration: fireplace and wood stove safety"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf"
+  - naam: "Energimyndigheten : garder la chaleur dans une maison"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "NIPV : Thuisbatterijen en brandveiligheid"
     url: "https://nipv.nl/wp-content/uploads/2025/02/20241210-NIPV-Thuisbatterijen-en-brandveiligheid.pdf"
   - naam: "Kassa : Veilig omgaan met je oplaadbare accu"
     url: "https://www.bnnvara.nl/kassa/artikelen/voorkom-brand-in-huis-zo-ga-je-veilig-om-met-je-oplaadbare-accu"
   - naam: "ANWB : Fietsaccu's en veiligheid"
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
+  - naam: "Speel niet met vuur : Rookmelders"
+    url: "https://speelnietmetvuur.be/rookmelders/"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-Ce que vous faites si votre maison brûle se trouve dans la fiche [Prévenir et éteindre un incendie](/fr/app/gids/brandpreventie-en-blussen/). Ce guide porte sur ce que vous préparez à l'avance et sur les quelques minutes où il est encore possible d'éteindre. Pendant une panne de courant, le risque augmente : on utilise des bougies, des réchauds et des chauffages d'appoint, et les pompiers arrivent peut-être plus tard.
+**Il y a le feu. Faites ceci maintenant.**
 
-Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
+1. Criez « au feu » et envoyez tout le monde dehors. Réveillez ceux qui dorment.
+2. **Petit feu limité à un seul objet**, comme une casserole ou une corbeille, et vous pouvez respirer librement : éteignez-le avec ce qui est prêt, la sortie dans votre dos. Si cela ne réussit pas du premier coup, partez.
+3. **Tout le reste :** sortez et fermez chaque porte derrière vous. Une porte fermée retient la fumée jusqu'à 10 minutes de plus.
+4. De la fumée ? Rampez près du sol. C'est là que l'air reste respirable le plus longtemps.
+5. Ne retournez jamais à l'intérieur, pas même pour des affaires ou des animaux.
+6. Appelez le 112 depuis l'extérieur. Si l'appel ne passe pas, faites essayer quelqu'un d'autre ou envoyez quelqu'un à la caserne de pompiers la plus proche. Voir Numéros d'urgence dans l'app, Si l'appel ne passe pas.
 
-## Détecteurs de fumée
+Une petite flamme peut devenir un grand incendie en moins de 30 secondes. Après 2 minutes, le danger est mortel ; après 5 minutes, toute la maison peut brûler. La fumée tue plus de gens que les flammes.
 
-- Placez-en au moins un par étage, dans le couloir menant aux chambres et dans chaque chambre. Dans la cuisine, la salle de bains et le garage, ils donnent de fausses alertes : choisissez-y un détecteur de chaleur.
-- Appuyez chaque mois sur le bouton de test. Si vous n'entendez rien ou si le détecteur émet un bip à chaque minute, remplacez la pile ou l'appareil.
-- Aspirez les ouvertures quelques fois par an et ne peignez jamais un détecteur.
-- Remplacez l'appareil entier après 10 ans. La date figure au dos.
-- Un détecteur sur secteur doit avoir une pile de secours. Testez-le aussi avec le fusible coupé.
-- Une personne sourde ou malentendante choisit un détecteur avec flash et coussin vibrant.
+**Casserole en feu : jamais d'eau.** Faites glisser un couvercle dessus et éteignez le feu de cuisson.
 
-Source : [Speel niet met vuur : Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Ready.gov : Home Fires](https://www.ready.gov/home-fires)
+Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/)
 
-## Plan d'évacuation
+## Éteindre ou partir
 
-1. Dessinez pour chaque pièce deux façons de sortir : la porte et une fenêtre, une terrasse ou un toit plat.
-2. Gardez couloirs et escaliers dégagés. Pas de vélos, de chaussures ni de cartons.
-3. Laissez toujours la clé au même endroit près de la porte, accessible dans le noir.
-4. Convenez d'un point de rassemblement à l'extérieur.
-5. Fermez les portes avant de dormir : une porte fermée retient la fumée et la chaleur.
-6. Exercez-vous deux fois par an, dont une fois dans le noir.
+N'éteignez que si vous répondez oui à chaque question :
 
-Source : [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Ready.gov : Home Fires](https://www.ready.gov/home-fires)
-
-## Quand éteindre et quand ne pas éteindre
-
-N'éteignez que si vous répondez oui à toutes ces questions :
-
-- Tout le monde dans la maison sait-il qu'il y a le feu et tout le monde sort-il ?
-- Les pompiers sont-ils prévenus, ou quelqu'un le fait-il maintenant ? Appelez le 112. Si l'appel ne passe pas, voir Numéros d'urgence dans l'app, Si l'appel ne passe pas.
-- Le feu est-il petit et limité à un seul objet, comme une casserole ou une corbeille ?
+- Tout le monde dans la maison est-il au courant et tout le monde sort-il ?
+- Le feu est-il petit et limité à un seul objet ?
 - Pouvez-vous respirer sans fumée ?
-- Avez-vous une sortie libre derrière vous ?
-- Avez-vous le bon moyen d'extinction et savez-vous comment il fonctionne ?
+- La sortie derrière vous est-elle libre ?
+- Avez-vous le bon moyen d'extinction en main ?
 
-**Partez immédiatement** au premier non, si le feu est dans un plafond, une cloison ou un toit, si une batterie brûle, s'il y a des bouteilles de gaz à proximité, ou si le feu n'est pas éteint après un extincteur. Fermez la porte derrière vous et n'y retournez pas.
+**Partez immédiatement** au premier non, et toujours en cas de
 
-Source : [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Portland Fire & Rescue : Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
+- feu dans un plafond, une cloison ou un toit ;
+- batterie en feu ;
+- bouteille de gaz dans la pièce, ou gaz qui brûle : laissez brûler le feu et ne fermez le robinet de gaz que si vous pouvez l'atteindre sans danger ;
+- extincteur vide alors que le feu brûle encore.
 
-## Quel extincteur pour quel feu
+Même si les pompiers ne viennent pas, cela reste vrai. Vous pouvez perdre une maison, pas votre vie.
 
-Les lettres sur l'étiquette indiquent à quoi sert un appareil.
+Source : [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [Portland Fire & Rescue : Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
 
-| Classe | Ce qui brûle | Convient |
+## Éteindre avec ce que vous avez
+
+| Ce qui brûle | Utilisez | Jamais |
 | --- | --- | --- |
-| A | solides : bois, papier, textile | eau, mousse, poudre ABC |
-| B | liquides : essence, peinture, mazout | mousse, poudre, CO₂ |
-| C | gaz | poudre, mais fermez d'abord le robinet de gaz |
-| D | métaux | poudre spéciale, travail des pompiers |
-| F | huile et graisse de friture | couvercle, couverture anti-feu ou appareil de classe F |
-
-L'électricité n'a pas de lettre. Un symbole sur l'étiquette indique si vous pouvez utiliser l'appareil sous tension et jusqu'à quel voltage. Coupez toujours d'abord le courant si c'est possible. N'utilisez jamais d'eau ni de lance à incendie sur l'électricité ou un liquide en feu.
-
-**Que choisir**
-
-- **Meilleur choix pour la maison :** un extincteur à mousse de 6 litres dans le couloir, près de la sortie, plus une couverture anti-feu dans la cuisine. La mousse fait moins de dégâts et vous continuez à voir où vous marchez.
-- **Bon choix, surtout pour le garage et la voiture :** un extincteur à poudre. La poudre éteint presque tout, mais on voit et respire mal dans le nuage et elle attaque les appareils.
-- **Le CO₂** convient aux appareils électriques. Dans un petit local, il chasse l'oxygène. Tenez l'appareil uniquement par la poignée : le gaz est à −78 °C.
-
-Vérifiez la mention EN 3 et un label belge. Faites contrôler l'appareil chaque année et vérifiez vous-même chaque mois que le scellé est intact et que l'aiguille est dans le vert. Accrochez-le bien en vue, près d'une sortie et jamais au-dessus de la cuisinière.
-
-Source : [ANPI : Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1) · [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Utiliser un extincteur
-
-Un extincteur se vide vite : souvent en 8 à 30 secondes. Regardez les dessins sur l'étiquette maintenant, pas quand il y a le feu.
-
-1. Emportez l'extincteur à un endroit où la sortie est derrière vous. Dehors, tenez-vous dos au vent.
-2. Tenez-le droit et retirez la goupille.
-3. Faites un bref essai à distance sûre.
-4. Placez-vous à 3 à 4 m avec de la poudre, à 1,5 à 2 m avec du CO₂.
-5. Baissez-vous et visez la base des flammes, pas les flammes elles-mêmes.
-6. Pressez et balayez de gauche à droite. Solides : jets courts. Liquides : un nuage continu, sans projeter le liquide.
-7. Une fois le feu éteint, reculez et continuez à regarder. Il peut reprendre.
-8. Si l'appareil est vide et que le feu brûle encore, partez et fermez la porte.
-9. Faites toujours vérifier par les pompiers que le feu est bien éteint et faites recharger l'appareil, même après un bref usage.
-
-Source : [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Portland Fire & Rescue : Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Sans extincteur
-
-- **Solides** (papier, bois, textile) : de l'eau avec un seau, un tuyau d'arrosage ou un arrosoir, ou une serpillière mouillée. Coupez d'abord le courant.
-- **Petite flaque de liquide en feu à l'extérieur :** jetez-y du sable ou de la terre à la pelle.
-- **Bougie ou cendrier :** recouvrez d'un pot ou d'un couvercle en métal.
-- **Feu de cheminée :** fermez l'arrivée d'air du poêle, étouffez le feu du poêle avec du sable, ne versez jamais d'eau dans la cheminée, sortez et appelez le 112. Si l'appel ne passe pas, voir Numéros d'urgence dans l'app, Si l'appel ne passe pas.
-
-Quand vous cuisinez ou chauffez avec une flamme, préparez toujours à l'avance un seau d'eau ou de sable, à côté d'un couvercle.
-
-Source : [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
-
-## Feu de cuisine
+| Papier, bois, textile, matelas | eau d'un seau ou d'un arrosoir, serpillières ou couvertures mouillées | |
+| Graisse ou huile dans une casserole | couvercle, plaque de four ou couverture anti-feu | eau |
+| Bougie, cendrier | couvercle en métal ou pot retourné | eau sur de la cire fondue |
+| Essence, pétrole, alcool | extincteur à poudre ou à mousse ; dehors, sable ou terre | eau |
+| Appareil électrique | d'abord couper le courant, ensuite éteindre | eau tant qu'il est sous tension |
+| Cheminée | sable ou sel dans le poêle | eau |
+| Batterie | ne pas éteindre vous-même, sortir | |
 
 **Casserole ou friteuse avec de la graisse en feu**
 
-1. N'utilisez jamais d'eau : la graisse est projetée comme une boule de feu.
-2. Meilleur choix : faites glisser un couvercle adapté ou une plaque de four sur la casserole en l'éloignant de vous. Éteignez le feu.
-3. Bon choix : une couverture anti-feu. Enroulez le bord supérieur autour de vos mains, tenez la couverture devant vous et posez-la calmement sur la casserole jusqu'à ce que l'air n'entre plus. Éteignez le feu.
-4. Laissez tout en place au moins 30 minutes. Ne regardez pas si c'est éteint : l'air frais rallume la graisse.
-5. Ne déplacez pas la casserole.
-6. Si cela ne réussit pas tout de suite, sortez et fermez la porte.
+1. Faites glisser un couvercle adapté ou une plaque de four sur la casserole en l'éloignant de vous. Éteignez le feu de cuisson.
+2. Pas de couvercle : prenez une couverture anti-feu. Enroulez le bord autour de vos mains, tenez la couverture devant votre corps et posez-la calmement sur la casserole jusqu'à ce que l'air n'entre plus.
+3. Laissez tout en place au moins 30 minutes. Ne soulevez pas le couvercle pour regarder : l'air frais rallume la graisse.
+4. Ne déplacez pas la casserole.
+5. Si cela ne réussit pas tout de suite, sortez et fermez la porte.
 
-Toutes les couvertures anti-feu ne résistent pas à un grand feu de graisse. Dans un test de 11 couvertures, 4 ont elles-mêmes pris feu. Pour une friteuse pleine, fiez-vous donc plutôt à un couvercle, et partez si les flammes sont hautes.
+Une couverture anti-feu n'arrête pas tous les grands feux de graisse : dans un test de 11 couvertures, 4 ont elles-mêmes pris feu. Un couvercle est plus fiable.
 
-**Four ou micro-ondes :** laissez la porte fermée et coupez le courant.
+**Vêtements en feu**
 
-**Prévenir :** restez près de la cuisinière, éloignez les essuies et les emballages du feu et tournez les manches vers l'intérieur.
+- Vous-même : arrêtez-vous, laissez-vous tomber, gardez les mains devant le visage et roulez d'un côté à l'autre jusqu'à ce que les flammes soient éteintes. Ne courez pas.
+- Quelqu'un d'autre : couchez la personne et étouffez les flammes avec une couverture en laine ou en coton ou une veste épaisse. L'eau convient aussi. Une couverture synthétique fond.
+- Refroidissez ensuite la brûlure pendant 20 minutes sous un filet d'eau tiède. Voir [brûlures](/fr/app/eerste-hulp/07-brandwonden/).
 
-Source : [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [NVWA : Factsheet Blusdekens](https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf) · [U.S. Fire Administration : cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/)
+**Feu de cheminée**
 
-## Batteries au lithium
+Vous entendez un grondement ou un bruit d'aspiration, des flammes ou des étincelles sortent de la cheminée et le conduit peut vibrer.
 
-Une batterie au lithium en feu continue à s'échauffer elle-même, dégage une fumée toxique et peut se rallumer après extinction.
+1. Envoyez tout le monde dehors et faites chercher de l'aide par quelqu'un.
+2. Étouffez le feu dans le poêle avec du sable ou du sel. Fermez ensuite le clapet de la cheminée et l'arrivée d'air.
+3. Éloignez du poêle les tapis, les meubles et le bois.
+4. Ne versez pas d'eau dans la cheminée ni dans le poêle : la vapeur peut faire éclater la cheminée.
+5. À chaque étage et au grenier, touchez le mur le long de la cheminée, tant qu'il n'y a pas de fumée. Si un endroit devient brûlant ou si vous voyez de la fumée, sortez.
+6. N'utilisez plus le poêle avant que la cheminée ait été contrôlée.
 
-**Utilisation sûre**
+Source : [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/) · [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [NVWA : Factsheet Blusdekens](https://archief.nipv.nl/wp-content/uploads/sites/2/2022/03/20131206-NVWA-Factsheet-Blusdekens.pdf) · [U.S. Fire Administration : cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/) · [Speel niet met vuur: Schouwbrand](https://speelnietmetvuur.be/schouwbrand/) · [Portland Fire & Rescue: chimney and wood stove safety](https://www.portland.gov/fire/your-safety/chimney-and-wood-stove-safety) · [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 
-- Chargez avec le chargeur d'origine, sur une surface dure qui ne peut pas brûler, quand vous êtes éveillé et à la maison. Débranchez le chargeur quand la batterie est pleine.
-- Ne chargez pas les vélos, trottinettes et grandes batteries dans le couloir ou l'escalier : c'est votre voie d'évacuation. Meilleur endroit : un débarras ou un garage séparé des chambres, avec détecteur de fumée.
-- Ne chargez pas une batterie qui est tombée, gonflée, mouillée ou brûlante. Posez-la dehors, loin de la maison, et apportez-la à un point de collecte.
-- Rechargez tous les trois mois les batteries peu utilisées et gardez-les au frais et au sec.
-- Une batterie domestique se place dans un local séparé avec détecteur de fumée, pas dans la pièce de vie ni sur la voie d'évacuation.
+## Utiliser un extincteur
 
-**Fumée, sifflement, gonflement ou odeur étrange**
+Un appareil est vide après 8 à 30 secondes. Lisez dès maintenant ce qui figure sur l'étiquette.
 
-1. Ne touchez pas la batterie et ne respirez pas la fumée.
-2. Prévenez tout le monde, sortez et fermez la porte.
-3. Appelez le 112 et dites qu'il s'agit d'une batterie au lithium. Si l'appel ne passe pas, voir Numéros d'urgence dans l'app, Si l'appel ne passe pas.
-4. N'y retournez pas, même si le feu semble éteint.
+1. Placez-vous avec la sortie derrière vous. Dehors, tenez-vous dos au vent.
+2. Tenez-le droit et retirez la goupille.
+3. Restez à 3 à 4 m avec de la poudre, à 1,5 à 2 m avec du CO₂. Tenez un appareil au CO₂ uniquement par la poignée : le gaz est à −78 °C.
+4. Baissez-vous et visez la base des flammes.
+5. Pressez et balayez de gauche à droite. Solides : jets courts. Liquides : un seul nuage ininterrompu.
+6. Une fois le feu éteint, éloignez-vous à reculons et continuez à regarder.
+7. Si l'appareil est vide et que le feu brûle encore, partez et fermez la porte.
 
-Un petit appareil, comme un téléphone, qui commence à fumer et que vous pouvez écarter sans danger, poussez-le dehors avec une pelle ou une pince, sur de la pierre ou des dalles.
+| Lettre sur l'étiquette | Pour |
+| --- | --- |
+| A | solides : bois, papier, textile |
+| B | liquides : essence, peinture, mazout |
+| C | gaz, après fermeture du robinet |
+| F | huile de friture et graisse |
+
+Source : [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Portland Fire & Rescue : Portable Fire Extinguisher Guide](https://www.portland.gov/fire/your-safety/portable-fire-extinguisher-guide) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/) · [ANPI : Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1)
+
+## Vous ne pouvez pas sortir
+
+1. Touchez la porte et la poignée avant d'ouvrir. Si elles sont brûlantes ou si de la fumée passe, laissez la porte fermée et prenez une autre issue.
+2. S'il n'y a pas d'autre issue, allez dans une pièce sans fumée, de préférence avec une fenêtre côté rue. Fermez toutes les portes entre vous et le feu.
+3. Bouchez les fentes de la porte et les grilles d'aération avec des linges ou des vêtements mouillés.
+4. Ouvrez la fenêtre. Agitez un linge clair ou une lampe de poche, appelez et restez près de la fenêtre.
+5. Appelez le 112 si c'est possible et dites où vous êtes.
+
+Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/)
+
+## Dehors, sans téléphone
+
+1. **Comptez tout le monde** à l'endroit convenu. S'il manque quelqu'un, n'entrez pas vous-même. Dites-le immédiatement à ceux qui viennent aider.
+2. **Envoyez deux personnes chercher de l'aide :** une à la caserne de pompiers la plus proche, une chez les voisins. La carte de l'app montre les casernes avec Le plus proche.
+3. **Prévenez les voisins** à gauche, à droite et derrière vous, et dans un immeuble tous ceux qui habitent au-dessus et à côté de vous. Ils doivent sortir ou se tenir prêts.
+4. **Coupez le gaz et le courant**, uniquement si vous pouvez les atteindre sans danger depuis l'extérieur.
+5. **Protégez les maisons voisines.** Fermez-y les fenêtres, les portes et les volets et éloignez de la façade le bois, les bâches et les poubelles. Gardez prêts des seaux d'eau et des serpillières mouillées contre les étincelles.
+6. **Restez hors de la fumée** et loin de la façade : elle peut s'écrouler.
+7. **Gardez tout le monde au chaud.** Soignez les brûlures. Si quelqu'un a inhalé de la fumée et tousse, est essoufflé ou somnolent, emmenez cette personne à l'hôpital.
+
+Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging)
+
+## Quand le feu est éteint
+
+- **Le feu peut reprendre**, même après des heures. Ouvrez et défaites les matelas, les fauteuils et les coussins brûlés, trempez-les à cœur et mettez-les dehors, loin de la maison.
+- Regardez et touchez régulièrement pour vérifier s'il reste de la fumée ou de la chaleur, la nuit aussi. Faites toujours veiller quelqu'un.
+- Aérez jusqu'à ce que la fumée soit partie. Ne dormez pas la première nuit dans la pièce qui a brûlé.
+- Si le plafond, le sol ou un mur a brûlé, n'entrez plus. Il peut s'effondrer.
+- Ne remettez pas vous-même le courant et le gaz si des conduites ou des câbles se trouvaient dans le feu.
+- Jetez la nourriture et les médicaments qui se trouvaient dans la chaleur ou la fumée.
+- Remplissez immédiatement les seaux et remplacez les moyens d'extinction.
+
+Source : [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration: After the Fire](https://www.usfa.fema.gov/downloads/pdf/publications/fa_46.pdf) · [Ready.gov : Home Fires](https://www.ready.gov/home-fires)
+
+## Cuisiner sans incendie
+
+- Cuisinez dehors si c'est possible, sur un support plat et incombustible, à au moins 3 mètres d'une façade, d'une clôture et de branches qui surplombent.
+- Si vous cuisinez à l'intérieur sur un appareil conçu pour cela, posez-le de façon stable sur de la pierre ou du métal, loin des rideaux, et aérez. Voir [cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
+- Restez à côté tant que le feu brûle. Tournez les manches vers l'intérieur, retroussez vos manches et attachez les cheveux longs.
+- Avant de commencer, posez un couvercle adapté à côté du feu et préparez un seau d'eau.
+- Gardez les enfants et les animaux à 1 mètre de distance.
+- Ne faites pas de friture sur un réchaud de camping ou un feu de bois.
+- Changez une bouteille de gaz dehors, toutes flammes éteintes. Ne conservez pas de bouteilles de gaz à la cave.
+
+Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration : cooking fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+
+## Chauffage et bougies sans incendie
+
+- **1 mètre libre** autour de chaque poêle et foyer. Pas de linge, de bois, de fauteuil ni de lit d'enfant dans ce mètre.
+- **30 cm libres** autour de chaque bougie. Placez-la dans un bougeoir lourd sur de la pierre, du métal ou une assiette. Pas dans les chambres.
+- **Tout éteindre** quand vous quittez la pièce ou allez dormir.
+- **Les cendres** vont dans un seau en métal avec couvercle, dehors sur de la pierre, à au moins 3 mètres de la maison. Jamais dans une boîte en carton, un sac en plastique ou une poubelle.
+- **Le bois** ne se sèche pas à côté du poêle : il peut prendre feu.
+- **Le combustible** se remplit dehors, avec un poêle froid. Ne versez jamais d'essence, de pétrole ou d'alcool sur un feu.
+- **Éteignez les appareils chauffants électriques** dès que le courant est coupé. Sinon ils se remettent en marche sans que personne ne regarde.
+
+Se chauffer en sécurité et le CO : voir [rester au chaud sans chauffage](/fr/app/gids/warmte-en-koelte/).
+
+Source : [U.S. Fire Administration: heating fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) · [U.S. Fire Administration: candle fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/) · [U.S. Fire Administration: fireplace and wood stove safety](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Energimyndigheten : garder la chaleur dans une maison](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
+
+## Batteries
+
+Une batterie au lithium en feu s'échauffe elle-même, dégage une fumée toxique et peut se rallumer après extinction.
+
+- Chargez en journée, en votre présence, sur de la pierre ou du carrelage et avec le bon chargeur. Pas sur un lit, dans le couloir ou dans l'escalier.
+- Ne chargez pas une batterie qui est tombée, gonflée, mouillée ou brûlante. Posez-la dehors, loin de la maison.
+
+**Fumée, sifflement ou odeur étrange :** ne touchez pas la batterie, ne respirez pas la fumée, faites sortir tout le monde et fermez la porte. N'y retournez pas, même si le feu semble éteint. Seul un petit appareil, comme un téléphone, qui commence juste à fumer et que vous pouvez écarter sans danger, se pousse dehors avec une pelle, sur de la pierre.
 
 Source : [NIPV : Thuisbatterijen en brandveiligheid](https://nipv.nl/wp-content/uploads/2025/02/20241210-NIPV-Thuisbatterijen-en-brandveiligheid.pdf) · [Kassa : Veilig omgaan met je oplaadbare accu](https://www.bnnvara.nl/kassa/artikelen/voorkom-brand-in-huis-zo-ga-je-veilig-om-met-je-oplaadbare-accu) · [ANWB : Fietsaccu's en veiligheid](https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid)
 
-## Vêtements en feu
+## À préparer aujourd'hui
 
-**Vous-même :** arrêtez-vous, laissez-vous tomber, couvrez votre visage avec vos mains et roulez d'un côté à l'autre jusqu'à ce que les flammes soient éteintes. Ne courez pas : cela attise le feu.
+- [ ] Un seau d'eau ou de sable près de chaque feu. L'eau de pluie ou l'eau de lavage usée convient.
+- [ ] Un couvercle à côté du feu de cuisson et une couverture anti-feu dans la cuisine.
+- [ ] Un extincteur près de la sortie. Un extincteur à mousse de 6 litres convient à la plupart des feux domestiques. La poudre éteint presque tout, mais on voit et respire mal dans le nuage.
+- [ ] Un détecteur de fumée à chaque étage, dans le couloir et dans chaque chambre. Appuyez chaque mois sur le bouton de test, surtout si le courant est coupé : un détecteur sur secteur fonctionne alors sur sa pile de secours. Remplacez-le après 10 ans.
+- [ ] Sans détecteur de fumée, un adulte monte la garde tant que quelque chose brûle.
+- [ ] Deux issues pour chaque pièce, un couloir dégagé, la clé à côté de la porte et une lampe de poche à côté de chaque lit.
+- [ ] Un point de rassemblement dehors que tout le monde connaît, les enfants aussi.
+- [ ] Un accord avec les voisins : qui va chercher de l'aide, qui aide ceux qui marchent mal, quel est le signal en cas d'incendie.
+- [ ] La nuit, toutes les portes intérieures fermées.
+- [ ] La cheminée ramonée cette année.
 
-**Quelqu'un d'autre :** couchez la personne au sol et étouffez les flammes avec une couverture anti-feu, une couverture en laine ou une veste épaisse, de la tête vers les pieds. L'eau convient aussi. Les couvertures synthétiques fondent : ne les utilisez pas.
+Exercez-vous une fois à sortir dans le noir.
 
-**Ensuite :** refroidissez la brûlure pendant 20 minutes sous un filet d'eau tiède d'environ 20 °C. Retirez les vêtements qui ne collent pas à la peau. Ne refroidissez que la brûlure, pour que la personne ne soit pas en hypothermie. En savoir plus : [brûlures](/fr/app/eerste-hulp/).
-
-Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [Speel niet met vuur : Brandveiligheid in de keuken](https://speelnietmetvuur.be/brandveiligheid-keuken/)
-
-## Liste de contrôle
-
-- [ ] Détecteurs de fumée à chaque étage, testés chaque mois, de moins de 10 ans.
-- [ ] Plan d'évacuation avec deux issues par pièce et un point de rassemblement.
-- [ ] Extincteur à mousse près de la sortie, contrôlé chaque année.
-- [ ] Couverture anti-feu dans la cuisine, couvercle adapté à côté de la cuisinière.
-- [ ] Chacun a lu l'étiquette de l'extincteur.
-- [ ] Endroit de charge fixe pour les batteries, pas sur la voie d'évacuation.
-- [ ] Cheminée ramonée chaque année.
-- [ ] Seau d'eau ou de sable prêt quand on cuisine ou chauffe avec une flamme.
-
-Source : [Speel niet met vuur : Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
+Source : [Speel niet met vuur : Rookmelders](https://speelnietmetvuur.be/rookmelders/) · [Speel niet met vuur : Vluchtplan](https://speelnietmetvuur.be/vluchtplan/) · [ANPI : Brandblussers](https://fvf.foleon.com/vrijuit/vrijuit-3-2022/anpi-brandblussers-deel-1) · [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmedia/dea66995-1f28-4f1a-9d53-e4ee461b7c9e/908N075_Extinguish-fire_NL.pdf) · [Ready.gov : Home Fires](https://www.ready.gov/home-fires)

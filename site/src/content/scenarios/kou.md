@@ -1,289 +1,145 @@
 ---
-titel: Koudegolf
+titel: "Strenge kou"
 volgorde: 6
-kort: "Strenge vorst, gladheid of een KMI-waarschuwing voor koude, soms samen met uitval van verwarming of stroom."
+kort: "Het vriest dagenlang en de verwarming werkt slecht of niet. Eén kamer warm houden, leidingen redden, onderkoeling voorkomen en op tijd vertrekken."
 stappen:
-  - "Blijf zoveel mogelijk binnen. Ga je naar buiten, kleed je in meerdere lagen en bedek hoofd, handen en voeten."
-  - "Leef in de warmste kamer, sluit deuren naar kamers die je niet gebruikt en verlucht toch elke dag 10 minuten."
-  - "Verwarm nooit met een gasfornuis, oven of barbecue. Let op koolstofmonoxide bij kachels, open haarden en geisers."
-  - "Bescherm waterleidingen en kranen tegen bevriezing."
-  - "Rij voorzichtig en neem een deken, water en warme drank mee in de auto."
-  - "Ga langs bij ouderen en alleenwonenden in je omgeving en kijk of ze hulp nodig hebben. Bied daklozen warme drank aan."
-  - "Bel 112 bij vermoeden van onderkoeling of als iemand bewusteloos is. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt)."
+  - "Breng iedereen in één kleine kamer samen, deuren dicht, dekens voor de ramen en tapijten op de vloer."
+  - "Trek droge lagen aan, met muts, wanten en warme sokken. Eet en drink regelmatig iets warms."
+  - "Verwarm nooit met een gasfornuis, oven of barbecue. Zorg bij elke kachel voor verse lucht en een CO-melder."
+  - "Vul water in flessen en emmers. Laat de leidingen leeglopen voor het binnen 0 °C wordt."
+  - "Slaap dicht bij elkaar, met een dikke laag onder je, en doof elke vlam."
+  - "Ga elke dag kijken bij ouderen, zieken en gezinnen met een baby. Haal ze naar de warmste kamer in de buurt."
+  - "Stopt iemand met rillen of raakt die verward, warm die persoon dan meteen op en bel 112. Lukt dat niet, haal hulp in de buurt (zie Noodnummers, Als bellen niet lukt)."
 niet:
-  - "Niet verwarmen met een gasfornuis, oven of barbecue, en geen houtskool binnen."
-  - "Geen petroleum- of gaskacheltje laten branden terwijl je slaapt."
-  - "Bevroren huid niet wrijven of masseren en niet opwarmen met een kachel of verwarmingskussen."
+  - "Niet verwarmen met een gasfornuis, oven, barbecue of houtskool."
+  - "Geen petroleum- of gaskachel laten branden terwijl je slaapt."
+  - "Bevroren huid niet wrijven en niet bij een kachel of kruik houden."
   - "Geen alcohol om op te warmen."
-  - "Een dier niet in de auto laten bij vriesweer."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: koudegolf"
-    url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf
-  - naam: "KMI: legende bij koudewaarschuwingen"
-    url: https://www.meteo.be/nl/weer/waarschuwingen/legenda-koude
-  - naam: "KMI: uitleg bij de waarschuwingen"
-    url: https://www.meteo.be/nl/weer/waarschuwingen/uitleg
-  - naam: "Speel niet met vuur: CO"
-    url: https://speelnietmetvuur.be/co/
-  - naam: "Antigifcentrum: CO-vergiftiging"
-    url: https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/
-  - naam: "Vlaanderen Huisdierinfo: dieren en koud weer"
-    url: https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer
-  - naam: "Vlaamse Stichting Verkeerskunde (Veilig Verkeer): wintertips voor automobilisten"
-    url: https://www.veiligverkeer.be/weggebruikers/automobilisten/wintertips-voor-automobilisten/
+  - naam: "Energimyndigheten: warmte in huis bij een stroomuitval"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
+  - naam: "Energimyndigheten: warmte in het appartement bij een stroomuitval"
+    url: "https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b"
   - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+  - naam: "De Watergroep: Wintertips"
+    url: "https://www.dewatergroep.be/nl-be/drinkwater/weetjes-en-tips/wintertips"
   - naam: "Krisinformation.se (MCF): heating during a crisis"
-    url: https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/
-  - naam: "Denk vooruit: geen stroom"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
+    url: "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/"
+  - naam: "National Weather Service: during a winter storm"
+    url: "https://www.weather.gov/safety/winter-during"
+  - naam: "Antigifcentrum: brochure CO-vergiftiging voorkomen"
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
+  - naam: "Vlaanderen Huisdierinfo: dieren en koud weer"
+    url: "https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer"
+  - naam: "Nationaal Crisiscentrum: Koudegolf"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf"
   - naam: "CDC: winter weather, prevention"
-    url: https://www.cdc.gov/winter-weather/prevention/index.html
-  - naam: "CDC: preparing for a winter storm"
-    url: https://www.cdc.gov/winter-weather/safety/index.html
-  - naam: "Ready.gov: winter weather"
-    url: https://www.ready.gov/winter-weather
-  - naam: "CDC: carbon monoxide poisoning"
-    url: https://www.cdc.gov/carbon-monoxide/about/index.html
-  - naam: "CDC: what to do to protect yourself during a power outage"
-    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
-  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "ERC Guidelines 2021: First aid"
-    url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
-  - naam: "Rode Kruis-Vlaanderen: stroom- en communicatie-uitval"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+    url: "https://www.cdc.gov/winter-weather/prevention/index.html"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
+  - naam: "CDC: Preventing Frostbite"
+    url: "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+  - naam: "U.S. Fire Administration: heating fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+  - naam: "EPA Burn Wise: best wood-burning practices"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+  - naam: "U.S. Fire Administration: fireplace and wood stove safety"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf"
+  - naam: "HealthyChildren.org (AAP): warm when the power goes out"
+    url: "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx"
+  - naam: "Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
+  - naam: "CDC: stay safe during and after a winter storm"
+    url: "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html"
+  - naam: "Antigifcentrum: CO-vergiftiging"
+    url: "https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
 ---
 
-## Herkennen
+## Wat valt weg
 
-**Wanneer is het een koudegolf**
+- **Verwarming.** Een ketel op gas of stookolie, een warmtepomp en veel pelletkachels hebben stroom nodig. Een houtkachel werkt meestal wel.
+- **Warmte in huis.** Een huis zakt bij −5 °C buiten in 1 tot 4 dagen van 20 °C naar 5 °C. Een appartement houdt het langer vol.
+- **Water.** Leidingen in koude muren, kelder en garage bevriezen eerst.
+- **De auto.** Een koude batterij start slecht. Wegen kunnen glad zijn, zie [sneeuw en ijzel](/app/wat-nu/sneeuw-en-ijzel/).
 
-- Een koudegolf is een periode van minstens vijf dagen waarin het ook overdag blijft vriezen, met op minstens drie van die dagen een minimumtemperatuur onder -10 °C.
-- Wind maakt de koude voelbaar strenger.
+Bron: [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Energimyndigheten: warmte in het appartement bij een stroomuitval](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater/weetjes-en-tips/wintertips)
 
-**KMI-waarschuwingen voor koude**
+## Eerste uren
 
-| Code | Drempel (maximumtemperatuur) | Wat doen |
-|---|---|---|
-| Geel | onder -3 °C | Wees waakzaam. Bescherm mensen, dieren en planten. Bescherm waterleidingen en kranen. Kleed je aangepast. |
-| Oranje | -5 °C of lager | Beperk blootstelling aan de koude, kleed je warm in meerdere lagen, vermijd lange of zware inspanning, bied daklozen warme drank aan. Volg de raad van de overheid. |
-| Rood | -10 °C of lager | Blijf zoveel mogelijk binnen. Draag buiten een muts. Vermijd zware inspanning en alcohol. Vang daklozen op. Neem warme drank en een deken mee in de auto. Breng dieren naar een warmere plek. Volg de raad van de overheid strikt. |
+1. **Kies één kamer**, klein, met weinig buitenmuren, het liefst met een kachel die op een schoorsteen zit. Sluit alle andere deuren en leg handdoeken in de kieren onder de deuren.
+2. **Kleed je warm aan nu je het nog niet koud hebt.** Losse lagen, wol of fleece, een muts ook binnen.
+3. **Breng bedden, eten en water naar die kamer.** Een tent of een nest van dekens onder de tafel houdt je lichaamswarmte vast.
+4. **Stook veilig.** Stop geen kieren dicht in een kamer waar iets brandt. Hoofdpijn, duizelig of misselijk bij een vuur: ga meteen met iedereen naar buiten.
+5. **Vul water** voor je de leidingen laat leeglopen. Zo gaat het: [leidingen bij vorst](/app/gids/huis-afsluiten/).
+6. **Haal dieren binnen** of geef ze een droge, windvrije plek met een dikke laag stro.
 
-Het KMI waarschuwt ook voor gladheid door sneeuw, ijzel en rijm, en geeft een waarschuwing zonder kleurcode voor CO-vergiftiging als het weer de afvoer van rookgassen bemoeilijkt.
+Alles over de kamer, het nest, warm slapen, stoken en CO staat in [warm blijven zonder verwarming](/app/gids/warmte-en-koelte/).
 
-**Onderkoeling en bevriezing**
+Bron: [Krisinformation.se (MCF): heating during a crisis](https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Antigifcentrum: brochure CO-vergiftiging voorkomen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Vlaanderen Huisdierinfo: dieren en koud weer](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer)
 
-| | Tekenen |
-|---|---|
-| Onderkoeling | Rillen, uitputting, verwardheid, onhandige handen, geheugenverlies, onduidelijk spreken, sufheid. Bij baby's: felrode, koude huid en weinig energie. |
-| Bevriezing | Roodheid of pijn, daarna witte of grijsgele huid, huid die hard of wasachtig aanvoelt, gevoelloosheid. Vooral neus, oren, wangen, kin, vingers en tenen. Wie bevroren huid heeft, merkt het vaak niet omdat ze gevoelloos is. |
+## Eerste dagen
 
-**CO-vergiftiging**
+- **Verlucht één keer per dag 10 minuten** met de ramen wijd open. Zo blijft het droog in huis en koelen de muren niet af.
+- **Eet meer dan gewoonlijk** en drink warme dranken. Je lichaam maakt warmte van eten.
+- **Hou alles droog.** Trek natte kleren meteen uit. Hang sokken en handschoenen 's avonds te drogen, op 1 meter van de kachel.
+- **Beweeg elk uur**, zonder te zweten.
+- **Ga kort naar buiten**, op het warmste moment, met gezicht, oren en handen bedekt. Ga met twee en zeg waarheen.
+- **Doe zwaar werk in kleine beurten.** Kou en inspanning samen belasten het hart.
+- **Kijk naar elkaar.** Wie onderkoeld raakt, merkt dat zelf niet.
 
-- Tekenen: plotse hoofdpijn, misselijkheid, duizeligheid, vermoeidheid, flauwvallen. Vermoed CO als meerdere personen of huisdieren tegelijk klachten hebben, als klachten opduiken tijdens baden of douchen, of als ze beteren in frisse lucht.
-- Andere signalen: roet op de muur bij een geiser, veel condens en gele vlammen. Een gasvlam hoort blauw te zijn.
+| Teken | Wat je doet |
+| --- | --- |
+| Rillen, koude handen, stil worden | droge kleren, warme drank, bij iemand onder de deken |
+| Verward, onhandig, onduidelijk praten, sufheid, stoppen met rillen | noodgeval: voorzichtig naar een warme plek, natte kleren uit, eerst borst, nek, hoofd en liezen warmen, hulp halen |
+| Witte of grijze, harde, gevoelloze huid | bevriezing: niet wrijven, opwarmen in water van 37 tot 39 °C dat aangenaam aanvoelt, of met lichaamswarmte, en niet opnieuw laten bevriezen |
 
-Bron: [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [KMI: legende koude](https://www.meteo.be/nl/weer/waarschuwingen/legenda-koude) · [KMI: uitleg](https://www.meteo.be/nl/weer/waarschuwingen/uitleg) · [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/)
+De volledige stappen staan in [onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 
-## Voorbereiden
+Bron: [Nationaal Crisiscentrum: Koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [CDC: winter weather, prevention](https://www.cdc.gov/winter-weather/prevention/index.html) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html) · [U.S. Fire Administration: heating fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/)
 
-**Verwarming en woning**
+## Langer dan drie dagen
 
-- Kijk voor de winter na of je verwarmingstoestellen goed werken.
-- Laat toestellen en schouwen regelmatig onderhouden door een vakman. Een centrale verwarming op stookolie: elk jaar onderhoud en schouwvegen. Kachels op kolen, hout, stookolie of pellets: elk jaar. Gastoestellen: om de twee jaar in Vlaanderen, om de drie jaar in Wallonië en Brussel.
-- Kijk de isolatie van je leidingen na. Isoleer waterleidingen langs buitenmuren. Koude kan leidingen beschadigen en je verwarming onderbreken.
-- Dicht kieren aan ramen en deuren af, maar stop nooit alle kieren dicht in een ruimte met een verbrandingstoestel. Een badkamer met een geiser zonder afvoer moet wettelijk een niet-afsluitbaar rooster van minstens 150 cm² hebben.
-- Hang een CO-melder bij elk risicotoestel, op ongeveer 1,5 meter hoogte. Kies een losse CO-melder volgens norm NBN EN 50291. Hang ook rookmelders.
-- Heb je een open haard of kachel, leg dan een voorraad hout, briketten of kolen aan.
+- **Woon met meer mensen samen.** Twee of drie gezinnen rond één kachel gebruiken veel minder hout dan elk apart. Kies het huis met de beste kachel, water en een toilet.
+- **Verdeel de brandstof.** Tel wat er is en deel door het aantal dagen dat je wilt halen. Stook 's ochtends en 's avonds een paar uur, met een klein, fel vuur.
+- **Zoek droog hout.** Vers gekapt hout moet minstens 6 maanden drogen. Brand nooit geverfd of verlijmd hout.
+- **Meet de temperatuur** elke ochtend op dezelfde plek. Blijft het in de kamer lang onder 10 °C, dan wordt blijven moeilijk.
+- **Haal as weg** en kijk of de schoorsteen vrij is.
+- **Beslis samen over vertrekken** voor iemand ziek is of het hout op is. Ga overdag, naar een plek waarvan je weet dat het er warm is. Zie [evacuatie](/app/gids/evacuatie/).
 
-**Als de verwarming of de stroom uitvalt**
+Bron: [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [EPA Burn Wise: best wood-burning practices](https://www.epa.gov/burnwise/best-wood-burning-practices) · [U.S. Fire Administration: fireplace and wood stove safety](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) · [HealthyChildren.org (AAP): warm when the power goes out](https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx) · [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
 
-- Hou dekens, slaapzakken en warme kleding klaar: wol, muts, handschoenen en sjaal.
-- Een noodpakket voor minstens 72 uur, met water, voedsel dat je koud kunt eten, zaklamp, radio op batterijen en powerbank.
-- Koop je een kachel op gas, kies er dan een met beveiliging tegen zuurstoftekort en een ontstekingsbeveiliging.
+## Wie extra hulp nodig heeft
 
-**De auto**
+- **Baby's.** Ze koelen sneller af en rillen niet altijd. Een baby met een koude, felrode huid en weinig energie heeft meteen warmte en hulp nodig. Laat een baby jonger dan 1 jaar niet slapen in een koude kamer en leg geen kussens of losse dekens in het bed.
+- **Ouderen.** Zij voelen kou minder goed. Hou hun kamer op minstens 18 °C of laat ze elders logeren. Hang een thermometer waar ze hem zien.
+- **Mensen met een hart- of longziekte** doen geen zwaar werk in de kou.
+- **Zwangere vrouwen en kinderen** zijn extra gevoelig voor CO.
+- **Wie buiten leeft.** Bied warme drank, droge kleren en een plek binnen aan.
+- **Dieren buiten.** Geef meer voer: bij −10 °C heeft een dier ongeveer 35 procent meer energie nodig. Haal het ijs om de paar uur uit de drinkbak. Doe er nooit antivries of zout in.
 
-- Zorg voor winterbanden, vanaf ongeveer 7 °C, met minstens 4 mm profiel.
-- Laat de batterij testen voor de eerste vorst.
-- Leg een deken, een ijskrabber en een fles water in de auto. Ook nuttig: warme kleding, een zaklamp, een opgeladen gsm met lader, iets om te eten en zand of strooizout.
-- Hou de tank goed gevuld.
+Bron: [CDC: winter weather, prevention](https://www.cdc.gov/winter-weather/prevention/index.html) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html) · [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Antigifcentrum: CO-vergiftiging](https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/) · [Vlaanderen Huisdierinfo: dieren en koud weer](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer)
 
-Bron: [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [CDC: preparing for a winter storm](https://www.cdc.gov/winter-weather/safety/index.html) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Krisinformation.se](https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/) · [Veilig Verkeer: wintertips](https://www.veiligverkeer.be/weggebruikers/automobilisten/wintertips-voor-automobilisten/)
+## Als het voorbij is
 
-## Tijdens
+1. Verwarm het huis langzaam op.
+2. Laat het water stap voor stap weer toe en kijk of er geen leiding gebarsten is. Een bevroren leiding lekt pas bij de dooi.
+3. Laat een kachel die rookte of een gele vlam gaf niet meer branden tot ze is nagekeken.
+4. Verlucht en droog dekens en matrassen.
+5. Vul hout, brandstof en water weer aan.
 
-### Thuis
+Bron: [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater/weetjes-en-tips/wintertips) · [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Antigifcentrum: brochure CO-vergiftiging voorkomen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-**Verwarming werkt**
+## Vooraf klaarleggen
 
-- Zet de thermostaat op een minimumtemperatuur die nog comfortabel is. Zet hem niet te hoog.
-- Sluit kamers af die je weinig of niet gebruikt.
-- Verlucht je woning elke dag 10 minuten. Verlucht meer bij mist, windstil of zacht weer, omdat rookgassen dan slechter weggaan.
+- Voor iedereen een slaapzak of twee dekens, een matje, muts, wanten en dikke sokken.
+- Droog hout of andere brandstof voor een kachel die binnen mag, en een geveegde schoorsteen.
+- CO-melder op batterijen, thermometer, warmwaterkruik.
+- Isolatie rond leidingen in kelder, garage en buitenmuren.
+- In de auto: deken, warme kleren, water, eten, schop, ijskrabber.
 
-**Verwarming of stroom valt uit**
-
-In volgorde van voorkeur:
-
-1. Blijf in één kamer, liefst de kleinste, en hou de deuren dicht. Hang dekens voor de ramen en leg tapijten of matten op de vloer.
-2. Kleed je in lagen en gebruik dekens en slaapzakken. Warme kleding en dekens kunnen een tijd de verwarming vervangen.
-3. Gebruik een kachel of open haard die goed is aangesloten op een schouw, met droog hout, en verlucht regelmatig.
-4. Een draagbare petroleum- of gaskachel alleen als het niet anders kan: maximaal één uur aan één stuk, nooit terwijl je slaapt, en met verluchting.
-5. Bij een stroomonderbreking kun je met verschillende personen samenkomen om licht en warmte te delen.
-6. Lukt het niet om warm te blijven, ga dan bij vrienden of familie, of naar een opvangplaats van je gemeente. Luister naar de radio op batterijen voor informatie van de overheid. De gemeente kan een informatie- en onthaalpunt openen.
-
-**Koolstofmonoxide vermijden**
-
-- Gebruik nooit een gasfornuis of oven om te verwarmen. Zet geen omgekeerde bloempot op een gasvuur.
-- Gebruik nooit een barbecue of houtskool binnen of in de garage.
-- Laat een generator of motor nooit binnen of in een gesloten garage draaien.
-- Kies in slaapkamers een elektrisch verwarmingstoestel.
-- Zet geen te grote kachel in een kleine ruimte en hou de luchtroosters van de kachel open.
-
-**Bij vermoeden van CO-vergiftiging**
-
-1. Zorg eerst voor je eigen veiligheid. Ga niet onbeschermd een ruimte binnen waar iemand bewusteloos ligt.
-2. Open ramen en deuren.
-3. Schakel het toestel uit als dat veilig kan.
-4. Breng het slachtoffer uit de ruimte.
-5. Bel 112 of laat iemand bellen. Zeg waar je bent, dat het mogelijk om CO gaat en hoeveel mensen bewusteloos zijn. Lukt bellen niet, stuur dan iemand om hulp te halen en blijf zelf bij het slachtoffer als dat veilig kan. Zie ook Noodnummers in de app, Als bellen niet lukt.
-6. Start reanimatie als het slachtoffer niet ademt. Leg iemand die bewusteloos is maar ademt in stabiele zijligging.
-7. Is er geen direct gevaar, bel dan ook 112 voor hulp. Werkt het netwerk en heb je vragen, dan kun je het Antigifcentrum bellen op 070 245 245.
-
-Bron: [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [Krisinformation.se](https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Denk vooruit: geen stroom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [Antigifcentrum: CO-vergiftiging](https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf)
-
-### Buiten of onderweg
-
-**Kleding**
-
-- Draag meerdere losse lagen en bedek je hele lichaam. Zonder hoofddeksel kun je ongeveer 30 procent van je lichaamswarmte verliezen.
-- Bedek gezicht en mond met een sjaal, draag wanten of handschoenen, een waterafstotende jas en laarzen.
-- Bedek vooral neus, oren, tenen, wangen, kin en vingers.
-
-**Gedrag**
-
-- Beperk de tijd buiten en vermijd zware inspanning. Sneeuw ruimen of door sneeuw lopen belast het hart.
-- Let op gladheid. Werkt het netwerk, meld gladheid dan via de KMI-app, zodat strooidiensten sneller kunnen ingrijpen.
-- Fietsers: rij trager en hou meer afstand, zodat je minder moet remmen.
-
-Bron: [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
-
-### In de auto
-
-- Stel je rit uit als het kan.
-- Pas je snelheid aan en wees extra voorzichtig in bochten. Hou bij sneeuw of ijs minstens 4 seconden afstand en vermijd bruusk remmen, sturen of schakelen.
-- Tramsporen, putdeksels, bruggen en viaducten kunnen zeer glad zijn. Laat minstens 1,5 meter ruimte als je fietsers en voetgangers voorbijsteekt.
-- Maak voor je vertrekt alle ruiten, spiegels, lichten, het dak en de motorkap vrij van sneeuw en ijs. Giet nooit kokend water op de ruit.
-- Gebruik dimlichten bij schemer, in het donker of bij minder dan 200 meter zicht.
-- Een elektrische auto kan bij koude 20 tot 30 procent minder bereik hebben.
-- Neem een deken, warme drank of water mee, voor als je vast komt te zitten in het verkeer.
-- Zit je vast in de sneeuw of het verkeer, blijf dan in je auto.
-- Laat de motor nooit draaien in een aangebouwde garage, ook niet met de poort open.
-
-Bron: [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [Veilig Verkeer: wintertips](https://www.veiligverkeer.be/weggebruikers/automobilisten/wintertips-voor-automobilisten/) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [CDC: carbon monoxide](https://www.cdc.gov/carbon-monoxide/about/index.html)
-
-### Op het werk of op school
-
-- Volg de raad van de overheid en de maatregelen van je gemeente bij code oranje of rood.
-- Wie buiten werkt: beperk de blootstelling, kleed je in lagen en vermijd lange of zware inspanning.
-
-Bron: [KMI: legende koude](https://www.meteo.be/nl/weer/waarschuwingen/legenda-koude) · [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html)
-
-### Kinderen
-
-- Baby's in een koude kamer lopen extra risico op onderkoeling. Let op een felrode, koude huid en weinig energie.
-- Jonge kinderen ademen sneller dan volwassenen en nemen CO sneller op.
-
-Bron: [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [Antigifcentrum: CO-vergiftiging](https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/)
-
-### Kwetsbare personen
-
-- Ouderen zonder voldoende voedsel, kleding of verwarming, mensen die lang buiten zijn, mensen die veel alcohol of drugs gebruiken en baby's in koude kamers lopen het meeste risico op onderkoeling.
-- Hang voor wie ouder is dan 65 een goed leesbare thermometer op een plek waar die vaak gezien wordt.
-- Zwangere vrouwen, mensen met hart- en vaatziekten, schildklierproblemen, astma of bloedarmoede en ouderen zijn gevoeliger voor CO.
-- Bied daklozen warme drank aan. Bij code rood vraagt het KMI om daklozen op te vangen.
-- Ga bij buren langs en kijk of ze hulp nodig hebben, zeker als verwarming of stroom uitvalt.
-
-Bron: [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [CDC: preparing for a winter storm](https://www.cdc.gov/winter-weather/safety/index.html) · [Antigifcentrum: CO-vergiftiging](https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/) · [KMI: legende koude](https://www.meteo.be/nl/weer/waarschuwingen/legenda-koude) · [Denk vooruit: geen stroom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
-
-### Huisdieren en dieren
-
-**Schuilplaats**
-
-- Dieren die buiten leven hebben een stevige, water- en winddichte schuilplaats nodig die groot genoeg is. Bomen, struiken en hagen volstaan in de winter niet.
-- Leg een dikke laag droog strooisel, zoals stro. Zet verplaatsbare hokken op een verhoging, zoals houten paletten, en zet ze bij vorst binnen als het kan.
-- Jonge en oude dieren horen bij vriesweer niet in de weide. Zorg voor droge plekken in de weide. Schapen, geiten en ezels kunnen slechter tegen regen dan runderen en paarden.
-
-**Water en voer**
-
-- Haal ijs weg en ververs het water om de paar uur, of gebruik een verwarmde drinkbak.
-- Voeg nooit antivries, zout of bij voorkeur suiker toe aan drinkwater.
-- Dieren hebben meer voer nodig. Bij -10 °C kan een dier ongeveer 35 procent meer energie verbruiken.
-
-**Honden en katten**
-
-- Wandel met de hond op het warmste moment van de dag, liefst in de zon.
-- Strooizout kan de voetzolen beschadigen. Knip het haar tussen de kussentjes, smeer de poten in met vaseline voor de wandeling en spoel ze nadien met lauw water en droog ze goed.
-- Buitenkatten kruipen soms in de motorruimte van een auto. Klop op de motorkap voor je vertrekt.
-
-**Pluimvee**
-
-- Smeer bij strenge vorst kam en lellen van kippen in met vaseline tegen bevriezing.
-
-Bron: [Vlaanderen Huisdierinfo: dieren en koud weer](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer) · [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf)
-
-## Daarna
-
-**Bij onderkoeling**
-
-1. Onderkoeling is een medisch noodgeval. Bel 112 bij vermoeden van ernstige onderkoeling, zeker bij een lichaamstemperatuur onder 35 °C (95 °F). Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt). Zie ook de eerstehulpkaart Onderkoeling en bevriezing.
-2. Breng de persoon naar een warme plek en trek natte kleding uit.
-3. Warm eerst het midden van het lichaam op: borst, nek, hoofd en liezen, met droge lagen of dekens. Wikkel ook hoofd en nek in.
-4. Een warme drank kan helpen, nooit alcohol. Geef niets te drinken aan iemand die bewusteloos is.
-5. Lijkt iemand niet te ademen, start dan reanimatie en ga door tot de persoon reageert of de hulpdiensten er zijn.
-
-**Bij bevriezing**
-
-1. Zoek medische hulp.
-2. Breng de persoon naar een warme plek en trek natte kleding uit.
-3. Leg de bevroren delen in water dat warm aanvoelt, of warm ze met lichaamswarmte.
-4. Wrijf of masseer niet. Gebruik geen haard, warmtelamp, radiator, kachel, verwarmingskussen of elektrische deken om bevroren huid op te warmen.
-5. Loop niet op bevroren voeten of tenen als het niet moet.
-
-**Als het dooit**
-
-- Let op beschadigde of lekkende leidingen. Bevroren leidingen kunnen gescheurd zijn.
-
-Bron: [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Niet doen
-
-- Niet verwarmen met een gasfornuis, oven, barbecue of houtskool.
-- Geen draagbaar petroleum- of gaskacheltje laten branden terwijl je slaapt.
-- Niet alle kieren dichtstoppen in een ruimte met een verbrandingstoestel.
-- Geen generator of motor binnen of in een garage laten draaien.
-- Bevroren huid niet wrijven, masseren of opwarmen met een warmtebron.
-- Geen alcohol drinken om op te warmen.
-- Geen antivries of zout in het drinkwater van dieren doen.
-- Een dier niet achterlaten in de auto bij vriesweer.
-
-Bron: [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [CDC: winter weather](https://www.cdc.gov/winter-weather/prevention/index.html) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [Vlaanderen Huisdierinfo](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer) · [KMI: legende koude](https://www.meteo.be/nl/weer/waarschuwingen/legenda-koude)
-
-## Meer informatie
-
-Vooraf te lezen, of als het internet werkt:
-
-- KMI: waarschuwingen voor koude, gladheid en sneeuw, en de KMI-app.
-- Nationaal Crisiscentrum over koudegolf, ijzel en sneeuw.
-- Speel niet met vuur en het Antigifcentrum over koolstofmonoxide.
-- Veilig Verkeer: wintertips voor automobilisten en fietsers.
-- De winterdiensten van het Agentschap Wegen en Verkeer, Brussel Mobiliteit en SPW Mobilité et Infrastructures voor de toestand van de wegen.
-
-Bron: [KMI: uitleg](https://www.meteo.be/nl/weer/waarschuwingen/uitleg) · [Nationaal Crisiscentrum: koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [Antigifcentrum](https://www.antigifcentrum.be/Toxinfos/co-vergiftiging/) · [Veilig Verkeer: wintertips](https://www.veiligverkeer.be/weggebruikers/automobilisten/wintertips-voor-automobilisten/)
+Bron: [Nationaal Crisiscentrum: Koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater/weetjes-en-tips/wintertips)

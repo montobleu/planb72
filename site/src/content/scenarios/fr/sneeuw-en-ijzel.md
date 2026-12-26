@@ -3,182 +3,129 @@ titel: "Neige et verglas"
 volgorde: 23
 kort: "Vous êtes bloqué par la neige, la route est une patinoire, une lourde charge de neige pèse sur le toit ou votre voiture est coincée."
 stappen:
-  - "Restez à l'intérieur si possible et reportez vos déplacements. Si vous devez partir, dites à quelqu'un où vous allez et par quelle route."
-  - "Coincé dans la neige en voiture : restez près de la voiture. Faites tourner le moteur environ 10 minutes par heure, dégagez d'abord l'échappement et entrouvrez une vitre."
-  - "Dégagez la neige des sorties, des grilles d'aération et de l'évacuation du chauffage. Vous évitez ainsi une intoxication au CO."
-  - "Si le toit craque, si le plafond s'affaisse ou si des portes se bloquent soudain, sortez tout de suite et ne laissez plus entrer personne."
-  - "Chauffez une seule pièce, portez plusieurs couches et aérez chaque jour 10 minutes."
-  - "Appelez le 112 en cas de danger de mort. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
+  - "Restez à l'intérieur et reportez votre trajet. Si vous devez partir, dites à quelqu'un où vous allez, par quelle route et quand vous serez de retour."
+  - "Coincé avec la voiture : restez dans la voiture. Dégagez l'échappement, faites tourner le moteur 10 minutes par heure et entrouvrez une vitre."
+  - "Dégagez la neige de la porte d'entrée, d'une deuxième sortie, des grilles d'aération et de l'évacuation du chauffage."
+  - "Si le toit craque, si le plafond s'affaisse ou si des portes coincent soudain, sortez immédiatement."
+  - "Vivez dans une seule pièce, portez plusieurs couches de vêtements et aérez chaque jour 10 minutes."
+  - "Appelez le 112 en cas de danger de mort. Attendez-vous à ce que les secours mettent longtemps à arriver. Si l'appel ne passe pas, cherchez de l'aide dans le voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
 niet:
   - "Ne pas monter soi-même sur un toit couvert de neige."
   - "Ne pas utiliser de barbecue, de réchaud ni de groupe électrogène à l'intérieur."
-  - "Ne pas partir à pied d'une voiture coincée si aucun bâtiment n'est en vue."
+  - "Ne pas partir à pied d'une voiture coincée si vous ne voyez aucun bâtiment."
   - "Ne pas manger de neige : faites-la d'abord fondre."
-  - "Ne pas verser d'eau bouillante sur une vitre gelée."
   - "Ne pas toucher de câbles ni de lignes qui pendent."
 status: concept
-vertaling: machine
-origineel_datum: "2026-12-26"
 datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : neige et verglas"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige
-  - naam: "FEMA: snow load safety"
-    url: https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige"
   - naam: "National Weather Service: during a winter storm"
-    url: https://www.weather.gov/safety/winter-during
-  - naam: "Ready.gov: winter weather"
-    url: https://www.ready.gov/winter-weather
-  - naam: "Centre de crise National : un kit d'urgence à la maison"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
-  - naam: "Ville de Louvain : neige et verglas"
-    url: https://leuven.be/sneeuw
-  - naam: "Centre de crise National : un plan dans votre quartier"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association
-  - naam: "112.be : Questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
+    url: "https://www.weather.gov/safety/winter-during"
+  - naam: "CDC: stay safe during and after a winter storm"
+    url: "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
+  - naam: "FEMA: snow load safety"
+    url: "https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf"
+  - naam: "Centre de crise National : un plan dans votre quartier ou association"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association"
+  - naam: "Energimyndigheten : garder la chaleur dans une maison"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "Centre de crise National : un plan pour vos animaux"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux
-  - naam: "IRM : explication des avertissements"
-    url: https://www.meteo.be/fr/meteo/avertissements/explications-avertissements
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux"
+  - naam: "Centre de crise National : Un kit d'urgence chez vous"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+## Ce qui ne marche plus
 
-- **La neige** bloque routes et portes et pèse lourd sur les toits, surtout s'il pleut dessus ou si le vent l'accumule.
-- **Le verglas** est de la pluie qui gèle aussitôt. On le voit à peine. Il peut casser des branches et des lignes électriques et arrête aussi les trains.
-- **Signes d'un toit surchargé :** craquements ou claquements, plafond ou poutres qui s'affaissent, nouvelles fissures dans les murs ou le bois, portes ou fenêtres qui se bloquent soudain, fuites.
-- Les fortes averses de neige durent souvent moins d'une heure, mais la visibilité peut disparaître en quelques minutes.
+- **Les routes.** Les services de secours, les livraisons et les soins à domicile arrivent plus tard ou pas du tout.
+- **L'électricité.** Le verglas casse des branches et des lignes électriques. Voir [panne de courant](/fr/app/wat-nu/stroomuitval/) et [vague de froid](/fr/app/wat-nu/kou/).
+- **L'eau et le chauffage.** Les conduites gèlent et la neige peut boucher l'évacuation de votre chaudière. Les gaz de combustion entrent alors dans la maison.
+- **La visibilité.** Une forte averse de neige peut supprimer la visibilité en quelques minutes. Elle dure souvent moins d'une heure : attendre vaut la peine.
 
-Pour le froid lui-même, l'hypothermie et les conduites gelées : voir [Vague de froid](/fr/app/wat-nu/kou/).
+Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html)
 
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during)
+## Premières heures
 
-## Se préparer
+1. **Restez chez vous** et vérifiez que tout le monde est à l'intérieur, les animaux aussi.
+2. **Faites une réserve d'eau** au cas où les conduites gèlent ou le courant est coupé.
+3. **Rentrez le bois, la pelle et le sel** avant que la neige ne bloque la porte.
+4. **Dégagez un passage** de la porte d'entrée à la rue et vers une deuxième sortie. Faites-le toutes les quelques heures, le travail reste ainsi léger.
+5. **Dégagez les grilles et l'évacuation** de la chaudière, du poêle et de la ventilation. Si l'évacuation est bouchée, éteignez l'appareil.
+6. **Pas de sel de déneigement ?** Utilisez du sable ou de la litière pour chat. Ils ne font pas fondre la glace, mais donnent de l'adhérence.
 
-**À la maison**
+**Vous êtes coincé avec la voiture**
 
-- Faites contrôler le chauffage et la cheminée avant l'hiver. Isolez les conduites.
-- Préparez une pelle à neige, du sel ou du sable, une lampe de poche et une radio à piles.
-- Prévoyez de l'eau, de la nourriture et des médicaments pour au moins 72 heures, voir [Réserve d'urgence : eau et nourriture pour 72 heures et plus](/fr/app/gids/noodvoorraad/).
-- Installez un détecteur de CO à piles.
-- Toit plat, vieux toit, serre ou carport : demandez à un professionnel quelle quantité de neige il peut supporter. Dégagez les évacuations avant l'hiver.
+1. Restez dans la voiture, sauf si vous voyez un bâtiment tout près. Dans la neige soufflée, on se perd vite.
+2. Allumez les feux de détresse et attachez un tissu de couleur vive à la portière ou à l'antenne.
+3. Dégagez l'échappement, chaque fois avant de démarrer le moteur.
+4. Faites tourner le moteur 10 minutes par heure, avec une vitre entrouverte du côté abrité du vent.
+5. Serrez-vous les uns contre les autres sous une couverture. Bougez doigts, orteils, bras et jambes.
+6. Faites fondre la neige dans une bouteille ou une boîte en métal avant de la boire. Manger de la neige vous refroidit.
+7. La nuit, laissez l'éclairage intérieur allumé pendant que le moteur tourne. Après la chute de neige, ouvrez le capot pour signaler que vous avez besoin d'aide.
 
-**Dans la voiture**
+Une voiture électrique ne produit pas de CO. Chauffez surtout le siège et le volant, cela économise la batterie.
 
-- Pneus d'hiver, grattoir, couverture, vêtements chauds, eau, nourriture, lampe de poche, sable et une petite pelle.
-- Partez avec un réservoir ou une batterie bien remplis.
+Source : [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige)
 
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [Centre de crise National : un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
+## Premiers jours
 
-## Pendant
-
-### À la maison
-
-1. Restez le plus possible à l'intérieur. Chauffez une seule pièce et fermez les portes des pièces inutilisées.
-2. Aérez chaque jour 10 minutes, même par temps froid.
-3. Dégagez régulièrement la porte d'entrée, une deuxième sortie ainsi que les grilles et l'évacuation de votre chauffage.
-4. Déneigez par petites étapes. Pelleter lourdement dans le froid peut provoquer une crise cardiaque.
-5. Dégagez le trottoir devant votre porte. À Louvain par exemple, un passage de 1 mètre de large doit être libre, et en cas de verglas il faut brosser, pelleter ou épandre du sel. Vérifiez à l'avance ce qui vaut dans votre commune.
+**Déneiger.** Pelletez de petites quantités, poussez plutôt que de soulever et faites des pauses. Le froid et un travail lourd ensemble peuvent provoquer une crise cardiaque. Une personne cardiaque ne déneige pas.
 
 **Neige sur le toit**
 
-| Choix | Que faire |
-|---|---|
-| Meilleur | Faites déneiger par un professionnel, avec une protection antichute |
-| Bon | Tirez la neige depuis le sol avec un long râteau non métallique, loin des lignes électriques |
-| Solution d'urgence | Ne touchez pas au toit, évitez les pièces en dessous et partez au moindre signe d'alerte |
+- Soyez attentif aux signes d'un toit surchargé : craquements ou claquements, plafond ou poutres qui s'affaissent, nouvelles fissures, portes ou fenêtres qui coincent soudain, fuites. Sortez alors immédiatement et ne laissez plus entrer personne.
+- La pluie sur la neige alourdit beaucoup la charge. Les toits plats, les serres et les carports cèdent en premier : n'y entrez pas.
+- Tirez la neige depuis le sol avec un long râteau non métallique, loin des lignes électriques. Laissez environ 5 cm pour ne pas abîmer le toit.
+- Si vous ne pouvez pas l'atteindre depuis le sol, ne touchez pas au toit et n'utilisez pas les pièces en dessous.
+- Restez loin des bords de toit : la neige et les stalactites de glace tombent sans prévenir.
 
-- Laissez environ 5 cm de neige pour ne pas abîmer le toit.
-- Ne faites pas de tas sur le toit. Tenez les gens à l'écart de l'endroit où tombent neige et stalactites.
+**Sortir**
 
-**Si le courant ou le réseau tombe en panne.** Suivez [Panne d'électricité](/fr/app/wat-nu/stroomuitval/) et [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/). Convenez avec vos voisins d'une heure fixe pour frapper les uns chez les autres. Si l'appel au 112 ne passe pas, essayez un autre appareil ou un autre endroit, ou faites appeler d'autres personnes. Si le 112 reste injoignable mais que d'autres appels passent, essayez le 101. Si aucun appel ne passe, aidez-vous des personnes proches, ou allez chercher de l'aide au bureau de police, à la caserne de pompiers ou à l'hôpital le plus proche (voir Numéros d'urgence, Si l'appel ne passe pas).
+- Portez des chaussures à semelle crantée, faites de petits pas et gardez les mains libres.
+- Marchez dans la neige fraîche à côté du chemin glissant. Ne marchez pas sous des arbres qui ploient sous la glace.
+- Ne portez pas de charge dans les bras. Transportez un enfant ou de l'eau sur une luge.
+- Rentrez avant la nuit. Si vos vêtements sont mouillés, rentrez immédiatement.
 
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [Ville de Louvain : neige et verglas](https://leuven.be/sneeuw) · [Centre de crise National : un plan dans votre quartier](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
+**Eau à partir de neige.** Prenez de la neige propre et blanche. Faites-la fondre et faites bouillir l'eau au moins 5 minutes, comme toute autre eau non sûre : voir [eau](/fr/app/gids/water/). L'ébullition n'élimine pas les substances chimiques : ne prenez donc pas de neige au bord d'une route fréquentée ou à côté de sel de déneigement.
 
-### À l'extérieur ou en déplacement
+Source : [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html)
 
-- Reportez votre trajet en cas de verglas. Si vous devez marcher, portez des chaussures à semelle crantée, faites de petits pas et gardez les mains libres.
-- Marchez là où l'on a salé ou dans la neige fraîche à côté du chemin glissant. Restez loin des bords de toit avec des stalactites et des arbres qui ploient sous la glace.
-- À vélo, roulez lentement et gardez vos distances. S'il y a de la glace, descendez.
-- Si vos vêtements sont mouillés, cherchez vite un endroit sec.
-- Sans bâtiment à proximité : trouvez un endroit à l'abri du vent, couvrez toute la peau, isolez-vous du sol et continuez à bouger bras et jambes.
+## Plus de trois jours
 
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during)
+- **Convenez avec les voisins d'une heure fixe** pour frapper les uns chez les autres. Tracez des passages entre les maisons et entretenez-les ensemble.
+- **Un seul trajet pour toute la rue.** Envoyez deux personnes robustes chercher de l'eau, des médicaments et du combustible pour tous.
+- **Fixez un signal** pour ceux qui ont besoin d'aide, comme un tissu rouge à la fenêtre.
+- **Économisez la chaleur.** Une seule pièce, dormir ensemble, chauffer à heures fixes : voir [rester au chaud sans chauffage](/fr/app/gids/warmte-en-koelte/).
+- **Mettez la nourriture du congélateur dehors** dans un bac fermé, à l'abri du soleil et hors de portée des animaux, tant qu'il gèle.
 
-### En voiture
+Source : [Centre de crise National : un plan dans votre quartier ou association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Energimyndigheten : garder la chaleur dans une maison](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 
-**Conduire.** Déneigez entièrement la voiture. Roulez lentement et gardez une grande distance. Freinez, tournez et changez de vitesse en douceur. Si vous dérapez, lâchez l'accélérateur et braquez calmement dans la direction où vous voulez aller. Si la visibilité disparaît, quittez la route au premier endroit sûr.
+## Qui a besoin d'une aide supplémentaire
 
-**Coincé**
+- **Les personnes qui vivent seules ou marchent mal :** passez une fois par jour. S'il n'y a pas de traces devant la porte et pas de lumière, frappez.
+- **Les enfants :** faites-les rentrer régulièrement pour se réchauffer. Ne les laissez pas jouer sous les bords de toit, dans des tunnels de neige le long de la route ou sur de l'eau gelée.
+- **Les animaux :** à l'intérieur, ou dans un abri sec et protégé du vent avec de la nourriture et de l'eau qui ne gèle pas. Rincez les pattes après une promenade sur du sel de déneigement.
 
-1. Restez dans la voiture, sauf si vous voyez un bâtiment tout près. Dans la neige soufflée, on se perd vite.
-2. Allumez les quatre feux de détresse et attachez un tissu de couleur vive à la portière ou à l'antenne.
-3. Dégagez l'échappement. Refaites-le chaque fois avant de démarrer le moteur.
-4. Faites tourner le moteur environ 10 minutes par heure, avec une vitre entrouverte du côté abrité du vent.
-5. Bougez doigts, orteils, bras et jambes. Serrez-vous les uns contre les autres sous une couverture.
-6. Buvez régulièrement. Faites fondre la neige avant de la boire.
-7. La nuit, laissez l'éclairage intérieur allumé pendant que le moteur tourne, pour que les secours vous voient.
+Source : [Centre de crise National : un plan dans votre quartier ou association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [Centre de crise National : un plan pour vos animaux](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux)
 
-Une voiture électrique ne produit pas de CO. Chauffez alors surtout le siège et le volant si possible : cela économise la batterie.
+## Quand c'est fini
 
-Source : [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige)
-
-### Au travail ou à l'école
-
-- Laissez les gens partir plus tôt ou rester sur place avant l'arrivée du verglas.
-- Salez les accès, escaliers et quais de chargement. Fermez les locaux sous un toit plat au moindre signe d'alerte.
-- Écoles : gardez les enfants à l'intérieur jusqu'à ce que quelqu'un puisse venir les chercher en sécurité, et tenez une liste des présents.
-
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
-
-### Enfants
-
-- Habillez les enfants en couches, avec bonnet et moufles. Faites-les rentrer régulièrement pour se réchauffer.
-- Ne les laissez pas jouer sous les bords de toit, dans des tunnels creusés dans la neige le long de la route ou sur de l'eau gelée. Voir [Hiver et neige dehors](/fr/app/gids/winter-en-sneeuw-buiten/).
-
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
-
-### Personnes vulnérables
-
-- Faites les courses et allez chercher les médicaments des voisins âgés avant la neige.
-- Passez au moins une fois par jour chez les personnes seules, ou regardez s'il y a de la lumière et des traces devant la porte.
-- Une personne cardiaque ne déneige pas.
-
-Source : [Centre de crise National : un plan dans votre quartier](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
-
-### Animaux domestiques et autres animaux
-
-- Rentrez les animaux domestiques. Ceux qui restent dehors ont besoin d'un abri sec et sans vent, d'assez de nourriture et d'une eau qui ne gèle pas.
-- Rincez les pattes après une promenade sur du sel de déneigement.
-
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Centre de crise National : un plan pour vos animaux](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux)
-
-## Après
-
-- Au dégel : attention aux chutes de neige et de stalactites, à l'eau dans la cave et aux fuites de conduites éclatées.
-- Contrôlez toit, gouttières et cheminée depuis le sol. Faites examiner les dégâts par un professionnel et prenez des photos pour votre assureur.
+- Au dégel, attention aux chutes de neige et de stalactites de glace, à l'eau dans la cave et aux conduites qui fuient.
+- Examinez le toit, les gouttières et la cheminée depuis le sol. Ne rallumez le poêle que si la cheminée est dégagée.
 - L'eau de fonte qui regèle la nuit rend les routes à nouveau glissantes.
-- Complétez vos réserves d'eau, de nourriture, de sel et de piles.
 
 Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
 
-## À ne pas faire
+## Préparer à l'avance
 
-- Ne pas monter soi-même sur un toit couvert de neige.
-- Ne pas utiliser de barbecue, de réchaud ni de groupe électrogène à l'intérieur.
-- Ne pas partir à pied d'une voiture coincée si aucun bâtiment n'est en vue.
-- Ne pas manger de neige : faites-la d'abord fondre.
-- Ne pas verser d'eau bouillante sur une vitre gelée.
-- Ne pas toucher de câbles ni de lignes qui pendent.
+- Pelle à neige, sel de déneigement ou sable, lampe de poche, radio à piles, détecteur de CO.
+- De l'eau, de la nourriture et des médicaments pour au moins une semaine : voir [réserve d'urgence](/fr/app/gids/noodvoorraad/).
+- Dans la voiture : couverture, vêtements chauds, eau, nourriture, lampe de poche, grattoir, sable et une petite pelle. Partez avec un réservoir ou une batterie bien remplis.
+- Des évacuations de toit propres et des conduites isolées.
 
-Source : [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige)
-
-## Plus d'informations
-
-À lire à l'avance, ou quand Internet fonctionne :
-
-- Centre de crise National : neige. IRM : avertissements pour neige et routes glissantes.
-- [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/) et [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/) dans cette app.
-
-Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [IRM : explication des avertissements](https://www.meteo.be/fr/meteo/avertissements/explications-avertissements)
+Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)

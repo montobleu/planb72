@@ -1,165 +1,138 @@
 ---
 titel: "Kraftstoff- und Gasmangel"
 volgorde: 31
-kort: "Es gibt zu wenig Benzin, Diesel, Heizöl oder Erdgas zum Fahren und Heizen."
+kort: "Es gibt wenig oder kein Benzin, Diesel, Heizöl oder Erdgas. Was Sie haben einteilen, warm bleiben, kochen und ohne Kraftstoff unterwegs sein."
 stappen:
-  - "Legen Sie fest, was wirklich nötig ist: Arbeit, Pflege, Schule, Essen. Streichen Sie die anderen Fahrten."
-  - "Behalten Sie im Tank eine Reserve für eine Notfahrt zur Arztpraxis oder ins Krankenhaus."
-  - "Fahren Sie zusammen, nehmen Sie Rad oder öffentliche Verkehrsmittel und fahren Sie auf der Autobahn mindestens 10 km pro Stunde langsamer."
-  - "Drehen Sie den Thermostat herunter, heizen Sie einen Raum und verbrauchen Sie weniger warmes Wasser."
-  - "Sparen Sie auch Strom: Ein Teil davon wird mit Gas erzeugt."
-  - "Heizen Sie nur mit Geräten, die für Innenräume gemacht sind, mit Abzug und CO-Melder."
-  - "Schlägt ein CO-Melder an, gehen Sie hinaus und rufen Sie die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist). Riechen Sie Gas, gehen Sie ebenfalls hinaus und folgen Sie der Karte zum Gasleck."
+  - "Zählen Sie, was Sie haben: Tank, Kanister, Heizöl, Gasflaschen, Holz. Teilen Sie es durch die Zahl der Wochen, die Sie durchhalten wollen."
+  - "Halten Sie im Auto eine Reserve für eine einzige Notfahrt zur Arztpraxis oder ins Krankenhaus und rühren Sie sie nicht an."
+  - "Streichen Sie jede Fahrt, die nicht nötig ist. Gehen Sie zu Fuß, nehmen Sie das Rad oder fahren Sie zu mehreren in einem Auto."
+  - "Heizen Sie einen einzigen Raum und leben Sie dort zusammen. Kochen Sie einmal pro Tag für mehrere Familien."
+  - "Heizen Sie nur mit einem Gerät, das für Innenräume gemacht ist, mit frischer Luft und einem CO-Melder."
+  - "Fällt das Gas aus, schließen Sie den Hahn am Zähler und schalten Sie alle Gasgeräte aus."
+  - "Kopfschmerzen oder Schwindel bei einem Feuer, oder riechen Sie Gas: Gehen Sie mit allen nach draußen. Rufen Sie von draußen die 112 an. Gelingt das nicht, holen Sie Hilfe in der Nachbarschaft (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
 niet:
-  - "Keinen Kraftstoff hamstern oder in Haus, Keller oder Wohnung lagern."
-  - "Nicht mit Gasherd, Backofen, Grill oder Stromerzeuger heizen."
+  - "Keinen Kraftstoff hamstern und keinen Kraftstoff in Haus, Keller oder Wohnung lagern."
+  - "Nicht mit Gasherd, Backofen, Grill oder Generator heizen."
   - "Kraftstoff nicht mit dem Mund ansaugen."
-  - "Keinen anderen Brennstoff in Ofen oder Kessel geben als den vorgesehenen."
-  - "Gaszähler oder Gashahn des Netzbetreibers nicht selbst öffnen oder reparieren."
+  - "Keinen anderen Brennstoff in Ofen oder Kessel geben als den, für den er gemacht ist."
 status: concept
-vertaling: machine
-origineel_datum: "2026-12-26"
 datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Ausfall der Ölversorgung"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung
-  - naam: "Nationales Krisenzentrum: Ausfall der Erdgasversorgung"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung
-  - naam: "Nationales Krisenzentrum: ein Notfallset für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "Ready.gov: power outages"
-    url: https://www.ready.gov/power-outages
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie"
+  - naam: "Nationales Krisenzentrum: Störung der Erdgasversorgung"
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung"
+  - naam: "Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek"
+    url: "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur"
+  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
   - naam: "IEA: 10-Point Plan to Cut Oil Use"
-    url: https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use
-  - naam: "Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein
+    url: "https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use"
+  - naam: "Nationales Krisenzentrum: Kältewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
+  - naam: "Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CPSC: Portable Generator Hazards"
+    url: "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf"
+  - naam: "EPA Burn Wise: best wood-burning practices"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+  - naam: "Energimyndigheten: Wärme im Haus bei Stromausfall"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "Nationales Krisenzentrum: ein Plan für Tiere"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere"
+  - naam: "Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen"
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-## Erkennen
+## Was ausfällt
 
-- **Öl:** Tankstellen haben nichts mehr oder verkaufen begrenzte Mengen. Heizöl wird später geliefert. Belgien hat einen vorgeschriebenen Sicherheitsvorrat, der den ersten Bedarf decken kann.
-- **Erdgas:** Die Behörden bitten darum, weniger zu verbrauchen, und können eine Alarmstufe oder einen Notfall ausrufen. Haushalte und Pflege werden so lange wie möglich geschützt.
-- **Folge für den Strom:** Weniger Gas kann auch weniger Strom bedeuten. Rechnen Sie mit [Stromausfall](/de/app/wat-nu/stroomuitval/).
-- **Folge für Geschäfte:** Lastwagen fahren weniger. Siehe [Lebensmittelknappheit und leere Geschäfte](/de/app/wat-nu/voedseltekort/).
+- **Öl.** Tankstellen sind leer oder verkaufen kleine Mengen. Heizöl wird später oder gar nicht geliefert. Lastwagen fahren weniger, also werden die Geschäfte leerer: siehe [Lebensmittelknappheit](/de/app/wat-nu/voedseltekort/).
+- **Erdgas.** Der Druck sinkt oder fällt weg. Haushalte und Pflege werden so lange wie möglich geschützt.
+- **Strom.** Ein Teil wird mit Gas erzeugt. Weniger Gas kann auch [Stromausfall](/de/app/wat-nu/stroomuitval/) bedeuten.
+- **Verkehr.** Busse, häusliche Pflege und Lieferungen nach Hause fahren weniger.
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
+Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
 
-## Vorbereiten
+## Erste Stunden
 
-- Lassen Sie Auto und Heizkessel warten. Schlechte Wartung kostet Brennstoff.
-- Bestellen Sie Heizöl vor dem Winter, nicht erst, wenn der Tank fast leer ist.
-- Tanken Sie nach, wenn der Tank halb leer ist. So haben Sie immer eine Reserve, ohne zu hamstern.
-- Halten Sie Ihr Fahrrad fahrbereit, mit Licht, Taschen und Flickzeug.
-- Schreiben Sie auf, mit wem Sie zusammen fahren können und wer Sie braucht.
-- Dichten Sie Ritzen ab, isolieren Sie Leitungen und legen Sie Decken und warme Kleidung bereit.
+1. **Messen Sie Ihren Vorrat.** Peilen Sie den Heizöltank, wiegen Sie Gasflaschen (das Leergewicht steht auf der Flasche), schauen Sie, wie voll das Auto ist.
+2. **Stellen Sie den Thermostat niedriger**, in leeren Räumen am niedrigsten, aber lassen Sie Leitungen nicht einfrieren.
+3. **Regeln Sie, was nicht warten kann:** Medikamente, häusliche Pflege, Dialyse. Vereinbaren Sie jetzt, wer fährt.
+4. **Pumpen Sie die Fahrradreifen auf** und legen Sie Lampen und Taschen bereit. Siehe [Fahrzeug und Fahrrad](/de/app/gids/voertuig-en-fiets/).
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: ein Notfallset für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)
+**Wenn das Gas ganz ausfällt**
 
-## Während
+1. Schalten Sie Kessel, Herd und alle anderen Gasgeräte aus.
+2. Schließen Sie den Gashahn am Zähler. Kommt der Druck zurück, kann sonst Gas aus einem offenen Gerät strömen.
+3. Öffnen Sie ihn erst wieder, wenn der Netzbetreiber sagt, dass es erlaubt ist: siehe [Gas, Wasser und Strom abstellen](/de/app/gids/huis-afsluiten/).
 
-### Zu Hause
+Quelle: [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen)
 
-| Wahl | Heizen mit wenig Brennstoff |
-|---|---|
-| Beste | Thermostat niedriger, einen Raum heizen, Türen zu, warme Kleidung in Schichten |
-| Gute | Ein Holz- oder Pelletofen mit gekehrtem Schornstein und CO-Melder |
-| Gute | Ein sparsames elektrisches Gerät in einem Raum, solange es Strom gibt |
-| Notlösung | Zusammen in einem kleinen Raum schlafen, mit Decken, Wärmflaschen und einem Zelt oder Tuch über dem Bett, oder zu Nachbarn oder in ein beheiztes öffentliches Gebäude gehen |
+## Erste Tage
 
-- Drehen Sie den Thermostat nachts und in leeren Räumen herunter, aber lassen Sie Leitungen nicht einfrieren.
-- Duschen Sie kürzer und waschen Sie bei niedriger Temperatur. Trocknen Sie Wäsche auf der Leine.
-- Kochen Sie mit Deckel und für mehrere Tage auf einmal.
-- Lüften Sie jeden Tag kurz. Das ist auch nötig, wenn Sie wenig heizen.
+**Heizen und kochen mit wenig**
 
-Weitere Wege ohne Heizung: [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/). Zu Kälte und Unterkühlung: [Kältewelle](/de/app/wat-nu/kou/).
+- Leben Sie in einem einzigen Raum mit geschlossenen Türen und tragen Sie mehrere Schichten. Wie Sie das angehen, steht in [Warm bleiben ohne Heizung](/de/app/gids/warmte-en-koelte/).
+- Lüften Sie jeden Tag 10 Minuten, auch wenn Sie wenig heizen.
+- Kochen Sie mit Deckel, für mehr Menschen zugleich, und lassen Sie Essen in einer Kiste mit Decken nachgaren: siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
+- Waschen Sie sich mit einer Schüssel warmem Wasser und einem Waschlappen. Waschen Sie Kleidung kalt und trocknen Sie sie auf einer Leine.
 
-**Wenn das Gas ganz ausfällt.** Schalten Sie Kessel und alle Gasgeräte aus und schließen Sie den Gashahn am Zähler. Sonst kann Gas aus einem offenen Gerät strömen, wenn der Druck zurückkommt. Schalten Sie Geräte erst wieder ein, wenn der Netzbetreiber es erlaubt. Riechen Sie Gas, folgen Sie [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
+**Unterwegs sein**
 
-**Wenn Strom oder Netz ausfällt.** Die meisten Kessel und Pelletöfen funktionieren nicht ohne Strom. Ein Stromerzeuger steht immer draußen, weit weg von Fenstern und Türen. Kommt der Anruf bei der 112 nicht zustande, versuchen Sie ein anderes Gerät oder einen anderen Ort, oder lassen Sie andere anrufen. Ist die 112 nicht erreichbar, andere Anrufe aber schon, versuchen Sie die 101. Ist kein Anruf möglich, helfen Sie zusammen mit den Menschen in der Nähe oder holen Sie Hilfe bei der nächsten Polizeidienststelle, Feuerwache oder im nächsten Krankenhaus (siehe Notrufnummern, Wenn kein Anruf möglich ist).
+| Entfernung | Beste Wahl |
+| --- | --- |
+| Bis 3 km | zu Fuß, mit Rucksack oder Schubkarre |
+| Bis 15 km | mit dem Rad, mit Taschen oder einem Anhänger |
+| Weiter | zusammen in einem Auto, einmal pro Woche, mit einer Liste der ganzen Straße |
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Ready.gov: power outages](https://www.ready.gov/power-outages) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
+- Fahren Sie langsam: auf der Autobahn mindestens 10 km pro Stunde langsamer. Beschleunigen Sie sanft, bremsen Sie früh und stellen Sie den Motor ab, wenn Sie stehen.
+- Nehmen Sie Dachbox und schwere Sachen aus dem Auto und bringen Sie die Reifen auf den richtigen Druck.
+- Nehmen Sie Bargeld, Wasser und eine Taschenlampe mit. Zapfsäulen und Zahlungsterminals können ausfallen.
+- An der Zapfsäule: Motor aus, nicht rauchen, und füllen Sie nur den Tank oder einen zugelassenen Kanister.
 
-### Draußen oder unterwegs
+Quelle: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0)
 
-- Gehen Sie früher los und planen Sie eine zweite Route zu Fuß oder mit dem Rad. Busse und Züge sind voller.
-- Nehmen Sie Wasser, Regenkleidung, eine Taschenlampe und Bargeld mit: Ladesäulen, Zapfsäulen und Zahlterminals können ausfallen.
+## Länger als drei Tage
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung)
+**Teilen Sie pro Woche ein, nicht pro Tag.** Rechenbeispiel: Im Tank sind 30 Liter und das Auto verbraucht 6 Liter pro 100 km. Halten Sie 10 Liter für eine Notfahrt zurück. Mit den anderen 20 Litern fahren Sie etwa 330 km. Auf 8 Wochen verteilt sind das gut 40 km pro Woche.
 
-### Im Auto
+- **Teilen Sie mit der Straße.** Ein Auto fährt, die anderen Tanks sind Reserve. Schreiben Sie auf, wer was beigetragen hat.
+- **Erstellen Sie einen Plan mit Schichten** für Wasser, Essen und Pflege, damit nie zwei halb leere Autos fahren.
+- **Lagern Sie Kraftstoff draußen** in einem zugelassenen, geschlossenen Kanister, im Schatten, weg von Feuer, Haus und Kindern. Benutzen Sie Benzin nie, um ein Feuer anzuzünden.
+- **Steigen Sie auf Holz um**, wenn Sie einen Ofen mit freiem Schornstein haben. Nur trockenes, unbehandeltes Holz.
+- **Behalten Sie den Generator für das, was wirklich sein muss**, in einem einzigen Durchgang pro Tag: siehe [Licht und Energie](/de/app/gids/licht-en-energie/).
 
-| Wahl | Unterwegs sein |
-|---|---|
-| Beste | Nicht fahren: Homeoffice, zu Fuß, mit dem Rad |
-| Gute | Öffentliche Verkehrsmittel oder gemeinsam in einem vollen Auto |
-| Notlösung | Nur für Pflege und Essen fahren, langsam, auf dem kürzesten sicheren Weg |
+Quelle: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf) · [EPA Burn Wise: best wood-burning practices](https://www.epa.gov/burnwise/best-wood-burning-practices)
 
-- Beschleunigen Sie sanft, bremsen Sie früh und schalten Sie den Motor im Stand aus.
-- Nehmen Sie Dachbox und schwere Sachen aus dem Auto.
-- Erledigen Sie Einkäufe in einer Fahrt und bringen Sie Nachbarn etwas mit.
-- An der Zapfsäule: Motor aus, nicht rauchen und nur den Tank oder einen zugelassenen Kanister füllen, wie auf dem Schild angegeben.
-- Bleiben Sie liegen, folgen Sie den Schritten bei einer Panne in [Fahrzeug und Fahrrad](/de/app/gids/voertuig-en-fiets/).
+## Wer zusätzliche Hilfe braucht
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
+- **Ältere Menschen, Babys und Kranke** brauchen mehr Wärme, mindestens 18 °C in ihrem Zimmer. Gelingt das nicht, lassen Sie sie dort übernachten, wo es warm ist.
+- **Häusliche Pflege oder Dialyse:** Suchen Sie jetzt zwei Personen, die fahren können, wenn der gewöhnliche Transport ausfällt.
+- **Sauerstoff oder ein anderes Gerät mit Strom:** siehe [Medikamente und Pflege](/de/app/gids/medicatie-en-zorg/).
+- **Tiere:** Sorgen Sie für Futter für mindestens eine Woche und holen Sie es gemeinsam mit anderen.
 
-### Bei der Arbeit oder in der Schule
+Quelle: [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Nationales Krisenzentrum: ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere)
 
-- Lassen Sie alle, die können, zu Hause arbeiten, bis zu drei Tage pro Woche oder mehr. Legen Sie Besprechungen auf denselben Tag.
-- Erstellen Sie eine Liste der Aufgaben, die weiterlaufen müssen, und wer dafür fahren muss.
-- Schließen Sie ungenutzte Räume und bringen Sie Menschen in den wärmsten Räumen zusammen.
+## Wenn es vorbei ist
 
-Quelle: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
+1. Tanken und bestellen Sie gewöhnliche Mengen, damit es für alle reicht.
+2. Öffnen Sie das Gas nach den Regeln und schalten Sie Geräte eines nach dem anderen ein.
+3. Hat ein Gasgerät eine gelbe Flamme, schalten Sie es aus, bis eine Fachkraft es geprüft hat.
+4. Stellen Sie die Heizung schrittweise höher und schauen Sie, ob nichts leckt.
 
-### Kinder
+Quelle: [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-- Ziehen Sie Kinder in Schichten an und lassen Sie sie gemeinsam im beheizten Raum spielen.
-- Bringen Sie Kinder zu Fuß oder mit dem Rad, in einer Gruppe mit anderen Eltern.
+## Vorher bereitlegen
 
-Quelle: [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung)
+- Tanken Sie nach, wenn der Tank halb leer ist, und bestellen Sie Heizöl vor dem Winter.
+- Ein fahrbereites Fahrrad mit Lampen, Taschen und Flickzeug.
+- Decken, warme Kleidung, Dichtungsstreifen und ein CO-Melder.
+- Eine Liste, wer zusammen fahren kann und wer Sie braucht.
 
-### Schutzbedürftige Personen
-
-- Ältere Menschen, Babys und Kranke brauchen mehr Wärme. Stellen Sie für sie den Thermostat nicht zu niedrig und schauen Sie täglich vorbei.
-- Haben Sie häusliche Pflege oder Dialyse, fragen Sie jetzt, wie der Transport bei einem Mangel weiterläuft.
-- Nutzen Sie Sauerstoff oder ein anderes Gerät mit Strom, siehe [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
-
-Quelle: [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein)
-
-### Haustiere und Tiere
-
-- Sorgen Sie für Futter für mindestens eine Woche, damit Sie weniger fahren müssen.
-- Vereinbaren Sie mit anderen Haltern, Futter und Einstreu gemeinsam zu holen. Halten Sie die Stalllüftung in Betrieb.
-
-Quelle: [Nationales Krisenzentrum: ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung)
-
-## Danach
-
-1. Tanken und bestellen Sie normale Mengen, auch wenn es wieder genug gibt.
-2. Lassen Sie ein Gasgerät, das schlecht startet oder eine gelbe Flamme hat, von einer Fachkraft prüfen.
-3. Drehen Sie die Heizung schrittweise hoch und schauen Sie, ob Leitungen lecken.
-4. Behalten Sie sparsame Gewohnheiten, die gut funktionierten. Sie verkleinern den nächsten Mangel.
-
-Quelle: [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung)
-
-## Nicht tun
-
-- Keinen Kraftstoff hamstern oder in Haus, Keller oder Wohnung lagern.
-- Nicht mit Gasherd, Backofen, Grill oder Stromerzeuger heizen.
-- Kraftstoff nicht mit dem Mund ansaugen.
-- Keinen anderen Brennstoff in Ofen oder Kessel geben als den vorgesehenen.
-- Gaszähler oder Gashahn des Netzbetreibers nicht selbst öffnen oder reparieren.
-
-Quelle: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
-
-## Mehr Informationen
-
-Vorab zu lesen, oder wenn das Internet funktioniert:
-
-- Nationales Krisenzentrum: Störung der Ölversorgung und Störung der Erdgasversorgung.
-- [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/) und [Licht und Energie ohne Netzstrom](/de/app/gids/licht-en-energie/) in dieser App.
-
-Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
+Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung) · [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)

@@ -1,163 +1,136 @@
 ---
 titel: "Brandstof- en gastekort"
 volgorde: 31
-kort: "Er is te weinig benzine, diesel, stookolie of aardgas om te rijden en te verwarmen."
+kort: "Er is weinig of geen benzine, diesel, stookolie of aardgas. Wat je hebt verdelen, warm blijven, koken en je verplaatsen zonder."
 stappen:
-  - "Bepaal wat echt nodig is: werk, zorg, school, eten. Schrap de andere ritten."
-  - "Hou in je tank een reserve voor een noodrit naar arts of ziekenhuis."
-  - "Rij samen, neem fiets of openbaar vervoer en rij op de snelweg minstens 10 km per uur trager."
-  - "Zet de thermostaat lager, verwarm één kamer en gebruik minder warm water."
-  - "Spaar ook elektriciteit: een deel ervan wordt met gas gemaakt."
-  - "Verwarm alleen met toestellen die voor binnen gemaakt zijn, met afvoer en CO-melder."
-  - "Gaat een CO-melder af, ga dan naar buiten en bel 112. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt). Ruik je gas, ga ook naar buiten en volg de kaart Gaslek."
+  - "Tel wat je hebt: tank, jerrycans, stookolie, gasflessen, hout. Deel door het aantal weken dat je wilt halen."
+  - "Hou in je auto een reserve voor één noodrit naar arts of ziekenhuis en raak die niet aan."
+  - "Schrap elke rit die niet nodig is. Ga te voet, met de fiets of met meer mensen in één auto."
+  - "Verwarm één kamer en leef daar samen. Kook één keer per dag voor meerdere gezinnen."
+  - "Verwarm alleen met een toestel dat voor binnen gemaakt is, met verse lucht en een CO-melder."
+  - "Valt het gas weg, sluit dan de kraan aan de meter en zet alle gastoestellen uit."
+  - "Hoofdpijn of duizelig bij een vuur, of ruik je gas: ga met iedereen naar buiten. Bel 112 vanaf buiten. Lukt dat niet, haal hulp in de buurt (zie Noodnummers, Als bellen niet lukt)."
 niet:
-  - "Geen brandstof hamsteren of in huis, kelder of appartement bewaren."
-  - "Niet verwarmen met gasfornuis, oven, barbecue of stroomgroep."
+  - "Geen brandstof hamsteren en geen brandstof in huis, kelder of appartement bewaren."
+  - "Niet verwarmen met een gasfornuis, oven, barbecue of generator."
   - "Geen brandstof overhevelen met de mond."
   - "Geen andere brandstof in je kachel of ketel doen dan waarvoor hij gemaakt is."
-  - "Zelf geen gasmeter of gaskraan van de netbeheerder openen of herstellen."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: verstoring van de olievoorziening"
-    url: https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie
-  - naam: "Nationaal Crisiscentrum: verstoring van de aardgasvoorziening"
-    url: https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas
-  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "Ready.gov: power outages"
-    url: https://www.ready.gov/power-outages
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie"
+  - naam: "Nationaal Crisiscentrum: Verstoring van aardgas"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas"
+  - naam: "Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek"
+    url: "https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur"
+  - naam: "Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft"
   - naam: "IEA: 10-Point Plan to Cut Oil Use"
-    url: https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use
-  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
+    url: "https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use"
+  - naam: "Nationaal Crisiscentrum: Koudegolf"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf"
+  - naam: "Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CPSC: Portable Generator Hazards"
+    url: "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf"
+  - naam: "EPA Burn Wise: best wood-burning practices"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+  - naam: "Energimyndigheten: warmte in huis bij een stroomuitval"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "Nationaal Crisiscentrum: een plan voor dieren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren"
+  - naam: "Antigifcentrum: brochure CO-vergiftiging voorkomen"
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
+  - naam: "Nationaal Crisiscentrum: Een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
 ---
 
-## Herkennen
+## Wat valt weg
 
-- **Olie:** tankstations hebben niets meer of verkopen beperkte hoeveelheden. Stookolie wordt later geleverd. België heeft een verplichte veiligheidsvoorraad die de eerste noden kan opvangen.
-- **Aardgas:** de overheid vraagt om minder te verbruiken en kan een alarmfase of noodgeval afkondigen. Huishoudens en zorg worden zo lang mogelijk beschermd.
-- **Gevolg voor stroom:** minder gas kan ook minder elektriciteit betekenen. Hou rekening met [Stroomuitval](/app/wat-nu/stroomuitval/).
-- **Gevolg voor winkels:** vrachtwagens rijden minder. Zie [Voedseltekort en lege winkels](/app/wat-nu/voedseltekort/).
+- **Olie.** Tankstations zijn leeg of verkopen kleine hoeveelheden. Stookolie wordt later of niet geleverd. Vrachtwagens rijden minder, dus winkels worden leger: zie [voedseltekort](/app/wat-nu/voedseltekort/).
+- **Aardgas.** De druk daalt of valt weg. Huizen en zorg worden zo lang mogelijk beschermd.
+- **Stroom.** Een deel wordt met gas gemaakt. Minder gas kan ook [stroomuitval](/app/wat-nu/stroomuitval/) betekenen.
+- **Vervoer.** Bussen, thuiszorg en leveringen aan huis rijden minder.
 
-Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
+Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
 
-## Voorbereiden
+## Eerste uren
 
-- Laat auto en verwarmingsketel onderhouden. Slecht onderhoud kost brandstof.
-- Bestel stookolie voor de winter, niet als de tank bijna leeg is.
-- Tank bij als de tank halfleeg is. Zo heb je altijd een reserve, zonder te hamsteren.
-- Zorg dat je fiets rijklaar is, met lampen, tassen en een herstelset.
-- Schrijf op met wie je samen kunt rijden en wie jou nodig heeft.
-- Dicht kieren, isoleer leidingen en leg dekens en warme kleding klaar.
+1. **Meet je voorraad.** Peil de stookolietank, weeg gasflessen (het leeggewicht staat op de fles), kijk hoe vol de auto zit.
+2. **Zet de thermostaat lager**, in lege kamers het laagst, maar laat leidingen niet bevriezen.
+3. **Regel wat niet kan wachten:** geneesmiddelen, zorg aan huis, dialyse. Spreek nu af wie rijdt.
+4. **Pomp de fietsbanden op** en zet lampen en tassen klaar. Zie [voertuig en fiets](/app/gids/voertuig-en-fiets/).
 
-Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
+**Valt het gas helemaal weg**
 
-## Tijdens
+1. Zet ketel, fornuis en alle andere gastoestellen uit.
+2. Sluit de gaskraan aan de meter. Komt de druk terug, dan kan er anders gas uit een open toestel stromen.
+3. Open ze pas weer als de netbeheerder zegt dat het mag: zie [gas, water en stroom afsluiten](/app/gids/huis-afsluiten/).
 
-### Thuis
+Bron: [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft)
 
-| Keuze | Verwarmen met weinig brandstof |
-|---|---|
-| Beste | Thermostaat lager, één kamer verwarmen, deuren dicht, warme kleding in lagen |
-| Goede | Een kachel op hout of pellets, met een geveegde schoorsteen en een CO-melder |
-| Goede | Een zuinig elektrisch toestel in één kamer, zolang er stroom is |
-| Noodoplossing | Samen in één kleine kamer slapen, met dekens, kruiken en een tent of kap over het bed, of naar buren of een warm openbaar gebouw |
+## Eerste dagen
 
-- Zet de thermostaat 's nachts en in lege kamers lager, maar laat leidingen niet bevriezen.
-- Douche korter en was op lage temperatuur. Droog de was aan een lijn.
-- Kook met een deksel en kook voor meer dagen tegelijk.
-- Verlucht elke dag kort. Dat heb je ook nodig als je weinig verwarmt.
+**Verwarmen en koken met weinig**
 
-Voor meer manieren zonder verwarming: [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/). Voor kou en onderkoeling: [Koudegolf](/app/wat-nu/kou/).
+- Leef in één kamer met de deuren dicht en draag lagen. Hoe je dat aanpakt, staat in [warm blijven zonder verwarming](/app/gids/warmte-en-koelte/).
+- Verlucht elke dag 10 minuten, ook als je weinig verwarmt.
+- Kook met een deksel, voor meer mensen tegelijk, en laat eten nagaren in een kist met dekens: zie [koken zonder stroom](/app/gids/koken-zonder-stroom/).
+- Was je met een kom warm water en een washandje. Was kleren koud en droog ze aan een lijn.
 
-**Als het gas helemaal wegvalt.** Zet de ketel en alle gastoestellen uit en sluit de gaskraan aan de meter. Komt de druk terug, dan kan er anders gas uit een open toestel stromen. Zet toestellen pas weer aan als de netbeheerder zegt dat het mag. Ruik je gas, volg dan [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
+**Je verplaatsen**
 
-**Als de stroom of het netwerk uitvalt.** De meeste ketels en pelletkachels werken niet zonder stroom. Een stroomgroep staat altijd buiten, ver van ramen en deuren. Lukt bellen naar 112 niet, probeer dan een ander toestel of een andere plaats, of laat anderen bellen. Krijg je 112 niet maar lukken andere oproepen wel, probeer dan 101. Werkt geen enkele oproep, help dan met wie in de buurt is, of haal hulp bij het dichtstbijzijnde politiekantoor, een brandweerkazerne of een ziekenhuis (zie Noodnummers, Als bellen niet lukt).
+| Afstand | Beste keuze |
+| --- | --- |
+| Tot 3 km | te voet, met een rugzak of kruiwagen |
+| Tot 15 km | met de fiets, met tassen of een karretje |
+| Verder | samen in één auto, één keer per week, met een lijst van de hele straat |
 
-Bron: [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Ready.gov: power outages](https://www.ready.gov/power-outages) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
+- Rij traag: op de snelweg minstens 10 km per uur trager. Trek zacht op, rem vroeg en zet de motor uit als je stilstaat.
+- Haal dakkoffer en zware spullen uit de auto en zet de banden op druk.
+- Neem cash, water en een zaklamp mee. Pompen en betaalterminals kunnen uitvallen.
+- Aan de pomp: motor uit, niet roken, en vul alleen de tank of een goedgekeurde jerrycan.
 
-### Buiten of onderweg
+Bron: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: Koudegolf](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/koudegolf)
 
-- Vertrek vroeger en plan een tweede route te voet of met de fiets. Bussen en treinen zijn voller.
-- Neem water, regenkleding, een zaklamp en cash mee: laadpalen, pompen en betaalterminals kunnen uitvallen.
+## Langer dan drie dagen
 
-Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie)
+**Verdeel per week, niet per dag.** Rekenvoorbeeld: er zit 30 liter in de tank en de auto verbruikt 6 liter per 100 km. Hou 10 liter apart voor een noodrit. Met de andere 20 liter rij je ongeveer 330 km. Over 8 weken is dat ruim 40 km per week.
 
-### In de auto
+- **Deel met de straat.** Eén auto rijdt, de andere tanks zijn reserve. Schrijf op wie wat inbracht.
+- **Zet een beurtrol op** voor water, eten en zorg, zodat er nooit twee halflege auto's rijden.
+- **Bewaar brandstof buiten** in een goedgekeurde, gesloten jerrycan, in de schaduw, weg van vuur, huis en kinderen. Gebruik benzine nooit om een vuur aan te maken.
+- **Ga over op hout** als je een kachel met een vrije schoorsteen hebt. Alleen droog, onbehandeld hout.
+- **Hou de generator voor wat echt moet**, in één beurt per dag: zie [licht en energie](/app/gids/licht-en-energie/).
 
-| Keuze | Je verplaatsen |
-|---|---|
-| Beste | Niet rijden: thuiswerken, te voet, met de fiets |
-| Goede | Openbaar vervoer, of samen rijden met een volle auto |
-| Noodoplossing | Alleen rijden voor zorg en eten, traag, met de kortste veilige route |
+Bron: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf) · [EPA Burn Wise: best wood-burning practices](https://www.epa.gov/burnwise/best-wood-burning-practices)
 
-- Trek zacht op, rem vroeg en zet de motor uit als je stilstaat.
-- Haal dakkoffer en zware spullen uit de auto.
-- Combineer boodschappen in één rit en neem mee voor buren.
-- Aan de pomp: motor uit, niet roken, en vul alleen de tank of een goedgekeurde jerrycan zoals op het bord staat.
-- Val je stil, volg dan de stappen voor pech in [Voertuig en fiets](/app/gids/voertuig-en-fiets/).
+## Wie extra hulp nodig heeft
 
-Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
+- **Ouderen, baby's en zieken** hebben meer warmte nodig, minstens 18 °C in hun kamer. Lukt dat niet, laat ze dan logeren waar het wel warm is.
+- **Zorg aan huis of dialyse:** zoek nu twee mensen die kunnen rijden als het gewone vervoer uitvalt.
+- **Zuurstof of een ander toestel op stroom:** zie [medicatie en zorg](/app/gids/medicatie-en-zorg/).
+- **Dieren:** zorg voor voer voor minstens een week en haal het samen met anderen.
 
-### Op het werk of op school
+Bron: [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft) · [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: een plan voor dieren](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren)
 
-- Laat thuiswerken wie dat kan, tot drie dagen per week of meer. Leg vergaderingen op dezelfde dag.
-- Maak een lijst van taken die moeten doorgaan en wie daarvoor moet rijden.
-- Sluit lokalen die je niet gebruikt en breng mensen samen in de warmste ruimtes.
+## Als het voorbij is
 
-Bron: [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
+1. Tank en bestel gewone hoeveelheden, zodat er voor iedereen genoeg is.
+2. Open het gas volgens de regels en zet toestellen één voor één aan.
+3. Geeft een gastoestel een gele vlam, zet het dan uit tot een vakman het nakeek.
+4. Zet de verwarming stap voor stap hoger en kijk of er niets lekt.
 
-### Kinderen
+Bron: [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Antigifcentrum: brochure CO-vergiftiging voorkomen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-- Kleed kinderen in lagen en laat ze samen spelen in de verwarmde kamer.
-- Breng kinderen te voet of met de fiets, in groep met andere ouders.
+## Vooraf klaarleggen
 
-Bron: [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie)
+- Tank bij als de tank halfleeg is en bestel stookolie voor de winter.
+- Een fiets die rijdt, met lampen, tassen en een herstelset.
+- Dekens, warme kleding, tochtstrips en een CO-melder.
+- Een lijst van wie samen kan rijden en wie jou nodig heeft.
 
-### Kwetsbare personen
-
-- Ouderen, baby's en zieken hebben meer warmte nodig. Zet voor hen de thermostaat niet te laag en ga elke dag langs.
-- Heb je zorg aan huis of dialyse, vraag dan nu hoe het vervoer doorgaat bij een tekort.
-- Gebruik je zuurstof of een ander toestel op stroom, zie [Medicatie en zorg in een noodsituatie](/app/gids/medicatie-en-zorg/).
-
-Bron: [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: een plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
-
-### Huisdieren en dieren
-
-- Zorg voor voer voor minstens een week, zodat je minder moet rijden.
-- Spreek met andere houders af om samen voer en strooisel te halen. Hou ventilatie van stallen draaiend.
-
-Bron: [Nationaal Crisiscentrum: een plan voor dieren](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie)
-
-## Daarna
-
-1. Tank en bestel gewone hoeveelheden, ook als er weer genoeg is.
-2. Laat een gastoestel dat niet goed start of een gele vlam geeft nakijken door een vakman.
-3. Zet de verwarming stap voor stap hoger en kijk of leidingen niet lekken.
-4. Hou de zuinige gewoonten die goed werkten. Ze verkleinen het volgende tekort.
-
-Bron: [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie)
-
-## Niet doen
-
-- Geen brandstof hamsteren of in huis, kelder of appartement bewaren.
-- Niet verwarmen met gasfornuis, oven, barbecue of stroomgroep.
-- Geen brandstof overhevelen met de mond.
-- Geen andere brandstof in je kachel of ketel doen dan waarvoor hij gemaakt is.
-- Zelf geen gasmeter of gaskraan van de netbeheerder openen of herstellen.
-
-Bron: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
-
-## Meer informatie
-
-Vooraf te lezen, of als het internet werkt:
-
-- Nationaal Crisiscentrum: verstoring van olie en verstoring van aardgas.
-- [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/) en [Licht en energie zonder netstroom](/app/gids/licht-en-energie/) in deze app.
-
-Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
+Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)

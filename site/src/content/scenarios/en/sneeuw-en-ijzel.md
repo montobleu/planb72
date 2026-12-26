@@ -1,184 +1,131 @@
 ---
 titel: "Snow and black ice"
 volgorde: 23
-kort: "You are snowed in, the road is like glass, a heavy load of snow lies on the roof or your car is stuck."
+kort: "You are snowed in, the road is like glass, a heavy load of snow lies on the roof or you are stuck in the car."
 stappen:
-  - "Stay indoors if you can and postpone journeys. If you must go, tell someone where you are going and by which route."
-  - "Stuck in the snow by car: stay with the car. Run the engine for about 10 minutes per hour, clear the exhaust first and open a window slightly."
-  - "Keep exits, ventilation grilles and the heating flue clear of snow. This prevents CO poisoning."
-  - "If the roof creaks, the ceiling sags or doors suddenly jam, go outside at once and let nobody back in."
-  - "Heat a single room, wear layers and air the room for 10 minutes every day."
-  - "Call 112 if there is danger to life. If that does not work, have someone else call or ask for help nearby (see Emergency numbers, If you cannot call)."
+  - "Stay indoors and postpone your journey. If you must go, tell someone where you are going, by which route and when you will be back."
+  - "Stuck in the car: stay in the car. Clear the exhaust, run the engine for 10 minutes per hour and leave a window slightly open."
+  - "Keep the front door, a second exit, ventilation grilles and the heating flue clear of snow."
+  - "If the roof creaks, the ceiling sags or doors suddenly jam, go outside at once."
+  - "Live in one room, wear layers of clothing and air the room for 10 minutes every day."
+  - "Call 112 if there is danger to life. Expect help to take a long time to arrive. If you cannot get through, get help nearby (see Emergency numbers, If you cannot call)."
 niet:
   - "Do not climb onto a snow-covered roof yourself."
   - "Do not use a barbecue, camping stove or generator indoors."
-  - "Do not leave a stuck car on foot if no building is in sight."
+  - "Do not leave a stuck car on foot if you cannot see a building."
   - "Do not eat snow: melt it first."
-  - "Do not pour boiling water on a frozen windscreen."
   - "Do not touch cables or sagging lines."
 status: concept
-vertaling: machine
-origineel_datum: "2026-12-26"
 datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: snow and ice"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/snow
-  - naam: "FEMA: snow load safety"
-    url: https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf
+    url: "https://crisiscenter.be/en/risks-belgium/natural-risks/snow"
   - naam: "National Weather Service: during a winter storm"
-    url: https://www.weather.gov/safety/winter-during
-  - naam: "Ready.gov: winter weather"
-    url: https://www.ready.gov/winter-weather
-  - naam: "National Crisis Center: an emergency kit at home"
-    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
-  - naam: "City of Leuven: snow and ice"
-    url: https://leuven.be/sneeuw
-  - naam: "National Crisis Center: a plan in your neighbourhood"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club
-  - naam: "112.be: Frequently asked questions"
-    url: https://112.be/en/frequently-asked-questions
+    url: "https://www.weather.gov/safety/winter-during"
+  - naam: "CDC: stay safe during and after a winter storm"
+    url: "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
+  - naam: "FEMA: snow load safety"
+    url: "https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf"
+  - naam: "National Crisis Center: A plan for your neighbourhood or association"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club"
+  - naam: "Energimyndigheten: keeping a house warm in a power cut"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
   - naam: "National Crisis Center: a plan for animals"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/animals
-  - naam: "RMI: explanation of the warnings"
-    url: https://www.meteo.be/en/weather/warnings/info-warnings
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/animals"
+  - naam: "National Crisis Center: An emergency kit at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-## Recognise
+## What stops working
 
-- **Snow** makes roads and doors unusable and weighs heavily on roofs, especially if rain falls on it or the wind piles it up.
-- **Black ice** forms when rain freezes at once. You can barely see it. It can break branches and power lines and also stops trains.
-- **Signs of an overloaded roof:** creaking or popping, a sagging ceiling or beams, new cracks in walls or wood, doors or windows that suddenly jam, leaks.
-- Heavy snow showers often last less than an hour, but visibility can vanish within minutes.
+- **Roads.** Emergency services, deliveries and home care come later or not at all.
+- **Power.** Black ice breaks branches and power lines. See [power cut](/en/app/wat-nu/stroomuitval/) and [severe cold](/en/app/wat-nu/kou/).
+- **Water and heating.** Pipes freeze and snow can block the flue of your boiler. The combustion gases then come into the home.
+- **Visibility.** A heavy snow shower can take away visibility within minutes. It often lasts less than an hour: waiting pays off.
 
-For the cold itself, hypothermia and frozen pipes: see [Cold wave](/en/app/wat-nu/kou/).
+Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html)
 
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during)
+## First hours
 
-## Prepare
+1. **Stay at home** and check that everyone is indoors, including animals.
+2. **Fill up with water** in case pipes freeze or the power fails.
+3. **Bring wood, shovel and salt inside** before the door is snowed in.
+4. **Clear a path** from the front door to the street and to a second exit. Do that every few hours, so that it stays light work.
+5. **Clear the grilles and flue** of the boiler, stove and ventilation. If the flue is blocked, switch the appliance off.
+6. **No road salt?** Use sand or cat litter. They do not melt the ice, but they give grip.
 
-**At home**
+**If you are stuck in the car**
 
-- Have the heating and chimney checked before winter. Insulate pipes.
-- Keep a snow shovel, road salt or sand, a torch and a battery radio ready.
-- Store water, food and medicines for at least 72 hours, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/).
-- Fit a battery-powered CO alarm.
-- Flat roof, old roof, greenhouse or carport: ask a professional how much snow it can carry. Clear drains before winter.
+1. Stay in the car, unless you can see a building close by. In blowing snow you quickly lose your way.
+2. Switch on the hazard lights and tie a brightly coloured cloth to the door or aerial.
+3. Clear the exhaust, every time again before you start the engine.
+4. Run the engine for 10 minutes per hour, with a window on the sheltered side slightly open.
+5. Huddle close together under a blanket. Move your fingers, toes, arms and legs.
+6. Melt snow in a bottle or tin before you drink it. Eating snow cools you down.
+7. At night, leave the interior light on while the engine is running. After the snowfall, open the bonnet as a sign that you need help.
 
-**In the car**
+An electric car gives off no CO. Mainly heat the seat and steering wheel, which saves the battery.
 
-- Winter tyres, ice scraper, blanket, warm clothing, water, food, torch, sand and a small shovel.
-- Set off with a well-filled tank or battery.
+Source: [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow)
 
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
+## First days
 
-## During
-
-### At home
-
-1. Stay indoors as much as possible. Heat a single room and close the doors to unused rooms.
-2. Air the room for 10 minutes every day, even when it is cold.
-3. Regularly clear the front door, a second exit and the grilles and flue of your heating.
-4. Clear snow in short spells. Heavy shovelling in the cold can trigger a heart attack.
-5. Clear the pavement outside your door. In Leuven, for example, a passage 1 metre wide must be clear, and with black ice you must sweep, shovel or grit. Check in advance what applies in your municipality.
+**Clearing snow.** Shovel small amounts, push rather than lift and take breaks. Cold and heavy work together can trigger a heart attack. Anyone with a heart condition does not clear snow.
 
 **Snow on the roof**
 
-| Choice | What |
-|---|---|
-| Best | Have a professional clear it, with fall protection |
-| Good | Pull snow down from the ground with a long non-metal rake, away from power lines |
-| Emergency solution | Leave the roof alone, stay out of the rooms below and get out at any warning sign |
+- Watch for the signs of an overloaded roof: creaking or popping, a sagging ceiling or beams, new cracks, doors or windows that suddenly jam, leaks. In that case go outside at once and let nobody back in.
+- Rain on snow makes the load much heavier. Flat roofs, greenhouses and carports give way first: stay out of them.
+- Pull snow down from the ground with a long rake that is not made of metal, away from power lines. Leave about 5 cm so as not to damage the roof.
+- If you cannot reach it from the ground, leave the roof alone and do not use the rooms below.
+- Stay away from roof edges: snow and icicles fall without warning.
 
-- Leave about 5 cm of snow so as not to damage the roof.
-- Do not make piles on the roof. Keep people away from where snow and icicles fall.
+**Going outside**
 
-**If the power or network fails.** Follow [Power cut](/en/app/wat-nu/stroomuitval/) and [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/). Agree a fixed time with neighbours to knock on each other's doors. If you cannot get through to 112, try another phone or another place, or have others call. If 112 cannot be reached but other calls work, try 101. If no calls work at all, help together with the people nearby, or get help at the nearest police station, fire station or hospital (see Emergency numbers, If you cannot call).
+- Wear shoes with a deep tread, take small steps and keep your hands free.
+- Walk in fresh snow beside the slippery path. Do not walk under trees that are bending under the ice.
+- Do not carry a load in your arms. Move a child or water on a sledge.
+- Come back before dark. If your clothes get wet, go indoors at once.
 
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [City of Leuven: snow and ice](https://leuven.be/sneeuw) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
+**Water from snow.** Take clean, white snow. Melt it and boil the water for at least 5 minutes, like any other unsafe water: see [water](/en/app/gids/water/). Boiling does not remove chemicals: so do not take snow from beside a busy road or next to road salt.
 
-### Outdoors or on the move
+Source: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html)
 
-- Postpone your trip when there is black ice. If you must walk, wear shoes with a deep tread, take small steps and keep your hands free.
-- Walk where grit has been spread or in fresh snow beside the slippery path. Stay away from roof edges with icicles and from trees bending under the ice.
-- Cycle slowly and keep your distance. If it is icy, get off.
-- If your clothes get wet, find a dry place quickly.
-- With no building nearby: find a spot out of the wind, cover all skin, insulate yourself from the ground and keep moving your arms and legs.
+## Longer than three days
 
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during)
+- **Agree a fixed time with the neighbours** to knock on each other's doors. Clear paths between the houses and keep them open together.
+- **One trip for the whole street.** Have two strong people fetch water, medicines and fuel for everyone.
+- **Agree on a signal** for anyone who needs help, such as a red cloth at the window.
+- **Save heat.** One room, sleeping together, heating at fixed times: see [staying warm without heating](/en/app/gids/warmte-en-koelte/).
+- **Put food from the freezer outside** in a closed container, out of the sun and out of reach of animals, as long as it is freezing.
 
-### In the car
+Source: [National Crisis Center: A plan for your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Energimyndigheten: keeping a house warm in a power cut](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 
-**Driving.** Clear all snow off the car. Drive slowly and keep a long distance. Brake, steer and change gear gently. If you start to skid, ease off the accelerator and steer calmly in the direction you want to go. If visibility vanishes, leave the road at the first safe place.
+## Who needs extra help
 
-**Stuck**
+- **Anyone who lives alone or has trouble walking:** call in once a day. If there are no tracks at the door and no light is on, knock.
+- **Children:** let them warm up indoors regularly. Do not let them play under roof edges, in snow tunnels beside the road or on frozen water.
+- **Animals:** indoors, or in a dry and windproof shelter with feed and water that does not freeze. Rinse paws after a walk over road salt.
 
-1. Stay in the car unless you can see a building close by. In blowing snow you quickly lose your way.
-2. Switch on all four hazard lights and tie a brightly coloured cloth to the door or aerial.
-3. Clear the exhaust. Do so again every time before you start the engine.
-4. Run the engine for about 10 minutes per hour, with a window on the sheltered side slightly open.
-5. Move your fingers, toes, arms and legs. Huddle together under a blanket.
-6. Drink regularly. Melt snow before you drink it.
-7. At night leave the interior light on while the engine is running, so that rescuers can see you.
+Source: [National Crisis Center: A plan for your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals)
 
-An electric car gives off no CO. In that case mainly heat the seat and steering wheel if possible, which saves the battery.
+## When it is over
 
-Source: [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow)
-
-### At work or at school
-
-- Let people leave early or stay on site before the ice arrives.
-- Grit entrances, stairs and loading bays. Close rooms under a flat roof at any warning sign.
-- Schools: keep children indoors until someone can collect them safely, and keep a list of who is still there.
-
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
-
-### Children
-
-- Dress children in layers, with a hat and mittens. Let them warm up indoors regularly.
-- Do not let them play under roof edges, in tunnels dug in snow beside the road or on frozen water. See [Winter and snow outdoors](/en/app/gids/winter-en-sneeuw-buiten/).
-
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
-
-### Vulnerable people
-
-- Do the shopping and collect medicines for older neighbours before the snow falls.
-- Call in at least once a day on people living alone, or check whether a light is on and there are tracks at the door.
-- Anyone with a heart condition should not clear snow.
-
-Source: [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
-
-### Pets and animals
-
-- Bring pets indoors. Animals that stay outside need a dry, windproof shelter, enough feed and water that does not freeze.
-- Rinse paws after a walk over road salt.
-
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [National Crisis Center: a plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals)
-
-## Afterwards
-
-- During a thaw: watch for falling snow and icicles, water in the cellar and leaks from burst pipes.
-- Check the roof, gutters and chimney from the ground. Have damage looked at by a professional and take photos for your insurer.
+- During a thaw, watch for falling snow and icicles, water in the cellar and leaking pipes.
+- Check the roof, gutters and chimney from the ground. Do not light a stove until the chimney is clear.
 - Meltwater that refreezes at night makes roads slippery again.
-- Restock water, food, salt and batteries.
 
 Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)
 
-## Do not
+## Preparing in advance
 
-- Do not climb onto a snow-covered roof yourself.
-- Do not use a barbecue, camping stove or generator indoors.
-- Do not leave a stuck car on foot if no building is in sight.
-- Do not eat snow: melt it first.
-- Do not pour boiling water on a frozen windscreen.
-- Do not touch cables or sagging lines.
+- Snow shovel, road salt or sand, torch, battery-powered radio, CO alarm.
+- Water, food and medicines for at least a week: see [emergency supply](/en/app/gids/noodvoorraad/).
+- In the car: blanket, warm clothing, water, food, torch, ice scraper, sand and a small shovel. Set off with a well-filled tank or battery.
+- Clean roof drains and insulated pipes.
 
-Source: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow)
-
-## More information
-
-To read beforehand, or when the internet works:
-
-- National Crisis Center: snow. RMI: warnings for snow and slippery roads.
-- [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/) and [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/) in this app.
-
-Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [RMI: explanation of the warnings](https://www.meteo.be/en/weather/warnings/info-warnings)
+Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf)

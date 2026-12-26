@@ -20744,5 +20744,67 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "energimyndigheten-appartement",
+    "naam": "Energimyndigheten: warmte in het appartement bij een stroomuitval",
+    "eigenaar": "Energimyndigheten (Zweeds Energieagentschap)",
+    "url": "https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b",
+    "land": "SE"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "energimyndigheten-huis",
+    "naam": "Energimyndigheten: warmte in huis bij een stroomuitval",
+    "eigenaar": "Energimyndigheten (Zweeds Energieagentschap)",
+    "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049",
+    "land": "SE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "somerset-warmwaterkruik",
+    "naam": "Somerset Council: hot water bottle safety",
+    "eigenaar": "Somerset Council",
+    "url": "https://somerset.gov.uk/news/now-its-getting-colder-have-you-dug-out-your-hot-water-bottle-here-are-a-few-things-to-remember",
+    "land": "GB"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "nhsggc-warmwaterkruik",
+    "naam": "NHS Greater Glasgow and Clyde: hot water bottles",
+    "eigenaar": "NHS Greater Glasgow and Clyde",
+    "url": "https://www.nhsggc.scot/?p=83335",
+    "land": "GB"
   }
 ]

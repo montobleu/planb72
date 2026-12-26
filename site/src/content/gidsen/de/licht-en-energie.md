@@ -2,254 +2,226 @@
 titel: "Licht und Energie ohne Netzstrom"
 module: energie
 volgorde: 1
-kort: "Alle Licht- und Stromquellen für einen Stromausfall mit ihren Vor- und Nachteilen: Taschenlampe, Kerzen, Batterien, Powerbank, Solarladegerät, das Auto, ein Generator und ein Heimspeicher, was Sie von Ihrem Telefon erwarten können, wenn das Netz ausfällt, und wie Sie Licht und Wärme mit Ihren Nachbarn teilen."
+kort: "Was Sie am ersten Abend tun, welches Licht Sie sicher benutzen, wie viel Strom Sie aus einer Powerbank, dem Auto und einem kleinen Solarmodul bekommen, wie lange das reicht und wie Sie wenig Strom über Wochen einteilen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Störung der Stromversorgung"
     url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung"
-  - naam: "Nationales Krisenzentrum: OFF ON, Tipps bei Stromknappheit"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf"
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "Nationales Krisenzentrum: Ein Notfallpaket zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
-  - naam: "Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen"
-    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
-  - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
   - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Ready.gov: Power Outages"
     url: "https://www.ready.gov/power-outages"
-  - naam: "Ready.gov: Evacuation"
-    url: "https://www.ready.gov/evacuation"
+  - naam: "Nationales Krisenzentrum: OFF ON, Tipps bei Stromknappheit"
+    url: "https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
-  - naam: "FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit"
-    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Rotes Kreuz Flandern: Strom- und Kommunikationsausfall"
-    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
+  - naam: "Denk vooruit: Informationsheft Bereid je voor op een noodsituatie"
+    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "U.S. Fire Administration: candle fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/"
+  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
+  - naam: "Victron Energy: Wiring Unlimited, DC wiring"
+    url: "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/dc-wiring.html"
+  - naam: "NASA POWER: solar radiation"
+    url: "https://power.larc.nasa.gov/"
+  - naam: "Victron Energy: Wiring Unlimited, Battery bank wiring"
+    url: "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/battery-bank-wiring.html"
+  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
+    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
   - naam: "Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein"
     url: "https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein"
+  - naam: "CDC: carbon monoxide poisoning"
+    url: "https://www.cdc.gov/carbon-monoxide/about/index.html"
+  - naam: "Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen"
+    url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
+  - naam: "MCF (Schweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "HSE: Using electric storage batteries safely"
+    url: "https://www.hse.gov.uk/PUBNS/indg139.pdf"
+  - naam: "Vlaanderen.be: Uw elektrische wagen als thuisbatterij"
+    url: "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij"
+  - naam: "CPSC: Portable Generator Hazards"
+    url: "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf"
+  - naam: "CDC: what to do to protect yourself during a power outage"
+    url: "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+  - naam: "Energimyndigheten: Wärme im Haus bei Stromausfall"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Bei einem Stromausfall fällt vieles gleichzeitig aus: Beleuchtung, Kühlschrank und Gefrierschrank, Elektroherde, Fernseher und Computer, Heizkessel und Umwälzpumpen, Aufzüge, automatische Türen und Garagentore, Geldautomaten und Tankstellen sowie Züge, Straßenbahnen und U-Bahnen. Auch das Telefonnetz kann gestört sein: Rechnen Sie damit, dass Telefonieren und Internet nach kurzer Zeit nicht mehr funktionieren (siehe Das Telefon: aufladen, aber sich nicht darauf verlassen). Dieser Leitfaden behandelt Licht und Strom für die Geräte, die Sie wirklich brauchen.
+**Der erste Abend ohne Strom**
 
-Erstellen Sie im Voraus eine Liste von allem, was Sie brauchen und was mit Strom funktioniert, und planen Sie für jedes Gerät mit Batterien oder einer anderen Quelle.
+1. Suchen Sie Taschenlampen und Stirnlampen, bevor es dunkel ist. Legen Sie eine an einen festen Platz, wo alle sie blind finden.
+2. Schalten Sie alles aus, was warm wird: Kochfeld, Backofen, Bügeleisen, Wasserkocher, elektrischer Heizofen. Ziehen Sie den Stecker von Fernseher, Computer und Ladegeräten. So entsteht kein Brand und kein Schaden, wenn der Strom zurückkommt.
+3. Lassen Sie eine einzige Lampe eingeschaltet, dann sehen Sie, wann es wieder Strom gibt.
+4. Schalten Sie Ihr Handy in den Flugmodus und den Bildschirm dunkel. Schalten Sie es zu festen Zeiten ein.
+5. Zählen Sie, was Sie haben: Batterien, Powerbanks, Laptops, das Auto. Tun Sie so, als dauere es Wochen.
+6. Lassen Sie Kühlschrank und Gefrierschrank zu: siehe [Lebensmittel ohne Strom](/de/app/gids/voedsel-zonder-stroom/).
+7. Sorgen Sie dafür, dass alle in einem einzigen Raum sind. Dann reicht eine einzige Lampe.
 
-Quelle: [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Nationales Krisenzentrum: OFF ON, Tipps bei Stromknappheit](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf)
 
-## Licht: alle Quellen im Vergleich
+## Licht: was Sie zuerst benutzen
 
-| Lichtquelle | Vorteile | Nachteile und Risiken |
+1. **Tageslicht.** Kochen, waschen, lesen und reparieren Sie tagsüber. Stehen Sie bei Sonnenaufgang auf und gehen Sie früh schlafen. Das spart am meisten.
+2. **Lampe mit Kurbel oder Solarmodul.** Braucht keine Batterien. Legen Sie Solarlampen, auch die aus dem Garten, jeden Tag nach draußen und holen Sie sie abends herein.
+3. **Stirnlampe.** Gibt Licht, wohin Sie schauen, lässt die Hände frei und verbraucht wenig. Stellen Sie sie auf die niedrigste Stufe.
+4. **Taschenlampe oder Laterne mit Batterien.** Stellen Sie sie hoch, auf eine weiße Decke oder eine weiße Wand gerichtet: Dann ist der ganze Raum sanft beleuchtet.
+5. **Handy als Lampe.** Nur kurz. Sie brauchen den Akku für andere Dinge.
+6. **Kerzen.** Die letzte Wahl, wegen der Brandgefahr.
+
+Legen Sie nachts eine Lampe neben jedes Bett und halten Sie Treppe und Flur frei. Ein Sturz im Dunkeln führt leicht zu einem Knochenbruch. Für alle, die schlecht hören, stellen Sie die Lampe so, dass Ihr Gesicht und Ihre Hände sichtbar sind.
+
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Denk vooruit: Informationsheft Bereid je voor op een noodsituatie](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+
+## Kerzen ohne Brand
+
+1. Stellen Sie die Kerze in einen schweren Halter, der nicht umfällt, oder in ein Glas. Stellen Sie diesen auf Stein, Metall oder einen Teller.
+2. Halten Sie rundum 30 cm frei und darüber alles frei: Vorhänge, Papier, Haare, Betten.
+3. Stellen Sie sie fern von Zugluft, Kindern und Tieren auf.
+4. Blasen Sie sie aus, wenn Sie den Raum verlassen, und immer, bevor Sie schlafen gehen.
+5. Tragen Sie keine brennende Kerze durch das Haus. Nehmen Sie dafür eine Taschenlampe.
+6. Keine Kerzen in einem Schlafzimmer, Zelt oder Nest aus Decken, und nie in einem Raum, in dem jemand Sauerstoff benutzt.
+7. Stellen Sie einen Eimer Wasser und einen Metalldeckel bereit. Lüften Sie ab und zu kurz.
+
+**Wie lange haben Sie Licht?** Zünden Sie eine Kerze an und messen Sie nach 1 Stunde, wie viel davon weg ist. Teilen Sie die Länge durch diese Zahl und Sie kennen die Zahl der Stunden. Schreiben Sie auf, wie viele Kerzen Sie pro Woche verbrauchen dürfen.
+
+Quelle: [U.S. Fire Administration: candle fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/) · [Nationales Krisenzentrum: OFF ON, Tipps bei Stromknappheit](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Denk vooruit: Informationsheft Bereid je voor op een noodsituatie](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
+
+## Was jedes Gerät braucht
+
+Energie rechnen Sie in Wattstunden (Wh): Watt × Stunden. Bei einer Batterie multiplizieren Sie Volt mit Amperestunden. Bei einer Powerbank teilen Sie die mAh durch 1.000 und multiplizieren mit 3,7.
+
+| Gerät | Energie |
+| --- | --- |
+| Stirnlampe, 4 Stunden | 4 Wh |
+| Radio, 1 Stunde | 2 Wh |
+| Handy einmal voll laden | 15 Wh |
+| LED-Lampe mit 5 W, 5 Stunden | 25 Wh |
+| Laptop, 3 Stunden | 120 Wh |
+| Kleine Kühlbox mit 12 V, ein Tag | 360 Wh |
+| Wasserkocher, 15 Minuten | 500 Wh |
+
+Alles, was Wärme erzeugt, kostet viel zu viel: 1.500 bis 2.000 Watt pro Gerät. Kochen und heizen Sie also nicht mit einer Batterie.
+
+Quelle: [Victron Energy: Wiring Unlimited, DC wiring](https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/dc-wiring.html) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+
+## Was jede Quelle liefert
+
+In Ladegeräten und Kabeln geht immer etwas verloren. Das ist hier schon abgezogen.
+
+| Quelle | Nutzbar | Handy laden |
 | --- | --- | --- |
-| Aufziehbare Taschenlampe mit Kurbel | keine Batterien nötig; die beste Wahl | |
-| Taschenlampe mit Batterien | | Ersatzbatterien nötig |
-| Stirnlampe | Hände frei | Batterien nötig |
-| Campinglampe mit Batterien oder Gas | beleuchtet einen Raum | Batterien oder Gaskartuschen nötig; Gas ist eine offene Flamme |
-| Laterne mit Batterien | ermöglicht Gebärden und Lippenlesen im Dunkeln, für Gehörlose und Schwerhörige | Batterien nötig |
-| Kerzen und Teelichter | billig, lange haltbar | Brandgefahr, verbrauchen Sauerstoff, Lüften nötig |
+| Powerbank mit 10.000 mAh | etwa 30 Wh | 2 Mal |
+| Powerbank mit 20.000 mAh | etwa 60 Wh | 4 Mal |
+| Zwei AA-Akkus | etwa 4 Wh | |
+| Autobatterie mit 60 Ah, zur Hälfte entladen | etwa 300 Wh | 20 Mal |
+| Laptop mit 50 Wh | etwa 40 Wh | fast 3 Mal |
 
-Verwenden Sie bei einem Stromausfall vorzugsweise eine Taschenlampe statt Kerzen. Sorgen Sie für eine Taschenlampe für jedes Mitglied des Haushalts, und legen Sie Taschenlampe oder Stirnlampe mit vollen Batterien an einen festen, leicht erreichbaren Platz.
+**Ein kleines Solarmodul**, schräg nach Süden, ohne Schatten und nicht hinter Glas. Durchschnitt pro Tag:
 
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
-
-## Kerzen sicher verwenden
-
-Kerzen stehen auf jeder Notfallliste, sind aber auch die Lichtquelle mit dem größten Risiko.
-
-1. Stellen Sie Kerzen in einen Kerzenhalter und diesen auf eine feuerfeste Fläche.
-2. Lassen Sie sie nie unbeaufsichtigt brennen.
-3. Löschen Sie sie, bevor Sie schlafen gehen.
-4. Lüften Sie regelmäßig, weil Kerzen Sauerstoff verbrauchen.
-5. Sorgen Sie für einen funktionierenden Rauchmelder und halten Sie ein Löschmittel bereit: Feuerlöscher, Gartenschlauch oder Löschdecke.
-6. Bewahren Sie Kerzen und Streichhölzer oder ein Feuerzeug an einem sicheren und trockenen Ort auf.
-
-Bei einem Stromausfall steigt das Brandrisiko durch falschen oder unbeaufsichtigten Gebrauch von Gasgeräten, Kerzen und Ähnlichem.
-
-Quelle: [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf)
-
-## Strom: alle Quellen im Vergleich
-
-| Quelle | Wofür | Vorteile | Nachteile und Risiken |
+| Modul | Dezember | März | Juni |
 | --- | --- | --- | --- |
-| Ersatzbatterien und Akkus | Taschenlampe, Radio, kleine Geräte | einfach, sicher | gehen zur Neige; Akkus müssen vorher geladen sein |
-| Powerbank | Handy, Tablet, Laptop | aufladbarer Akku, an den Sie verschiedene Geräte anschließen | muss vorher aufgeladen sein; ist nach einigen Ladungen leer |
-| Ersatzakkus für Ihre Geräte | Telefon, Laptop | | müssen geladen sein |
-| Solarladegerät für Batterien | Batterien, kleine Geräte | funktioniert ohne Netz | abhängig von der Sonne |
-| Radio oder Taschenlampe mit Kurbel oder Solarzelle | Radio, Licht | funktioniert ohne Batterien | |
-| Autoladegerät für das Handy | Handy | das Auto ist oft schon vorhanden | der Motor darf nicht in einem geschlossenen Raum laufen (CO) |
-| Autoradio | Information | funktioniert ohne Netzstrom | |
-| Kleiner Generator mit Benzin, Diesel oder Gas | Lampen, Wasserkocher, Kochplatte über Verlängerungskabel | viel Leistung | CO, Brandgefahr beim Tanken, Lärm, Brennstofflagerung, nie drinnen |
-| Batteriesystem mit Wechselrichter (Heimspeicher) | kurzzeitiger Notstrom, auch 230 Volt | keine Abgase | entlädt sich selbst, regelmäßig kontrollieren und nachladen; Beratung durch einen Fachbetrieb |
-| Brennstoffzelle | Notstrom | entlädt sich kaum selbst | für den Gebrauch drinnen manchmal ein Abgassystem nötig; Beratung durch einen Fachbetrieb |
-| Vorhandene Solaranlage, kleines Windrad oder Kraft-Wärme-Kopplung | Haus | der Erzeuger ist schon vorhanden | funktioniert bei Stromausfall nur, wenn die Anlage dafür ausgelegt ist; Umbau nur durch einen zugelassenen Elektriker |
+| 10 W | 11 Wh | 25 Wh | 40 Wh |
+| 20 W | 22 Wh | 50 Wh | 80 Wh |
+| 100 W | 110 Wh | 255 Wh | 400 Wh |
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+An einem grauen Tag ist es viel weniger. Laden Sie deshalb an jedem sonnigen Tag alles voll: zuerst die Powerbank, und mit der Powerbank abends den Rest. Ein Handy, das in der Sonne lädt, wird zu heiß: Legen Sie es in den Schatten des Moduls.
 
-## Batterien und Powerbank
+Der [Energieplaner](/de/app/energie/) rechnet das für Ihre Geräte aus. Wie Sie eine größere Anlage bauen, steht in [Solarmodule und Batterien](/de/app/gids/zonnepanelen-en-batterijen/).
 
-- Halten Sie Akkus und Ersatzbatterien bereit.
-- Halten Sie eine aufgeladene Powerbank bereit, in Ihrem Notfallpaket und in Ihrer Fluchttasche.
-- Sorgen Sie dafür, dass die Akkus von Laptops und Telefonen geladen sind, oder halten Sie geladene Ersatzakkus und Ersatzladegeräte bereit.
-- Wissen Sie, dass ein Ausfall kommt, laden Sie Ihr Handy auf und sorgen Sie für ein volles tragbares Ladegerät.
-- Für einen Elektrorollstuhl oder ein anderes batteriebetriebenes Hilfsmittel: Kaufen Sie einen zusätzlichen Akku und halten Sie ihn immer aufgeladen. Können Sie keinen kaufen, fragen Sie, welche Organisationen helfen können.
+Quelle: [NASA POWER: solar radiation](https://power.larc.nasa.gov/) · [Victron Energy: Wiring Unlimited, Battery bank wiring](https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/battery-bank-wiring.html) · [Victron Energy: Wiring Unlimited, DC wiring](https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/dc-wiring.html)
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+## Wenig Strom einteilen
 
-## Das Auto als Ladegerät und als Radio
+**In dieser Reihenfolge**
 
-- Halten Sie ein Handyladegerät für das Auto bereit, und ein Auto mit Kraftstoff im Tank oder einer geladenen Batterie.
-- Über das Autoradio verfolgen Sie die Nachrichten.
-- Ein vollgetanktes Auto hält Sie mobil, wenn die Kraftstoffversorgung ausfällt. Bei einem Stromausfall können Tankstellen außer Betrieb sein.
-- Autoabgase enthalten CO und stellen in einem kleinen Raum wie einer Garage ein Risiko dar. Lassen Sie den Motor also nicht in einem geschlossenen oder halb geschlossenen Raum laufen.
-- Schränken Sie Fahrten mit dem Auto ein, weil Ampeln gestört sein können.
+1. Medizinische Geräte. Ist jemand davon abhängig, regeln Sie schon jetzt eine zweite Stromquelle oder einen Ort mit Strom: siehe [Medikamente und Pflege](/de/app/gids/medicatie-en-zorg/).
+2. Licht, um sicher zu gehen und jemanden zu versorgen.
+3. Radio für Nachrichten, zu festen Zeiten.
+4. Ein einziges Handy für das ganze Haus.
+5. Der Rest: Laptop, Spiele, zusätzliche Lampen.
 
-Quelle: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung)
+**Rechenbeispiel für eine Familie**
 
-## Den Generator sicher verwenden
+| Pro Tag | Gewöhnlich | Sparsam |
+| --- | --- | --- |
+| Licht | LED-Lampe 5 Stunden: 25 Wh | Stirnlampe 4 Stunden: 4 Wh |
+| Radio | 2 Stunden: 4 Wh | 4 Mal 15 Minuten: 2 Wh |
+| Handy | jeden Tag voll: 15 Wh | alle 3 Tage voll: 5 Wh |
+| Zusammen | 44 Wh | 11 Wh |
+| Powerbank mit 20.000 mAh | gut 1 Tag | 5 Tage |
+| Halbe Autobatterie | fast 7 Tage | fast 4 Wochen |
 
-**Bevor Sie einen kaufen**
+**So halten Sie wochenlang durch**
 
-- Überlegen Sie, welche Geräte Sie betreiben wollen. Alles, was Wärme erzeugt, wie Wasserkocher, Heizung und Kochplatten, braucht viel Strom: schnell 1.500 bis 2.000 Watt pro Gerät.
-- Empfindliche Geräte wie einen Computer oder die Heizungssteuerung können Sie nur anschließen, wenn der Generator Spannung und Frequenz stabil genug hält. Sonst werden sie beschädigt.
-- Wählen Sie ein leises Modell. In dicht besiedelten Vierteln und Wohnhäusern kann der Lärm Nachbarn stören.
-- Berücksichtigen Sie die Regeln für die Lagerung von Brennstoff: nur in geeigneten Kanistern, und kein Gas im Keller.
-- Lassen Sie sich von einem Fachhändler oder zugelassenen Elektriker beraten.
+- Laden Sie an einem einzigen festen Platz, unter Aufsicht einer einzigen Person. Schreiben Sie auf, was Sie laden.
+- Schalten Sie Handys aus statt auf Stand-by. Vereinbaren Sie feste Zeiten, zu denen ein einziges Handy kurz eingeschaltet wird, zum Beispiel um 8 Uhr, 13 Uhr und 19 Uhr.
+- Nehmen Sie die Batterien aus Geräten, die Sie nicht benutzen.
+- Tragen Sie Batterien, Handy und Stirnlampe im Winter warm am Körper. In der Kälte sind sie schneller leer.
+- Schreiben Sie auf Papier, was Sie auf Ihrem Handy brauchen: Telefonnummern, Adressen, Medikamente.
+- Teilen Sie mit den Nachbarn: Ein Radio, ein Ladegerät und eine Lampe für eine Gruppe sparen am meisten. Wer ein Solarmodul hat, kann eine Ladestelle für die Straße sein.
 
-**Beim Gebrauch**
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Victron Energy: Wiring Unlimited, Battery bank wiring](https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/battery-bank-wiring.html)
 
-1. Immer draußen. Nie in der Wohnung, der Garage oder dem Keller: Es besteht Erstickungsgefahr durch die Abgase. Stellen Sie den Generator mindestens 6 Meter von Fenstern, Türen und einer angebauten Garage entfernt auf.
-2. An einem trockenen, gut belüfteten Ort. Halten Sie den Generator trocken und geschützt vor Regen und Überschwemmung. Einen nassen Generator oder die daran angeschlossenen Geräte zu berühren, kann einen Stromschlag verursachen.
-3. Schließen Sie Geräte mit schweren Verlängerungskabeln an. Für die Kabel brauchen Sie eine Öffnung im Gebäude; eine offen stehende Tür oder ein offenes Fenster lässt die Wohnung auskühlen und erleichtert Einbrüche.
-4. Lassen Sie den Generator abkühlen, bevor Sie nachtanken. Verschütteter Kraftstoff auf heißen Motorteilen kann Feuer fangen.
-5. Bringen Sie auf jedem Stockwerk CO-Melder an.
-6. Folgen Sie den Anweisungen des Herstellers.
+## Laden mit dem Auto
 
-**Nie selbst an das Hausnetz anschließen**
+1. Fahren Sie das Auto nach draußen. Lassen Sie den Motor nie in einer Garage oder unter einem Vordach laufen, auch nicht mit offenem Tor: Abgase enthalten CO und töten.
+2. Stecken Sie ein Ladegerät in den Anschluss mit 12 V oder benutzen Sie den USB-Anschluss. Bei vielen Autos muss die Zündung eingeschaltet sein.
+3. Laden Sie ohne laufenden Motor, bis höchstens die Hälfte der Batterie verbraucht ist. Bei 60 Ah sind das etwa 20 Handys. Entnehmen Sie mehr, startet das Auto vielleicht nicht mehr und die Batterie geht kaputt.
+4. Laden Sie am besten während einer Fahrt, die Sie ohnehin machen. Lassen Sie den Motor nicht stundenlang für ein Handy laufen: Sie brauchen den Kraftstoff, um wegfahren zu können.
+5. Ziehen Sie alles ab, wenn Sie fertig sind, und schalten Sie die Zündung aus.
 
-- Schließen Sie einen Generator nie selbst an die Elektroinstallation Ihrer Wohnung an.
-- Wollen Sie mit einem Generator in die Hausinstallation einspeisen, lassen Sie sich immer von einem zugelassenen Elektriker beraten. Arbeiten an der Hausinstallation dürfen nur von einem zugelassenen Elektrofachbetrieb ausgeführt werden, mit einem manuellen oder automatischen Umschalter. Informieren Sie auch Ihren Netzbetreiber und Ihren Versorger. In einem Wohnhaus informieren Sie den Eigentümer.
+Das Autoradio funktioniert auch ohne Netzstrom. Hören Sie kurz, zur vollen Stunde. Ein Elektroauto hat eine viel größere Batterie, versorgt Geräte aber nur, wenn es dafür eine Steckdose hat.
 
-Quelle: [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
+**Arbeiten Sie nicht an der Batterie selbst**, wenn Sie nicht wissen, wie. Halten Sie Metall von den Polen fern, vermeiden Sie Funken und Flammen in der Nähe und tragen Sie eine Schutzbrille: Eine Bleibatterie bildet Gas, das explodieren kann, und enthält Säure.
 
-## Das Telefon: aufladen, aber sich nicht darauf verlassen
+Quelle: [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [HSE: Using electric storage batteries safely](https://www.hse.gov.uk/PUBNS/indg139.pdf) · [Vlaanderen.be: Uw elektrische wagen als thuisbatterij](https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij)
 
-**Was Sie wissen müssen**
+## Ein Generator
 
-- Mobilfunkmasten halten ein bis zwei Stunden ohne Strom durch. Mobiles Internet (4G und 5G) fällt schnell aus, vermutlich sofort.
-- Die meisten Festnetzleitungen funktionieren ohne Strom nicht mehr, weil Modem oder Leitungstechnik Strom brauchen. Eine klassische Telefonleitung mit einem Telefon ohne eigene Stromversorgung funktioniert noch etwa vier Stunden. Bei Internettelefonie brauchen Router, Glasfaseranschluss und Telefon Strom.
-- Auch wenn Sie selbst Strom haben, kann das Mobilfunknetz ausfallen, weil der Mast in einer Zone ohne Strom steht. Auch das Umgekehrte ist möglich.
-- Mobilfunknetze haben nur teilweise und kurzzeitig Notstrom und werden schnell überlastet.
-- Kommt der Strom zurück, kann es einige Stunden dauern, bis Sie wieder mobil telefonieren können.
-- Prüfen Sie im Voraus, ob Ihr Festnetztelefon bei einem Stromausfall funktioniert und wie lange die Reservebatterie hält.
+1. **Immer draußen**, mindestens 6 Meter von Fenstern, Türen und Gittern entfernt, mit dem Auspuff von jedem Haus weg. Nie in Haus, Garage, Keller oder Abstellraum, auch nicht, wenn alles offen steht. Auch nicht nahe am Schlafzimmer der Nachbarn.
+2. Hängen Sie einen CO-Melder mit Batterien im Haus auf. Wird jemandem schwindlig, gehen Sie nach draußen.
+3. Halten Sie den Generator trocken unter einem offenen Schutzdach, das weit vom Haus entfernt steht, und berühren Sie ihn nicht mit nassen Händen.
+4. Schließen Sie Geräte direkt mit einem schweren Verlängerungskabel für draußen an, ganz abgerollt und ohne Beschädigung.
+5. **Stecken Sie einen Generator nie in eine Steckdose**, um das Haus zu versorgen. Der Strom fließt dann auf die Straße und kann Nachbarn oder jemanden, der am Netz arbeitet, töten. Ein Anschluss am Sicherungskasten ist Arbeit für einen Elektriker, mit einem Schalter, der das Netz trennt.
+6. Schalten Sie ihn aus und lassen Sie ihn abkühlen, bevor Sie nachtanken. Benzin auf einem heißen Motor fängt Feuer.
+7. Lagern Sie Kraftstoff außerhalb der Wohnräume, in einem zugelassenen Kanister, weg von Feuer.
 
-**Laden Sie es trotzdem auf**
+**Sparen Sie Kraftstoff.** Lassen Sie ihn nicht den ganzen Tag laufen. Machen Sie einen oder zwei Durchgänge pro Tag und nutzen Sie diese für alles zugleich: Gefrierschrank und Kühlschrank kühlen, Powerbanks und Batterien laden. Schauen Sie in der Anleitung nach, wie viel Liter er pro Stunde verbraucht, und teilen Sie Ihren Vorrat dadurch. Fragen Sie die Nachbarn, ob sie mit anschließen wollen und Kraftstoff haben.
 
-- Laden Sie Ihr Handy auf und halten Sie es aufgeladen, damit Sie erreichbar bleiben, solange es Empfang gibt. Denken Sie daran, dass die Mobilfunk- und Festnetze gestört sein können.
-- Verringern Sie die Bildschirmhelligkeit und schließen Sie Apps.
-- Lassen Sie immer ein Telefon im Haus eingeschaltet, auch nachts, um Nachrichten wie BE-Alert zu empfangen, solange das Netz funktioniert.
-
-**Solange das Netz funktioniert: schonen Sie es**
-
-- Rufen Sie die 112 nur bei unmittelbarer Gefahr an und schränken Sie Ihre Telefonnutzung ein, um das Netz nicht zu überlasten.
-- Telefonieren Sie nur, wenn es wirklich nötig ist, und verwenden Sie vorzugsweise SMS.
-- Verwenden Sie bei einer großen Notsituation Messenger-Apps statt zu telefonieren. Diese brauchen mobiles Internet, und das fällt bei einem Stromausfall schnell aus.
-
-**Wenn Telefon und Internet nicht mehr funktionieren**
-
-- Verfolgen Sie die Nachrichten über ein batteriebetriebenes Radio, ein Kurbelradio oder das Autoradio.
-- Die Behörden können auch mit Lautsprecherwagen der Polizei, Informationstafeln, Faltblättern und von Tür zu Tür informieren.
-- Gelingt der Anruf nicht: Versuchen Sie ein anderes Gerät oder lassen Sie Nachbarn oder Umstehende anrufen. Ist gar kein Anruf möglich, bitten Sie in Ihrer Nachbarschaft um Hilfe oder gehen Sie, wenn möglich, zur nächsten Polizeiwache, Feuerwache oder zum nächsten Krankenhaus (die Karte in der App zeigt sie, mit der Schaltfläche Am nächsten).
-- Bei einem großen Ausfall kann die Gemeinde eine Informations- und Anlaufstelle öffnen. Fragen Sie im Voraus, was Ihre Gemeinde vorsieht.
-
-Mehr im Leitfaden über Kommunikation und Alarmierung.
-
-Quelle: [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rotes Kreuz Flandern: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
-
-## Während des Stromausfalls
-
-1. Ziehen Sie den Stecker empfindlicher Elektrogeräte wie Fernseher, Computer, Elektrofahrräder und Elektroautos, um Schäden durch einen Spannungsstoß beim Wiedereinschalten zu vermeiden.
-2. Schalten Sie elektrische Wärmegeräte aus: Herd, Backofen, Bügeleisen, Kaffeemaschine, Wasserkocher, Heizdecke, Heizlüfter.
-3. Stellen Sie aus demselben Grund den Thermostat der Zentralheizung so niedrig wie möglich.
-4. Lassen Sie einen Schalter eingeschaltet, damit Sie wissen, wann der Strom zurück ist.
-5. Verwenden Sie Taschenlampen statt Kerzen.
-6. Verfolgen Sie die Nachrichten über ein batteriebetriebenes Radio oder das Autoradio.
-7. Halten Sie Kühlschrank und Gefrierschrank geschlossen (siehe den Leitfaden über Lebensmittel ohne Strom).
-8. Erkundigen Sie sich bei gefährdeten Angehörigen und Nachbarn, ob alles in Ordnung ist, und kümmern Sie sich um alle, die zusätzliche Hilfe brauchen.
-9. Kommen Sie mit Nachbarn oder Familie zusammen, um Licht und Wärme zu teilen. Vereinbaren Sie im Voraus, bei wem Sie unterkommen können und welche Dinge Sie teilen.
-
-Ein Stromausfall an sich ist kein Notfall: Rufen Sie die Notrufnummern nicht an, um Informationen zu erfragen, das überlastet die Notrufzentralen. Rufen Sie die 112 nur bei unmittelbarer Gefahr an. Kommt kein Anruf zustande, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
-
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Rotes Kreuz Flandern: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+Quelle: [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
 ## Wenn der Strom zurückkommt
 
-- Schalten Sie Elektrogeräte nicht alle gleichzeitig ein. Warten Sie, bis das Netz wiederhergestellt ist, um eine Überlastung zu vermeiden.
-- Ergänzen Sie Ihr Notfallpaket nach dem Gebrauch.
+1. Warten Sie etwas, bevor Sie alles wieder anschließen. In den ersten Stunden kann der Strom erneut ausfallen.
+2. Schalten Sie Geräte eines nach dem anderen ein, die stärksten zuletzt.
+3. Laden Sie zuerst alle Powerbanks, Lampen und Handys voll.
+4. Heizen Sie das Haus langsam auf und schauen Sie, ob keine Leitung geplatzt ist.
+5. Prüfen Sie Kühlschrank und Gefrierschrank, bevor Sie daraus essen.
 
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html)
+Bleibt es dunkel und haben die Nachbarn Strom, ist in Ihrem eigenen Sicherungskasten etwas ausgefallen: siehe [Gas, Wasser und Strom abstellen](/de/app/gids/huis-afsluiten/).
 
-## Strom sparen bei Knappheit
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
 
-Bei Stromknappheit können Gemeinden eine Zeit lang vom Strom getrennt werden, um einen allgemeinen Blackout zu verhindern (der Abschaltplan). Sie können helfen, das Risiko zu verringern:
+## Vorher ins Haus holen
 
-- Schalten Sie unnötige Beleuchtung aus. Raum verlassen, Licht aus.
-- Drehen Sie die Thermostate herunter.
-- Schalten Sie Geräte im Standby-Modus aus.
-- Verwenden Sie Bügeleisen, Waschmaschine, Wäschetrockner, Elektroherd, Mikrowelle, Geschirrspüler und Staubsauger nur, wenn es nötig ist, und vorzugsweise nach 22 Uhr.
-- Verwenden Sie so wenige Kochplatten wie möglich und die Mikrowelle statt des normalen Backofens.
-- Melden Sie sich im Voraus bei BE-Alert an, damit Sie rechtzeitig wissen, dass Ihre Gemeinde abgeschaltet wird.
-- Die Regierung gibt am Vortag bekannt, welche Abschaltgruppen abgeschaltet werden können. Diese Informationen gehen auch über Fernsehen, Radio und Presse.
+- [ ] Für alle eine Stirnlampe oder Taschenlampe, mit Ersatzbatterien. Wählen Sie Geräte, die alle dieselbe Art Batterie benutzen.
+- [ ] Eine Lampe und ein Radio mit Kurbel oder Solarmodul.
+- [ ] Eine Powerbank mit 20.000 mAh, alle 3 Monate nachgeladen.
+- [ ] Ein Solarmodul mit 20 W oder mehr mit USB-Ausgang. Testen Sie es einmal.
+- [ ] Ein Ladegerät für das Auto und Kabel für jedes Handy im Haus.
+- [ ] AA- und AAA-Akkus mit einem Ladegerät, das über USB läuft.
+- [ ] Kerzen, ein stabiler Halter, Streichhölzer und ein Feuerzeug, trocken aufbewahrt.
+- [ ] Ein halb voller Tank. Tankstellen brauchen Strom zum Pumpen.
+- [ ] Ein CO-Melder mit Batterien, wenn Sie einen Generator haben.
+- [ ] Für einen Elektrorollstuhl oder ein anderes Hilfsmittel: ein zusätzlicher Akku, immer geladen.
 
-Quelle: [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Wie Sie Nachrichten bekommen und Hilfe rufen, wenn Telefon und Internet ausfallen, steht in [Kommunikation und Alarmierung](/de/app/gids/communicatie-en-alarmering/).
 
-## Wer auf Strom angewiesen ist
-
-- Verwenden Sie elektrisch betriebene Geräte wie ein Sauerstoffgerät oder einen Elektrorollstuhl, oder gekühlte Arzneimittel, besprechen Sie mit Ihrem Arzt und Ihren Pflegekräften, was Sie bei einem Ausfall tun.
-- Fragen Sie Ihren Energieversorger, ob Sie auf eine Liste für den Vorrang bei der Wiederherstellung der Stromversorgung kommen können.
-- In der häuslichen Pflege können lebensnotwendige Geräte wie Beatmungsgeräte ausfallen, und Dienste wie Hausnotruf und Essen auf Rädern können eingestellt werden. Fragen Sie Ihren Pflegedienst, ob und wie diese Dienste bei einem langen Stromausfall weiterlaufen. Wohnt ein Familienmitglied in einem Wohn- und Pflegezentrum, fragen Sie nach dem Notstromplan.
-- Verwenden Sie zu Hause Sauerstoffgeräte, Pumpensysteme, Heimdialyse oder ein anderes strombetriebenes Gerät: Warten Sie nicht auf einen Ausfall. Prüfen Sie, wie lange der vollständig aufgeladene interne Akku Ihres Geräts hält, und klären Sie, wo Sie sonst aufgenommen werden können.
-- Verwenden Sie das Gerät mit Unterbrechungen, wie bei der Heimdialyse, sorgen Sie dafür, dass es zum Zeitpunkt einer angekündigten Abschaltung nicht angeschlossen ist.
-
-Was Sie tun, wenn Sie Ihre Behandelnden nicht anrufen können, steht im Leitfaden über Medikamente und Pflege.
-
-Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
-
-## Elektrische Türen, Tore und Aufzüge
-
-- Wissen Sie, wie Sie elektronische Tore, Rollläden oder Türen bei einem Stromausfall entriegeln.
-- Ohne Strom können Sie den Aufzug nicht benutzen. Wer schlecht zu Fuß ist, übt am besten, ob er das Haus auch ohne Aufzug verlassen kann, und vereinbart, wer hilft.
-
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen)
-
-## Checkliste
-
-- [ ] Taschenlampe pro Person, am besten zum Aufziehen, oder mit Ersatzbatterien.
-- [ ] Stirnlampe.
-- [ ] Radio mit Batterien, Kurbel oder Solarzelle, am besten mit DAB+ und FM.
-- [ ] Akkus und Ersatzbatterien.
-- [ ] Eine aufgeladene Powerbank im Haus und in der Fluchttasche.
-- [ ] Ein Handyladegerät für das Auto.
-- [ ] Kerzen oder Teelichter, Kerzenhalter, Streichhölzer oder Feuerzeug, trocken aufbewahrt.
-- [ ] Rauchmelder und CO-Melder, getestet.
-- [ ] Feuerlöscher oder Löschdecke.
-- [ ] Wissen, wie Sie Tore und Rollläden ohne Strom öffnen.
-- [ ] Ein Plan für jedes strombetriebene Gerät, von dem jemand abhängig ist.
-- [ ] Eine Liste wichtiger Telefonnummern auf Papier.
-- [ ] Absprachen mit Ihren Nachbarn: wie Sie einander ohne Telefon oder Internet erreichen und bei wem Sie zusammenkommen, um Licht und Wärme zu teilen.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Ein Notfallpaket zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Quelle: [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Informationsheft Bereid je voor op een noodsituatie](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
