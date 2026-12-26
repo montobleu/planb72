@@ -142,6 +142,10 @@ const l = t.lezer;
   @media (max-width: 520px) { #bib-treffers { inset-inline-start: -108px; } }
   .bib-knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
   .bib-knoppen .knop { min-height: 44px; padding: 0 14px; font-size: 0.92rem; }
+  @media (max-width: 640px) {
+    .bib-knoppen { flex-wrap: nowrap; overflow-x: auto; margin-inline: -4px; padding: 4px; scrollbar-width: thin; }
+    .bib-knoppen .knop { flex: none; white-space: nowrap; }
+  }
   .bib-letters { display: flex; gap: 8px; }
   #bib-stap { margin: 0; }
   #bib-stap:empty { display: none; }
@@ -153,6 +157,7 @@ const l = t.lezer;
   .bib-merken a { flex: 1; min-inline-size: 0; padding: 10px 0; display: grid; text-decoration: none; }
   .bib-merken button { inline-size: 44px; block-size: 44px; border: 0; background: none; color: var(--tekst-2); font: inherit; font-size: 1.3rem; cursor: pointer; }
   #bib-merken h1, #bib-verwijder h1 { font-size: 1.2rem; margin-top: 0; }
+  #bib-merken h2 { font-size: 1.05rem; margin: 1.5rem 0 0; }
   #bib-verwijder .knoppen, #bib-merken .knoppen { margin-bottom: 0; }
   @media print { #bib-lezer .bron { break-inside: avoid; } }
 </style>

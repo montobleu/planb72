@@ -204,6 +204,7 @@ test('stijlen: niets naar buiten, html en body vervangen, kleuren voor donker', 
   const css = kleurCss('#abc a:hover, .red { border: 1px solid red; width: 3px; --x: #fff; background: url("a#fff.png") }');
   assert.ok(css.startsWith('#abc a:hover, .red {'));
   assert.ok(css.includes('width: 3px') && css.includes('url("a#fff.png")'));
+  assert.equal(kleurCss('background:#FFF !important;color:#fff'), `background:light-dark(#fff, var(--bg)) !important;color:light-dark(#fff, ${donker('#fff')})`);
   assert.match(css, /solid light-dark\(red, #[0-9a-f]{6}\)/);
 });
 

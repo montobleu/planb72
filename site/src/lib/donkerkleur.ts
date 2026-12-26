@@ -77,8 +77,10 @@ const NAAMPATROON = Object.keys(NAMEN).sort((a, b) => b.length - a.length).join(
 const KLEUR = new RegExp(`url\\([^)]*\\)|"[^"]*"|'[^']*'|#[0-9a-f]{3,8}\\b|\\b(?:rgb|hsl)a?\\([^()]*\\)|(?<![\\w-])(?:${NAAMPATROON})(?![\\w(-])`, 'gi');
 
 /** Alle vaste kleuren in de waarde van één eigenschap. */
-export function kleurWaarde(waarde: string): string {
+export function kleurWaarde(waarde: string, achtergrond = false): string {
   if (/light-dark\(/i.test(waarde)) return waarde;
+  // Een wit vlak is de pagina zelf: in het donker dus de achtergrond van de app, geen grijs kader.
+  if (achtergrond && /^\s*(#fff(fff)?|white)\s*(!important\s*)?$/i.test(waarde)) return waarde.replace(/#fff(fff)?|white/i, 'light-dark(#fff, var(--bg))');
   return waarde.replace(KLEUR, (k) => {
     const c = k[0];
     if (c === '"' || c === "'" || /^url\(/i.test(k)) return k;
@@ -92,5 +94,5 @@ const EIGENSCHAP = /^(--|.*(color|background|border|outline|shadow|fill|stroke|t
 /** Alle declaraties met een kleur in een stijlblad of style-attribuut. */
 export function kleurCss(css: string): string {
   return css.replace(/([\w-]+)(\s*:\s*)((?:"[^"]*"|'[^']*'|[^;{}"'])*)(?=[;}]|$)/g, (heel, naam: string, dubbel: string, waarde: string) =>
-    EIGENSCHAP.test(naam) ? naam + dubbel + kleurWaarde(waarde) : heel);
+    EIGENSCHAP.test(naam) ? naam + dubbel + kleurWaarde(waarde, /^background(-color)?$/i.test(naam)) : heel);
 }

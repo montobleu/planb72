@@ -76,7 +76,7 @@ const EIGEN = `
 .zim-body a[href] { color: var(--link); }
 .zim-body a[href].extern { background-image: none !important; padding-inline-end: 0 !important; }
 .zim-body a[href].extern::after { content: "\\2197"; font-size: 0.8em; margin-inline-start: 0.15em; text-decoration: none; display: inline-block; }
-.zim-body a:not([href]) { color: inherit; text-decoration: none; }
+.zim-body a:not([href]) { color: inherit; text-decoration: none; background-image: none !important; padding-inline-end: 0 !important; }
 .zim-body :focus-visible { outline: 3px solid var(--merk); outline-offset: 2px; }
 .zim-body img { max-inline-size: 100%; block-size: auto; background-color: light-dark(transparent, #fff); }
 .zim-body img:not([src]) { background-color: var(--bg-3); }
@@ -86,11 +86,17 @@ const EIGEN = `
 .zim-body :is(pre, .tabel) { overflow-x: auto; max-inline-size: 100%; }
 .zim-body .tabel { overscroll-behavior-x: contain; }
 .zim-body .tabel > table { margin-inline: 0; }
+.zim-body.page-list-home #container { display: block; position: static; block-size: auto; background: none; }
+.zim-body.page-list-home #content { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 12px; inline-size: auto; background: none; font-size: 1rem; }
+.zim-body.page-list-home #content .item { inline-size: auto; border: 1px solid var(--rand); border-radius: var(--radius); }
+.zim-body.page-list-home .item img { inline-size: 100%; block-size: 7rem; object-fit: contain; transition: none; transform: none; }
+.zim-body.page-list-home .item figcaption { position: static; inline-size: auto; background: none; color: inherit; transition: none; }
 .zim-body [id] { scroll-margin-top: 9rem; }
 .zim-body .mw-page-container, .zim-body .mw-content-container, .zim-body .mw-page-container-inner { display: block !important; padding: 0 !important; max-inline-size: none !important; min-block-size: 0 !important; background: transparent !important; }
 .zim-body .mw-body, .zim-body .vector-body { padding: 0 !important; margin: 0 !important; font-size: 1rem !important; }
 @media (max-width: 640px) {
   .zim-body :is(.infobox, .infobox_v2, .infobox_v3, .toccolours, .thumb, figure, .tright, .tleft, .floatright, .floatleft) { float: none !important; margin-inline: 0 !important; max-inline-size: 100% !important; }
+  .zim-body .infobox-vak { float: none !important; margin: 0 0 1rem !important; }
   .zim-body .tabel > .infobox { inline-size: 100% !important; }
 }
 `;
@@ -257,7 +263,7 @@ export class Toner {
     }
     // Oude kleurattributen als stijl, zodat ze ook in het donker kloppen.
     const achter = k.getAttribute('bgcolor'), voor = naam === 'font' ? k.getAttribute('color') : null;
-    if (achter && !el.style.backgroundColor) el.style.backgroundColor = kleurWaarde(achter);
+    if (achter && !el.style.backgroundColor) el.style.backgroundColor = kleurWaarde(achter, true);
     if (voor && !el.style.color) el.style.color = kleurWaarde(voor);
 
     if (naam === 'a') this.link(k, el as HTMLAnchorElement, pad);

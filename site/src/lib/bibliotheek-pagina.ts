@@ -595,7 +595,7 @@ async function route() {
   hoogsteStap = Math.max(hoogsteStap, stapNr);
   $<HTMLButtonElement>('bib-terug').disabled = stapNr <= 1;
   $<HTMLButtonElement>('bib-vooruit').disabled = stapNr >= hoogsteStap;
-  $('bib-treffers').hidden = true;
+  sluitZoek();
 
   const was = $('bib-lijst').hidden;
   $('bib-lijst').hidden = !!plek;
@@ -645,7 +645,12 @@ export async function startBibliotheek() {
 
   const veld = $<HTMLInputElement>('bib-vraag'), vak = $('bib-treffers');
   veld.addEventListener('input', () => { clearTimeout(zoekTijd); zoekTijd = window.setTimeout(zoekNu, 120); });
-  veld.addEventListener('focus', () => { if (veld.value && vak.hidden) void zoekNu(); });
+  veld.addEventListener('focus', () => { 
+    if (veld.value && vak.hidden) void zoekNu();
+    // De eerste zoekvraag leest de titellijst in: dat gebeurt al terwijl iemand begint te typen.
+    const p = pak();
+    if (p && !veld.value) void vraag('zoek', { sleutel: p, tekst: 'a', max: 1 }).catch(() => {});
+  });
   $('bib-zoek').addEventListener('submit', async (e) => {
     e.preventDefault();
     clearTimeout(zoekTijd);
