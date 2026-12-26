@@ -73,7 +73,7 @@ The bomb disposal service of Belgian Defence, DOVO, receives about 10 calls a da
 
 **If you cannot get through by phone:** go to the police station or fire station and tell them the place. See Emergency numbers in the app.
 
-**If you did touch it and it was leaking:** move away, take off your outer clothing without pulling it over your face, rinse skin and eyes for a long time with plenty of water and seek medical help, even without symptoms. Say at once that it concerns ammunition. The card [Chemical accident](/en/app/wat-nu/chemisch/) has more on hazardous substances.
+**If you did touch it and it was leaking:** move away, take off your outer clothing without pulling it over your face, rinse skin and eyes for a long time with plenty of water and seek medical help, even without symptoms. Say at once that it concerns ammunition. The card [Chemical cloud](/en/app/wat-nu/chemisch/) has more on hazardous substances.
 
 **Magnet fishing or diving.** If ammunition comes up, lower it carefully back into the water and do not remove it from the magnet. Stay nearby at a distance until the police arrive.
 

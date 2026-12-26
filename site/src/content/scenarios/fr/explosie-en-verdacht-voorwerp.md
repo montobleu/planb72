@@ -60,7 +60,7 @@ Source : [Centre de crise National : Explosion de substances explosives](https:/
 - Placez un sifflet et une lampe de poche près de votre lit et dans votre sac d'évacuation.
 - Sachez où couper le gaz, l'eau et l'électricité.
 - Au travail, affichez près du téléphone une feuille avec les questions à poser en cas d'alerte à la bombe, voir plus loin.
-- Si vous habitez près d'une entreprise qui utilise des substances dangereuses, lisez la fiche [Accident chimique](/fr/app/wat-nu/chemisch/).
+- Si vous habitez près d'une entreprise qui utilise des substances dangereuses, lisez la fiche [Nuage chimique](/fr/app/wat-nu/chemisch/).
 
 Source : [Ready.gov : explosions](https://www.ready.gov/explosions) · [CISA : liste de contrôle en cas d'alerte à la bombe](https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf) · [Centre de crise National : Explosion de substances explosives](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/decharge-de-substances-explosives)
 

@@ -71,7 +71,7 @@ De ontmijningsdienst van Defensie, DOVO, krijgt gemiddeld ongeveer 10 oproepen p
 
 **Lukt bellen niet:** ga naar het politiekantoor of de brandweerkazerne en geef de plaats door. Zie Noodnummers in de app.
 
-**Heb je het toch aangeraakt en lekte het:** ga weg, trek de buitenste kleren uit zonder ze over je gezicht te halen, spoel huid en ogen lang met veel water en zoek medische hulp, ook zonder klachten. Zeg er meteen bij dat het om munitie gaat. Meer over gevaarlijke stoffen staat op de kaart [Chemisch ongeval](/app/wat-nu/chemisch/).
+**Heb je het toch aangeraakt en lekte het:** ga weg, trek de buitenste kleren uit zonder ze over je gezicht te halen, spoel huid en ogen lang met veel water en zoek medische hulp, ook zonder klachten. Zeg er meteen bij dat het om munitie gaat. Meer over gevaarlijke stoffen staat op de kaart [Chemische wolk](/app/wat-nu/chemisch/).
 
 **Magneetvissen of duiken.** Komt er munitie boven, laat ze dan voorzichtig terug in het water zakken en maak ze niet los van de magneet. Blijf op afstand in de buurt tot de politie er is.
 

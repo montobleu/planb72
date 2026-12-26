@@ -73,7 +73,7 @@ Le service de déminage de la Défense, le SEDEE, reçoit en moyenne environ 10 
 
 **Si l'appel échoue :** allez au commissariat ou à la caserne de pompiers et indiquez l'endroit. Voir Numéros d'urgence dans l'application.
 
-**Si vous l'avez tout de même touchée et qu'elle fuyait :** éloignez-vous, retirez les vêtements extérieurs sans les passer sur le visage, rincez longuement la peau et les yeux avec beaucoup d'eau et cherchez une aide médicale, même sans symptômes. Précisez tout de suite qu'il s'agit d'une munition. La fiche [Accident chimique](/fr/app/wat-nu/chemisch/) en dit plus sur les substances dangereuses.
+**Si vous l'avez tout de même touchée et qu'elle fuyait :** éloignez-vous, retirez les vêtements extérieurs sans les passer sur le visage, rincez longuement la peau et les yeux avec beaucoup d'eau et cherchez une aide médicale, même sans symptômes. Précisez tout de suite qu'il s'agit d'une munition. La fiche [Nuage chimique](/fr/app/wat-nu/chemisch/) en dit plus sur les substances dangereuses.
 
 **Pêche à l'aimant ou plongée.** Si une munition remonte, laissez-la redescendre doucement dans l'eau et ne la détachez pas de l'aimant. Restez à distance dans les environs jusqu'à l'arrivée de la police.
 

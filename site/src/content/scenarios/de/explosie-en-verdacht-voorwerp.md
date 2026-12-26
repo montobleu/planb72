@@ -60,7 +60,7 @@ Quelle: [Nationales Krisenzentrum: Explosion von explosiven Stoffen](https://kri
 - Legen Sie eine Pfeife und eine Taschenlampe neben Ihr Bett und in Ihre Fluchttasche.
 - Wissen Sie, wo Sie Gas, Wasser und Strom abstellen.
 - Hängen Sie bei der Arbeit neben das Telefon ein Blatt mit den Fragen für eine Bombendrohung, siehe unten.
-- Wohnen Sie bei einem Betrieb mit gefährlichen Stoffen, lesen Sie die Karte [Chemieunfall](/de/app/wat-nu/chemisch/).
+- Wohnen Sie bei einem Betrieb mit gefährlichen Stoffen, lesen Sie die Karte [Chemische Wolke](/de/app/wat-nu/chemisch/).
 
 Quelle: [Ready.gov: Explosionen](https://www.ready.gov/explosions) · [CISA: Checkliste bei einer Bombendrohung](https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf) · [Nationales Krisenzentrum: Explosion von explosiven Stoffen](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/detonation-explosionsfaehiger-stoffe)
 
@@ -140,7 +140,7 @@ Quelle: [CISA: Checkliste bei einer Bombendrohung](https://www.cisa.gov/sites/de
 
 ## Danach
 
-- Bei Verletzungen: siehe [Starke Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/) und [Verbrennungen](/de/app/eerste-hulp/07-brandwonden/).
+- Bei Verletzungen: siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/) und [Verbrennungen](/de/app/eerste-hulp/07-brandwonden/).
 - Lassen Sie sich nach einer Explosion in der Nähe untersuchen, auch wenn Sie nichts sehen, vor allem bei Ohrenschmerzen, schlechtem Hören, Husten, Atemnot, Brustschmerzen oder Bauchschmerzen. Lungenbeschwerden können bis zu 48 Stunden später beginnen: Rufen Sie dann 112 an.
 - Gehen Sie erst wieder hinein, wenn Feuerwehr oder Polizei es sagen.
 - Lassen Sie Gas, Strom und Wasser eines beschädigten Hauses abgestellt, bis eine Fachkraft es geprüft hat.

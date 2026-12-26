@@ -60,7 +60,7 @@ Source: [National Crisis Center: Explosion of explosive substances](https://cris
 - Keep a whistle and a torch next to your bed and in your go-bag.
 - Know where to turn off the gas, water and electricity.
 - At work, put up a sheet next to the telephone with the questions to ask during a bomb threat, see below.
-- If you live near a company that handles hazardous substances, read the card [Chemical accident](/en/app/wat-nu/chemisch/).
+- If you live near a company that handles hazardous substances, read the card [Chemical cloud](/en/app/wat-nu/chemisch/).
 
 Source: [Ready.gov: explosions](https://www.ready.gov/explosions) · [CISA: bomb threat checklist](https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf) · [National Crisis Center: Explosion of explosive substances](https://crisiscenter.be/en/risks-belgium/technological-risks/discharge-explosive-substances)
 

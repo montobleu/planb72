@@ -73,7 +73,7 @@ Der Kampfmittelräumdienst der belgischen Streitkräfte, DOVO, erhält im Schnit
 
 **Gelingt der Anruf nicht:** Gehen Sie zur Polizeidienststelle oder Feuerwache und nennen Sie die Stelle. Siehe Notrufnummern in der App.
 
-**Haben Sie es doch berührt und es war undicht:** Gehen Sie weg, ziehen Sie die äußere Kleidung aus, ohne sie über das Gesicht zu ziehen, spülen Sie Haut und Augen lange mit viel Wasser und suchen Sie medizinische Hilfe, auch ohne Beschwerden. Sagen Sie sofort, dass es um Munition geht. Mehr über gefährliche Stoffe steht auf der Karte [Chemieunfall](/de/app/wat-nu/chemisch/).
+**Haben Sie es doch berührt und es war undicht:** Gehen Sie weg, ziehen Sie die äußere Kleidung aus, ohne sie über das Gesicht zu ziehen, spülen Sie Haut und Augen lange mit viel Wasser und suchen Sie medizinische Hilfe, auch ohne Beschwerden. Sagen Sie sofort, dass es um Munition geht. Mehr über gefährliche Stoffe steht auf der Karte [Chemische Wolke](/de/app/wat-nu/chemisch/).
 
 **Magnetangeln oder Tauchen.** Kommt Munition hoch, lassen Sie sie vorsichtig ins Wasser zurücksinken und lösen Sie sie nicht vom Magneten. Bleiben Sie mit Abstand in der Nähe, bis die Polizei da ist.
 
@@ -151,7 +151,7 @@ Sie sehen eine Mine, einen Draht oder eine Warnung, oder in der Nähe explodiert
 - Rufen Sie der Person zu, still liegen zu bleiben und nicht zu kriechen.
 - Rufen Sie ihr zu, wie sie selbst fest auf die Wunde drücken kann.
 - Lassen Sie 112 anrufen und sagen Sie, dass es um Minen geht.
-- Helfen Sie nur, wenn Sie sicher sind, dass der Weg zu ihr sicher ist. Stillen Sie dann zuerst die Blutung: [Starke Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
+- Helfen Sie nur, wenn Sie sicher sind, dass der Weg zu ihr sicher ist. Stillen Sie dann zuerst die Blutung: [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
 
 Quelle: [dovidka.info: Umgang mit Minengefahr](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf)
 

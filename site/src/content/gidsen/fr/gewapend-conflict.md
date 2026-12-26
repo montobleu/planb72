@@ -64,7 +64,7 @@ Si vous ne pouvez pas descendre sous terre, placez au moins deux murs entre vous
 - Évitez les étages supérieurs, mais aussi une pièce basse avec de grandes fenêtres côté rue.
 - Asseyez-vous par terre, le dos contre un mur intérieur, ou couchez-vous.
 
-**De la bonne solution à la solution de secours :** un abri aménagé ou une station de métro, une cave avec deux sorties, un parking souterrain, une pièce intérieure avec deux murs, un fossé ou un creux en terrain découvert. Voir aussi [Un abri à la maison](/fr/app/gids/schuilplek-in-huis/).
+**De la bonne solution à la solution de secours :** un abri aménagé ou une station de métro, une cave avec deux sorties, un parking souterrain, une pièce intérieure avec deux murs, un fossé ou un creux en terrain découvert. Voir aussi [L'abri dans votre propre logement](/fr/app/gids/schuilplek-in-huis/).
 
 Source : [dovidka.info : abri](https://dovidka.info/en/what-is-shelter/) · [dovidka.info : en zone de combat](https://dovidka.info/en/in-the-combat-area/) · [ICRC : Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 

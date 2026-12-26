@@ -64,7 +64,7 @@ If you cannot get below ground, put at least two walls between you and the outsi
 - Avoid the upper floors, but also a low room with large windows facing the street.
 - Sit on the floor with your back to an inner wall, or lie down.
 
-**From good to emergency solution:** a fitted-out shelter or metro station, a basement with two exits, an underground car park, an inner room with two walls, a ditch or hollow in open ground. There is more in [A shelter in your home](/en/app/gids/schuilplek-in-huis/).
+**From good to emergency solution:** a fitted-out shelter or metro station, a basement with two exits, an underground car park, an inner room with two walls, a ditch or hollow in open ground. There is more in [The shelter in your own home](/en/app/gids/schuilplek-in-huis/).
 
 Source: [dovidka.info: shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in the combat area](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 

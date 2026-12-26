@@ -58,7 +58,7 @@ Bron: [Nationaal Crisiscentrum: Ontploffen van explosieve stoffen](https://crisi
 - Leg een fluitje en een zaklamp naast je bed en in je vluchttas.
 - Weet waar je gas, water en elektriciteit afsluit.
 - Hang op het werk naast de telefoon een blad met de vragen voor een bommelding, zie verder.
-- Woon je bij een bedrijf met gevaarlijke stoffen, lees dan de kaart [Chemisch ongeval](/app/wat-nu/chemisch/).
+- Woon je bij een bedrijf met gevaarlijke stoffen, lees dan de kaart [Chemische wolk](/app/wat-nu/chemisch/).
 
 Bron: [Ready.gov: explosies](https://www.ready.gov/explosions) · [CISA: controlelijst bij een bommelding](https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf) · [Nationaal Crisiscentrum: Ontploffen van explosieve stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/ontploffen-van-explosieve-stoffen)
 

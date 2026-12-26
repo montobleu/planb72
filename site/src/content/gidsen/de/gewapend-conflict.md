@@ -64,7 +64,7 @@ Kommen Sie nicht unter die Erde, bringen Sie mindestens zwei Wände zwischen sic
 - Meiden Sie die oberen Stockwerke, aber auch einen tief gelegenen Raum mit großen Fenstern zur Straße.
 - Setzen Sie sich mit dem Rücken an eine Innenwand auf den Boden oder legen Sie sich hin.
 
-**Von gut bis Notlösung:** ein eingerichteter Schutzraum oder eine U-Bahn-Station, ein Keller mit zwei Ausgängen, eine Tiefgarage, ein Innenraum mit zwei Wänden, ein Graben oder eine Mulde im offenen Gelände. Mehr dazu steht in [Schutzort im Haus](/de/app/gids/schuilplek-in-huis/).
+**Von gut bis Notlösung:** ein eingerichteter Schutzraum oder eine U-Bahn-Station, ein Keller mit zwei Ausgängen, eine Tiefgarage, ein Innenraum mit zwei Wänden, ein Graben oder eine Mulde im offenen Gelände. Mehr dazu steht in [Der Schutzort in Ihrer eigenen Wohnung](/de/app/gids/schuilplek-in-huis/).
 
 Quelle: [dovidka.info: Schutzraum](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
