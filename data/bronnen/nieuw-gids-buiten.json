@@ -400,6 +400,230 @@
     "opmerking": "Gebruikt in gidsen: te-voet-onderweg, hitte-en-droogte-buiten. Samengevat in eigen woorden."
   },
   {
+    "id": "buiten-ordre",
+    "naam": "Ordre national des pharmaciens: Confusion entre colchique et ail des ours",
+    "eigenaar": "Ordre national des pharmaciens",
+    "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/confusion-entre-colchique-et-ail-des-ours-des-intoxications-parfois-mortelles",
+    "soort": "pagina",
+    "land": "FR",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-bfr",
+    "naam": "BfR: Poisonous plants",
+    "eigenaar": "Bundesinstitut für Risikobewertung (BfR)",
+    "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/",
+    "soort": "pagina",
+    "land": "DE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-grote-brandnetel",
+    "naam": "Ecopedia: Grote brandnetel",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/grote-brandnetel",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-paardenbloem",
+    "naam": "Ecopedia: Paardenbloem",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/paardenbloem",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-framboos",
+    "naam": "Ecopedia: Framboos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/framboos",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-blauwe-bosbes",
+    "naam": "Ecopedia: Blauwe bosbes",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/blauwe-bosbes",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-hondsroos",
+    "naam": "Ecopedia: Hondsroos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/hondsroos",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-sleedoorn",
+    "naam": "Ecopedia: Sleedoorn",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/sleedoorn",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-daslook",
+    "naam": "Ecopedia: Daslook",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/daslook",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-wolfskers",
+    "naam": "Ecopedia: Wolfskers",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/wolfskers",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-lelietje-van-dalen",
+    "naam": "Ecopedia: Lelietje-van-dalen",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/lelietje-van-dalen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-herfsttijloos",
+    "naam": "Ecopedia: Herfsttijloos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/herfsttijloos",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-gevlekte-aronskelk",
+    "naam": "Ecopedia: Gevlekte aronskelk",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/gevlekte-aronskelk",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-echino",
+    "naam": "Sciensano: Echinokokkose",
+    "eigenaar": "Sciensano",
+    "url": "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
     "id": "buiten-nsw",
     "naam": "NSW Government: Construction of fibre rope",
     "eigenaar": "NSW Government",
@@ -462,5 +686,101 @@
       "gidsen"
     ],
     "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-sante",
+    "naam": "Santé.fr: Marrons et châtaignes",
+    "eigenaar": "Santé.fr / Anses",
+    "url": "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions",
+    "soort": "pagina",
+    "land": "FR",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-wal",
+    "naam": "Wallonie.be: Circuler en forêt en Wallonie",
+    "eigenaar": "Waals Gewest (SPW)",
+    "url": "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-ivn",
+    "naam": "IVN Natuureducatie: Eetbare wilde planten",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/52/2023/11/Excursie-eetbare-wilde-planten.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-ivnkaart",
+    "naam": "IVN Natuureducatie: Kruidenkaart",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/33/2023/01/kruidenkaart_def.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-vogelmuur",
+    "naam": "Ecopedia: Vogelmuur",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/vogelmuur",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-eco-vingerhoedskruid",
+    "naam": "Ecopedia: Vingerhoedskruid",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/vingerhoedskruid",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
   }
 ]
