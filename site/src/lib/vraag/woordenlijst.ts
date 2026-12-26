@@ -47,7 +47,8 @@ export const SPREEKTAAL: Record<Taal, string> = {
     dikke keel, gezwollen keel, keel zwelt > zwelling allergische reactie
     scheve mond, mond scheef > beroerte mond
     pijn borst, hartaanval, druk borst > hartinfarct borst
-    snee, schaafwond, wondje, geschaafd > wonde spoelen
+    snee, sneetje, snijwond*, schaafwond, wondje, geschaafd > wonde wondverzorging reinigen spoelen
+    bloedneus*, neus bloedt, neusbloed* > neusbloeding neus knijpen
     wonde rood, wonde warm, etter, pus, ontstoken > infectie wonde
     stroomschok, schok gekregen, geelektrocuteerd, onder stroom > elektrocutie stroom
     in water gevallen, zwembad, verdronken, verdrink* > verdrinking drenkeling
@@ -77,7 +78,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     zuurstof, beademing* > thuiszuurstof toestellen
     insuline, suikerziekte, diabetes > insuline
     bang, angst*, schrik > angst bang geruststellen
-    stress, piekeren, paniek, niet slapen, depress* > stress slapen
+    stress, piekeren, paniek, niet slapen, depress* > stress slapen veerkracht nerveus
     zonder tablet, zonder tv, verveel*, vervel* > spelletjes bezigheid
     kaartspel*, kaarten spelen, spelregels > kaartspelen
     school dicht, lesgeven, thuis les*, huiswerk > thuisonderwijs lesgeven
@@ -126,7 +127,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     vogel, papegaai, cavia, hamster, slang > dieren kooi
     vis, vissen, aquarium > aquariumvissen
     papieren, paspoort, identiteitskaart, diploma*, verzekering* > documenten kopie identiteitskaart
-    schutter, schieten, schietpartij, terrorist*, aanslag, terreur*, gijzel*, messteker > gewapend geweld terreur
+    schutter, schieten, schietpartij, terrorist*, aanslag, terreur*, gijzel*, messteker > geweld vermijden wegkomen
     metro*, ondergronds*, tunnel, parking > ondergrondse schuilplek metrostation
     ontploffing, explosie, knal, gasontploffing > explosie ontploffing
     raam, ramen, ruit*, glas > ramen
@@ -138,7 +139,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     everzwijn*, zwijn > everzwijnen
     wolf, wolven > wolf
     planten, bessen > giftige planten bessen
-    doof, dove, slechthorend*, stom > doof slechthorend sms
+    doof, dove, slechthorend*, stom > doof spreek moeilijk chat sms noodcentrale
     112, noodnummer, hulpdiensten, ambulance, brandweer, politie bellen > 112 bellen
     buitenland, vakantie > buitenland
     dagindeling, dagschema, routine, structuur > dagritme
@@ -309,7 +310,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     cheval, chevaux, vache*, mouton*, poule* > chevaux betail
     poisson rouge, aquarium > poissons aquarium
     papiers, passeport, carte identite, assurance* > documents copie identite
-    tireur, fusillade, terroriste*, attentat, prise otage* > violence armee terrorisme
+    tireur, fusillade, terroriste*, attentat, prise otage* > violence eviter echapper
     metro, souterrain, parking > souterrain metro
     explosion, detonation > explosion
     fenetre*, vitre*, verre > fenetres
@@ -469,7 +470,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     pferd*, kuh, kuhe, schaf*, huhner > pferde vieh
     fische, aquarium > aquarienfische
     papiere, ausweis, reisepass, dokumente, versicherung* > dokumente kopien ausweis
-    amoklauf*, schiesserei, terrorist*, anschlag > bewaffnete gewalt terror
+    amoklauf*, schiesserei, terrorist*, anschlag > gewalt vermeiden entkommen
     u-bahn, tiefgarage, unterirdisch* > unterirdisch metrostation
     explosion, knall > explosion
     fenster, scheibe*, glas > fenster
@@ -628,7 +629,7 @@ export const SPREEKTAAL: Record<Taal, string> = {
     horse*, cow, cows, sheep, chickens > horses livestock
     goldfish, aquarium > aquarium fish
     papers, passport, documents, insurance > documents copies identity
-    shooter, shooting, terrorist*, active shooter, attack knife > armed violence terrorism
+    shooter, shooting, terrorist*, active shooter, attack knife > violence avoiding getting away
     subway, underground, car park > underground metro station
     explosion, blast > explosion
     window*, glass > windows
