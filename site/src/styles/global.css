@@ -291,6 +291,15 @@ legend { font-weight: 600; padding: 0 6px; }
 .kaart-paneel summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; }
 .kaart-paneel label { font-weight: 400; display: flex; gap: 8px; align-items: center; margin: 4px 0; }
 .kaart-paneel .bol { width: 12px; height: 12px; border-radius: 50%; flex: none; border: 1px solid #0006; }
+/* Kaartbeeld (kaart, satelliet) en hoogte: raakvlakken van minstens 44 px. */
+.kaart-paneel fieldset.beeldkeuze { margin: .4rem 0; padding: 4px 8px; }
+.kaart-paneel .beeldkeuze label { min-height: 44px; margin: 0; cursor: pointer; }
+.hoogte-legende { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; margin: 0 0 6px; font-variant-numeric: tabular-nums; }
+[hidden].hoogte-legende { display: none; }
+.hoogte-legende .balk { block-size: 10px; border-radius: 5px; border: 1px solid var(--rand); }
+.beeldkeuze p { margin: 0 0 6px; }
+.beeld-melding { position: absolute; z-index: 4; inset-inline: 10px; bottom: 34px; margin: 0 auto; width: fit-content; max-width: 34rem; padding: 8px 12px; background: var(--bg); color: var(--tekst); border: 1px solid var(--rand-sterk); border-radius: var(--radius); }
+.hoogte-popup p { margin: 0 0 6px; padding-inline-end: 12px; }
 .maplibregl-popup-content { background: var(--bg) !important; color: var(--tekst); border: 1px solid var(--rand); border-radius: var(--radius) !important; font-family: var(--font); }
 .maplibregl-popup-tip { display: none; }
 .maplibregl-popup-content .herkomst { margin-top: 4px; }

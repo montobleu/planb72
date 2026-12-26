@@ -93,17 +93,17 @@ export async function startKeuzehulp(root: HTMLElement) {
   const detailNaam = (d: S.Detail) => t.details[d][0];
   function landBlok(l: S.LandKeuze) {
     const c = l.code;
-    const opties = [detailNaam(l.detail), l.lagen && t.lagen, l.routes && t.routes].filter(Boolean).join(' · ');
+    const opties = [detailNaam(l.detail), ...S.ONDERDELEN.filter((o) => l[o]).map((o) => t[o])].join(' · ');
     const bytes = S.bytesPerLand(cat, keuze).get(c) ?? 0;
     const groot = bytes > S.GROOT_LAND;
-    const routes = S.heeftRoutes(cat, c);
+    const heeft = (o: S.Onderdeel) => S.heeftOnderdeel(cat, c, o);
     const radio = (d: S.Detail) => `
       <div class="kh-optie">
         <input type="radio" name="kh-d-${c}" id="kh-d-${c}-${d}" value="${d}" data-k="detail" data-land="${c}" aria-describedby="kh-d-${c}-${d}-u"${l.detail === d ? ' checked' : ''}>
         <label for="kh-d-${c}-${d}">${esc(detailNaam(d))} <span class="kh-mb">${mb(S.bytesVoorDetail(cat, l, d))}</span></label>
         <span class="klein" id="kh-d-${c}-${d}-u">${esc(t.details[d][1])}</span>
       </div>`;
-    const vink = (k: 'lagen' | 'routes', uitleg: string, bytes: number) => `
+    const vink = (k: S.Onderdeel, uitleg: string, bytes: number) => `
       <div class="kh-optie">
         <input type="checkbox" id="kh-${k}-${c}" data-k="${k}" data-land="${c}" aria-describedby="kh-${k}-${c}-u"${l[k] ? ' checked' : ''}>
         <label for="kh-${k}-${c}">${esc(t[k])} <span class="kh-mb">${mb(bytes)}</span></label>
@@ -117,7 +117,9 @@ export async function startKeuzehulp(root: HTMLElement) {
         <div>
           <fieldset><legend>${esc(t.detailTitel)}</legend>${S.DETAILS.map(radio).join('')}</fieldset>
           ${vink('lagen', t.lagenUitleg, blokBytes('lagen'))}
-          ${routes ? vink('routes', t.routesUitleg, blokBytes('routes')) : ''}
+          ${heeft('routes') ? vink('routes', t.routesUitleg, blokBytes('routes')) : ''}
+          ${heeft('satelliet') ? vink('satelliet', t.satellietUitleg, blokBytes('satelliet')) : ''}
+          ${heeft('hoogte') ? vink('hoogte', t.hoogteUitleg, blokBytes('hoogte')) : ''}
           ${groot ? `<p class="melding waarschuwing klein">${esc(t.grootLand(landnaam(c), mb(bytes)))}</p>` : ''}
         </div>
       </details>`;
@@ -184,7 +186,7 @@ export async function startKeuzehulp(root: HTMLElement) {
     else if (el.name === 'voorstel') keuze = S.pasVoorstelToe(cat, keuze, el.value as S.Voorstel);
     else if (k === 'land') keuze = S.zetLand(cat, keuze, el.value, el.checked);
     else if (k === 'detail') keuze = S.wijzigLand(keuze, el.dataset.land!, { detail: el.value as S.Detail });
-    else if (k === 'lagen' || k === 'routes') keuze = S.wijzigLand(keuze, el.dataset.land!, { [k]: el.checked });
+    else if ((S.ONDERDELEN as readonly string[]).includes(k ?? '')) keuze = S.wijzigLand(keuze, el.dataset.land!, { [k!]: el.checked });
     else if (el.name === 'europa') keuze = { ...keuze, europa: el.checked };
     else if (el.name === 'taal') {
       const talen = el.checked ? [...keuze.talen, el.value] : keuze.talen.filter((x) => x !== el.value);
@@ -284,7 +286,7 @@ export async function startKeuzehulp(root: HTMLElement) {
     if (b.soort === 'inhoud') return TAALNAMEN[b.taal as Taal] ?? b.taal!;
     if (b.niveau === 'europa') return b.zak ? `${t.europaGroep}: ${detailNaam('overzicht')}` : t.europa;
     if (b.soort === 'lagen') return land + t.lagen;
-    if (b.soort === 'routes') return land + t.routes;
+    if (b.soort === 'routes' || b.soort === 'satelliet' || b.soort === 'hoogte') return land + t[b.soort];
     return land + detailNaam(b.niveau as S.Detail);
   }
 

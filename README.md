@@ -22,6 +22,7 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | Kaart: basiskaart België (PMTiles, tot zoom 9) en tien lagen uit OpenStreetMap | gebouwd |
 | Kaartlagen verrijkt met officiële bronnen en eigen, nagekeken aanvullingen; herkomst per punt; melden vanuit de app | gebouwd voor België, zie [docs/kaartdata.md](docs/kaartdata.md) |
 | Routeplanning te voet, fiets en auto, zonder internet (9 regio's) | gebouwd, zie [docs/routeplanning.md](docs/routeplanning.md) |
+| Satellietbeeld (10 m), hoogte, reliëf en hoogtelijnen voor België, Nederland en Luxemburg | gebouwd, zie [docs/satelliet.md](docs/satelliet.md) |
 | Nucleair: sites, zones, afstand en richting | gebouwd; coördinaten te controleren |
 | Schuilen: keuzehulp, checklist eigen huis, mogelijke schuilplekken | gebouwd |
 | Hulpmiddelen: voorraad, checklists, noodplan, SOS-lamp, morse, kompas, notities | gebouwd |

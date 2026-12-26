@@ -20136,5 +20136,80 @@
     "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/",
     "land": "NL",
     "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "dataset",
+    "licentie": "CC BY 4.0 (tag in de bestanden en AWS-register)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "kaart: satellietbeeld"
+    ],
+    "id": "esa-worldcover-s2",
+    "naam": "ESA WorldCover, Sentinel-2-mediaanbeeld 2021 v200",
+    "eigenaar": "ESA WorldCover consortium (VITO)",
+    "url": "https://registry.opendata.aws/esa-worldcover-vito-composites/",
+    "land": "EU"
+  },
+  {
+    "soort": "dataset",
+    "licentie": "Copernicus WorldDEM-30: vrij gebruik en verspreiding met verplichte vermelding",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "kaart: hoogte"
+    ],
+    "id": "copernicus-dem-glo30",
+    "naam": "Copernicus DEM GLO-30",
+    "eigenaar": "Europese Unie en ESA (© DLR e.V., © Airbus Defence and Space GmbH)",
+    "url": "https://registry.opendata.aws/copernicus-dem/",
+    "land": "EU"
+  },
+  {
+    "soort": "dataset",
+    "licentie": "CC0 1.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "kaart: hoogte"
+    ],
+    "id": "ahn-dtm",
+    "naam": "Actueel Hoogtebestand Nederland, terreinmodel",
+    "eigenaar": "Rijkswaterstaat en waterschappen, via PDOK",
+    "url": "https://service.pdok.nl/rws/actueel-hoogtebestand-nederland/atom/index.xml",
+    "land": "NL"
+  },
+  {
+    "soort": "dataset",
+    "licentie": "Modellicentie voor gratis hergebruik Vlaanderen v1.0, met vermelding: Bron: Digitaal Vlaanderen",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "kaart: hoogte"
+    ],
+    "id": "dhmv2-dtm",
+    "naam": "Digitaal Hoogtemodel Vlaanderen II, terreinmodel 1 m",
+    "eigenaar": "Digitaal Vlaanderen",
+    "url": "https://metadata.vlaanderen.be/srv/dut/catalog.search#/metadata/f52b1a13-86bc-4b64-8256-88cc0d1a8735",
+    "land": "BE"
+  },
+  {
+    "soort": "dataset",
+    "licentie": "CC0 1.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "kaart: hoogte"
+    ],
+    "id": "lu-lidar2024-mnt",
+    "naam": "BD-L-Lidar 2024, terreinmodel",
+    "eigenaar": "Administration du cadastre et de la topographie",
+    "url": "https://data.public.lu/fr/datasets/bd-l-lidar2024-releve-3d-du-territoire-luxembourgeois/",
+    "land": "LU"
   }
 ]

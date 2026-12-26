@@ -5,7 +5,7 @@ Eén lijst voor de website, de web-app, het startprogramma en later de apps voor
 Android (zie docs/downloaden.md). Gemaakt uit de bestaande bronnen, die hun eigen formaat
 houden:
 
-- site/public/data/kaarten.json     kaartpakketten (Europa, land, regio op straatniveau)
+- site/public/data/kaarten.json     kaartpakketten (Europa, land, regio op straatniveau), satelliet en hoogte
 - site/public/data/routes.json      routepakketten per regio (zie lib/routepakketten.ts)
 - site/public/data/<land>/meta.json kaartlagen per land (geojson in dezelfde map)
 - data/landen/<land>.json           landnamen en talen
@@ -82,7 +82,7 @@ def kaartblokken(kaarten, landnamen):
     """Eén blok per land en detailniveau. Grote landen (en elk straatniveau) staan in R2 in
     stukken per regio; die stukken zijn de bestanden van het blok, nooit een keuze op zich."""
     blokken = []
-    pakketten = kaarten["pakketten"]
+    pakketten = [p for p in kaarten["pakketten"] if p["groep"] not in RASTER]
     europa = [p for p in pakketten if p["groep"] == "europa"]
     for p in europa:
         blokken.append({
@@ -113,6 +113,36 @@ def kaartblokken(kaarten, landnamen):
                 "zak": all(p.get("zak") for p in delen),
                 "bestanden": [deel(p) for p in delen],
                 "vereist": vereist,
+            })
+    return blokken
+
+
+RASTER = {"satelliet": "satellietbeeld", "hoogte": "hoogte"}
+
+
+def rasterblokken(kaarten, landnamen, ids):
+    """Satellietbeeld en hoogte: per land één blok, met de regio's als bestanden (Frankrijk, Duitsland)."""
+    blokken = []
+    for soort, naam in RASTER.items():
+        per_land = {}
+        for p in kaarten["pakketten"]:
+            if p["groep"] == soort:
+                per_land.setdefault(p["land"], []).append(p)
+        for land, delen in sorted(per_land.items()):
+            blokken.append({
+                "id": f"{soort}-{land}",
+                "soort": soort,
+                "niveau": "standaard",
+                "land": land,
+                "naam": f"{landnamen.get(land, land.upper())}, {naam}",
+                "omschrijving": delen[0]["omschrijving"],
+                "bytes": sum(p["bytes"] for p in delen),
+                "versie": max(p.get("build") or "" for p in delen) or None,
+                "maxzoom": max(p["maxzoom"] for p in delen),
+                "bbox": samen([p["bbox"] for p in delen]),
+                "zak": False,
+                "bestanden": [deel(p) for p in delen],
+                "vereist": [f"{land}-overzicht"] if f"{land}-overzicht" in ids else [],
             })
     return blokken
 
@@ -188,6 +218,7 @@ def maak(vorige_blokken):
     landnamen = {l["code"]: l["naam"]["nl"] for l in landen}
     blokken = kaartblokken(kaarten, landnamen)
     blokken += routeblokken(routes, landnamen, {b["id"] for b in blokken})
+    blokken += rasterblokken(kaarten, landnamen, {b["id"] for b in blokken})
     blokken += [lagenblok(c) for c in codes if os.path.exists(os.path.join(DATA, c, "meta.json"))]
     # De inhoud per taal zit in de app zelf (offline kern); hier alleen ter informatie en
     # om talen die je niet nodig hebt van het toestel te kunnen halen.

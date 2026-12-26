@@ -4331,6 +4331,132 @@
       "pad": "/data/nl-zh-z15.pmtiles",
       "r2": "nl-zh-z15.pmtiles",
       "build": "20261118"
+    },
+    {
+      "id": "lu-satelliet",
+      "naam": "Luxemburg, satelliet",
+      "omschrijving": "Satellietbeeld, 10 m per beeldpunt",
+      "groep": "satelliet",
+      "land": "lu",
+      "bbox": [
+        5.73,
+        49.44,
+        6.54,
+        50.19
+      ],
+      "maxzoom": 13,
+      "zak": false,
+      "bytes": 13332934,
+      "pad": "/data/lu-satelliet.pmtiles",
+      "r2": "lu-satelliet.pmtiles",
+      "sha256": "a064cff61a3118404719b561140b7282a63e0634026211beef6e6688dbacd914",
+      "build": "2021",
+      "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
+    },
+    {
+      "id": "be-satelliet",
+      "naam": "België, satelliet",
+      "omschrijving": "Satellietbeeld, 10 m per beeldpunt",
+      "groep": "satelliet",
+      "land": "be",
+      "bbox": [
+        2.34,
+        49.49,
+        6.42,
+        51.6
+      ],
+      "maxzoom": 13,
+      "zak": false,
+      "bytes": 134612169,
+      "pad": "/data/be-satelliet.pmtiles",
+      "r2": "be-satelliet.pmtiles",
+      "sha256": "3b32d65838240940eb177e3fd78f3815dda0b38585716dd3bb93bbcf4756227c",
+      "build": "2021",
+      "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
+    },
+    {
+      "id": "lu-hoogte",
+      "naam": "Luxemburg, hoogte",
+      "omschrijving": "Reliëf, hoogtelijnen en hoogte op een punt",
+      "groep": "hoogte",
+      "land": "lu",
+      "bbox": [
+        5.73,
+        49.44,
+        6.54,
+        50.19
+      ],
+      "maxzoom": 12,
+      "zak": false,
+      "bytes": 10488807,
+      "pad": "/data/lu-hoogte.pmtiles",
+      "r2": "lu-hoogte.pmtiles",
+      "sha256": "d1129f7dd87640c07fe79e6fb0043735a4272f8d16fbfcaafbb56755d1d17a1e",
+      "build": "20261226",
+      "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen; Luxemburg: Lidar 2024, ACT (CC0)"
+    },
+    {
+      "id": "nl-satelliet",
+      "naam": "Nederland, satelliet",
+      "omschrijving": "Satellietbeeld, 10 m per beeldpunt",
+      "groep": "satelliet",
+      "land": "nl",
+      "bbox": [
+        2.93,
+        50.74,
+        7.24,
+        54.02
+      ],
+      "maxzoom": 13,
+      "zak": false,
+      "bytes": 144596760,
+      "pad": "/data/nl-satelliet.pmtiles",
+      "r2": "nl-satelliet.pmtiles",
+      "sha256": "544c7f81d69014401d5f9d610cf432436dc562d2e684ec724c9a3cf277af3576",
+      "build": "2021",
+      "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
+    },
+    {
+      "id": "be-hoogte",
+      "naam": "België, hoogte",
+      "omschrijving": "Reliëf, hoogtelijnen en hoogte op een punt",
+      "groep": "hoogte",
+      "land": "be",
+      "bbox": [
+        2.34,
+        49.49,
+        6.42,
+        51.6
+      ],
+      "maxzoom": 12,
+      "zak": false,
+      "bytes": 96397223,
+      "pad": "/data/be-hoogte.pmtiles",
+      "r2": "be-hoogte.pmtiles",
+      "sha256": "356cae89ea26faf479529900d622bdb950f424d692558416dd77962bdcba1c1b",
+      "build": "20261226",
+      "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Nederland: AHN (CC0); Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen; Luxemburg: Lidar 2024, ACT (CC0)"
+    },
+    {
+      "id": "nl-hoogte",
+      "naam": "Nederland, hoogte",
+      "omschrijving": "Reliëf, hoogtelijnen en hoogte op een punt",
+      "groep": "hoogte",
+      "land": "nl",
+      "bbox": [
+        2.93,
+        50.74,
+        7.24,
+        54.02
+      ],
+      "maxzoom": 12,
+      "zak": false,
+      "bytes": 94585145,
+      "pad": "/data/nl-hoogte.pmtiles",
+      "r2": "nl-hoogte.pmtiles",
+      "sha256": "bca2abeed58dd5d1cc03bf7e234a40ebc0f6841dd0b643df519bc741539972e3",
+      "build": "20261226",
+      "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Nederland: AHN (CC0); Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen"
     }
   ]
 }
