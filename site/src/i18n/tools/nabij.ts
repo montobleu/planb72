@@ -59,7 +59,7 @@ const nl = {
     codeTekst: 'De code als tekst', qr: 'QR-code om te koppelen', bezig: 'Even geduld.', wachten: 'Wachten op het andere toestel.', verbindt: 'Verbinding maken. Dit duurt soms een halve minuut.',
     vraag: 'Iemand nodigt dit toestel uit om te koppelen. Doe dit alleen als je weet van wie de code komt.', aanvaarden: 'Koppelen',
     verbonden: (n: string) => `Verbonden met ${n}.`, weg: (n: string) => `De verbinding met ${n} is weg.`, toestellen: 'Verbonden toestellen', verbreken: 'Verbreken', nogEen: 'Nog een toestel toevoegen',
-    meer: 'Met meer dan twee toestellen gaan berichten door naar iedereen die met jou gekoppeld is. Bestanden gaan alleen naar toestellen die rechtstreeks met jou verbonden zijn.',
+    meer: 'Met meer dan twee toestellen gaan berichten door naar iedereen die met jou gekoppeld is. Bestanden gaan alleen naar toestellen die rechtstreeks met jou verbonden zijn. Namen zijn niet gecontroleerd.',
     schermAan: 'Scherm aan houden zolang er een verbinding is',
     doorgegeven: 'Het antwoord is doorgegeven aan het andere tabblad met Nabij. Ga daarheen terug.', geenTabblad: 'Dit is een antwoord op een uitnodiging. Open het toestel of tabblad waar de uitnodiging gemaakt is, en lees de code daar via Antwoord lezen.',
     fouten: {
@@ -181,7 +181,7 @@ const fr: Teksten = {
     codeTekst: 'Le code sous forme de texte', qr: 'Code QR pour relier', bezig: 'Un instant.', wachten: "En attente de l'autre appareil.", verbindt: 'Connexion en cours. Cela prend parfois une demi-minute.',
     vraag: "Quelqu'un invite cet appareil à se relier. Acceptez seulement si vous savez de qui vient le code.", aanvaarden: 'Relier',
     verbonden: (n) => `Relié à ${n}.`, weg: (n) => `La connexion avec ${n} est perdue.`, toestellen: 'Appareils reliés', verbreken: 'Déconnecter', nogEen: 'Ajouter un appareil',
-    meer: "Avec plus de deux appareils, les messages sont transmis à tous ceux qui sont reliés à vous. Les fichiers ne vont qu'aux appareils reliés directement au vôtre.",
+    meer: "Avec plus de deux appareils, les messages sont transmis à tous ceux qui sont reliés à vous. Les fichiers ne vont qu'aux appareils reliés directement au vôtre. Les noms ne sont pas vérifiés.",
     schermAan: "Garder l'écran allumé pendant la connexion",
     doorgegeven: "La réponse a été transmise à l'autre onglet À proximité. Retournez-y.", geenTabblad: "Ceci est la réponse à une invitation. Ouvrez l'appareil ou l'onglet où l'invitation a été créée et lisez-y le code avec Lire la réponse.",
     fouten: {
@@ -301,7 +301,7 @@ const de: Teksten = {
     codeTekst: 'Der Code als Text', qr: 'QR-Code zum Verbinden', bezig: 'Einen Moment.', wachten: 'Warten auf das andere Gerät.', verbindt: 'Verbindung wird aufgebaut. Das dauert manchmal eine halbe Minute.',
     vraag: 'Jemand lädt dieses Gerät ein, sich zu verbinden. Tun Sie das nur, wenn Sie wissen, von wem der Code stammt.', aanvaarden: 'Verbinden',
     verbonden: (n) => `Verbunden mit ${n}.`, weg: (n) => `Die Verbindung mit ${n} ist weg.`, toestellen: 'Verbundene Geräte', verbreken: 'Trennen', nogEen: 'Weiteres Gerät hinzufügen',
-    meer: 'Bei mehr als zwei Geräten gehen Nachrichten an alle weiter, die mit Ihnen verbunden sind. Dateien gehen nur an Geräte, die direkt mit Ihrem verbunden sind.',
+    meer: 'Bei mehr als zwei Geräten gehen Nachrichten an alle weiter, die mit Ihnen verbunden sind. Dateien gehen nur an Geräte, die direkt mit Ihrem verbunden sind. Namen werden nicht geprüft.',
     schermAan: 'Bildschirm während der Verbindung eingeschaltet lassen',
     doorgegeven: 'Die Antwort wurde an den anderen Tab mit In der Nähe weitergegeben. Gehen Sie dorthin zurück.', geenTabblad: 'Dies ist die Antwort auf eine Einladung. Öffnen Sie das Gerät oder den Tab, auf dem die Einladung erstellt wurde, und lesen Sie den Code dort über Antwort lesen.',
     fouten: {
@@ -421,7 +421,7 @@ const en: Teksten = {
     codeTekst: 'The code as text', qr: 'QR code for connecting', bezig: 'One moment.', wachten: 'Waiting for the other device.', verbindt: 'Connecting. This sometimes takes half a minute.',
     vraag: 'Someone is inviting this device to connect. Only do this if you know who the code comes from.', aanvaarden: 'Connect',
     verbonden: (n) => `Connected to ${n}.`, weg: (n) => `The connection to ${n} is gone.`, toestellen: 'Connected devices', verbreken: 'Disconnect', nogEen: 'Add another device',
-    meer: 'With more than two devices, messages are passed on to everyone connected to you. Files only go to devices connected directly to yours.',
+    meer: 'With more than two devices, messages are passed on to everyone connected to you. Files only go to devices connected directly to yours. Names are not checked.',
     schermAan: 'Keep the screen on while connected',
     doorgegeven: 'The reply has been passed to the other Nearby tab. Go back to it.', geenTabblad: 'This is a reply to an invitation. Open the device or tab where the invitation was created and read the code there with Read the reply.',
     fouten: {
