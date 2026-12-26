@@ -18936,5 +18936,1205 @@
     "eigenaar": "NHS",
     "url": "https://www.nhs.uk/symptoms/confusion/",
     "land": "GB"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-tc397",
+    "naam": "US Army TC 3-97.61 Military Mountaineering",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/military-mountaineering-tc-3-97.61",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: beschutting-bouwen, knopen-en-touw, bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-fm5125",
+    "naam": "US Army FM 5-125 Rigging Techniques",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/RiggingTechniquesProceduresAndApplicationsFM51252001",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-fm2118",
+    "naam": "US Army FM 21-18 Foot Marches",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/fm-21-18-foot-marches-1990",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-axman",
+    "naam": "US Forest Service: An Ax to Grind",
+    "eigenaar": "US Forest Service",
+    "url": "https://archive.org/details/an-ax-to-grind",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-tm9243",
+    "naam": "US Army TM 9-243 Use and Care of Hand Tools",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-npsvuur",
+    "naam": "National Park Service: Campfires",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/articles/campfires.htm",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: vuur-maken. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-wapenwet",
+    "naam": "Belgisch Staatsblad: Wapenwet van 8 juni 2006",
+    "eigenaar": "FOD Justitie",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-rk7",
+    "naam": "Rode Kruis-Vlaanderen: Eerste hulp, les 7 Huidwonden",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-wegcode",
+    "naam": "Vlaamse Codex: Verkeersreglement (KB van 1 december 1975)",
+    "eigenaar": "Vlaamse overheid (Vlaamse Codex)",
+    "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-nwsijs",
+    "naam": "US National Weather Service: Ice and Frost Safety",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/winter-ice-frost",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: winter-en-sneeuw-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-nwskoud",
+    "naam": "US National Weather Service: Cold Water Hazards and Safety",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/coldwater",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: winter-en-sneeuw-buiten, kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-nwsstof",
+    "naam": "US National Weather Service: Dust Storms",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/wind-dust-storm",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: hitte-en-droogte-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-kat",
+    "naam": "Kern-Ausbildungsteam (Zwitserland): Merkblatt Lawinenunfall",
+    "eigenaar": "Kern-Ausbildungsteam Lawinenprävention (Zwitserland)",
+    "url": "https://content.whiterisk.ch/assets/2020_kat_merkblatt_lawinenunfall_de.pdf",
+    "land": "CH",
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-oest",
+    "naam": "oesterreich.gv.at: Verhalten bei Lawinenunfällen und Bergunfällen",
+    "eigenaar": "Oostenrijkse overheid (Bundesministerium für Inneres)",
+    "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500327",
+    "land": "AT",
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-cdchoogte",
+    "naam": "CDC Yellow Book: High-Altitude Travel and Altitude Illness",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: bergen-en-lawines. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-vrtzwem",
+    "naam": "VRT NWS: Kustreddingsdienst over veilig zwemmen in zee",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/07/16/zwemmen-in-de-zee-gevaarlijk-tips/",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-zwem",
+    "naam": "Sport Vlaanderen: Factsheet openwaterzwemmen",
+    "eigenaar": "Sport Vlaanderen",
+    "url": "https://publicaties.vlaanderen.be/view-file/83689",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-mrcc",
+    "naam": "Agentschap MDK: MRCC Oostende",
+    "eigenaar": "Agentschap Maritieme Dienstverlening en Kust",
+    "url": "https://www.agentschapmdk.be/en/mrcc",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-mobuitr",
+    "naam": "FOD Mobiliteit: Uitrusting voor pleziervaartuigen",
+    "eigenaar": "FOD Mobiliteit en Vervoer",
+    "url": "https://mobilit.belgium.be/en/node/968",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-caboot",
+    "naam": "California State Parks: Boating Emergency Procedures",
+    "eigenaar": "California State Parks, Division of Boating and Waterways",
+    "url": "https://dbw.parks.ca.gov/pages/28702/files/ABC's_2016_EmergencyProcedures.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-niosh",
+    "naam": "NIOSH: Heat Stress Recommendations",
+    "eigenaar": "CDC/NIOSH",
+    "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: hitte-en-droogte-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-gc",
+    "naam": "National Park Service: Hike Smart",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: te-voet-onderweg, hitte-en-droogte-buiten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-ordre",
+    "naam": "Ordre national des pharmaciens: Confusion entre colchique et ail des ours",
+    "eigenaar": "Ordre national des pharmaciens",
+    "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/confusion-entre-colchique-et-ail-des-ours-des-intoxications-parfois-mortelles",
+    "land": "FR",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-bfr",
+    "naam": "BfR: Poisonous plants",
+    "eigenaar": "Bundesinstitut für Risikobewertung (BfR)",
+    "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/poisonous-plants-how-to-protect-yourself-and-what-to-do-in-case-of-poisoning/",
+    "land": "DE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-helse",
+    "naam": "Helsenorge: Identifying poisonous umbellifers",
+    "eigenaar": "Giftinformasjonen / Helsenorge",
+    "url": "https://www.helsenorge.no/en/poison-information/planter-og-bar-a-a/identifying-poisonous-umbellifers-in-norway",
+    "land": "NO",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-grote-brandnetel",
+    "naam": "Ecopedia: Grote brandnetel",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/grote-brandnetel",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-paardenbloem",
+    "naam": "Ecopedia: Paardenbloem",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/paardenbloem",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-framboos",
+    "naam": "Ecopedia: Framboos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/framboos",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-blauwe-bosbes",
+    "naam": "Ecopedia: Blauwe bosbes",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/blauwe-bosbes",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-hondsroos",
+    "naam": "Ecopedia: Hondsroos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/hondsroos",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-sleedoorn",
+    "naam": "Ecopedia: Sleedoorn",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/sleedoorn",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-daslook",
+    "naam": "Ecopedia: Daslook",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/daslook",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-gevlekte-scheerling",
+    "naam": "Ecopedia: Gevlekte scheerling",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/gevlekte-scheerling",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-waterscheerling",
+    "naam": "Ecopedia: Waterscheerling",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/waterscheerling",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-dodemansvingers",
+    "naam": "Ecopedia: Dodemansvingers",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/dodemansvingers",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-wolfskers",
+    "naam": "Ecopedia: Wolfskers",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/wolfskers",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-doornappel",
+    "naam": "Ecopedia: Doornappel",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/doornappel",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-lelietje-van-dalen",
+    "naam": "Ecopedia: Lelietje-van-dalen",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/lelietje-van-dalen",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-herfsttijloos",
+    "naam": "Ecopedia: Herfsttijloos",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/herfsttijloos",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-gevlekte-aronskelk",
+    "naam": "Ecopedia: Gevlekte aronskelk",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/gevlekte-aronskelk",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-hondspeterselie",
+    "naam": "Ecopedia: Hondspeterselie",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/hondspeterselie",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-reuzenberenklauw",
+    "naam": "Ecopedia: Reuzenberenklauw",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/reuzenberenklauw",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-agpad",
+    "naam": "Antigifcentrum: Brochure Paddenstoelen",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-echino",
+    "naam": "Sciensano: Echinokokkose",
+    "eigenaar": "Sciensano",
+    "url": "https://www.sciensano.be/sites/default/files/echino_2022_nl.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-visregl",
+    "naam": "Natuur en Bos: Reglement openbare visserij",
+    "eigenaar": "Agentschap voor Natuur en Bos",
+    "url": "https://natuurenbos.vlaanderen.be/sites/default/files/documenten/reglement_openbare_visserij.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-visverlof",
+    "naam": "Vlaanderen.be: Visverlof",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/visverlof",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-vrtmossel",
+    "naam": "VRT NWS: Wilde mosselen eten is geen goed idee",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2014/08/19/_wilde_mosselen_etenechtgeengoedidee-1-2064181/",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-vliz",
+    "naam": "VLIZ, De Grote Rede: Wat mag en niet mag op zee",
+    "eigenaar": "Vlaams Instituut voor de Zee",
+    "url": "https://vliz.be/imisdocs/publications/137309.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-cdczee",
+    "naam": "CDC Yellow Book: Food Poisoning from Marine Toxins",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-gwtrich",
+    "naam": "Gezondheid en Wetenschap: Trichinellose",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/trichinellose",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-npstul",
+    "naam": "National Park Service: Tularemia",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/articles/tularemia.htm",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-favv",
+    "naam": "FAVV: Aanbevelingen bij vogelgriep in de wilde fauna",
+    "eigenaar": "Risk Assessment Group (RAG-V-EZ), via FAVV",
+    "url": "https://favv-afsca.be/sites/default/files/2025-12/aanbevelingen-circulatie-wilde-fauna_NL.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-jacht",
+    "naam": "Vlaamse Codex: Jachtvoorwaardenbesluit",
+    "eigenaar": "Vlaamse overheid (Vlaamse Codex)",
+    "url": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1024157",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-jverlof",
+    "naam": "Vlaanderen.be: Jachtverlof en jachtvergunning",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/jachtverlof-en-jachtvergunning",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-regen",
+    "naam": "Vlaanderen.be: Regenwater veilig aansluiten",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-stinkt",
+    "naam": "VMM: Mijn regenwater stinkt en heeft een kleurtje",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-put",
+    "naam": "VMM: Laat je putwater controleren",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://publicaties.vlaanderen.be/view-file/17791",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-nsw",
+    "naam": "NSW Government: Construction of fibre rope",
+    "eigenaar": "NSW Government",
+    "url": "https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-1-general-rigging-principles/lifting-equipment/fibre-rope-and-slings/construction-fibre-rope",
+    "land": "AU",
+    "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-ripbasics",
+    "naam": "US National Weather Service: Rip Current Basics",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/media/safety/2021RipCurrentBasicsSlideNotes.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-hmmud",
+    "naam": "HM Coastguard: Mud and quicksand safety tips",
+    "eigenaar": "HM Coastguard (Verenigd Koninkrijk)",
+    "url": "https://hmcoastguard.uk/news/visiting-coast-dont-become-stick-mud",
+    "land": "GB",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-reach",
+    "naam": "US Army: Reach, throw, row, don't go",
+    "eigenaar": "US Army",
+    "url": "https://www.army.mil/article/51402/reach_throw_row_dont_go",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: kust-zee-en-op-het-water. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-sante",
+    "naam": "Santé.fr: Marrons et châtaignes",
+    "eigenaar": "Santé.fr / Anses",
+    "url": "https://www.sante.fr/marrons-et-chataignes-comment-eviter-les-confusions",
+    "land": "FR",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-wal",
+    "naam": "Wallonie.be: Circuler en forêt en Wallonie",
+    "eigenaar": "Waals Gewest (SPW)",
+    "url": "https://www.wallonie.be/fr/demarches/circuler-en-foret-en-wallonie",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-ivn",
+    "naam": "IVN Natuureducatie: Eetbare wilde planten",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/52/2023/11/Excursie-eetbare-wilde-planten.pdf",
+    "land": "NL",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-ivnkaart",
+    "naam": "IVN Natuureducatie: Kruidenkaart",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/33/2023/01/kruidenkaart_def.pdf",
+    "land": "NL",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-vogelmuur",
+    "naam": "Ecopedia: Vogelmuur",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/vogelmuur",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-eco-vingerhoedskruid",
+    "naam": "Ecopedia: Vingerhoedskruid",
+    "eigenaar": "Ecopedia (Inverde / Agentschap voor Natuur en Bos)",
+    "url": "https://www.ecopedia.be/planten/vingerhoedskruid",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: eetbare-planten, giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-rouen",
+    "naam": "Université de Rouen: Amanita virosa",
+    "eigenaar": "Université de Rouen (Smart Champi)",
+    "url": "https://smartchampi.univ-rouen.fr/sites/smartchampi.univ-rouen.fr/files/atoms/files/amanita_virosa_juin2021.pdf",
+    "land": "FR",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-ivntaxus",
+    "naam": "IVN Natuureducatie: Taxus",
+    "eigenaar": "IVN Natuureducatie",
+    "url": "https://www.ivn.nl/app/uploads/sites/58/2022/09/2022_2e_mnd_februari_taxus.pdf",
+    "land": "NL",
+    "opmerking": "Gebruikt in gidsen: giftige-planten-en-paddenstoelen. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-walp",
+    "naam": "Wallonie.be: Visvergunning voor de open wateren van Wallonië",
+    "eigenaar": "Waals Gewest (SPW)",
+    "url": "https://wallonie.be/fr/demarches/obtenir-en-ligne-un-permis-de-peche-obligatoire-pour-pecher-dans-les-eaux-libres-de-wallonie",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: vissen-en-wild. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-cdcregen",
+    "naam": "CDC: Collecting Rainwater and Your Health",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-cistern",
+    "naam": "CDC: Cistern Safety and Disasters",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-wells",
+    "naam": "CDC: How to Disinfect Wells After an Emergency",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html",
+    "land": "US",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-waterwin",
+    "naam": "VMM: Richtlijnen bij gebruik van grondwater voor drinkwater",
+    "eigenaar": "Vlaamse Milieumaatschappij",
+    "url": "https://publicaties.vlaanderen.be/view-file/74427",
+    "land": "BE",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "buiten-besloten",
+    "naam": "Ondernemersplein: Werken in besloten ruimten",
+    "eigenaar": "Rijksoverheid (Ondernemersplein)",
+    "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/",
+    "land": "NL",
+    "opmerking": "Gebruikt in gidsen: regenwater-en-putten. Samengevat in eigen woorden."
   }
 ]
