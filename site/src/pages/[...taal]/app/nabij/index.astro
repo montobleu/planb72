@@ -1,0 +1,259 @@
+---
+// Nabij: groepschat via een baken, rechtstreeks koppelen en berichten als QR-code. Zie docs/nabij.md.
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import { APP } from '../../../../i18n/app';
+import { NABIJ } from '../../../../i18n/tools/nabij';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = NABIJ[taal];
+const delen = ['groep', 'direct', 'papier', 'werkt'];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <div class="niet-afdrukken">
+    <h1>{t.titel}</h1>
+    <p class="dempen">{t.lead}</p>
+    <nav class="knoppen" aria-label={t.titel}>
+      {t.keuzes.map((k, i) => <a class="knop" href={`#${delen[i]}`}>{k}</a>)}
+    </nav>
+    <div class="naamveld">
+      <label for="naam">{t.naam}</label>
+      <input id="naam" name="naam" type="text" maxlength="40" autocomplete="nickname" enterkeyhint="done" aria-describedby="naam-fout" />
+      <p class="fout" id="naam-fout" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <section id="groep" class="niet-afdrukken" aria-labelledby="groep-kop">
+    <h2 id="groep-kop">{t.keuzes[0]}</h2>
+    <p id="groep-staat" role="status">{t.groep.geen}</p>
+
+    <div id="groep-aan" hidden>
+      <p class="melding waarschuwing">{t.groep.waarschuwing}</p>
+      <details id="uitnodigen">
+        <summary>{t.groep.uitnodigen}</summary>
+        <p id="baas-uitleg" hidden>{t.groep.baas}</p>
+        <div id="adressen"></div>
+        <p class="klein" id="bewaard-uitleg"></p>
+      </details>
+      <p class="klein" id="aanwezig"></p>
+      <div class="twee groepsvak">
+        <div>
+          <h3 id="chat-kop">{t.groep.chat}</h3>
+          <ol class="berichten" id="chat" role="log" aria-labelledby="chat-kop" tabindex="0"></ol>
+          <form id="chat-form" aria-labelledby="chat-kop">
+            <label for="chat-tekst">{t.bericht}</label>
+            <div class="regel">
+              <input id="chat-tekst" type="text" maxlength="1000" autocomplete="off" enterkeyhint="send" required />
+              <button class="knop hoofd" type="submit">{t.verzenden}</button>
+            </div>
+          </form>
+        </div>
+        <div>
+          <h3 id="bord-kop">{t.groep.bord}</h3>
+          <p class="klein">{t.groep.bordUitleg}</p>
+          <div id="bord"></div>
+          <details>
+            <summary>{t.groep.ophangen}</summary>
+            <form id="bord-form" aria-labelledby="bord-kop">
+              <fieldset>
+                <legend>{t.groep.rubriek}</legend>
+                {Object.entries(t.groep.rubrieken).map(([k, naam], i) => (
+                  <label class="keuze"><input type="radio" name="rubriek" value={k} checked={i === 0} />{naam}</label>
+                ))}
+              </fieldset>
+              <label for="bord-tekst">{t.groep.briefje}</label>
+              <textarea id="bord-tekst" rows="3" maxlength="1000" required></textarea>
+              <label for="bord-plaats">{t.groep.plaats}</label>
+              <input id="bord-plaats" type="text" maxlength="120" autocomplete="off" />
+              <div class="knoppen"><button class="knop hoofd" type="submit">{t.groep.ophangen}</button></div>
+            </form>
+          </details>
+        </div>
+      </div>
+      <p class="fout" id="groep-fout" role="alert"></p>
+      <p class="klein">{t.groep.merkUitleg}</p>
+      <div class="knoppen"><button class="knop gevaar" type="button" id="alles-wissen" hidden>{t.groep.allesWissen}</button></div>
+    </div>
+
+    <details id="baken">
+      <summary>{t.baken.kop}</summary>
+      <ol class="stappen">{t.baken.stappen.map((s) => <li set:html={s} />)}</ol>
+      <p>{t.baken.beperking}</p>
+    </details>
+  </section>
+
+  <section id="direct" class="niet-afdrukken" aria-labelledby="direct-kop">
+    <h2 id="direct-kop">{t.direct.kop}</h2>
+    <p>{t.direct.uitleg}</p>
+    <p id="direct-staat" role="status"></p>
+    <p class="fout" id="direct-fout" role="alert"></p>
+
+    <div id="verbonden" hidden>
+      <h3>{t.direct.toestellen}</h3>
+      <ul class="toestellen" id="toestellen"></ul>
+      <label class="keuze"><input type="checkbox" id="scherm-aan" checked />{t.direct.schermAan}</label>
+    </div>
+    <div id="gesprek" hidden>
+      <ol class="berichten" id="gesprek-lijst" role="log" aria-labelledby="direct-kop" tabindex="0"></ol>
+      <form id="gesprek-form" aria-labelledby="direct-kop">
+        <label for="gesprek-tekst">{t.bericht}</label>
+        <div class="regel">
+          <input id="gesprek-tekst" type="text" maxlength="1000" autocomplete="off" enterkeyhint="send" required />
+          <button class="knop hoofd" type="submit">{t.verzenden}</button>
+        </div>
+      </form>
+      <div class="knoppen" id="deelknoppen">
+        <button class="knop" type="button" data-deel="positie">{t.direct.positie}</button>
+        <button class="knop" type="button" data-deel="notitie">{t.direct.notitie}</button>
+        <button class="knop" type="button" data-deel="plan">{t.direct.plan}</button>
+        <button class="knop" type="button" data-deel="bestand">{t.direct.bestand}</button>
+        <input type="file" id="bestand" hidden />
+      </div>
+    </div>
+
+    <div id="stap-start">
+      <h3 id="nog-een" hidden>{t.direct.nogEen}</h3>
+      <div class="knoppen">
+        <button class="knop hoofd" type="button" id="maak">{t.direct.maak}</button>
+        <button class="knop hoofd" type="button" id="lees">{t.direct.lees}</button>
+      </div>
+      <p class="klein" id="meer-uitleg" hidden>{t.direct.meer}</p>
+    </div>
+
+    <div class="kaart-blok" id="stap-vraag" hidden>
+      <p>{t.direct.vraag}</p>
+      <div class="knoppen">
+        <button class="knop hoofd" type="button" id="aanvaard">{t.direct.aanvaarden}</button>
+        <button class="knop" type="button" data-stop>{t.annuleren}</button>
+      </div>
+    </div>
+
+    <div class="kaart-blok" id="stap-code" hidden>
+      <h3 id="code-kop" tabindex="-1"></h3>
+      <p id="code-uitleg"></p>
+      <div id="code-qr"></div>
+      <label for="code-tekst">{t.direct.codeTekst}</label>
+      <textarea id="code-tekst" readonly rows="3" spellcheck="false"></textarea>
+      <div class="knoppen"><button class="knop" type="button" id="kopieer">{t.kopieren}</button><span class="klein" id="gekopieerd" role="status"></span></div>
+      <div id="stap-antwoord">
+        <h3>{t.direct.stap2}</h3>
+        <p>{t.direct.stap2Uitleg}</p>
+        <div class="knoppen"><button class="knop hoofd" type="button" id="lees-antwoord">{t.direct.leesAntwoord}</button></div>
+      </div>
+      <button class="knop" type="button" data-stop>{t.annuleren}</button>
+    </div>
+
+    <form id="plak-form">
+      <label for="plak">{t.direct.plakken}</label>
+      <textarea id="plak" rows="2" spellcheck="false" autocapitalize="none" autocomplete="off" required></textarea>
+      <div class="knoppen"><button class="knop" type="submit">{t.direct.verbinden}</button></div>
+    </form>
+
+    <details id="hulp">
+      <summary>{t.direct.hulpKop}</summary>
+      <ul>{t.direct.hulp.map((h) => <li>{h}</li>)}</ul>
+      <div class="knoppen"><button class="knop" type="button" id="met-camera">{t.direct.metCamera}</button></div>
+    </details>
+  </section>
+
+  <section id="papier" aria-labelledby="papier-kop">
+    <div class="niet-afdrukken">
+      <h2 id="papier-kop">{t.papier.kop}</h2>
+      <p>{t.papier.uitleg}</p>
+      <form id="papier-form">
+        <label for="papier-tekst">{t.papier.tekst}</label>
+        <textarea id="papier-tekst" rows="4" maxlength="500" required aria-describedby="papier-teller"></textarea>
+        <p class="klein" id="papier-teller"></p>
+        <div class="knoppen">
+          <button class="knop hoofd" type="submit">{t.papier.maak}</button>
+          <button class="knop" type="button" id="papier-positie">{t.papier.voegPositie}</button>
+          <button class="knop" type="button" id="papier-lees">{t.papier.lees}</button>
+        </div>
+      </form>
+      <p class="fout" id="papier-fout" role="alert"></p>
+      <div class="kaart-blok" id="gelezen" hidden>
+        <h3 tabindex="-1">{t.papier.gelezen}</h3>
+        <p class="vrij" id="gelezen-tekst"></p>
+        <div class="knoppen"><button class="knop" type="button" id="gelezen-bewaar">{t.direct.bewaarNotitie}</button><span class="klein" id="gelezen-staat" role="status"></span></div>
+      </div>
+    </div>
+    <div id="papier-uit" hidden>
+      <div id="papier-qr"></div>
+      <p class="vrij" id="papier-inhoud"></p>
+      <div class="knoppen niet-afdrukken"><button class="knop" type="button" id="papier-druk">{t.papier.druk}</button></div>
+      <p class="klein niet-afdrukken">{t.papier.camera}</p>
+    </div>
+  </section>
+
+  <section id="werkt" class="niet-afdrukken" aria-labelledby="werkt-kop">
+    <h2 id="werkt-kop">{t.werkt.kop}</h2>
+    <div class="tabel-wrap" tabindex="0" role="region" aria-labelledby="werkt-kop">
+      <table>
+        <thead><tr>{t.werkt.kolommen.map((k) => <th scope="col">{k}</th>)}</tr></thead>
+        <tbody>{t.werkt.rijen.map((r) => <tr><th scope="row">{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p>{t.werkt.verder}</p>
+  </section>
+
+  <GidsLinks taal={taal} ids={['communicatie-en-alarmering', 'signalen-en-noodcodes', 'gezinsnoodplan']} />
+
+  <dialog class="melden" id="lezer" aria-labelledby="lezer-kop">
+    <h2 id="lezer-kop">{t.lezer.kop}</h2>
+    <p id="lezer-uitleg" role="status"></p>
+    <video id="lezer-beeld" playsinline muted hidden></video>
+    <label for="lezer-foto">{t.lezer.foto}</label>
+    <input type="file" id="lezer-foto" accept="image/*" />
+    <form method="dialog"><div class="knoppen"><button class="knop" value="">{t.annuleren}</button></div></form>
+  </dialog>
+
+  <dialog class="melden" id="bevestig" aria-labelledby="bevestig-kop">
+    <h2 id="bevestig-kop">{t.direct.bevestigKop}</h2>
+    <div id="bevestig-inhoud"></div>
+    <p id="bevestig-naar"></p>
+    <form method="dialog"><div class="knoppen">
+      <button class="knop" value="" autofocus>{t.annuleren}</button>
+      <button class="knop hoofd" value="ja" id="bevestig-ja">{t.delen}</button>
+    </div></form>
+  </dialog>
+
+  <script type="application/json" id="plan-velden" set:html={JSON.stringify(APP[taal].noodplan.velden).replace(/</g, '\\u003c')} />
+</App>
+
+<style is:global>
+  #groep, #direct, #papier, #werkt { scroll-margin-top: 80px; }
+  .naamveld { max-width: 28rem; }
+  .fout { color: var(--gevaar); font-weight: 600; margin: 0.5rem 0; }
+  .fout:empty { display: none; }
+  .vrij { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .regel { display: flex; gap: 8px; flex-wrap: wrap; }
+  .regel input { flex: 1 1 12rem; width: auto; min-width: 0; }
+  .keuze { font-weight: 400; display: flex; gap: 10px; align-items: center; margin: 0; min-height: 44px; }
+  .keuze input { inline-size: 20px; block-size: 20px; flex: none; }
+  #groep summary, #direct summary { cursor: pointer; font-weight: 600; min-height: 44px; display: list-item; padding-block: 10px; }
+  .groepsvak { gap: 2rem; }
+  .berichten { list-style: none; margin: 0; padding: 0; max-block-size: 24rem; overflow-y: auto; border: 1px solid var(--rand); border-radius: var(--radius); overscroll-behavior: contain; }
+  .berichten:empty { display: none; }
+  .berichten > li, .briefje { padding: 10px 14px; border-bottom: 1px solid var(--rand); }
+  .berichten > li:last-child { border-bottom: 0; }
+  .berichten p, .briefje p { margin: 0.2rem 0; }
+  .berichten .eigen { border-left: 4px solid var(--info); }
+  .berichten .systeem { color: var(--tekst-2); font-size: 0.9rem; }
+  .berichten .knoppen, .briefje .knoppen { margin: 0.5rem 0 0; }
+  .briefjes { list-style: none; margin: 0; padding: 0; }
+  .toestellen { list-style: none; padding: 0; max-width: var(--regel); }
+  .toestellen li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--rand); overflow-wrap: anywhere; }
+  .qr { display: block; inline-size: min(100%, 22rem); block-size: auto; margin: 1rem 0; }
+  #code-tekst { font-size: 0.85rem; min-height: 4.5rem; }
+  #plak { min-height: 4rem; }
+  #lezer-beeld { inline-size: 100%; max-block-size: 50dvh; object-fit: cover; background: #000; border-radius: var(--radius); }
+  #lezer input[type="file"] { max-width: 100%; min-height: 44px; }
+  #bevestig .voorbeeld { max-block-size: 40dvh; overflow-y: auto; border: 1px solid var(--rand); border-radius: var(--radius); padding: 10px 12px; }
+  @media print { .qr { inline-size: 12cm; } #papier-inhoud { font-size: 14pt; } }
+</style>
+
+<script>
+  import { startNabij } from '../../../../lib/nabij-pagina';
+  startNabij();
+</script>
