@@ -111,7 +111,6 @@ const t = ROUTE[taal];
   }
   .route-paneel {
     width: min(24rem, calc(100% - 20px)); max-width: none; padding: 0;
-    border-color: var(--rand-sterk); box-shadow: 0 4px 18px rgb(0 0 0 / 0.22); font-size: 0.95rem;
   }
   .route-paneel > details > :not(summary) { margin-inline: 16px; }
   .route-paneel .paneel-kop {
@@ -119,26 +118,25 @@ const t = ROUTE[taal];
     border-bottom: 1px solid var(--rand); position: sticky; top: 0; background: var(--bg); z-index: 1;
   }
   .route-paneel h2 { font-size: 1rem; font-weight: 700; margin: 0; }
-  .blok-kop { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tekst-2); margin: 0 0 6px; padding: 0; }
+  .blok-kop { font-size: 0.95rem; font-weight: 650; color: var(--tekst-2); margin: 0 0 6px; padding: 0; }
   .toelichting { font-size: 0.875rem; color: var(--tekst-2); margin: 0.5rem 0; line-height: 1.45; }
 
   /* Status */
-  .status { margin-block: 4px 14px; padding: 12px 14px; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--rand); border-left: 4px solid var(--rand-sterk); }
+  .status { margin-block: 4px 14px; padding: 12px 14px; border-radius: var(--radius); background: var(--bg-2); }
   .status-titel { font-weight: 700; font-size: 1.05rem; margin: 0; color: var(--tekst); }
   .status-tekst { margin: 6px 0 0; color: var(--tekst); line-height: 1.45; }
   .status-tekst:empty { display: none; }
-  .status[data-toestand="route"] { border-left-color: var(--ok); }
   .status[data-toestand="route"] .status-titel { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
-  .status[data-toestand="vogelvlucht"], .status[data-toestand="fout"] { border-left-color: var(--let-op); background: var(--let-op-bg); }
+  .status[data-toestand="vogelvlucht"], .status[data-toestand="fout"] { background: var(--let-op-bg); }
   .status-acties { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
   .status-acties:empty { display: none; }
   .status progress { width: 100%; margin-top: 8px; }
 
   /* Vervoerswijze als drie knoppen */
   .route-paneel fieldset.modi { border: 0; padding: 0; margin: 0 0 14px; }
-  .modi-knoppen { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--rand-sterk); border-radius: var(--radius); overflow: hidden; }
+  .modi-knoppen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; background: var(--bg-3); border-radius: 12px; }
   .route-paneel .modi-knoppen label { position: relative; display: flex; justify-content: center; align-items: center; min-height: 44px; margin: 0; font-weight: 600; cursor: pointer; color: var(--tekst); }
-  .modi-knoppen label + label { border-left: 1px solid var(--rand-sterk); }
+  .modi-knoppen label { border-radius: 8px; }
   .modi-knoppen input { appearance: none; position: absolute; inset: 0; margin: 0; cursor: pointer; }
   .modi-knoppen label:has(input:checked) { background: var(--merk); color: var(--merk-tekst); }
   .modi-knoppen label:has(input:focus-visible) { outline: 3px solid var(--merk); outline-offset: -5px; box-shadow: inset 0 0 0 4px var(--bg); }
@@ -156,7 +154,7 @@ const t = ROUTE[taal];
   .badge.b { background: var(--kleur-b); }
   .route-paneel input[type="search"] { min-height: 44px; padding: 8px 10px; font-weight: 600; }
   .route-paneel input[type="search"]::placeholder { font-weight: 400; }
-  .icoonknop { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 1px solid var(--rand-sterk); border-radius: var(--radius); background: var(--bg); color: var(--tekst); cursor: pointer; }
+  .icoonknop { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: var(--radius); background: var(--bg-3); color: var(--tekst); cursor: pointer; }
   .icoonknop:hover { background: var(--bg-2); }
   .icoonknop[aria-pressed="true"] { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
   .punten-extra { display: flex; justify-content: space-between; gap: 8px; margin: 2px 0 6px; min-height: 8px; }
@@ -166,7 +164,7 @@ const t = ROUTE[taal];
   /* Kiezen op de kaart: kruis in het midden en een balk met Hier kiezen / Annuleren. */
   .kiesbalk {
     position: absolute; z-index: 6; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(26rem, calc(100% - 20px));
-    background: var(--bg); border: 1px solid var(--rand-sterk); border-radius: var(--radius); box-shadow: 0 4px 18px rgb(0 0 0 / 0.25);
+    background: var(--bg); border-radius: var(--radius-groot); box-shadow: 0 2px 20px rgb(0 0 0 / 0.35);
     padding: 12px 14px;
   }
   .kiesbalk p { margin: 0 0 10px; font-weight: 600; }

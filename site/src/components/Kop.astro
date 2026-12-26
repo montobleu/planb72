@@ -1,35 +1,66 @@
 ---
+// Kop van de website. Eén menu: past alles naast elkaar, dan staat het als rij in de kop; anders opent de
+// knop "Menu" dezelfde lijst als popover (Modern Web Guidance: navbar). Zonder script blijft het de knop.
 import ThemaKnop from './ThemaKnop.astro';
 import Logo from './Logo.astro';
 import Zoekknop from './Zoekknop.astro';
-import { TALEN, pad, type Taal } from '../i18n/talen';
+import { TALEN, TAALNAMEN, pad, type Taal } from '../i18n/talen';
 import { SITE } from '../i18n/site';
+import { MENU } from '../i18n/menu';
 interface Props { taal: Taal; pagina: string }
 const { taal, pagina } = Astro.props;
 const t = SITE[taal].menu;
 const links: [string, string][] = [
+  ['/app/', t.app],
+  ['/app/gidsen/', t.gidsen],
   ['/download/', t.download],
   ['/bronnen/', t.bronnen],
-  ['/meehelpen/', t.meehelpen],
   ['/over/', t.over],
 ];
 ---
-<header class="kop">
+<header class="kop site-kop">
   <div class="wrap">
     <a class="logo" href={pad(taal, '/')}><Logo /><span>PlanB72</span></a>
-    <nav aria-label={t.navigatie}>
-      {links.map(([href, tekst]) => (
-        <a href={pad(taal, href)} aria-current={pagina === href ? 'page' : undefined}>{tekst}</a>
-      ))}
-      <a href={pad(taal, '/app/gidsen/')}>{t.gidsen}</a>
-      <a href={pad(taal, '/app/')}>{t.app}</a>
-    </nav>
-    <div class="rechts">
+    <div class="rechts acties">
       <Zoekknop taal={taal} />
-      <div class="taalkeuze" role="group" aria-label={t.taal}>
-        {TALEN.map((l) => <a href={pad(l, pagina)} hreflang={l} lang={l} aria-current={l === taal ? 'true' : undefined}>{l}</a>)}
-      </div>
       <ThemaKnop taal={taal} />
     </div>
+    <nav class="site-nav" aria-label={t.navigatie}>
+      <button type="button" class="menuknop" popovertarget="site-menu" aria-controls="site-menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        <span class="sr-only">{MENU[taal].menu}</span>
+      </button>
+      <ul id="site-menu" class="site-menu" popover="auto">
+        {links.map(([href, tekst]) => <li><a href={pad(taal, href)} aria-current={pagina === href ? 'page' : undefined}>{tekst}</a></li>)}
+        <li class="taalkeuze" role="group" aria-label={t.taal}>
+          {TALEN.map((l) => <a href={pad(l, pagina)} hreflang={l} lang={l} aria-label={TAALNAMEN[l]} aria-current={l === taal ? 'true' : undefined}>{l.toUpperCase()}</a>)}
+        </li>
+      </ul>
+    </nav>
   </div>
 </header>
+<script>
+  const kop = document.querySelector<HTMLElement>('.site-kop')!;
+  const rij = kop.querySelector<HTMLElement>('.wrap')!;
+  const menu = document.getElementById('site-menu')!;
+  let vorige = 0;
+  // Meet of logo, links, talen en knoppen naast elkaar passen, en kies dan rij of popover.
+  function meet() {
+    const breedte = rij.clientWidth;
+    const wasBreed = kop.classList.contains('is-breed');
+    if (!wasBreed && vorige && breedte <= vorige) { vorige = breedte; return; }
+    vorige = breedte;
+    const open = menu.hasAttribute('popover') && menu.matches(':popover-open');
+    kop.classList.add('is-meten', 'is-breed');
+    menu.removeAttribute('popover');
+    const past = rij.scrollWidth <= rij.clientWidth;
+    if (!past) {
+      kop.classList.remove('is-breed');
+      menu.setAttribute('popover', 'auto');
+      if (open) menu.showPopover();
+    }
+    requestAnimationFrame(() => kop.classList.remove('is-meten'));
+  }
+  meet();
+  new ResizeObserver(meet).observe(kop);
+</script>

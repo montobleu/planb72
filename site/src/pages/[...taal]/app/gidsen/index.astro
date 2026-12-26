@@ -1,5 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Filter from '../../../../components/Filter.astro';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import { inhoud } from '../../../../lib/inhoud';
@@ -13,18 +14,19 @@ const module = (g: (typeof gidsen)[number]) => (g.origineel.data as { module?: s
 <App taal={taal} titel={t.titel} tab="meer">
   <h1>{t.titel}</h1>
   <p class="lead">{t.lead}</p>
+  <Filter taal={taal} soort="gids" />
+  <div class="onderwerpen">
   {VOLGORDE.map((id) => {
     const lijst = gidsen.filter((g) => module(g) === id);
-    // Elke groep gidsen krijgt de kleur van haar rubriek.
-    const kleur: Record<string, string> = { schuilen: 'nood', nucleair: 'nood', evacuatie: 'kaart', communicatie: 'kaart', buiten: 'kaart', vaardigheden: 'kaart', conflict: 'nood', techniek: 'voorbereiden', samenleven: 'hulp', voorbereiding: 'voorbereiden', water: 'voorbereiden', voedsel: 'voorbereiden', warmte: 'voorbereiden', energie: 'voorbereiden', hygiene: 'voorbereiden', dieren: 'hulp', gezondheid: 'hulp', kinderen: 'hulp' };
     return lijst.length > 0 && (
-      <section id={id} class={`rubriek-${kleur[id] ?? 'naslag'}`}>
-        <h2 class="sectiekop">{t.modules[id]}</h2>
+      <details class="onderwerp" id={id} data-groep={t.modules[id]}>
+        <summary><h2>{t.modules[id]}</h2><span class="klein">{lijst.length}</span></summary>
         <div class="raster">
           {lijst.map((g) => <a class="tegel" href={pad(taal, `/app/gids/${g.id}/`)} lang={g.titelLang !== taal ? g.titelLang : undefined}><strong>{g.titel}</strong><span class="klein">{g.kort}</span></a>)}
         </div>
-      </section>
+      </details>
     );
   })}
+  </div>
   {gidsen.length === 0 && <p>{t.leeg}</p>}
 </App>

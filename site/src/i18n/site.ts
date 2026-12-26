@@ -15,7 +15,6 @@ const nl = {
     links: { over: 'Over en principes', bronnen: 'Bronnenregister', status: 'Status van de bronnen', privacy: 'Privacy', nazicht: 'Hoe we nakijken', meehelpen: 'Bijdragen', doneren: 'Doneren en kosten', code: 'Broncode' },
   },
   home: {
-    boventitel: 'Noodinformatie voor België',
     titel: 'Noodinformatie die werkt zonder internet',
     lead: 'PlanB72 bundelt officiële handelingsrichtlijnen, noodnummers en een offline kaart van hulpdiensten in één gratis app. Na installatie werkt ze zonder netwerkverbinding.',
     open: 'App openen',
@@ -50,8 +49,7 @@ const nl = {
     ],
     achtergrondTitel: 'Achtergrond',
     achtergrond: 'De Europese Commissie adviseert burgers zich voor te bereiden op ten minste 72 uur zelfredzaamheid bij een grootschalige verstoring (Preparedness Union Strategy, maart 2025). PlanB72 is een onafhankelijk open-sourceproject dat daarbij ondersteunt. Het is geen overheidsdienst en vervangt de hulpdiensten niet.',
-    schermAlt: 'Schermafbeelding van de PlanB72-app: startscherm met de onderdelen Wat nu, Noodnummers, Officiële informatie, Kaart en Route.',
-    schermOnderschrift: 'Startscherm van de app',
+    schermAlt: 'Schermafbeelding van de PlanB72-app: startscherm met een zoekveld, zes veelvoorkomende situaties en de onderdelen Eerste hulp, Noodnummers, Kaart en Route.',
   },
   download: {
     titel: 'Download',
@@ -175,7 +173,6 @@ const fr: Teksten = {
     links: { over: 'À propos et principes', bronnen: 'Registre des sources', status: 'État des sources', privacy: 'Vie privée', nazicht: 'Notre relecture', meehelpen: 'Contribuer', doneren: 'Dons et coûts', code: 'Code source' },
   },
   home: {
-    boventitel: 'Informations d\'urgence pour la Belgique',
     titel: 'Des informations d\'urgence qui fonctionnent sans internet',
     lead: 'PlanB72 réunit les consignes officielles, les numéros d\'urgence et une carte hors ligne des services de secours dans une application gratuite. Une fois installée, elle fonctionne sans connexion.',
     open: 'Ouvrir l\'application',
@@ -210,8 +207,7 @@ const fr: Teksten = {
     ],
     achtergrondTitel: 'Contexte',
     achtergrond: 'La Commission européenne recommande aux citoyens de se préparer à une autonomie d\'au moins 72 heures en cas de perturbation majeure (Preparedness Union Strategy, mars 2025). PlanB72 est un projet open source indépendant qui y contribue. Ce n\'est pas un service public et il ne remplace pas les services de secours.',
-    schermAlt: 'Capture d\'écran de l\'application PlanB72 : écran d\'accueil avec les rubriques Que faire, Numéros d\'urgence, Informations officielles, Carte et Itinéraire.',
-    schermOnderschrift: 'Écran d\'accueil de l\'application',
+    schermAlt: 'Capture d\'écran de l\'application PlanB72 : écran d\'accueil avec un champ de recherche, six situations fréquentes et les rubriques Premiers secours, Numéros d\'urgence, Carte et Itinéraire.',
   },
   download: {
     titel: 'Télécharger',
@@ -333,7 +329,6 @@ const de: Teksten = {
     links: { over: 'Über und Grundsätze', bronnen: 'Quellenregister', status: 'Status der Quellen', privacy: 'Datenschutz', nazicht: 'Wie wir prüfen', meehelpen: 'Mitwirken', doneren: 'Spenden und Kosten', code: 'Quellcode' },
   },
   home: {
-    boventitel: 'Notfallinformationen für Belgien',
     titel: 'Notfallinformationen, die ohne Internet funktionieren',
     lead: 'PlanB72 bündelt offizielle Handlungsempfehlungen, Notrufnummern und eine Offline-Karte der Hilfsdienste in einer kostenlosen App. Nach der Installation funktioniert sie ohne Netzverbindung.',
     open: 'App öffnen',
@@ -368,8 +363,7 @@ const de: Teksten = {
     ],
     achtergrondTitel: 'Hintergrund',
     achtergrond: 'Die Europäische Kommission empfiehlt, sich bei einer großflächigen Störung auf mindestens 72 Stunden Selbstversorgung vorzubereiten (Preparedness Union Strategy, März 2025). PlanB72 ist ein unabhängiges Open-Source-Projekt, das dabei unterstützt. Es ist kein behördlicher Dienst und ersetzt nicht die Rettungsdienste.',
-    schermAlt: 'Bildschirmfoto der PlanB72-App: Startbildschirm mit den Bereichen Was jetzt, Notrufnummern, Offizielle Informationen, Karte und Route.',
-    schermOnderschrift: 'Startbildschirm der App',
+    schermAlt: 'Bildschirmfoto der PlanB72-App: Startbildschirm mit Suchfeld, sechs häufigen Lagen und den Bereichen Erste Hilfe, Notrufnummern, Karte und Route.',
   },
   download: {
     titel: 'Download',
@@ -491,7 +485,6 @@ const en: Teksten = {
     links: { over: 'About and principles', bronnen: 'Source register', status: 'Source status', privacy: 'Privacy', nazicht: 'How we review', meehelpen: 'Contribute', doneren: 'Donations and costs', code: 'Source code' },
   },
   home: {
-    boventitel: 'Emergency information for Belgium',
     titel: 'Emergency information that works without internet',
     lead: 'PlanB72 brings together official guidance, emergency numbers and an offline map of emergency services in one free app. Once installed, it works without a network connection.',
     open: 'Open the app',
@@ -526,8 +519,7 @@ const en: Teksten = {
     ],
     achtergrondTitel: 'Background',
     achtergrond: 'The European Commission advises citizens to prepare for at least 72 hours of self-reliance in the event of a major disruption (Preparedness Union Strategy, March 2025). PlanB72 is an independent open-source project that supports this. It is not a government service and does not replace the emergency services.',
-    schermAlt: 'Screenshot of the PlanB72 app: home screen with the sections What now, Emergency numbers, Official information, Map and Route.',
-    schermOnderschrift: 'App home screen',
+    schermAlt: 'Screenshot of the PlanB72 app: home screen with a search field, six common situations and the sections First aid, Emergency numbers, Map and Route.',
   },
   download: {
     titel: 'Download',

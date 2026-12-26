@@ -4,6 +4,7 @@ import { LAGEN } from '../../../../lib/lagen';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import { landen } from '../../../../lib/data';
+import { MENU } from '../../../../i18n/menu';
 import { SATELLIET } from '../../../../i18n/tools/satelliet';
 import { HOOGTEKLEUREN } from '../../../../lib/hoogte';
 const kaders = Object.fromEntries(landen.map((l) => [l.code.toLowerCase(), { bbox: l.bbox, centrum: l.centrum }]));
@@ -11,16 +12,28 @@ export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].kaart;
 const b = SATELLIET[taal];
+const m = MENU[taal].kaart;
 const groepen = [...new Set(LAGEN.map((l) => l.groep))];
 ---
 <App taal={taal} titel={t.titel} tab="kaart" volledig>
   <main id="inhoud" class="kaart-pagina">
     <h1 class="sr-only">{t.titel}</h1>
     <div id="kaart" role="region" aria-label={t.titel} data-kaders={JSON.stringify(kaders)}></div>
-    <p id="beeld-melding" class="beeld-melding klein" role="status" hidden></p>
     <div class="kaart-paneel">
-      <details id="paneel" open>
-        <summary>{t.lagen}</summary>
+      <details id="paneel">
+        <summary><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 4 9 5-9 5-9-5zM3.5 13.5 12 18l8.5-4.5" /></svg>{t.lagen}</summary>
+        {groepen.map((g) => (
+          <fieldset>
+            <legend class="klein">{t.groepen[g]}</legend>
+            {LAGEN.filter((l) => l.groep === g).map((l) => (
+              <label><input type="checkbox" data-laag={l.id} checked={l.standaard} /><span class="bol" style={`background:${l.kleur}`}></span>{l.naam[taal]} <span class="klein" data-aantal={l.id}></span></label>
+            ))}
+          </fieldset>
+        ))}
+        <fieldset>
+          <legend class="klein">{t.risicos}</legend>
+          <label><input type="checkbox" data-laag="nucleair" /><span class="bol" style="background:#ffb020"></span>{t.nucleair}</label>
+        </fieldset>
         <fieldset class="beeldkeuze">
           <legend class="klein">{b.beeld}</legend>
           {(['kaart', 'satelliet', 'namen'] as const).map((m) => (
@@ -36,27 +49,10 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
           </div>
           <label><input type="checkbox" data-hoogte="lijnen" />{b.lijnen}</label>
           <p id="lijnen-stap" class="klein" hidden></p>
-          <label><input type="checkbox" data-hoogte="punt" checked />{b.punt}</label>
+          <label><input type="checkbox" data-hoogte="punt" />{b.punt}</label>
           <details class="klein"><summary>{b.uitlegKop}</summary><p>{b.uitleg}</p></details>
         </fieldset>
-        {groepen.map((g) => (
-          <fieldset style="margin:.4rem 0;padding:4px 8px">
-            <legend class="klein">{t.groepen[g]}</legend>
-            {LAGEN.filter((l) => l.groep === g).map((l) => (
-              <label><input type="checkbox" data-laag={l.id} checked={l.standaard} /><span class="bol" style={`background:${l.kleur}`}></span>{l.naam[taal]} <span class="klein" data-aantal={l.id}></span></label>
-            ))}
-          </fieldset>
-        ))}
-        <fieldset style="margin:.4rem 0;padding:4px 8px">
-          <legend class="klein">{t.risicos}</legend>
-          <label><input type="checkbox" data-laag="nucleair" checked /><span class="bol" style="background:#ffb020"></span>{t.nucleair}</label>
-        </fieldset>
-        <div class="knoppen" style="margin:.5rem 0 0">
-          <button class="knop hoofd" type="button" id="dichtstbij">{t.dichtstbij}</button>
-          <a class="knop" href={pad(taal, '/app/route/')}>{({ nl: 'Route plannen', fr: 'Itinéraire', de: 'Route planen', en: 'Plan a route' })[taal]}</a>
-        </div>
-        <div id="dichtst" class="klein" aria-live="polite"></div>
-        <p class="klein" id="kaart-status"></p>
+        <p class="klein" id="kaart-offline"></p>
         <p class="klein">{t.noot}</p>
         <p class="klein" style="margin:.3rem 0 .1rem">{t.herkomst}</p>
         <ul class="herkomst-legende klein">
@@ -73,6 +69,22 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
         </section>
       </details>
     </div>
+    <div class="kaart-meldingen">
+      <p id="zoom-melding" class="kaart-melding klein" hidden>{m.zoomIn}</p>
+      <p id="beeld-melding" class="kaart-melding klein" role="status" hidden></p>
+      <p id="kaart-status" class="kaart-melding klein" role="status"></p>
+    </div>
+    <div class="kaart-acties">
+      <button class="knop hoofd" type="button" id="dichtstbij">{t.dichtstbij}</button>
+      <a class="knop" href={pad(taal, '/app/route/')}>{m.route}</a>
+    </div>
+    <section id="dichtst" class="kaart-uitkomst" aria-labelledby="dichtst-kop" hidden>
+      <div class="kaart-uitkomst-kop">
+        <h2 id="dichtst-kop" tabindex="-1">{t.dichtstbij}</h2>
+        <button class="knop" type="button" id="dichtst-sluit">{m.sluiten}</button>
+      </div>
+      <div id="dichtst-lijst" aria-live="polite"></div>
+    </section>
   </main>
   <dialog id="melden" class="melden" aria-labelledby="melden-kop">
     <form method="dialog" id="melden-form" novalidate>
@@ -138,8 +150,6 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   document.addEventListener('pb72-landen', () => location.reload());
   const status = document.getElementById('kaart-status')!;
   maplibregl.setWorkerUrl(workerUrl);
-  // Op een smal scherm begint het lagenpaneel dicht, zodat de kaart zichtbaar is.
-  if (matchMedia('(max-width: 640px)').matches) (document.getElementById('paneel') as HTMLDetailsElement).open = false;
   const protocol = new Protocol();
   maplibregl.addProtocol('pmtiles', protocol.tile);
 
@@ -168,7 +178,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     basislagen.push(...pakketLagen(p.id, licht, taal));
   }
   if (zichtbaar.length === 0) status.textContent = tk.geenKaart;
-  else if (!navigator.onLine) status.textContent = tk.offline(zichtbaar.map(naamVan).join(', '));
+  else if (!navigator.onLine) document.getElementById('kaart-offline')!.textContent = tk.offline(zichtbaar.map(naamVan).join(', '));
 
   const stijl: maplibregl.StyleSpecification = {
     version: 8,
@@ -182,8 +192,10 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   const kaart = new maplibregl.Map({
     container: 'kaart',
     style: stijl,
-    center: bewaardBeeld?.c ?? kaders[LANDEN[0]]?.centrum ?? [4.47, 50.64],
-    zoom: bewaardBeeld?.z ?? 6.5,
+    // De eerste keer: het hele hoofdland in beeld. Daarna: waar je de kaart achterliet.
+    ...(bewaardBeeld
+      ? { center: bewaardBeeld.c, zoom: bewaardBeeld.z }
+      : { bounds: kaders[LANDEN[0]]?.bbox ?? [2.5, 49.5, 6.4, 51.5], fitBoundsOptions: { padding: 16 } }),
     maxZoom: 19, // boven zoom 15 (het fijnste kaartpakket) vergroot MapLibre verder uit
     attributionControl: { compact: true },
     fadeDuration: 0,
@@ -223,7 +235,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     },
   });
   type HoogteStand = { modus: Modus; relief: boolean; kleuren: boolean; lijnen: boolean; punt: boolean };
-  const hoogteStand: HoogteStand = { modus: 'kaart', relief: false, kleuren: false, lijnen: false, punt: true, ...lees<Partial<HoogteStand>>('kaartbeeldlagen', {}) };
+  const hoogteStand: HoogteStand = { modus: 'kaart', relief: false, kleuren: false, lijnen: false, punt: false, ...lees<Partial<HoogteStand>>('kaartbeeldlagen', {}) };
   const beeldKeuzes = [...document.querySelectorAll<HTMLInputElement>('input[name="kaartbeeld"]')];
   const hoogteVinkjes = [...document.querySelectorAll<HTMLInputElement>('input[data-hoogte]')];
   beeldKeuzes.forEach((r) => (r.checked = r.value === hoogteStand.modus));
@@ -285,7 +297,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   const vraag = gevraagd[0] ?? null;
   const metDichtstbij = zoekparams.get('dichtstbij') === '1';
   const aan = new Set<string>(
-    gevraagd.length ? gevraagd : lees<string[] | null>('kaartlagen', null) ?? [...LAGEN.filter((l) => l.standaard).map((l) => l.id), 'nucleair']
+    gevraagd.length ? gevraagd : lees<string[] | null>('kaartlagen', null) ?? LAGEN.filter((l) => l.standaard).map((l) => l.id)
   );
   const vinkjes = [...document.querySelectorAll<HTMLInputElement>('input[data-laag]')];
   vinkjes.forEach((v) => (v.checked = aan.has(v.dataset.laag!)));
@@ -390,6 +402,16 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     }
   });
 
+  // Ver uitgezoomd zouden tienduizenden punten de kaart bedekken. Ziekenhuizen staan er altijd; de rest
+  // verschijnt vanaf het zoomniveau waarop de punten uit elkaar liggen. Een laag die een link vraagt, staat er meteen.
+  const vanafZoom = (id: string) => (id === 'ziekenhuizen' || gevraagd.includes(id) ? 0 : id === 'politie' || id === 'brandweer' ? 8 : 9);
+  const zoomMelding = document.getElementById('zoom-melding')!;
+  const toonZoomMelding = () => {
+    zoomMelding.hidden = !vinkjes.some((v) => v.checked && v.dataset.laag !== 'nucleair' && kaart.getZoom() < vanafZoom(v.dataset.laag!));
+  };
+  kaart.on('zoomend', toonZoomMelding);
+  toonZoomMelding();
+
   const onzeker = ['==', ['get', 'zekerheid'], 'onzeker'] as any;
 
   async function zetLaag(id: string, zichtbaar: boolean) {
@@ -401,13 +423,13 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
         const fc = await laad(id, landenInBeeld());
         kaart.addSource(id, { type: 'geojson', data: fc });
         kaart.addLayer({
-          id, type: 'circle', source: id,
+          id, type: 'circle', source: id, minzoom: vanafZoom(id),
           paint: {
             // Een plek die alleen uit één open plaatsenbron komt (zekerheid = onzeker) is een open ring: bel eerst.
             // Een inschrijving in een ondernemingsregister komt nooit op de kaart (zie docs/kaartdata.md).
             'circle-color': def.kleur,
             'circle-opacity': ['case', onzeker, 0, 1],
-            'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 2.5, 12, 6, 16, 9],
+            'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 2, 8, 3.5, 12, 6.5, 16, 10],
             'circle-stroke-color': ['case', onzeker, def.kleur, licht ? '#ffffff' : '#000000'],
             'circle-stroke-width': ['case', onzeker, 2, 1],
           },
@@ -498,10 +520,10 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
       id === 'schuilplekken' && `<em class="klein">${esc(taal === 'nl' ? p.label || SCHUIL_LABEL.nl : SCHUIL_LABEL[taal])}</em>`,
       p.zekerheid && tk.zekerheid[p.zekerheid] && `<span class="klein">${esc(tk.zekerheid[p.zekerheid])}</span>`,
       p.telefoon && `<a href="tel:${esc(String(p.telefoon).replace(/[^+\d]/g, ''))}">${esc(p.telefoon)}</a>`,
+      `<a class="knop hoofd popup-route" href="${appPad('/app/route/')}?naar=${(f.geometry as Point).coordinates[1]},${(f.geometry as Point).coordinates[0]}&naam=${encodeURIComponent(p.naam || laagNaam)}">${esc(({ nl: 'Route hierheen', fr: 'Itinéraire jusqu’ici', de: 'Route hierher', en: 'Route here' } as Record<string, string>)[taal])}</a>`,
       `<span class="herkomst">${herkomst(p)}</span>`,
       osmId && navigator.onLine && `<a class="klein" href="https://www.openstreetmap.org/${osmType}/${osmId}">${esc(tk.bekijk)}</a>`,
       id !== 'schuilplekken' && `<button type="button" class="link klein" data-melden>${esc(tk.meldKnop)}</button>`,
-      `<a href="${appPad('/app/route/')}?naar=${(f.geometry as Point).coordinates[1]},${(f.geometry as Point).coordinates[0]}&naam=${encodeURIComponent(p.naam || laagNaam)}">${esc(({ nl: 'Route hierheen', fr: 'Itinéraire jusqu’ici', de: 'Route hierher', en: 'Route here' } as Record<string, string>)[taal])}</a>`,
     ].filter(Boolean);
     new maplibregl.Popup({ maxWidth: '280px' }).setLngLat((f.geometry as Point).coordinates as [number, number]).setHTML(regels.join('<br>')).addTo(kaart);
   }
@@ -516,13 +538,13 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
       if (b.length) kaart.fitBounds([[Math.min(...b.map((x) => x[0])), Math.min(...b.map((x) => x[1]))], [Math.max(...b.map((x) => x[2])), Math.max(...b.map((x) => x[3]))]], { padding: 20 });
     }
     if (metDichtstbij) {
-      (document.getElementById('paneel') as HTMLDetailsElement).open = true;
       document.getElementById('dichtstbij')!.click();
     }
   });
 
   vinkjes.forEach((v) =>
     v.addEventListener('change', async () => {
+      toonZoomMelding();
       await zetLaag(v.dataset.laag!, v.checked);
       bewaar('kaartlagen', vinkjes.filter((x) => x.checked).map((x) => x.dataset.laag!));
     })
@@ -531,14 +553,19 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   // Dichtstbijzijnde punten per actieve laag, offline berekend.
   let mijnMarker: maplibregl.Marker | null = null;
   document.getElementById('dichtstbij')!.addEventListener('click', async () => {
-    const uit = document.getElementById('dichtst')!;
+    const vak = document.getElementById('dichtst')!;
+    const uit = document.getElementById('dichtst-lijst')!;
+    vak.hidden = false;
+    (document.getElementById('paneel') as HTMLDetailsElement).open = false;
+    document.getElementById('dichtst-kop')!.focus({ preventScroll: true });
     uit.textContent = tk.positieZoeken;
     const p = await positie();
     const lat = p?.coords.latitude ?? kaart.getCenter().lat;
     const lon = p?.coords.longitude ?? kaart.getCenter().lng;
     mijnMarker?.remove();
-    mijnMarker = new maplibregl.Marker({ color: '#ffb020' }).setLngLat([lon, lat]).addTo(kaart);
-    const blokken: string[] = [p ? '' : `<p>${esc(tk.geenGps)}</p>`];
+    mijnMarker = new maplibregl.Marker({ color: '#1b5cab' }).setLngLat([lon, lat]).addTo(kaart);
+    const delen: HTMLElement[] = [];
+    if (!p) { const el = document.createElement('p'); el.className = 'klein'; el.textContent = tk.geenGps; delen.push(el); }
     for (const v of vinkjes.filter((x) => x.checked && x.dataset.laag !== 'nucleair')) {
       const id = v.dataset.laag!;
       const def = LAGEN.find((l) => l.id === id)!;
@@ -551,12 +578,36 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
         })
         .sort((a, b) => a.d - b.d)
         .slice(0, 3);
-      blokken.push(`<strong>${esc(laagNaam(def))}</strong><ol style="margin:.2rem 0 .6rem;padding-left:1.2rem">${top
-        .map((t) => `<li>${esc((t.f.properties as any)?.naam || laagNaam(def))} — ${km(t.d)} ${t.r.windstreek}</li>`)
-        .join('')}</ol>`);
+      const kop = document.createElement('h3');
+      kop.textContent = laagNaam(def);
+      const lijst = document.createElement('ul');
+      for (const t of top) {
+        const li = document.createElement('li');
+        const knop = document.createElement('button');
+        const naam = document.createElement('span');
+        const ver = document.createElement('span');
+        knop.type = 'button';
+        naam.textContent = (t.f.properties as any)?.naam || laagNaam(def);
+        ver.textContent = `${km(t.d)} ${t.r.windstreek}`;
+        knop.append(naam, ver);
+        // Tik: naar die plek, met de gegevens (adres, telefoon, route) in een pop-up.
+        knop.addEventListener('click', () => {
+          vak.hidden = true;
+          kaart.jumpTo({ center: (t.f.geometry as Point).coordinates as [number, number], zoom: Math.max(kaart.getZoom(), 15) });
+          document.querySelectorAll('.maplibregl-popup').forEach((x) => x.remove());
+          toonPopup({ features: [t.f] } as unknown as maplibregl.MapLayerMouseEvent, laagNaam(def), id);
+        });
+        li.append(knop);
+        lijst.append(li);
+      }
+      delen.push(kop, lijst);
     }
-    uit.innerHTML = blokken.join('');
+    uit.replaceChildren(...delen);
     kaart.flyTo({ center: [lon, lat], zoom: Math.max(kaart.getZoom(), 13) });
+  });
+  document.getElementById('dichtst-sluit')!.addEventListener('click', () => {
+    document.getElementById('dichtst')!.hidden = true;
+    document.getElementById('dichtstbij')!.focus();
   });
 
   // ---------- Melden: plek ontbreekt of klopt niet ----------

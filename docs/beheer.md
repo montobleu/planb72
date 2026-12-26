@@ -4,7 +4,7 @@ Onder `/beheer/` kijken beheerders en nalezers na wat via GitHub binnenkomt: pul
 
 De beheeromgeving hoort niet bij de offline app: ze staat niet in de service worker, wordt niet geïndexeerd (`noindex` en `X-Robots-Tag`) en staat niet in `/llms.txt`.
 
-Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, nu `https://planb72-beheer.bram-664.workers.dev/beheer/`, later bijvoorbeeld `beheer.planb72.org`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draait alleen `/beheer/` met de stijlen, scripts en lettertypes die het nodig heeft; al het andere wordt doorgestuurd naar `/beheer/`.
+Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, nu `https://planb72-beheer.bram-664.workers.dev/beheer/`, later bijvoorbeeld `beheer.planb72.org`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draait alleen `/beheer/` met de stijlen en scripts die het nodig heeft; al het andere wordt doorgestuurd naar `/beheer/`.
 
 ## Wat je ziet
 

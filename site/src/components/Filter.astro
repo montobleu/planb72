@@ -1,0 +1,17 @@
+---
+// Filterveld boven een lange lijst. De groepen hebben data-groep, de regels class="tegel" (lib/filter.ts).
+import { MENU } from '../i18n/menu';
+import type { Taal } from '../i18n/talen';
+interface Props { taal: Taal; soort: 'situatie' | 'gids' | 'onderwerp' | 'hulpmiddel' }
+const { taal, soort } = Astro.props;
+const t = MENU[taal].filter;
+---
+<search class="filter">
+  <label class="sr-only" for="filter">{t[soort]}</label>
+  <input id="filter" type="search" placeholder={t[soort]} autocomplete="off" spellcheck="false" enterkeyhint="search" data-filter />
+</search>
+<p class="filter-leeg" role="status" data-filter-leeg hidden>{t.niets}</p>
+<script>
+  import { startFilter } from '../lib/filter';
+  startFilter();
+</script>

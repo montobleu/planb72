@@ -380,8 +380,8 @@ async function api(request, env, ctx, url) {
 
 /* ---------- Ingang ---------- */
 
-/** Wat de beheer-Worker op zijn eigen hostnaam naast /beheer/ nog serveert: stijlen, scripts, lettertypes. */
-const GEDEELD = /^\/(_astro\/[\w.-]+\.(css|js)|fonts\/[\w.-]+\.woff2|favicon\.svg)$/;
+/** Wat de beheer-Worker op zijn eigen hostnaam naast /beheer/ nog serveert: stijlen en scripts. */
+const GEDEELD = /^\/(_astro\/[\w.-]+\.(css|js)|favicon\.svg)$/;
 
 /**
  * Aparte beheer-Worker (BEHEER_APART): alleen /beheer/ en de bestanden die het nodig heeft.

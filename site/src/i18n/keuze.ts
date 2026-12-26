@@ -7,7 +7,7 @@ const nl = {
   lead: 'Kies wat er op dit toestel komt. Je vertrekt van je eigen land; later kan er altijd iets bij of af.',
   eigenTitel: 'Mijn land',
   eigenUitleg: 'Het vertrekpunt. Noodnummers en voorraadplanner volgen dit land.',
-  geraden: 'Afgeleid uit de taal van je toestel. Klopt het niet? Kies je land.',
+  geraden: 'Afgeleid uit de tijdzone of taal van je toestel. Klopt het niet? Kies je land.',
   voorstelTitel: 'Welke landen?',
   voorstellen: {
     eigen: ['Alleen mijn land', 'Het kleinste pakket.'],
@@ -106,7 +106,7 @@ const fr: KeuzeTeksten = {
   lead: 'Choisissez ce qui sera enregistré sur cet appareil. Vous partez de votre propre pays ; vous pourrez toujours ajouter ou retirer quelque chose plus tard.',
   eigenTitel: 'Mon pays',
   eigenUitleg: 'Le point de départ. Les numéros d’urgence et le calcul des réserves suivent ce pays.',
-  geraden: 'Déduit de la langue de votre appareil. Ce n’est pas le bon ? Choisissez votre pays.',
+  geraden: 'Déduit du fuseau horaire ou de la langue de votre appareil. Ce n’est pas le bon ? Choisissez votre pays.',
   voorstelTitel: 'Quels pays ?',
   voorstellen: {
     eigen: ['Seulement mon pays', 'Le plus petit pack.'],
@@ -200,7 +200,7 @@ const de: KeuzeTeksten = {
   lead: 'Wählen Sie, was auf dieses Gerät kommt. Ausgangspunkt ist Ihr eigenes Land; später können Sie jederzeit etwas hinzufügen oder entfernen.',
   eigenTitel: 'Mein Land',
   eigenUitleg: 'Der Ausgangspunkt. Notrufnummern und Vorratsplaner richten sich nach diesem Land.',
-  geraden: 'Aus der Sprache Ihres Geräts abgeleitet. Stimmt das nicht? Wählen Sie Ihr Land.',
+  geraden: 'Aus der Zeitzone oder Sprache Ihres Geräts abgeleitet. Stimmt das nicht? Wählen Sie Ihr Land.',
   voorstelTitel: 'Welche Länder?',
   voorstellen: {
     eigen: ['Nur mein Land', 'Das kleinste Paket.'],
@@ -294,7 +294,7 @@ const en: KeuzeTeksten = {
   lead: 'Choose what goes on this device. You start from your own country; you can always add or remove things later.',
   eigenTitel: 'My country',
   eigenUitleg: 'The starting point. Emergency numbers and the supply planner follow this country.',
-  geraden: 'Derived from the language of your device. Not right? Choose your country.',
+  geraden: 'Derived from the time zone or language of your device. Not right? Choose your country.',
   voorstelTitel: 'Which countries?',
   voorstellen: {
     eigen: ['Only my country', 'The smallest package.'],

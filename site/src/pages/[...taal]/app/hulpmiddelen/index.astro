@@ -1,7 +1,9 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Filter from '../../../../components/Filter.astro';
+import Tegels from '../../../../components/Tegels.astro';
 import { hulpmiddelen } from '../../../../i18n/hulpmiddelen';
-import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = hulpmiddelen(taal);
@@ -9,12 +11,11 @@ const t = hulpmiddelen(taal);
 <App taal={taal} titel={t.titel} tab="meer">
   <h1>{t.titel}</h1>
   <p class="lead">{t.lead}</p>
-  {t.groepen.map(([titel, rubriek, tegels]) => (
-    <section class={`rubriek-${rubriek}`}>
+  <Filter taal={taal} soort="hulpmiddel" />
+  {t.groepen.map(([titel, tegels]) => (
+    <section data-groep={titel}>
       <h2 class="sectiekop">{titel}</h2>
-      <div class="raster">
-        {tegels.map(([href, naam, uitleg]) => <a class="tegel" href={pad(taal, href)}><strong>{naam}</strong><span class="klein">{uitleg}</span></a>)}
-      </div>
+      <Tegels taal={taal} items={tegels} />
     </section>
   ))}
 </App>

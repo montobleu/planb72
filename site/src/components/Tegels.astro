@@ -1,0 +1,10 @@
+---
+// Lijst met doorklikregels uit i18n/menu.ts.
+import { pad, type Taal } from '../i18n/talen';
+import type { Tegel } from '../i18n/menu';
+interface Props { taal: Taal; items: readonly Tegel[]; vier?: boolean }
+const { taal, items, vier = false } = Astro.props;
+---
+<div class:list={['raster', { vier }]}>
+  {items.map(([href, naam, uitleg]) => <a class="tegel" href={pad(taal, href)}><strong>{naam}</strong><span class="klein">{uitleg}</span></a>)}
+</div>

@@ -43,7 +43,7 @@ export async function startKeuzehulp(root: HTMLElement) {
   // ---------- Vertrekpunt: link, bewaarde keuze of het eigen land ----------
   const vanLink = location.hash.length > 1 ? S.uitLink(cat, location.hash) : null;
   const bewaard = app ? S.geldigeKeuze(cat, lees('keuze', null)) : null;
-  const gok = S.raadEigenLand(cat, { opgeslagen: lees<string[] | null>('landen', null), toesteltalen: navigator.languages, paginataal: taal });
+  const gok = S.raadEigenLand(cat, { opgeslagen: lees<string[] | null>('landen', null), toesteltalen: navigator.languages, paginataal: taal, tijdzone: Intl.DateTimeFormat().resolvedOptions().timeZone });
   let keuze: S.Keuze = vanLink ?? bewaard ?? S.nieuweKeuze(cat, gok.land, 'eigen', taal);
   // In de app blijft de taal van het scherm altijd op het toestel.
   if (app && !keuze.talen.includes(taal)) keuze = { ...keuze, talen: cat.talen.filter((l) => l === taal || keuze.talen.includes(l)) };

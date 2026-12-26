@@ -84,11 +84,15 @@ export function landStandaard(cat: Catalogus, code: string, eigen: boolean): Lan
  */
 export function raadEigenLand(
   cat: Catalogus,
-  bron: { opgeslagen?: string[] | null; toesteltalen?: readonly string[]; paginataal?: string },
+  bron: { opgeslagen?: string[] | null; toesteltalen?: readonly string[]; paginataal?: string; tijdzone?: string },
 ): { land: string; zeker: boolean } {
   const codes = cat.landen.map((l) => l.code);
   const eerder = bron.opgeslagen?.find((c) => codes.includes(c));
   if (eerder) return { land: eerder, zeker: true };
+  // De tijdzone zegt waar het toestel is; de taalinstelling niet altijd (nl-NL is ook in België gewoon).
+  const perZone: Record<string, string> = { 'Europe/Brussels': 'be', 'Europe/Amsterdam': 'nl', 'Europe/Luxembourg': 'lu', 'Europe/Paris': 'fr', 'Europe/Berlin': 'de' };
+  const zone = perZone[bron.tijdzone ?? ''];
+  if (zone && codes.includes(zone)) return { land: zone, zeker: false };
   for (const t of bron.toesteltalen ?? []) {
     const regio = /^[a-z]{2,3}-([a-z]{2})\b/i.exec(t)?.[1]?.toLowerCase();
     if (regio && codes.includes(regio)) return { land: regio, zeker: false };

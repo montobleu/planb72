@@ -25,3 +25,12 @@ test('alles: ook satelliet en hoogte waar ze bestaan', () => {
   const k = S.nieuweKeuze(cat, 'be', 'alles', 'nl');
   assert.ok(k.landen.find((l) => l.code === 'be')!.satelliet);
 });
+
+test('eigen land: de tijdzone gaat voor op de taalinstelling, een eerdere keuze voor op alles', () => {
+  const cat = { landen: ['be', 'nl', 'fr', 'de', 'lu'].map((code) => ({ code })) } as unknown as S.Catalogus;
+  const raad = (o: Parameters<typeof S.raadEigenLand>[1]) => S.raadEigenLand(cat, o).land;
+  assert.equal(raad({ toesteltalen: ['nl-NL'], paginataal: 'nl', tijdzone: 'Europe/Brussels' }), 'be');
+  assert.equal(raad({ toesteltalen: ['nl-NL'], paginataal: 'nl', tijdzone: 'Europe/London' }), 'nl');
+  assert.equal(raad({ toesteltalen: ['nl'], paginataal: 'nl' }), 'be');
+  assert.equal(raad({ opgeslagen: ['fr'], tijdzone: 'Europe/Brussels' }), 'fr');
+});

@@ -24,11 +24,11 @@ const basis = Astro.site ?? new URL('https://planb72.org');
 // Het pad zonder taal, bv. '/app/kaart/', voor de taalversies van deze pagina.
 const pagina = Astro.url.pathname.replace(/^\/(fr|de|en)(?=\/)/, '');
 const tabs = [
-  ['start', '/app/', t.tabs.start],
-  ['watnu', '/app/wat-nu/', t.tabs.watnu],
-  ['kaart', '/app/kaart/', t.tabs.kaart],
-  ['nummers', '/app/noodnummers/', t.tabs.nummers],
-  ['meer', '/app/meer/', t.tabs.meer],
+  ['start', '/app/', t.tabs.start, 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z'],
+  ['watnu', '/app/wat-nu/', t.tabs.watnu, 'M12 4 2.8 19.5h18.4zM12 10v4.5M12 17v.01'],
+  ['kaart', '/app/kaart/', t.tabs.kaart, 'M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21zM12 7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z'],
+  ['nummers', '/app/noodnummers/', t.tabs.nummers, 'M6.5 3.5h3l1.6 4.2-2.1 1.5a12 12 0 0 0 5.8 5.8l1.5-2.1 4.2 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z'],
+  ['meer', '/app/meer/', t.tabs.meer, 'M4 7h16M4 12h16M4 17h16'],
 ] as const;
 ---
 <!doctype html>
@@ -51,14 +51,13 @@ const tabs = [
   )}
   <Thema />
   <Landkeuze />
-  <meta name="theme-color" content="#0e1318" />
+  <meta name="theme-color" content="#131415" />
   <title>{titel} · PlanB72</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href={pad(taal, '/app/manifest.webmanifest')} />
   <!-- Cookieloze bezoekersstatistiek (Nvivio). Zie /privacy/. -->
   <Statistiek />
   <link rel="apple-touch-icon" href="/icons/icoon-192.png" />
-  <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   {TALEN.map((l) => <link rel="alternate" hreflang={l} href={new URL(pad(l, pagina), basis).href} />)}
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
@@ -68,12 +67,17 @@ const tabs = [
   <a class="naar-inhoud" href="#inhoud">{t.naarInhoud}</a>
   <header class="kop app-kop">
     <div class="wrap">
-      <a class="logo" href={pad(taal, '/app/')}><Logo /><span>Plan<b>B72</b></span></a>
-      <nav aria-label={t.snelmenu}>
+      <a class="logo" href={pad(taal, '/app/')}><Logo /><span>PlanB72</span></a>
+      <nav class="onderbalk" aria-label={t.hoofdmenu}>
+        {tabs.map(([id, href, tekst, vorm]) => (
+          <a href={pad(taal, href)} aria-current={tab === id ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={vorm} /></svg>{tekst}</a>
+        ))}
+      </nav>
+      <div class="rechts">
+        <a id="netlabel" class="netlabel" href={pad(taal, '/app/pakket/')} title={t.netTitel} hidden>Offline</a>
         <Zoekknop taal={taal} />
         <ThemaKnop taal={taal} />
-        <a href={pad(taal, '/app/pakket/')} title={t.netTitel}><span class="status-stip" id="netstip"></span><span class="sr-only" id="nettekst">{t.netStatus}</span></a>
-      </nav>
+      </div>
     </div>
   </header>
   {volledig ? <slot /> : (
@@ -81,14 +85,17 @@ const tabs = [
       <slot />
     </main>
   )}
-  <nav class="onderbalk" aria-label={t.hoofdmenu}>
-    {tabs.map(([id, href, tekst]) => (
-      <a href={pad(taal, href)} aria-current={tab === id ? 'page' : undefined}>{tekst}</a>
-    ))}
-  </nav>
   <script>
     import { startApp } from '../lib/app';
     startApp();
+    // Naast de tekst staat "Op deze pagina" open; op een smal scherm is het een dichte regel.
+    const breed = matchMedia('(min-width: 1100px)');
+    const tafel = document.querySelector<HTMLDetailsElement>('.inhoudstafel > details');
+    if (tafel) {
+      const zet = () => (tafel.open = breed.matches);
+      zet();
+      breed.addEventListener('change', zet);
+    }
   </script>
 </body>
 </html>

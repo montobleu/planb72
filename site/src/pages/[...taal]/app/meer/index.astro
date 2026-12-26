@@ -1,16 +1,19 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Tegels from '../../../../components/Tegels.astro';
 import { APP } from '../../../../i18n/app';
-import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import { MEER, MENU, tegels } from '../../../../i18n/menu';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
-const t = APP[taal].meer;
+const koppen = MENU[taal].meer;
 ---
-<App taal={taal} titel={t.titel} tab="meer">
-  <h1>{t.titel}</h1>
-  <div class="raster rubriek-naslag">
-    {t.items.map(([href, tt, u]) => (
-      <a class="tegel" href={pad(taal, href)}><strong>{tt}</strong><span class="klein">{u}</span></a>
-    ))}
-  </div>
+<App taal={taal} titel={APP[taal].meer.titel} tab="meer">
+  <h1>{APP[taal].meer.titel}</h1>
+  {(Object.keys(MEER) as (keyof typeof MEER)[]).map((g) => (
+    <section>
+      <h2 class="sectiekop">{koppen[g]}</h2>
+      <Tegels taal={taal} items={tegels(taal, MEER[g])} />
+    </section>
+  ))}
 </App>

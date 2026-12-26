@@ -4,17 +4,17 @@ import type { Taal } from './talen';
 // een pagina onder src/pages/[...taal]/app/<pad>/ en de teksten van dat hulpmiddel in src/i18n/tools/<naam>.ts.
 
 type Tegel = [pad: string, naam: string, uitleg: string];
-type Overzicht = { titel: string; lead: string; groepen: [titel: string, rubriek: string, tegels: Tegel[]][] };
+type Overzicht = { titel: string; lead: string; groepen: [titel: string, tegels: Tegel[]][] };
 
 const PADEN = [
-  ['hulp', ['medische-kaart', 'metronoom', 'verloop', 'wachtrooster']],
-  ['kaart', ['signalen', 'fluit', 'nabij', 'taalgids', 'notities']],
-  ['kaart', ['kompas', 'sterren', 'zon-en-maan', 'coordinaten', 'meten', 'onweer', 'gevoelstemperatuur']],
-  ['voorbereiden', ['voorraad', 'water-zuiveren', 'voedsel', 'energie', 'omrekenen', 'checklists', 'noodplan']],
-  ['naslag', ['bibliotheek', 'vraag', 'zoeken', 'gidsen']],
+  ['medische-kaart', 'metronoom', 'verloop', 'wachtrooster'],
+  ['signalen', 'fluit', 'nabij', 'taalgids', 'notities'],
+  ['kompas', 'sterren', 'zon-en-maan', 'coordinaten', 'meten', 'onweer', 'gevoelstemperatuur'],
+  ['voorraad', 'water-zuiveren', 'voedsel', 'energie', 'omrekenen', 'checklists', 'noodplan'],
+  ['bibliotheek', 'vraag', 'zoeken', 'gidsen'],
 ] as const;
 
-type Sleutel = (typeof PADEN)[number][1][number];
+type Sleutel = (typeof PADEN)[number][number];
 type Vertaling = { titel: string; lead: string; groepen: [string, string, string, string, string]; tegels: Record<Sleutel, [string, string]> };
 
 const T: Record<Taal, Vertaling> = {
@@ -161,7 +161,7 @@ export function hulpmiddelen(taal: Taal): Overzicht {
   return {
     titel: t.titel,
     lead: t.lead,
-    groepen: PADEN.map(([rubriek, sleutels], i) => [t.groepen[i], rubriek, sleutels.map((s) => [`/app/${s}/`, ...t.tegels[s]] as Tegel)]),
+    groepen: PADEN.map((sleutels, i) => [t.groepen[i], sleutels.map((s) => [`/app/${s}/`, ...t.tegels[s]] as Tegel)]),
   };
 }
 

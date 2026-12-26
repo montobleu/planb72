@@ -33,7 +33,7 @@ const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
   ? A.eerstehulp.officieel.filter((b) => !dV!.bronnen.some((x) => x.url === b.url))
   : [];
 ---
-<p class="klein niet-afdrukken"><a href={pad(taal, terug)}>{terugTekst}</a></p>
+<p class="terug niet-afdrukken"><a href={pad(taal, terug)}>{terugTekst}</a></p>
 <h1 lang={langAttr(dV ? taal : 'nl')}>{dV?.titel ?? dO.titel}</h1>
 
 {vorm === 'ontbreekt' && <div class="vertaalstatus" role="note">{t.ontbreekt}</div>}

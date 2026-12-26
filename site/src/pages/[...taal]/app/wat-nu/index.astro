@@ -1,22 +1,27 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Filter from '../../../../components/Filter.astro';
 import { APP } from '../../../../i18n/app';
+import { MENU } from '../../../../i18n/menu';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
-import { inhoud } from '../../../../lib/inhoud';
+import { situatieGroepen } from '../../../../lib/situaties';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].watnu;
-const kaarten = await inhoud('scenarios', taal);
+const groepen = await situatieGroepen(taal);
+const koppen = MENU[taal].situaties;
 ---
 <App taal={taal} titel={t.titel} tab="watnu">
   <h1>{t.titel}</h1>
-  <p class="dempen">{t.uitleg}</p>
-  <div class="raster rubriek-nood">
-    {kaarten.map((k) => (
-      <a class="tegel" href={pad(taal, `/app/wat-nu/${k.id}/`)} lang={k.titelLang !== taal ? k.titelLang : undefined}>
-        <strong>{k.titel}</strong>
-        <span class="klein">{k.kort}</span>
-      </a>
-    ))}
-  </div>
+  <Filter taal={taal} soort="situatie" />
+  {groepen.map(({ groep, items }) => (
+    <section data-groep={koppen[groep]}>
+      <h2 class="sectiekop">{koppen[groep]}</h2>
+      <div class="raster">
+        {items.map((k) => (
+          <a class="tegel" href={pad(taal, `/app/wat-nu/${k.id}/`)} lang={k.titelLang !== taal ? k.titelLang : undefined} data-zoek={k.kort}><strong>{k.titel}</strong></a>
+        ))}
+      </div>
+    </section>
+  ))}
 </App>
