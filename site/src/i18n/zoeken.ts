@@ -11,7 +11,7 @@ export function soortVanPad(pad: string): Soort {
   if (/^\/app\/gids\/[^/]+\//.test(pad)) return 'gids';
   if (/^\/app\/eerste-hulp\/[^/]+\//.test(pad)) return 'eerstehulp';
   if (/^\/app\/(voorraad|checklists|noodplan|signalen|kompas|notities)\//.test(pad)) return 'hulpmiddel';
-  if (/^\/app\/(sterren|zon-en-maan|coordinaten|meten|onweer|gevoelstemperatuur|omrekenen|fluit)\//.test(pad)) return 'hulpmiddel';
+  if (/^\/app\/(sterren|zon-en-maan|coordinaten|meten|onweer|gevoelstemperatuur|omrekenen|fluit|medische-kaart|metronoom|verloop|wachtrooster|water-zuiveren|voedsel|energie|taalgids|nabij|bibliotheek|vraag|hulpmiddelen)\//.test(pad)) return 'hulpmiddel';
   return 'app';
 }
 

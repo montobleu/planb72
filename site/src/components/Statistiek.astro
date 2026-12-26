@@ -1,0 +1,25 @@
+---
+// Bezoekersstatistiek van Nvivio. Het script stuurt uit zichzelf het volledige adres van de pagina mee, met alles
+// na ? en #. Daar kan een positie (/app/route/?van=...), een zoekterm of een koppelcode in staan. Dat hoort het
+// toestel niet te verlaten: we laten alleen het pad door, en van een uitgaande link alleen het adres zonder ? en #.
+---
+<script is:inline>
+  (function () {
+    var echt = window.fetch;
+    var kaal = function (u) { try { var x = new URL(u, location.href); return x.origin + x.pathname; } catch (e) { return location.origin + location.pathname; } };
+    window.fetch = function (doel, opties) {
+      var adres = typeof doel === 'string' ? doel : (doel && (doel.url || doel.href)) || '';
+      if (/^https:\/\/nviv\.io\//.test(adres) && opties && typeof opties.body === 'string') {
+        try {
+          var b = JSON.parse(opties.body);
+          if (b.u) b.u = kaal(b.u);
+          if (b.r) b.r = kaal(b.r);
+          if (b.p && b.p.url) b.p = { url: kaal(b.p.url) };
+          opties = Object.assign({}, opties, { body: JSON.stringify(b) });
+        } catch (e) { return Promise.resolve(new Response(null, { status: 204 })); }
+      }
+      return echt.call(window, doel, opties);
+    };
+  })();
+</script>
+<script is:inline defer src="https://nviv.io/js/NV-XQHMJCG.js"></script>
