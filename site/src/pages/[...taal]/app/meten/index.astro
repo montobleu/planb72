@@ -1,0 +1,277 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { METEN } from '../../../../i18n/tools/meten';
+import { LOCALE, pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = METEN[taal];
+const n = (x: number) => x.toLocaleString(LOCALE[taal]);
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <nav aria-label={t.titel}><ul class="onderdelen">{Object.entries(t.onderdelen).map(([k, v]) => <li><a href={`#${k}`}>{v}</a></li>)}</ul></nav>
+
+  <h2 id="duim">{t.duim.titel}</h2>
+  <ol class="stappen">{t.duim.stappen.map((s) => <li>{s}</li>)}</ol>
+  <form novalidate>
+    <label for="sprong">{t.duim.sprong}</label><input id="sprong" class="kort" type="text" inputmode="decimal" autocomplete="off" />
+    <details class="meer"><summary>{t.duim.eigen}</summary><div class="velden">
+      <div><label for="arm">{t.duim.arm}</label><input id="arm" type="text" inputmode="decimal" autocomplete="off" data-bewaar /></div>
+      <div><label for="ogen">{t.duim.ogen}</label><input id="ogen" type="text" inputmode="decimal" autocomplete="off" data-bewaar /></div>
+    </div><p></p></details>
+  </form>
+  <div class="uitkomst" role="status"><p class="groot" id="u-duim"></p></div>
+  <p class="klein">{t.duim.uitleg}</p>
+
+  <h2 id="bekend">{t.bekend.titel}</h2>
+  <form novalidate>
+    <div class="velden">
+      <div><label for="ding">{t.bekend.wat}</label><select id="ding">{t.bekend.dingen.map(([naam, h]) => <option value={h}>{naam} ({n(h)} m)</option>)}<option value="">{t.bekend.zelf}</option></select></div>
+      <div><label for="bh">{t.bekend.hoogte}</label><input id="bh" type="text" inputmode="decimal" autocomplete="off" value={n(1.7)} /></div>
+    </div>
+    <fieldset class="keuzerij"><legend class="label">{t.bekend.manier}</legend><div>
+      <label><input type="radio" name="manier" value="lat" checked />{t.bekend.lat}</label><label><input type="radio" name="manier" value="hoek" />{t.bekend.hoek}</label>
+    </div></fieldset>
+    <div data-manier="lat"><label for="mm">{t.bekend.mm}</label><input id="mm" class="kort" type="text" inputmode="decimal" autocomplete="off" /></div>
+    <div data-manier="hoek" hidden><label for="bhoek">{t.bekend.graden}</label><input id="bhoek" class="kort" type="text" inputmode="decimal" autocomplete="off" /></div>
+  </form>
+  <div class="uitkomst" role="status"><p class="groot" id="u-bekend"></p></div>
+  <p class="klein">{t.bekend.uitleg}</p>
+
+  <h2 id="hoogte">{t.hoogte.titel}</h2>
+  <p>{t.hoogte.uitleg}</p>
+  <form novalidate>
+    <div class="knoppen dicht"><button class="knop" type="button" id="h-sensor">{t.hoogte.sensor}</button></div>
+    <p class="fout" id="h-fout" role="status"></p>
+    <div class="uitkomst" id="h-meten" hidden>
+      <p>{t.hoogte.richt}</p><p class="groot" id="h-nu"></p>
+      <div class="knoppen dicht"><button class="knop hoofd" type="button" id="h-top">{t.hoogte.zetTop}</button><button class="knop" type="button" id="h-voet">{t.hoogte.zetVoet}</button></div>
+    </div>
+    <div class="velden">
+      <div><label for="hd">{t.hoogte.afstand}</label><input id="hd" type="text" inputmode="decimal" autocomplete="off" /></div>
+      <div><label for="ht">{t.hoogte.top}</label><input id="ht" type="number" step="any" min="-89" max="89" autocomplete="off" /></div>
+      <div><label for="hv">{t.hoogte.voet}</label><input id="hv" type="number" step="any" min="-89" max="89" autocomplete="off" /></div>
+      <div><label for="ho">{t.hoogte.ooghoogte}</label><input id="ho" type="text" inputmode="decimal" autocomplete="off" data-bewaar /></div>
+    </div>
+  </form>
+  <div class="uitkomst" role="status"><p class="groot" id="u-hoogte"></p></div>
+  <details class="meer"><summary>{t.hoogte.schaduwTitel}</summary>
+    <form novalidate class="velden">
+      <div><label for="s1">{t.hoogte.stok}</label><input id="s1" type="text" inputmode="decimal" autocomplete="off" /></div>
+      <div><label for="s2">{t.hoogte.schaduwStok}</label><input id="s2" type="text" inputmode="decimal" autocomplete="off" /></div>
+      <div><label for="s3">{t.hoogte.schaduw}</label><input id="s3" type="text" inputmode="decimal" autocomplete="off" /></div>
+    </form>
+    <div class="uitkomst" role="status"><p class="groot" id="u-schaduw"></p></div>
+  </details>
+  <p>{t.hoogte.omval}</p>
+
+  <h2 id="waterpas">{t.waterpas.titel}</h2>
+  <p>{t.waterpas.uitleg}</p>
+  <div class="knoppen dicht"><button class="knop" type="button" id="w-start">{t.waterpas.start}</button><button class="knop" type="button" id="w-nul" hidden>{t.waterpas.nul}</button><button class="knop" type="button" id="w-nulweg" hidden>{t.waterpas.nulWeg}</button></div>
+  <p class="fout" id="w-fout" role="status"></p>
+  <div class="uitkomst" id="w-uit" hidden>
+    <p class="groot" id="w-groot"></p>
+    <svg viewBox="-100 -100 200 200" width="200" height="200" role="img" aria-label={t.waterpas.beeld}>
+      <circle r="96" fill="none" stroke="var(--rand-sterk)" stroke-width="2" /><circle r="22" fill="none" stroke="var(--ok)" stroke-width="2" />
+      <path d="M-96 0H96M0-96V96" stroke="var(--rand)" /><circle id="bel" r="16" fill="var(--waarschuwing)" />
+    </svg>
+    <p class="klein" id="w-delen"></p>
+  </div>
+
+  <h2 id="liniaal">{t.liniaal.titel}</h2>
+  <p>{t.liniaal.uitleg}</p>
+  <p id="l-status"></p>
+  <div class="knoppen dicht"><button class="knop" type="button" id="l-ijk">{t.liniaal.ijk}</button><button class="knop" type="button" id="l-open">{t.liniaal.open}</button></div>
+  <dialog id="l-dialoog" aria-label={t.liniaal.titel}>
+    <svg id="l-svg" role="img"></svg>
+    <form method="dialog" class="l-sluit"><p class="klein" id="l-nb"></p><button class="knop hoofd">{t.liniaal.sluit}</button></form>
+  </dialog>
+  <dialog id="ijk" aria-labelledby="ijk-stap">
+    <p id="ijk-stap">{t.liniaal.stap}</p>
+    <div class="kaartvlak" id="kaartvlak" aria-hidden="true"><span>54 mm</span></div>
+    <label for="ijk-schuif">{t.liniaal.breedte}</label>
+    <input type="range" id="ijk-schuif" min="120" max="520" step="0.5" />
+    <div class="knoppen dicht"><button class="knop" type="button" id="ijk-min" aria-label={t.liniaal.smaller}>−</button><button class="knop" type="button" id="ijk-plus" aria-label={t.liniaal.breder}>+</button><button class="knop hoofd" type="button" id="ijk-klaar">{t.liniaal.klaar}</button><button class="knop" type="button" id="ijk-weg">{t.liniaal.sluit}</button></div>
+  </dialog>
+
+  <h2 id="passen">{t.passen.titel}</h2>
+  <p>{t.passen.uitleg}</p>
+  <form novalidate class="velden">
+    <div><label for="per">{t.passen.per}</label><input id="per" type="text" inputmode="numeric" autocomplete="off" data-bewaar /></div>
+    <div><label for="aantal">{t.passen.aantal}</label><input id="aantal" type="text" inputmode="numeric" autocomplete="off" /></div>
+  </form>
+  <div class="uitkomst" role="status"><p class="groot" id="u-passen"></p></div>
+  <p>{t.passen.teller}</p>
+  <p class="groot" id="p-stand" role="status"></p>
+  <div class="knoppen dicht"><button class="knop hoofd" type="button" id="p-plus">{t.passen.honderd}</button><button class="knop" type="button" id="p-min">{t.passen.terug}</button><button class="knop" type="button" id="p-wis">{t.passen.wis}</button></div>
+
+  <h2 id="looptijd">{t.looptijd.titel}</h2>
+  <form novalidate>
+    <div class="velden">
+      <div><label for="lkm">{t.looptijd.km}</label><input id="lkm" type="text" inputmode="decimal" autocomplete="off" /></div>
+      <div><label for="lop">{t.looptijd.stijgen}</label><input id="lop" type="text" inputmode="numeric" autocomplete="off" value="0" /></div>
+      <div><label for="laf">{t.looptijd.dalen}</label><input id="laf" type="text" inputmode="numeric" autocomplete="off" value="0" /></div>
+      <div><label for="lv">{t.looptijd.snelheid}</label><input id="lv" type="text" inputmode="decimal" autocomplete="off" data-bewaar /></div>
+    </div>
+    <label for="lt">{t.looptijd.terrein}</label><select id="lt"><option value="1">{t.looptijd.pad}</option><option value="0.6">{t.looptijd.naast}</option></select>
+  </form>
+  <div class="uitkomst" role="status"><p class="groot" id="u-loop"></p><p id="u-aankomst"></p></div>
+  <p class="klein">{t.looptijd.uitleg}</p>
+  <p>{t.looptijd.kinderen} <a href={pad(taal, '/app/zon-en-maan/')}>{t.looptijd.licht}</a></p>
+
+  <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'buiten-overleven', 'weer-en-terrein']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation',
+    'https://www.almanac.com/how-estimate-distance-your-thumb',
+    'https://www.ordnancesurvey.co.uk/blog/why-were-adjusting-naismiths-rule',
+    'https://www.alpenverein.de/artikel/tourenplanung-so-planst-du-deine-bergwanderung_33b4c02b-bb81-492e-be09-8213b2d00649',
+    'https://arxiv.org/abs/2303.16065', 'https://www.iso.org/standard/70483.html',
+  ]} />
+</App>
+<style>
+  .kort { max-width: 14rem; }
+  #w-uit svg { display: block; margin: 0.5rem auto; max-width: 100%; }
+  dialog { border: 1px solid var(--rand-sterk); border-radius: var(--radius); background: var(--bg); color: var(--tekst); }
+  dialog::backdrop { background: rgb(0 0 0 / 0.75); }
+  #ijk { width: min(100vw - 8px, 40rem); max-width: none; padding: 12px; }
+  .kaartvlak { height: 150px; margin: 12px auto; border: 1px solid var(--bg); outline: 2px solid var(--merk); background: var(--info-bg); display: grid; place-items: center; box-sizing: border-box; }
+  #l-dialoog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; overflow: hidden; }
+  #l-svg { position: absolute; inset: 0; display: block; }
+  .l-sluit { position: absolute; right: 16px; bottom: 24px; text-align: right; max-width: 60%; }
+</style>
+<script>
+  import { METEN } from '../../../../i18n/tools/meten';
+  import { locale } from '../../../../i18n/klant';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { afstandUitHoek, afstandUitLiniaal, duimsprong, helling, hoogteUitHoeken, hoogteUitSchaduw, KAART_MM, looptijd, passenNaarMeter, procent } from '../../../../lib/meten';
+  import { fmt, fmtB, gekozen, getal, id, sensorToestemming, taal, Wakker } from '../../../../lib/tools-dom';
+  const t = METEN[taal()], veld = (n: string) => id<HTMLInputElement>(n), w = (n: string) => getal(veld(n));
+  const pos = (...x: number[]) => x.every((v) => v > 0 && Number.isFinite(v));
+  const meter = (m: number) => (m >= 1000 ? `${fmtB(m / 1000, 3)} km` : `${m < 10 ? fmt(m, 1) : fmtB(m, 3)} m`);
+
+  // ---------- Rekenvelden ----------
+  const STANDAARD: Record<string, string> = { arm: '65', ogen: '65', ho: fmt(1.6, 1), per: '130', lv: '5' };
+  const eigen = lees<Record<string, string>>('meten', {});
+  document.querySelectorAll<HTMLInputElement>('[data-bewaar]').forEach((v) => {
+    v.value = eigen[v.id] || STANDAARD[v.id];
+    v.addEventListener('input', () => { eigen[v.id] = v.value; bewaar('meten', eigen); });
+  });
+  const zet = (n: string, m: number | null) => { const e = id(n); e.textContent = m === null || !Number.isFinite(m) || m <= 0 ? t.invullen : t.ongeveer(meter(m)); };
+  const duur = (u: number) => { const m = Math.round(u * 12) * 5; return t.looptijd.duur(Math.floor(m / 60), m % 60); }; // op vijf minuten
+  function reken() {
+    zet('u-duim', pos(w('sprong'), w('arm'), w('ogen')) ? duimsprong(w('sprong'), w('arm') / 100, w('ogen') / 1000) : null);
+    const lat = gekozen('manier') === 'lat';
+    document.querySelectorAll<HTMLElement>('[data-manier]').forEach((e) => { e.hidden = e.dataset.manier !== (lat ? 'lat' : 'hoek'); });
+    zet('u-bekend', lat ? (pos(w('bh'), w('mm'), w('arm')) ? afstandUitLiniaal(w('bh'), w('mm'), w('arm') / 100) : null) : pos(w('bh'), w('bhoek')) && w('bhoek') < 180 ? afstandUitHoek(w('bh'), w('bhoek')) : null);
+    const d = w('hd'), top = w('ht'), voet = Number.isNaN(w('hv')) ? (-Math.atan(w('ho') / d) * 180) / Math.PI : w('hv');
+    zet('u-hoogte', pos(d) && Math.abs(top) < 90 && Math.abs(voet) < 90 ? hoogteUitHoeken(d, top, voet) : null);
+    zet('u-schaduw', pos(w('s1'), w('s2'), w('s3')) ? hoogteUitSchaduw(w('s1'), w('s2'), w('s3')) : null);
+    zet('u-passen', pos(w('per'), w('aantal')) ? passenNaarMeter(w('aantal'), w('per')) : null);
+    const km = w('lkm'), op = w('lop') || 0, af = w('laf') || 0, v = w('lv');
+    const goed = pos(km, v) && op >= 0 && af >= 0;
+    id('u-aankomst').hidden = !goed;
+    if (!goed) { id('u-loop').textContent = t.invullen; return; }
+    const r = looptijd({ km, stijgen: op, dalen: af, snelheid: v, terrein: getal(id<HTMLSelectElement>('lt').value) });
+    const [a, b] = [duur(r.vlot), duur(r.rustig)], uur = (u: number) => new Date(Date.now() + u * 3600000).toLocaleTimeString(locale(), { hour: '2-digit', minute: '2-digit' });
+    id('u-loop').textContent = a === b ? t.looptijd.uitEen(a) : t.looptijd.uit(a, b);
+    id('u-aankomst').textContent = r.rustig < 24 && a !== b ? t.looptijd.aankomst(uur(r.vlot), uur(r.rustig)) : '';
+  }
+  document.querySelectorAll('main input, main select').forEach((v) => v.addEventListener('input', reken));
+  id<HTMLSelectElement>('ding').addEventListener('change', (e) => { const h = (e.target as HTMLSelectElement).value; veld('bh').value = h ? fmt(Number(h), 1) : ''; if (!h) veld('bh').focus(); reken(); });
+  veld('bh').addEventListener('input', () => { id<HTMLSelectElement>('ding').value = ''; });
+
+  // ---------- Honderd meter tellen ----------
+  let honderd = lees<number>('meten-honderd', 0);
+  const toonStand = () => { id('p-stand').textContent = t.passen.stand(meter(honderd * 100).replace(/^0,0|^0\.0/, '0')); bewaar('meten-honderd', honderd); };
+  id('p-plus').addEventListener('click', () => { honderd++; toonStand(); });
+  id('p-min').addEventListener('click', () => { honderd = Math.max(0, honderd - 1); toonStand(); });
+  id('p-wis').addEventListener('click', () => { honderd = 0; toonStand(); });
+
+  // ---------- Hellingsensor ----------
+  type Stand = ReturnType<typeof helling>;
+  /** Start de sensor; geeft een stopfunctie, of null als er geen gegevens komen. */
+  async function volg(f: (s: Stand) => void): Promise<(() => void) | null> {
+    if (!(await sensorToestemming())) return null;
+    let gezien = false;
+    const h = (e: DeviceOrientationEvent) => { if (e.beta === null || e.gamma === null) return; gezien = true; f(helling(e.beta, e.gamma)); };
+    addEventListener('deviceorientation', h);
+    await new Promise((r) => { const t0 = Date.now(), i = setInterval(() => { if (gezien || Date.now() - t0 > 1500) { clearInterval(i); r(0); } }, 50); });
+    if (!gezien) { removeEventListener('deviceorientation', h); return null; }
+    return () => removeEventListener('deviceorientation', h);
+  }
+  const graden = (g: number) => { const s = fmt(Math.abs(g), 1, 1); return g < -0.05 ? `−${s}` : s; };
+
+  let hStop: (() => void) | null = null, hoek = 0;
+  id('h-sensor').addEventListener('click', async () => {
+    const klaar = () => { hStop?.(); hStop = null; id('h-meten').hidden = true; id('h-sensor').textContent = t.hoogte.sensor; };
+    if (hStop) return klaar();
+    id('h-fout').textContent = '';
+    hStop = await volg((s) => { hoek = s.lang; id('h-nu').textContent = t.hoogte.nu(graden(hoek)); });
+    if (!hStop) { id('h-fout').textContent = t.hoogte.geen; return; }
+    id('h-meten').hidden = false; id('h-sensor').textContent = t.hoogte.sensorUit;
+  });
+  id('h-top').addEventListener('click', () => { veld('ht').value = hoek.toFixed(1); reken(); });
+  id('h-voet').addEventListener('click', () => { veld('hv').value = hoek.toFixed(1); reken(); });
+
+  const wakker = new Wakker();
+  let wStop: (() => void) | null = null, nu: Stand | null = null;
+  let nul = lees<{ lang: number; kort: number; kant: number }>('waterpas', { lang: 0, kort: 0, kant: 0 });
+  const heeftNul = () => !!(nul.lang || nul.kort || nul.kant);
+  const RAD = Math.PI / 180;
+  id('w-start').addEventListener('click', async () => {
+    const zetKnoppen = (aan: boolean) => { id('w-uit').hidden = !aan; id('w-nul').hidden = !aan; id('w-nulweg').hidden = !aan || !heeftNul(); id('w-start').textContent = aan ? t.waterpas.stop : t.waterpas.start; };
+    if (wStop) { wStop(); wStop = null; wakker.uit(); zetKnoppen(false); return; }
+    id('w-fout').textContent = '';
+    wStop = await volg((s) => {
+      nu = s;
+      const plat = s.totaal < 45, a = s.lang - nul.lang, b = s.kort - nul.kort, k = s.kant - nul.kant;
+      const totaal = Math.asin(Math.min(1, Math.hypot(Math.sin(a * RAD), Math.sin(b * RAD)))) / RAD, uit = plat ? totaal : Math.abs(k);
+      id('w-groot').textContent = uit < 0.25 ? t.waterpas.recht : plat ? t.waterpas.plat(fmt(totaal, 1, 1), fmt(procent(totaal), 1, 1)) : t.waterpas.rand(fmt(Math.abs(k), 1, 1));
+      // De bel gaat naar de hoge kant; 10 graden is de rand.
+      const f = Math.min(1, 8 / Math.max(8, uit * 1)) * 8, bel = document.getElementById('bel')!;
+      bel.setAttribute('cx', String(Math.max(-80, Math.min(80, plat ? b * f : k * 8)))); bel.setAttribute('cy', String(Math.max(-80, Math.min(80, plat ? -a * f : 0))));
+      bel.setAttribute('fill', uit < 0.25 ? 'var(--ok)' : 'var(--waarschuwing)');
+      id('w-delen').textContent = plat ? `${t.waterpas.lang}: ${graden(a)}° · ${t.waterpas.kort}: ${graden(b)}°` : '';
+    });
+    if (!wStop) { id('w-fout').textContent = t.hoogte.geen.split('. ')[0] + '.'; return; }
+    wakker.aan(); zetKnoppen(true);
+  });
+  id('w-nul').addEventListener('click', () => { if (!nu) return; nul = nu.totaal < 45 ? { ...nul, lang: nu.lang, kort: nu.kort } : { ...nul, kant: nu.kant }; bewaar('waterpas', nul); id('w-nulweg').hidden = false; });
+  id('w-nulweg').addEventListener('click', () => { nul = { lang: 0, kort: 0, kant: 0 }; bewaar('waterpas', nul); id('w-nulweg').hidden = true; });
+
+  // ---------- Liniaal ----------
+  type IJk = { pxmm: number; dpr: number; breed: number };
+  const scherm = () => ({ dpr: devicePixelRatio, breed: Math.min(screen.width, screen.height) });
+  const ijk = () => { const g = lees<IJk | null>('liniaal', null), s = scherm(); return g && g.pxmm > 1 && Math.abs(g.dpr - s.dpr) < 0.01 && g.breed === s.breed ? g.pxmm : null; };
+  // Zonder ijking: een CSS-pixel is op telefoons ongeveer 1/160 inch, op computers 1/96 inch.
+  const pxmm = () => ijk() ?? (matchMedia('(pointer: coarse)').matches ? 160 : 96) / 25.4;
+  const toonIJk = () => { id('l-status').textContent = id('l-nb').textContent = ijk() ? t.liniaal.geijkt : t.liniaal.nietGeijkt; };
+  function tekenLiniaal() {
+    const h = innerHeight, s = document.getElementById('l-svg')!, p = pxmm(), marge = 12, aantal = Math.floor((h - marge * 2) / p);
+    s.setAttribute('width', String(innerWidth)); s.setAttribute('height', String(h)); s.setAttribute('aria-label', t.liniaal.beeld(fmt(aantal / 10, 1)));
+    let lijnen = '', tekst = '';
+    for (let i = 0; i <= aantal; i++) {
+      const y = (marge + i * p).toFixed(2);
+      lijnen += `M0 ${y}H${i % 10 === 0 ? 60 : i % 5 === 0 ? 42 : 26}`;
+      if (i % 10 === 0) tekst += `<text x="68" y="${(marge + i * p + 6).toFixed(1)}" font-size="18" font-weight="700" fill="var(--tekst)">${i / 10}${i ? '' : ' cm'}</text>`;
+    }
+    s.innerHTML = `<path d="${lijnen}" stroke="var(--tekst)" stroke-width="1.2" fill="none"/>${tekst}`;
+  }
+  id('l-open').addEventListener('click', () => { id<HTMLDialogElement>('l-dialoog').showModal(); tekenLiniaal(); });
+  addEventListener('resize', () => { if (id<HTMLDialogElement>('l-dialoog').open) tekenLiniaal(); });
+  const schuif = veld('ijk-schuif'), vlak = id('kaartvlak');
+  const zetVlak = () => { vlak.style.width = `${schuif.value}px`; };
+  schuif.addEventListener('input', zetVlak);
+  id('l-ijk').addEventListener('click', () => { id<HTMLDialogElement>('ijk').showModal(); schuif.max = String(Math.max(200, id('ijk').clientWidth - 28)); schuif.value = String(pxmm() * KAART_MM.kort); zetVlak(); });
+  id('ijk-min').addEventListener('click', () => { schuif.stepDown(1); zetVlak(); });
+  id('ijk-plus').addEventListener('click', () => { schuif.stepUp(1); zetVlak(); });
+  id('ijk-weg').addEventListener('click', () => id<HTMLDialogElement>('ijk').close());
+  id('ijk-klaar').addEventListener('click', () => { bewaar('liniaal', { pxmm: Number(schuif.value) / KAART_MM.kort, ...scherm() }); id<HTMLDialogElement>('ijk').close(); toonIJk(); });
+
+  document.querySelectorAll<HTMLFormElement>('main form:not([method="dialog"])').forEach((f) => f.addEventListener('submit', (e) => e.preventDefault()));
+  toonIJk(); toonStand(); reken();
+</script>

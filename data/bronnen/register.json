@@ -5310,6 +5310,406 @@
     "opmerking": "Gebruikt in gidsen: navigatie-zonder-gps."
   },
   {
+    "id": "hyg-sterrencatalogus",
+    "naam": "HYG-sterrencatalogus, David Nash (CC BY-SA 4.0, bewerkt)",
+    "eigenaar": "David Nash (astronexus)",
+    "url": "https://codeberg.org/astronexus/hyg",
+    "soort": "dataset",
+    "land": "INT",
+    "licentie": "CC BY-SA 4.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Heldere sterren van de sterrenkaart (site/src/lib/sterren-data.ts). Bewerking: selectie tot magnitude 4,5, zelfde licentie."
+  },
+  {
+    "id": "d3-celestial",
+    "naam": "d3-celestial: lijnen van sterrenbeelden, © 2015 Olaf Frohn (BSD-3-Clause)",
+    "eigenaar": "Olaf Frohn",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "soort": "dataset",
+    "land": "INT",
+    "licentie": "BSD-3-Clause",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Lijnen van de sterrenbeelden op de sterrenkaart. Licentietekst in docs/hulpmiddelen-richting-en-weer.md."
+  },
+  {
+    "id": "natural-earth",
+    "naam": "Natural Earth: plaatsen",
+    "eigenaar": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "soort": "dataset",
+    "land": "INT",
+    "licentie": "publiek domein",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Korte lijst met steden voor de plaatskeuze (site/src/lib/plaatsen-data.ts)."
+  },
+  {
+    "id": "noaa-zonneberekening",
+    "naam": "NOAA: berekening van zonsopgang en zonsondergang",
+    "eigenaar": "National Oceanic and Atmospheric Administration (NOAA)",
+    "url": "https://gml.noaa.gov/grad/solcalc/calcdetails.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Rekenwijze voor opkomst, ondergang en straalbreking."
+  },
+  {
+    "id": "usno-definities-schemering",
+    "naam": "USNO: opkomst, ondergang en schemering",
+    "eigenaar": "U.S. Naval Observatory",
+    "url": "https://aa.usno.navy.mil/faq/RST_defs",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Definities van schemering; tijden van USNO dienen als referentie in site/tests/astronomie.test.ts."
+  },
+  {
+    "id": "jpl-horizons",
+    "naam": "JPL Horizons",
+    "eigenaar": "NASA Jet Propulsion Laboratory",
+    "url": "https://ssd.jpl.nasa.gov/horizons/",
+    "soort": "api",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Referentiewaarden voor de stand van zon, maan en planeten in de tests."
+  },
+  {
+    "id": "knmi-tr309-gevoelstemperatuur",
+    "naam": "KNMI TR-309: gevoelstemperatuur bij wind",
+    "eigenaar": "Koninklijk Nederlands Meteorologisch Instituut (KNMI)",
+    "url": "https://cdn.knmi.nl/system/data_center_publications/files/000/068/402/original/TR309.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Formule JAG/TI en geldigheidsgrenzen."
+  },
+  {
+    "id": "environment-canada-wind-chill",
+    "naam": "Environment Canada: wind chill index",
+    "eigenaar": "Environment and Climate Change Canada",
+    "url": "https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Risicoklassen en tijd tot bevriezing."
+  },
+  {
+    "id": "nws-heat-index-vergelijking",
+    "naam": "NWS: vergelijking van de hitte-index",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Vergelijking van Rothfusz met correcties."
+  },
+  {
+    "id": "nws-heat-index-klassen",
+    "naam": "NWS: hitte-index en risicoklassen",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/ama/heatindex",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Risicoklassen bij hitte."
+  },
+  {
+    "id": "nps-bliksem-30-30",
+    "naam": "National Park Service: gevaar van bliksem",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/grca/planyourvisit/lightning-danger.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Regel van 30 seconden en 30 minuten."
+  },
+  {
+    "id": "knmi-onweer",
+    "naam": "KNMI: onweer (weerbrochure)",
+    "eigenaar": "Koninklijk Nederlands Meteorologisch Instituut (KNMI)",
+    "url": "https://cdn.knmi.nl/knmi/pdf/bibliotheek/weerbrochures/FS_Onweer.pdf",
+    "soort": "pdf",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Uitleg over onweer en de afstand van bliksem."
+  },
+  {
+    "id": "vlaanderen-lambert-omzettingsmethoden",
+    "naam": "Digitaal Vlaanderen: omzetten van Lambert 72 naar Lambert 2008",
+    "eigenaar": "Digitaal Vlaanderen",
+    "url": "https://www.vlaanderen.be/digitaal-vlaanderen/van-lambert-1972-naar-lambert-2008/omzettingsmethoden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Omzettingsmethoden en hun nauwkeurigheid."
+  },
+  {
+    "id": "beref-lambert",
+    "naam": "BEREF: Belgische referentiesystemen",
+    "eigenaar": "Universiteit Luik (ORBi)",
+    "url": "https://orbi.uliege.be/bitstream/2268/131003/1/BEREF",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Parameters van de Belgische stelsels."
+  },
+  {
+    "id": "vlaanderen-testdata-lambert",
+    "naam": "Testdata transformatie Lambert 72 naar Lambert 2008",
+    "eigenaar": "Digitaal Vlaanderen",
+    "url": "https://www.vlaanderen.be/datavindplaats/catalogus/testdata-transformatie-lambert-72-naar-lambert-2008-coordinaten",
+    "soort": "dataset",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Referentiepunten (cConvert, NGI) in site/tests/geodesie.test.ts."
+  },
+  {
+    "id": "nsgi-rdnaptrans",
+    "naam": "NSGI: RDNAPTRANS2018",
+    "eigenaar": "Nederlandse Samenwerking Geodetische Infrastructuur (NSGI)",
+    "url": "https://www.nsgi.nl/coordinatenstelsels-en-transformaties/coordinatentransformaties/rdnap-etrs89-rdnaptrans",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Omzetting van ETRS89 naar RD."
+  },
+  {
+    "id": "nga-utm-mgrs",
+    "naam": "NGA: UTM en MGRS",
+    "eigenaar": "National Geospatial-Intelligence Agency (NGA)",
+    "url": "https://earth-info.nga.mil/",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Definitie van UTM en MGRS; testwaarden uit de MGRS-bibliotheek van NGA."
+  },
+  {
+    "id": "almanac-duimsprong",
+    "naam": "Old Farmer's Almanac: afstand schatten met de duim",
+    "eigenaar": "Yankee Publishing",
+    "url": "https://www.almanac.com/how-estimate-distance-your-thumb",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Afstand schatten met de duimsprong (factor 10)."
+  },
+  {
+    "id": "ordnance-survey-naismith",
+    "naam": "Ordnance Survey: regel van Naismith",
+    "eigenaar": "Ordnance Survey",
+    "url": "https://www.ordnancesurvey.co.uk/blog/why-were-adjusting-naismiths-rule",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Looptijd: 5 km per uur en 1 uur per 600 m stijgen."
+  },
+  {
+    "id": "dav-tourenplanung",
+    "naam": "Deutscher Alpenverein: looptijd berekenen",
+    "eigenaar": "Deutscher Alpenverein",
+    "url": "https://www.alpenverein.de/artikel/tourenplanung-so-planst-du-deine-bergwanderung_33b4c02b-bb81-492e-be09-8213b2d00649",
+    "soort": "pagina",
+    "land": "DE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Looptijd in rustig tempo."
+  },
+  {
+    "id": "arxiv-loopsnelheid-terrein",
+    "naam": "Loopsnelheid en terrein (arXiv 2303.16065)",
+    "eigenaar": "arXiv",
+    "url": "https://arxiv.org/abs/2303.16065",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Factor 0,6 voor lopen naast het pad (Tobler)."
+  },
+  {
+    "id": "iso-7810",
+    "naam": "ISO/IEC 7810: afmetingen van kaarten",
+    "eigenaar": "International Organization for Standardization (ISO)",
+    "url": "https://www.iso.org/standard/70483.html",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Formaat ID-1, 85,60 bij 53,98 mm, om de liniaal te ijken."
+  },
+  {
+    "id": "nist-sp-811",
+    "naam": "NIST SP 811: omrekeningsfactoren",
+    "eigenaar": "National Institute of Standards and Technology (NIST)",
+    "url": "https://www.nist.gov/pml/special-publication-811",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Factoren van het hulpmiddel omrekenen."
+  },
+  {
+    "id": "usda-fooddata-central",
+    "naam": "USDA FoodData Central",
+    "eigenaar": "U.S. Department of Agriculture",
+    "url": "https://fdc.nal.usda.gov/",
+    "soort": "dataset",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Gewicht van bloem, rijst, suiker en zout per maat."
+  },
+  {
+    "id": "rivm-huishoudelijke-maten",
+    "naam": "RIVM: huishoudelijke maten",
+    "eigenaar": "Rijksinstituut voor Volksgezondheid en Milieu (RIVM)",
+    "url": "https://www.rivm.nl/documenten/huishoudelijke-maten-portie-online",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "naslag"
+    ],
+    "opmerking": "Hulpmiddelen. Inhoud van bestek, koppen en glazen."
+  },
+  {
     "soort": "pagina",
     "licentie": "Na te kijken",
     "toestemming": "na te zien",

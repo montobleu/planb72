@@ -1,0 +1,112 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { GEVOEL } from '../../../../i18n/tools/gevoelstemperatuur';
+import { LOCALE, pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import { BEAUFORT, beaufortWind, hitteIndex, hitteklasse, kouklasse, windkou, HITTE_MAX } from '../../../../lib/weer';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = GEVOEL[taal];
+const n = (x: number) => (Math.round(x) + 0).toLocaleString(LOCALE[taal]).replace('-', '−');
+const NIVEAU = { geen: 0, laag: 1, matig: 2, hoog: 3, zeerhoog: 3, ernstig: 4, extreem: 4, voorzichtig: 1, zeervoorzichtig: 2, gevaar: 3 } as const;
+const tk = [5, 0, -5, -10, -15, -20, -25, -30], wk = [10, 20, 30, 40, 50, 60];
+const th = [26, 28, 30, 32, 34, 36, 38, 40], rh = [30, 40, 50, 60, 70, 80];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <form novalidate>
+    <fieldset class="keuzerij"><legend class="label">{t.keuze}</legend><div>
+      <label><input type="radio" name="soort" value="koud" checked />{t.koud}</label>
+      <label><input type="radio" name="soort" value="warm" />{t.warm}</label>
+    </div></fieldset>
+    <div class="velden">
+      <div><label for="temp">{t.temp}</label><input id="temp" type="number" step="any" min="-60" max="60" autocomplete="off" /></div>
+      <div data-soort="koud"><label for="wind">{t.wind}</label><input id="wind" type="text" inputmode="decimal" autocomplete="off" aria-describedby="wind-nb" /></div>
+      <div data-soort="koud"><label for="bft">{t.bft}</label>
+        <select id="bft"><option value="">{t.bftKies}</option>{BEAUFORT.map(([a, b], i) => i > 0 && <option value={beaufortWind(i)}>{t.bftOptie(i, i === 12 ? '> 117' : `${a}–${b}`)}</option>)}</select></div>
+      <div data-soort="warm" hidden><label for="rv">{t.rv}</label><input id="rv" type="text" inputmode="decimal" autocomplete="off" aria-describedby="rv-tip" /></div>
+    </div>
+    <p class="hint" data-soort="koud" id="wind-nb">{t.windNb} {t.windTip.join(' ')}</p>
+    <p class="hint" data-soort="warm" id="rv-tip" hidden>{t.rvTip}</p>
+  </form>
+  <div class="uitkomst" id="uitkomst" role="status"><p>{t.leeg}</p></div>
+  <div data-soort="koud"><p class="klein">{t.huidNb}</p></div>
+  <div data-soort="warm" hidden><p class="klein">{t.zon}</p></div>
+  <p>{t.kwetsbaar}</p>
+  <p class="knoppen">{Object.entries(t.ehLinks).map(([id, naam]) => <a class="knop" href={pad(taal, `/app/eerste-hulp/${id}/`)}>{t.eh}: {naam}</a>)}</p>
+
+  <section data-soort="koud">
+    <h2 id="tk">{t.tabelKoud}</h2>
+    <div class="tabel-wrap" tabindex="0" role="region" aria-labelledby="tk"><table class="cijfers rooster">
+      <thead><tr><th scope="col">{t.tabelHoek.koud}</th>{tk.map((x) => <th scope="col">{n(x)}</th>)}</tr></thead>
+      <tbody>{wk.map((w) => <tr><th scope="row">{w}</th>{tk.map((x) => { const g = windkou(x, w)!; return <td data-n={NIVEAU[kouklasse(g).id]}>{n(g)}</td>; })}</tr>)}</tbody>
+    </table></div>
+    <ul class="legende">{(['laag', 'matig', 'hoog', 'extreem'] as const).map((k) => <li><span data-n={NIVEAU[k]}></span>{k === 'hoog' ? `${t.koudKlassen.hoog[0]} / ${t.koudKlassen.zeerhoog[0]}` : k === 'extreem' ? `${t.koudKlassen.ernstig[0]} / ${t.koudKlassen.extreem[0]}` : t.koudKlassen[k][0]}</li>)}</ul>
+  </section>
+  <section data-soort="warm" hidden>
+    <h2 id="tw">{t.tabelWarm}</h2>
+    <div class="tabel-wrap" tabindex="0" role="region" aria-labelledby="tw"><table class="cijfers rooster">
+      <thead><tr><th scope="col">{t.tabelHoek.warm}</th>{th.map((x) => <th scope="col">{x}</th>)}</tr></thead>
+      <tbody>{rh.map((r) => <tr><th scope="row">{r}</th>{th.map((x) => { const g = hitteIndex(x, r)!; return <td data-n={NIVEAU[hitteklasse(g)]}>{g > HITTE_MAX ? '> 58' : n(g)}</td>; })}</tr>)}</tbody>
+    </table></div>
+    <ul class="legende">{(['voorzichtig', 'zeervoorzichtig', 'gevaar', 'extreem'] as const).map((k) => <li><span data-n={NIVEAU[k]}></span>{t.warmKlassen[k][0]}</li>)}</ul>
+  </section>
+  <GidsLinks taal={taal} ids={['warmte-en-koelte', 'weer-en-terrein', 'buiten-overleven']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://cdn.knmi.nl/system/data_center_publications/files/000/068/402/original/TR309.pdf',
+    'https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html',
+    'https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml', 'https://www.weather.gov/ama/heatindex',
+    'https://www.meteo.be/nl/info/weerwoorden/beaufortschaal',
+  ]} />
+</App>
+<style>
+  .rooster td, .rooster th { text-align: right; }
+  .rooster [data-n], .legende [data-n] { --k: transparent; background: var(--k); }
+  .rooster [data-n="1"], .legende [data-n="1"] { --k: light-dark(#eef4d8, #26300f); }
+  .rooster [data-n="2"], .legende [data-n="2"] { --k: light-dark(#ffe9b8, #45330a); }
+  .rooster [data-n="3"], .legende [data-n="3"] { --k: light-dark(#ffcba4, #5c2a0c); }
+  .rooster [data-n="4"], .legende [data-n="4"] { --k: light-dark(#f7a8a0, #6e1d1d); font-weight: 700; }
+  .rooster, .legende { print-color-adjust: exact; }
+  .legende { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.9rem; }
+  .legende li { display: flex; align-items: center; gap: 8px; margin: 0; }
+  .legende span { width: 22px; height: 22px; border: 1px solid var(--rand-sterk); }
+</style>
+<script>
+  import { GEVOEL } from '../../../../i18n/tools/gevoelstemperatuur';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { HITTE_MAX, hitteIndex, hitteklasse, kouklasse, windkou } from '../../../../lib/weer';
+  import { el, fmt, getal, gekozen, id, kies, nietVerzenden, taal } from '../../../../lib/tools-dom';
+  const t = GEVOEL[taal()], u = id('uitkomst');
+  const temp = id<HTMLInputElement>('temp'), wind = id<HTMLInputElement>('wind'), rv = id<HTMLInputElement>('rv'), bft = id<HTMLSelectElement>('bft');
+  const graden = (x: number) => fmt(Math.round(x) + 0).replace('-', '−');
+  const NIVEAU: Record<string, number> = { geen: 1, laag: 1, matig: 2, hoog: 3, zeerhoog: 3, ernstig: 4, extreem: 4, voorzichtig: 1, zeervoorzichtig: 2, gevaar: 3 };
+  function zet(niveau: number, ...regels: HTMLElement[]) { u.className = `uitkomst niveau-${niveau}`; u.replaceChildren(...regels); }
+  function reken() {
+    const koud = gekozen('soort') === 'koud', T = getal(temp), W = getal(wind), R = getal(rv);
+    document.querySelectorAll<HTMLElement>('[data-soort]').forEach((e) => { e.hidden = e.dataset.soort !== (koud ? 'koud' : 'warm'); });
+    if (Number.isNaN(T) || Number.isNaN(koud ? W : R)) return zet(0, el('p', t.leeg));
+    if (koud) {
+      const g = windkou(T, W);
+      if (g === null) return zet(0, el('p', t.buitenKou));
+      const k = kouklasse(g), [naam, raad] = t.koudKlassen[k.id];
+      const huid = k.minuten ? [el('p', `${k.minuten[0] ? t.huid(fmt(k.minuten[0]), fmt(k.minuten[1])) : t.huidKort(fmt(k.minuten[1]))} ${t.huidWind}`)] : [];
+      return zet(NIVEAU[k.id], el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'label'), ...huid, el('p', raad));
+    }
+    const g = hitteIndex(T, R);
+    if (g === null) return zet(0, el('p', t.buitenHitte));
+    const k = hitteklasse(g), [naam, raad] = t.warmKlassen[k];
+    zet(NIVEAU[k], g > HITTE_MAX ? el('p', t.boven, 'label') : el('p', t.voelt(graden(g)), 'groot'), el('p', naam, 'label'), el('p', raad));
+  }
+  const alles = () => { bewaar('gevoel', { soort: gekozen('soort'), temp: temp.value, wind: wind.value, rv: rv.value }); reken(); };
+  [temp, wind, rv].forEach((v) => v.addEventListener('input', alles));
+  wind.addEventListener('input', () => { bft.value = ''; });
+  bft.addEventListener('change', () => { if (bft.value) wind.value = fmt(Number(bft.value)); alles(); });
+  document.querySelectorAll('input[name="soort"]').forEach((r) => r.addEventListener('change', alles));
+  const oud = lees<Record<string, string>>('gevoel', {});
+  temp.value = oud.temp ?? ''; wind.value = oud.wind ?? ''; rv.value = oud.rv ?? '';
+  if (oud.soort) kies('soort', oud.soort);
+  nietVerzenden(); reken();
+</script>

@@ -27,6 +27,8 @@ export function helling(beta: number, gamma: number) {
     kort: Math.asin(Math.max(-1, Math.min(1, -Math.sin(g) * Math.cos(b)))) / RAD,
     /** Totale helling van het schermvlak (0 = waterpas). */
     totaal: Math.acos(Math.max(-1, Math.min(1, Math.abs(Math.cos(b) * Math.cos(g))))) / RAD,
+    /** Toestel rechtop op een zijkant: hoe scheef die kant staat (0 = waterpas), in graden tussen -45 en 45. */
+    kant: (() => { const a = Math.atan2(-Math.cos(b) * Math.sin(g), Math.sin(b)) / RAD; return a - Math.round(a / 90) * 90; })(),
   };
 }
 

@@ -1,0 +1,299 @@
+---
+import App from '../../../../layouts/App.astro';
+import PlaatsKeuze from '../../../../components/PlaatsKeuze.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { STERREN_T } from '../../../../i18n/tools/sterren';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = STERREN_T[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <PlaatsKeuze taal={taal} />
+
+  <p class="melding" id="licht" role="status" hidden><span></span> <button class="knop" type="button" id="donker">{t.naarDonker}</button></p>
+  <div class="hemel">
+    <p class="kijk" id="kijk" aria-live="polite"></p>
+    <canvas id="kaart" role="img" aria-label={t.kaart}></canvas>
+  </div>
+  <div class="bediening niet-afdrukken">
+    <div class="tijdrij">
+      <button class="knop" type="button" id="vroeger" aria-label={t.vroeger}>−1 h</button>
+      <div><label class="sr-only" for="moment">{t.tijd}</label><input type="datetime-local" id="moment" min="1950-01-01T00:00" max="2100-12-31T23:59" /></div>
+      <button class="knop" type="button" id="later" aria-label={t.later}>+1 h</button>
+      <button class="knop" type="button" id="nu">{t.nu}</button>
+    </div>
+    <label for="richting">{t.draaien}</label>
+    <input type="range" id="richting" min="0" max="359" step="1" value="180" />
+    <div class="knoppen dicht" id="streken"></div>
+    <div class="knoppen dicht">
+      <button class="knop" type="button" id="kompas" aria-pressed="false">{t.kompasAan}</button>
+      <button class="knop" type="button" id="nacht" aria-pressed="false">{t.nacht}</button>
+      <button class="knop" type="button" id="namen" aria-pressed="true">{t.namen}</button>
+    </div>
+    <p class="fout" id="kompas-fout" role="status"></p>
+  </div>
+  <p>{t.gebruik}</p>
+  <p class="klein">{t.nachtUitleg} {t.kompasUitleg}</p>
+
+  <h2>{t.noord}</h2>
+  <div id="noordelijk">
+    <ol class="stappen">{t.stappen.map((s) => <li>{s}</li>)}</ol>
+    <p>{t.cassiopeia}</p>
+    <ul id="waar"></ul>
+    <p id="hoog"></p>
+  </div>
+  <div id="zuidelijk" hidden><p>{t.zuid}</p><ul id="waar-zuid"></ul></div>
+
+  <h2 id="lijst-kop">{t.lijst}</h2>
+  <div class="tabel-wrap">
+    <table class="waarden" aria-labelledby="lijst-kop">
+      <thead><tr>{t.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
+      <tbody id="lijst"></tbody>
+    </table>
+  </div>
+  <p class="klein">{t.planeetTip} {t.marge}</p>
+  <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'buiten-overleven']} />
+  <Bronnenlijst taal={taal} bronnen={['https://codeberg.org/astronexus/hyg', 'https://github.com/ofrohn/d3-celestial', 'https://ssd.jpl.nasa.gov/horizons/', 'https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation', 'https://www.naturalearthdata.com/']} />
+</App>
+<style>
+  .hemel { max-width: 640px; margin: 1rem auto 0; text-align: center; }
+  canvas { width: 100%; aspect-ratio: 1; display: block; touch-action: pan-y; cursor: grab; border-radius: 50%; }
+  .kijk { font-weight: 600; margin: 0 0 0.5rem; }
+  .bediening { max-width: 640px; margin: 0 auto; }
+  .tijdrij { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 8px; align-items: center; margin-top: 1rem; }
+  .tijdrij .knop { padding: 0 12px; }
+  @media (max-width: 480px) { .tijdrij { grid-template-columns: auto minmax(0, 1fr) auto; } #nu { grid-column: 1 / -1; } }
+  .knop[aria-pressed="true"] { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
+  #licht .knop { margin-top: 0.5rem; }
+</style>
+<style is:global>
+  /* Nachtscherm: alles in zwart en rood. De laag laat alleen het rode licht door; de tekst wordt eerst wit gemaakt zodat ze leesbaar blijft. */
+  html.nacht {
+    color-scheme: only dark;
+    --bg: #000; --bg-2: #000; --bg-3: #1a1a1a; --kopband: #000; --tekst: #fff; --tekst-2: #e6e6e6; --link: #fff; --merk: #fff; --merk-tekst: #000;
+    --rand: #555; --rand-sterk: #bbb; --gevaar: #fff; --waarschuwing: #fff; --info: #fff; --ok: #fff; --waarschuwing-bg: #000; --info-bg: #000; --gevaar-bg: #000;
+    --r-nood: #fff; --r-kaart: #fff; --r-voorbereiden: #fff; --r-hulp: #fff; --r-naslag: #fff;
+    background: #000;
+  }
+  html.nacht::after { content: ""; position: fixed; inset: 0; z-index: 2147483647; background: #ff2a1c; mix-blend-mode: multiply; pointer-events: none; }
+</style>
+<script>
+  import { STERREN_T } from '../../../../i18n/tools/sterren';
+  import { klant } from '../../../../i18n/klant';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { breking, dag, rond } from '../../../../lib/astronomie';
+  import { hemel, LIJNEN, magnitude, midden, opRand, projecteer, STER, STERNAMEN, VOORRANG, type Hemel, type Plek } from '../../../../lib/hemelkaart';
+  import { dagErbij, datumWaarde, klok, tijdstip } from '../../../../lib/tijd';
+  import { volgPlaats, type Plaats } from '../../../../lib/plaats';
+  import { el, fmt, id, sensorToestemming, taal, volgKompas } from '../../../../lib/tools-dom';
+  const t = STERREN_T[taal()], letters = klant().windstreken;
+  const canvas = id<HTMLCanvasElement>('kaart'), c = canvas.getContext('2d')!;
+  const moment = id<HTMLInputElement>('moment'), schuif = id<HTMLInputElement>('richting');
+  let plaats: Plaats, vast: number | null = null; // vast: gekozen tijdstip; null = nu
+  let kijk = lees<number>('sterren-kijk', 180), namen = lees<boolean>('sterren-namen', true), h: Hemel;
+  const tijd = () => vast ?? Date.now();
+  const streek = (az: number) => t.streken[Math.round(rond(az) / 45) % 8];
+
+  function tekst(s: string, x: number, y: number, kleur: string, vakken: number[][], verplicht = false, px = 12) {
+    c.font = `600 ${px}px Plex, system-ui, sans-serif`;
+    const b = c.measureText(s).width / 2 + 3, v = [x - b, y - px / 2 - 2, x + b, y + px / 2 + 2];
+    if (!verplicht && (vakken.some((w) => v[0] < w[2] && v[2] > w[0] && v[1] < w[3] && v[3] > w[1]))) return;
+    vakken.push(v);
+    c.lineWidth = 3; c.strokeStyle = '#050a14'; c.strokeText(s, x, y);
+    c.fillStyle = kleur; c.fillText(s, x, y);
+  }
+
+  let gepland = 0;
+  const plan = () => { gepland ||= requestAnimationFrame(teken); };
+  function teken() {
+    gepland = 0;
+    const maat = canvas.clientWidth, dpr = Math.min(3, devicePixelRatio || 1);
+    if (!maat || !h) return;
+    if (canvas.width !== Math.round(maat * dpr)) canvas.width = canvas.height = Math.round(maat * dpr);
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.clearRect(0, 0, maat, maat);
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    const m = maat / 2, R = m - 24, xy = (p: Plek): [number, number] => [m + p.x * R, m + p.y * R];
+    const vakken: number[][] = [];
+    c.fillStyle = '#10161d'; c.beginPath(); c.arc(m, m, m - 1, 0, 7); c.fill();
+    c.fillStyle = '#050a14'; c.beginPath(); c.arc(m, m, R, 0, 7); c.fill();
+    c.save(); c.clip();
+    // Hoogtecirkels op 30 en 60 graden.
+    c.strokeStyle = '#25303f'; c.lineWidth = 1;
+    for (const r of [1 / 3, 2 / 3]) { c.beginPath(); c.arc(m, m, R * r, 0, 7); c.stroke(); }
+    // Sterrenbeelden; stukken onder de horizon vallen buiten de cirkel weg.
+    c.strokeStyle = '#6d86a8'; c.lineWidth = 1.2;
+    for (const lijnen of Object.values(LIJNEN)) for (const l of lijnen) for (let i = 1; i < l.length; i++) {
+      const a = h.sterren[l[i - 1]], b = h.sterren[l[i]];
+      if (a.hoogte < 0 && b.hoogte < 0) continue;
+      if (a.hoogte < -25 || b.hoogte < -25) continue;
+      c.beginPath(); c.moveTo(...xy(projecteer(a, kijk))); c.lineTo(...xy(projecteer(b, kijk))); c.stroke();
+    }
+    c.fillStyle = '#fff';
+    h.sterren.forEach((s, i) => {
+      if (s.hoogte < 0) return;
+      c.beginPath(); c.arc(...xy(projecteer(s, kijk)), Math.max(0.6, (4.9 - magnitude(i)) * 0.62) * (maat > 480 ? 1.15 : 0.95), 0, 7); c.fill();
+    });
+    // Poolster, wijzers van de Steelpan en de lijn naar het noorden.
+    const pool = h.sterren[STER.Polaris];
+    if (pool.hoogte > 3) {
+      const p = xy(projecteer(pool, kijk)), n = xy(opRand(0, kijk));
+      c.strokeStyle = '#ffd257'; c.lineWidth = 2;
+      c.setLineDash([6, 5]);
+      c.beginPath(); c.moveTo(...p); c.lineTo(...n); c.stroke();
+      const merak = h.sterren[STER.Merak], dubhe = h.sterren[STER.Dubhe];
+      if (merak.hoogte > 0 && dubhe.hoogte > 0) { c.beginPath(); c.moveTo(...xy(projecteer(merak, kijk))); c.lineTo(...xy(projecteer(dubhe, kijk))); c.lineTo(...p); c.stroke(); }
+      c.setLineDash([]);
+      c.beginPath(); c.arc(...p, 8, 0, 7); c.stroke();
+      tekst(t.poolster, p[0], p[1] - 17, '#ffd257', vakken, true, 13);
+    }
+    // Zon, maan en planeten.
+    const lichamen: [string, { azimut: number; hoogte: number }, string, number][] = [
+      ...h.planeten.map((p) => [t.planeten[p.id], p.plek, '#ffab6b', 4.5] as [string, typeof p.plek, string, number]),
+      [t.maan, h.maan, '#f3efe0', 8], [t.zon, h.zon, '#ffe08a', 10],
+    ];
+    for (const [naam, plek, kleur, r] of lichamen) {
+      if (plek.hoogte < 0) continue;
+      const p = xy(projecteer(plek, kijk));
+      c.fillStyle = kleur; c.strokeStyle = '#050a14'; c.lineWidth = 1.5;
+      c.beginPath(); c.arc(...p, r, 0, 7); c.fill(); c.stroke();
+      tekst(naam, p[0], p[1] + r + 10, kleur, vakken, true);
+    }
+    if (namen) {
+      for (const b of [...VOORRANG, ...Object.keys(LIJNEN).filter((x) => !VOORRANG.includes(x))]) {
+        const p = midden(b, h, kijk);
+        if (p) tekst(t.beelden[b], ...xy(p), '#b9cbe3', vakken);
+      }
+      if (maat > 480) for (const [i, naam] of Object.entries(STERNAMEN)) {
+        const s = h.sterren[Number(i)];
+        if (Number(i) > 23 || s.hoogte < 3) continue;
+        const p = xy(projecteer(s, kijk));
+        tekst(naam, p[0], p[1] + 12, '#e9e2c8', vakken, false, 11);
+      }
+    }
+    c.restore();
+    // Horizon met windstreken.
+    c.strokeStyle = '#8b9bb0'; c.lineWidth = 2; c.beginPath(); c.arc(m, m, R, 0, 7); c.stroke();
+    letters.forEach((l, i) => {
+      const [x, y] = xy(opRand(i * 45, kijk, 1 + 12 / R));
+      c.font = `700 ${i % 2 ? 11 : 16}px Plex, system-ui, sans-serif`;
+      c.fillStyle = i === 0 ? '#ffd257' : '#e8edf2';
+      c.fillText(l, x, y);
+    });
+  }
+
+  function toonKijk() {
+    id('kijk').textContent = `${t.kijk(streek(kijk))} (${fmt(Math.round(kijk) % 360)}°)`;
+    schuif.value = String(Math.round(kijk) % 360);
+    schuif.setAttribute('aria-valuetext', t.kijk(streek(kijk)));
+    plan();
+  }
+  function draai(g: number, onthoud = true) { kijk = rond(g); if (onthoud) bewaar('sterren-kijk', Math.round(kijk)); toonKijk(); }
+
+  function reken() {
+    const ms = tijd();
+    h = hemel(ms, plaats.lat, plaats.lon);
+    const k = klok(ms, plaats.tz);
+    if (document.activeElement !== moment) moment.value = `${datumWaarde(k)}T${String(k.uur).padStart(2, '0')}:${String(k.minuut).padStart(2, '0')}`;
+    const melding = id('licht');
+    melding.hidden = h.zon.hoogte < -6;
+    melding.querySelector('span')!.textContent = h.zon.hoogte > -0.8333 ? t.zonOp : t.schemer;
+
+    const pool = h.sterren[STER.Polaris];
+    const zuid = plaats.lat < 5;
+    id('noordelijk').hidden = zuid; id('zuidelijk').hidden = !zuid;
+    const waar = (naam: string, i: number) => h.sterren[i].hoogte > 3 ? [el('li', t.waar(naam, streek(h.sterren[i].azimut).replace(/^(le |l')/, taal() === 'fr' ? '$1' : ''), fmt(h.sterren[i].hoogte)))] : [];
+    if (zuid) id('waar-zuid').replaceChildren(...waar(t.kruis, STER.Acrux));
+    else {
+      id('waar').replaceChildren(...waar(t.steelpan, STER.Dubhe), ...waar(t.cas, STER.Schedar));
+      id('hoog').textContent = t.hoog(fmt(pool.hoogte), fmt(Math.max(1, Math.round(pool.hoogte / 10))));
+    }
+
+    const rijen: HTMLElement[] = [];
+    const groep = (naam: string, items: [string, { azimut: number; hoogte: number }][]) => {
+      const boven = items.filter(([, p]) => p.hoogte > 0);
+      if (!boven.length) return;
+      const kop = el('tr'), kh = el('th', naam); kh.colSpan = 3; kh.scope = 'colgroup'; kh.className = 'klein'; kop.append(kh); rijen.push(kop);
+      for (const [n, p] of boven) {
+        const tr = el('tr'), th = el('th', n); th.scope = 'row';
+        tr.append(th, el('td', `${letters[Math.round(p.azimut / 45) % 8]} (${fmt(Math.round(p.azimut) % 360)}°)`), el('td', `${fmt(p.hoogte + breking(p.hoogte))}°`));
+        rijen.push(tr);
+      }
+    };
+    groep(t.zm, [[t.zon, h.zon], [t.maan, h.maan], ...h.planeten.map((p) => [t.planeten[p.id], p.plek] as [string, typeof p.plek])]);
+    groep(t.helder, [[t.poolster, pool], ...Object.entries(STERNAMEN).filter(([i]) => Number(i) <= 23).map(([i, n]) => [n, h.sterren[Number(i)]] as [string, typeof pool])]);
+    if (!rijen.length) { const tr = el('tr'), td = el('td', t.geen); td.colSpan = 3; tr.append(td); rijen.push(tr); }
+    id('lijst').replaceChildren(...rijen);
+    toonKijk();
+  }
+
+  // Knoppen
+  id('streken').append(...[0, 2, 4, 6].map((i) => {
+    const b = el('button', letters[i], 'knop'); b.type = 'button'; b.setAttribute('aria-label', t.kijk(t.streken[i]));
+    b.addEventListener('click', () => { kompasUit(); draai(i * 45); });
+    return b;
+  }));
+  schuif.addEventListener('input', () => { kompasUit(); draai(Number(schuif.value)); });
+  id('vroeger').addEventListener('click', () => { vast = tijd() - 3600000; reken(); });
+  id('later').addEventListener('click', () => { vast = tijd() + 3600000; reken(); });
+  id('nu').addEventListener('click', () => { vast = null; moment.blur(); reken(); });
+  moment.addEventListener('change', () => {
+    const m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(moment.value);
+    if (m) { vast = tijdstip(+m[1], +m[2], +m[3], +m[4], +m[5], plaats.tz); reken(); }
+  });
+  // Eerstvolgende moment waarop het donker genoeg is: einde van de nautische schemering, anders zo donker als het wordt.
+  id('donker').addEventListener('click', () => {
+    const nu = tijd(), k = klok(nu, plaats.tz);
+    for (let i = 0; i < 2; i++) {
+      const g = dag(...dagErbij(k.jaar, k.maand, k.dag, i), plaats.tz, plaats.lat, plaats.lon);
+      const o = [g.nautisch, g.burgerlijk, g.zon].flatMap((x) => x.overgangen.filter((y) => y.soort === 'onder' && y.ms > nu).slice(0, 1))[0];
+      if (o) { vast = o.ms + 60000; reken(); return; }
+    }
+    vast = tijdstip(k.jaar, k.maand, k.dag, 23, 59, plaats.tz); reken();
+  });
+
+  // Slepen: opzij draait de kaart; op en neer blijft de pagina scrollen.
+  let vorigeX: number | null = null;
+  canvas.addEventListener('pointerdown', (e) => { vorigeX = e.clientX; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointermove', (e) => {
+    if (vorigeX === null) return;
+    kompasUit();
+    draai(kijk - ((e.clientX - vorigeX) / (canvas.clientWidth / 2)) * 57.3);
+    vorigeX = e.clientX;
+  });
+  for (const s of ['pointerup', 'pointercancel'] as const) canvas.addEventListener(s, () => { vorigeX = null; });
+
+  // Kompas
+  let stop: (() => void) | null = null;
+  const kompasKnop = id<HTMLButtonElement>('kompas');
+  function kompasUit() { stop?.(); stop = null; kompasKnop.setAttribute('aria-pressed', 'false'); kompasKnop.textContent = t.kompasAan; id('kijk').setAttribute('aria-live', 'polite'); }
+  kompasKnop.addEventListener('click', async () => {
+    if (stop) return kompasUit();
+    const fout = id('kompas-fout'); fout.textContent = '';
+    if (!(await sensorToestemming())) { fout.textContent = t.kompasGeen; return; }
+    let gezien = false;
+    id('kijk').setAttribute('aria-live', 'off');
+    stop = volgKompas((g) => { gezien = true; draai(kijk + (((g - kijk + 540) % 360) - 180) * 0.25, false); });
+    kompasKnop.setAttribute('aria-pressed', 'true'); kompasKnop.textContent = t.kompasUit;
+    setTimeout(() => { if (!gezien && stop) { kompasUit(); fout.textContent = t.kompasGeen; } }, 2500);
+  });
+
+  const nachtKnop = id<HTMLButtonElement>('nacht');
+  const zetNacht = (aan: boolean) => { document.documentElement.classList.toggle('nacht', aan); nachtKnop.setAttribute('aria-pressed', String(aan)); nachtKnop.textContent = aan ? t.nachtUit : t.nacht; bewaar('sterren-nacht', aan); };
+  nachtKnop.addEventListener('click', () => zetNacht(!document.documentElement.classList.contains('nacht')));
+  zetNacht(lees<boolean>('sterren-nacht', false));
+  const namenKnop = id<HTMLButtonElement>('namen');
+  namenKnop.setAttribute('aria-pressed', String(namen));
+  namenKnop.addEventListener('click', () => { namen = !namen; bewaar('sterren-namen', namen); namenKnop.setAttribute('aria-pressed', String(namen)); plan(); });
+
+  new ResizeObserver(plan).observe(canvas);
+  document.fonts?.ready.then(plan);
+  volgPlaats((p) => { plaats = p; reken(); });
+  setInterval(() => { if (!document.hidden && vast === null) reken(); }, 20000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && vast === null) reken(); });
+</script>

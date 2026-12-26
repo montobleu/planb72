@@ -1,0 +1,256 @@
+---
+import App from '../../../../layouts/App.astro';
+import PlaatsKeuze from '../../../../components/PlaatsKeuze.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { ZON } from '../../../../i18n/tools/zon-en-maan';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = ZON[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <PlaatsKeuze taal={taal} />
+  <div class="datumrij niet-afdrukken">
+    <button class="knop" type="button" id="vorige" aria-label={t.vorige}>‹</button>
+    <div><label for="datum" class="sr-only">{t.dag}</label><input id="datum" type="date" min="1950-01-01" max="2100-12-31" /></div>
+    <button class="knop" type="button" id="volgende" aria-label={t.volgende}>›</button>
+    <button class="knop" type="button" id="vandaag">{t.vandaag}</button>
+  </div>
+  <p id="dagnaam" class="dagnaam" aria-live="polite"></p>
+
+  <div id="nu" class="uitkomst" hidden>
+    <p class="boventitel">{t.nuTitel}</p>
+    <p class="groot" id="nu-groot"></p>
+    <p id="nu-uitleg"></p>
+  </div>
+
+  <h2 id="tijden-kop">{t.tijdenTitel}</h2>
+  <div class="balk" id="balk" aria-hidden="true"><span id="balk-nu" hidden></span></div>
+  <div class="uren klein" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+  <div class="tabel-wrap">
+    <table class="waarden cijfers" aria-labelledby="tijden-kop">
+      <thead><tr>{t.kop.map((k) => k ? <th scope="col">{k}</th> : <td></td>)}</tr></thead>
+      <tbody id="tijden"></tbody>
+    </table>
+  </div>
+  <p class="klein">{t.marge}</p>
+  <dl class="schemering">{t.schemeringUitleg.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
+
+  <h2>{t.noordTitel}</h2>
+  <div class="noord">
+    <svg id="roos" viewBox="-110 -110 220 220" width="200" height="200" role="img" aria-label={t.roos}>
+      <circle r="86" fill="none" stroke="var(--rand-sterk)" stroke-width="2" />
+      <path d="M0-86V-66M0 86V66M-86 0H-66M86 0H66" stroke="var(--rand-sterk)" stroke-width="2" />
+      <path d="M0-60 9 0H-9Z" fill="var(--gevaar)" /><path d="M0 60 9 0H-9Z" fill="var(--tekst-2)" />
+      <g id="roos-letters" font-size="18" font-weight="700" text-anchor="middle" fill="var(--tekst)"></g>
+      <g id="roos-zon" style="display:none"><circle cy="-66" r="10" fill="var(--waarschuwing)" stroke="var(--bg)" stroke-width="2" /></g>
+    </svg>
+    <div>
+      <p id="noord-1"></p>
+      <p id="noord-2"><strong></strong></p>
+      <p id="noord-3"></p>
+      <p class="klein">{t.noordHand}</p>
+      <p class="knoppen dicht"><a class="knop" href={pad(taal, '/app/sterren/')}>{t.sterren}</a><a class="knop" href={pad(taal, '/app/kompas/')}>{t.kompas}</a></p>
+    </div>
+  </div>
+
+  <h2>{t.maanTitel}</h2>
+  <div class="maan">
+    <svg viewBox="-52 -52 104 104" width="104" height="104" aria-hidden="true"><circle r="50" fill="#2b333b" stroke="var(--rand-sterk)" /><path id="maan-licht" fill="#f3efe0" /></svg>
+    <div><p class="groot" id="maan-naam"></p><p id="maan-deel"></p></div>
+  </div>
+  <h3>{t.komende}</h3>
+  <ul id="fasen"></ul>
+  <p>{t.maanUitleg}</p>
+
+  <h2 id="week-kop">{t.weekTitel}</h2>
+  <div class="tabel-wrap" tabindex="0" role="region" aria-labelledby="week-kop">
+    <table class="cijfers"><thead><tr>{t.weekKop.map((k) => <th scope="col">{k}</th>)}</tr></thead><tbody id="week"></tbody></table>
+  </div>
+  <div class="knoppen"><button class="knop" type="button" id="afdrukken">{t.afdrukken}</button></div>
+  <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'licht-en-energie', 'weer-en-terrein']} />
+  <Bronnenlijst taal={taal} bronnen={['https://gml.noaa.gov/grad/solcalc/calcdetails.html', 'https://aa.usno.navy.mil/faq/RST_defs', 'https://www.naturalearthdata.com/']} />
+</App>
+<style>
+  .datumrij { display: grid; grid-template-columns: 48px minmax(0, 14rem) 48px auto; gap: 8px; align-items: center; justify-content: start; margin: 1rem 0 0; }
+  .datumrij .knop { padding: 0 14px; }
+  @media (max-width: 420px) { .datumrij { grid-template-columns: 48px minmax(0, 1fr) 48px; } #vandaag { grid-column: 1 / -1; } }
+  .dagnaam { font-size: 1.2rem; font-weight: 600; margin: 0.75rem 0 0; }
+  .dagnaam::first-letter { text-transform: uppercase; }
+  .balk { position: relative; height: 34px; border: 1px solid var(--rand-sterk); border-radius: var(--radius); overflow: hidden; print-color-adjust: exact; }
+  #balk-nu { position: absolute; inset-block: 0; width: 4px; margin-left: -2px; background: #e02020; outline: 1px solid #fff; }
+  .uren { display: flex; justify-content: space-between; }
+  .schemering { display: grid; grid-template-columns: minmax(7rem, auto) 1fr; gap: 6px 14px; font-size: 0.95rem; }
+  .schemering dt { font-weight: 600; } .schemering dd { margin: 0; }
+  #tijden :global(td) { white-space: pre-line; }
+  .noord, .maan { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+  .noord p, .maan p { margin: 0.4rem 0; }
+  @media (max-width: 520px) { .noord { grid-template-columns: 1fr; justify-items: center; } .noord > div { width: 100%; } }
+  #noord-2:has(strong:empty) { display: none; }
+  #noord-2 strong { font-size: 1.15rem; }
+</style>
+<script>
+  import { ZON } from '../../../../i18n/tools/zon-en-maan';
+  import { klant, locale } from '../../../../i18n/klant';
+  import { breking, dag, maanfase, maanVerlicht, volgendeFasen, zonHorizon, type Dag, type Drempel } from '../../../../lib/astronomie';
+  import { dagErbij, datumWaarde, klok, tijdstip, uurMinuut } from '../../../../lib/tijd';
+  import { volgPlaats, type Plaats } from '../../../../lib/plaats';
+  import { el, fmt, id, taal } from '../../../../lib/tools-dom';
+  const t = ZON[taal()];
+  const streken = klant().windstreken;
+  const streek = (az: number) => streken[Math.round(az / 45) % 8];
+  const datum = id<HTMLInputElement>('datum');
+  let plaats: Plaats;
+  let volgtVandaag = true;
+
+  const letters = id('roos-letters');
+  [0, 2, 4, 6].forEach((i) => {
+    const x = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    const h = (i * 45 * Math.PI) / 180;
+    x.setAttribute('x', String(Math.sin(h) * 99)); x.setAttribute('y', String(-Math.cos(h) * 99 + 6));
+    x.textContent = streken[i]; letters.append(x);
+  });
+
+  const cache = new Map<string, Dag>();
+  function gegevens(d: [number, number, number]): Dag {
+    const k = [...d, plaats.lat, plaats.lon, plaats.tz].join();
+    if (!cache.has(k)) { if (cache.size > 60) cache.clear(); cache.set(k, dag(...d, plaats.tz, plaats.lat, plaats.lon)); }
+    return cache.get(k)!;
+  }
+  const uur = (ms: number) => uurMinuut(ms, plaats.tz);
+  const duur = (ms: number) => { const m = Math.round(ms / 60000); return t.duur(Math.floor(m / 60), m % 60); };
+  const vandaag = (): [number, number, number] => { const k = klok(Date.now(), plaats.tz); return [k.jaar, k.maand, k.dag]; };
+  const gekozenDag = (): [number, number, number] => {
+    const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(datum.value);
+    return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : vandaag();
+  };
+  const kalender = (d: [number, number, number], o: Intl.DateTimeFormatOptions) => new Date(Date.UTC(d[0], d[1] - 1, d[2])).toLocaleDateString(locale(), { ...o, timeZone: 'UTC' });
+  const tijden = (d: Drempel, soort: 'op' | 'onder') => d.overgangen.filter((o) => o.soort === soort);
+
+  /** Eerstvolgende overgang na een tijdstip, hoogstens drie dagen vooruit. */
+  function volgende(wat: 'zon' | 'burgerlijk', soort: 'op' | 'onder', na: number): number | null {
+    const v = vandaag();
+    for (let i = 0; i < 4; i++) {
+      const o = tijden(gegevens(dagErbij(...v, i))[wat], soort).find((x) => x.ms > na);
+      if (o) return o.ms;
+    }
+    return null;
+  }
+
+  function toonNu() {
+    const isVandaag = gekozenDag().join() === vandaag().join();
+    id('nu').hidden = !isVandaag;
+    const nu = Date.now(), h = zonHorizon(nu, plaats.lat, plaats.lon);
+    const g = gegevens(gekozenDag());
+    id('balk-nu').hidden = !isVandaag;
+    id('balk-nu').style.left = `${((nu - g.begin) / (g.eind - g.begin)) * 100}%`;
+
+    const groot = id('nu-groot'), uitleg = id('nu-uitleg');
+    if (h.hoogte >= -0.8333) {
+      const onder = volgende('zon', 'onder', nu);
+      if (onder === null) { groot.textContent = t.pooldag; uitleg.textContent = ''; }
+      else {
+        const donker = volgende('burgerlijk', 'onder', nu), op = volgende('zon', 'op', onder);
+        groot.textContent = t.nogLicht(duur(onder - nu));
+        uitleg.textContent = donker && (!op || donker < op) ? t.onderOm(uur(onder), uur(donker)) : t.onderOmPool(uur(onder));
+      }
+    } else {
+      const op = volgende('zon', 'op', nu), licht = volgende('burgerlijk', 'op', nu), donker = volgende('burgerlijk', 'onder', nu);
+      if (op === null) { groot.textContent = t.poolnacht; uitleg.textContent = t.poolnachtUitleg; }
+      else {
+        const avond = h.hoogte >= -6 && donker !== null && donker < op;
+        groot.textContent = avond ? t.schemer(duur(donker! - nu)) : t.nogDonker(duur(op - nu));
+        uitleg.textContent = licht && licht < op ? t.opOm(uur(op), uur(licht)) : h.hoogte >= -6 ? t.opOmPool(uur(op)) : '';
+      }
+    }
+
+    // Het noorden met de zon.
+    const boven = h.hoogte > -0.8333, az = Math.round(h.azimut) % 360;
+    id('roos-zon').style.display = boven ? '' : 'none';
+    id('roos-zon').setAttribute('transform', `rotate(${h.azimut})`);
+    const n2 = id('noord-2').querySelector('strong')!;
+    if (boven) {
+      const draai = az > 180 ? 360 - az : az;
+      id('noord-1').textContent = t.noordZon(fmt(az), streek(az), fmt(Math.max(0, h.hoogte + breking(h.hoogte))));
+      n2.textContent = draai < 5 ? t.noordRecht : draai > 175 ? t.zuidRecht : t.noordDraai(fmt(draai), az > 180 ? 'rechts' : 'links');
+      const schaduw = (az + 180) % 360;
+      id('noord-3').textContent = t.noordSchaduw(fmt(schaduw), streek(schaduw));
+    } else { id('noord-1').textContent = t.noordOnder; n2.textContent = ''; id('noord-3').textContent = ''; }
+  }
+
+  function rij(naam: string, begin: string, einde: string, breed = false) {
+    const tr = el('tr'), th = el('th', naam); th.scope = 'row'; th.style.whiteSpace = 'normal';
+    const a = el('td', begin);
+    if (breed) { a.colSpan = 2; tr.append(th, a); } else tr.append(th, a, el('td', einde));
+    return tr;
+  }
+
+  function toon() {
+    const d = gekozenDag(), g = gegevens(d);
+    id('dagnaam').textContent = kalender(d, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    const metRichting = (x: Drempel, s: 'op' | 'onder', leeg: string) => tijden(x, s).map((o) => `${uur(o.ms)}\n${t.richting(fmt(o.azimut), streek(o.azimut))}`).join('\n') || leeg;
+    const kaal = (x: Drempel, s: 'op' | 'onder', leeg: string) => tijden(x, s).map((o) => uur(o.ms)).join(', ') || leeg;
+    const schemer = (naam: string, x: Drempel) =>
+      x.altijd === 'onder' ? rij(naam, t.nietZo, '', true) : x.altijd === 'boven' ? rij(naam, g.zon.altijd === 'boven' ? t.geen : t.heleNacht, '', true) : rij(naam, kaal(x, 'op', '–'), kaal(x, 'onder', '–'));
+    const lichaam = (naam: string, x: Drempel) =>
+      x.altijd ? rij(naam, x.altijd === 'boven' ? t.heleDag : t.nooit, '', true) : rij(naam, metRichting(x, 'op', '–'), metRichting(x, 'onder', '–'));
+    id('tijden').replaceChildren(
+      lichaam(t.zon, g.zon), schemer(t.burgerlijk, g.burgerlijk), schemer(t.nautisch, g.nautisch), schemer(t.astronomisch, g.astronomisch),
+      rij(t.middag, g.middag.hoogte > -0.8333 ? t.middagWaarde(uur(g.middag.ms), fmt(g.middag.hoogte)) : `${uur(g.middag.ms)}`, '', true),
+      rij(t.daglengte, duur(g.daglengte), '', true), lichaam(t.maan, g.maan),
+    );
+
+    // Balk van 24 uur: nacht, schemering, dag.
+    const kleuren = ['#0a1220', '#16264a', '#2c4a86', '#6f8fc4', '#ffe08a'];
+    const niveau = (ms: number) => { const h = zonHorizon(ms, plaats.lat, plaats.lon).hoogte; return h >= -0.8333 ? 4 : h >= -6 ? 3 : h >= -12 ? 2 : h >= -18 ? 1 : 0; };
+    const grenzen = [g.zon, g.burgerlijk, g.nautisch, g.astronomisch].flatMap((x) => x.overgangen.map((o) => o.ms)).sort((a, b) => a - b);
+    const punten = [g.begin, ...grenzen, g.eind], pct = (ms: number) => (((ms - g.begin) / (g.eind - g.begin)) * 100).toFixed(2);
+    id('balk').style.background = `linear-gradient(90deg, ${punten.slice(1).map((e, i) => { const k = kleuren[niveau((punten[i] + e) / 2)]; return `${k} ${pct(punten[i])}% ${pct(e)}%`; }).join(', ')})`;
+
+    // Maan om 12 uur, of nu als het vandaag is.
+    const moment = d.join() === vandaag().join() ? Date.now() : tijdstip(...d, 12, 0, plaats.tz);
+    const hoek = maanfase(moment), deel = maanVerlicht(moment);
+    const hoofd = volgendeFasen(g.begin - 1000, 1)[0];
+    const naam = hoofd.ms < g.eind ? hoofd.kwartier * 2 : Math.floor(hoek / 90) * 2 + 1;
+    id('maan-naam').textContent = t.fasen[naam];
+    id('maan-deel').textContent = t.verlicht(fmt(deel * 100));
+    // Verlichte helft (rechts bij wassende maan, gezien vanaf het noordelijk halfrond) plus of min een halve ellips.
+    const wassend = hoek < 180, rx = Math.abs(1 - 2 * deel) * 50;
+    const pad = `M0-50A50 50 0 0 1 0 50A${rx} 50 0 0 ${deel > 0.5 ? 1 : 0} 0-50Z`;
+    const licht = document.getElementById('maan-licht')!;
+    licht.setAttribute('d', pad);
+    licht.setAttribute('transform', wassend === plaats.lat >= 0 ? '' : 'scale(-1 1)');
+    id('fasen').replaceChildren(...volgendeFasen(g.begin, 4).map((f) => {
+      const k = klok(f.ms, plaats.tz);
+      return el('li', `${t.fasen[f.kwartier * 2]}: ${kalender([k.jaar, k.maand, k.dag], { weekday: 'short', day: 'numeric', month: 'long' })}, ${uur(f.ms)}`);
+    }));
+
+    id('week').replaceChildren(...Array.from({ length: 7 }, (_, i) => {
+      const x = dagErbij(...d, i), w = gegevens(x), tr = el('tr');
+      const th = el('th', kalender(x, { weekday: 'short', day: 'numeric', month: 'short' })); th.scope = 'row';
+      const zonLeeg = w.zon.altijd === 'boven' ? t.nietOnder : w.zon.altijd === 'onder' ? t.nooit : '–', maanLeeg = w.maan.altijd === 'boven' ? t.nietOnder : w.maan.altijd === 'onder' ? t.nooit : '–';
+      tr.append(th, ...[kaal(w.zon, 'op', zonLeeg), kaal(w.zon, 'onder', zonLeeg), duur(w.daglengte), kaal(w.maan, 'op', maanLeeg), kaal(w.maan, 'onder', maanLeeg), `${fmt(maanVerlicht(tijdstip(...x, 12, 0, plaats.tz)) * 100)} %`].map((c) => el('td', c)));
+      return tr;
+    }));
+    toonNu();
+  }
+
+  function naar(d: [number, number, number]) {
+    datum.value = datumWaarde({ jaar: d[0], maand: d[1], dag: d[2] });
+    volgtVandaag = d.join() === vandaag().join();
+    toon();
+  }
+  id('vorige').addEventListener('click', () => naar(dagErbij(...gekozenDag(), -1)));
+  id('volgende').addEventListener('click', () => naar(dagErbij(...gekozenDag(), 1)));
+  id('vandaag').addEventListener('click', () => naar(vandaag()));
+  datum.addEventListener('change', () => { if (datum.value) naar(gekozenDag()); });
+  id('afdrukken').addEventListener('click', () => print());
+  volgPlaats((p) => { plaats = p; naar(volgtVandaag ? vandaag() : gekozenDag()); });
+  // Elke halve minuut bijwerken; na middernacht schuift de dag mee.
+  setInterval(() => { if (document.hidden) return; if (volgtVandaag && gekozenDag().join() !== vandaag().join()) naar(vandaag()); else toonNu(); }, 30000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) toonNu(); });
+</script>

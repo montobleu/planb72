@@ -52,6 +52,9 @@ test('meten en schatten', () => {
   bijna(passenNaarMeter(260, 130), 200, 1e-9);
   assert.deepEqual([helling(0, 0).totaal, helling(30, 0).lang, helling(120, 0).lang].map(Math.round), [0, 30, 60]);
   bijna(helling(0, 25).totaal, 25, 1e-9);
+  bijna(helling(90, 0).kant, 0, 1e-9);
+  bijna(helling(0, 90).kant, 0, 1e-9);
+  bijna(Math.abs(helling(80, 90).kant), 10, 1e-9);
   bijna(Math.abs(helling(0, 25).kort), 25, 1e-9);
 });
 

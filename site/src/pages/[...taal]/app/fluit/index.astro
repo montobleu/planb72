@@ -1,0 +1,114 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { FLUIT } from '../../../../i18n/tools/fluit';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import type { Klank, Ritme } from '../../../../lib/geluidssignaal';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = FLUIT[taal];
+const ritmes: Ritme[] = ['drie', 'alpen', 'sos', 'antwoord'], klanken: Klank[] = ['fluit', 'sirene'];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <p class="melding">{t.echt}</p>
+  <p class="melding waarschuwing" id="batterij" role="status" hidden></p>
+  <form>
+    <fieldset class="keuzerij"><legend class="label">{t.ritme}</legend><div>
+      {ritmes.map((r, i) => <label><input type="radio" name="ritme" value={r} checked={i === 0} aria-describedby="ritme-uitleg" />{t.ritmes[r][0]}</label>)}
+    </div></fieldset>
+    <p class="hint" id="ritme-uitleg">{t.ritmes.drie[1]}</p>
+    <fieldset class="keuzerij"><legend class="label">{t.klank}</legend><div>
+      {klanken.map((k, i) => <label><input type="radio" name="klank" value={k} checked={i === 0} />{t.klanken[k]}</label>)}
+    </div></fieldset>
+    <label for="volume">{t.volume}</label>
+    <input type="range" id="volume" min="5" max="100" step="5" value="80" aria-describedby="volume-uitleg" />
+    <p class="hint" id="volume-uitleg">{t.volumeUitleg}</p>
+  </form>
+  <p>{t.oor}</p>
+  <button class="knop hoofd reuzenknop" type="button" id="knop">{t.start}</button>
+  <p class="groot stand" id="stand" hidden></p>
+  <p id="bij" role="status"></p>
+
+  <h2>{t.tipsTitel}</h2>
+  <ul>{t.tips.map((x) => <li>{x}</li>)}</ul>
+  <h2>{t.batterijTitel}</h2>
+  <p>{t.batterijUitleg}</p>
+  <p class="knoppen"><a class="knop" href={pad(taal, '/app/signalen/')}>{t.licht}</a></p>
+  <GidsLinks taal={taal} ids={['signalen-en-noodcodes', 'noodoproep', 'buiten-overleven']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83',
+    'https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf',
+    'https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf',
+  ]} />
+</App>
+<style>
+  .stand { text-align: center; min-height: 2.4em; }
+</style>
+<script>
+  import { FLUIT } from '../../../../i18n/tools/fluit';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { cyclus, stand, vul, type Klank, type Ritme } from '../../../../lib/geluidssignaal';
+  import { fmt, gekozen, id, kies, nietVerzenden, taal, Wakker } from '../../../../lib/tools-dom';
+  const t = FLUIT[taal()], knop = id<HTMLButtonElement>('knop'), volume = id<HTMLInputElement>('volume'), wakker = new Wakker();
+  const HZ = 16000; // genoeg voor 3 kHz met boventoon, en klein in het geheugen
+  let ctx: AudioContext | null = null, bron: AudioBufferSourceNode | null = null, sterkte: GainNode | null = null, begin = 0, tikker = 0;
+  const v = () => (Number(volume.value) / 100) ** 2; // gehoor is niet lineair
+
+  async function start() {
+    const c = cyclus(gekozen('ritme') as Ritme);
+    try {
+      const AC = window.AudioContext ?? (window as any).webkitAudioContext;
+      ctx ??= new AC() as AudioContext;
+      // Op iPhone: ook hoorbaar met de stille stand aan.
+      const sessie = (navigator as any).audioSession; if (sessie) sessie.type = 'playback';
+      await ctx.resume();
+      const buffer = ctx.createBuffer(1, Math.round(c.lengte * HZ), HZ);
+      vul(buffer.getChannelData(0), HZ, c, gekozen('klank') as Klank);
+      bron?.stop();
+      bron = ctx.createBufferSource(); bron.buffer = buffer; bron.loop = true;
+      sterkte = ctx.createGain(); sterkte.gain.value = v();
+      bron.connect(sterkte).connect(ctx.destination);
+      begin = ctx.currentTime + 0.05;
+      bron.start(begin);
+    } catch { id('bij').textContent = t.fout; bron = null; return; }
+    knop.textContent = t.stop; knop.classList.add('bezig');
+    id('stand').hidden = false;
+    const toon = () => {
+      if (!ctx) return;
+      if (ctx.state !== 'running') { id('stand').textContent = t.onderbroken; return; }
+      const s = stand(c, Math.max(0, ctx.currentTime - begin));
+      const sos = gekozen('ritme') === 'sos';
+      id('stand').textContent = !s.aan && s.rest > 1.5 ? t.stil(fmt(Math.ceil(s.rest))) : sos ? 'SOS' : t.bezig(fmt(Math.max(1, s.nummer)), fmt(c.stukken.length));
+    };
+    clearInterval(tikker); toon(); tikker = window.setInterval(toon, 200);
+    id('bij').textContent = `${(await wakker.aan()) ? t.wakker : t.geenWakker} ${t.luister}`;
+  }
+  function stop() {
+    bron?.stop(); bron = null; clearInterval(tikker); wakker.uit(); ctx?.suspend();
+    knop.textContent = t.start; knop.classList.remove('bezig');
+    id('stand').hidden = true; id('bij').textContent = '';
+  }
+  knop.addEventListener('click', () => (bron ? stop() : start()));
+  addEventListener('pagehide', stop);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && bron && ctx?.state !== 'running') ctx?.resume(); });
+  volume.addEventListener('input', () => { bewaar('fluit-volume', Number(volume.value)); if (sterkte && ctx) sterkte.gain.setTargetAtTime(v(), ctx.currentTime, 0.02); });
+  volume.value = String(lees<number>('fluit-volume', 80));
+  const wissel = () => { id('ritme-uitleg').textContent = t.ritmes[gekozen('ritme') as Ritme][1]; bewaar('fluit', [gekozen('ritme'), gekozen('klank')]); if (bron) start(); };
+  document.querySelectorAll('input[type="radio"]').forEach((r) => r.addEventListener('change', wissel));
+  const oud = lees<string[]>('fluit', []);
+  // Het antwoordsignaal nooit als beginstand: dat zou een noodsignaal verkeerd weergeven.
+  if (oud[0] && oud[0] !== 'antwoord') kies('ritme', oud[0]);
+  if (oud[1]) kies('klank', oud[1]);
+  id('ritme-uitleg').textContent = t.ritmes[gekozen('ritme') as Ritme][1];
+  nietVerzenden();
+
+  // Batterij (niet in elke browser beschikbaar).
+  (navigator as any).getBattery?.().then((b: any) => {
+    const toon = () => { const laag = !b.charging && b.level <= 0.3; id('batterij').hidden = !laag; if (laag) id('batterij').textContent = t.batterij(fmt(b.level * 100)); };
+    toon(); b.addEventListener('levelchange', toon); b.addEventListener('chargingchange', toon);
+  }).catch(() => {});
+</script>

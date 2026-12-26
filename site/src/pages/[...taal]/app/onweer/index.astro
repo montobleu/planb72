@@ -1,0 +1,113 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { ONWEER } from '../../../../i18n/tools/onweer';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = ONWEER[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <button class="knop hoofd reuzenknop" type="button" id="tik">{t.bliksem}</button>
+  <p class="groot teller" id="teller" aria-hidden="true" hidden></p>
+  <div class="knoppen dicht"><button class="knop" type="button" id="annuleer" hidden>{t.annuleer}</button></div>
+  <div id="uitkomst" class="uitkomst" role="status" hidden></div>
+
+  <div id="klok" class="uitkomst" hidden>
+    <p class="boventitel">{t.klokTitel}</p>
+    <p class="groot" id="klok-groot"></p>
+    <p id="klok-uitleg"></p>
+    <button class="knop" type="button" id="opnieuw">{t.opnieuw}</button>
+  </div>
+
+  <h2>{t.regelTitel}</h2>
+  <ul>{t.regels.map((r) => <li>{r}</li>)}</ul>
+  <p>{t.geenDonder}</p>
+  <h2>{t.doeTitel}</h2>
+  <ul>{t.doe.map((r) => <li>{r}</li>)}</ul>
+
+  <h2 id="lijst-kop">{t.lijst}</h2>
+  <p id="geen" class="dempen">{t.geen}</p>
+  <table class="waarden" id="tabel" aria-labelledby="lijst-kop" hidden>
+    <thead><tr>{t.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead><tbody id="lijst"></tbody>
+  </table>
+  <div class="knoppen dicht"><button class="knop" type="button" id="wis" hidden>{t.wis}</button></div>
+  <p class="klein">{t.reken}</p>
+  <GidsLinks taal={taal} ids={['weer-en-terrein', 'gevaren-in-de-natuur']} />
+  <Bronnenlijst taal={taal} bronnen={['https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/hoe-bescherm-ik-me-tegen-bliksem', 'https://www.nps.gov/grca/planyourvisit/lightning-danger.htm', 'https://cdn.knmi.nl/knmi/pdf/bibliotheek/weerbrochures/FS_Onweer.pdf']} />
+</App>
+<style>
+  .teller { text-align: center; }
+</style>
+<script>
+  import { ONWEER } from '../../../../i18n/tools/onweer';
+  import { locale } from '../../../../i18n/klant';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { BINNEN_MS, onweerAfstand, onweerTrend, type Meting } from '../../../../lib/weer';
+  import { el, fmt, id, taal, Wakker } from '../../../../lib/tools-dom';
+  const t = ONWEER[taal()], tik = id<HTMLButtonElement>('tik'), wakker = new Wakker();
+  // Metingen van een vorig onweer (meer dan zes uur oud) tellen niet mee.
+  let metingen = lees<Meting[]>('onweer', []).filter((m) => Date.now() - m.ms < 6 * 3600000);
+  let donder = lees<number>('onweer-donder', 0), start = 0, tikker = 0;
+  const uur = (ms: number) => new Date(ms).toLocaleTimeString(locale(), { hour: '2-digit', minute: '2-digit' });
+
+  function stopTellen() {
+    start = 0; clearInterval(tikker); wakker.uit();
+    tik.textContent = t.bliksem; tik.classList.remove('bezig');
+    id('teller').hidden = id('annuleer').hidden = true;
+  }
+  function toonUitkomst(m: Meting | undefined, trend = true) {
+    const u = id('uitkomst'); u.hidden = !m;
+    if (!m) return;
+    const niveau = m.s <= 10 ? 4 : m.s <= 30 ? 3 : 2;
+    u.className = `uitkomst niveau-${niveau}`;
+    const r = trend ? onweerTrend(metingen) : null;
+    u.replaceChildren(el('p', t.afstand(fmt(onweerAfstand(m.s), m.s < 30 ? 1 : 0)), 'groot'), el('p', niveau === 4 ? t.gevaar : niveau === 3 ? t.binnen : t.verder), ...(r ? [el('p', t.trend[r])] : []), el('p', t.tel(fmt(m.s, 1)), 'klein'));
+  }
+  function toonLijst() {
+    id('tabel').hidden = id('wis').hidden = !metingen.length; id('geen').hidden = !!metingen.length;
+    id('lijst').replaceChildren(...[...metingen].reverse().map((m) => { const tr = el('tr'); tr.append(el('td', uur(m.ms)), el('td', fmt(m.s, 1)), el('td', `${fmt(onweerAfstand(m.s), 1)} km`)); return tr; }));
+  }
+  function toonKlok() {
+    const rest = donder + BINNEN_MS - Date.now();
+    id('klok').hidden = !donder || rest < -BINNEN_MS;
+    const min = Math.ceil(rest / 60000);
+    id('klok').className = `uitkomst niveau-${rest > 0 ? 2 : 1}`;
+    id('klok-groot').textContent = rest > 0 ? t.klok(`${min} min`) : t.klokKlaar;
+    id('klok-uitleg').textContent = rest > 0 ? `${t.klokTot(uur(donder + BINNEN_MS))} ${t.klokUitleg}` : t.klokKlaarUitleg;
+  }
+  function hoorDonder() { donder = Date.now(); bewaar('onweer-donder', donder); toonKlok(); }
+
+  tik.addEventListener('click', () => {
+    if (!start) {
+      start = Date.now(); wakker.aan();
+      tik.textContent = t.donder; tik.classList.add('bezig');
+      id('uitkomst').hidden = true; id('teller').hidden = id('annuleer').hidden = false;
+      const teller = () => {
+        const s = (Date.now() - start) / 1000;
+        id('teller').textContent = t.teller(fmt(Math.floor(s)));
+        if (s > 90) geenDonder(); // na anderhalve minuut hoort de donder niet meer bij deze flits
+      };
+      teller(); tikker = window.setInterval(teller, 200);
+      return;
+    }
+    const m = { ms: start, s: Math.round((Date.now() - start) / 100) / 10 };
+    stopTellen();
+    metingen = [...metingen, m].slice(-50); bewaar('onweer', metingen);
+    hoorDonder(); toonUitkomst(m); toonLijst();
+  });
+  function geenDonder() {
+    stopTellen();
+    const u = id('uitkomst'); u.className = 'uitkomst niveau-2'; u.hidden = false; u.replaceChildren(el('p', t.geenDonder));
+  }
+  id('annuleer').addEventListener('click', () => { geenDonder(); tik.focus(); });
+  id('opnieuw').addEventListener('click', hoorDonder);
+  id('wis').addEventListener('click', () => { metingen = []; donder = 0; bewaar('onweer', []); bewaar('onweer-donder', 0); toonUitkomst(undefined); toonLijst(); toonKlok(); tik.focus(); });
+  toonLijst(); toonKlok();
+  setInterval(toonKlok, 5000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) toonKlok(); });
+</script>
