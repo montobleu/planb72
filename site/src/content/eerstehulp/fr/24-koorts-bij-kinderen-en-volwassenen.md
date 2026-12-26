@@ -1,7 +1,7 @@
 ---
 titel: Fièvre chez l'enfant et l'adulte
 volgorde: 24
-kort: "La fièvre elle-même est rarement dangereuse. Faites reposer et boire le malade et habillez-le légèrement. Surveillez les signes d'alarme - somnolence ou confusion, respiration rapide ou difficile, peau marbrée ou bleue, taches qui ne s'effacent pas sous un verre. Si vous en voyez un, appelez le 112 ou faites chercher de l'aide."
+kort: "Repos, boissons, vêtements légers. Somnolence, confusion, respiration difficile ou taches qui restent sous un verre : aide médicale immédiatement."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "Hesperian : How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +47,7 @@ Regardez surtout à quel point la personne est malade. Cela en dit plus que le c
 - respiration très rapide, gémissements ou pauses respiratoires ;
 - peau marbrée, grise ou bleue, ou lèvres bleues ;
 - petites taches rouge violacé qui ne s'effacent pas à la pression ;
-- convulsion (voir le sujet 19) ;
+- convulsion (voir [Crise d'épilepsie](/fr/app/eerste-hulp/19-epileptische-aanval/)) ;
 - corps anormalement froid au toucher.
 
 **Signes de méningite**
@@ -57,7 +59,6 @@ Regardez surtout à quel point la personne est malade. Cela en dit plus que le c
 - parfois des taches rouges ou violettes sur la peau.
 
 Source : [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap : Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap : Méningite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
 
 ## Que faire
 
@@ -81,32 +82,34 @@ Source : [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap
 ### En présence d'un signe d'alarme
 
 1. Appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, voir Appelez le 112 si. Dites que vous pensez à un sepsis ou à une méningite.
-2. Laissez le malade couché dans la position qu'il supporte le mieux. S'il est inconscient et respire normalement, placez-le en position latérale de sécurité (voir le sujet 5).
+2. Laissez le malade couché dans la position qu'il supporte le mieux. S'il est inconscient et respire normalement, placez-le en position latérale de sécurité (voir [Position latérale de sécurité](/fr/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 3. Tenez-le au chaud s'il est froid au toucher.
 4. En cas de suspicion de méningite, isolez-le des autres. Lavez-vous les mains et portez des gants.
 5. Contrôlez chaque minute la conscience et la respiration.
 
 Source : [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap : Méningite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap : Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis)
 
-
 ## Si les secours tardent à arriver
 
 - En présence d'un signe d'alarme, chaque heure compte. Cherchez vous-même un transport vers un hôpital ou un poste de secours si aucune ambulance ne vient.
 - Notez toutes les heures la température, la respiration, les boissons, les urines et le degré de lucidité du malade.
+- Boire : un adulte a besoin d'au moins 2 litres par jour et urine alors 3 à 4 fois par jour. S'il boit difficilement, donnez une gorgée toutes les 5 à 10 minutes.
+- Manger : soupe, bouillie ou lait, en petites portions réparties sur la journée.
+- Si le malade ne peut pas se retourner seul, aidez-le à changer souvent de position dans la journée. Cela évite les escarres et la pneumonie. Voir [Soigner un malade ou un blessé à la maison](/fr/app/gids/thuis-verzorgen/).
+- Une fièvre avec de la toux et une respiration rapide et superficielle évoque une pneumonie. Cherchez alors une aide médicale.
 - Chez les personnes âgées, la confusion est parfois le seul signe d'une infection grave. La fièvre peut manquer, et une température sous 36 °C peut aussi indiquer un sepsis.
 - Le sepsis est plus fréquent chez les personnes de plus de 65 ans, les bébés de moins de 1 an, les femmes enceintes ou qui viennent d'accoucher, les personnes dont l'immunité est affaiblie, qui ont du diabète, une plaie ou une opération récente. Pour elles, demandez de l'aide plus vite.
-- Si la fièvre survient après une forte chaleur ou un gros effort, pensez à un coup de chaleur. Il se traite autrement : refroidir immédiatement (voir le sujet 11).
-- Si le malade boit trop peu, voir le sujet 23.
+- Si la fièvre survient après une forte chaleur ou un gros effort, pensez à un coup de chaleur. Il se traite autrement : refroidir immédiatement (voir [Surchauffe et coup de chaleur](/fr/app/eerste-hulp/11-oververhitting-en-hitteslag/)).
+- Si le malade boit trop peu, voir [Diarrhée, vomissements et déshydratation](/fr/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
 
-Source : [Gezondheid en Wetenschap : Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap : Méningite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
+Source : [Gezondheid en Wetenschap : Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap : Méningite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Hesperian : How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Appelez le 112 si
 
 - le malade présente un des signes d'alarme ci-dessus ;
 - des taches ne s'effacent pas quand vous appuyez dessus avec un verre ;
 - son état se dégrade vite ou il est moins conscient ;
-- un enfant a une convulsion fébrile pour la première fois (voir le sujet 19).
+- un enfant a une convulsion fébrile pour la première fois (voir [Crise d'épilepsie](/fr/app/eerste-hulp/19-epileptische-aanval/)).
 
 Consultez un médecin si :
 
@@ -118,12 +121,10 @@ Consultez un médecin si :
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Dites à la personne qui va chercher de l'aide quel signe d'alarme vous avez vu et à quelle heure.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap : Méningite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap : Fièvre](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap : Convulsions fébriles](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

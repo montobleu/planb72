@@ -1,9 +1,9 @@
 ---
 titel: Hémorragie grave
 volgorde: 3
-kort: "Appuyez fort sur la plaie pendant 10 minutes, posez ensuite un pansement compressif et continuez à appuyer jusqu'à l'arrivée des services de secours."
+kort: "Appuyez fort sur la plaie pendant 10 minutes, posez un pansement compressif, continuez à appuyer. Garrot seulement au bras ou à la jambe, si cela ne suffit pas."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'hémorragie grave (externe)"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig
@@ -27,15 +27,21 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "Hesperian : First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF : Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MedlinePlus : How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
 
 - La plaie saigne abondamment. Le sang coule à flots ou gicle.
-- Il peut y avoir des signes de choc : somnolence, confusion, vertiges en se levant, peau pâle, transpiration, frissons, mains et pieds froids, nausées ou envie de vomir, respiration superficielle et rapide et finalement perte de connaissance (voir le sujet 6).
-- Un adulte a environ 5 litres de sang. Une personne qui en perd environ la moitié ne peut plus être sauvée. Quelqu'un peut mourir d'une hémorragie en 5 minutes. Même une tasse de sang peut déjà entraîner une dégradation rapide si l'hémorragie n'est pas arrêtée tôt.
+- Il peut y avoir des signes de choc : somnolence, confusion, vertiges en se levant, peau pâle, transpiration, frissons, mains et pieds froids, nausées ou envie de vomir, respiration superficielle et rapide et finalement perte de connaissance (voir [État de choc](/fr/app/eerste-hulp/06-shock/)).
+- Une personne peut mourir d'une hémorragie en 5 minutes. Commencez donc immédiatement à appuyer.
 
 Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [DHS : Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -85,32 +91,34 @@ Si la pression ne suffit pas et qu'un garrot n'est pas possible ou pas disponibl
 
 ### Ensuite
 
-1. Gardez la victime couchée sur le dos et au chaud. Couvrez-la avec des vêtements ou une couverture (voir le sujet 6).
+1. Gardez la victime couchée sur le dos et au chaud. Couvrez-la avec des vêtements ou une couverture (voir [État de choc](/fr/app/eerste-hulp/06-shock/)).
 2. Vérifiez chaque minute la conscience et la respiration.
 3. Si la victime perd connaissance, libérez les voies respiratoires et vérifiez la respiration. Si elle ne respire pas normalement, commencez la réanimation.
 4. Si une partie du corps est complètement sectionnée : enveloppez-la dans une compresse stérile humide, mettez-la dans un sac en plastique propre et fermez-le. Mettez 1 part de glaçons et 2 parts d'eau dans un deuxième sac. Placez le premier sac dedans et fermez le deuxième. La partie du corps ne doit pas entrer en contact direct avec l'eau ou la glace. Veillez à ce qu'elle parte avec la victime à l'hôpital.
 5. Retirez vos gants et lavez-vous ou désinfectez-vous les mains. N'utilisez jamais les mêmes gants pour une deuxième victime.
 
-### Saignement de nez
-
-1. Faites asseoir la victime penchée en avant.
-2. Faites-lui bien se moucher.
-3. Pincez le nez pendant 10 minutes.
+Saignement de nez : voir [Lésion de la poitrine et du ventre](/fr/app/eerste-hulp/25-borst-en-buikletsel/).
 
 Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [Rode Kruis-Vlaanderen : Premiers secours en cas d'hémorragie](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-bloedingen.pdf) · [Gezondheid en Wetenschap : Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS : Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [USU : Stop the Bleed](https://stopthebleed.usuhs.edu/) · [Indiana DHS : Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
 
 ## Si les secours tardent à arriver
 
-- Continuez à appuyer jusqu'à l'arrivée des services de secours.
-- Un garrot peut sauver une vie mais aussi avoir des conséquences graves, jusqu'à la perte du membre, surtout s'il reste trop longtemps en place. Il reste pourtant en place jusqu'à l'arrivée des services de secours. Il ne se desserre que sous la conduite d'un professionnel de santé.
-- Notez l'heure de pose. Un garrot qui reste trop longtemps en place abîme les tissus, et l'heure aide les soignants à décider qui doit être traité en premier.
-- Lors d'une catastrophe, d'un attentat ou de violences avec de nombreux blessés, vous pouvez utiliser un garrot comme première mesure rapide : pour aider beaucoup de blessés en même temps ou pour sortir rapidement de la zone de danger une personne ayant une hémorragie mettant sa vie en danger.
-- Utilisez ce qui est disponible. Un manque de pansements n'est pas une raison pour ne pas appuyer : une chemise ou une serviette fonctionne aussi.
+- Continuez à appuyer jusqu'à ce que l'hémorragie s'arrête. Cela peut durer 20 minutes, parfois une heure ou plus. Relayez-vous sans interrompre la pression.
 - Gardez la victime au chaud. Retirez les vêtements mouillés, placez quelque chose entre la victime et le sol et protégez-la du vent. Les blessés graves se refroidissent vite et cela augmente le risque de décès.
 - Surveillez chaque minute les signes de choc et la conscience.
-- Si quelqu'un doit aller chercher de l'aide, donnez-lui des informations précises sur le lieu et l'état des blessés (voir le sujet 1).
+- Un garrot peut sauver une vie mais aussi avoir des conséquences graves, jusqu'à la perte du membre, surtout s'il reste trop longtemps en place. Il reste pourtant en place jusqu'à l'arrivée des services de secours. Il ne se desserre que sous la conduite d'un professionnel de santé.
+- Si un garrot est posé, cherchez immédiatement vous-même un transport vers un hôpital si aucune ambulance ne vient.
 
-Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS : Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+### Quand l'hémorragie est arrêtée
+
+1. Laissez le pansement en place. Gardez le membre immobile et plus haut que le cœur.
+2. Ne laissez pas la victime marcher sur une jambe blessée.
+3. Regardez régulièrement les doigts ou les orteils au-delà du pansement compressif. S'ils deviennent pâles, bleus, froids ou insensibles, desserrez un peu le pansement compressif. Si le saignement reprend, appuyez à nouveau. Cela ne vaut pas pour un garrot : ne le desserrez jamais.
+4. Les jours suivants, soignez la plaie comme dans [Soins des plaies](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/). Si le pansement colle, décollez-le d'abord avec de l'eau propre.
+
+**Transportez vous-même la victime** si l'hémorragie ne s'arrête pas, s'il y a des signes de choc, si une partie du corps est sectionnée, ou si des doigts ou des orteils restent insensibles ou pâles.
+
+Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS : Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Hesperian : First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF : Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MedlinePlus : How to make a splint](https://medlineplus.gov/ency/article/000040.htm)
 
 ## Appelez le 112 si
 
@@ -120,12 +128,9 @@ Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheiden
 - un objet se trouve dans la plaie ;
 - vous avez posé un garrot : dites-le et donnez l'heure.
 
-Expliquez clairement comment la blessure s'est produite et dans quel état se trouve la victime, pour que le service de secours donne la bonne priorité.
-
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 
 Source : [Gezondheid en Wetenschap : Hémorragie grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Indiana DHS : Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

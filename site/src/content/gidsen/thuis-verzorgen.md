@@ -2,7 +2,7 @@
 titel: "Een zieke of gewonde thuis verzorgen"
 module: gezondheid
 volgorde: 4
-kort: "Iemand dagenlang thuis verzorgen als er geen thuiszorg komt: het bed, wassen, keren, drinken en eten, koorts, meten en noteren, jezelf beschermen en weten wanneer het thuis niet meer kan."
+kort: "Iemand dagenlang thuis verzorgen als er geen thuiszorg komt: het bed, wassen, keren, drinken en eten, koorts, meten en noteren, jezelf beschermen, weten wanneer het thuis niet meer kan, en er zijn als iemand gaat sterven."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -10,6 +10,8 @@ bronnen:
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf"
   - naam: "NHS: Sepsis"
     url: "https://www.nhs.uk/conditions/sepsis/"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts"
   - naam: "MedlinePlus: Pulling a patient up in bed"
     url: "https://medlineplus.gov/ency/patientinstructions/000429.htm"
   - naam: "UZ Leuven: Decubituspreventie"
@@ -34,6 +36,8 @@ bronnen:
     url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=248&section=1.3"
   - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
     url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
+  - naam: "NHS Wirral: The last days of life"
+    url: "https://www.wchc.nhs.uk/?p=28722"
 ---
 
 Soms kan iemand niet naar het ziekenhuis of komt er geen verpleegkundige. Dan zorg jij, dag en nacht. Goede zorg is vooral: drinken, schoon en droog houden, op tijd keren, en elke dag op dezelfde manier kijken en noteren. Voor geneesmiddelen en toestellen, zie [Medicatie en zorg in een noodsituatie](/app/gids/medicatie-en-zorg/).
@@ -48,12 +52,14 @@ Zoek meteen hulp bij een van deze tekenen:
 - stuipen, een stijve nek, of vlekken die niet verbleken als je erop drukt
 - 12 uur niet geplast, of een dag niets kunnen drinken
 - hevige, aanhoudende buikpijn met braken
-- koorts boven 39 °C die niet zakt, of koorts langer dan 4 dagen
+- koorts boven 39 °C die niet zakt, of koorts langer dan 3 dagen
 - hevige rillingen, een bleke of gevlekte huid en je heel ziek voelen: dat kan bloedvergiftiging zijn
 
 Bel 112. Lukt dat niet, vervoer de persoon of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt). **Wacht niet tot vervoer onmogelijk wordt.** Is de weg lang, onveilig of straks afgesloten, vertrek dan vroeger.
 
-Bron: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/)
+Twijfel je hoe ernstig het is, of moet je iemand vervoeren, zie dan [Ziek zonder arts](/app/gids/ziek-zonder-arts/).
+
+Bron: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts)
 
 ## De kamer en het bed
 
@@ -171,3 +177,17 @@ Bron: [MedlinePlus: Vital signs](https://medlineplus.gov/ency/article/002341.htm
 Praat met de zieke, ook als er weinig antwoord komt. Zeg wat je gaat doen voor je het doet, en laat de persoon zelf beslissen wat nog kan.
 
 Bron: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [UZ Leuven: Decubituspreventie](https://www.uzleuven.be/nl/media/cf30172b-7cf8-46ec-8dc7-3a0cd48d46b0/decubituspreventie.pdf) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
+
+## Als iemand gaat sterven
+
+Bij een lange, ongeneeslijke ziekte kan het einde thuis komen. Dit zijn gewone tekenen van de laatste dagen: veel slapen, bijna niet meer eten en drinken, koude of gevlekte handen en voeten, onrust, en een onregelmatige ademhaling met pauzes. Reutelen klinkt erg, maar de persoon heeft er meestal geen last van. **Was de persoon niet ongeneeslijk ziek, dan zijn het alarmtekens:** zoek meteen hulp.
+
+1. Blijf erbij en wissel elkaar af. Praat zacht en zeg wie er is, ook als er geen antwoord komt.
+2. Dwing niet tot eten of drinken. Geef kleine slokjes met een theelepel, alleen als de persoon wakker is en slikt zonder te hoesten.
+3. Maak de mond vaak vochtig met een zachte, natte tandenborstel en smeer de lippen in.
+4. Hou de persoon schoon en droog, en verander zacht van houding.
+5. Zorg voor gedempt licht en rust. Spreek niet tegen als de persoon verward is.
+
+Wat je daarna doet, staat in [Overlijden in een crisis](/app/gids/overlijden-in-een-crisis/).
+
+Bron: [NHS Wirral: The last days of life](https://www.wchc.nhs.uk/?p=28722)

@@ -1,9 +1,9 @@
 ---
 titel: Ernstige bloeding
 volgorde: 3
-kort: "Druk 10 minuten hard op de wonde, leg daarna een drukverband aan en blijf drukken tot de hulpdiensten er zijn."
+kort: "Druk 10 minuten hard op de wonde, leg een drukverband aan en blijf drukken. Een tourniquet alleen op arm of been, als drukken niet helpt."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij een ernstige bloeding (uitwendig)"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig
@@ -27,13 +27,19 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MedlinePlus: How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
 ---
 
 ## Herkennen
 
 - De wonde bloedt hevig. Het bloed gutst of spuit eruit.
-- Er kunnen tekens van shock zijn: sufheid, verwardheid, duizeligheid bij het rechtstaan, een bleke huid, zweten, rillen, koude handen en voeten, misselijkheid of braakneigingen, een oppervlakkige en snelle ademhaling en uiteindelijk bewusteloosheid (zie onderwerp 6).
-- Een volwassene heeft ongeveer 5 liter bloed. Wie ongeveer de helft verliest, is niet meer te redden. Iemand kan binnen 5 minuten doodbloeden. Ook een kopje bloed kan al tot snelle achteruitgang leiden als de bloeding niet vroeg stopt.
+- Er kunnen tekens van shock zijn: sufheid, verwardheid, duizeligheid bij het rechtstaan, een bleke huid, zweten, rillen, koude handen en voeten, misselijkheid of braakneigingen, een oppervlakkige en snelle ademhaling en uiteindelijk bewusteloosheid (zie [Shock](/app/eerste-hulp/06-shock/)).
+- Iemand kan binnen 5 minuten doodbloeden. Begin dus meteen te drukken.
 
 Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -83,32 +89,34 @@ Volstaat druk niet en kan een tourniquet niet of heb je er geen, dan kan een blo
 
 ### Daarna
 
-1. Hou het slachtoffer op de rug liggen en warm. Dek het toe met kleding of een deken (zie onderwerp 6).
+1. Hou het slachtoffer op de rug liggen en warm. Dek het toe met kleding of een deken (zie [Shock](/app/eerste-hulp/06-shock/)).
 2. Controleer elke minuut het bewustzijn en de ademhaling.
 3. Wordt het slachtoffer bewusteloos, open dan de luchtweg en controleer de ademhaling. Ademt het niet normaal, start reanimatie.
 4. Is een lichaamsdeel volledig afgezet: wikkel het in een vochtig steriel kompres, stop het in een zuivere plastic zak en sluit die. Doe 1 deel ijsblokjes en 2 delen water in een tweede zak. Steek de eerste zak daarin en sluit de tweede. Het lichaamsdeel mag niet rechtstreeks in contact komen met water of ijs. Zorg dat het mee naar het ziekenhuis gaat.
 5. Trek je handschoenen uit en was of ontsmet je handen. Gebruik nooit dezelfde handschoenen voor een tweede slachtoffer.
 
-### Bloedneus
-
-1. Laat het slachtoffer voorovergebogen zitten.
-2. Laat het de neus goed snuiten.
-3. Knijp de neus 10 minuten dicht.
+Neusbloeding: zie [Borst- en buikletsel](/app/eerste-hulp/25-borst-en-buikletsel/).
 
 Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [Rode Kruis-Vlaanderen: Eerste hulp bij bloedingen](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-bloedingen.pdf) · [Gezondheid en Wetenschap: Amputatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [USU: Stop the Bleed](https://stopthebleed.usuhs.edu/) · [Indiana DHS: Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
 
 ## Als hulp lang op zich laat wachten
 
-- Blijf drukken tot de hulpdiensten aankomen.
-- Een tourniquet kan een leven redden maar ook ernstige gevolgen hebben, tot verlies van het ledemaat, vooral als het te lang zit. Toch blijft het zitten tot de hulpdiensten er zijn. Losmaken gebeurt alleen onder begeleiding van een zorgverlener.
-- Noteer het tijdstip van aanleggen. Een tourniquet dat te lang zit, beschadigt weefsel, en het tijdstip helpt de zorgverleners beslissen wie eerst behandeld moet worden.
-- Bij een ramp, een aanslag of geweld met veel gewonden mag je een tourniquet als eerste snelle maatregel gebruiken: om veel gewonden tegelijk te helpen of om iemand met een levensbedreigende bloeding snel uit de gevarenzone te halen.
-- Gebruik wat er is. Een gebrek aan verband is geen reden om niet te drukken: een hemd of handdoek werkt ook.
+- Blijf drukken tot het bloeden stopt. Dat kan 20 minuten duren, soms een uur of langer. Los elkaar af zonder de druk te onderbreken.
 - Hou het slachtoffer warm. Doe natte kleding uit, leg iets tussen het slachtoffer en de grond en bescherm het tegen de wind. Ernstig gewonden koelen snel af en dat verhoogt het risico op overlijden.
 - Volg de tekens van shock en het bewustzijn elke minuut op.
-- Moet iemand om hulp gaan, geef die persoon dan nauwkeurige informatie mee over de plaats en de toestand van de gewonden (zie onderwerp 1).
+- Een tourniquet kan een leven redden maar ook ernstige gevolgen hebben, tot verlies van het ledemaat, vooral als het te lang zit. Toch blijft het zitten tot de hulpdiensten er zijn. Losmaken gebeurt alleen onder begeleiding van een zorgverlener.
+- Ligt er een tourniquet, zoek dan meteen zelf vervoer naar een ziekenhuis als er geen ziekenwagen komt.
 
-Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+### Als het bloeden gestopt is
+
+1. Laat het verband zitten. Hou het lichaamsdeel stil en hoger dan het hart.
+2. Laat het slachtoffer niet stappen op een gewond been.
+3. Kijk geregeld naar de vingers of tenen voorbij het drukverband. Worden ze bleek, blauw, koud of gevoelloos, maak het drukverband dan iets losser. Begint het weer te bloeden, druk dan opnieuw. Dit geldt niet voor een tourniquet: dat maak je nooit los.
+4. Verzorg de wonde de dagen erna zoals in [Wondverzorging](/app/eerste-hulp/17-wondverzorging-en-infectie/). Plakt het verband vast, maak het dan eerst los met schoon water.
+
+**Vervoer het slachtoffer zelf** als het bloeden niet stopt, als er tekens van shock zijn, als een lichaamsdeel afgezet is, of als vingers of tenen gevoelloos of bleek blijven.
+
+Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MedlinePlus: How to make a splint](https://medlineplus.gov/ency/article/000040.htm)
 
 ## Bel 112 als
 
@@ -118,12 +126,9 @@ Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwete
 - er een voorwerp in de wonde zit;
 - je een tourniquet hebt aangelegd: zeg dat en geef het tijdstip.
 
-Leg duidelijk uit hoe het letsel ontstond en hoe het slachtoffer eraan toe is, zodat de hulpdienst de juiste voorrang geeft.
-
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 
 Bron: [Gezondheid en Wetenschap: Ernstige bloeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Indiana DHS: Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

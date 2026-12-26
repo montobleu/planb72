@@ -1,7 +1,7 @@
 ---
 titel: Oogletsel
 volgorde: 21
-kort: "Kwam er een chemisch product in het oog, spoel dan onmiddellijk en minstens 30 minuten met water, en zoek pas daarna hulp. Steekt er een voorwerp in het oog, laat het zitten en dek beide ogen af zonder te drukken. Wrijf nooit in een gekwetst oog."
+kort: "Chemisch product: spoel meteen en minstens 30 minuten met water. Voorwerp in het oog: laat zitten en dek beide ogen af zonder te drukken. Nooit wrijven."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -36,7 +36,6 @@ bronnen:
 - **Lasogen of sneeuwblindheid.** Na lassen, felle zon op sneeuw of water, of een zonnelamp: branden, een gevoel van vuil in de ogen, tranen, wazig zien, hoofdpijn en pijn bij licht.
 
 Bron: [Gezondheid en Wetenschap: Vuiltje in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Gezondheid en Wetenschap: Oogletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Vreemd voorwerp in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Blauw oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Wat doen
 
@@ -86,35 +85,31 @@ Eerst water, dan pas de rest. Elke seconde telt.
 
 Bron: [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ammoniak en ammoniakoplossingen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum: Ovenreiniger en ontvetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap: Vuiltje in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Gezondheid en Wetenschap: Vreemd voorwerp in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Oogletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Blauw oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Als hulp lang op zich laat wachten
 
 - Te weinig proper water om 30 minuten te spoelen na een chemische spat: begin meteen met het water dat je hebt en laat intussen meer water zoeken. Hergebruik spoelwater niet.
 - Hou na een bijtend product of een voorwerp beide ogen losjes afgedekt tot er een arts is. Begeleid het slachtoffer bij elke stap.
 - Lasogen gaan meestal vanzelf over. Is het na 24 uur niet beter of wordt het erger, zoek dan medische hulp.
 - Een oog dat na een vuiltje pijnlijk, rood of lichtgevoelig blijft, moet een arts bekijken.
-- Draag een veiligheidsbril bij slijpen, zagen, puin ruimen en werken met chemische producten.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [Gezondheid en Wetenschap: Oogletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Antigifcentrum: Ovenreiniger en ontvetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Vuiltje in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog)
-
 
 ## Bel 112 als
 
 - er een voorwerp in het oog steekt of er bloed of vocht uit het oog komt;
 - er een bijtend of onbekend product in het oog kwam;
 - het slachtoffer plots slecht of niet ziet;
-- er na een slag een bloeduitstorting rond beide ogen ontstaat, zoals een bril, of als het slachtoffer het bewustzijn verliest (zie onderwerp 9).
+- er na een slag een bloeduitstorting rond beide ogen ontstaat, zoals een bril, of als het slachtoffer het bewustzijn verliest (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 Ga bij elk ander oogletsel dat niet snel beter wordt naar een arts. Het slachtoffer mag niet zelf rijden.
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Bij een chemisch product: blijf spoelen en stuur iemand anders om hulp.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Vreemd voorwerp in het oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Oogletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Blauw oog](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

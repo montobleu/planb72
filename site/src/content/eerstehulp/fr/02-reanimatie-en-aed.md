@@ -1,9 +1,9 @@
 ---
 titel: Réanimation et DEA
 volgorde: 2
-kort: "Si quelqu'un ne réagit pas et ne respire pas normalement : faites appeler le 112 ou chercher de l'aide, faites 30 compressions thoraciques, donnez 2 insufflations et utilisez un DEA."
+kort: "Appuyez 30 fois fort et vite au milieu de la poitrine, faites 2 insufflations, répétez. Enfant ou bébé : commencez par 5 insufflations. Faites chercher un DEA."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Comment réanimer ?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren
@@ -30,7 +30,7 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -118,11 +118,10 @@ Appelez avec le haut-parleur activé et continuez entre-temps la réanimation. S
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont. Envoyez quelqu'un d'autre chercher un DEA.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Envoyez une autre personne chercher un DEA. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Si vous êtes deux : l'un réanime, l'autre va chercher de l'aide et rapporte un DEA si possible.
 - Si vous êtes seul sans téléphone : chez un adulte, allez d'abord chercher de l'aide et commencez ensuite la réanimation ; chez un enfant, réanimez d'abord pendant 1 minute et allez ensuite chercher de l'aide.
 - Si vous êtes seul, n'allez pas chercher de DEA, sauf s'il est tout proche et visible. Commencez la réanimation.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Réanimation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021 : Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021 : BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021 : Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

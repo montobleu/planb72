@@ -1,9 +1,9 @@
 ---
 titel: Oververhitting en hitteslag
 volgorde: 11
-kort: "Stop elke inspanning, breng de persoon naar een koele plek en koel meteen af. Bij verwardheid, stuipen of meer dan 39 °C: bel 112 of laat hulp halen."
+kort: "Stop elke inspanning, ga naar een koele plek, kleding uit en koel met water en wind. Verward of heter dan 39 °C: blijf koelen en haal hulp."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij hitteslag of hitteberoerte"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte
@@ -93,12 +93,11 @@ Bron: [Gezondheid en Wetenschap: Hitteslag](https://www.gezondheidenwetenschap.b
 ## Als hulp lang op zich laat wachten
 
 - Blijf actief koelen met alles wat je hebt: kleding uitdoen, koel water, natte doeken, schaduw, wapperen of een ventilator.
-- Zorg dat koelmiddelen klaarliggen op plaatsen waar het risico op oververhitting groot is, zodat er geen vertraging is.
 - Volg de temperatuur en het bewustzijn op. Probeer de temperatuur onder 39 °C te brengen en te houden.
 - Hou de persoon na het afkoelen koel en laat hem rusten. De meeste mensen met lichte tot matige oververhitting herstellen volledig.
 - Uitdroging: laat iemand die goed bij bewustzijn is voldoende drinken. Bij lichte uitdroging volstaat water. Bij ernstigere uitdroging geef je een orale rehydratieoplossing. Heb je die niet, geef dan appelsap, kokoswater of water.
 - Zoek medisch advies bij uitdroging als de toestand niet snel verbetert, bij een baby, kind of oudere, als iemand meer vocht verliest dan hij kan drinken, als iemand weinig of niet plast en de urine donker is, of bij koorts of tekens van oververhitting.
-- Neem op reis in afgelegen gebieden met weinig water genoeg drinken mee. Vermijd zware inspanning op het heetste moment van de dag.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -116,10 +115,9 @@ Raadpleeg een arts als hittekrampen blijven aanhouden.
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is, en zeker niet in een warme omgeving. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Laat de andere omstanders helpen met koelen en met schaduw maken.
 - Blijf intussen koelen met alles wat je hebt (zie Als hulp lang op zich laat wachten).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Hitteslag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte) · [Gezondheid en Wetenschap: Hittekrampen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hittekrampen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

@@ -1,9 +1,9 @@
 ---
 titel: Reconnaître un AVC et un infarctus
 volgorde: 16
-kort: "Bouche de travers, bras faible, difficulté à parler : appelez le 112 ou faites chercher de l'aide et notez l'heure. Douleur oppressante dans la poitrine : appelez le 112, même si elle passe après 5 minutes."
+kort: "Bouche de travers, bras faible, difficulté à parler ou douleur qui serre la poitrine : notez l'heure, laissez au repos, rejoignez vite un hôpital."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'AVC"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut
@@ -18,7 +18,7 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -88,7 +88,7 @@ Source : [Gezondheid en Wetenschap : AVC](https://www.gezondheidenwetenschap.be/
 7. Faites chercher un DEA par quelqu'un et faites-le placer près de la victime, au cas où il serait nécessaire.
 8. Rassurez la victime. Restez auprès d'elle jusqu'à l'arrivée des services de secours et surveillez la respiration et la conscience.
 9. Si l'état change, par exemple si la victime s'effondre, signalez-le au 112 si la communication passe, ou aux secouristes à leur arrivée.
-10. Si la victime perd connaissance et ne respire pas normalement, commencez la réanimation et utilisez le DEA (voir le sujet 2).
+10. Si la victime perd connaissance et ne respire pas normalement, commencez la réanimation et utilisez le DEA (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Source : [Gezondheid en Wetenschap : AVC](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap : Crise cardiaque](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -101,6 +101,7 @@ Source : [Gezondheid en Wetenschap : AVC](https://www.gezondheidenwetenschap.be/
 - Surveillez en permanence la respiration et la conscience. Notez l'heure à laquelle les plaintes ont commencé et chaque changement. Transmettez-le aux soignants.
 - Même si les plaintes d'un AVC disparaissent, la victime doit voir un médecin. Les signes indiquent une lésion cérébrale.
 - Si quelqu'un a une angine de poitrine connue et prend ses propres médicaments, le 112 n'est parfois pas nécessaire. Appelez toutefois le 112 si la douleur ne disparaît pas comme d'habitude dans les quelques minutes qui suivent la prise des médicaments.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Crise cardiaque](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [Gezondheid en Wetenschap : AVC](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut)
 
@@ -114,12 +115,11 @@ Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02
 
 **Si l'appel ne passe pas**
 
-- Le temps compte : n'attendez pas. Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont. En cas d'AVC : également quand les plaintes ont commencé.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. En cas d'AVC : aussi l'heure du début des symptômes. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Répartissez les tâches entre les témoins : aller chercher de l'aide, garder un œil sur la victime, aller chercher ses propres médicaments ou un DEA.
 - Crise cardiaque : restez auprès de la victime jusqu'à l'arrivée de l'aide. Ne la laissez faire aucun effort.
 - AVC : si aucune ambulance ne peut venir rapidement, vous devez parfois conduire vous-même la victime à l'hôpital (voir Si les secours tardent à arriver).
-- Si vous réanimez et êtes seul sans téléphone, voir le sujet 2 (Si l'appel ne passe pas).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Si vous réanimez et êtes seul sans téléphone, voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/) (Si l'appel ne passe pas).
 
 Source : [Gezondheid en Wetenschap : AVC](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap : Crise cardiaque](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

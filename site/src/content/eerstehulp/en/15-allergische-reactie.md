@@ -1,9 +1,9 @@
 ---
 titel: Allergic reaction and anaphylaxis
 volgorde: 15
-kort: "With a severe allergic reaction: call 112 or have someone get help, help the person use their own adrenaline auto-injector and lay them down, or let them sit if they have difficulty breathing."
+kort: "Help the person use their own adrenaline auto-injector straight away. Lay them down, or sit them up if breathing is hard. Watch them for 3 days."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for anaphylactic shock"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock
@@ -16,12 +16,12 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
 
-An allergic reaction occurs after contact with something a person is allergic to. The most common causes of a severe reaction are food, insect venom (such as a bee or wasp sting), medicines and latex. Plants, a vaccine, or exertion combined with wheat can also trigger a reaction. Someone who has had a reaction before often knows what they are allergic to and sometimes carries medication. Ask them.
+The most common causes of a severe reaction are food, insect venom (such as a bee or wasp sting), medicines and latex. Ask what the person is allergic to and whether they have medication with them.
 
 Mild allergic reaction:
 
@@ -57,7 +57,7 @@ Source: [Gezondheid en Wetenschap: Anaphylactic shock](https://www.gezondheidenw
    - If the casualty finds it harder to breathe when lying down: help them to sit or half-sit in a comfortable position.
 8. Regularly check the level of consciousness and the breathing until the emergency services arrive.
 9. Tell the emergency services whether an auto-injector has been used and when.
-10. If the casualty becomes unconscious and is not breathing normally, start CPR (see topic 2).
+10. If the casualty becomes unconscious and is not breathing normally, start CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 11. After use, follow the normal rules for disposing of used medicines and medical devices.
 
 After using an auto-injector, the casualty must always go to hospital.
@@ -97,7 +97,7 @@ Source: [Gezondheid en Wetenschap: Anaphylactic shock](https://www.gezondheidenw
 - Keep checking the level of consciousness and the breathing regularly. If the casualty becomes unconscious and is not breathing normally, perform CPR.
 - Keep the casualty lying down if they have signs of shock, or sitting if they have difficulty breathing. Keep them warm.
 - Avoid any new contact with what caused the reaction.
-- Anyone with an allergy should always carry an allergy card and their prescribed medication, and make sure the people around them know where these are. Anyone with a known allergy who travels to a remote place should prepare extra carefully for this. Think in advance about how you will help yourself if you are alone when a reaction starts.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Anaphylactic shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock)
 
@@ -115,10 +115,9 @@ Consult a doctor after a sting if the sting cannot be removed, with extensive re
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. A mild reaction can become life-threatening within a few minutes. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Also try to reach a GP nearby (see What to do).
-- If you are giving CPR and are alone without a phone, see topic 2 (If you cannot get through).
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through).
 
 Source: [Gezondheid en Wetenschap: Anaphylactic shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock) · [Gezondheid en Wetenschap: Bee sting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bijensteek) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

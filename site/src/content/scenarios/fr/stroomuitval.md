@@ -1,302 +1,150 @@
 ---
-titel: Panne d'électricité
+titel: "Panne de courant"
 volgorde: 1
-kort: "La lumière s'éteint et ne revient pas tout de suite, ou un délestage a été annoncé."
+kort: "Le courant est coupé et ne revient pas tout de suite. D'abord les appareils, l'eau, le froid et la lumière, ensuite la chaleur, la cuisine et les soins pour plusieurs jours."
 stappen:
-  - "Vérifiez si seul votre logement est sans électricité : les voisins ont-ils encore de la lumière, les lampadaires sont-ils allumés ? Vous saurez ainsi si le problème vient de votre propre installation ou du réseau."
-  - "Éteignez les appareils qui produisent de la chaleur (taque de cuisson, four, fer à repasser, bouilloire, chauffage électrique) et débranchez les appareils sensibles. Laissez un interrupteur allumé pour remarquer quand le courant revient."
-  - "Gardez le réfrigérateur et le congélateur fermés. Un congélateur fermé reste congelé 24 à 36 heures."
-  - "Utilisez une lampe de poche plutôt que des bougies. Si une bougie brûle quand même, placez-la dans un bougeoir sur une surface incombustible et ne la laissez jamais sans surveillance."
-  - "Suivez les informations via une radio à piles ou l'autoradio. Si le réseau fonctionne encore, n'appelez et ne surfez que si c'est nécessaire, et envoyez plutôt un SMS."
-  - "N'utilisez jamais de groupe électrogène, de barbecue, de réchaud à gaz ou de poêle sans évacuation à l'intérieur ou dans le garage. Le monoxyde de carbone est invisible et inodore."
-  - "Passez chez vos voisins, les personnes âgées et les personnes utilisant des appareils médicaux pour voir s'ils ont besoin d'aide."
+  - "Regardez si seul votre logement est sans courant : les voisins ont-ils encore de la lumière, l'éclairage public fonctionne-t-il ?"
+  - "Éteignez ce qui chauffe et débranchez les appareils sensibles. Laissez 1 lampe allumée pour voir quand le courant revient."
+  - "Remplissez tout de suite d'eau des bouteilles, des casseroles, des seaux et la baignoire. La pression peut disparaître en quelques heures."
+  - "Aidez ceux qui dépendent d'un appareil électrique, tant que vous pouvez encore téléphoner et rouler."
+  - "Gardez le frigo et le congélateur fermés. Le frigo reste froid environ 4 heures, un congélateur plein 24 à 36 heures."
+  - "N'utilisez un groupe électrogène, un barbecue, du charbon de bois ou un réchaud de camping qu'à l'extérieur. Le monoxyde de carbone est invisible et sans odeur."
+  - "Si le courant n'est pas revenu après une demi-journée, partez du principe que la panne sera longue : vivez dans une seule pièce, mangez d'abord ce qui se gâte et organisez-vous avec les voisins."
 niet:
-  - "Ne pas faire tourner de groupe électrogène, de barbecue, de réchaud de camping ou de moteur à l'intérieur, à la cave ou dans un garage fermé."
-  - "Ne pas chauffer avec une cuisinière au gaz ou un four."
-  - "Ne pas appeler le 112 pour demander quand le courant reviendra. N'appelez le 112 qu'en cas de danger pour des personnes. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
-  - "Ne pas rallumer tous les appareils en même temps quand le courant revient."
+  - "Pas de groupe électrogène, de barbecue, de réchaud de camping ni de moteur en marche à l'intérieur, dans la cave ou dans le garage, même avec une fenêtre ou une porte ouverte."
+  - "Ne pas chauffer avec une cuisinière à gaz ou un four."
+  - "Ne jamais raccorder soi-même un groupe électrogène à l'installation de la maison."
+  - "Ne pas appeler le 112 pour demander quand le courant revient. Appelez le 112 si quelqu'un est en danger. Si cela ne marche pas, voir Numéros d'urgence, Si l'appel ne passe pas."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : perturbation de l'électricité"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite
-  - naam: "Centre de crise National : brochure OFF/ON en cas de pénurie d'électricité"
-    url: https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf
-  - naam: "Centre de crise National : un kit d'urgence à la maison"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
-  - naam: "Centre de crise National : faites un plan"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan
-  - naam: "Centre de crise National : un plan dans votre quartier ou association"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association
-  - naam: BE-Alert
-    url: https://www.be-alert.be/fr
-  - naam: "SPF Économie : qu'est-ce qu'un plan de délestage ?"
-    url: https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-delestage/quest-ce-que-le-plan-de
-  - naam: "SPF Économie : quand le plan de délestage est-il activé ?"
-    url: https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-delestage/quand-le-plan-de-delestage-est
-  - naam: "SPF Économie : à quelle tranche appartient votre commune ?"
-    url: https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-plan-de-delestage-et-vous/quelle-tranche-de-delestage
+    url: "https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite"
   - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
   - naam: "Croix-Rouge de Flandre : panne de courant et de communication"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "ORES : plus d'électricité ou de gaz"
-    url: https://www.ores.be/faq/plus-delectricite-ou-de-gaz
+    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
+  - naam: "Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue"
+    url: "https://dserver.bundestag.de/btd/17/056/1705672.pdf"
+  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
+  - naam: "Centre de crise National : brochure OFF/ON en cas de pénurie d'électricité"
+    url: "https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf"
+  - naam: "BBK : Hygiene in Notzeiten (dépliant, pompiers de Heilbronn)"
+    url: "https://feuerwehr.heilbronn.de/fileadmin/daten/feuerwehr/intern/berufsfeuerwehr/dateien/Flyer_Hygiene.pdf"
+  - naam: "CDC : Keep Food Safe After a Disaster or Emergency"
+    url: "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+  - naam: "Ready.gov : Power Outages"
+    url: "https://www.ready.gov/power-outages"
+  - naam: "MCF (Suède) : In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CDC : Carbon Monoxide Poisoning"
+    url: "https://www.cdc.gov/carbon-monoxide/about/index.html"
   - naam: "Ne jouez pas avec le feu : CO"
-    url: https://speelnietmetvuur.be/co/
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
-  - naam: "Denk vooruit : pas d'électricité"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
-  - naam: "Denk vooruit : questions et réponses (fichier source novembre 2025)"
-    url: https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf
-  - naam: "Ready.gov: power outages"
-    url: https://www.ready.gov/power-outages
-  - naam: "CDC: what to do to protect yourself during a power outage"
-    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
-  - naam: "CDC: keep food safe after a disaster or emergency"
-    url: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
-  - naam: "CDC: carbon monoxide poisoning"
-    url: https://www.cdc.gov/carbon-monoxide/about/index.html
-vertaling: machine
-origineel_datum: "2026-11-18"
+    url: "https://speelnietmetvuur.be/co/"
+  - naam: "Berlin, Steglitz-Zehlendorf : évaluation de la panne de courant de janvier 2026"
+    url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
+  - naam: "Gouvernement britannique : Community Emergency Plan Toolkit"
+    url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Centre de crise National : un kit d'urgence à la maison"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
 ---
 
-## Reconnaître
+Si la panne dure plus d'une demi-journée, suivez le guide [Sans électricité ni internet : de la première heure à plusieurs semaines](/fr/app/gids/lange-uitval/). Vous trouvez ci-dessous ce qui concerne spécifiquement le courant.
 
-Une panne d'électricité dure généralement quelques heures. En cas de dégâts importants, elle peut durer des jours. Les causes sont notamment une tempête, le verglas, une inondation, des dégâts lors de travaux de terrassement, un sabotage ou une cyberattaque.
+## Ce qui s'arrête
 
-**Le problème vient-il de votre logement ou du réseau ?**
+**À vérifier d'abord : votre logement ou la rue ?** Si les voisins ont encore de la lumière, le problème vient de votre propre installation.
 
-- Vérifiez si vos voisins ont encore du courant et si les lampadaires sont allumés le soir.
-- Si seul votre logement est sans électricité, la cause se trouve probablement dans votre propre installation. Coupez alors l'interrupteur général, puis l'interrupteur différentiel et les fusibles, et rallumez-les dans le même ordre.
-- Si le courant ne revient pas, ou si toute la rue est sans électricité, il s'agit d'une panne sur le réseau. Signalez-la à votre gestionnaire de réseau si le téléphone ou internet fonctionne encore.
+1. Coupez l'interrupteur principal, puis l'interrupteur différentiel et les fusibles.
+2. Remettez-les dans le même ordre.
+3. Si quelque chose saute de nouveau, laissez ce circuit coupé et débranchez toutes les fiches de ce circuit. Le reste de la maison reste ainsi utilisable.
 
-**Ce qui ne fonctionne plus pendant une panne d'électricité**
+**Si toute la rue est dans le noir,** il manque plus que la lumière :
 
-- L'éclairage et tous les appareils branchés sur le réseau : réfrigérateur, congélateur, cuisinière électrique, télévision, ordinateur.
-- Le chauffage central : la chaudière et la pompe de circulation s'arrêtent.
-- Les ascenseurs, les portes et les portails automatiques, par exemple celui du garage.
-- La pression de l'eau peut baisser. Plus vous habitez haut, plus il est probable que moins d'eau sorte du robinet.
-- Le téléphone fixe et internet : votre ligne fixe ne fonctionne probablement plus. Une ligne fixe via internet a besoin de courant pour le routeur et l'appareil.
-- Le réseau mobile : les antennes GSM tiennent une à deux heures sans électricité. L'internet mobile tombe vite, probablement immédiatement. Le réseau est aussi vite surchargé.
-- Les distributeurs de billets, les terminaux de paiement et les stations-service.
-- Les feux de signalisation, les trains, les trams et les métros.
-- Les aides pour les soins à domicile, comme les appareils respiratoires, et les services comme une alarme personnelle.
+- **Chauffage.** Même une chaudière au gaz ou au mazout s'arrête : la régulation et la pompe fonctionnent à l'électricité.
+- **Cuisine.** La cuisson électrique est impossible. Une cuisinière à gaz que vous pouvez allumer avec une allumette fonctionne tant qu'il y a du gaz. Un appareil à allumage ou à sécurité électronique ne fonctionne pas.
+- **Eau.** La pression baisse, d'abord aux étages élevés et dans les endroits en hauteur.
+- **Téléphone et internet.** La ligne fixe et le wifi s'arrêtent tout de suite, les antennes GSM le plus souvent après 1 à 2 heures. Voir [Pas de téléphone ni d'internet](/fr/app/wat-nu/telecom/).
+- **Payer et faire le plein.** Les caisses, les distributeurs de billets et les pompes à carburant sont à l'arrêt.
+- **Portes et ascenseurs.** Cherchez la commande manuelle de la porte de garage tant que vous avez encore de la lumière.
 
-**Plan de délestage**
+Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Croix-Rouge de Flandre : panne de courant et de communication](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
 
-En cas de grave pénurie d'électricité, l'autorité fédérale peut délibérément priver de courant des parties du pays pour éviter un black-out général.
+## Premières heures
 
-- La Belgique est divisée en 8 tranches. Normalement, une seule tranche est délestée à la fois, dans un ordre fixe.
-- Un délestage dure en principe environ trois heures, généralement entre 17 et 20 heures en hiver. Il peut aussi avoir lieu à un autre moment ou durer plus longtemps.
-- Les ministres de l'Énergie et de l'Économie décident la veille au soir quelle tranche est concernée et l'annoncent dans les médias.
-- Les hôpitaux et les centrales d'urgence sont prioritaires et ne sont pas délestés ou sont réalimentés en premier.
-- Les tranches ne suivent pas les limites communales. Une commune, ou même une rue, peut être répartie sur plusieurs tranches.
+1. **Appareils.** Éteignez la plaque de cuisson, le four, le fer à repasser et le chauffage électrique : ils peuvent se remettre en marche sans surveillance. Débranchez la télévision, l'ordinateur et les chargeurs. Une surtension au retour du courant peut les abîmer.
+2. **Eau.** Remplissez d'eau potable tout ce qui est propre, ensuite la baignoire et des seaux pour les toilettes.
+3. **Lumière.** Utilisez une lampe de poche ou une lampe à piles. Une bougie se place dans un bougeoir sur un support incombustible, loin des rideaux, et ne brûle jamais sans surveillance ni pendant votre sommeil.
+4. **Froid.** Gardez les portes fermées. Posez un sachet de glaçons en haut du congélateur : si la glace a fondu puis regelé, les aliments ont été dégelés.
+5. **Radio.** Allumez une radio à piles ou l'autoradio. Mettez d'abord la voiture à l'extérieur.
+6. **Voisins.** Sonnez chez ceux qui ont de l'oxygène, un appareil de ventilation ou un monte-escalier, et chez ceux qui vivent seuls.
 
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [ORES](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [SPF Économie : qu'est-ce qu'un plan de délestage ?](https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-delestage/quest-ce-que-le-plan-de) · [SPF Économie : quand le plan de délestage est-il activé ?](https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-delestage/quand-le-plan-de-delestage-est) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
+Source : [Centre de crise National : brochure OFF/ON en cas de pénurie d'électricité](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [BBK : Hygiene in Notzeiten (dépliant, pompiers de Heilbronn)](https://feuerwehr.heilbronn.de/fileadmin/daten/feuerwehr/intern/berufsfeuerwehr/dateien/Flyer_Hygiene.pdf) · [CDC : Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov : Power Outages](https://www.ready.gov/power-outages) · [Croix-Rouge de Flandre : panne de courant et de communication](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
 
-## Se préparer
+## Premiers jours
 
-**Sachez où vous en êtes**
+**Chaleur.** Vivez dans une seule pièce, portes fermées. Accrochez des couvertures devant les fenêtres, posez des tapis au sol et portez plusieurs couches. Ouvrez grand les fenêtres 10 minutes chaque jour. S'il gèle et que la maison se refroidit, les conduites peuvent éclater : videz-les. Voir [Rester au chaud et au frais](/fr/app/gids/warmte-en-koelte/) et [Couper le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
 
-- Faites une liste de tout ce qui fonctionne à l'électricité dans la maison et réfléchissez à ce que vous ferez en cas de panne.
-- Cherchez à quelle tranche du plan de délestage appartient votre adresse. Le moyen le plus fiable est le site web de votre gestionnaire de réseau. Le SPF Économie propose en outre une carte interactive par commune.
-- Inscrivez-vous à BE-Alert. Vous serez ainsi informé à temps d'une pénurie imminente ou d'un délestage, tant que le réseau mobile ou internet fonctionne.
-- Demandez à votre administration communale quelles solutions votre commune prévoit en cas de délestage. Les bourgmestres et les gouverneurs ont préparé des mesures d'urgence, par exemple un point d'information et d'accueil pour la population.
+**Cuisiner.** Seulement à l'extérieur, ou sur un appareil conçu pour l'intérieur, avec une fenêtre ouverte. Voir [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 
-**Kit d'urgence pour au moins 72 heures**
+**Manger.** D'abord le frigo, puis le congélateur, puis les réserves.
 
-Faites en sorte de pouvoir vous débrouiller seul pendant au moins trois jours.
-
-- Eau potable : comptez 3 litres par personne et par jour, pour boire et cuisiner. Davantage si vous le pouvez, pour vous laver et pour les toilettes.
-- De la nourriture qui se mange froide ou qui se prépare sans électricité, gaz ni eau, et un ouvre-boîte.
-- Une lampe de poche, de préférence à manivelle. Si elle fonctionne avec des piles, prévoyez des piles de rechange.
-- Une radio à piles ou à manivelle.
-- Une batterie externe chargée et un chargeur.
-- De l'argent liquide pour environ 72 heures, par exemple 70 euros par adulte et 30 euros par enfant, parce que les distributeurs de billets et les terminaux de paiement ne fonctionnent plus.
-- Une réserve d'au moins 72 heures de médicaments indispensables.
-- Des couvertures et des vêtements chauds pour l'hiver.
-- Un briquet ou des allumettes, des bougies ou des bougies chauffe-plat.
-- Une liste papier des numéros de téléphone importants.
-
-**En cas de délestage annoncé ou de panne prolongée**
-
-- Chargez complètement votre GSM et votre batterie externe. Sachez que le réseau téléphonique peut aussi être perturbé.
-- Mettez un sac de glaçons dans le congélateur. Vous pourrez ainsi vérifier ensuite si les aliments ont décongelé.
-- Préparez des repas froids et des thermos d'eau chaude, par exemple pour les biberons.
-- Prévenez vos proches et vos voisins. Convenez de la manière de vous joindre si le téléphone ne fonctionne pas.
-- Faites le plein de votre voiture : vous restez ainsi mobile si les stations-service ne fonctionnent plus.
-
-**Incendie et monoxyde de carbone**
-
-- Installez des détecteurs de fumée et un détecteur de CO. Choisissez un détecteur de CO à pile.
-- Gardez des moyens d'extinction à portée de main, comme un extincteur ou une couverture anti-feu.
-- Si vous achetez un poêle au gaz, choisissez-en un avec une sécurité contre le manque d'oxygène et une sécurité d'allumage.
-
-**Votre propre alimentation de secours**
-
-- Faites-vous conseiller par un électricien agréé avant d'acheter un appareil d'alimentation de secours. Déterminez à l'avance quels appareils vous voulez utiliser en même temps. Les appareils qui produisent de la chaleur, comme une bouilloire ou une taque de cuisson, demandent chacun rapidement 1 500 à 2 000 watts.
-- Seul un électricien agréé peut raccorder un groupe électrogène à l'installation de la maison. Prévenez aussi votre gestionnaire de réseau.
-- Un système de batteries ou une installation existante de panneaux solaires peut fournir une alimentation de secours, mais uniquement si elle a été conçue pour cela.
-
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Centre de crise National : un plan dans votre quartier](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [SPF Économie : à quelle tranche appartient votre commune ?](https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-plan-de-delestage-et-vous/quelle-tranche-de-delestage) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Denk vooruit : questions et réponses](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Ready.gov: power outages](https://www.ready.gov/power-outages)
-
-## Pendant
-
-### À la maison
-
-**Appareils**
-
-- Éteignez immédiatement tous les appareils qui produisent de la chaleur : taque de cuisson, four, fer à repasser, cafetière, bouilloire, couverture électrique et chauffage. Ainsi, ils ne redémarrent pas sans surveillance quand le courant revient.
-- Débranchez les appareils sensibles comme la télévision, l'ordinateur, le vélo électrique et la voiture électrique. Une surtension lors du rétablissement peut les endommager.
-- Pour la même raison, réglez le thermostat du chauffage central le plus bas possible.
-- Laissez un interrupteur allumé, pour remarquer quand le courant revient.
-
-**Lumière**
-
-- Meilleur choix : une lampe de poche ou une lampe à piles ou à manivelle.
-- Solution de secours : des bougies. Placez-les dans un bougeoir sur une surface incombustible, ne les laissez jamais sans surveillance et éteignez-les avant de vous endormir. Aérez régulièrement la pièce quand des bougies ou des flammes brûlent.
-
-**Réfrigérateur et congélateur**
-
-- Ouvrez le réfrigérateur et le congélateur le moins possible.
-- Les aliments ne décongèlent pas lors d'une interruption de 3 à 4 heures. Si la porte du congélateur reste fermée, ils peuvent rester surgelés 24 et même 36 heures.
-
-**Rester au chaud**
-
-- Fermez les fenêtres et les portes pour garder la chaleur à l'intérieur.
-- Vivez dans une seule pièce et gardez-en les portes fermées. Chauffez surtout la plus petite pièce.
-- Des vêtements chauds et des couvertures peuvent remplacer le chauffage pendant un certain temps.
-- Aérez quand même régulièrement, surtout si des bougies brûlent.
-- Vous pouvez vous réunir à plusieurs pour partager la lumière et la chaleur.
-
-**Cuisiner**
-
-- Mangez de préférence des aliments qui se mangent froids.
-- Un petit repas peut se préparer sur un réchaud de camping et, si vous avez un jardin ou un balcon, sur un barbecue au charbon de bois ou au gaz. Faites-le toujours dehors.
-- N'utilisez jamais de barbecue, de réchaud à gaz ou de charbon de bois à l'intérieur ou dans le garage, même avec la porte ouverte. Ne chauffez jamais avec une cuisinière au gaz ou un four.
+| Quoi | Garder ou jeter |
+|---|---|
+| Viande, poisson, lait, œufs, légumes coupés et restes, 4 heures ou plus sans réfrigération | jeter |
+| Aliments du congélateur avec des cristaux de glace, ou à 4 °C ou moins | cuisiner ou recongeler |
+| Aliments du congélateur devenus plus chauds | jeter |
+| Odeur, couleur ou texture étrange, ou doute | jeter, ne jamais goûter |
 
 **Groupe électrogène**
 
-- Ne faites jamais tourner un groupe électrogène à l'intérieur, à la cave ou dans le garage, même avec les portes et les fenêtres ouvertes.
-- Placez-le dehors dans un endroit sec et bien aéré, à au moins 6 mètres (20 pieds) des fenêtres, des portes et des ouvertures de ventilation. Tenez compte du fait qu'une fenêtre ou une porte laissée ouverte pour le câble fait refroidir le logement et facilite les cambriolages.
-- Laissez-le refroidir avant de faire le plein. Du carburant renversé sur des pièces chaudes peut prendre feu.
-- Raccordez les appareils avec des rallonges solides. Ne touchez pas le groupe électrogène si lui ou les appareils sont mouillés.
+- Placez-le à l'extérieur, au sec, à au moins 6 mètres des fenêtres, des portes et des ventilations, l'échappement tourné à l'opposé de la maison.
+- Laissez-le refroidir avant de refaire le plein. L'essence sur une pièce chaude prend feu.
+- Branchez les appareils directement avec une rallonge solide prévue pour l'extérieur. Ne touchez à rien si le groupe électrogène, le câble ou vos mains sont mouillés.
+- S'il tourne de toute façon, chargez tout en même temps : lampes, batteries, radios, téléphones, aussi ceux des voisins.
 
-**Téléphone et information**
+**Monoxyde de carbone.** Mal de tête, vertiges, nausées ou faiblesse près d'un feu, d'un poêle ou d'un moteur : sortez tout de suite avec tout le monde. Cherchez de l'aide et ne retournez pas à l'intérieur. Voir [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
 
-- Suivez les informations via une radio à piles ou l'autoradio.
-- Si le réseau mobile fonctionne encore, n'appelez que si c'est vraiment nécessaire et envoyez plutôt un SMS. Ainsi, le réseau reste libre pour les appels d'urgence.
-- Une panne d'électricité en soi n'est pas une urgence. N'appelez le 112 que si quelqu'un est en danger.
-- Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage, et suivez les informations des autorités à la radio. Voir Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+Source : [Centre de crise National : brochure OFF/ON en cas de pénurie d'électricité](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [CDC : Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov : Power Outages](https://www.ready.gov/power-outages) · [CDC : Carbon Monoxide Poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) · [Ne jouez pas avec le feu : CO](https://speelnietmetvuur.be/co/)
 
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Denk vooruit : pas d'électricité](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Ne jouez pas avec le feu : CO](https://speelnietmetvuur.be/co/)
+## Au-delà de trois jours
 
-### À l'extérieur ou en déplacement
+- **Répartissez votre courant.** D'abord les appareils médicaux, puis la radio, puis 1 lampe par soir, et seulement ensuite les téléphones. Le [planificateur d'énergie](/fr/app/energie/) montre combien d'heures vos batteries tiennent.
+- **Trouvez du courant.** Une voiture, une batterie externe avec panneau solaire, une batterie portable : voir [Lumière et énergie](/fr/app/gids/licht-en-energie/). Si vous avez des panneaux solaires sur le toit, ils ne fonctionnent généralement pas sans réseau. Les exceptions se trouvent dans [Panneaux solaires et batteries](/fr/app/gids/zonnepanelen-en-batterijen/).
+- **Vivez avec le soleil.** Cuisinez, faites la vaisselle, réparez et videz le seau des toilettes à la lumière du jour.
+- **Économisez le combustible.** Une seule pièce chauffée et une seule cuisson par jour pour plusieurs ménages ensemble.
+- **Attention au feu.** Partout, on cuisine, on se chauffe et on s'éclaire maintenant avec des flammes, et les pompiers ont moins d'eau. Placez un seau d'eau ou de sable à côté de chaque feu. Voir [Prévenir et éteindre un incendie](/fr/app/gids/brandpreventie-en-blussen/).
+- **L'eau, les toilettes, le rationnement et la liste du jour** se trouvent dans [Sans électricité ni internet](/fr/app/gids/lange-uitval/).
 
-- Les feux de signalisation peuvent tomber en panne. Déplacez-vous le moins possible.
-- Les trains, les trams et les métros peuvent s'arrêter, parfois entre deux stations.
-- Les distributeurs de billets et les stations-service peuvent être hors service. Les magasins ne peuvent pas encaisser si les caisses et les portes ne fonctionnent plus.
+Source : [Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Source : [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
+## Qui a besoin d'une aide supplémentaire
 
-### En voiture
+- **Oxygène, ventilation, dialyse.** Trouvez dès le début un endroit avec un courant de secours, comme un hôpital. N'attendez pas que la batterie soit vide. Une maison de repos n'a pas toujours de courant de secours.
+- **Médicaments à conserver au frais.** Si le courant a été coupé un jour ou plus, jetez-les, sauf si la notice dit autre chose. Si une vie en dépend, utilisez-les jusqu'à ce qu'il y en ait de nouveaux. Voir [Médicaments et soins](/fr/app/gids/medicatie-en-zorg/).
+- **Étage élevé d'un immeuble.** Sans ascenseur et sans pression d'eau, un étage plus bas ou une autre maison convient souvent mieux. Déménagez de jour. Voir [Vivre en appartement](/fr/app/gids/wonen-in-een-appartement/).
+- **Personnes âgées.** Beaucoup disent que tout va bien et restent dans le froid. Allez voir 2 fois par jour, apportez une boisson chaude et proposez d'habiter ensemble dans une seule maison.
+- **Bébés.** Voir [Nourrir un bébé en situation d'urgence](/fr/app/gids/babyvoeding-in-nood/).
 
-- Limitez vos déplacements en voiture, parce que les feux de signalisation risquent de ne pas fonctionner.
-- L'autoradio est une bonne source d'informations.
-- Ne laissez jamais tourner le moteur dans un garage fermé. Ouvrez toujours d'abord la porte du garage.
+Source : [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov : Power Outages](https://www.ready.gov/power-outages) · [Berlin, Steglitz-Zehlendorf : évaluation de la panne de courant de janvier 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Gouvernement britannique : Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
 
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [Ne jouez pas avec le feu : CO](https://speelnietmetvuur.be/co/) · [CDC: carbon monoxide](https://www.cdc.gov/carbon-monoxide/about/index.html)
+## Quand c'est terminé
 
-### Au travail ou à l'école
+1. Rallumez les appareils un par un. Commencez par le frigo et le chauffage.
+2. Regardez les glaçons et le tableau ci-dessus avant de manger quoi que ce soit.
+3. Laissez couler les robinets jusqu'à ce que l'eau soit claire. Écoutez si vous pouvez la boire.
+4. Après le gel, contrôlez toutes les conduites pour repérer les fuites.
+5. Rechargez et remplissez tout de suite tout.
 
-- Discutez à l'avance avec vos collègues de ce que vous faites en cas de situation d'urgence au travail.
-- Vérifiez si l'école de vos enfants est préparée.
-- Tenez compte de la panne des ascenseurs, des portes automatiques et des transports en commun si vous devez rentrer chez vous.
+Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [CDC : Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf : évaluation de la panne de courant de janvier 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf)
 
-Source : [Centre de crise National : faites un plan](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf)
+## À préparer à l'avance
 
-### Enfants
+De l'eau potable, 3 litres par personne et par jour, des aliments qui se mangent froids, des lampes de poche et une radio avec des piles de réserve, une batterie externe, un détecteur de CO à piles, de l'argent liquide et une liste de numéros sur papier. Si une coupure est annoncée, rechargez tout, faites le plein, remplissez de l'eau et des thermos et mettez des bouteilles d'eau au congélateur : elles le gardent froid plus longtemps et vous pouvez les boire ensuite. Voir [Réserve d'urgence](/fr/app/gids/noodvoorraad/).
 
-- Prévoyez de l'alimentation pour bébé, des langes et des vêtements de rechange dans votre kit d'urgence.
-- Exercez de manière ludique ce que vous ferez si le courant est coupé. Restez vous-même calme et limitez les images effrayantes.
-
-Source : [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [Denk vooruit : questions et réponses](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
-
-### Personnes vulnérables
-
-**Dépendant d'appareils médicaux**
-
-- Faites à l'avance avec votre médecin ou votre prestataire de soins un plan pour les appareils médicaux électriques et pour les médicaments qui doivent rester au frais.
-- Contactez à l'avance le fournisseur de vos dispositifs médicaux pour discuter de ce qui se passe en cas de panne d'électricité.
-- Demandez à l'avance à votre médecin combien de temps vos médicaments supportent des températures plus élevées.
-- Si vous recevez des soins à domicile, si vous utilisez une alarme personnelle ou des repas à domicile, demandez à l'avance si et comment ces services continuent à fonctionner en cas de panne prolongée. Une alarme personnelle peut elle-même tomber en panne. Si une personne vit dans une maison de repos et de soins, renseignez-vous sur l'alimentation de secours.
-- Pendant la panne, suivez le plan que vous avez établi avec votre prestataire de soins.
-
-**Médicaments qui doivent rester au frais**
-
-- Jetez ces médicaments liquides après un jour ou plus sans électricité, sauf si la notice indique autre chose. Demandez le plus vite possible une nouvelle réserve à votre médecin ou à votre pharmacien.
-- Si une vie dépend du médicament, utilisez-le jusqu'à ce qu'une nouvelle réserve soit disponible.
-
-**Voisins**
-
-- Veillez sur les voisins ou la famille qui ont besoin d'une aide supplémentaire. Si l'appel ne passe pas, passez chez eux.
-- Vous pouvez par exemple prêter une batterie externe pour recharger un téléphone.
-
-Source : [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Denk vooruit : pas d'électricité](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Croix-Rouge de Flandre : panne de courant et de communication](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf)
-
-### Animaux domestiques et autres animaux
-
-- Prévoyez de la nourriture et de l'eau pour 72 heures, deux gamelles et les médicaments de votre animal.
-
-Source : [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
-
-## Après
-
-**Rallumer les appareils**
-
-- Ne rallumez pas tous les appareils en même temps. Attendez que le réseau soit rétabli, pour qu'il ne soit pas surchargé.
-- N'appelez pas et ne surfez pas tout de suite en masse. Laissez d'abord le réseau se stabiliser.
-
-**Contrôler les aliments**
-
-- Vérifiez le sac de glaçons. Si la glace a fondu puis a regelé, les aliments sont probablement avariés.
-- Jetez les aliments au moindre doute sur leur fraîcheur, ou s'ils ont une odeur, une couleur ou une texture étrange.
-- Vous pouvez recongeler ou cuisiner des aliments surgelés décongelés qui contiennent encore des cristaux de glace ou qui sont encore à 4 °C ou moins.
-- Jetez les aliments périssables restés 4 heures ou plus sans réfrigération : viande, poisson, fruits et légumes coupés, œufs, lait et restes. Jetez les aliments surgelés décongelés qui sont à plus de 4 °C.
-- Un thermomètre dans le réfrigérateur et le congélateur aide à en juger.
-
-**Ranger et reconstituer**
-
-- Reconstituez votre kit d'urgence.
-- Vérifiez auprès de vos proches et voisins vulnérables que tout va bien.
-
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: power outages](https://www.ready.gov/power-outages)
-
-## À ne pas faire
-
-- Ne pas utiliser de groupe électrogène, de barbecue, de charbon de bois, de réchaud de camping ou de moteur à l'intérieur, à la cave ou dans un garage fermé.
-- Ne pas chauffer avec une cuisinière au gaz ou un four.
-- Ne pas laisser brûler des bougies sans surveillance.
-- Ne pas raccorder soi-même un groupe électrogène à l'installation de la maison.
-- Ne pas appeler le 112 pour des informations sur la panne d'électricité. Par le passé, les numéros d'urgence ont été surchargés pour cette raison.
-- Ne pas appeler le 112 uniquement parce que votre GSM affiche le message « réseau non disponible, appels d'urgence uniquement ».
-- Ne pas rallumer tous les appareils en même temps après le rétablissement.
-
-Source : [Ne jouez pas avec le feu : CO](https://speelnietmetvuur.be/co/) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Centre de crise National : brochure OFF/ON](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes)
-
-## Plus d'informations
-
-À lire à l'avance, ou si internet fonctionne :
-
-- Le Centre de crise National sur la perturbation de l'électricité et le plan de délestage.
-- SPF Économie : comment fonctionne le plan de délestage, à quelle tranche appartient votre commune et ce qui se passe avec la téléphonie.
-- Votre gestionnaire de réseau (Fluvius, ORES, Sibelga ou RESA) pour les pannes et la carte des interruptions en cours.
-- BE-Alert pour être alerté.
-
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [SPF Économie : qu'est-ce qu'un plan de délestage ?](https://economie.fgov.be/fr/themes/energie/securite-dapprovisionnement/electricite/penurie-delectricite/le-delestage/quest-ce-que-le-plan-de) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [ORES](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [BE-Alert](https://www.be-alert.be/fr)
+Source : [Centre de crise National : un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Centre de crise National : brochure OFF/ON en cas de pénurie d'électricité](https://centredecrise.be/sites/default/files/documents/files/OffOn-triptyque-F.pdf) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ne jouez pas avec le feu : CO](https://speelnietmetvuur.be/co/)

@@ -1,7 +1,7 @@
 ---
 titel: Diarrhoea, vomiting and dehydration
 volgorde: 23
-kort: "Have the ill person drink small amounts often. With heavy losses, give ORS from a sachet, or a home-made solution of 1 litre of drinking water, half a teaspoon of salt and 6 teaspoons of sugar. Drowsy, confused or hard to wake - call 112 or send for help."
+kort: "Give small sips often. To make ORS yourself: 1 litre of drinking water, half a teaspoon of salt and 6 teaspoons of sugar, fully dissolved."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,6 +23,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "Hesperian: Some Very Common Sicknesses"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf
+  - naam: "Hesperian: How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -48,7 +52,6 @@ Diarrhoea is loose or watery stools 3 times a day or more. Diarrhoea and vomitin
 **Severe dehydration:** drowsy, confused or hard to wake, no longer able to drink, no urine for hours, a fold of skin that takes 2 seconds or longer to disappear.
 
 Source: [Gezondheid en Wetenschap: Severe diarrhoea](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Dehydration](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO: Diarrhoeal disease](https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html)
-
 
 ## What to do
 
@@ -83,7 +86,7 @@ Source: [Gezondheid en Wetenschap: Severe diarrhoea](https://www.gezondheidenwet
 ORS (oral rehydration solution) is a solution of salts and sugar that helps the body absorb water better.
 
 1. Wash your hands and use a clean bottle or jug.
-2. Use drinking water. If you are not sure about the water, boil it first and let it cool (see the guide Drinking water).
+2. Use drinking water. If you are not sure about the water, boil it first and let it cool (see [Drinking water: storing, finding and purifying](/en/app/gids/water/)).
 3. **With a sachet:** dissolve the whole sachet in the amount of water stated on the packaging.
 4. **Without a sachet:** mix half a teaspoon of salt and 6 teaspoons of sugar into 1 litre of water. Use level teaspoons and stir until everything has dissolved.
 5. Cover it and do not make more than you will drink that day.
@@ -92,24 +95,44 @@ Measure precisely. Too much salt is dangerous for a child, and too much sugar ma
 
 Source: [Gezondheid en Wetenschap: Severe diarrhoea](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Vomiting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [Gezondheid en Wetenschap: Dehydration](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO: Oral rehydration solution](https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
 - Write down how much the ill person drinks, how often they vomit or have diarrhoea and when they pass urine. Regular, pale urine is a good sign.
 - Give ORS until the diarrhoea stops. Check every hour whether the signs of dehydration are easing.
+- Give sips every 5 minutes, day and night, until the person is urinating normally again. A large adult needs 3 litres or more a day.
+- Let the person eat again as soon as they want to: small portions, several times a day. Eating helps them recover faster.
 - If a child's eyelids swell, stop the ORS and give breast milk or water until the swelling has gone.
 - Only let someone who is drowsy drink if they can swallow well. Lay them on their side.
-- Keep the ill person apart, give them their own toilet or bucket and do not let them cook for others. How to do this without tap water is covered in the guide Hygiene and sanitation.
+- Keep the person apart, give them their own toilet or bucket and do not let them cook for others. See [Hygiene and sanitation without tap water](/en/app/gids/hygiene-en-sanitair/).
 - If several people fall ill at the same time, think of contaminated water or food.
 
-Source: [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap: Dehydration](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+### A child with signs of dehydration: the first 4 hours
 
+Give the amount below a little at a time, spread over 4 hours. On top of that, give the ORS after each loose stool, and keep breastfeeding.
+
+| Weight of the child | ORS in 4 hours |
+|---|---|
+| less than 6 kg | 200 to 400 ml |
+| 6 to 10 kg | 400 to 700 ml |
+| 10 to 12 kg | 700 to 900 ml |
+| 12 to 19 kg | 900 to 1400 ml |
+| 19 to 30 kg | 1400 to 2200 ml |
+
+Check again after 4 hours. If the signs have gone, carry on with ORS after each loose stool and offer food every 3 to 4 hours. If they are still there, repeat the 4 hours and seek medical help.
+
+**Take the person to medical help yourself if they:**
+
+- have not urinated for 12 hours;
+- cannot drink anything or vomit everything for a day; with a baby, wait only a few hours;
+- become drowsy or confused, or develop a fast, weak pulse and fast, deep breathing.
+
+Source: [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap: Dehydration](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Hesperian: Some Very Common Sicknesses](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf) · [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Call 112 if
 
 - the ill person is drowsy, confused, hard to wake or unconscious;
 - they can no longer drink;
-- they have signs of shock (see topic 6).
+- they have signs of shock (see [Shock](/en/app/eerste-hulp/06-shock/)).
 
 See a doctor for:
 
@@ -122,12 +145,10 @@ See a doctor for:
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Tell the person who goes for help how long the vomiting or diarrhoea has lasted and when the ill person last passed urine.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Dehydration](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [Gezondheid en Wetenschap: Severe diarrhoea](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Vomiting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

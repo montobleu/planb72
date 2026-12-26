@@ -2,9 +2,11 @@
 titel: "Todesfall in einer Krise"
 module: samenleven
 volgorde: 6
-kort: "Was Sie tun, wenn jemand stirbt und nicht sofort Hilfe kommt: feststellen, respektvoll versorgen und aufbewahren, was gefährlich ist und was nicht, identifizieren, Kinder und Trauer und die Formalitäten danach."
+kort: "Was Sie tun, wenn jemand stirbt und nicht sofort Hilfe kommt: feststellen, respektvoll versorgen und aufbewahren, Bestatten als letzte Möglichkeit, was gefährlich ist und was nicht, identifizieren, Abschied, Kinder und Trauer."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS Wirral: die letzten Tage, für Angehörige"
     url: "https://www.wchc.nhs.uk/?p=28722"
@@ -18,6 +20,8 @@ bronnen:
     url: "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx"
   - naam: "WHO: Fragen zu Verstorbenen nach Katastrophen"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "HSE: Excavations"
+    url: "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
   - naam: "VRT NWS: was ist zu tun, wenn jemand stirbt"
     url: "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/"
   - naam: "Belgium.be: Bestattung"
@@ -30,10 +34,6 @@ bronnen:
     url: "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin"
   - naam: "Gezondheid en Wetenschap: Erste Hilfe bei Trauer"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
-  - naam: "Flandern: Regelungen bei einem Todesfall"
-    url: "https://www.vlaanderen.be/regelingen-bij-een-overlijden"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 In einer schweren Krise kann es Stunden oder Tage dauern, bis ein Arzt oder Bestatter kommt. Das ist schwer, aber Sie müssen nichts überstürzen. Eine verstorbene Person ist in den meisten Fällen keine Gefahr für die Gesundheit. Dieser Ratgeber hilft, ruhig und mit Respekt das Nötige zu tun. **Die Lebenden gehen immer vor**: Helfen Sie zuerst Verletzten und Kranken.
@@ -105,9 +105,22 @@ Quelle: [Marie Curie: Versorgung nach dem Tod](https://www.mariecurie.org.uk/pro
 - Streuen Sie keinen Kalk und sprühen Sie kein Desinfektionsmittel. Das hilft nicht.
 - Legen Sie die Person nicht in die Nähe von Essen, Trinkwasser oder einem Brunnen.
 
-**Bestatten Sie nicht selbst.** In Belgien ist das nur auf einem Friedhof und mit Genehmigung der Gemeinde erlaubt. Dauert eine Katastrophe so lange, dass die Aufbewahrung nicht mehr gelingt, organisieren die Behörden einen vorläufigen Friedhof mit einzelnen, gekennzeichneten Gräbern. Fragen Sie bei Gemeinde oder Polizei danach.
+Quelle: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: Versorgung nach dem Tod](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: Fragen zu Verstorbenen nach Katastrophen](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies)
 
-Quelle: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: Versorgung nach dem Tod](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: Fragen zu Verstorbenen nach Katastrophen](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [VRT NWS: was ist zu tun, wenn jemand stirbt](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: Bestattung](https://www.belgium.be/nl/familie/overlijden/begraven)
+## Bestatten ist die letzte Möglichkeit
+
+Bestatten ist nur auf einem Friedhof und mit Genehmigung der Gemeinde erlaubt. Dauert eine Katastrophe so lange, dass die Aufbewahrung nicht mehr gelingt, organisieren die Behörden einen vorläufigen Friedhof. Schicken Sie deshalb zuerst jemanden zu Gemeinde, Polizei oder Feuerwehr und versuchen Sie es jeden Tag erneut.
+
+**Nur wenn niemand erreichbar ist und die Aufbewahrung wirklich nicht mehr gelingt,** legen Sie ein vorläufiges Grab an. Machen Sie es so, dass man es später wiederfinden und öffnen kann.
+
+1. Vergeben Sie zuerst einen Code und machen Sie Fotos und Notizen, wie unten im Abschnitt über das Identifizieren beschrieben.
+2. Wählen Sie eine Stelle mindestens 200 m von jedem Brunnen oder jeder Trinkwasserquelle und 30 m von einer Quelle, einem Bach oder Fluss entfernt. Nicht dort, wo Grundwasser in die Grube läuft.
+3. Graben Sie für jede Person ein eigenes Grab von 1,5 m Tiefe. Die Wände können auf die grabende Person einstürzen: Schrägen Sie sie ab, in nassem Boden noch flacher, und legen Sie die Erde nicht an den Rand.
+4. Wickeln Sie die Person in ein Laken und eine feste Plane. Streuen Sie keinen Kalk.
+5. Bringen Sie den Code am Körper und an einer festen Markierung über dem Grab an. Zeichnen Sie eine Skizze mit Abständen zu festen Punkten, etwa einer Mauer oder einem Baum.
+6. Melden Sie das Grab der Gemeinde oder Polizei, sobald das möglich ist.
+
+Quelle: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [HSE: Excavations](https://www.hse.gov.uk/construction/safetytopics/excavations.htm) · [VRT NWS: was ist zu tun, wenn jemand stirbt](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: Bestattung](https://www.belgium.be/nl/familie/overlijden/begraven)
 
 ## Was gefährlich ist und was nicht
 
@@ -189,25 +202,10 @@ Mehr steht in [Psychische Widerstandskraft](/de/app/gids/mentale-veerkracht/).
 
 Quelle: [Gezondheid en Wetenschap: Erste Hilfe bei Trauer](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf)
 
-## Formalitäten, wenn alles wieder funktioniert
+## Wenn die Dienste wieder arbeiten
 
-1. **Arzt:** Verlangen Sie die Todesbescheinigung. Nach einem Unfall oder verdächtigen Todesfall gibt es auch einen Polizeibericht, und die Staatsanwaltschaft muss die Bestattung genehmigen.
-2. **Meldung** so bald wie möglich bei der Gemeinde, in der die Person starb. Meist übernimmt das der Bestatter. Sie brauchen: die Bescheinigung, den Personalausweis der verstorbenen und der meldenden Person, den Führerschein und die letztwillige Verfügung, falls vorhanden.
-3. **Die Genehmigung** zur Beerdigung oder Einäscherung kommt von derselben Gemeinde.
-4. **Verständigen Sie** Bank, Arbeitgeber, Krankenkasse, Versicherungen, Notar, Vermieter, Energie und Telefon. Die Bank sperrt die Konten, bis die Erben bekannt sind.
-5. **Das Kennzeichen** und andere Dokumente geben Sie bei der zuständigen Stelle zurück.
-6. **Fragen Sie nach**, ob Anspruch auf eine Hinterbliebenenpension oder eine Leistung von Krankenkasse oder Versicherung besteht.
+1. Lassen Sie den Tod von einem Arzt feststellen und bitten Sie um die Bescheinigung.
+2. Melden Sie den Todesfall bei der Gemeinde, in der die Person gestorben ist, mit Bescheinigung und Personalausweis. Ein Bestattungsunternehmen kann das übernehmen.
+3. Geben Sie Ihre Notizen, Fotos und Codes bei Polizei oder Gemeinde ab und behalten Sie eine Kopie.
 
-Bewahren Sie alle Notizen, Fotos und Belege auf: Nach einer Katastrophe fragen Versicherung und Behörden oft danach.
-
-Quelle: [Flandern: Sterbefallanzeige](https://www.vlaanderen.be/overlijdensaangifte) · [Flandern: Regelungen bei einem Todesfall](https://www.vlaanderen.be/regelingen-bij-een-overlijden) · [Belgium.be: Bestattung](https://www.belgium.be/nl/familie/overlijden/begraven)
-
-## Checkliste
-
-- [ ] Im Zweifel: 112 und Wiederbelebung.
-- [ ] Uhrzeit und Umstände sind notiert.
-- [ ] Ein Arzt ist verständigt, oder jemand ist unterwegs.
-- [ ] Die Person liegt flach, bedeckt und kühl, mit einem Namen oder Code.
-- [ ] Alle haben sich die Hände gewaschen.
-- [ ] Die Kinder wissen es, in einfachen Worten.
-- [ ] Polizei oder Gemeinde weiß, wo die verstorbene Person ist.
+Quelle: [Flandern: Sterbefallanzeige](https://www.vlaanderen.be/overlijdensaangifte)

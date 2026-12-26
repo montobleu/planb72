@@ -2,12 +2,16 @@
 titel: "EHBO-koffer"
 module: gezondheid
 volgorde: 8
-kort: "Wat in de koffer voor thuis, de auto en de vluchttas hoort, waarvoor elk stuk dient, wat je in de plaats kunt gebruiken, hoe je alles bijhoudt en wat je toevoegt na een opleiding."
+kort: "Wat je in de plaats gebruikt als er geen verband is, hoe je weken toekomt met weinig, wat bovenaan ligt, wat in de koffer voor thuis, de auto en de vluchttas hoort, en hoe je alles bijhoudt."
 status: concept
 datum: "2026-12-26"
 bronnen:
+  - naam: "Hato Hone St John: Dressings and Bandages"
+    url: "https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/"
   - naam: "Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie"
     url: "https://www.rodekruis.be/storage/main/checklist-vakantie.pdf"
+  - naam: "Hesperian: First Aid"
+    url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_10.pdf"
   - naam: "Ready.gov: Build A Kit"
     url: "https://www.ready.gov/kit"
   - naam: "Ethias: Verplicht veiligheidstoebehoren in een voertuig"
@@ -16,15 +20,67 @@ bronnen:
     url: "https://jeugd.rodekruis.be/storage/jrk/20170616-inf-inhoud-eerstehulprugzak-v1.00.pdf"
   - naam: "Securex: Verbanddoos"
     url: "https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf"
-  - naam: "Hato Hone St John: Dressings and Bandages"
-    url: "https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/"
   - naam: "U.S. Department of Homeland Security: Stop the Bleed, Applying a Tourniquet"
     url: "https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf"
 ---
 
-Een goede koffer is klein, volledig en meteen te vinden. In een crisis kan hulp langer op zich laten wachten en zijn apotheken misschien dicht. Hoe je een wonde, brandwonde of breuk verzorgt, lees je bij [eerste hulp](/app/eerste-hulp/). Deze gids gaat over het materiaal.
+Deze gids gaat over het materiaal. Hoe je een wonde, brandwonde of breuk verzorgt, lees je bij [eerste hulp](/app/eerste-hulp/).
 
-Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+## Als je iets niet hebt
+
+| Ontbreekt | Goede vervanging | Let op |
+| --- | --- | --- |
+| Handschoenen | schone plastic zak over je hand | was daarna je handen |
+| Drukverband | dikke prop van schone, niet pluizende stof, stevig vastgebonden | blijf eerst met je hand drukken |
+| Steriel kompres | pas gewassen en gestreken katoen, bijvoorbeeld een zakdoek of kussensloop | vervang door steriel zodra het kan |
+| Zwachtel | repen van een laken, een sjaal, een kous | niet te strak |
+| Draagdoek | sjaal, hemd met de mouw vastgespeld aan de borst | hand iets hoger dan de elleboog |
+| Spalk | opgerolde krant, deken of kussen rond het lichaamsdeel | zet niets recht |
+| Brandwondverband | huishoudfolie, los opgelegd | eerst koelen, niet strak rond een arm of been wikkelen |
+| Isolatiedeken | droge deken, jas, krantenpapier tussen lagen | ook onder de persoon |
+| Koelzakje | nat doekje of zak diepvriesgroenten in een doek | nooit rechtstreeks op de huid |
+| Fysiologisch water | drinkbaar kraantjeswater | geen ontsmettingsmiddel in het oog |
+
+Improviseren is een tijdelijke oplossing. Is de wonde diep, vuil, een beet of een grote brandwonde, zoek dan een arts zodra dat kan.
+
+Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
+
+## Weken toekomen met weinig verband
+
+**Zuinig zijn**
+
+- Reken op 1 kompres per wonde per dag. Tel wat je hebt, dan weet je voor hoeveel dagen het volstaat.
+- Hou steriele kompressen voor diepe wonden en brandwonden. Een klein schaafwondje dat gewassen is, mag open blijven.
+- Vervang een verband elke dag, en meteen als het nat of vuil is. Een vuil of nat verband is slechter dan geen verband.
+- Een gebruikt kompres gebruik je niet opnieuw. Zwachtels, driehoeksverbanden en stof kun je wassen.
+
+**Zelf verband maken van stof**
+
+1. Neem katoen dat niet pluist, zoals een laken, kussensloop of hemd. Knip lapjes van 10 x 10 cm en repen van 5 tot 10 cm breed.
+2. Was de stof met zeep en spoel goed.
+3. Droog ze in de zon of strijk ze, op een propere plek zonder stof.
+4. Voor een verse of diepe wonde: wikkel een propere lap in dik papier, plak het dicht en bak het pakje 20 minuten in een oven. Zet een pan water onderaan in de oven, dan verbrandt de stof niet. Blijf erbij.
+5. Laat het pakje dicht tot je het nodig hebt.
+
+**Schaar en pincet** kook je 20 minuten uit in water. Laat ze afkoelen zonder ze met je vingers aan te raken bij de punt.
+
+Bron: [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_10.pdf)
+
+## Eerst grijpen
+
+Leg de koffer zo in dat het dringendste bovenaan ligt, in een doorzichtig zakje:
+
+1. handschoenen;
+2. drukverband;
+3. grote kompressen;
+4. schaar;
+5. isolatiedeken.
+
+Daaronder komt wat kan wachten. Schrijf op de zakjes wat erin zit, met een cijfer of tekening voor wie de taal niet leest.
+
+**Gebruik van een steriel kompres:** was of ontsmet je handen, trek handschoenen aan, open de verpakking pas als de wonde klaar is en raak alleen de rand aan. Het kompres moet aan elke kant ongeveer 2,5 centimeter over de wonde uitsteken. Leg een zwachtel stevig maar niet knellend aan. Worden vingers of tenen koud, blauw of gevoelloos, maak hem dan losser.
+
+Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
 
 ## Drie sets, drie plaatsen
 
@@ -36,7 +92,7 @@ Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rod
 
 Heb je maar geld of plaats voor één set, neem dan een draagbare koffer voor thuis die je kunt meenemen.
 
-Koop een lege doos en vul ze zelf, of koop een gevulde koffer en vergelijk hem met de lijst hieronder. In goedkope sets zitten vaak veel kleine pleisters en weinig verband.
+In goedkope gevulde sets zitten vaak veel kleine pleisters en weinig verband. Vergelijk met de lijst hieronder en vul aan.
 
 Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ethias: Verplicht veiligheidstoebehoren in een voertuig](https://www.ethias.be/pro/pdf/Verplicht-veiligheidstoebe-oren-in-een-voertuig.pdf)
 
@@ -81,40 +137,18 @@ Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rod
 
 Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
 
-## Eerst grijpen
+## Aanpassen aan je gezin
 
-Leg de koffer zo in dat het dringendste bovenaan ligt, in een doorzichtig zakje:
+- **Baby of jong kind:** koortsthermometer, kleine pleisters, fysiologisch water voor neus en oog.
+- **Ouderen met dunne huid:** verband dat niet aan de wonde kleeft, zwachtel in plaats van kleefpleister.
+- **Zware allergie:** het voorgeschreven noodmiddel altijd bij de persoon zelf, nooit in een koffer die thuis blijft.
+- **Suikerziekte:** meter, strips en iets zoets.
+- **Bloedverdunners:** een drukverband extra, en noteer het op de kaart.
+- **Werken met kettingzaag of machines:** drukverbanden op je lichaam of binnen handbereik, niet in de auto.
+- **Strand of bergen:** zonnecrème van minstens factor 30, zonnebril, oogspoelflesje, isolatiedeken.
+- **Huisdier:** rol zelfklevend verband en een muilkorf. Een dier met pijn bijt.
 
-1. handschoenen;
-2. drukverband;
-3. grote kompressen;
-4. schaar;
-5. isolatiedeken.
-
-Daaronder komt wat kan wachten. Schrijf op de zakjes wat erin zit, met een cijfer of tekening voor wie de taal niet leest.
-
-**Gebruik van een steriel kompres:** was of ontsmet je handen, trek handschoenen aan, open de verpakking pas als de wonde klaar is en raak alleen de rand aan. Het kompres moet aan elke kant ongeveer 2,5 centimeter over de wonde uitsteken. Leg een zwachtel stevig maar niet knellend aan. Worden vingers of tenen koud, blauw of gevoelloos, maak hem dan losser.
-
-Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
-
-## Als je iets niet hebt
-
-| Ontbreekt | Goede vervanging | Let op |
-| --- | --- | --- |
-| Handschoenen | schone plastic zak over je hand | was daarna je handen |
-| Drukverband | dikke prop van schone, niet pluizende stof, stevig vastgebonden | blijf eerst met je hand drukken |
-| Steriel kompres | pas gewassen en gestreken katoen, bijvoorbeeld een zakdoek of kussensloop | vervang door steriel zodra het kan |
-| Zwachtel | repen van een laken, een sjaal, een kous | niet te strak |
-| Draagdoek | sjaal, hemd met de mouw vastgespeld aan de borst | hand iets hoger dan de elleboog |
-| Spalk | opgerolde krant, deken of kussen rond het lichaamsdeel | zet niets recht |
-| Brandwondverband | huishoudfolie, los opgelegd | eerst koelen, niet strak rond een arm of been wikkelen |
-| Isolatiedeken | droge deken, jas, krantenpapier tussen lagen | ook onder de persoon |
-| Koelzakje | nat doekje of zak diepvriesgroenten in een doek | nooit rechtstreeks op de huid |
-| Fysiologisch water | drinkbaar kraantjeswater | geen ontsmettingsmiddel in het oog |
-
-Improviseren is een tijdelijke oplossing. Is de wonde diep, vuil, een beet of een grote brandwonde, zoek dan een arts zodra dat kan.
-
-Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf)
+Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [Securex: Verbanddoos](https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf)
 
 ## Bijhouden
 
@@ -135,25 +169,12 @@ Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/firs
 | --- | --- |
 | Steriele kompressen en drukverband | niet meer op een wonde. Bewaar apart om te oefenen of als opvulling |
 | Zwachtels en driehoeksverband | bruikbaar zolang ze schoon en stevig zijn |
-| Ontsmettingsmiddel, fysiologisch water | niet meer gebruiken, meegeven aan het containerpark of vragen aan de apotheker |
+| Ontsmettingsmiddel, fysiologisch water | niet meer gebruiken. Spoel een wonde met drinkbaar water |
 | Pleisters | vervang ze als ze niet meer kleven |
 
-Heb je geen geldig steriel kompres meer, dek de wonde dan voorlopig af met schone, niet pluizende stof en laat ze zo snel mogelijk nakijken.
+Heb je geen geldig steriel kompres meer, maak dan zelf verband van stof zoals hierboven, en laat een diepe wonde nakijken zodra dat kan.
 
 Bron: [Hato Hone St John: Dressings and Bandages](https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/dressings-and-bandages/) · [Securex: Verbanddoos](https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
-
-## Aanpassen aan je gezin
-
-- **Baby of jong kind:** koortsthermometer, kleine pleisters, fysiologisch water voor neus en oog.
-- **Ouderen met dunne huid:** verband dat niet aan de wonde kleeft, zwachtel in plaats van kleefpleister.
-- **Zware allergie:** het voorgeschreven noodmiddel altijd bij de persoon zelf, nooit in een koffer die thuis blijft.
-- **Suikerziekte:** meter, strips en iets zoets.
-- **Bloedverdunners:** een drukverband extra, en noteer het op de kaart.
-- **Werken met kettingzaag of machines:** drukverbanden op je lichaam of binnen handbereik, niet in de auto.
-- **Strand of bergen:** zonnecrème van minstens factor 30, zonnebril, oogspoelflesje, isolatiedeken.
-- **Huisdier:** rol zelfklevend verband en een muilkorf. Een dier met pijn bijt.
-
-Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [Securex: Verbanddoos](https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf)
 
 ## Na een opleiding
 
@@ -170,17 +191,3 @@ Daarna kun je toevoegen, alleen als je ermee geoefend hebt:
 Oefen één keer per jaar met je gezin: koffer halen, handschoenen aan, drukverband aanleggen, 112 bellen naspelen. In het donker, met een zaklamp.
 
 Bron: [Jeugd Rode Kruis: Inhoud eerstehulprugzak](https://jeugd.rodekruis.be/storage/jrk/20170616-inf-inhoud-eerstehulprugzak-v1.00.pdf) · [Securex: Verbanddoos](https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf) · [U.S. Department of Homeland Security: Stop the Bleed, Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf)
-
-## Checklist
-
-- [ ] Koffer thuis op een vaste plek die iedereen kent.
-- [ ] Verbandetui en aanvulling in de auto.
-- [ ] Klein zakje in de vluchttas.
-- [ ] Dringendste materiaal bovenaan.
-- [ ] Kaart met noodnummers en medische gegevens.
-- [ ] Handleiding op papier.
-- [ ] Inventarislijst in het deksel, eerste vervaldatum op de buitenkant.
-- [ ] Twee keer per jaar nagekeken.
-- [ ] Minstens één gezinslid volgde een cursus.
-
-Bron: [Rode Kruis-Vlaanderen: Checklist eerste hulp op vakantie](https://www.rodekruis.be/storage/main/checklist-vakantie.pdf) · [Securex: Verbanddoos](https://www.securex.be/getmedia/75fe873c-1954-4d00-b3a2-ddbcef149c90/brochure_first_aid_kit_dutch.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)

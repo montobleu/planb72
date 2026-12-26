@@ -1,9 +1,9 @@
 ---
 titel: Recognising a stroke or heart attack
 volgorde: 16
-kort: "Drooping mouth, weak arm, difficulty speaking: call 112 or have someone get help and write down the time. Pressing pain in the chest: call 112, even if it passes after 5 minutes."
+kort: "Drooping mouth, weak arm, trouble speaking or crushing chest pain: note the time, keep the person at rest and find the fastest way to a hospital."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for a stroke"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut
@@ -18,7 +18,7 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -88,7 +88,7 @@ Source: [Gezondheid en Wetenschap: Stroke](https://www.gezondheidenwetenschap.be
 7. Have someone fetch an AED and put it close to the casualty, in case it is needed.
 8. Reassure the casualty. Stay with them until the emergency services arrive and monitor the breathing and level of consciousness.
 9. If the condition changes, for example if the casualty collapses, report this to 112 if the connection is working, or to the emergency responders when they arrive.
-10. If the casualty becomes unconscious and is not breathing normally, start CPR and use the AED (see topic 2).
+10. If the casualty becomes unconscious and is not breathing normally, start CPR and use the AED (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Source: [Gezondheid en Wetenschap: Stroke](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Heart attack](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -101,6 +101,7 @@ Source: [Gezondheid en Wetenschap: Stroke](https://www.gezondheidenwetenschap.be
 - Monitor the breathing and level of consciousness continuously. Write down the time at which the symptoms started and every change. Pass this on to the healthcare professionals.
 - Even if the symptoms of a stroke disappear, the casualty must see a doctor. The signs point to brain injury.
 - If someone has known angina pectoris and takes their own medication, 112 is sometimes not needed. Do call 112 if the pain does not disappear within a few minutes of the medication as it usually does.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Heart attack](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [Gezondheid en Wetenschap: Stroke](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut)
 
@@ -114,12 +115,11 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 
 **If you cannot get through**
 
-- Time matters: do not wait. Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in. For a stroke: also when the symptoms started.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. For a stroke: also when the symptoms started. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Divide the tasks among the bystanders: getting help, keeping an eye on the casualty, fetching their own medication or an AED.
 - Heart attack: stay with the casualty until help arrives. Do not let them make any effort.
 - Stroke: if no ambulance can come quickly, you sometimes have to take the casualty to a hospital yourself (see If help is a long time coming).
-- If you are giving CPR and are alone without a phone, see topic 2 (If you cannot get through).
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through).
 
 Source: [Gezondheid en Wetenschap: Stroke](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Heart attack](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

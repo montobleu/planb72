@@ -2,9 +2,11 @@
 titel: "Death during a crisis"
 module: samenleven
 volgorde: 6
-kort: "What to do when someone dies and help does not come straight away: establishing death, caring for and keeping the body with respect, what is and is not dangerous, identification, children and grief, and the formalities afterwards."
+kort: "What to do when someone dies and help does not come straight away: establishing death, caring for and keeping the body with respect, burial as a last resort, what is and is not dangerous, identification, saying goodbye, children and grief."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS Wirral: the last days, for families"
     url: "https://www.wchc.nhs.uk/?p=28722"
@@ -18,6 +20,8 @@ bronnen:
     url: "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx"
   - naam: "WHO: questions on the management of dead bodies"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "HSE: Excavations"
+    url: "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
   - naam: "VRT NWS: what to do when someone dies"
     url: "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/"
   - naam: "Belgium.be: burial"
@@ -30,10 +34,6 @@ bronnen:
     url: "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin"
   - naam: "Gezondheid en Wetenschap: first aid for grief"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
-  - naam: "Flanders: arrangements after a death"
-    url: "https://www.vlaanderen.be/regelingen-bij-een-overlijden"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 In a severe crisis it can take hours or days before a doctor or funeral director arrives. That is hard, but there is no need to rush anything. In most cases a person who has died is not a health hazard. This guide helps you to do what is needed calmly and with respect. **The living always come first**: help those who are injured or ill first.
@@ -105,9 +105,22 @@ Source: [Marie Curie: care after death](https://www.mariecurie.org.uk/profession
 - Do not scatter lime or spray disinfectant. That does not help.
 - Do not place the person near food, drinking water or a well.
 
-**Do not carry out a burial yourself.** In Belgium that is only allowed in a cemetery and with permission from the municipality. If a disaster lasts so long that keeping the body is no longer possible, the authorities organise a temporary cemetery with separate, marked graves. Ask the municipality or police about this.
+Source: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: care after death](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: questions on the management of dead bodies](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies)
 
-Source: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: care after death](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: questions on the management of dead bodies](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [VRT NWS: what to do when someone dies](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: burial](https://www.belgium.be/nl/familie/overlijden/begraven)
+## Burial is the last resort
+
+Burial is only allowed in a cemetery and with permission from the municipality. If a disaster lasts so long that keeping the body is no longer possible, the authorities organise a temporary cemetery. So first send someone to the municipality, police or fire service, and try again every day.
+
+**Only if nobody can be reached and keeping the body is really no longer possible,** make a temporary grave. Do it in such a way that it can be found and opened later.
+
+1. First assign a code and take photos and notes, as described below in the section on identification.
+2. Choose a place at least 200 m from any well or source of drinking water and 30 m from a spring, stream or river. Not where groundwater enters the pit.
+3. Dig a separate grave 1.5 m deep for each person. The sides can collapse on the person digging: slope them, even more gently in wet ground, and do not pile the soil at the edge.
+4. Wrap the person in a sheet and a strong tarpaulin. Do not scatter lime.
+5. Put the code on the body and on a fixed marker above the grave. Draw a sketch map with distances to fixed points, such as a wall or tree.
+6. Report the grave to the municipality or police as soon as you can.
+
+Source: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [HSE: Excavations](https://www.hse.gov.uk/construction/safetytopics/excavations.htm) · [VRT NWS: what to do when someone dies](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: burial](https://www.belgium.be/nl/familie/overlijden/begraven)
 
 ## What is dangerous and what is not
 
@@ -189,25 +202,10 @@ There is more in [Mental resilience](/en/app/gids/mentale-veerkracht/).
 
 Source: [Gezondheid en Wetenschap: first aid for grief](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf)
 
-## Formalities when everything works again
+## When services are working again
 
-1. **Doctor:** ask for the death certificate. After an accident or suspicious death there is also a police report, and the public prosecutor must give permission for the funeral.
-2. **Registration** as soon as possible with the municipality where the person died. The funeral director usually does this. You need: the certificate, the identity card of the deceased and of the person registering, the driving licence and the last wishes if there are any.
-3. **Permission** for burial or cremation comes from that same municipality.
-4. **Notify** the bank, employer, health insurance fund, insurers, notary, landlord, energy and telephone companies. The bank blocks the accounts until the heirs are known.
-5. **The number plate** and other documents are returned to the relevant service.
-6. **Ask** whether there is a right to a survivor's pension or a payment from the health insurance fund or insurer.
+1. Have a doctor confirm the death and ask for the certificate.
+2. Register the death with the municipality where the person died, with the certificate and the identity card. A funeral director can do this.
+3. Hand over your notes, photos and codes to the police or municipality, and keep a copy.
 
-Keep all your notes, photos and receipts: after a disaster, insurers and authorities often ask for them.
-
-Source: [Flanders: registering a death](https://www.vlaanderen.be/overlijdensaangifte) · [Flanders: arrangements after a death](https://www.vlaanderen.be/regelingen-bij-een-overlijden) · [Belgium.be: burial](https://www.belgium.be/nl/familie/overlijden/begraven)
-
-## Checklist
-
-- [ ] If in doubt: 112 and resuscitation.
-- [ ] The time and circumstances have been written down.
-- [ ] A doctor has been notified, or someone is on the way.
-- [ ] The person is lying flat, covered and cool, with a name or code.
-- [ ] Everyone has washed their hands.
-- [ ] The children know, in plain words.
-- [ ] The police or municipality know where the deceased person is.
+Source: [Flanders: registering a death](https://www.vlaanderen.be/overlijdensaangifte)

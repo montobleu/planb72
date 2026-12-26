@@ -2,14 +2,18 @@
 titel: "Kranke oder Verletzte zu Hause pflegen"
 module: gezondheid
 volgorde: 4
-kort: "Jemanden tagelang zu Hause pflegen, wenn kein Pflegedienst kommt, das Bett, Waschen, Umlagern, Trinken und Essen, Fieber, Messen und Notieren, sich selbst schützen und wissen, wann es zu Hause nicht mehr geht."
+kort: "Jemanden tagelang zu Hause pflegen, wenn kein Pflegedienst kommt: das Bett, Waschen, Umlagern, Trinken und Essen, Fieber, Messen und Notieren, sich selbst schützen, wissen, wann es zu Hause nicht mehr geht, und da sein, wenn jemand stirbt."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Hesperian: How to Take Care of a Sick Person"
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf"
   - naam: "NHS: Sepsis"
     url: "https://www.nhs.uk/conditions/sepsis/"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts"
   - naam: "MedlinePlus: Pulling a patient up in bed"
     url: "https://medlineplus.gov/ency/patientinstructions/000429.htm"
   - naam: "UZ Leuven: Decubituspreventie"
@@ -34,8 +38,8 @@ bronnen:
     url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=248&section=1.3"
   - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
     url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
-vertaling: machine
-origineel_datum: "2026-12-26"
+  - naam: "NHS Wirral: The last days of life"
+    url: "https://www.wchc.nhs.uk/?p=28722"
 ---
 
 Manchmal kann jemand nicht ins Krankenhaus oder es kommt keine Pflegekraft. Dann pflegen Sie, Tag und Nacht. Gute Pflege heißt vor allem: trinken lassen, sauber und trocken halten, rechtzeitig umlagern und jeden Tag auf dieselbe Weise beobachten und notieren. Zu Arzneimitteln und Geräten siehe [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
@@ -50,12 +54,14 @@ Suchen Sie bei einem dieser Zeichen sofort Hilfe:
 - Krampfanfälle, steifer Nacken oder Flecken, die beim Draufdrücken nicht verblassen
 - 12 Stunden kein Urin, oder einen Tag lang nichts trinken können
 - heftige, anhaltende Bauchschmerzen mit Erbrechen
-- Fieber über 39 °C, das nicht sinkt, oder Fieber länger als 4 Tage
+- Fieber über 39 °C, das nicht sinkt, oder Fieber länger als 3 Tage
 - starker Schüttelfrost, blasse oder fleckige Haut und schweres Krankheitsgefühl: Das kann eine Blutvergiftung sein
 
 Rufen Sie die 112 an. Gelingt das nicht, transportieren Sie die Person oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist). **Warten Sie nicht, bis ein Transport unmöglich wird.** Ist der Weg lang, unsicher oder bald gesperrt, brechen Sie früher auf.
 
-Quelle: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/)
+Sind Sie unsicher, wie ernst es ist, oder müssen Sie jemanden transportieren, siehe [Krank ohne Arzt](/de/app/gids/ziek-zonder-arts/).
+
+Quelle: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts)
 
 ## Das Zimmer und das Bett
 
@@ -173,3 +179,17 @@ Quelle: [MedlinePlus: Vital signs](https://medlineplus.gov/ency/article/002341.h
 Sprechen Sie mit der kranken Person, auch wenn wenig Antwort kommt. Sagen Sie, was Sie tun werden, bevor Sie es tun, und lassen Sie die Person selbst entscheiden, was noch geht.
 
 Quelle: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [UZ Leuven: Decubituspreventie](https://www.uzleuven.be/nl/media/cf30172b-7cf8-46ec-8dc7-3a0cd48d46b0/decubituspreventie.pdf) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
+
+## Wenn jemand stirbt
+
+Bei einer langen, unheilbaren Krankheit kann das Ende zu Hause kommen. Das sind übliche Zeichen der letzten Tage: viel schlafen, kaum noch essen und trinken, kalte oder fleckige Hände und Füße, Unruhe und eine unregelmäßige Atmung mit Pausen. Rasseln klingt schlimm, belastet die Person aber meist nicht. **War die Person nicht unheilbar krank, sind es Warnzeichen:** Suchen Sie sofort Hilfe.
+
+1. Bleiben Sie dabei und wechseln Sie sich ab. Sprechen Sie leise und sagen Sie, wer da ist, auch wenn keine Antwort kommt.
+2. Drängen Sie nicht zum Essen oder Trinken. Geben Sie kleine Schlucke mit einem Teelöffel, nur wenn die Person wach ist und ohne Husten schluckt.
+3. Befeuchten Sie den Mund oft mit einer weichen, nassen Zahnbürste und cremen Sie die Lippen ein.
+4. Halten Sie die Person sauber und trocken und verändern Sie sanft ihre Lage.
+5. Sorgen Sie für gedämpftes Licht und Ruhe. Widersprechen Sie nicht, wenn die Person verwirrt ist.
+
+Was Sie danach tun, steht in [Todesfall in einer Krise](/de/app/gids/overlijden-in-een-crisis/).
+
+Quelle: [NHS Wirral: The last days of life](https://www.wchc.nhs.uk/?p=28722)

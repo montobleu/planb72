@@ -1,9 +1,9 @@
 ---
 titel: Onderkoeling en bevriezing
 volgorde: 10
-kort: "Bescherm tegen verdere afkoeling, doe natte kleding uit en warm geleidelijk op. Wrijf nooit. Bevroren huid warm je alleen op als ze niet opnieuw kan bevriezen."
+kort: "Natte kleding uit, inpakken, iets onder het lichaam en langzaam opwarmen. Niet wrijven. Bevroren huid alleen opwarmen als ze niet opnieuw bevriest."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wat doen bij onderkoeling?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
@@ -21,13 +21,15 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 ---
 
 ## Herkennen
 
 ### Onderkoeling
 
-Onderkoeling begint als de kerntemperatuur van het lichaam onder 35 °C zakt. Dan komen veel lichaamsfuncties in het gedrang. Het risico is groter bij nat weer of natte kleding, in onverwarmde woningen, bij dakloosheid, bij gebruik van alcohol of drugs, en bij mensen die bewegen of verloren lopen in de kou. Ook boven 4 °C kan onderkoeling optreden als iemand nat is van regen, zweet of koud water.
+Onderkoeling begint als de kerntemperatuur van het lichaam onder 35 °C zakt. Dat kan ook binnen, in een onverwarmde woning, en boven 4 °C bij iemand die nat is van regen, zweet of koud water.
 
 Beginnende onderkoeling:
 
@@ -76,7 +78,7 @@ Bron: [Gezondheid en Wetenschap: Onderkoeling](https://www.gezondheidenwetenscha
 11. Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als.
 12. Stel het slachtoffer gerust en volg ademhaling en bewustzijn op.
 13. Is het slachtoffer warmer, hou het droog en gewikkeld in een warme deken, ook rond hoofd en nek.
-14. Wordt het bewusteloos en ademt het niet normaal, start dan reanimatie (zie onderwerp 2). Behandel het voorzichtig en blijf opwarmen tijdens de reanimatie.
+14. Wordt het bewusteloos en ademt het niet normaal, start dan reanimatie (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)). Behandel het voorzichtig en blijf opwarmen tijdens de reanimatie.
 
 ### Bevriezing
 
@@ -99,14 +101,18 @@ Bron: [Gezondheid en Wetenschap: Onderkoeling](https://www.gezondheidenwetenscha
 - Zorg voor beschutting. In een omgeving met weinig middelen kan je een vuur maken om het slachtoffer op te warmen en een schuilplaats bouwen tegen de kou. Leg altijd een laag, zoals een deken, tussen het slachtoffer en de grond.
 - Blijf opwarmen en volg temperatuur, bewustzijn en ademhaling op.
 - Geef een warme, niet-alcoholische drank aan wie goed bij bewustzijn is en kan slikken. Geef niets aan iemand die bewusteloos is.
+- Het gaat beter als de persoon weer rilt, helder praat en zijn handen weer kan gebruiken. Stopt het rillen terwijl hij suffer wordt, dan gaat het slechter: warm actief op en zoek vervoer.
 - Hou het slachtoffer na het opwarmen droog en ingepakt, ook hoofd en nek.
 - Onderkoelde mensen in hartstilstand moeten ononderbroken gereanimeerd worden tot ze opnieuw opgewarmd zijn. De kansen op herstel na een hartstilstand door lichte tot matige onderkoeling zijn uitstekend. Bij onderkoeling is er een kans dat de persoon reageert op reanimatie, ook zonder defibrillator. Moet je het slachtoffer vervoeren, reanimeer dan ononderbroken op een harde ondergrond tijdens het vervoer.
-- Bevriezing: warm bevroren lichaamsdelen alleen op als je de nodige middelen hebt, als medische zorg meer dan 2 uur weg is en als het deel niet opnieuw kan bevriezen. Is medische zorg dichterbij, dan warm je het deel niet zelf op.
-- Laat iemand met bevroren voeten of tenen niet stappen, tenzij het echt moet. Dat vergroot de schade.
-- Na het opwarmen mag je aloë vera op de bevroren huid aanbrengen.
-- Laat iemand weten waar je naartoe gaat en wanneer je terug wil zijn als je naar een koude, afgelegen plek gaat.
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html)
+### Bevriezing: de dagen erna
+
+- Laat iemand met bevroren voeten of tenen niet stappen, tenzij het echt moet. Dat vergroot de schade.
+- Hou het deel droog, warm en losjes afgedekt, met gaas tussen de vingers of tenen. Laat het nooit opnieuw bevriezen.
+- Na het opwarmen mag je aloë vera op de bevroren huid aanbrengen.
+- Kijk elke dag naar tekens van infectie en verzorg open blaren zoals in [Wondverzorging](/app/eerste-hulp/17-wondverzorging-en-infectie/). Wordt de huid donkerblauw of zwart, of ontsteekt ze, vervoer de persoon dan zelf naar een ziekenhuis.
+
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Bel 112 als
 
@@ -120,11 +126,10 @@ Vraag bij elke onderkoeling medische hulp. Laat bevriezing altijd door een arts 
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Moet je zelf weg, laat dan als het kan iemand anders bij het slachtoffer blijven. Die persoon houdt het slachtoffer intussen warm: natte kleding uit, iets tussen het slachtoffer en de grond, droge lagen errond, beschutting tegen de wind.
 - Laat omstanders helpen om wind en regen tegen te houden, bijvoorbeeld met een zeil.
-- Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet).
 
 Bron: [Gezondheid en Wetenschap: Onderkoeling](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

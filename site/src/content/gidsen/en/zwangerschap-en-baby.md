@@ -5,6 +5,8 @@ volgorde: 5
 kort: "Being pregnant during a crisis, a birth plan without a network, warning signs in mother and baby, care after the birth, keeping a newborn warm skin to skin, safe sleep and nappies without a shop."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "CDC: Urgent Maternal Warning Signs"
     url: "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
@@ -32,8 +34,6 @@ bronnen:
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_03.pdf"
   - naam: "Leefmilieu Brussel: Wasbare luiers"
     url: "https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 A pregnancy does not wait for the end of a crisis. With a plan, a list of warning signs and enough warmth for the baby you can manage a great deal. If the birth begins and there is no health professional, go straight to [Giving birth without a health professional](/en/app/eerste-hulp/26-noodbevalling/). For breastfeeding and bottle feeding, see [Feeding a baby in an emergency](/en/app/gids/babyvoeding-in-nood/).
@@ -60,26 +60,7 @@ Call 112. If that does not work, have someone take you to a hospital or ask for 
 
 Source: [CDC: Urgent Maternal Warning Signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75084)
 
-## Preparing
-
-**Make a birth plan on paper,** together with your midwife or doctor:
-
-1. Where will you give birth? Choose a first place and a second, in case roads are closed.
-2. How will you get there, with which car and which fuel? Who drives, and who if that person is not there?
-3. Who goes with you, and who looks after other children?
-4. Which midwife, doctor or nurse lives within walking distance? Get to know them beforehand.
-5. When will you leave? If the road is long or severe weather threatens, ask whether you can stay closer to the hospital in the last weeks.
-
-**From 7 months, keep ready in one bag:**
-
-- your pregnancy records on paper: blood group, due date, illnesses, medicines, previous births
-- clean clothes for you, and 10 large sanitary pads
-- clean cloths and towels: for the bed, to dry the baby and to wrap the baby
-- 2 caps, baby clothes, a blanket and 20 nappies
-- water and food for you and whoever goes with you
-- a lamp, and your medicines
-
-**Look after yourself**
+## Staying healthy during pregnancy
 
 - Drink enough safe water and eat a varied diet. A pregnant woman has priority when food or water is scarce.
 - Avoid raw milk, raw meat, raw fish and raw eggs. Heat food right through.
@@ -207,3 +188,24 @@ Source: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.af
 **Skin:** change as soon as the nappy is wet or dirty, wash with water, pat dry and leave the bottom bare for a while every day. If you have few nappies, let the baby lie without one more often on a double cloth, in a warm room.
 
 Source: [Leefmilieu Brussel: Wasbare luiers](https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
+
+## In advance: birth plan and bag
+
+**Make a birth plan on paper,** together with your midwife or doctor:
+
+1. Where will you give birth? Choose a first place and a second, in case roads are closed.
+2. How will you get there, with which car and which fuel? Who drives, and who if that person is not there?
+3. Who goes with you, and who looks after other children?
+4. Which midwife, doctor or nurse lives within walking distance? Get to know them beforehand.
+5. When will you leave? If the road is long or severe weather threatens, ask whether you can stay closer to the hospital in the last weeks.
+
+**From 7 months, keep ready in one bag:**
+
+- your pregnancy records on paper: blood group, due date, illnesses, medicines, previous births
+- clean clothes for you, and 10 large sanitary pads
+- clean cloths and towels: for the bed, to dry the baby and to wrap the baby
+- 2 caps, baby clothes, a blanket and 20 nappies
+- water and food for you and whoever goes with you
+- a lamp, and your medicines
+
+Source: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [CDC: Pregnancy and postpartum in an emergency](https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html)

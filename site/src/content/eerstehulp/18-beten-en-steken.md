@@ -1,7 +1,7 @@
 ---
 titel: Beten en steken
 volgorde: 18
-kort: "Spoel elke bijtwonde meteen en lang met water en laat ze door een arts bekijken. Haal een teek zo snel mogelijk weg. Hou na een adderbeet het lichaamsdeel stil. Problemen met ademen of slikken: bel 112 of laat hulp halen."
+kort: "Bijtwonde: spoel meteen en lang met water, niet dichtkleven. Teek: snel weghalen. Adder: lichaamsdeel stilhouden. Moeilijk ademen of slikken: hulp halen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -42,10 +42,9 @@ bronnen:
 - **Wesp, bij, hoornaar.** Pijn, roodheid, jeuk en zwelling rond de steek.
 - **Adder.** De adder heeft meestal een donkere zigzagtekening op de rug en verticale pupillen. Binnen een half uur tot enkele uren kunnen pijn en zwelling, misselijkheid, braken, diarree en een snelle hartslag ontstaan. Soms spuit de slang geen gif in en blijven de klachten beperkt.
 - **Kwal.** Rode vlekken en bultjes, jeuk, een branderige pijn.
-- **Ernstige allergische reactie.** Jeuk en roodheid over het hele lichaam, moeite met ademen of slikken, heesheid, buikkrampen, bewustzijnsverlies (zie onderwerp 15).
+- **Ernstige allergische reactie.** Jeuk en roodheid over het hele lichaam, moeite met ademen of slikken, heesheid, buikkrampen, bewustzijnsverlies (zie [Allergische reactie](/app/eerste-hulp/15-allergische-reactie/)).
 
 Bron: [Gezondheid en Wetenschap: Hondenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Een teek verwijderen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Insectenbeten en insectensteken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Gebeten door een adder](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Kwallenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet)
-
 
 ## Wat doen
 
@@ -53,7 +52,7 @@ Bron: [Gezondheid en Wetenschap: Hondenbeet](https://www.gezondheidenwetenschap.
 
 1. Zorg dat je zelf niet gebeten wordt. Laat het dier weghalen door de eigenaar of een dierenarts.
 2. Was je handen en trek wegwerphandschoenen aan.
-3. Bloedt de wonde, druk dan eerst tot het bloeden stopt (zie onderwerp 3).
+3. Bloedt de wonde, druk dan eerst tot het bloeden stopt (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)).
 4. Spoel de wonde zo snel mogelijk en uitgebreid met water. Heb je weinig of geen water, ontsmet ze dan.
 5. Dep de huid rond de wonde droog en dek de wonde steriel af.
 6. Is de huid niet beschadigd, koel de plek dan maximaal 20 minuten met ijsblokjes in een zakje water. Leg er een dunne doek tussen.
@@ -102,25 +101,24 @@ België is vrij van hondsdolheid, maar in andere landen komt de ziekte voor bij 
 
 Bron: [Gezondheid en Wetenschap: Hondenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Mensenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [Gezondheid en Wetenschap: Krab van een kat](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [Gezondheid en Wetenschap: Hondsdolheid](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hondsdolheid) · [Gezondheid en Wetenschap: Een teek verwijderen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Antigifcentrum: Tekenbeten](https://www.antigifcentrum.be/Toxinfos/tekenbeten/) · [Gezondheid en Wetenschap: Insectenbeten en insectensteken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Gebeten door een adder](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Kwallenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Als hulp lang op zich laat wachten
 
 - Kan je binnen de 6 uur geen arts zien na een bijtwonde: ontsmet de gereinigde wonde met een waterig ontsmettingsmiddel dat niet kleurt.
-- Controleer een bijtwonde elke dag. Warmte, zwelling, meer pijn, etter of koorts wijzen op infectie. Zoek dan medische hulp (zie onderwerp 17).
-- Adder: laat het slachtoffer niet stappen op een gebeten been als het anders kan. Draag het, zittend of op een draagberrie (zie onderwerp 28).
+- Controleer een bijtwonde elke dag. Warmte, zwelling, meer pijn, etter of koorts wijzen op infectie. Zoek dan medische hulp (zie [Wondverzorging](/app/eerste-hulp/17-wondverzorging-en-infectie/)).
+- Adder: laat het slachtoffer niet stappen op een gebeten been als het anders kan. Draag het, zittend of op een draagberrie (zie [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/)).
 - Volg na een adderbeet de zwelling en het bewustzijn op. Kinderen worden sneller ernstig ziek.
 - Na een steek kan je je tot 24 uur later slecht beginnen te voelen. Zoek dan een arts op.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [Gezondheid en Wetenschap: Mensenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Gebeten door een adder](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Insectenbeten en insectensteken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken)
 
-
 ## Bel 112 als
 
-- het slachtoffer tekens van een ernstige allergische reactie heeft (zie onderwerp 15);
+- het slachtoffer tekens van een ernstige allergische reactie heeft (zie [Allergische reactie](/app/eerste-hulp/15-allergische-reactie/));
 - het gestoken is in de mond of de keel;
 - het gebeten is door een adder of een andere gifslang;
 - het na een kwallenbeet moeilijk ademt of slikt, braakt, buikkrampen heeft of onwel wordt;
-- een beet hevig bloedt (zie onderwerp 3).
+- een beet hevig bloedt (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Ga naar het ziekenhuis bij veel steken: meer dan 5 bij een klein kind, en bij een volwassene meer dan 12 van een hoornaar, 20 van een wesp of 50 van een bij.
 
@@ -128,11 +126,9 @@ Ga naar een arts bij elke bijtwonde, bij een steek in het oog, en als je een ang
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 
 Bron: [Gezondheid en Wetenschap: Insectenbeten en insectensteken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Gebeten door een adder](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Kwallenbeet](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [Antigifcentrum: Steken van wespen, bijen en hoornaars](https://www.antigifcentrum.be/Toxinfos/steken-van-wespen-bijen-en-hoornaars/) · [Gezondheid en Wetenschap: Een teek verwijderen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Krab van een kat](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

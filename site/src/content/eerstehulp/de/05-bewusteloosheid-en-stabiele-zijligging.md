@@ -1,9 +1,9 @@
 ---
 titel: Bewusstlosigkeit und stabile Seitenlage
 volgorde: 5
-kort: "Reagiert jemand nicht, atmet aber normal: Lassen Sie 112 anrufen oder Hilfe holen, bringen Sie die Person in die stabile Seitenlage und prüfen Sie jede Minute die Atmung."
+kort: "Atmet die Person normal: auf die Seite legen, Kopf nach hinten, jede Minute die Atmung prüfen. Atmet sie nicht normal: wiederbeleben."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Bewusstlosigkeit"
     url: https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid
@@ -25,8 +25,12 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "St John Ambulance: The recovery position"
+    url: https://www.sja.org.uk/first-aid-advice/recovery-position/
+  - naam: "Hesperian: How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -58,7 +62,7 @@ Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwet
 4. Reagiert die Person nicht, rufen Sie laut um Hilfe. Lassen Sie jemanden 112 anrufen und einen AED holen. Sind Sie allein, rufen Sie selbst an und sagen Sie, dass die Person bewusstlos ist, nennen Sie Ihren Namen und die genaue Adresse. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
 5. Drehen Sie die Person auf den Rücken und machen Sie die Atemwege frei: Hand auf die Stirn, Kopf nach hinten neigen, zwei Fingerspitzen unter die Kinnspitze und das Kinn anheben. Bei einem Säugling bringen Sie den Kopf in eine neutrale Position.
 6. Sehen, hören und fühlen Sie höchstens 10 Sekunden lang, ob die Person normal atmet.
-7. Atmet sie nicht normal, beginnen Sie sofort mit der Wiederbelebung (siehe Thema 2).
+7. Atmet sie nicht normal, beginnen Sie sofort mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Atmet normal und kein Verdacht auf eine Wirbelsäulenverletzung: stabile Seitenlage
 
@@ -68,15 +72,16 @@ Bringen Sie die Person in die stabile Seitenlage, wenn sie:
 - wegen Blut, Erbrochenem oder anderer Körperflüssigkeit schwer atmet;
 - allein bleiben muss, weil Sie Hilfe alarmieren gehen müssen.
 
-Merkmale der Lage:
+So geht es:
 
-1. Die Person liegt auf der Seite.
-2. Arme und Beine sind gebeugt.
-3. Der Kopf ist nach hinten geneigt, damit die Atemwege offen bleiben. So kann die Person auch nicht an Erbrochenem ersticken.
-4. Einen Säugling können Sie in dieser Lage in Ihren Armen halten.
-5. Eine schwangere Frau legen Sie vorzugsweise auf die linke Seite. So werden die Blutgefäße zur Gebärmutter nicht zusammengedrückt.
-
-Üben Sie den Handgriff im Voraus in einem Kurs. Das Rote Kreuz zeigt ihn auch Schritt für Schritt in seinen Lehrvideos und in der App Erste Hilfe. Sehen Sie sich diese an, bevor etwas passiert.
+1. Knien Sie sich neben die Person. Nehmen Sie die Brille und große Gegenstände aus den Taschen weg. Strecken Sie die Beine.
+2. Legen Sie den Arm auf Ihrer Seite im rechten Winkel zum Körper, Ellbogen gebeugt, Handfläche nach oben.
+3. Legen Sie den anderen Arm über die Brust und halten Sie den Handrücken an die Wange auf Ihrer Seite.
+4. Ziehen Sie mit der freien Hand das entfernte Knie hoch, bis der Fuß flach auf dem Boden steht.
+5. Ziehen Sie an diesem Bein und rollen Sie die Person zu sich auf die Seite. Halten Sie die Hand an der Wange. Legen Sie das obere Bein im rechten Winkel hin.
+6. Neigen Sie den Kopf nach hinten und heben Sie das Kinn an, damit die Atemwege offen bleiben und Erbrochenes abfließen kann.
+7. Einen Säugling können Sie in dieser Lage in Ihren Armen halten.
+8. Eine schwangere Frau legen Sie vorzugsweise auf die linke Seite. So werden die Blutgefäße zur Gebärmutter nicht zusammengedrückt.
 
 Danach:
 
@@ -107,20 +112,22 @@ Denken Sie an eine Wirbelsäulenverletzung nach einem Verkehrsunfall, einem Stur
 7. Ist sie länger als 2 Minuten bewusstlos, bringen Sie sie in die stabile Seitenlage, prüfen Sie jede Minute die Atmung und rufen Sie 112 an oder lassen Sie anrufen.
 8. Prüfen Sie, ob sie sich beim Fallen verletzt hat.
 
-Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [Gezondheid en Wetenschap: Ohnmacht](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf)
+Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [Gezondheid en Wetenschap: Ohnmacht](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [St John Ambulance: The recovery position](https://www.sja.org.uk/first-aid-advice/recovery-position/)
 
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Prüfen Sie die Atmung weiterhin regelmäßig, auch nach langer Zeit. Halten Sie die Atemwege offen.
-- Versuchen Sie, die Ursache herauszufinden, zum Beispiel Diabetes, Vergiftung oder eine Kopfverletzung. Schauen Sie, ob offene Verpackungen von Medikamenten oder Produkten in der Nähe liegen, und geben Sie diese dem Rettungsdienst (siehe Thema 12).
+- Versuchen Sie, die Ursache herauszufinden, zum Beispiel Diabetes, Vergiftung oder eine Kopfverletzung. Schauen Sie, ob offene Verpackungen von Medikamenten oder Produkten in der Nähe liegen, und geben Sie diese dem Rettungsdienst (siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/)).
 - Notieren Sie, was Sie sehen und wann: wie lange die Person bewusstlos ist, ob sie auf Stimme oder Schmerz reagiert, und jede Veränderung.
 - Vermuten Sie eine Wirbelsäulenverletzung, ist Hilfe noch weit entfernt und gibt es mindestens zwei Helfer: Dann dürfen Sie die Person auf die Seite drehen, während ein Helfer den Kopf in einer Linie mit dem Rücken hält. Kommt Hilfe schnell, verwenden Sie nur das Neigen des Kopfes oder das Anheben des Kiefers.
 - Bei einer eindeutigen Verletzung an Kopf, Hals oder Rumpf können Sie die Person auf dem Rücken liegen lassen, wenn sie deutlich atmet und der Rettungsdienst schnell vor Ort ist. Dauert es lange, haben freie Atemwege durch die Seitenlage Vorrang.
 - Halten Sie die Person warm. Legen Sie etwas zwischen den Körper und den Boden, decken Sie sie mit trockenen Schichten zu und schützen Sie sie vor Wind.
 - Geben Sie einer bewusstlosen oder benommenen Person nichts zu essen oder zu trinken.
 - Wacht die Person auf, sprechen Sie ruhig mit ihr, erklären Sie, was passiert ist, und beobachten Sie sie weiter.
+- Drehen Sie die Person nach 30 Minuten auf die andere Seite und wechseln Sie danach regelmäßig. Eine Schwangere legen Sie auf die linke Seite.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [St John Ambulance: The recovery position](https://www.sja.org.uk/first-aid-advice/recovery-position/) · [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Rufen Sie 112 an, wenn
 
@@ -135,10 +142,9 @@ Suchen Sie einen Arzt auf bei einer Ohnmacht ohne klare Ursache, bei wiederholte
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Müssen Sie doch weg, um Hilfe zu holen, und atmet die Person normal, bringen Sie sie zuerst in die stabile Seitenlage.
 - Sind Sie zu zweit: Eine Person bleibt bei der betroffenen Person und beobachtet sie, die andere holt Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Gezondheid en Wetenschap: Ohnmacht](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

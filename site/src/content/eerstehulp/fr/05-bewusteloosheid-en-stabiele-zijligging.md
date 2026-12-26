@@ -1,9 +1,9 @@
 ---
 titel: Perte de connaissance et position latérale de sécurité
 volgorde: 5
-kort: "Si quelqu'un ne réagit pas mais respire normalement : faites appeler le 112 ou chercher de l'aide, placez-le en position latérale de sécurité et vérifiez la respiration chaque minute."
+kort: "Si la personne respire normalement : couchez-la sur le côté, tête en arrière, et contrôlez sa respiration chaque minute. Sinon : réanimez."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Perte de connaissance"
     url: https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid
@@ -25,8 +25,12 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "St John Ambulance : The recovery position"
+    url: https://www.sja.org.uk/first-aid-advice/recovery-position/
+  - naam: "Hesperian : How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -58,7 +62,7 @@ Source : [Gezondheid en Wetenschap : Perte de connaissance](https://www.gezondhe
 4. Si la personne ne réagit pas, appelez à l'aide à voix haute. Faites appeler le 112 par quelqu'un et faites chercher un DEA. Si vous êtes seul, appelez vous-même et dites que la personne est inconsciente, donnez votre nom et l'adresse exacte. Si l'appel ne passe pas, voir Appelez le 112 si.
 5. Mettez la victime sur le dos et libérez les voies respiratoires : main sur le front, bascule de la tête en arrière, deux bouts de doigts sous la pointe du menton et élévation du menton. Chez un bébé, placez la tête en position neutre.
 6. Regardez, écoutez et sentez pendant 10 secondes maximum si la personne respire normalement.
-7. Si elle ne respire pas normalement, commencez immédiatement la réanimation (voir le sujet 2).
+7. Si elle ne respire pas normalement, commencez immédiatement la réanimation (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Respire normalement et pas de suspicion de lésion de la colonne vertébrale : position latérale de sécurité
 
@@ -68,15 +72,16 @@ Placez la victime en position latérale de sécurité si elle :
 - respire difficilement à cause de sang, de vomissements ou d'un autre liquide corporel ;
 - doit rester seule parce que vous devez aller donner l'alerte.
 
-Caractéristiques de la position :
+Voici comment faire :
 
-1. La victime est couchée sur le côté.
-2. Les bras et les jambes sont pliés.
-3. La tête est basculée en arrière, pour que les voies respiratoires restent ouvertes. Ainsi, la victime ne peut pas non plus s'étouffer avec ses vomissements.
-4. Un bébé peut être tenu dans vos bras dans cette position.
-5. Une femme enceinte est de préférence placée sur le côté gauche. Ainsi, les vaisseaux sanguins vers l'utérus ne sont pas comprimés.
-
-Entraînez-vous à la manœuvre à l'avance lors d'une formation. La Croix-Rouge la montre aussi étape par étape dans ses vidéos d'instruction et dans l'application Premiers secours. Regardez-les avant que quelque chose n'arrive.
+1. Agenouillez-vous à côté de la victime. Enlevez les lunettes et les gros objets des poches. Allongez les jambes.
+2. Placez le bras de votre côté à angle droit du corps, coude plié, paume vers le haut.
+3. Ramenez l'autre bras sur la poitrine et tenez le dos de cette main contre la joue de votre côté.
+4. De votre main libre, relevez le genou le plus éloigné jusqu'à ce que le pied soit à plat au sol.
+5. Tirez sur cette jambe et faites rouler la victime vers vous, sur le côté. Gardez la main contre la joue. Placez la jambe du dessus à angle droit.
+6. Basculez la tête en arrière et relevez le menton, pour que les voies respiratoires restent ouvertes et que les vomissements puissent s'écouler.
+7. Un bébé peut être tenu dans vos bras dans cette position.
+8. Une femme enceinte est de préférence placée sur le côté gauche. Ainsi, les vaisseaux sanguins vers l'utérus ne sont pas comprimés.
 
 Ensuite :
 
@@ -107,20 +112,22 @@ Pensez à une lésion de la colonne vertébrale après un accident de la route, 
 7. Si elle reste inconsciente plus de 2 minutes, placez-la en position latérale de sécurité, vérifiez la respiration chaque minute et appelez le 112 ou faites appeler.
 8. Vérifiez si elle s'est blessée en tombant.
 
-Source : [Gezondheid en Wetenschap : Perte de connaissance](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Jeugd Rode Kruis : ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [Gezondheid en Wetenschap : Évanouissement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf)
+Source : [Gezondheid en Wetenschap : Perte de connaissance](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Jeugd Rode Kruis : ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [Gezondheid en Wetenschap : Évanouissement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [St John Ambulance : The recovery position](https://www.sja.org.uk/first-aid-advice/recovery-position/)
 
 ## Si les secours tardent à arriver
 
 - Continuez à vérifier régulièrement la respiration, même après longtemps. Maintenez les voies respiratoires ouvertes.
-- Essayez de trouver la cause, comme le diabète, une intoxication ou un traumatisme crânien. Regardez s'il y a des emballages ouverts de médicaments ou de produits à proximité et remettez-les aux services de secours (voir le sujet 12).
+- Essayez de trouver la cause, comme le diabète, une intoxication ou un traumatisme crânien. Regardez s'il y a des emballages ouverts de médicaments ou de produits à proximité et remettez-les aux services de secours (voir [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/)).
 - Notez ce que vous voyez et quand : depuis combien de temps la personne est inconsciente, si elle réagit à la voix ou à la douleur, et chaque changement.
 - Si vous soupçonnez une lésion de la colonne vertébrale, que les secours sont encore loin et que vous êtes au moins deux sauveteurs : vous pouvez alors mettre la victime sur le côté pendant qu'un sauveteur maintient la tête dans l'axe du dos. Si les secours arrivent vite, limitez-vous à la bascule de la tête ou à l'élévation de la mâchoire.
 - En cas de lésion évidente à la tête, à la nuque ou au tronc, vous pouvez laisser la victime sur le dos si elle respire clairement et que les services de secours sont rapidement sur place. Si cela dure longtemps, des voies respiratoires libres grâce à la position latérale priment.
 - Gardez la victime au chaud. Placez quelque chose entre le corps et le sol, couvrez-la de couches sèches et protégez-la du vent.
 - Ne donnez rien à manger ni à boire à une personne inconsciente ou somnolente.
 - Si la personne se réveille, parlez-lui calmement, expliquez ce qui s'est passé et continuez à la surveiller.
+- Après 30 minutes, tournez la victime sur l'autre côté, puis continuez à alterner régulièrement. Couchez une femme enceinte sur le côté gauche.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Jeugd Rode Kruis : ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Jeugd Rode Kruis : ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf) · [St John Ambulance : The recovery position](https://www.sja.org.uk/first-aid-advice/recovery-position/) · [Hesperian : How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Appelez le 112 si
 
@@ -135,10 +142,9 @@ Consultez un médecin en cas d'évanouissement sans cause évidente, d'évanouis
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Si vous devez malgré tout partir chercher de l'aide et que la victime respire normalement, placez-la d'abord en position latérale de sécurité.
 - Si vous êtes deux : l'un surveille la victime, l'autre va chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Perte de connaissance](https://www.gezondheidenwetenschap.be/richtlijnen/bewusteloosheid) · [Gezondheid en Wetenschap : Évanouissement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-flauwte) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

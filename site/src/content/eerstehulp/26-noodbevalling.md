@@ -1,7 +1,7 @@
 ---
 titel: Bevallen zonder zorgverlener
 volgorde: 26
-kort: "Laat de geboorte haar gang gaan. Ondersteun het hoofdje, trek nergens aan, droog de baby meteen af en leg hem bloot op de borst van de moeder onder een warme deken. Ademt de baby niet, wrijf hem dan droog, geef 5 beademingen en begin te reanimeren."
+kort: "Trek nergens aan. Droog de baby meteen af en leg hem bloot op de borst van de moeder, onder een deken. Ademt hij niet: wrijf droog, beadem 5 keer."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -17,6 +17,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Hesperian: Information for Mothers and Midwives"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf
 ---
 
 ## Herkennen
@@ -30,7 +32,6 @@ Meestal is er tijd om een zorgverlener of ziekenhuis te bereiken. De baby komt w
 Vertrek dan niet meer. Een geboorte die zo snel gaat, verloopt meestal zonder problemen. Voor 37 weken zwangerschap is er meer risico: zoek dan bij de eerste weeën al hulp.
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis)
-
 
 ## Wat doen
 
@@ -66,7 +67,7 @@ Zie je eerst een voet, de billen, een hand of de navelstreng, trek dan nergens a
 1. Wrijf hem droog en wrijf over de rug en de voetzolen. Wees niet ruw.
 2. Reageert hij niet, leg hem dan op een stevige, warme ondergrond op de rug. Hou het hoofd in een neutrale stand, niet achterover, en til de kin op.
 3. Leg je mond over zijn mond en neus en geef 5 rustige beademingen. Kijk of de borstkas rijst.
-4. Ademt hij nog niet, reanimeer hem dan als een baby: 30 borstcompressies en 2 beademingen (zie onderwerp 2).
+4. Ademt hij nog niet, reanimeer hem dan als een baby: 30 borstcompressies en 2 beademingen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 5. Zit de navelstreng in de weg, bind ze dan op 2 plaatsen stevig af met een propere veter of een lint: eerst een handbreedte van de buik van de baby, dan een handbreedte verder. Knip ertussen met een propere schaar.
 6. Hou hem intussen warm en ga door tot hij ademt of tot er hulp is.
 
@@ -76,22 +77,42 @@ Zie je eerst een voet, de billen, een hand of de navelstreng, trek dan nergens a
 2. Bewaar de moederkoek in een zak. Een zorgverlener kijkt na of ze volledig is.
 3. Leg een maandverband of propere doek tussen haar benen. Een beetje bloed is normaal.
 4. Laat haar plassen, drinken en iets eten.
-5. Bloedt ze hevig: Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als. Laat haar neerliggen, hou haar warm en behandel haar als iemand in shock (zie onderwerp 6). Laat de baby aan de borst drinken: dat helpt de baarmoeder samen te trekken.
+5. Bloedt ze hevig: Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als. Laat haar neerliggen, hou haar warm en behandel haar als iemand in shock (zie [Shock](/app/eerste-hulp/06-shock/)). Laat de baby aan de borst drinken: dat helpt de baarmoeder samen te trekken.
+6. Is de moederkoek al geboren, wrijf dan over de baarmoeder tot ze hard aanvoelt. De stappen staan onder Als hulp lang op zich laat wachten.
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
-
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Hesperian: Information for Mothers and Midwives](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf)
 
 ## Als hulp lang op zich laat wachten
 
 - Laat moeder en baby niet alleen, zeker niet de eerste 24 uur. Kijk het eerste uur om de paar minuten of de baby ademt en roze is, en hoeveel de moeder bloedt.
-- Hou de baby huid op huid onder een deken. Een baby koelt snel af. Voelen zijn voetjes koud, voeg dan een laag toe.
-- Was de baby de eerste 24 uur niet.
-- Doe niets op de navelstreng of de navelstomp. Hou ze droog en proper en vouw de luier eronder.
-- Laat de baby vaak drinken, ook 's nachts.
 - Laat moeder en kind door een zorgverlener onderzoeken zodra het kan, ook als alles goed lijkt.
 
-Bron: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+### De moeder bloedt hevig nadat de moederkoek geboren is
 
+1. Laat haar plassen: de blaas moet leeg zijn.
+2. Voel onder de navel naar de baarmoeder. Wrijf er stevig over, tot ze aanvoelt als een harde, ronde bal.
+3. Controleer om de 15 minuten of ze hard blijft. Wordt ze zacht, wrijf dan opnieuw.
+4. Leg de baby aan de borst en behandel haar als iemand in shock: [Shock](/app/eerste-hulp/06-shock/). Zoek vervoer naar een ziekenhuis zonder te wachten tot het bloeden stopt.
+
+### De baby
+
+- Hou de baby huid op huid onder een deken. Een baby koelt snel af. Voelen zijn voetjes koud, voeg dan een laag toe.
+- Was de baby de eerste 24 uur niet.
+- Laat de baby minstens om de 2 uur drinken, ook 's nachts.
+
+### De navelstreng als er lang geen zorgverlener komt
+
+1. Laat de baby aan de moederkoek vastzitten als er binnen enkele uren hulp komt. Leg ze in een zak naast hem.
+2. Komt er geen hulp, knip dan pas als de navelstreng wit en dun is en niet meer klopt.
+3. Kook een schaar uit, of neem een nieuw scheermesje. Strijk twee stroken propere stof. Was je handen.
+4. Bind stevig af op 2 plaatsen, de eerste een handbreedte van de buik van de baby. Knip ertussen.
+5. Hou de stomp droog en proper, met de luier eronder gevouwen. Smeer er niets op. Hij valt meestal af na 5 tot 7 dagen. Enkele druppels bloed zijn dan normaal.
+
+### De eerste dagen
+
+Laat de moeder veel drinken, goed eten en rusten. Zoek zelf vervoer naar medische hulp bij koorts, rillingen, buikpijn of stinkend vocht bij de moeder, of bij een navel die rood wordt, ettert of stinkt. Meer over de eerste weken: [Zwangerschap en pasgeboren baby](/app/gids/zwangerschap-en-baby/).
+
+Bron: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Hesperian: Information for Mothers and Midwives](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf)
 
 ## Bel 112 als
 
@@ -106,19 +127,17 @@ Zoek ook de dagen erna meteen medische hulp als de moeder koorts krijgt of opnie
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Stuur iemand naar een vroedvrouw, arts of verpleegkundige in de buurt. Blijf zelf bij de moeder.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 
 - Trek niet aan de baby en niet aan de navelstreng.
-- Duw niet op de buik, niet tijdens en niet na de geboorte.
+- Duw niet op de buik, niet tijdens en niet na de geboorte. De baarmoeder masseren mag alleen als de moederkoek geboren is en de moeder hevig bloedt.
 - Probeer de geboorte niet tegen te houden.
-- Knip de navelstreng niet door als de baby goed ademt.
+- Knip de navelstreng niet door als de baby goed ademt en er binnen enkele uren hulp komt.
 - Was de baby niet meteen na de geboorte en laat hem niet nat liggen.
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766)

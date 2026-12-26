@@ -1,7 +1,7 @@
 ---
 titel: Brandwunden
 volgorde: 7
-kort: "Kühlen Sie eine Brandwunde sofort mit fließendem Leitungswasser, mindestens 10 und am besten 20 Minuten. Chemische und elektrische Brandwunden: immer 112 anrufen oder Hilfe holen lassen."
+kort: "Sofort mit kühlem oder lauwarmem fließendem Wasser kühlen, mindestens 10, besser 20 Minuten. Danach locker abdecken. Kein Eis, Blasen nicht öffnen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,13 +23,19 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Burns"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
 
-Eine Brandwunde entsteht durch Hitze (Feuer, Dampf, heiße Flüssigkeit oder Gegenstände), Chemikalien, Elektrizität oder Strahlung, darunter die Sonne. Auch nachdem die Quelle entfernt ist, setzt sich die Verbrennung in den Hautschichten noch eine Weile fort. Deshalb ist schnelles Kühlen so wichtig.
+Auch wenn die Quelle weg ist, brennt es in den Hautschichten noch eine Weile weiter. Deshalb ist schnelles Kühlen so wichtig.
 
 Die Schwere hängt von der Tiefe und der Größe ab:
 
@@ -70,27 +76,15 @@ Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetensch
 1. Lassen Sie die betroffene Person sich hinlegen.
 2. Halten Sie sie warm.
 3. Verhindern Sie, dass die Brandwunde mit dem Boden in Kontakt kommt, damit sie sauber bleibt.
-4. Rufen Sie 112 an oder lassen Sie anrufen (siehe Thema 6).
+4. Rufen Sie 112 an oder lassen Sie anrufen (siehe [Schock](/de/app/eerste-hulp/06-shock/)).
 
 ### Chemische Verbrennung
 
-1. Sorgen Sie für Ihre eigene Sicherheit. Berühren Sie das Produkt nicht ohne Handschuhe, die dagegen beständig sind. Lüften Sie, wenn Dämpfe vorhanden sind.
-2. Rufen Sie 112 an oder lassen Sie anrufen. Funktioniert das Telefon, rufen Sie danach auch das Antigiftzentrum unter 070 245 245 an, um Rat zur Ersten Hilfe zu erhalten. Halten Sie die Verpackung bereit.
-3. Spülen Sie die Haut mit viel lauwarmem, fließendem Wasser, mindestens 30 Minuten. Bei einem basischen Produkt wie Backofenreiniger oder Rohrreiniger können 2 Stunden nötig sein.
-4. Achten Sie darauf, dass das verdünnte Produkt nicht über gesunde Haut oder in das andere Auge läuft.
-5. Ziehen Sie verunreinigte Kleidung und Schmuck aus, außer sie kleben fest.
-
-### Chemisches Produkt im Auge
-
-1. Spülen Sie das Auge sofort mit sauberem, lauwarmem Wasser, mindestens 30 Minuten.
-2. Entfernen Sie Kontaktlinsen während des Spülens.
-3. Halten Sie den Kopf so, dass das Spülwasser nicht in das andere Auge oder über gesunde Haut läuft.
-4. Bringen Sie ohne ärztlichen Rat keine anderen Produkte auf.
-5. Die betroffene Person braucht danach Hilfe und darf nicht selbst Auto fahren.
+Ziehen Sie verschmutzte Kleidung und Schmuck aus, außer wenn sie festkleben, und spülen Sie mindestens 30 Minuten mit viel lauwarmem, fließendem Wasser. Bei einem basischen Produkt wie Backofenreiniger oder Abflussreiniger können 2 Stunden nötig sein. Fassen Sie das Produkt nicht mit bloßen Händen an. Alle Schritte stehen in [Chemische Verbrennungen](/de/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/). Produkt im Auge: siehe [Augenverletzung](/de/app/eerste-hulp/21-oogletsel/).
 
 ### Elektrische Brandwunde
 
-1. Berühren Sie die betroffene Person nicht, solange sie Kontakt mit der Stromquelle hat. Schalten Sie zuerst den Strom ab (siehe Thema 13).
+1. Berühren Sie die betroffene Person nicht, solange sie Kontakt mit der Stromquelle hat. Schalten Sie zuerst den Strom ab (siehe [Stromschlag](/de/app/eerste-hulp/13-elektrocutie/)).
 2. Rufen Sie 112 an oder lassen Sie anrufen.
 3. Kühlen Sie die sichtbaren Brandwunden und decken Sie sie wie oben beschrieben ab.
 4. Rechnen Sie damit, dass innere Verletzungen vorliegen können.
@@ -108,13 +102,22 @@ Lösungen für den Fall, dass es kein Leitungswasser oder Verbandmaterial gibt:
 
 Außerdem:
 
-- Lassen Sie Blasen intakt. Eine aufgestochene Blase infiziert sich schneller.
 - Beobachten Sie die Temperatur, vor allem bei Kindern und älteren Menschen. Langes Kühlen mit kaltem Wasser kann eine Unterkühlung verursachen.
 - Lassen Sie eine Person mit einer großen Brandwunde liegen und halten Sie sie warm. Beobachten Sie Bewusstsein und Atmung.
-- Achten Sie in den folgenden Tagen auf eine Infektion: Wird die Haut um die Brandwunde warm oder schmerzhaft oder bekommt die Person Fieber, holen Sie so schnell wie möglich ärztlichen Rat ein.
-- Eine Brandwunde ist eine Risikowunde für Tetanus. Bei einer Risikowunde kann eine Auffrischungsimpfung nötig sein, wenn die letzte Impfung mehr als 5 Jahre zurückliegt. Wer nicht vollständig geimpft ist, braucht zusätzlichen Schutz. Besprechen Sie das mit einem Arzt, sobald es möglich ist (siehe Thema 17).
+- Eine Brandwunde ist eine Risikowunde für Tetanus. Bei einer Risikowunde kann eine Auffrischungsimpfung nötig sein, wenn die letzte Impfung mehr als 5 Jahre zurückliegt. Wer nicht vollständig geimpft ist, braucht zusätzlichen Schutz. Besprechen Sie das mit einem Arzt, sobald es möglich ist (siehe [Wundversorgung](/de/app/eerste-hulp/17-wondverzorging-en-infectie/)).
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus)
+### Die nächsten Tage
+
+1. Waschen Sie sich die Hände. Wechseln Sie den Verband alle 2 Tage, jeden Tag bei einer entzündeten Wunde oder sobald er nass oder schmutzig ist. Lösen Sie einen festgeklebten Verband mit sauberem Wasser.
+2. Waschen Sie die Wunde vorsichtig mit abgekochtem, abgekühltem Wasser. Tupfen Sie sie trocken und decken Sie sie mit sauberer Gaze ab, eventuell mit einer dünnen Schicht Honig oder Vaseline.
+3. Legen Sie Gaze mit Vaseline zwischen verbrannte Finger, Zehen und andere Haut, die sich berührt. Sonst wächst die Haut zusammen.
+4. Lassen Sie die Person verbrannte Finger, Arme und Beine mehrmals am Tag ganz strecken, auch wenn es wehtut. So zieht sich die Narbe nicht zusammen. Lagern Sie den Körperteil sonst hoch.
+5. Ist die Brandwunde größer als zweimal die Hand der verletzten Person, lassen Sie sie viel trinken, am besten ORS, bis sie oft uriniert. Bei einer großen Brandwunde sind das für einen Erwachsenen etwa 4 Liter pro Tag. Das Rezept steht in [Durchfall, Erbrechen und Austrocknung](/de/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+6. Geben Sie eiweißreiches Essen: Eier, Bohnen, Fisch, Fleisch oder Milch.
+
+Eine kleine Brandwunde heilt in etwa 2 Wochen. **Bringen Sie die verletzte Person selbst zu einem Arzt oder ins Krankenhaus** bei einem der Gründe unter „Rufen Sie 112 an, wenn“ oder bei einer Infektion: Eiter, schlechter Geruch, Fieber, geschwollene Lymphknoten oder Haut um die Wunde, die warm oder schmerzhafter wird.
+
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Burns](https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html)
 
 ## Rufen Sie 112 an, wenn
 
@@ -131,8 +134,7 @@ Funktioniert das Telefon, rufen Sie bei einem chemischen Produkt immer auch das 
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 
 Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

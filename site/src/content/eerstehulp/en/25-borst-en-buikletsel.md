@@ -1,7 +1,7 @@
 ---
 titel: Chest and abdominal injury, object in the wound, amputation and nosebleed
 volgorde: 25
-kort: "Press on a bleeding wound, but never seal a chest wound airtight. Leave an object in place. Do not push bowels back and cover them with something moist. Chest: half sitting. Abdomen: lying with knees drawn up. Call 112 or send for help."
+kort: "Leave an object in place. Never seal a chest wound airtight. Cover bowels with a moist cloth, do not push them back. Chest: half sitting. Belly: knees up."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ A small hole in the skin can hide a serious injury. After a fall, road accident,
 
 - a wound, sometimes with bowels bulging out;
 - without a wound: severe pain, a hard, tense abdomen, bruises, legs drawn up;
-- signs of shock (see topic 6). Sometimes unconsciousness is the only sign.
+- signs of shock (see [Shock](/en/app/eerste-hulp/06-shock/)). Sometimes unconsciousness is the only sign.
 
 Source: [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Abdominal wound](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Internal bleeding in the abdomen](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## What to do
 
@@ -83,9 +82,9 @@ Source: [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenweten
 
 ### Amputation
 
-1. Stop the bleeding first: press firmly for 10 minutes, then apply a pressure bandage. If it does not stop, use a tourniquet (see topic 3).
+1. Stop the bleeding first: press firmly for 10 minutes, then apply a pressure bandage. If it does not stop, use a tourniquet (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 2. If the body part is still attached, keep it in its normal position and secure it with a bandage.
-3. If it is completely off, pack it as described in topic 3: moist compress, closed bag, second bag with iced water.
+3. If it is completely off, pack it as described in [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/): moist compress, closed bag, second bag with iced water.
 4. Write the name and time on the bag and send it along with the casualty.
 
 ### Nosebleed
@@ -98,17 +97,16 @@ Source: [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenweten
 
 Source: [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Abdominal wound](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Internal bleeding in the abdomen](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Gunshot wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde) · [Gezondheid en Wetenschap: Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Nosebleed](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## If help is a long time coming
 
-- Check consciousness and breathing every minute. Keep the casualty warm (see topic 6).
+- Check consciousness and breathing every minute. Keep the casualty warm (see [Shock](/en/app/eerste-hulp/06-shock/)).
 - If a chest wound does have to be covered for a long journey, use a loose gauze that lets air through. Check regularly that blood is not making it stick shut.
 - If breathing gets worse after you covered a chest wound, take the dressing off.
 - If the casualty can no longer finish sentences or turns grey, they are getting worse: find transport yourself. Transport them half sitting with a chest injury and lying down with an abdominal injury.
 - After a hard blow to the abdomen, symptoms may only appear hours later. Do not leave the casualty alone that day.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Internal bleeding in the abdomen](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik)
-
 
 ## Call 112 if
 
@@ -117,18 +115,16 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - you suspect internal bleeding or the casualty has signs of shock;
 - a large object is stuck in a wound;
 - a body part has been completely or partly torn off;
-- after a blow the casualty is losing watery blood from the nose and is drowsy or confused (see topic 9).
+- after a blow the casualty is losing watery blood from the nose and is drowsy or confused (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 See a doctor for a nosebleed if it does not stop after 20 minutes of pinching, if it came after a blow, if blood keeps running into the throat, or if you take blood thinners and bleed often.
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Keep pressing yourself and send someone else for help.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Collapsed lung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Abdominal wound](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Internal bleeding in the abdomen](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Nosebleed](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

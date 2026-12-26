@@ -1,9 +1,9 @@
 ---
 titel: Wound care, infection and tetanus
 volgorde: 17
-kort: "Control the bleeding, rinse the wound under running water, cover it and check it every day. With dirty, deep or bite wounds, think of tetanus."
+kort: "Stop the bleeding, rinse the wound with drinking water, cover it and check it every day. Never tape a dirty wound, deep wound or bite shut."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for a skin wound"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde
@@ -23,8 +23,14 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MSF: Treatment of a simple wound"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -69,10 +75,10 @@ Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenscha
 
 ### Small wound
 
-1. Remove the cause if possible. If there is an object in the wound, leave it in place (see topic 3).
+1. Remove the cause if possible. If there is an object in the wound, leave it in place (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Avoid contact with blood: wash or disinfect your hands and put on disposable gloves. Do not touch the wound with bare fingers.
 3. Remove jewellery and clothing around the injured area.
-4. Stop the bleeding by pressing on the wound. If it is bleeding heavily, follow topic 3.
+4. Stop the bleeding by pressing on the wound. If it is bleeding heavily, follow [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/).
 5. Check the wound for dirt and foreign objects as soon as the bleeding has stopped.
 6. Rinse the wound thoroughly with running tap water, preferably lukewarm. Aim the stream directly at the wound.
 7. If necessary, rub lightly with a sterile dressing to remove stubborn dirt.
@@ -99,30 +105,48 @@ Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenscha
 
 1. Clean the wound thoroughly as soon as possible with lukewarm tap water and soap, disinfect it and cover it with a sterile dressing. Disinfecting helps only to a limited extent against the tetanus bacterium.
 2. With a high-risk wound: contact your GP. They will check whether a new vaccination is needed.
-3. With a high-risk wound, a booster vaccination may be needed if the last vaccination was more than 5 years ago.
+3. A booster may be needed if the last vaccination was more than 5 years ago. Seek this help within 2 days.
 4. Anyone who is not vaccinated, or not fully vaccinated, also receives tetanus antibodies for a high-risk wound. These work immediately, whereas the vaccine needs time.
-5. Adults routinely receive a booster vaccination every 10 years. In Flanders it is fully reimbursed. Anyone who was not fully vaccinated as a child can complete the schedule or start again.
 
-Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Cut](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap: Dog bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)
+Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Cut](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap: Dog bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## If help is a long time coming
 
-- No tap with drinking water: make a small hole in a clean, unused water bottle and use it to squirt a gently pressured stream of water onto the wound. Use bottled water or clean running water. A physiological saline solution is even better if you have one.
+### Daily care
+
+1. Wash your hands with soap and water. Put on gloves, or clean plastic bags.
+2. Look at the dressing. Leave a small wound with a clean dressing alone. Clean a dirty, deep or open wound every day. Replace a wet or dirty dressing straight away.
+3. If the dressing sticks, loosen it with clean water. Do not pull.
+4. Rinse with bottled water or with water that has been boiled and left to cool. Prick a small hole in a clean bottle and squirt a gentle jet onto the wound. Wash the skin around it with soap.
+5. Put on a clean, dry dressing.
+6. Rest an injured arm or leg, raised above the heart.
+
 - No clean water: clean a simple skin wound with an antiseptic.
-- Also carefully clean the skin around the wound with soap and clean water.
-- Check the dressing every day. If it is still clean, leave it in place. If there is a little blood or clear fluid on it, remove it, clean the wound again and apply a new dressing. Look at the wound at least every 24 hours.
+- No dressings left: wash clean cotton cloths and dry them in the sun or iron them, in a dust-free place.
+- Do not tape, glue or stitch a dirty wound, bite or puncture wound shut: that traps bacteria. Lay a clean dressing loosely over it and change it every day.
 - Cover a clean, open wound with a waterproof dressing to prevent infection. Stay out of floodwater with an open wound.
-- After a disaster, leave dirty wounds, bite wounds and puncture wounds open, because a wound that has not been cleaned properly can trap bacteria. Have a wound that you cannot clean properly seen by a doctor as soon as possible.
-- Never cover an infected wound, and seek medical help.
 - Never use wound closure strips yourself. Do not remove stitches or staples yourself.
-- Everyone with a wound must check whether their tetanus vaccination is up to date. With a puncture wound or a wound contaminated with manure, soil or saliva, a healthcare professional decides on the basis of the vaccination record whether a booster vaccination is needed. Your vaccinations are recorded in your health booklet and in your medical record.
 - Small wounds and grazes usually heal within a few days.
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde)
+### If the wound becomes infected
+
+- Seek medical help. Never close an infected wound: no adhesive strips, no airtight dressing. Lay a clean dressing loosely over it so fluid can drain, and change it at least every day.
+- Place a warm, damp, clean cloth on the wound for 20 minutes, 4 times a day, or hold the hand or foot in a bucket of warm water. Test it on your own skin first to make sure it is not too hot.
+- Keep the limb still and raised above the heart.
+- Write down every day how large the red area is, and whether there is a fever.
+
+**Take the person to a doctor or hospital yourself if there is:**
+
+- fever, a red line running from the wound, or swollen, painful glands in the armpit, groin or neck: the infection is spreading;
+- a bad smell, brown or grey fluid, or skin that turns black with blisters or air bubbles: this may be gangrene, leave immediately;
+- signs of blood poisoning;
+- stiff jaw muscles or spasms, even days to weeks after the wound: this may be tetanus.
+
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MSF: Treatment of a simple wound](https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html)
 
 ## Call 112 if
 
-- the bleeding is severe or cannot be controlled (see topic 3);
+- the bleeding is severe or cannot be controlled (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/));
 - there is a large object in the wound: alert the emergency services as quickly as possible.
 
 Seek medical care immediately with signs of blood poisoning: confusion, breathing difficulties, a rapid heart rate, fever or shivering, extreme pain or clammy skin.
@@ -131,9 +155,8 @@ See a doctor as soon as possible for a wound that looks infected, for every punc
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- With severe bleeding: keep pressing yourself and send someone else for help (see topic 3).
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
+- With severe bleeding: keep pressing yourself and send someone else for help (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 
@@ -144,8 +167,8 @@ Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenscha
 - Do not touch the wound again after it has been cleaned and covered.
 - Do not use wound closure strips yourself.
 - Do not remove stitches or staples yourself. Leave that to a nurse or doctor.
-- Do not rinse a serious head wound (see topic 9).
-- Do not cover an infected wound.
+- Do not rinse a serious head wound (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- Do not seal an infected wound airtight.
 - Do not go into floodwater with an open wound.
 
 Source: [Gezondheid en Wetenschap: Skin wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Puncture wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)

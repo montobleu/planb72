@@ -1,7 +1,7 @@
 ---
 titel: Brandwonden
 volgorde: 7
-kort: "Koel een brandwonde meteen met stromend leidingwater, minstens 10 en liefst 20 minuten. Chemische en elektrische brandwonden: altijd 112 bellen of hulp laten halen."
+kort: "Koel meteen met koel of lauw stromend water, minstens 10 en liefst 20 minuten. Dek daarna los af. Geen ijs, laat blaren heel."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,11 +23,17 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Burns"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
 ---
 
 ## Herkennen
 
-Een brandwonde ontstaat door hitte (vuur, stoom, hete vloeistof of voorwerpen), chemische producten, elektriciteit of straling, waaronder de zon. Ook nadat de bron weg is, gaat het verbranden in de huidlagen nog even door. Daarom is snel koelen zo belangrijk.
+Ook nadat de bron weg is, gaat het verbranden in de huidlagen nog even door. Daarom is snel koelen zo belangrijk.
 
 De ernst hangt af van de diepte en de grootte:
 
@@ -68,27 +74,15 @@ Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap
 1. Laat het slachtoffer neerliggen.
 2. Hou het warm.
 3. Voorkom dat de brandwonde in contact komt met de grond, zodat ze proper blijft.
-4. Bel 112 of laat bellen (zie onderwerp 6).
+4. Bel 112 of laat bellen (zie [Shock](/app/eerste-hulp/06-shock/)).
 
 ### Chemische brandwonde
 
-1. Zorg voor je eigen veiligheid. Raak het product niet aan zonder handschoenen die ertegen bestand zijn. Verlucht als er dampen zijn.
-2. Bel 112 of laat bellen. Werkt de telefoon, bel daarna ook het Antigifcentrum op 070 245 245 voor advies over de eerste hulp. Hou de verpakking bij de hand.
-3. Spoel de huid met veel lauw, stromend water, minstens 30 minuten. Bij een basisch product zoals ovenreiniger of ontstopper kan 2 uur nodig zijn.
-4. Let op dat het verdunde product niet over gezonde huid of het andere oog loopt.
-5. Doe besmette kleding en sieraden uit, tenzij ze vastkleven.
-
-### Chemisch product in het oog
-
-1. Spoel het oog onmiddellijk met proper, lauw water, minstens 30 minuten.
-2. Haal contactlenzen uit tijdens het spoelen.
-3. Hou het hoofd zo dat het spoelwater niet in het andere oog of over gezonde huid loopt.
-4. Breng geen andere producten aan zonder medisch advies.
-5. Het slachtoffer heeft daarna hulp nodig en mag zelf niet met de wagen rijden.
+Trek besmette kleding en sieraden uit, tenzij ze vastkleven, en spoel minstens 30 minuten met veel lauw, stromend water. Bij een basisch product zoals ovenreiniger of ontstopper kan 2 uur nodig zijn. Raak het product niet aan met blote handen. De volledige stappen staan in [Chemische brandwonden](/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/). Product in het oog: zie [Oogletsel](/app/eerste-hulp/21-oogletsel/).
 
 ### Elektrische brandwonde
 
-1. Raak het slachtoffer niet aan zolang het contact heeft met de stroombron. Schakel eerst de stroom uit (zie onderwerp 13).
+1. Raak het slachtoffer niet aan zolang het contact heeft met de stroombron. Schakel eerst de stroom uit (zie [Elektrocutie](/app/eerste-hulp/13-elektrocutie/)).
 2. Bel 112 of laat bellen.
 3. Koel en dek de zichtbare brandwonden af zoals hierboven.
 4. Hou er rekening mee dat er inwendige letsels kunnen zijn.
@@ -106,13 +100,22 @@ Oplossingen als er geen leidingwater of verbandmateriaal is:
 
 Verder:
 
-- Laat blaren heel. Een opengeprikte blaar raakt sneller geïnfecteerd.
 - Volg de temperatuur op, vooral bij kinderen en ouderen. Lang koelen met koud water kan onderkoeling geven.
 - Hou een slachtoffer met een grote brandwonde liggend en warm. Volg bewustzijn en ademhaling op.
-- Let de volgende dagen op infectie: wordt de huid rond de brandwonde warm of pijnlijk, of krijgt de persoon koorts, zoek dan zo snel mogelijk medisch advies.
-- Een brandwonde is een risicowonde voor tetanus. Bij een risicowonde kan een herhalingsvaccin nodig zijn als de laatste vaccinatie meer dan 5 jaar geleden is. Wie niet volledig gevaccineerd is, heeft extra bescherming nodig. Bespreek dat met een arts zodra het kan (zie onderwerp 17).
+- Een brandwonde is een risicowonde voor tetanus. Bij een risicowonde kan een herhalingsvaccin nodig zijn als de laatste vaccinatie meer dan 5 jaar geleden is. Wie niet volledig gevaccineerd is, heeft extra bescherming nodig. Bespreek dat met een arts zodra het kan (zie [Wondverzorging](/app/eerste-hulp/17-wondverzorging-en-infectie/)).
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus)
+### De volgende dagen
+
+1. Was je handen. Vervang het verband elke 2 dagen, en elke dag als de wonde ontstoken is, of zodra het nat of vuil is. Maak een vastgeplakt verband los met schoon water.
+2. Was de wonde voorzichtig met gekookt en afgekoeld water. Dep ze droog en dek ze af met schoon gaas, eventueel met een dun laagje honing of vaseline.
+3. Leg gaas met vaseline tussen verbrande vingers, tenen en andere huid die elkaar raakt. Anders groeit de huid aan elkaar.
+4. Laat de persoon verbrande vingers, armen en benen enkele keren per dag volledig strekken, ook als dat pijn doet. Zo trekt het litteken niet samen. Hou het lichaamsdeel verder hoog.
+5. Is de brandwonde groter dan twee keer de hand van het slachtoffer, laat het dan veel drinken, liefst ORS, tot het vaak plast. Bij een grote brandwonde is dat voor een volwassene ongeveer 4 liter per dag. Het recept staat in [Diarree, braken en uitdroging](/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+6. Geef eiwitrijk eten: eieren, bonen, vis, vlees of melk.
+
+Een kleine brandwonde geneest in ongeveer 2 weken. **Vervoer het slachtoffer zelf naar een arts of ziekenhuis** bij een van de redenen onder Bel 112 als, of bij infectie: etter, een slechte geur, koorts, gezwollen klieren, of huid rond de wonde die warm of pijnlijker wordt.
+
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Burns](https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html)
 
 ## Bel 112 als
 
@@ -129,8 +132,7 @@ Werkt de telefoon, bel bij een chemisch product dan altijd ook het Antigifcentru
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 
 Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

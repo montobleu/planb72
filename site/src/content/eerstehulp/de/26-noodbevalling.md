@@ -1,7 +1,7 @@
 ---
 titel: Geburt ohne medizinische Fachkraft
 volgorde: 26
-kort: "Lassen Sie die Geburt geschehen. Stützen Sie das Köpfchen, ziehen Sie an nichts, trocknen Sie das Baby sofort ab und legen Sie es nackt auf die Brust der Mutter unter eine warme Decke. Atmet das Baby nicht, reiben Sie es trocken, geben Sie 5 Beatmungen und beginnen Sie mit der Wiederbelebung."
+kort: "Nirgends ziehen. Baby sofort abtrocknen und nackt auf die Brust der Mutter legen, unter eine Decke. Atmet es nicht: trocken reiben, 5-mal beatmen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -17,6 +17,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: Information for Mothers and Midwives"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -32,7 +34,6 @@ Meist ist genug Zeit, um medizinisches Personal oder ein Krankenhaus zu erreiche
 Fahren Sie dann nicht mehr los. Eine so schnelle Geburt verläuft meist ohne Probleme. Vor 37 Schwangerschaftswochen ist das Risiko größer: Holen Sie dann schon bei den ersten Wehen Hilfe.
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plötzliche Geburt außerhalb des Krankenhauses](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis)
-
 
 ## Was tun
 
@@ -68,7 +69,7 @@ Sehen Sie zuerst einen Fuß, den Po, eine Hand oder die Nabelschnur, ziehen Sie 
 1. Reiben Sie es trocken und reiben Sie über Rücken und Fußsohlen. Seien Sie nicht grob.
 2. Reagiert es nicht, legen Sie es auf eine feste, warme Unterlage auf den Rücken. Halten Sie den Kopf in neutraler Stellung, nicht nach hinten, und heben Sie das Kinn an.
 3. Legen Sie Ihren Mund über Mund und Nase und geben Sie 5 ruhige Beatmungen. Achten Sie darauf, ob sich der Brustkorb hebt.
-4. Atmet es noch nicht, beleben Sie es wie ein Baby wieder: 30 Herzdruckmassagen und 2 Beatmungen (siehe Thema 2).
+4. Atmet es noch nicht, beleben Sie es wie ein Baby wieder: 30 Herzdruckmassagen und 2 Beatmungen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 5. Ist die Nabelschnur im Weg, binden Sie sie an 2 Stellen mit einem sauberen Schnürsenkel oder Band fest ab: zuerst eine Handbreit vom Bauch des Babys, dann eine Handbreit weiter. Schneiden Sie dazwischen mit einer sauberen Schere.
 6. Halten Sie es inzwischen warm und machen Sie weiter, bis es atmet oder Hilfe da ist.
 
@@ -78,22 +79,42 @@ Sehen Sie zuerst einen Fuß, den Po, eine Hand oder die Nabelschnur, ziehen Sie 
 2. Bewahren Sie die Plazenta in einem Beutel auf. Medizinisches Personal prüft, ob sie vollständig ist.
 3. Legen Sie eine Binde oder ein sauberes Tuch zwischen ihre Beine. Etwas Blut ist normal.
 4. Lassen Sie sie Wasser lassen, trinken und etwas essen.
-5. Blutet sie stark: Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn. Lassen Sie sie liegen, halten Sie sie warm und behandeln Sie sie wie jemanden im Schock (siehe Thema 6). Lassen Sie das Baby an der Brust trinken: Das hilft der Gebärmutter, sich zusammenzuziehen.
+5. Blutet sie stark: Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn. Lassen Sie sie liegen, halten Sie sie warm und behandeln Sie sie wie jemanden im Schock (siehe [Schock](/de/app/eerste-hulp/06-shock/)). Lassen Sie das Baby an der Brust trinken: Das hilft der Gebärmutter, sich zusammenzuziehen.
+6. Ist die Plazenta schon geboren, reiben Sie über die Gebärmutter, bis sie sich hart anfühlt. Die Schritte stehen unter Wenn Hilfe lange auf sich warten lässt.
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plötzliche Geburt außerhalb des Krankenhauses](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
-
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plötzliche Geburt außerhalb des Krankenhauses](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Hesperian: Information for Mothers and Midwives](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf)
 
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Lassen Sie Mutter und Baby nicht allein, vor allem nicht in den ersten 24 Stunden. Prüfen Sie in der ersten Stunde alle paar Minuten, ob das Baby atmet und rosig ist und wie viel die Mutter blutet.
-- Halten Sie das Baby Haut an Haut unter einer Decke. Ein Baby kühlt schnell aus. Fühlen sich die Füßchen kalt an, legen Sie eine Schicht dazu.
-- Waschen Sie das Baby in den ersten 24 Stunden nicht.
-- Geben Sie nichts auf die Nabelschnur oder den Nabelstumpf. Halten Sie ihn trocken und sauber und falten Sie die Windel darunter.
-- Lassen Sie das Baby oft trinken, auch nachts.
 - Lassen Sie Mutter und Kind so bald wie möglich von medizinischem Personal untersuchen, auch wenn alles gut scheint.
 
-Quelle: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+### Die Mutter blutet stark, nachdem die Plazenta geboren ist
 
+1. Lassen Sie sie urinieren: Die Blase muss leer sein.
+2. Tasten Sie unter dem Nabel nach der Gebärmutter. Reiben Sie kräftig darüber, bis sie sich wie eine harte, runde Kugel anfühlt.
+3. Prüfen Sie alle 15 Minuten, ob sie hart bleibt. Wird sie weich, reiben Sie erneut.
+4. Legen Sie das Baby an die Brust und behandeln Sie die Mutter wie jemanden im Schock: [Schock](/de/app/eerste-hulp/06-shock/). Suchen Sie eine Fahrt ins Krankenhaus, ohne abzuwarten, bis die Blutung aufhört.
+
+### Das Baby
+
+- Halten Sie das Baby Haut an Haut unter einer Decke. Ein Baby kühlt schnell aus. Fühlen sich die Füßchen kalt an, legen Sie eine Schicht dazu.
+- Waschen Sie das Baby in den ersten 24 Stunden nicht.
+- Lassen Sie das Baby mindestens alle 2 Stunden trinken, auch nachts.
+
+### Die Nabelschnur, wenn lange keine Fachkraft kommt
+
+1. Lassen Sie das Baby mit der Plazenta verbunden, wenn innerhalb weniger Stunden Hilfe kommt. Legen Sie sie in einem Beutel neben das Baby.
+2. Kommt keine Hilfe, schneiden Sie erst, wenn die Nabelschnur weiß und dünn ist und nicht mehr pulsiert.
+3. Kochen Sie eine Schere aus oder nehmen Sie eine neue Rasierklinge. Bügeln Sie zwei Streifen sauberen Stoff. Waschen Sie sich die Hände.
+4. Binden Sie an 2 Stellen fest ab, die erste eine Handbreit vom Bauch des Babys entfernt. Schneiden Sie dazwischen.
+5. Halten Sie den Nabelrest trocken und sauber, mit der Windel darunter gefaltet. Tragen Sie nichts auf. Er fällt meist nach 5 bis 7 Tagen ab. Einige Tropfen Blut sind dann normal.
+
+### Die ersten Tage
+
+Lassen Sie die Mutter viel trinken, gut essen und ruhen. Suchen Sie selbst eine Fahrt zu medizinischer Hilfe, wenn die Mutter Fieber, Schüttelfrost, Bauchschmerzen oder übel riechenden Ausfluss hat oder wenn der Nabel rot wird, eitert oder stinkt. Mehr über die ersten Wochen: [Schwangerschaft und Neugeborenes](/de/app/gids/zwangerschap-en-baby/).
+
+Quelle: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Hesperian: Information for Mothers and Midwives](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_19.pdf)
 
 ## Rufen Sie 112 an, wenn
 
@@ -108,19 +129,17 @@ Holen Sie auch in den Tagen danach sofort medizinische Hilfe, wenn die Mutter Fi
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Schicken Sie jemanden zu einer Hebamme, einem Arzt oder einer Pflegekraft in der Nähe. Bleiben Sie selbst bei der Mutter.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Plötzliche Geburt außerhalb des Krankenhauses](https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 
 - Ziehen Sie nicht am Baby und nicht an der Nabelschnur.
-- Drücken Sie nicht auf den Bauch, weder während noch nach der Geburt.
+- Drücken Sie nicht auf den Bauch, weder während noch nach der Geburt. Die Gebärmutter dürfen Sie nur massieren, wenn die Plazenta geboren ist und die Mutter stark blutet.
 - Versuchen Sie nicht, die Geburt aufzuhalten.
-- Schneiden Sie die Nabelschnur nicht durch, wenn das Baby gut atmet.
+- Schneiden Sie die Nabelschnur nicht durch, wenn das Baby gut atmet und innerhalb weniger Stunden Hilfe kommt.
 - Waschen Sie das Baby nicht direkt nach der Geburt und lassen Sie es nicht nass liegen.
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [ERC Guidelines 2025: Newborn Resuscitation](https://doi.org/10.1016/j.resuscitation.2025.110766)

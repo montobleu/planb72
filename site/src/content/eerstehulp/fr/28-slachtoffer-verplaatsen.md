@@ -1,7 +1,7 @@
 ---
 titel: Déplacer une victime
 volgorde: 28
-kort: "Ne déplacez une victime que si elle est en danger ou si aucun secours ne peut arriver jusqu'à vous. Prenez le chemin le plus court vers un endroit sûr, laissez marcher ceux qui le peuvent et soulevez avec les jambes, pas avec le dos."
+kort: "Ne déplacez qu'en cas de danger ou si aucune aide ne peut venir. Prenez le chemin le plus court, faites marcher qui le peut, soulevez avec les jambes."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -37,10 +37,9 @@ La règle de base : laissez la victime couchée ou assise là où elle est. La d
 
 **Déplacez-la plus tard** s'il n'y a pas de danger immédiat, mais que les secours n'arriveront certainement pas jusqu'à vous. Prenez alors votre temps : soignez d'abord, fabriquez un brancard et cherchez des aides.
 
-**Suspectez une lésion du cou ou du dos** après une chute de hauteur, un accident de la route ou un coup à la tête (voir le sujet 9). Dans ce cas, ne déplacez la victime qu'en cas de danger immédiat.
+**Suspectez une lésion du cou ou du dos** après une chute de hauteur, un accident de la route ou un coup à la tête (voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)). Dans ce cas, ne déplacez la victime qu'en cas de danger immédiat.
 
 Source : [Rode Kruis Tervuren : Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Que faire
 
@@ -106,18 +105,16 @@ Testez d'abord le brancard avec une personne qui n'est pas blessée.
 
 Source : [Rode Kruis Tervuren : Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [DGUV Information 204-007 : Handbuch zur Ersten Hilfe](https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [Deutsches Rotes Kreuz : Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
-
 ## Si les secours tardent à arriver
 
 - Placez la victime sur une couverture ou du carton et couvrez-la. Le sol refroidit beaucoup.
-- Laissez-la choisir la position la moins douloureuse. Mettez une victime inconsciente qui respire normalement en position latérale de sécurité (voir le sujet 1).
-- Si le trajet est long ou cahoteux, posez une attelle sur une jambe cassée avant de partir (voir le sujet 8).
+- Laissez-la choisir la position la moins douloureuse. Mettez une victime inconsciente qui respire normalement en position latérale de sécurité (voir [Position latérale de sécurité](/fr/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+- Si le trajet est long ou cahoteux, posez une attelle sur une jambe cassée avant de partir (voir [Fractures](/fr/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)).
 - Si vous devez porter loin, convenez de points de repos et envoyez quelqu'un en avant chercher de l'aide.
 - En route, contrôlez toutes les quelques minutes la conscience, la respiration et les pansements.
 - Laissez un mot avec l'heure, le nombre de personnes et votre destination.
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Deutsches Rotes Kreuz : Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Appelez le 112 si
 
@@ -128,12 +125,10 @@ Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Si possible, envoyez deux personnes chercher de l'aide. Donnez-leur un mot indiquant le lieu et l'état de la victime.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

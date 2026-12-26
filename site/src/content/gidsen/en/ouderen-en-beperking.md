@@ -5,6 +5,8 @@ volgorde: 6
 kort: "Preparing and helping with reduced mobility, poor hearing or sight, dementia and autism, a support network without phones, getting downstairs safely without a lift, a powered wheelchair without electricity, and cards for communicating without speech."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
@@ -20,16 +22,12 @@ bronnen:
     url: "https://adata.org/factsheet/emergency-power"
   - naam: "UZ Leuven: Communicatietips bij gehoorverlies"
     url: "https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf"
-  - naam: "112.be: App 112 BE"
-    url: "https://112.be/nl/app"
   - naam: "RNIB: How to guide people with sight loss"
     url: "https://media.rnib.org.uk/documents/How_to_guide_people_with_sight_loss_2022.pdf"
   - naam: "UZ Leuven: Zorgen voor een persoon met dementie"
     url: "https://www.uzleuven.be/nl/brochure/701833"
   - naam: "NHS: Sudden confusion"
     url: "https://www.nhs.uk/symptoms/confusion/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Anyone who needs daily help or a device feels a crisis first. A network of people nearby and a plan on paper make the biggest difference. Always ask the person what works: they know their body and aids best. For medicines, oxygen and other devices, see [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
@@ -42,25 +40,8 @@ Anyone who needs daily help or a device feels a crisis first. A network of peopl
 4. Give two of them a spare key.
 5. Show them how your aids work, where your medicines are and how you want to be lifted or supported.
 6. Practise together once a year: out of the house, in the dark and without a lift.
-7. Ask home care, day centre or nurse what they do if they cannot come. Write down who steps in then.
 
 **Put a sheet on the inside of the front door** with: your name and date of birth, what you have, what you need, your medicines and allergies, how you communicate, what you must not or cannot do, and the names and addresses of your network. Put a copy in your go bag and give one to every helper.
-
-Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
-
-## Extra things to keep ready
-
-| For whom | Keep ready |
-| --- | --- |
-| trouble walking | spare stick or rollator, sturdy shoes, gloves, a whistle |
-| wheelchair | tyre repair kit and pump, spare battery, a light manual wheelchair as a backup, a carry seat or strong sheet |
-| poor hearing | hearing aid batteries, drying box, notepad and marker, torch for lip-reading |
-| poor sight | spare glasses, extra cane, tactile marks or large letters on boxes and tins, battery radio |
-| dementia | familiar object, photos, bracelet or card with name and address, recent photo |
-| autism or easily overstimulated | hearing protection, sunglasses, usual food, a familiar object, pictograms |
-| everyone | medicines, incontinence supplies, papers, list with the make and type of every aid |
-
-Always put the aid you need for leaving the house in the same place, next to your bed.
 
 Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
 
@@ -81,7 +62,7 @@ Source: [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Hesper
 
 Follow this order. Carrying is the last resort, because a fall on the stairs is dangerous for everyone.
 
-1. **No fire, smoke or other danger:** stay where you are and wait for help.
+1. **No fire, smoke or other danger:** stay upstairs. Have water, food and medicines brought up, for days if necessary. See [Living in a flat](/en/app/gids/wonen-in-een-appartement/). If the person does have to come down after a while, do it by day, with enough helpers and without rushing.
 2. **Danger on that floor:** go with a companion to a safe place, such as another fire compartment or a room with a closed door, close to the stairs. Send someone to the emergency services with the exact location.
 3. **The person can walk a little:** give support on the stairs.
 4. **Immediate danger to life and no help on the way:** carry.
@@ -124,7 +105,7 @@ Source: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](htt
 4. A spare battery only helps if you charge it on time. Put it in your diary.
 5. Ask your supplier beforehand whether you can charge from the car or a power station, and with which converter. Do not tinker with the cables yourself: that can cause a fire and ruin the controls.
 6. In a power cut, set speed and lights low, drive on the level and stay close to home.
-7. Ask where a generator is running nearby and whether you may charge there. See [Light and energy without mains electricity](/en/app/gids/licht-en-energie/).
+7. Look for a generator or large battery in the neighbourhood and agree fixed times for charging. See [Light and energy without mains electricity](/en/app/gids/licht-en-energie/).
 
 Pushing without a battery is possible: put the motors into freewheel. Never do that on a slope, because the chair then no longer brakes. Practise it beforehand with your helpers.
 
@@ -143,9 +124,7 @@ Source: [ADA National Network: Emergency Power Planning](https://adata.org/facts
 
 A siren, loudspeaker van or knock on the door is not heard. Agree on who will come and warn the person in person, also at night, with a key and a lamp.
 
-**If the network works,** the 112 BE app lets you reach an emergency service and chat without speaking. Install it beforehand and state that you are hard of hearing.
-
-Source: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [112.be: App 112 BE](https://112.be/nl/app) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Source: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
 
 ## Poor sight
 
@@ -229,3 +208,19 @@ Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) 
 In an acute medical problem, act as you would for anyone else. Call 112. If that does not work, go to a hospital or ask for help nearby (see Emergency numbers, If you cannot call). For evacuating with the whole neighbourhood, see [Evacuating](/en/app/gids/evacuatie/).
 
 Source: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](https://ehs.weill.cornell.edu/sites/default/files/evacphysicallyimpaired.pdf) · [UZ Leuven: Zorgen voor een persoon met dementie](https://www.uzleuven.be/nl/brochure/701833) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+
+## Extra things to keep ready
+
+| For whom | Keep ready |
+| --- | --- |
+| trouble walking | spare stick or rollator, sturdy shoes, gloves, a whistle |
+| wheelchair | tyre repair kit and pump, spare battery, a light manual wheelchair as a backup, a carry seat or strong sheet |
+| poor hearing | hearing aid batteries, drying box, notepad and marker, torch for lip-reading |
+| poor sight | spare glasses, extra cane, tactile marks or large letters on boxes and tins, battery radio |
+| dementia | familiar object, photos, bracelet or card with name and address, recent photo |
+| autism or easily overstimulated | hearing protection, sunglasses, usual food, a familiar object, pictograms |
+| everyone | medicines, incontinence supplies, papers, list with the make and type of every aid |
+
+Always put the aid you need for leaving the house in the same place, next to your bed.
+
+Source: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)

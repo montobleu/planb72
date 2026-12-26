@@ -1,213 +1,141 @@
 ---
-titel: Kein Telefon oder Internet
+titel: "Kein Telefon oder Internet"
 volgorde: 2
-kort: "Das Mobilfunknetz, das Festnetz oder das Internet funktioniert nicht oder schlecht."
+kort: "Mobilfunk, Festnetz oder Internet funktioniert nicht oder schlecht. Wie Sie Hilfe holen, Ihre Familie wiederfinden und an Nachrichten kommen, auch nach Tagen."
 stappen:
-  - "Hören Sie für offizielle Meldungen das batteriebetriebene Radio oder das Autoradio."
-  - "Erreichen Sie Ihre Familie nicht, gehen Sie zu dem Treffpunkt, den Sie vorher vereinbart haben."
-  - "Sehen Sie nach Nachbarn und Familienangehörigen, die zusätzliche Hilfe brauchen. Gehen Sie bei ihnen vorbei, wenn kein Anruf möglich ist."
-  - "Rufen Sie die 112 nur bei Lebensgefahr an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
-  - "Funktioniert das Netz noch, telefonieren Sie nur, wenn es wirklich nötig ist, und schicken Sie lieber eine SMS."
-  - "Teilen Sie einer Kontaktperson außerhalb des betroffenen Gebiets mit, dass Sie in Sicherheit sind, sobald das möglich ist."
-  - "Warten Sie nach der Wiederherstellung kurz, bevor Sie wieder telefonieren oder surfen, damit sich das Netz stabilisieren kann."
+  - "Versuchen Sie es mit einer einzigen SMS. Sie kommt manchmal noch durch, wenn Anrufe nicht gelingen."
+  - "Schalten Sie ein Batterieradio oder das Autoradio ein und hören Sie zu festen Zeiten."
+  - "Lebensgefahr: Versuchen Sie die 112, auch wenn Ihr Bildschirm nur eine Notrufnummer zeigt. Gelingt es nicht, nehmen Sie ein anderes Gerät, gehen Sie an einen anderen Ort oder schicken Sie jemanden zu Polizei, Feuerwehr oder Krankenhaus."
+  - "Erreichen Sie Ihre Familie nicht, gehen Sie zum vereinbarten Treffpunkt. Lassen Sie zu Hause einen Zettel mit Ort und Uhrzeit zurück."
+  - "Besuchen Sie jeden Tag Nachbarn und Verwandte, die allein wohnen oder Pflege brauchen."
+  - "Schalten Sie Telefone in den Flugmodus und versuchen Sie es zu festen Zeiten."
 niet:
-  - "Nicht die 112 oder die 101 anrufen, um Informationen über die Störung zu erhalten."
-  - "Nicht die 112 anrufen, nur weil Ihr Handy 'Netz nicht verfügbar, nur Notrufe' anzeigt."
-  - "Keine unbestätigten Nachrichten weiterleiten."
+  - "Nicht die 112 oder 101 anrufen, um Informationen über die Störung zu bekommen."
+  - "Keine Nachrichten weitererzählen, die Sie nicht prüfen können."
+  - "Nicht stundenlang herumfahren, um Empfang zu suchen: Ihren Kraftstoff brauchen Sie später."
 status: concept
-datum: "2026-11-18"
-bronnen:
-  - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "Nationales Krisenzentrum: informieren Sie sich"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich
-  - naam: "Nationales Krisenzentrum: evakuieren"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
-  - naam: "Nationales Krisenzentrum: ein Notfallpaket für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "Nationales Krisenzentrum: einen Plan erstellen"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan
-  - naam: "Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf
-  - naam: "BE-Alert: wie funktioniert BE-Alert?"
-    url: https://www.be-alert.be/de/wie-werden-sie-alarmiert
-  - naam: "112.be"
-    url: https://112.be/de
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
-  - naam: "112.be: Wie rufe ich die 112 an?"
-    url: https://112.be/de/how-call/wie-rufe-ich-die-112
-  - naam: "Vlaanderen.be: Notrufe"
-    url: https://www.vlaanderen.be/noodoproepen
-  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft oder Ihrem Verein"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "Nationales Krisenzentrum: die richtigen Informationen verbreiten"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/korrekte-informationen-verbreiten
-  - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "BEREC: access to emergency services"
-    url: https://www.berec.europa.eu/en/emergency-means
-  - naam: "BBK: Broschüre Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
-  - naam: "Denk vooruit: Fragen und Antworten (Quelldatei November 2025)"
-    url: https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf
-  - naam: "Denk vooruit: kein Strom"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
-  - naam: "Ready.gov: make a plan"
-    url: https://www.ready.gov/plan
-  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe (2026)"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
-  - naam: "LetzPrepare: Leitfaden (Luxemburg)"
-    url: https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf
+datum: "2026-12-26"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
+bronnen:
+  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
+  - naam: "Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls"
+    url: "https://dserver.bundestag.de/btd/17/056/1705672.pdf"
+  - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur"
+  - naam: "112.be: Häufig gestellte Fragen"
+    url: "https://112.be/de/haeufig-gestellte-fragen"
+  - naam: "Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026"
+    url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
+  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
+  - naam: "Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall"
+    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "Ready.gov: Get Tech Ready"
+    url: "https://www.ready.gov/get-tech-ready"
+  - naam: "Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft oder Ihrem Verein"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein"
+  - naam: "Britische Regierung: Community Emergency Plan Toolkit"
+    url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Nationales Krisenzentrum: Störung der Stromversorgung"
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung"
+  - naam: "Ready.gov: Cybersicherheit"
+    url: "https://www.ready.gov/cybersecurity"
+  - naam: "Nationales Krisenzentrum: ein Notfallpaket für zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
 ---
 
-## Erkennen
+Fällt auch der Strom aus, folgen Sie [Ohne Strom und Internet: von der ersten Stunde bis zu mehreren Wochen](/de/app/gids/lange-uitval/).
 
-**Überlastetes Netz**
+## Was wegfällt
 
-- Bei außergewöhnlichen Ereignissen werden die Mobilfunknetze schnell überlastet. Anrufe gelingen nicht oder brechen ab, Nachrichten kommen manchmal noch durch.
+| Was | Wie lange es ohne Strom noch funktioniert |
+|---|---|
+| WLAN, Internet zu Hause und Festnetz über den Router | fällt sofort weg |
+| Mobiles Internet | sofort bis 1 Stunde |
+| Anrufe und SMS mit dem Handy | meist 1 bis 2 Stunden, manchmal bis 8 Stunden, aber das Netz ist schnell überlastet |
+| Radio | bleibt: große Sender haben Notstrom für Tage |
 
-**Ausfall durch Stromausfall**
+Ohne Netz fallen auch Zahlungskarten, Hausnotrufgeräte, Navigation und Warnungen über BE-Alert weg. Keine Meldung auf Ihrem Telefon heißt also nicht, dass nichts los ist.
 
-- Mobilfunkmasten halten ohne Strom ein bis zwei Stunden durch; mobiles Internet (4G und 5G) fällt wahrscheinlich sofort aus.
-- Ein Festnetzanschluss über das Internet funktioniert nur, wenn Router, Anschluss und Gerät Strom haben. Dass Ihr Festnetz noch funktioniert, ist wenig wahrscheinlich; hören Sie ein Freizeichen, können Sie die Notdienste anrufen.
-- Mit genug Signal rufen Sie die 112 über jeden Betreiber an. 100 und 101 sind dann nicht garantiert.
+Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 
-**Störung oder Angriff auf die digitale Infrastruktur**
+## Erste Stunden
 
-- Auch ein technischer Defekt, ein Sonnensturm, ein Tornado oder ein Angriff auf kritische Infrastruktur kann Telefon und Internet ausfallen lassen. Dienste, die darauf beruhen, wie das Bezahlen mit Karte, funktionieren dann ebenfalls nicht mehr.
+**Eine Nachricht durchbekommen**
 
-Quelle: [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
+1. Senden Sie eine kurze SMS an eine einzige Person außerhalb der Region: wer in Sicherheit ist, wo Sie sind, wann Sie es wieder versuchen. Lassen Sie diese Person die anderen benachrichtigen.
+2. Gelingt es nicht, versuchen Sie es an einem anderen Ort. Am Rand des betroffenen Gebiets gibt es oft noch Empfang.
+3. Versuchen Sie es danach zu festen Zeiten, zum Beispiel um 8, 12 und 18 Uhr. Lassen Sie das Telefon dazwischen im Flugmodus.
 
-## Vorbereiten
+**Hilfe holen bei Lebensgefahr**
 
-**Absprachen mit Ihrer Familie und Ihren Nachbarn**
+1. Rufen Sie die 112 an. Ihr Telefon nutzt jedes Netz, das es noch gibt, auch das eines anderen Anbieters. Es muss aber eine SIM-Karte eingelegt sein.
+2. Gelingt es nicht, versuchen Sie es mit einem anderen Gerät, an einem anderen Ort oder unter 101.
+3. Gelingt nichts, schicken Sie 2 Personen zur nächsten Polizeidienststelle, Feuerwache oder ins nächste Krankenhaus. Die [Karte](/de/app/kaart/) zeigt sie auch offline. Halten Sie unterwegs jedes Einsatzfahrzeug an.
+4. Geben Sie einen Zettel mit: Adresse, was geschehen ist, wie viele Verletzte, wie es ihnen geht und wie spät es ist.
+5. Lassen Sie die verletzte Person nicht allein, wenn es anders geht.
 
-- Vereinbaren Sie mit Ihrer Familie einen Treffpunkt für den Fall, dass Sie einander nicht erreichen, und legen Sie fest, wer zusätzliche Hilfe braucht.
-- Wählen Sie eine Kontaktperson außerhalb Ihrer Region, der alle mitteilen, dass sie in Sicherheit sind.
-- Vereinbaren Sie mit Ihren Nachbarn, wie Sie einander ohne Telefon oder Internet erreichen und wer nützliches Material hat, zum Beispiel ein batteriebetriebenes Radio.
-- Bewahren Sie Ihren Notfallplan und eine Liste wichtiger Telefonnummern auf Papier auf: Familie, Freunde, Versorgungsunternehmen, Hausarzt und Versicherer.
+Mehr steht in [Notruf](/de/app/gids/noodoproep/).
 
-**Wo Sie um Hilfe bitten, wenn kein Anruf möglich ist**
+**Ihre Familie finden.** Gehen Sie zum vereinbarten Treffpunkt. Gibt es keinen, gehen Sie nach Hause, wenn das sicher möglich ist. Gehen Sie weg, hängen Sie einen Zettel an die Innenseite der Tür: wo Sie sind, mit wem, seit wann, wann Sie zurückkommen.
 
-- Fragen Sie Ihre Gemeindeverwaltung, was die Gemeinde vorsieht, wenn keine Anrufe mehr möglich sind, zum Beispiel eine Informations- und Anlaufstelle.
-- Wissen Sie, wo die nächste Feuerwache, Polizei und das nächste Krankenhaus sind, bei Ihrer Wohnung und Ihrer Arbeit. Die Karte in der App zeigt sie, mit der Taste Am nächsten.
+Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-**Informationen ohne Internet empfangen**
+## Erste Tage
 
-- Halten Sie ein Radio mit Batterien oder Kurbel bereit, mit UKW und möglichst DAB+, und stellen Sie es schon jetzt auf Ihren Regionalsender ein (siehe den Leitfaden Kommunikation und Alarmierung).
-- Melden Sie sich kostenlos bei BE-Alert an (SMS, Sprachanruf oder E-Mail) und folgen Sie den Kanälen von Gemeinde, Provinz, Polizei- und Hilfeleistungszone. Diese erreichen Sie nur, solange Mobilfunknetz oder Internet funktionieren.
+**Nachrichten ohne Internet**
 
-**Strom für Ihre Geräte**
+- Hören Sie 2 Mal am Tag zu einer festen Zeit und schreiben Sie auf: Uhrzeit, Sender, was gesagt wurde. Einen Sender finden Sie in [Kommunikation und Alarmierung](/de/app/gids/communicatie-en-alarmering/). Schlechter Empfang: siehe [Funk und Radio in der Praxis](/de/app/gids/radio-in-de-praktijk/).
+- Gehen Sie jeden Tag am Gemeindehaus oder an der Informationsstelle der Gemeinde vorbei. Sehen Sie auf die Anschlagtafeln. Ein Lautsprecherwagen ist drinnen oft nicht zu verstehen: Gehen Sie hinaus oder fragen Sie nach.
+- Erzählen Sie nur weiter, was Sie von einem Sender, der Polizei oder der Gemeinde haben. Siehe [Desinformation](/de/app/gids/desinformatie/).
 
-- Halten Sie Telefone und Laptops geladen, mit Ersatzakkus und einer geladenen Powerbank. Ein Solarladegerät kann ebenfalls helfen.
+**Nachrichten in der Nachbarschaft**
 
-**Die 112 in anderen Formen**
+- Vereinbaren Sie 1 Ort und 2 feste Zeiten, zum Beispiel 10 und 18 Uhr.
+- Hängen Sie dort eine Tafel mit 3 Feldern auf: Nachrichten mit Quelle, gesucht, angeboten. Schreiben Sie keine Namen von Kranken, Alleinstehenden oder Abwesenden darauf.
+- Geben Sie Leuten, die ohnehin unterwegs sind, Zettel mit. Schreiben Sie Name, Adresse, Datum und Uhrzeit darauf.
+- Walkie-Talkies funktionieren ohne Netz über kurze Entfernung. Vereinbaren Sie einen Kanal und Hörzeiten: die ersten 5 Minuten jeder Stunde. Siehe [Funk und Radio in der Praxis](/de/app/gids/radio-in-de-praktijk/).
 
-- Installieren und registrieren Sie die App 112 BE. Sie übermittelt Ihren Standort und hat eine Chatfunktion für Gehörlose, Schwerhörige und Menschen mit einer Sprachbehinderung, funktioniert aber wie das Telefonieren nur mit Netz.
-- Gehörlose und Schwerhörige können auch per SMS Hilfe anfordern, über eigene vierstellige Nummern (siehe den Leitfaden Notruf).
+**Ihr Telefon bleibt nützlich.** Karte, Fotos, Taschenlampe und dieser Leitfaden funktionieren ohne Netz. Stellen Sie die Helligkeit niedrig ein und laden Sie im Auto oder mit einer Powerbank nach. Siehe [Digitale Vorbereitung](/de/app/gids/digitale-voorbereiding/).
 
-**Geld und Bezahlen**
+Quelle: [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Britische Regierung: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-- Halten Sie Bargeld im Haus, genug für die Grundbedürfnisse von etwa 72 Stunden, zum Beispiel 70 Euro pro Erwachsenen und 30 Euro pro Kind.
+## Länger als drei Tage
 
-Quelle: [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [LetzPrepare](https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf) · [BE-Alert](https://www.be-alert.be/de/wie-werden-sie-alarmiert) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Ready.gov: make a plan](https://www.ready.gov/plan)
+- **Fester Kontakt.** Schicken Sie 1 Mal am Tag jemanden zu Fuß oder mit dem Fahrrad an einen Ort, an dem es Empfang gibt oder Nachrichten aushängen, mit allen Zetteln der Straße. Immer zu 2, bei Tageslicht, mit einer vereinbarten Rückkehrzeit.
+- **Familie weiter weg.** Geben Sie Ihren Namen und Ihren Aufenthaltsort bei der Notunterkunft oder Informationsstelle an. Wie Sie jemanden suchen, steht in [Vermisst und wiederfinden](/de/app/gids/vermist-en-herenigen/).
+- **Signale.** Vereinbaren Sie mit Nachbarn ein Zeichen für Hilfe, zum Beispiel 3 Pfiffe oder ein Tuch am Fenster. Siehe [Signale und Notcodes](/de/app/gids/signalen-en-noodcodes/).
+- **Arzt und Apotheke.** Einen Termin vereinbaren geht nicht mehr. Gehen Sie selbst hin mit einem Zettel: Beschwerden, seit wann, welche Medikamente.
+- **Bezahlen.** Nur Bargeld funktioniert noch. Siehe [Cyberangriff und Ausfall von Zahlungen](/de/app/wat-nu/cyberaanval-en-betalingen/).
 
-## Während
+Quelle: [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Britische Regierung: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
 
-### Zu Hause
+## Wer zusätzliche Hilfe braucht
 
-**Informationen verfolgen**
+- **Wer ein Hausnotrufgerät trägt.** Der Knopf funktioniert nicht mehr. Vereinbaren Sie 2 Besuche am Tag und ein Zeichen am Fenster, zum Beispiel einen Vorhang, der jeden Morgen aufgeht.
+- **Gehörlos, schwerhörig oder mit Sprechschwierigkeiten.** Die App 112 BE und Nothilfe per SMS funktionieren nur mit Netz. Suchen Sie einen Nachbarn, der die Nachrichten aufschreibt und mit Ihnen Hilfe holt.
+- **Kinder.** Geben Sie jedem Kind einen Zettel mit Name, Adresse, vereinbartem Treffpunkt und einer Nummer mit.
+- **Wer die Sprache nicht spricht.** Nutzen Sie den [Sprachführer](/de/app/taalgids/), er funktioniert offline.
 
-- Hören Sie das Radio mit Batterien oder Kurbel oder das Autoradio. Achten Sie auch auf Lautsprecherwagen der Polizei, Informationstafeln, Faltblätter und Informationen von Tür zu Tür.
-- Haben Sie kein Radio, gehen Sie zu Nachbarn, die eines haben, und geben Sie die Informationen an Isolierte weiter.
-- Funktioniert das Netz, kommen Informationen auch über BE-Alert, Fernsehen, Websites und soziale Medien. Leiten Sie nichts weiter, was nicht aus einer offiziellen Quelle stammt.
+Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Britische Regierung: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
 
-**Nachbarn und Familie**
+## Wenn es vorbei ist
 
-- Sehen Sie nach Nachbarn oder Familienangehörigen, die zusätzliche Hilfe brauchen. Kommt kein Anruf zustande, gehen Sie bei ihnen vorbei.
-- Erreichen Sie Ihre Familie nicht, gehen Sie zum Treffpunkt aus Ihrem Notfallplan.
+1. Warten Sie noch etwas mit Telefonieren und Surfen. Das Mobilfunknetz kann nach der Rückkehr des Stroms noch Stunden brauchen.
+2. Senden Sie zuerst eine SMS an Ihre Kontaktperson.
+3. Trauen Sie keiner Nachricht, die jetzt nach Codes, Geld oder einem Klick fragt.
 
-**Hilfe anfordern bei Lebensgefahr**
+Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Ready.gov: Cybersicherheit](https://www.ready.gov/cybersecurity)
 
-- Rufen Sie die 112 für Krankenwagen und Feuerwehr an, oder die 101 für dringende Polizeihilfe. Der Anruf bei der 112 ist in ganz Europa kostenlos, mit einem Handy auch ohne aktives Abonnement, aber nur mit einer SIM-Karte. Funktioniert das Netz, geht auch die App 112 BE.
-- Kommt kein Anruf zustande, versuchen Sie es mit einem anderen Gerät oder an einem anderen Ort, oder lassen Sie Nachbarn oder Umstehende anrufen. Ist die 112 nicht erreichbar, versuchen Sie die 101. Funktioniert Telefonieren überhaupt nicht, bitten Sie in Ihrer Nachbarschaft um Hilfe, verfolgen Sie das Radio und gehen Sie zur Informations- und Anlaufstelle der Gemeinde, falls es eine gibt. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist, und den Leitfaden Notruf.
+## Vorab bereitlegen
 
-**Das Netz freihalten**
+- Ein Radio mit Batterien oder Kurbel, mit Ersatzbatterien, und die Frequenz Ihres Senders auf einem Etikett.
+- Nummern und Adressen auf Papier: Familie, Nachbarn, Arzt, Kontaktperson außerhalb der Region.
+- 1 Treffpunkt nahe am Haus und 1 weiter weg.
+- Die [Karte und die Leitfäden offline](/de/app/offline/) auf jedem Gerät im Haus.
 
-- Telefonieren Sie nur, wenn es wirklich nötig ist, und schicken Sie lieber eine SMS oder Nachricht. Vermeiden Sie unnötige Internetnutzung.
-- Eine Störung an sich ist kein Notfall. Rufen Sie die Notrufnummern nicht an, um zu fragen, was los ist.
-- Halten Sie Ihr Handy und Ihre Powerbank geladen.
-
-Quelle: [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [112.be: Wie rufe ich die 112 an?](https://112.be/de/how-call/wie-rufe-ich-die-112) · [Vlaanderen.be: Notrufe](https://www.vlaanderen.be/noodoproepen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Nationales Krisenzentrum: informieren Sie sich](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich) · [Nationales Krisenzentrum: die richtigen Informationen verbreiten](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/korrekte-informationen-verbreiten) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
-
-### Draußen oder unterwegs
-
-- Müssen Sie aufbrechen, teilen Sie Ihrer Familie und Kontaktperson so bald wie möglich mit, wohin Sie gehen und wann Sie ankommen.
-- Benachrichtigen Sie Nachbarn, die weniger mobil sind oder wenig Unterstützung haben.
-
-Quelle: [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
-
-### Im Auto
-
-- Hören Sie das Autoradio für Nachrichten und offizielle Meldungen.
-
-Quelle: [Denk vooruit: kein Strom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf)
-
-### Bei der Arbeit oder in der Schule
-
-- Besprechen Sie mit Kollegen, wie Sie einander erreichen, wenn Telefon und Internet ausfallen.
-- Prüfen Sie, ob die Schule Ihrer Kinder auf eine Notsituation vorbereitet ist.
-
-Quelle: [Nationales Krisenzentrum: einen Plan erstellen](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan)
-
-### Kinder
-
-- Vereinbaren Sie mit Kindern einen Treffpunkt für den Fall, dass Sie einander nicht anrufen können, und üben Sie ihn regelmäßig.
-- Verteilen Sie Aufgaben im Voraus, zum Beispiel wer die Kinder abholt.
-
-Quelle: [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
-
-### Schutzbedürftige Personen
-
-- Ein Hausnotruf und andere Dienste zu Hause können ausfallen. Fragen Sie Ihren Pflegedienst im Voraus, wie er bei einer langen Störung erreichbar bleibt.
-- Vereinbaren Sie mit Nachbarn, wer bei ihnen nachsieht, wenn Telefonieren nicht möglich ist.
-- Gehörlos, schwerhörig oder mit Sprachbehinderung: Registrieren Sie sich im Voraus in der App 112 BE und beantragen Sie die SMS-Nummern für Notrufe.
-
-Quelle: [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Nationales Krisenzentrum: einen Plan erstellen](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan) · [BEREC](https://www.berec.europa.eu/en/emergency-means)
-
-## Danach
-
-- Warten Sie kurz, bevor Sie wieder telefonieren oder ins Internet gehen, damit sich das System stabilisieren kann.
-- Teilen Sie Ihrer Kontaktperson und Familie mit, dass Sie in Sicherheit sind, und fragen Sie bei schutzbedürftigen Angehörigen und Nachbarn nach, ob alles in Ordnung ist.
-- Laden Sie Ihre Geräte und Ihre Powerbank auf und füllen Sie Ihr Notfallpaket auf.
-- Aktualisieren Sie Ihre Liste mit Telefonnummern und Ihren Notfallplan, wenn etwas nicht funktioniert hat.
-
-Quelle: [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf)
-
-## Nicht tun
-
-- Nicht die 112, die 101 oder andere Notrufnummern für Informationen über die Störung anrufen. Bei früheren Stromausfällen wurden die Notrufnummern dadurch überlastet.
-- Nicht die 112 anrufen, nur weil Ihr Handy "Netz nicht verfügbar, nur Notrufe" anzeigt.
-- Keine unbestätigten Nachrichten weiterleiten.
-- Nicht unnötig telefonieren oder streamen, während das Netz überlastet ist.
-
-Quelle: [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: informieren Sie sich](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich)
-
-## Mehr Informationen
-
-Im Voraus, oder wenn das Internet funktioniert: 112.be und die App 112 BE, BE-Alert, das Nationale Krisenzentrum, der FÖD Wirtschaft (Telefonie bei Stromknappheit) und das BIPT (Regulierungsbehörde für Telekommunikation).
-
-Quelle: [112.be](https://112.be/de) · [BE-Alert](https://www.be-alert.be/de/wie-werden-sie-alarmiert) · [Nationales Krisenzentrum: informieren Sie sich](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Quelle: [Nationales Krisenzentrum: ein Notfallpaket für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft oder Ihrem Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur)

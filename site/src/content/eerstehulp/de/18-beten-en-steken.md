@@ -1,7 +1,7 @@
 ---
 titel: Bisse und Stiche
 volgorde: 18
-kort: "Spülen Sie jede Bisswunde sofort und lange mit Wasser und lassen Sie sie von einem Arzt ansehen. Entfernen Sie eine Zecke so schnell wie möglich. Halten Sie nach einem Kreuzotterbiss den Körperteil ruhig. Probleme beim Atmen oder Schlucken: Rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Bisswunde: sofort und lange spülen, nicht zukleben. Zecke: schnell entfernen. Kreuzotter: Körperteil ruhig halten. Atem- oder Schluckprobleme: Hilfe holen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ origineel_datum: "2026-12-26"
 - **Wespe, Biene, Hornisse.** Schmerzen, Rötung, Juckreiz und Schwellung um den Stich.
 - **Kreuzotter.** Die Kreuzotter hat meist ein dunkles Zickzackmuster auf dem Rücken und senkrechte Pupillen. Innerhalb einer halben Stunde bis zu einigen Stunden können Schmerzen und Schwellung, Übelkeit, Erbrechen, Durchfall und ein schneller Herzschlag auftreten. Manchmal spritzt die Schlange kein Gift ein und die Beschwerden bleiben gering.
 - **Qualle.** Rote Flecken und Pusteln, Juckreiz, ein brennender Schmerz.
-- **Schwere allergische Reaktion.** Juckreiz und Rötung am ganzen Körper, Probleme beim Atmen oder Schlucken, Heiserkeit, Bauchkrämpfe, Bewusstlosigkeit (siehe Thema 15).
+- **Schwere allergische Reaktion.** Juckreiz und Rötung am ganzen Körper, Probleme beim Atmen oder Schlucken, Heiserkeit, Bauchkrämpfe, Bewusstlosigkeit (siehe [Allergische Reaktion](/de/app/eerste-hulp/15-allergische-reactie/)).
 
 Quelle: [Gezondheid en Wetenschap: Hundebiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Eine Zecke entfernen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Insektenbisse und Insektenstiche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Kreuzotterbiss](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Quallenstich](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet)
-
 
 ## Was tun
 
@@ -55,7 +54,7 @@ Quelle: [Gezondheid en Wetenschap: Hundebiss](https://www.gezondheidenwetenschap
 
 1. Achten Sie darauf, nicht selbst gebissen zu werden. Lassen Sie das Tier vom Besitzer oder einem Tierarzt wegbringen.
 2. Waschen Sie sich die Hände und ziehen Sie Einmalhandschuhe an.
-3. Blutet die Wunde, drücken Sie zuerst darauf, bis die Blutung steht (siehe Thema 3).
+3. Blutet die Wunde, drücken Sie zuerst darauf, bis die Blutung steht (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)).
 4. Spülen Sie die Wunde so schnell wie möglich und ausgiebig mit Wasser. Haben Sie wenig oder kein Wasser, desinfizieren Sie sie.
 5. Tupfen Sie die Haut um die Wunde trocken und decken Sie die Wunde steril ab.
 6. Ist die Haut unverletzt, kühlen Sie die Stelle höchstens 20 Minuten mit Eiswürfeln in einem Beutel Wasser. Legen Sie ein dünnes Tuch dazwischen.
@@ -104,25 +103,24 @@ Belgien ist frei von Tollwut, aber in anderen Ländern kommt die Krankheit bei W
 
 Quelle: [Gezondheid en Wetenschap: Hundebiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Menschenbiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [Gezondheid en Wetenschap: Katzenkratzer](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [Gezondheid en Wetenschap: Tollwut](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hondsdolheid) · [Gezondheid en Wetenschap: Eine Zecke entfernen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Antigifcentrum: Zeckenstiche](https://www.antigifcentrum.be/Toxinfos/tekenbeten/) · [Gezondheid en Wetenschap: Insektenbisse und Insektenstiche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Kreuzotterbiss](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Quallenstich](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Erreichen Sie nach einer Bisswunde innerhalb von 6 Stunden keinen Arzt: Desinfizieren Sie die gereinigte Wunde mit einem wässrigen, nicht färbenden Desinfektionsmittel.
-- Kontrollieren Sie eine Bisswunde jeden Tag. Wärme, Schwellung, stärkere Schmerzen, Eiter oder Fieber deuten auf eine Infektion hin. Holen Sie dann medizinische Hilfe (siehe Thema 17).
-- Kreuzotter: Lassen Sie die betroffene Person nicht auf einem gebissenen Bein gehen, wenn es anders möglich ist. Tragen Sie sie, sitzend oder auf einer Trage (siehe Thema 28).
+- Kontrollieren Sie eine Bisswunde jeden Tag. Wärme, Schwellung, stärkere Schmerzen, Eiter oder Fieber deuten auf eine Infektion hin. Holen Sie dann medizinische Hilfe (siehe [Wundversorgung](/de/app/eerste-hulp/17-wondverzorging-en-infectie/)).
+- Kreuzotter: Lassen Sie die betroffene Person nicht auf einem gebissenen Bein gehen, wenn es anders möglich ist. Tragen Sie sie, sitzend oder auf einer Trage (siehe [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/)).
 - Beobachten Sie nach einem Kreuzotterbiss die Schwellung und das Bewusstsein. Kinder werden schneller schwer krank.
 - Nach einem Stich kann es Ihnen noch bis zu 24 Stunden später schlecht gehen. Gehen Sie dann zu einem Arzt.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Menschenbiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Kreuzotterbiss](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Insektenbisse und Insektenstiche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken)
 
-
 ## Rufen Sie 112 an, wenn
 
-- die betroffene Person Zeichen einer schweren allergischen Reaktion hat (siehe Thema 15);
+- die betroffene Person Zeichen einer schweren allergischen Reaktion hat (siehe [Allergische Reaktion](/de/app/eerste-hulp/15-allergische-reactie/));
 - sie in Mund oder Rachen gestochen wurde;
 - sie von einer Kreuzotter oder einer anderen Giftschlange gebissen wurde;
 - sie nach einem Quallenstich schwer atmet oder schluckt, erbricht, Bauchkrämpfe hat oder ihr unwohl wird;
-- ein Biss stark blutet (siehe Thema 3).
+- ein Biss stark blutet (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Gehen Sie bei vielen Stichen ins Krankenhaus: mehr als 5 bei einem kleinen Kind und bei Erwachsenen mehr als 12 von Hornissen, 20 von Wespen oder 50 von Bienen.
 
@@ -130,11 +128,9 @@ Gehen Sie zu einem Arzt bei jeder Bisswunde, bei einem Stich ins Auge und wenn S
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 
 Quelle: [Gezondheid en Wetenschap: Insektenbisse und Insektenstiche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Kreuzotterbiss](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Quallenstich](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [Antigifcentrum: Stiche von Wespen, Bienen und Hornissen](https://www.antigifcentrum.be/Toxinfos/steken-van-wespen-bijen-en-hoornaars/) · [Gezondheid en Wetenschap: Eine Zecke entfernen](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Katzenkratzer](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

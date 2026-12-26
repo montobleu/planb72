@@ -5,6 +5,8 @@ volgorde: 7
 kort: "Zahnschmerzen, ein Abszess, ein abgebrochener oder ausgeschlagener Zahn und eine verlorene Füllung, wenn kein Zahnarzt da ist, wann es lebensgefährlich wird, und wie Sie Zähne mit wenig Wasser und ohne Zahnpasta gesund halten."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS: Toothache"
     url: "https://www.nhs.uk/conditions/toothache/"
@@ -28,8 +30,6 @@ bronnen:
     url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
   - naam: "NHS: Dentures"
     url: "https://www.nhs.uk/conditions/dentures/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Ein kleines Zahnproblem kann ohne Zahnarzt zu einer schweren Entzündung werden. Putzen und wenig Zucker verhindern das meiste. Dieser Ratgeber sagt, was Sie selbst tun können, was Sie lassen müssen und wann Sie nicht länger warten dürfen.
@@ -77,9 +77,11 @@ Gehen Sie zu einem Zahnarzt, wenn der Schmerz länger als 2 Tage dauert, mit ein
 
 **Ein Abszess heilt nicht von selbst,** auch nicht, wenn er aufbricht und der Schmerz plötzlich verschwindet. Stechen und drücken Sie nicht daran. Spülen Sie weiter mit Salzwasser und suchen Sie einen Zahnarzt oder Arzt auf. Nehmen Sie keine Antibiotika, die noch im Schrank liegen: Das Mittel kann das falsche sein, und der Zahn muss trotzdem behandelt werden.
 
+**Kommt tagelang kein Zahnarzt,** verringern Sie die Schwellung mit Wärme. Halten Sie ein Tuch mit warmem Wasser an die Wange und behalten Sie warmes Wasser im Mund, nahe an der Schwellung. Wiederholen Sie das viele Male am Tag. Prüfen Sie vorher, ob das Wasser nicht zu heiß ist. Kommt ein Zeichen aus der Liste am Anfang dazu, fahren Sie sofort in ein Krankenhaus.
+
 **Ziehen Sie selbst keinen Zahn.** Eine abgebrochene Wurzel, eine starke Blutung oder ein Kieferbruch ist ohne Zahnarzt viel schlimmer als der Schmerz.
 
-Quelle: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf)
+Quelle: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf) · [Hesperian: Treating Some Common Problems](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_07.pdf)
 
 ## Ein ausgeschlagener Zahn
 

@@ -1,9 +1,9 @@
 ---
 titel: Verdrinking
 volgorde: 14
-kort: "Ga niet zelf het water in zonder training. Reik of gooi iets. Ademt de drenkeling niet: geef eerst 5 beademingen en reanimeer dan. Laat altijd 112 bellen of hulp halen."
+kort: "Ga niet zelf het water in: reik of gooi iets. Ademt de persoon niet, geef eerst 5 beademingen en reanimeer. Droog af en hou warm."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij verdrinking"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking
@@ -31,10 +31,8 @@ Waar je op moet letten:
 - braken;
 - bewusteloosheid of geen normale ademhaling;
 - een hoofd- of wervelletsel na een duik of val in ondiep water;
-- onderkoeling: het water is bijna altijd kouder dan het lichaam (zie onderwerp 10);
+- onderkoeling: het water is bijna altijd kouder dan het lichaam (zie [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/));
 - na de redding kunnen nog een longontsteking of hersenletsel optreden, ook als het eerst goed lijkt te gaan.
-
-In Europa is verdrinking de vierde doodsoorzaak bij kinderen van 5 tot 14 jaar. Mensen ouder dan 50 jaar verdrinken het vaakst.
 
 Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -55,7 +53,7 @@ Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap
 3. Bel 112 of laat bellen als dat nog niet gebeurd is. Lukt bellen niet, zie Bel 112 als.
 4. Bewusteloos en geen normale ademhaling:
    - Geef eerst 5 beademingen. Na verdrinking is de afloop beter als het slachtoffer eerst beademd wordt.
-   - Start daarna de gewone reanimatie: 30 borstcompressies en 2 beademingen (zie onderwerp 2).
+   - Start daarna de gewone reanimatie: 30 borstcompressies en 2 beademingen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
    - Laat iemand een AED halen. Droog de borstkas af voor je de elektroden kleeft, en volg de aanwijzingen van het toestel.
    - Ga door tot de hulpdiensten het overnemen. Hou rekening met een mogelijk wervelletsel.
 5. Bewusteloos maar normale ademhaling: leg het slachtoffer in stabiele zijligging. Vermoed je een wervelletsel, laat het dan liggen zolang het spontaan ademt. Controleer elke minuut de ademhaling.
@@ -64,7 +62,7 @@ Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap
 
 ### Kinderen en baby's
 
-Volg dezelfde stappen. Geef een baby beademingen over mond en neus samen, een groter kind mond op mond. Druk bij een baby met twee duimen, bij een kind met één of twee handen (zie onderwerp 2).
+Volg dezelfde stappen. Geef een baby beademingen over mond en neus samen, een groter kind mond op mond. Druk bij een baby met twee duimen, bij een kind met één of twee handen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Wervelletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
@@ -74,9 +72,10 @@ Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap
 - Beademingen zijn hier bijzonder belangrijk, omdat het slachtoffer geen zuurstof kreeg. Geef ze als je dat kan.
 - Wissel met andere helpers om de 1 tot 2 minuten zonder de reanimatie te onderbreken.
 - Moet het slachtoffer vervoerd worden, reanimeer dan ononderbroken op een harde ondergrond tijdens het vervoer.
-- Bescherm het slachtoffer tegen verdere afkoeling: natte kleding uit, droog af, toedekken, isoleren van de grond, beschutting tegen wind. Is het slachtoffer onderkoeld en in hartstilstand, reanimeer dan ononderbroken tot het opgewarmd is (zie onderwerp 10).
+- Bescherm het slachtoffer tegen verdere afkoeling: natte kleding uit, droog af, toedekken, isoleren van de grond, beschutting tegen wind. Is het slachtoffer onderkoeld en in hartstilstand, reanimeer dan ononderbroken tot het opgewarmd is (zie [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/)).
 - Ook een slachtoffer dat weer goed lijkt, moet onderzocht worden. Volg het intussen voortdurend op: ademhaling, bewustzijn en temperatuur. Er kunnen later een longontsteking of hersenletsel optreden.
-- Na een duik in ondiep water: verplaats het slachtoffer zo weinig mogelijk en hou het hoofd in één lijn met de rug (zie onderwerp 9).
+- Na een duik in ondiep water: verplaats het slachtoffer zo weinig mogelijk en hou het hoofd in één lijn met de rug (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [Gezondheid en Wetenschap: Onderkoeling](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling)
 
@@ -91,10 +90,9 @@ Elk slachtoffer van verdrinking moet onderzocht worden, ook als het niet zo erns
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Laat iemand een AED halen als er een in de buurt is.
-- Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet). Daar staat wat je doet bij een volwassene en bij een kind.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet). Daar staat wat je doet bij een volwassene en bij een kind.
 
 Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

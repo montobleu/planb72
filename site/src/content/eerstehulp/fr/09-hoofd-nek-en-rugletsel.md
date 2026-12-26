@@ -1,9 +1,9 @@
 ---
 titel: Lésions à la tête, à la nuque et au dos
 volgorde: 9
-kort: "Si vous soupçonnez une lésion à la nuque ou au dos : ne déplacez pas la victime, ne basculez pas la tête et faites appeler le 112 ou chercher de l'aide. Après un coup à la tête : continuez à surveiller."
+kort: "Nuque ou dos : ne pas déplacer, tenir la tête immobile. Coup à la tête : repos et surveillance pendant 24 heures. Somnolence, vomissements, confusion : aide."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas de lésions de la colonne vertébrale"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels
@@ -19,8 +19,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "NHS : Head injury and concussion"
+    url: https://www.nhs.uk/conditions/head-injury-and-concussion/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -73,7 +75,7 @@ Source : [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https:/
 5. Inconsciente mais respire normalement : laissez la victime dans la position où vous l'avez trouvée, sur le dos ou sur le côté. Soutenez doucement la tête pour qu'elle ne bouge pas. Vérifiez chaque minute la conscience et la respiration.
 6. Difficultés respiratoires : poussez uniquement la mâchoire vers le haut, sans basculer la tête en arrière.
 7. Si la victime vomit alors qu'elle est sur le dos : mettez-la immédiatement sur le côté, peu importe comment, pour que les vomissements puissent s'écouler. Si elle est sur le ventre : laissez les vomissements s'écouler.
-8. Inconsciente et ne respire plus : commencez la réanimation (voir le sujet 2).
+8. Inconsciente et ne respire plus : commencez la réanimation (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
 9. Si la victime doit malgré tout être déplacée à cause d'un danger, faites-le avec au moins deux sauveteurs. Un sauveteur maintient la tête dans l'axe du dos.
 
 ### Suspicion de fracture du bassin
@@ -90,7 +92,7 @@ Signes : douleur à la hanche, au bassin, à l'aine ou au genou qui s'aggrave au
 
 1. Assurez la sécurité. Lavez-vous ou désinfectez-vous les mains et mettez des gants jetables.
 2. Cherchez à savoir ce qui s'est passé. Vérifiez la conscience et la respiration.
-3. Plaie légère à la tête : soignez-la comme une plaie de la peau (voir le sujet 17). Refroidissez ensuite pendant 20 minutes maximum.
+3. Plaie légère à la tête : soignez-la comme une plaie de la peau (voir [Soins des plaies](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/)). Refroidissez ensuite pendant 20 minutes maximum.
 4. Bosse : refroidissez avec des glaçons dans un sachet d'eau ou une poche de froid, pendant 20 minutes maximum. Enveloppez la glace dans un tissu fin. Si vous n'avez pas de glace, utilisez de l'eau froide.
 5. Plaie grave à la tête : ne la rincez pas à l'eau ou au désinfectant. Laissez en place un lambeau de peau détaché. Si elle saigne gravement, appuyez sur la plaie pendant 10 minutes puis posez un pansement compressif.
 6. Si vous soupçonnez une lésion de la colonne vertébrale, ne laissez pas la victime bouger.
@@ -109,11 +111,13 @@ Source : [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https:/
 - Gardez la victime aussi immobile que possible et manipulez-la le moins possible. Continuez à surveiller la respiration et la conscience.
 - Victime inconsciente qui respire normalement et chez qui vous soupçonnez une lésion de la colonne vertébrale : si les secours arrivent vite, maintenez uniquement les voies respiratoires ouvertes en soulevant la mâchoire ou en basculant la tête. Si les secours sont encore loin et que vous êtes au moins deux sauveteurs, vous pouvez placer la victime sur le côté pendant qu'un sauveteur maintient la tête dans l'axe du dos.
 - Des voies respiratoires libres sont prioritaires. Vous ne pouvez laisser sur le dos une victime clairement blessée que si elle respire clairement et que les services de secours sont rapidement sur place. Si vous avez un doute sur la lésion, placez-la en position latérale de sécurité.
-- Après un coup à la tête sans signes d'alarme : la personne peut poursuivre sa journée, mais quelqu'un doit la surveiller pendant les 24 heures suivantes pour des signes qui apparaissent plus tard. Une commotion cérébrale peut se développer sur des heures ou des jours.
+- Après un coup à la tête sans signes d'alarme : quelqu'un reste au moins 24 heures avec la personne et surveille les signes qui apparaissent plus tard. Elle peut dormir si elle est fatiguée.
 - Le repos est généralement le meilleur premier traitement. Ne laissez la personne reprendre la conduite, le travail sur des machines ou les sports de contact que lorsque toutes les plaintes ont disparu.
+- Les premiers jours, posez régulièrement et brièvement de la glace ou un objet froid dans un linge sur la bosse. Pas d'alcool. Les symptômes peuvent durer jusqu'à 2 semaines. S'ils durent plus longtemps, cherchez un médecin.
 - Gardez la victime au chaud en la couvrant de couches sèches et en la protégeant du vent.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [NHS : Head injury and concussion](https://www.nhs.uk/conditions/head-injury-and-concussion/)
 
 ## Appelez le 112 si
 
@@ -127,8 +131,7 @@ Consultez un médecin en cas de plaie grave à la tête, si la victime se sent m
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 
 Source : [Gezondheid en Wetenschap : Plaie à la tête](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hoofdwonde) · [Gezondheid en Wetenschap : Lésions de la colonne vertébrale](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

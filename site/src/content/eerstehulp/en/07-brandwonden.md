@@ -1,7 +1,7 @@
 ---
 titel: Burns
 volgorde: 7
-kort: "Cool a burn immediately under running tap water, for at least 10 and preferably 20 minutes. Chemical and electrical burns: always call 112 or have someone get help."
+kort: "Cool at once with cool or lukewarm running water for at least 10, ideally 20 minutes. Then cover loosely. No ice, leave blisters intact."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,13 +23,19 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Burns"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
 
-A burn is caused by heat (fire, steam, hot liquid or objects), chemicals, electricity or radiation, including the sun. Even after the source has gone, the burning continues in the layers of the skin for a while. That is why cooling quickly is so important.
+Even after the source has gone, burning continues in the layers of the skin for a while. That is why cooling quickly is so important.
 
 How serious it is depends on the depth and the size:
 
@@ -70,27 +76,15 @@ Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/
 1. Have the casualty lie down.
 2. Keep them warm.
 3. Prevent the burn from coming into contact with the ground, so that it stays clean.
-4. Call 112 or have someone call (see topic 6).
+4. Call 112 or have someone call (see [Shock](/en/app/eerste-hulp/06-shock/)).
 
 ### Chemical burn
 
-1. Ensure your own safety. Do not touch the product without gloves that are resistant to it. Ventilate if there are fumes.
-2. Call 112 or have someone call. If the phone works, then also call the Poison Centre on 070 245 245 for advice on first aid. Keep the packaging at hand.
-3. Rinse the skin with plenty of lukewarm running water, for at least 30 minutes. For an alkaline product such as oven cleaner or drain cleaner, 2 hours may be needed.
-4. Make sure the diluted product does not run over healthy skin or into the other eye.
-5. Remove contaminated clothing and jewellery, unless they are stuck to the skin.
-
-### Chemical in the eye
-
-1. Rinse the eye immediately with clean, lukewarm water, for at least 30 minutes.
-2. Remove contact lenses while rinsing.
-3. Hold the head so that the rinsing water does not run into the other eye or over healthy skin.
-4. Do not apply any other products without medical advice.
-5. The casualty needs help afterwards and must not drive a car themselves.
+Take off contaminated clothing and jewellery, unless they are stuck, and rinse for at least 30 minutes with plenty of lukewarm running water. For an alkaline product such as oven cleaner or drain cleaner, 2 hours may be needed. Do not touch the product with bare hands. The full steps are in [Chemical burns](/en/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/). Product in the eye: see [Eye injury](/en/app/eerste-hulp/21-oogletsel/).
 
 ### Electrical burn
 
-1. Do not touch the casualty as long as they are in contact with the power source. First switch off the power (see topic 13).
+1. Do not touch the casualty as long as they are in contact with the power source. First switch off the power (see [Electrocution](/en/app/eerste-hulp/13-elektrocutie/)).
 2. Call 112 or have someone call.
 3. Cool and cover the visible burns as above.
 4. Bear in mind that there may be internal injuries.
@@ -108,13 +102,22 @@ Solutions for when there is no tap water or dressing material:
 
 Also:
 
-- Leave blisters intact. A blister that has been burst becomes infected more quickly.
 - Monitor the temperature, especially in children and older people. Cooling for a long time with cold water can cause hypothermia.
 - Keep a casualty with a large burn lying down and warm. Monitor the level of consciousness and the breathing.
-- Watch for infection over the following days: if the skin around the burn becomes warm or painful, or the person develops a fever, seek medical advice as soon as possible.
-- A burn is a high-risk wound for tetanus. With a high-risk wound, a booster vaccination may be needed if the last vaccination was more than 5 years ago. Anyone who is not fully vaccinated needs extra protection. Discuss this with a doctor as soon as possible (see topic 17).
+- A burn is a high-risk wound for tetanus. With a high-risk wound, a booster vaccination may be needed if the last vaccination was more than 5 years ago. Anyone who is not fully vaccinated needs extra protection. Discuss this with a doctor as soon as possible (see [Wound care](/en/app/eerste-hulp/17-wondverzorging-en-infectie/)).
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus)
+### The following days
+
+1. Wash your hands. Change the dressing every 2 days, every day if the wound is infected, or as soon as it is wet or dirty. Loosen a stuck dressing with clean water.
+2. Gently wash the wound with water that has been boiled and cooled. Pat it dry and cover it with clean gauze, with a thin layer of honey or petroleum jelly if you have it.
+3. Put gauze with petroleum jelly between burned fingers, toes and any other skin that touches. Otherwise the skin will grow together.
+4. Have the person fully straighten burned fingers, arms and legs several times a day, even if it hurts. This stops the scar from tightening. Otherwise keep the limb raised.
+5. If the burn is larger than twice the size of the casualty's hand, have them drink plenty, preferably ORS, until they urinate often. For a large burn this is about 4 litres a day for an adult. The recipe is in [Diarrhoea, vomiting and dehydration](/en/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+6. Give food rich in protein: eggs, beans, fish, meat or milk.
+
+A small burn heals in about 2 weeks. **Take the casualty to a doctor or hospital yourself** for any of the reasons listed under Call 112 if, or if there is infection: pus, a bad smell, fever, swollen glands, or skin around the wound that becomes warm or more painful.
+
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Burns](https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html)
 
 ## Call 112 if
 
@@ -131,8 +134,7 @@ If the phone works, always call the Poison Centre as well with a chemical produc
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 
 Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

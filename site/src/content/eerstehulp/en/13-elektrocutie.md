@@ -1,9 +1,9 @@
 ---
 titel: Electrocution and electrical accidents
 volgorde: 13
-kort: "Do not touch anyone who is still in contact with the current. Switch off the power first. With high voltage: stay at least 10 metres away and call 112 or have someone get help."
+kort: "Do not touch anyone still in contact with the current. Switch off the power first. High voltage or a cable on the ground: stay at least 10 metres away."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for an electrical accident"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval
@@ -18,17 +18,12 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
 
-Terms:
-
-- Electric shock: contact with a harmful electric current.
-- Electrocution: an electric shock that leads to cardiac arrest.
-- Low voltage: alternating voltage below 1000 volts, such as the household installation of 230 volts. The current passes through the body.
-- High voltage: for example a high-voltage pylon or the overhead line of a railway. The current passes mainly over the body. The casualty may be thrown away and always has serious injuries.
+High voltage is a pylon or the overhead line of a railway. Low voltage is the wiring in the home, 230 volts.
 
 With low voltage, the casualty may:
 
@@ -83,9 +78,9 @@ High voltage:
 
 ### Step 4: give further first aid
 
-1. If the casualty is not breathing normally: start CPR with 30 chest compressions (5 to 6 cm deep, 100 to 120 per minute) and 2 rescue breaths. Have someone fetch an AED and follow the instructions of the AED (see topic 2).
-2. If they are breathing normally but do not respond: place them in the recovery position and keep checking the level of consciousness and the breathing (see topic 5).
-3. Give first aid according to the injuries. Cool burns with running water, for at least 10 and preferably 20 minutes, and cover them (see topic 7).
+1. If the casualty is not breathing normally: start CPR with 30 chest compressions (5 to 6 cm deep, 100 to 120 per minute) and 2 rescue breaths. Have someone fetch an AED and follow the instructions of the AED (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
+2. If they are breathing normally but do not respond: place them in the recovery position and keep checking the level of consciousness and the breathing (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+3. Give first aid according to the injuries. Cool burns with running water, for at least 10 and preferably 20 minutes, and cover them (see [Burns](/en/app/eerste-hulp/07-brandwonden/)).
 4. If the casualty was thrown by high voltage, assume serious injuries.
 
 Source: [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Rode Kruis-Vlaanderen: First aid for electrical accidents](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
@@ -96,8 +91,9 @@ Source: [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheiden
 - CPR alone rarely restarts the heart. Have someone look for an AED and continue CPR in the meantime. Take turns with other rescuers every 1 to 2 minutes.
 - Electricity can cause internal injuries that you cannot see, and symptoms may appear later. So keep monitoring the level of consciousness and the breathing even if the casualty feels well.
 - Over the following days, watch for signs of blood clots in the legs: swelling, pain, discoloured skin and swollen veins. If so, seek medical help.
-- Treat burns as in topic 7. If you have little water, pour it over the wound into a bowl and reuse it. Watch for signs of infection: warmth or pain around the burn, or fever.
+- Treat burns as in [Burns](/en/app/eerste-hulp/07-brandwonden/). If you have little water, pour it over the wound into a bowl and reuse it. Watch for signs of infection: warmth or pain around the burn, or fever.
 - If the casualty felt "strange" for a moment after a low-voltage accident, have them examined by a doctor as soon as possible, even if it does not seem serious.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -114,10 +110,9 @@ Consult a doctor after a low-voltage accident if the casualty says they felt "st
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Ask other bystanders to guard the danger: with high voltage, they keep everyone at least 10 metres away.
-- Have someone fetch an AED. If you are giving CPR and are alone without a phone, see topic 2 (If you cannot get through).
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Have someone fetch an AED. If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through).
 
 Source: [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: First aid for electrical accidents](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

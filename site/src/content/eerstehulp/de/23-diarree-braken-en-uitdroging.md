@@ -1,7 +1,7 @@
 ---
 titel: Durchfall, Erbrechen und Austrocknung
 volgorde: 23
-kort: "Lassen Sie die kranke Person oft kleine Mengen trinken. Bei großem Verlust geben Sie ORS aus dem Beutel oder eine selbst gemachte Lösung aus 1 Liter Trinkwasser, einem halben Teelöffel Salz und 6 Teelöffeln Zucker. Benommen, verwirrt oder schwer zu wecken - rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Oft kleine Schlucke trinken lassen. ORS selbst machen: 1 Liter Trinkwasser, ein halber Teelöffel Salz und 6 Teelöffel Zucker, gut auflösen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,6 +23,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: Some Very Common Sicknesses"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf
+  - naam: "Hesperian: How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -48,7 +52,6 @@ Durchfall ist dünner oder wässriger Stuhl, 3 Mal am Tag oder öfter. Durchfall
 **Schwere Austrocknung:** benommen, verwirrt oder schwer zu wecken, kann nicht mehr trinken, seit Stunden kein Urin, eine Hautfalte, die erst nach 2 Sekunden oder länger verschwindet.
 
 Quelle: [Gezondheid en Wetenschap: Schwerer Durchfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Austrocknung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO: Diarrhoeal disease](https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html)
-
 
 ## Was tun
 
@@ -83,7 +86,7 @@ Quelle: [Gezondheid en Wetenschap: Schwerer Durchfall](https://www.gezondheidenw
 ORS (orale Rehydratationslösung) ist eine Lösung aus Salzen und Zucker, mit der der Körper Wasser besser aufnimmt.
 
 1. Waschen Sie sich die Hände und verwenden Sie eine saubere Flasche oder Kanne.
-2. Nehmen Sie Trinkwasser. Sind Sie beim Wasser nicht sicher, kochen Sie es zuerst ab und lassen Sie es abkühlen (siehe Ratgeber Trinkwasser).
+2. Nehmen Sie Trinkwasser. Sind Sie beim Wasser nicht sicher, kochen Sie es zuerst ab und lassen Sie es abkühlen (siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/)).
 3. **Mit Beutel:** Lösen Sie den ganzen Beutel in der Wassermenge auf, die auf der Verpackung steht.
 4. **Ohne Beutel:** Mischen Sie in 1 Liter Wasser einen halben Teelöffel Salz und 6 Teelöffel Zucker. Nehmen Sie gestrichene Teelöffel und rühren Sie, bis alles gelöst ist.
 5. Decken Sie sie ab und machen Sie nicht mehr, als Sie an diesem Tag trinken.
@@ -92,24 +95,44 @@ Messen Sie genau. Zu viel Salz ist für ein Kind gefährlich, und zu viel Zucker
 
 Quelle: [Gezondheid en Wetenschap: Schwerer Durchfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Erbrechen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [Gezondheid en Wetenschap: Austrocknung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO: Oral rehydration solution](https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Schreiben Sie auf, wie viel die kranke Person trinkt, wie oft sie erbricht oder Durchfall hat und wann sie Wasser lässt. Regelmäßiger, heller Urin ist ein gutes Zeichen.
 - Geben Sie ORS, bis der Durchfall aufhört. Prüfen Sie jede Stunde, ob die Zeichen von Austrocknung nachlassen.
+- Geben Sie alle 5 Minuten Schlucke, Tag und Nacht, bis die kranke Person wieder normal uriniert. Ein großer Erwachsener braucht 3 Liter oder mehr pro Tag.
+- Lassen Sie die kranke Person wieder essen, sobald sie möchte: kleine Portionen, mehrmals am Tag. Essen hilft, schneller gesund zu werden.
 - Schwellen die Augenlider eines Kindes an, hören Sie mit ORS auf und geben Sie Muttermilch oder Wasser, bis die Schwellung weg ist.
 - Lassen Sie jemanden, der benommen ist, nur trinken, wenn er gut schlucken kann. Legen Sie ihn auf die Seite.
-- Trennen Sie die kranke Person von anderen, geben Sie ihr eine eigene Toilette oder einen eigenen Eimer und lassen Sie sie nicht für andere kochen. Wie das ohne Leitungswasser geht, lesen Sie im Ratgeber Hygiene und Sanitär.
+- Halten Sie die kranke Person getrennt, geben Sie ihr eine eigene Toilette oder einen eigenen Eimer und lassen Sie sie nicht für andere kochen. Siehe [Hygiene und Sanitär ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/).
 - Werden mehrere Menschen gleichzeitig krank, denken Sie an verunreinigtes Wasser oder Essen.
 
-Quelle: [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap: Austrocknung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+### Ein Kind mit Anzeichen von Austrocknung: die ersten 4 Stunden
 
+Geben Sie die unten genannte Menge in kleinen Mengen, verteilt über 4 Stunden. Geben Sie zusätzlich die ORS nach jedem dünnen Stuhlgang und stillen Sie weiter.
+
+| Gewicht des Kindes | ORS in 4 Stunden |
+|---|---|
+| weniger als 6 kg | 200 bis 400 ml |
+| 6 bis 10 kg | 400 bis 700 ml |
+| 10 bis 12 kg | 700 bis 900 ml |
+| 12 bis 19 kg | 900 bis 1400 ml |
+| 19 bis 30 kg | 1400 bis 2200 ml |
+
+Prüfen Sie nach 4 Stunden erneut. Sind die Anzeichen weg, machen Sie mit ORS nach jedem dünnen Stuhlgang weiter und geben Sie alle 3 bis 4 Stunden zu essen. Sind sie noch da, wiederholen Sie die 4 Stunden und suchen Sie medizinische Hilfe.
+
+**Bringen Sie die kranke Person selbst zu medizinischer Hilfe, wenn sie:**
+
+- seit 12 Stunden nicht uriniert hat;
+- einen Tag lang nichts trinken kann oder alles erbricht; bei einem Säugling warten Sie nur wenige Stunden;
+- benommen oder verwirrt wird oder einen schnellen, schwachen Puls und eine schnelle, tiefe Atmung bekommt.
+
+Quelle: [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap: Austrocknung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Hesperian: Some Very Common Sicknesses](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf) · [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Rufen Sie 112 an, wenn
 
 - die kranke Person benommen, verwirrt, schwer zu wecken oder bewusstlos ist;
 - sie nicht mehr trinken kann;
-- sie Zeichen eines Schocks hat (siehe Thema 6).
+- sie Zeichen eines Schocks hat (siehe [Schock](/de/app/eerste-hulp/06-shock/)).
 
 Gehen Sie zu einem Arzt bei:
 
@@ -122,12 +145,10 @@ Gehen Sie zu einem Arzt bei:
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Sagen Sie der Person, die Hilfe holt, wie lange die kranke Person schon erbricht oder Durchfall hat und wann sie zuletzt Wasser gelassen hat.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Austrocknung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [Gezondheid en Wetenschap: Schwerer Durchfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap: Erbrechen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [MSF: WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

@@ -1,7 +1,7 @@
 ---
 titel: Fever in children and adults
 volgorde: 24
-kort: "Fever itself is usually not dangerous. Let the ill person rest and drink, and dress them lightly. Watch for warning signs - drowsy or confused, fast or difficult breathing, mottled or blue skin, spots that do not fade when pressed with a glass. If you see one, call 112 or send for help."
+kort: "Rest, fluids and light clothing. Drowsy, confused, struggling to breathe, or spots that stay visible under a glass: get medical help straight away."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "Hesperian: How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +47,7 @@ Look above all at how ill someone is. That says more than the number on the ther
 - very fast breathing, grunting or pauses in breathing;
 - mottled, grey or blue skin or blue lips;
 - purple-red spots that do not fade when pressed;
-- a seizure (see topic 19);
+- a seizure (see [Epileptic seizure](/en/app/eerste-hulp/19-epileptische-aanval/));
 - feeling unusually cold to the touch.
 
 **Signs of meningitis**
@@ -57,7 +59,6 @@ Look above all at how ill someone is. That says more than the number on the ther
 - sometimes red or purple spots on the skin.
 
 Source: [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Meningitis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
 
 ## What to do
 
@@ -81,32 +82,34 @@ Source: [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/
 ### If there is a warning sign
 
 1. Call 112 or have someone call. If you cannot get through, see Call 112 if. Say that you suspect sepsis or meningitis.
-2. Let the ill person lie in the position they tolerate best. If they are unconscious and breathing normally, place them in the recovery position (see topic 5).
+2. Let the ill person lie in the position they tolerate best. If they are unconscious and breathing normally, place them in the recovery position (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 3. Keep them warm if they feel cold to the touch.
 4. If you suspect meningitis, keep them apart from others. Wash your hands and wear gloves.
 5. Check consciousness and breathing every minute.
 
 Source: [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Meningitis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis)
 
-
 ## If help is a long time coming
 
 - With a warning sign, every hour counts. Find transport to a hospital or aid post yourself if no ambulance comes.
 - Every hour, note the temperature, breathing, drinking, urine and how clear-headed the ill person is.
+- Drinking: an adult needs at least 2 litres a day and will then urinate 3 to 4 times a day. If they find drinking hard, give a sip every 5 to 10 minutes.
+- Eating: soup, porridge or milk, in small portions spread over the day.
+- If the person cannot turn over by themselves, help them change position many times a day. This prevents pressure sores and pneumonia. See [Caring for a sick or injured person at home](/en/app/gids/thuis-verzorgen/).
+- Fever with a cough and fast, shallow breathing points to pneumonia. Seek medical help.
 - In older people, confusion is sometimes the only sign of a serious infection. They may have no fever, and a temperature below 36 °C can also point to sepsis.
 - Sepsis is more common in people over 65 years, babies under 1 year, pregnant women and women who have just given birth, and people with weakened immunity, diabetes, a wound or a recent operation. Call for help sooner for them.
-- If the fever comes after great heat or exertion, think of heatstroke. That is treated differently: cool at once (see topic 11).
-- If the ill person drinks too little, see topic 23.
+- If the fever comes after great heat or exertion, think of heatstroke. That is treated differently: cool at once (see [Overheating and heatstroke](/en/app/eerste-hulp/11-oververhitting-en-hitteslag/)).
+- If the ill person drinks too little, see [Diarrhoea, vomiting and dehydration](/en/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
 
-Source: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Meningitis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
+Source: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Meningitis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Call 112 if
 
 - the ill person has one of the warning signs above;
 - spots do not fade when you press on them with a glass;
 - their condition quickly gets worse or they are less conscious;
-- a child has a febrile seizure for the first time (see topic 19).
+- a child has a febrile seizure for the first time (see [Epileptic seizure](/en/app/eerste-hulp/19-epileptische-aanval/)).
 
 See a doctor if:
 
@@ -118,12 +121,10 @@ See a doctor if:
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Tell the person who goes for help which warning sign you saw and at what time.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Meningitis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap: Fever](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Febrile seizures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

@@ -1,7 +1,7 @@
 ---
 titel: Brûlures chimiques, gaz lacrymogène et décontamination
 volgorde: 27
-kort: "Éloignez-vous de la substance, retirez les vêtements et rincez immédiatement à grande eau courante, au moins 30 minutes pour un produit corrosif. Commencez à rincer avant toute autre chose. Protégez-vous, puis appelez le 112 et le Centre Antipoisons, ou faites chercher de l'aide."
+kort: "Éloignez-vous de la substance, ôtez les vêtements, rincez aussitôt à grande eau courante, au moins 30 minutes pour un produit corrosif. Protégez-vous."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -38,7 +38,6 @@ origineel_datum: "2026-12-26"
 
 Source : [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum : Ammoniac et solutions d'ammoniaque](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [CDC : Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html)
 
-
 ## Que faire
 
 ### Produit corrosif sur la peau
@@ -55,7 +54,7 @@ D'abord l'eau, le reste ensuite.
 8. Couvrez ensuite la plaie sans serrer avec un pansement humide, aussi stérile que possible. Tenez la victime au chaud.
 9. Emportez l'emballage ou une photo de l'étiquette.
 
-Produit dans l'œil : rincez au moins 30 minutes (voir le sujet 21). Produit avalé : voir le sujet 12.
+Produit dans l'œil : rincez au moins 30 minutes (voir [Lésion oculaire](/fr/app/eerste-hulp/21-oogletsel/)). Produit avalé : voir [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Gaz lacrymogène ou spray au poivre
 
@@ -64,7 +63,7 @@ Produit dans l'œil : rincez au moins 30 minutes (voir le sujet 21). Produit ava
 3. Rincez les yeux qui brûlent pendant 10 à 15 minutes à l'eau ordinaire.
 4. Retirez vos vêtements de dessus et mettez-les dans un sac. Découpez ce qui doit passer par la tête.
 5. Lavez la peau et les cheveux avec beaucoup d'eau et de savon. Lavez aussi vos lunettes avant de les remettre.
-6. Aidez les personnes asthmatiques à utiliser leur propre inhalateur (voir le sujet 22).
+6. Aidez les personnes asthmatiques à utiliser leur propre inhalateur (voir [Asthme et essoufflement](/fr/app/eerste-hulp/22-astma-en-benauwdheid/)).
 
 ### Substance inconnue ou accident avec beaucoup de personnes
 
@@ -83,10 +82,9 @@ Si vous aidez quelqu'un d'autre, portez des gants et un masque, ne touchez pas s
 2. Couvrez les petites plaies. Lavez-vous à l'eau tiède et au savon, sans frotter fort. N'utilisez pas d'après-shampoing.
 3. Si une personne est blessée et que sa vie est en danger, ces premiers secours passent avant la décontamination.
 
-La méthode complète se trouve dans le guide Accident nucléaire, mise à l'abri et rayonnement.
+La méthode complète se trouve dans [Accident nucléaire, mise à l'abri et rayonnement](/fr/app/gids/nucleair-schuilen-en-straling/).
 
 Source : [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum : Nettoyant pour four et dégraissant](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Antigifcentrum : Ammoniac et solutions d'ammoniaque](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [CDC : Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [CDC : How to self-decontaminate after a radiation emergency](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Si les secours tardent à arriver
 
@@ -95,10 +93,10 @@ Source : [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Tox
 - Observez la peau les jours suivants. Une brûlure chimique peut devenir plus profonde qu'elle ne semblait au début.
 - Faites voir par un médecin tout endroit blanc ou gris, avec des cloques ou qui reste douloureux.
 - Après l'inhalation de vapeurs, soyez attentif à la toux, aux sifflements et à l'essoufflement. Asseyez la victime bien droite.
-- Suite des soins de la plaie : voir le sujet 7.
+- Suite des soins de la plaie : voir [Brûlures](/fr/app/eerste-hulp/07-brandwonden/).
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [Antigifcentrum : Ammoniac et solutions d'ammoniaque](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum : Nettoyant pour four et dégraissant](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Appelez le 112 si
 
@@ -110,12 +108,10 @@ Source : [Antigifcentrum : Ammoniac et solutions d'ammoniaque](https://www.antig
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - En cas de brûlure chimique : continuez à rincer et envoyez quelqu'un d'autre chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [CDC : Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

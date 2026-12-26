@@ -1,9 +1,9 @@
 ---
 titel: Levensreddend handelen
 volgorde: 1
-kort: "De vier stappen van eerste hulp: veiligheid, toestand beoordelen, hulp alarmeren (112 of iemand sturen), verdere eerste hulp."
+kort: "Kijk eerst of het veilig is. Reageert iemand niet en ademt hij niet normaal: reanimeer. Stop hevig bloeden, hou warm en stuur iemand om hulp."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Rode Kruis-Vlaanderen: affiche Vier stappen in eerste hulp (mei 2026)"
     url: https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf
@@ -72,12 +72,12 @@ Bron: [Rode Kruis-Vlaanderen: Vier stappen in eerste hulp](https://www.rodekruis
 5. Controleer het bewustzijn. Schud zacht aan beide schouders en vraag luid: "Gaat het?" Bij een baby tik je op de voetzool of neem je de baby op.
 6. Reageert het slachtoffer, laat het dan liggen in de houding waarin je het vond, zolang het geen gevaar loopt. Praat rustig. Vraag wat er gebeurd is, wat het voelt, of het ernstige allergieën heeft en welke ziekten het heeft. Vraag toestemming voor je het onderzoekt.
 7. Reageert het slachtoffer niet, roep dan luid om hulp, ook als je alleen bent. Duid iemand aan en vraag die persoon rechtstreeks om te helpen. Draai het slachtoffer op de rug.
-8. Open de luchtweg. Ga op je knieën naast de borstkas zitten. Leg een hand op het voorhoofd en kantel het hoofd voorzichtig achterover. Leg twee vingertoppen van je andere hand onder de punt van de kin. Druk niet in het zachte deel onder de kin. Til de kin omhoog en hou ze omhoog. Bij een baby breng je het hoofd in een neutrale positie, niet verder achterover. Vermoed je een wervelletsel, kantel het hoofd dan niet achterover (zie onderwerp 9).
+8. Open de luchtweg. Ga op je knieën naast de borstkas zitten. Leg een hand op het voorhoofd en kantel het hoofd voorzichtig achterover. Leg twee vingertoppen van je andere hand onder de punt van de kin. Druk niet in het zachte deel onder de kin. Til de kin omhoog en hou ze omhoog. Bij een baby breng je het hoofd in een neutrale positie, niet verder achterover. Vermoed je een wervelletsel, kantel het hoofd dan niet achterover (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 9. Controleer de ademhaling. Hou de luchtweg open. Breng je oor en wang bij mond en neus. Kijk of de borstkas op en neer gaat, luister naar ademgeluiden en voel of er lucht komt. Doe dit niet langer dan 10 seconden. Twijfel je of de ademhaling normaal is, handel dan alsof ze niet normaal is.
 10. Bel 112, of laat iemand bellen en vraag die persoon om je daarna te laten weten dat het gebeurd is. Ben je alleen, zet je telefoon op luidspreker zodat je handen vrij blijven. Vat de informatie samen in drie vragen: waar, wat en wie. Geef bij een bewusteloze persoon zijn toestand, je naam en het exacte adres. Beantwoord de vragen van de operator rustig. Werkt de verbinding, dan helpt de operator je bij de verdere stappen. Lukt bellen niet, stuur dan iemand om hulp met dezelfde informatie (zie Bel 112 als).
-11. Ademt het slachtoffer niet normaal: start meteen met reanimeren en laat een AED halen (zie onderwerp 2).
-12. Ademt het slachtoffer normaal maar reageert het niet: leg het in stabiele zijligging, tenzij je een wervelletsel vermoedt. Controleer elke minuut of de ademhaling normaal blijft (zie onderwerp 5).
-13. Verleen verdere eerste hulp in deze volgorde: hou de luchtweg vrij, stelp ernstige bloedingen (onderwerp 3), koel brandwonden (onderwerp 7), verzorg grote wonden en dek ze af, verzorg letsels aan botten, spieren en gewrichten (onderwerp 8), en verzorg daarna de minder ernstige verwondingen.
+11. Ademt het slachtoffer niet normaal: start meteen met reanimeren en laat een AED halen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
+12. Ademt het slachtoffer normaal maar reageert het niet: leg het in stabiele zijligging, tenzij je een wervelletsel vermoedt. Controleer elke minuut of de ademhaling normaal blijft (zie [Stabiele zijligging](/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+13. Verleen verdere eerste hulp in deze volgorde: hou de luchtweg vrij, stelp ernstige bloedingen ([Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)), koel brandwonden ([Brandwonden](/app/eerste-hulp/07-brandwonden/)), verzorg grote wonden en dek ze af, verzorg letsels aan botten, spieren en gewrichten ([Breuken](/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)), en verzorg daarna de minder ernstige verwondingen.
 14. Blijf bij het slachtoffer. Controleer regelmatig opnieuw het bewustzijn en de ademhaling, want de toestand kan plots verslechteren. Begin dan opnieuw bij stap 1 van de vier stappen.
 15. Geef een bewust slachtoffer geen eten of drinken. Leg uit wat er gebeurd is en wat er nog zal gebeuren.
 16. Zijn er meerdere slachtoffers: bel 112 eerst om de ernst te melden en bel opnieuw zodra je meer weet. Kan je niet bellen, tel dan de slachtoffers en geef dat aantal mee aan wie hulp gaat halen. Help eerst wie problemen heeft met de ademhaling of de bloedsomloop.
@@ -97,17 +97,14 @@ Bron: [Rode Kruis-Vlaanderen: Vier stappen in eerste hulp](https://www.rodekruis
 
 Op afgelegen plaatsen en bij rampen kan medische hulp uren of dagen weg zijn, omdat wegen, telefoon of ziekenhuizen tijdelijk niet werken. Let dan op het volgende:
 
-- Doe eerst wat het leven redt. Ademhaling en bloedsomloop gaan voor, daarna de rest. Weet waarom die volgorde geldt, zodat je ze ook onder druk volgt.
+- Doe eerst wat het leven redt. Ademhaling en bloedsomloop gaan voor, daarna de rest.
 - Een gebrek aan materiaal is geen reden om niet te helpen. Gebruik wat er is, bijvoorbeeld een hemd om op een bloeding te drukken.
 - Let extra op je eigen veiligheid in een onbekende of instabiele omgeving, bijvoorbeeld bij naschokken na een aardbeving.
 - Bij een ernstig ongeval wordt vervoer belangrijk. Zorg dat eerste hulp tijdens het vervoer kan doorgaan.
-- Soms kan je onder begeleiding van een arts of verpleegkundige verder helpen via telefoon of radio.
 - Moet je iemand te voet of met de wagen om hulp sturen, geef die persoon dan nauwkeurige informatie mee: waar, hoeveel slachtoffers en in welke toestand. Zo kan de hulpdienst het juiste sturen (zie Bel 112 als).
-- Medische hulp kan ook van elders komen dan de ziekenwagen, bijvoorbeeld een veldhospitaal, een plaatselijke zorgverlener of het Rode Kruis.
 - In afgelegen gebieden kan het nuttig zijn om richting het dichtstbijzijnde ziekenhuis te rijden en de ziekenwagen onderweg te ontmoeten.
 - Blijf verzorgen tot professionele hulp het overneemt of tot de persoon en zijn omgeving zichzelf kunnen redden. Blijf bewustzijn en ademhaling opvolgen en noteer veranderingen.
-- Voorkom infectie en verdere letsels.
-- Bereid je voor: weet welke hulpdiensten er in je buurt zijn, waar ze zitten en hoe je ze bereikt. De kaart in de app (knop Dichtstbij) toont brandweer, politie, ziekenhuizen en gemeentehuizen. Weet in een afgelegen gebied ook hoe je een signaal om hulp geeft (zie de gids Signalen en noodcodes).
+- De kaart in de app (knop Dichtstbij) toont ziekenhuizen, brandweer en politie. Een signaal om hulp geven: [Signalen en noodcodes](/app/gids/signalen-en-noodcodes/).
 
 Hou het slachtoffer warm, want ernstig gewonden koelen snel af en dat verhoogt het risico op overlijden:
 
@@ -129,7 +126,7 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 - er een gevaar is dat je zelf niet kan wegnemen, zoals brand, gas of chemische producten;
 - je twijfelt.
 
-112 is het nummer voor de ziekenwagen en de brandweer. Voor dringende politiehulp is het 101. 112 is gratis in heel Europa. Bel 112 niet voor gewone stormschade.
+112 is het nummer voor de ziekenwagen en de brandweer. Voor dringende politiehulp is het 101.
 
 **Lukt bellen niet: hulp halen zonder telefoon**
 
@@ -140,7 +137,7 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 - Wacht niet tot iemand vanzelf gaat. Ga er niet van uit dat iemand anders al hulp haalt. Wijs een omstander rechtstreeks aan en geef elk een taak: hulp halen, een AED halen, het gevaar of het verkeer op afstand houden, of helpen verzorgen.
 - Geef wie hulp gaat halen nauwkeurige informatie mee: waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn. Vraag die persoon om je daarna te laten weten dat de hulp verwittigd is.
 - Kan die persoon van ergens anders 112 bellen, dan zegt hij aan de operator dat hij niet vanop de plaats van het incident belt.
-- Ben je alleen en moet je zelf weg om hulp te halen: leg een bewusteloos slachtoffer dat normaal ademt eerst in stabiele zijligging (zie onderwerp 5). Voor reanimatie geldt een aparte regel voor volwassenen en kinderen (zie onderwerp 2).
+- Ben je alleen en moet je zelf weg om hulp te halen: leg een bewusteloos slachtoffer dat normaal ademt eerst in stabiele zijligging (zie [Stabiele zijligging](/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)). Voor reanimatie geldt een aparte regel voor volwassenen en kinderen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 - Wie hulp gaat halen, vraagt hulp in de buurt of gaat, als het kan, naar het dichtstbijzijnde politiebureau, de brandweerkazerne of het ziekenhuis (de kaart in de app toont ze, met Dichtstbij). Bij een grote uitval kan de gemeente een informatie- en onthaalpunt openen.
 - Blijf intussen eerste hulp geven.
 - Zie ook Noodnummers in de app, Als bellen niet lukt.

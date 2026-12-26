@@ -1,9 +1,9 @@
 ---
 titel: Wiederbelebung und AED
 volgorde: 2
-kort: "Reagiert jemand nicht und atmet nicht normal: Lassen Sie 112 anrufen oder Hilfe holen, drücken Sie 30 Mal auf den Brustkorb, geben Sie 2 Beatmungen und verwenden Sie einen AED."
+kort: "30-mal fest und schnell mitten auf die Brust drücken, 2-mal beatmen, wiederholen. Kind oder Baby: mit 5 Beatmungen beginnen. AED holen lassen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wie führt man eine Wiederbelebung durch?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren
@@ -30,7 +30,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -118,11 +118,10 @@ Rufen Sie mit eingeschaltetem Lautsprecher an und führen Sie die Wiederbelebung
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind. Schicken Sie jemand anderen, um einen AED zu holen.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Schicken Sie jemand anderen, um einen AED zu holen. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Sind Sie zu zweit: Eine Person führt die Wiederbelebung durch, die andere holt Hilfe und bringt einen AED mit, wenn möglich.
 - Sind Sie allein ohne Telefon: Bei einem Erwachsenen holen Sie zuerst Hilfe und beginnen dann mit der Wiederbelebung; bei einem Kind führen Sie zuerst 1 Minute lang die Wiederbelebung durch und holen dann Hilfe.
 - Sind Sie allein, holen Sie keinen AED, außer er ist ganz in der Nähe und sichtbar. Beginnen Sie mit der Wiederbelebung.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Wiederbelebung](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

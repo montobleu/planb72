@@ -1,9 +1,9 @@
 ---
 titel: Électrocution et accidents électriques
 volgorde: 13
-kort: "Ne touchez personne qui est encore en contact avec le courant. Coupez d'abord le courant. En cas de haute tension : restez à au moins 10 mètres et appelez le 112 ou faites chercher de l'aide."
+kort: "Ne touchez personne encore en contact avec le courant. Coupez d'abord le courant. Haute tension ou câble au sol : restez à au moins 10 mètres."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'accident électrique"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval
@@ -18,17 +18,12 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
 
-Notions :
-
-- Électrisation : contact avec un courant électrique nocif.
-- Électrocution : une électrisation qui entraîne un arrêt cardiaque.
-- Basse tension : tension alternative inférieure à 1000 volts, comme l'installation domestique de 230 volts. Le courant traverse le corps.
-- Haute tension : par exemple un pylône à haute tension ou la caténaire du train. Le courant passe surtout sur le corps. La victime peut être projetée et a toujours des lésions graves.
+La haute tension, c'est un pylône électrique ou la caténaire du train. La basse tension, c'est l'installation de la maison, 230 volts.
 
 En cas de basse tension, la victime peut :
 
@@ -83,9 +78,9 @@ Haute tension :
 
 ### Étape 4 : donnez les autres premiers secours
 
-1. Si la victime ne respire pas normalement : commencez la réanimation avec 30 compressions thoraciques (5 à 6 cm de profondeur, 100 à 120 par minute) et 2 insufflations. Faites chercher un DEA et suivez les instructions du DEA (voir le sujet 2).
-2. Si elle respire normalement mais ne réagit pas : placez-la en position latérale de sécurité et continuez à vérifier la conscience et la respiration (voir le sujet 5).
-3. Donnez les premiers secours selon les blessures. Refroidissez les brûlures à l'eau courante, au moins 10 et de préférence 20 minutes, et couvrez-les (voir le sujet 7).
+1. Si la victime ne respire pas normalement : commencez la réanimation avec 30 compressions thoraciques (5 à 6 cm de profondeur, 100 à 120 par minute) et 2 insufflations. Faites chercher un DEA et suivez les instructions du DEA (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
+2. Si elle respire normalement mais ne réagit pas : placez-la en position latérale de sécurité et continuez à vérifier la conscience et la respiration (voir [Position latérale de sécurité](/fr/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+3. Donnez les premiers secours selon les blessures. Refroidissez les brûlures à l'eau courante, au moins 10 et de préférence 20 minutes, et couvrez-les (voir [Brûlures](/fr/app/eerste-hulp/07-brandwonden/)).
 4. Si la victime a été projetée par la haute tension, partez du principe qu'elle a des lésions graves.
 
 Source : [Gezondheid en Wetenschap : Accident électrique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Rode Kruis-Vlaanderen : Premiers secours en cas d'accidents électriques](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
@@ -96,8 +91,9 @@ Source : [Gezondheid en Wetenschap : Accident électrique](https://www.gezondhei
 - La réanimation seule fait rarement repartir le cœur. Faites chercher un DEA par quelqu'un et continuez entre-temps la réanimation. Relayez-vous avec d'autres sauveteurs toutes les 1 à 2 minutes.
 - L'électricité peut causer des lésions internes que vous ne voyez pas, et des plaintes peuvent apparaître plus tard. Surveillez donc la conscience et la respiration même si la victime se sent bien.
 - Pendant les jours suivants, soyez attentif aux signes de caillots sanguins dans les jambes : gonflement, douleur, peau décolorée et veines gonflées. Cherchez alors une aide médicale.
-- Soignez les brûlures comme dans le sujet 7. Si vous avez peu d'eau, versez-la sur la plaie dans un bol et réutilisez-la. Soyez attentif aux signes d'infection : chaleur ou douleur autour de la brûlure ou fièvre.
+- Soignez les brûlures comme dans [Brûlures](/fr/app/eerste-hulp/07-brandwonden/). Si vous avez peu d'eau, versez-la sur la plaie dans un bol et réutilisez-la. Soyez attentif aux signes d'infection : chaleur ou douleur autour de la brûlure ou fièvre.
 - Si la victime s'est sentie brièvement "bizarre" après un accident à basse tension, faites-la examiner par un médecin dès que possible, même si cela ne semble pas grave.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [Gezondheid en Wetenschap : Accident électrique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -114,10 +110,9 @@ Consultez un médecin après un accident à basse tension si la victime dit qu'e
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Demandez à d'autres témoins de surveiller le danger : en cas de haute tension, ils maintiennent tout le monde à au moins 10 mètres.
-- Faites chercher un DEA par quelqu'un. Si vous réanimez et êtes seul sans téléphone, voir le sujet 2 (Si l'appel ne passe pas).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Faites chercher un DEA par quelqu'un. Si vous réanimez et êtes seul sans téléphone, voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/) (Si l'appel ne passe pas).
 
 Source : [Gezondheid en Wetenschap : Accident électrique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen : Premiers secours en cas d'accidents électriques](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

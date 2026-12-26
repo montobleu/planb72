@@ -1,7 +1,7 @@
 ---
 titel: Erste Hilfe bei psychischer Not
 volgorde: 31
-kort: "Bleiben Sie ruhig, bleiben Sie bei der Person und hören Sie zu. Schließen Sie zuerst eine körperliche Ursache aus. Fragen Sie bei Verzweiflung direkt, ob jemand an Suizid denkt. Lassen Sie eine Person in Gefahr nicht allein und rufen Sie 112 an oder holen Sie Hilfe."
+kort: "Ruhig bleiben, bei der Person bleiben, zuhören. Zuerst körperliche Ursachen ausschließen. Direkt nach Suizidgedanken fragen. Niemanden in Gefahr allein lassen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -41,10 +41,9 @@ origineel_datum: "2026-12-26"
 - **Gedanken an Suizid.** Vom Sterben oder davon reden, eine Last zu sein, keinen Ausweg sehen, Abschied nehmen, Dinge verschenken oder regeln, Mittel sammeln, mehr trinken, sich zurückziehen.
 - **Drohende Aggression.** Schreien, Starren, angespannte Haltung, unruhige Bewegungen, mit Sachen werfen.
 
-**Denken Sie zuerst an den Körper.** Plötzliche Verwirrtheit oder seltsames Verhalten kann von zu niedrigem Blutzucker (siehe Thema 20), einem Schlaganfall (siehe Thema 10), einer Kopfverletzung (siehe Thema 9), Hitze (siehe Thema 11), einer schweren Infektion (siehe Thema 24) oder einer CO-Vergiftung kommen. Schmerzen in der Brust können ein Herzinfarkt sein (siehe Thema 10).
+**Denken Sie zuerst an den Körper.** Plötzliche Verwirrtheit oder seltsames Verhalten kann von zu niedrigem Blutzucker (siehe [Diabetes](/de/app/eerste-hulp/20-diabetes-te-lage-of-te-hoge-suiker/)), einem Schlaganfall (siehe [Schlaganfall und Herzinfarkt](/de/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), einer Kopfverletzung (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)), Hitze (siehe [Überhitzung und Hitzschlag](/de/app/eerste-hulp/11-oververhitting-en-hitteslag/)), einer schweren Infektion (siehe [Fieber](/de/app/eerste-hulp/24-koorts-bij-kinderen-en-volwassenen/)) oder einer CO-Vergiftung kommen. Schmerzen in der Brust können ein Herzinfarkt sein (siehe [Schlaganfall und Herzinfarkt](/de/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 
 Quelle: [Gezondheid en Wetenschap: Erschütterndes Ereignis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [Gezondheid en Wetenschap: Panikattacke](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Suizidgedanken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Aggressives Verhalten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Was tun
 
@@ -56,14 +55,14 @@ Quelle: [Gezondheid en Wetenschap: Erschütterndes Ereignis](https://www.gezondh
 4. Fragen Sie, was die Person jetzt braucht: Wasser, Wärme, einen ruhigen Ort, Nachrichten über die Familie.
 5. Bringen Sie sie zu jemandem, dem sie vertraut.
 
-Mehr dazu steht im Ratgeber Psychische Widerstandskraft und psychologische Erste Hilfe.
+Mehr dazu steht in [Psychische Widerstandskraft und psychologische Erste Hilfe](/de/app/gids/mentale-veerkracht/).
 
 ### Panikattacke
 
 1. Bleiben Sie bei der Person und bleiben Sie selbst ruhig.
 2. Fragen Sie, ob sie das kennt und weiß, dass es eine Panikattacke sein kann. Kennt sie es nicht oder zweifeln Sie, behandeln Sie es als körperliches Problem und suchen Sie medizinische Hilfe.
 3. Sagen Sie, dass es innerhalb weniger Minuten nachlässt.
-4. Atmen Sie zusammen: ruhig durch die Nase ein und langsam aus. Lassen Sie sie Ihrem Rhythmus folgen (siehe Thema 22).
+4. Atmen Sie zusammen: ruhig durch die Nase ein und langsam aus. Lassen Sie sie Ihrem Rhythmus folgen (siehe [Asthma und Atemnot](/de/app/eerste-hulp/22-astma-en-benauwdheid/)).
 5. Fragen Sie, was hilft und wen Sie benachrichtigen können.
 
 ### Verwirrtheit oder Psychose
@@ -83,7 +82,7 @@ Mehr dazu steht im Ratgeber Psychische Widerstandskraft und psychologische Erste
 4. Gibt es einen konkreten Plan, lassen Sie sie keinen Moment allein. Entfernen Sie, was sie benutzen könnte, so weit wie möglich in Absprache mit ihr.
 5. Sagen Sie, dass Sie das nicht allein tragen können, und fragen Sie, wen Sie dazuholen dürfen.
 6. Besteht unmittelbare Gefahr: Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
-7. Hat sie sich bereits etwas angetan, versorgen Sie zuerst diese Verletzung. Bei Einnahme eines Produkts oder von Medikamenten: siehe Thema 12.
+7. Hat sie sich bereits etwas angetan, versorgen Sie zuerst diese Verletzung. Bei Einnahme eines Produkts oder von Medikamenten: siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Drohende Aggression
 
@@ -94,12 +93,11 @@ Mehr dazu steht im Ratgeber Psychische Widerstandskraft und psychologische Erste
 
 Quelle: [Gezondheid en Wetenschap: Erschütterndes Ereignis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Panikattacke](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Suizidgedanken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Aggressives Verhalten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Wechseln Sie sich ab, damit immer jemand bei der Person ist und Sie sich ausruhen können.
 - Sorgen Sie für einen festen Rhythmus: essen, trinken, schlafen und eine kleine Aufgabe.
-- Lassen Sie sie ihre eigenen Medikamente wie verschrieben weiter nehmen (siehe den Ratgeber Medikamente und Pflege).
+- Lassen Sie sie ihre eigenen Medikamente wie verschrieben weiter nehmen (siehe [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/)).
 - Halten Sie Alkohol und Drogen fern.
 - Bei Suizidgefahr: Schließen Sie Medikamente, Waffen, Seile und scharfe Gegenstände weg.
 - Suchen Sie einen Arzt, eine Pflegekraft oder anderes medizinisches Personal in der Nähe, wenn jemand nicht mehr für sich oder seine Kinder sorgen kann, eine Woche nicht schläft und verwirrt ist oder nicht mehr sagt, was er vorhat.
@@ -113,7 +111,6 @@ Quelle: [Gezondheid en Wetenschap: Erschütterndes Ereignis](https://www.gezondh
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Suizidgedanken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Aggressives Verhalten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Nationales Krisenzentrum: Sprechen Sie darüber (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Nationales Krisenzentrum: Sprechen Sie darüber (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Nationales Krisenzentrum: Sprechen Sie darüber (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
-
 ## Rufen Sie 112 an, wenn
 
 - jemand kurz davor ist, sich selbst oder anderen etwas anzutun;
@@ -124,12 +121,10 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie eine Person mit einem konkreten Plan nicht allein. Bleiben Sie selbst und schicken Sie jemand anderen um Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Suizidgedanken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Aggressives Verhalten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Gezondheid en Wetenschap: Panikattacke](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

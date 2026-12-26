@@ -1,9 +1,9 @@
 ---
 titel: Überhitzung und Hitzschlag
 volgorde: 11
-kort: "Beenden Sie jede Anstrengung, bringen Sie die Person an einen kühlen Ort und kühlen Sie sofort. Bei Verwirrtheit, Krampfanfällen oder mehr als 39 °C: Rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Jede Anstrengung beenden, an einen kühlen Ort, Kleidung aus, mit Wasser und Luft kühlen. Verwirrt oder über 39 °C: weiterkühlen und Hilfe holen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Hitzschlag"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte
@@ -18,7 +18,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -95,12 +95,11 @@ Quelle: [Gezondheid en Wetenschap: Hitzschlag](https://www.gezondheidenwetenscha
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Kühlen Sie weiter aktiv mit allem, was Sie haben: Kleidung ausziehen, kühles Wasser, nasse Tücher, Schatten, Zufächeln oder ein Ventilator.
-- Sorgen Sie dafür, dass Kühlmittel an Orten bereitliegen, an denen das Risiko einer Überhitzung groß ist, damit es keine Verzögerung gibt.
 - Beobachten Sie Temperatur und Bewusstsein. Versuchen Sie, die Temperatur unter 39 °C zu bringen und dort zu halten.
 - Halten Sie die Person nach dem Abkühlen kühl und lassen Sie sie ruhen. Die meisten Menschen mit leichter bis mäßiger Überhitzung erholen sich vollständig.
 - Austrocknung: Lassen Sie jemanden, der voll bei Bewusstsein ist, ausreichend trinken. Bei leichter Austrocknung genügt Wasser. Bei stärkerer Austrocknung geben Sie eine orale Rehydratationslösung. Haben Sie keine, geben Sie Apfelsaft, Kokoswasser oder Wasser.
 - Holen Sie bei Austrocknung ärztlichen Rat ein, wenn sich der Zustand nicht schnell bessert, bei einem Säugling, Kind oder älteren Menschen, wenn jemand mehr Flüssigkeit verliert, als er trinken kann, wenn jemand wenig oder kein Wasser lässt und der Urin dunkel ist, oder bei Fieber oder Zeichen einer Überhitzung.
-- Nehmen Sie auf Reisen in abgelegene Gebiete mit wenig Wasser genug zu trinken mit. Vermeiden Sie schwere Anstrengung zur heißesten Tageszeit.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -118,10 +117,9 @@ Suchen Sie einen Arzt auf, wenn Hitzekrämpfe anhalten.
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt, und auf keinen Fall in einer warmen Umgebung. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie die anderen Umstehenden beim Kühlen und beim Schaffen von Schatten helfen.
 - Kühlen Sie inzwischen weiter mit allem, was Sie haben (siehe Wenn Hilfe lange auf sich warten lässt).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Hitzschlag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte) · [Gezondheid en Wetenschap: Hitzekrämpfe](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hittekrampen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

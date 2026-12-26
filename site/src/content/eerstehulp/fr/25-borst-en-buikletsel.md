@@ -1,7 +1,7 @@
 ---
 titel: Lésion de la poitrine et du ventre, objet dans la plaie, amputation et saignement de nez
 volgorde: 25
-kort: "Appuyez sur une plaie qui saigne, mais ne fermez jamais hermétiquement une plaie à la poitrine. Laissez un objet en place. Ne repoussez pas les intestins et couvrez-les d'un linge humide. Poitrine : demi-assis. Ventre : couché, genoux relevés. Appelez le 112 ou faites chercher de l'aide."
+kort: "Laissez un objet en place. Ne fermez jamais hermétiquement une plaie du thorax. Intestins : linge humide. Thorax : semi-assis. Ventre : genoux pliés."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ Un petit trou dans la peau peut cacher une lésion importante. Après une chute,
 
 - une plaie, parfois avec des intestins qui sortent ;
 - sans plaie : forte douleur, ventre dur et tendu, bleus, jambes repliées ;
-- signes de choc (voir le sujet 6). La perte de connaissance est parfois le seul signe.
+- signes de choc (voir [État de choc](/fr/app/eerste-hulp/06-shock/)). La perte de connaissance est parfois le seul signe.
 
 Source : [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap : Plaie abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap : Hémorragie interne abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Que faire
 
@@ -83,9 +82,9 @@ Source : [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenweten
 
 ### Amputation
 
-1. Arrêtez d'abord l'hémorragie : appuyez fermement 10 minutes, puis posez un pansement compressif. Si cela ne s'arrête pas, utilisez un garrot (voir le sujet 3).
+1. Arrêtez d'abord l'hémorragie : appuyez fermement 10 minutes, puis posez un pansement compressif. Si cela ne s'arrête pas, utilisez un garrot (voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Si la partie du corps tient encore, gardez-la dans sa position normale et fixez-la avec un bandage.
-3. Si elle est complètement détachée, emballez-la comme décrit au sujet 3 : compresse humide, sac fermé, deuxième sac avec de l'eau glacée.
+3. Si elle est complètement détachée, emballez-la comme décrit dans [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/) : compresse humide, sac fermé, deuxième sac avec de l'eau glacée.
 4. Écrivez le nom et l'heure sur le sac et faites-le partir avec la victime.
 
 ### Saignement de nez
@@ -98,17 +97,16 @@ Source : [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenweten
 
 Source : [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap : Plaie abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap : Hémorragie interne abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap : Plaie par balle](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde) · [Gezondheid en Wetenschap : Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap : Saignement de nez](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 : First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Si les secours tardent à arriver
 
-- Contrôlez chaque minute la conscience et la respiration. Tenez la victime au chaud (voir le sujet 6).
+- Contrôlez chaque minute la conscience et la respiration. Tenez la victime au chaud (voir [État de choc](/fr/app/eerste-hulp/06-shock/)).
 - Si une plaie à la poitrine doit quand même être couverte pour un long transport, utilisez une gaze lâche qui laisse passer l'air. Vérifiez régulièrement que le sang ne la colle pas.
 - Si la respiration se dégrade après que vous avez couvert une plaie à la poitrine, retirez le pansement.
 - Si la victime n'arrive plus à finir ses phrases ou devient grise, son état se dégrade : cherchez vous-même un transport. Transportez-la demi-assise pour une lésion de la poitrine et couchée pour une lésion du ventre.
 - Après un coup violent au ventre, les symptômes peuvent n'apparaître que des heures plus tard. Ne laissez pas la victime seule ce jour-là.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap : Hémorragie interne abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik)
-
 
 ## Appelez le 112 si
 
@@ -117,18 +115,16 @@ Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02
 - vous soupçonnez une hémorragie interne ou la victime présente des signes de choc ;
 - un gros objet est planté dans une plaie ;
 - une partie du corps est arrachée, entièrement ou en partie ;
-- après un coup, la victime perd du sang aqueux par le nez et est somnolente ou confuse (voir le sujet 9).
+- après un coup, la victime perd du sang aqueux par le nez et est somnolente ou confuse (voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 En cas de saignement de nez, consultez un médecin s'il ne s'arrête pas après 20 minutes de pincement, s'il est dû à un coup, si le sang continue à couler dans la gorge ou si vous prenez des anticoagulants et saignez souvent.
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Continuez vous-même à appuyer et envoyez quelqu'un d'autre chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap : Plaie abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap : Hémorragie interne abdominale](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap : Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap : Saignement de nez](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

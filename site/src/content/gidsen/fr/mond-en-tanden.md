@@ -5,6 +5,8 @@ volgorde: 7
 kort: "Mal de dents, abcès, dent cassée ou expulsée et plombage perdu quand il n'y a pas de dentiste, quand la vie est en danger, et comment garder des dents saines avec peu d'eau et sans dentifrice."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS: Toothache"
     url: "https://www.nhs.uk/conditions/toothache/"
@@ -28,8 +30,6 @@ bronnen:
     url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
   - naam: "NHS: Dentures"
     url: "https://www.nhs.uk/conditions/dentures/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Sans dentiste, un petit problème dentaire peut devenir une infection grave. Se brosser les dents et manger peu de sucre évite l'essentiel. Ce guide dit ce que vous pouvez faire vous-même, ce que vous devez éviter, et quand il ne faut plus attendre.
@@ -77,9 +77,11 @@ Allez chez un dentiste si la douleur dure plus de 2 jours, ne diminue pas avec u
 
 **Un abcès ne guérit pas tout seul,** même s'il perce et que la douleur disparaît soudain. Ne le percez pas et ne le pressez pas. Continuez à rincer à l'eau salée et cherchez un dentiste ou un médecin. Ne prenez pas d'antibiotiques qui traînent dans l'armoire : le produit peut être le mauvais et la dent doit de toute façon être traitée.
 
+**Si aucun dentiste n'est disponible pendant des jours,** réduisez le gonflement par la chaleur. Tenez un linge trempé dans l'eau chaude contre la joue et gardez de l'eau chaude en bouche, près du gonflement. Répétez de nombreuses fois par jour. Vérifiez d'abord que l'eau n'est pas brûlante. Si un signe de la liste du début apparaît, partez immédiatement à l'hôpital.
+
 **N'arrachez pas de dent vous-même.** Une racine cassée, un saignement important ou une fracture de la mâchoire est bien pire que la douleur quand il n'y a pas de dentiste.
 
-Source : [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf)
+Source : [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf) · [Hesperian: Treating Some Common Problems](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_07.pdf)
 
 ## Une dent expulsée
 

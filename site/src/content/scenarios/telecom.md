@@ -1,211 +1,139 @@
 ---
-titel: Geen telefoon of internet
+titel: "Geen telefoon of internet"
 volgorde: 2
-kort: "Het gsm-net, de vaste lijn of het internet werkt niet of slecht."
+kort: "Gsm, vaste lijn of internet werkt niet of slecht. Hoe je hulp haalt, je familie terugvindt en aan nieuws raakt, ook na dagen."
 stappen:
-  - "Luister naar de radio op batterijen of de autoradio voor officiële berichten."
-  - "Bereik je je gezin niet, ga dan naar het ontmoetingspunt dat jullie vooraf afspraken."
-  - "Kijk om naar buren en familie die extra hulp nodig hebben. Ga bij hen langs als bellen niet lukt."
-  - "Bel 112 alleen bij levensgevaar. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt)."
-  - "Werkt het net nog, bel dan alleen als het echt nodig is en stuur liever een sms."
-  - "Laat een contactpersoon buiten het getroffen gebied weten dat je veilig bent, zodra dat lukt."
-  - "Wacht na het herstel even voor je opnieuw belt of surft, zodat het net kan stabiliseren."
+  - "Probeer één sms. Die raakt soms nog door als bellen niet lukt."
+  - "Zet een radio op batterijen of de autoradio aan en luister op vaste uren."
+  - "Levensgevaar: probeer 112, ook als je scherm alleen een noodnummer toont. Lukt het niet, neem een ander toestel, een andere plek of stuur iemand naar politie, brandweer of ziekenhuis."
+  - "Bereik je je gezin niet, ga dan naar het afgesproken punt. Laat thuis een briefje achter met plaats en uur."
+  - "Ga langs bij buren en familie die alleen wonen of zorg nodig hebben, elke dag."
+  - "Zet telefoons in vliegtuigmodus en probeer op vaste uren."
 niet:
   - "Niet 112 of 101 bellen voor informatie over de storing."
-  - "Niet 112 bellen alleen omdat je gsm 'netwerk niet beschikbaar, alleen noodnummer' toont."
-  - "Geen onbevestigde berichten doorsturen."
+  - "Geen berichten doorvertellen die je niet kunt nagaan."
+  - "Niet urenlang rondrijden om bereik te zoeken: je brandstof heb je later nodig."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: verstoring van de digitale infrastructuur"
-    url: https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "Nationaal Crisiscentrum: informeer je"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je
-  - naam: "Nationaal Crisiscentrum: evacueren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
-  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "Nationaal Crisiscentrum: maak een plan"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan
-  - naam: "Nationaal Crisiscentrum: brochure OFF/ON bij elektriciteitsschaarste"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf
-  - naam: "BE-Alert: hoe werkt BE-Alert?"
-    url: https://www.be-alert.be/nl/hoe-werkt-be-alert
-  - naam: "112.be"
-    url: https://www.112.be/nl
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "112.be: Hoe bel ik naar 112?"
-    url: https://112.be/nl/how-call/hoe-bel-ik-naar-112
-  - naam: "Vlaanderen.be: Noodoproepen"
-    url: https://www.vlaanderen.be/noodoproepen
   - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt of vereniging"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: "https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf"
-  - naam: "Nationaal Crisiscentrum: verspreid de juiste informatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/verspreid-de-juiste-informatie
-  - naam: "Denk vooruit: informatieboekje Bereid je voor op een noodsituatie"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
+  - naam: "Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval"
+    url: "https://dserver.bundestag.de/btd/17/056/1705672.pdf"
+  - naam: "Nationaal Crisiscentrum: verstoring van de digitale infrastructuur"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur"
+  - naam: "112.be: Veelgestelde vragen"
+    url: "https://112.be/nl/veelgestelde-vragen"
+  - naam: "Berlijn, Steglitz-Zehlendorf: evaluatie van de stroomuitval van januari 2026"
+    url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
+  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie"
   - naam: "Rode Kruis-Vlaanderen: stroom- en communicatie-uitval"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "BEREC: access to emergency services"
-    url: https://www.berec.europa.eu/en/emergency-means
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
-  - naam: "Denk vooruit: vragen en antwoorden (bronbestand november 2025)"
-    url: https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf
-  - naam: "Denk vooruit: geen stroom"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
-  - naam: "Ready.gov: make a plan"
-    url: https://www.ready.gov/plan
-  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe (2026)"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
-  - naam: "LetzPrepare: guide (Luxemburg)"
-    url: https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf
+    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "Ready.gov: Get Tech Ready"
+    url: "https://www.ready.gov/get-tech-ready"
+  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt of vereniging"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
+  - naam: "Britse overheid: Community Emergency Plan Toolkit"
+    url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Nationaal Crisiscentrum: verstoring van elektriciteit"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit"
+  - naam: "Ready.gov: cyberveiligheid"
+    url: "https://www.ready.gov/cybersecurity"
+  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
 ---
 
-## Herkennen
+Valt ook de stroom weg, volg dan [Zonder stroom en internet: van het eerste uur tot weken](/app/gids/lange-uitval/).
 
-**Overbelast net**
+## Wat valt weg
 
-- Bij uitzonderlijke gebeurtenissen raken de gsm-netten snel overbelast. Oproepen lukken niet of vallen weg, berichten komen soms nog door.
+| Wat | Hoe lang het nog werkt zonder stroom |
+|---|---|
+| Wifi, internet thuis en vaste lijn via de router | valt meteen weg |
+| Mobiel internet | meteen tot 1 uur |
+| Bellen en sms met de gsm | meestal 1 tot 2 uur, soms tot 8 uur, maar het net raakt snel overbelast |
+| Radio | blijft: grote zenders hebben dagen noodstroom |
 
-**Uitval door stroompanne**
+Zonder netwerk vallen ook betaalkaarten, personenalarmen, navigatie en waarschuwingen via BE-Alert weg. Geen melding op je telefoon betekent dus niet dat er niets aan de hand is.
 
-- Gsm-masten houden het één tot twee uur vol zonder stroom; mobiel internet (4G en 5G) valt wellicht meteen weg.
-- Een vaste lijn via internet werkt alleen als router, aansluiting en toestel stroom hebben. Dat je vaste lijn nog werkt, is weinig waarschijnlijk; hoor je een kiestoon, dan kun je de nooddiensten bellen.
-- Met genoeg signaal bel je 112 via elke operator. 100 en 101 zijn dan niet gegarandeerd.
+Bron: [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 
-**Storing of aanval op de digitale infrastructuur**
+## Eerste uren
 
-- Ook een technisch defect, een zonnestorm, een tornado of een aanval op vitale infrastructuur kan telefoon en internet doen uitvallen. Diensten die erop steunen, zoals betalen met de kaart, werken dan ook niet meer.
+**Een bericht wegkrijgen**
 
-Bron: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Denk vooruit: vragen en antwoorden](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
+1. Stuur een korte sms aan één persoon buiten de streek: wie veilig is, waar jullie zijn, wanneer je weer probeert. Laat die persoon de rest verwittigen.
+2. Lukt het niet, probeer dan een andere plek. Aan de rand van het getroffen gebied is er vaak nog bereik.
+3. Probeer daarna op vaste uren, bijvoorbeeld om 8, 12 en 18 uur. Laat de telefoon ertussen in vliegtuigmodus.
 
-## Voorbereiden
+**Hulp halen bij levensgevaar**
 
-**Afspraken met je gezin en je buren**
+1. Bel 112. Je telefoon gebruikt elk net dat er nog is, ook dat van een andere operator. Er moet wel een simkaart in zitten.
+2. Lukt het niet, probeer dan een ander toestel, een andere plek of 101.
+3. Lukt niets, stuur dan 2 mensen naar het dichtstbijzijnde politiekantoor, de brandweerkazerne of het ziekenhuis. De [kaart](/app/kaart/) toont ze ook offline. Hou onderweg elk hulpvoertuig aan.
+4. Geef een briefje mee: adres, wat er gebeurd is, hoeveel gewonden, hoe het met hen gaat en hoe laat het is.
+5. Laat het slachtoffer niet alleen als het anders kan.
 
-- Spreek met je gezin een ontmoetingspunt af voor als jullie elkaar niet bereiken, en leg vast wie extra hulp nodig heeft.
-- Kies een contactpersoon buiten je streek bij wie iedereen laat weten dat hij of zij veilig is.
-- Spreek met je buren af hoe jullie elkaar bereiken zonder telefoon of internet, en wie nuttig materiaal heeft, zoals een radio op batterijen.
-- Bewaar je noodplan en een lijst met belangrijke telefoonnummers op papier: familie, vrienden, nutsbedrijven, huisarts en verzekeraar.
+Meer staat in [Noodoproep](/app/gids/noodoproep/).
 
-**Waar je hulp vraagt als bellen niet lukt**
+**Je gezin vinden.** Ga naar het afgesproken punt. Is er geen, ga dan naar huis als dat veilig kan. Vertrek je, hang dan een briefje aan de binnenkant van de deur: waar je bent, met wie, sinds wanneer, wanneer je terugkomt.
 
-- Vraag je gemeentebestuur wat de gemeente voorziet als bellen niet meer lukt, bijvoorbeeld een informatie- en onthaalpunt.
-- Weet waar de dichtstbijzijnde brandweerpost, politie en het ziekenhuis zijn, bij je huis en je werk. De kaart in de app toont die, met de knop Dichtstbij.
+Bron: [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [Berlijn, Steglitz-Zehlendorf: evaluatie van de stroomuitval van januari 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-**Informatie ontvangen zonder internet**
+## Eerste dagen
 
-- Hou een radio op batterijen of met slinger klaar, met FM en liefst DAB+, en stel hem nu al in op je regionale zender (zie de gids Communicatie en alarmering).
-- Schrijf je gratis in op BE-Alert (sms, gesproken oproep of e-mail) en volg de kanalen van gemeente, provincie, politie- en brandweerzone. Die bereiken je alleen zolang gsm-net of internet werkt.
+**Nieuws zonder internet**
 
-**Stroom voor je toestellen**
+- Luister 2 keer per dag op een vast uur en schrijf op: uur, zender, wat er gezegd is. Een zender vind je in [Communicatie en alarmering](/app/gids/communicatie-en-alarmering/). Slecht te horen: zie [Radio in de praktijk](/app/gids/radio-in-de-praktijk/).
+- Loop elke dag langs het gemeentehuis of het informatiepunt van de gemeente. Kijk op aanplakborden. Een omroepwagen is binnen vaak niet te verstaan: ga naar buiten of vraag het na.
+- Vertel alleen door wat je van een zender, de politie of de gemeente hebt. Zie [Desinformatie](/app/gids/desinformatie/).
 
-- Hou telefoons en laptops opgeladen, met reservebatterijen en een opgeladen powerbank. Een lader op zonne-energie kan ook helpen.
+**Berichten in de buurt**
 
-**112 in andere vormen**
+- Spreek 1 plek en 2 vaste uren af, bijvoorbeeld 10 en 18 uur.
+- Hang er een bord met 3 vakken: nieuws met bron, gevraagd, aangeboden. Zet er geen namen op van wie ziek, alleen of afwezig is.
+- Laat mensen die toch op pad gaan, briefjes meenemen. Schrijf er naam, adres, datum en uur op.
+- Walkietalkies werken zonder net over korte afstand. Spreek een kanaal en luistertijden af: de eerste 5 minuten van elk uur. Zie [Radio in de praktijk](/app/gids/radio-in-de-praktijk/).
 
-- Installeer en registreer de app 112 BE. Ze geeft je locatie door en heeft een chatfunctie voor doven, slechthorenden en mensen met een spraakbeperking, maar werkt net als bellen alleen met netwerk.
-- Doven en slechthorenden kunnen ook per sms hulp vragen, via aparte nummers van vier cijfers (zie de gids Noodoproep).
+**Je telefoon blijft nuttig.** Kaart, foto's, zaklamp en deze gids werken zonder net. Zet de helderheid laag en laad bij in de auto of met een powerbank. Zie [Digitale voorbereiding](/app/gids/digitale-voorbereiding/).
 
-**Geld en betalen**
+Bron: [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlijn, Steglitz-Zehlendorf: evaluatie van de stroomuitval van januari 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationaal Crisiscentrum: een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Britse overheid: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-- Hou contant geld in huis, genoeg voor de basisbehoeften van ongeveer 72 uur, bijvoorbeeld 70 euro per volwassene en 30 euro per kind.
+## Langer dan drie dagen
 
-Bron: [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: een plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [LetzPrepare](https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf) · [BE-Alert](https://www.be-alert.be/nl/hoe-werkt-be-alert) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Denk vooruit: vragen en antwoorden](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Ready.gov: make a plan](https://www.ready.gov/plan)
+- **Vast contact.** Stuur 1 keer per dag iemand te voet of met de fiets naar een plek waar er bereik is of waar nieuws hangt, met alle briefjes van de straat. Altijd met 2, bij daglicht, met een afgesproken uur van terugkeer.
+- **Familie verder weg.** Geef je naam en waar je verblijft door bij het opvang- of informatiepunt. Hoe je iemand zoekt, staat in [Vermist en herenigen](/app/gids/vermist-en-herenigen/).
+- **Signalen.** Spreek met buren een teken af voor hulp, zoals 3 fluitsignalen of een doek aan het raam. Zie [Signalen en noodcodes](/app/gids/signalen-en-noodcodes/).
+- **Dokter en apotheek.** Een afspraak maken gaat niet meer. Ga zelf langs met een briefje: klachten, sinds wanneer, welke geneesmiddelen.
+- **Betalen.** Alleen contant geld werkt nog. Zie [Cyberaanval en betalingen](/app/wat-nu/cyberaanval-en-betalingen/).
 
-## Tijdens
+Bron: [Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlijn, Steglitz-Zehlendorf: evaluatie van de stroomuitval van januari 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Britse overheid: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
 
-### Thuis
+## Wie extra hulp nodig heeft
 
-**Informatie volgen**
+- **Wie een personenalarm draagt.** De knop werkt niet meer. Spreek 2 bezoeken per dag af en een teken aan het raam, bijvoorbeeld een gordijn dat elke ochtend opengaat.
+- **Doof, slechthorend of moeilijk sprekend.** De app 112 BE en noodhulp per sms werken alleen met netwerk. Spreek een buur af die het nieuws opschrijft en die mee hulp haalt.
+- **Kinderen.** Geef elk kind een papiertje met naam, adres, het afgesproken punt en een nummer mee.
+- **Wie de taal niet spreekt.** Gebruik de [taalgids](/app/taalgids/), die werkt offline.
 
-- Luister naar de radio op batterijen of met slinger, of naar de autoradio. Let ook op omroepwagens van de politie, informatieborden, folders en deur-aan-deurcommunicatie.
-- Heb je geen radio, ga dan bij buren die er een hebben, en geef de informatie door aan wie geïsoleerd is.
-- Werkt het netwerk, dan komt informatie ook via BE-Alert, tv, websites en sociale media. Stuur niets door wat niet uit een officiële bron komt.
+Bron: [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [Britse overheid: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
 
-**Buren en familie**
+## Als het voorbij is
 
-- Kijk om naar buren of familie die extra hulp nodig hebben. Lukt bellen niet, ga dan bij hen langs.
-- Bereik je je gezin niet, ga dan naar het ontmoetingspunt uit jullie noodplan.
+1. Wacht even met bellen en surfen. Het gsm-net kan na de stroom nog uren nodig hebben.
+2. Stuur eerst een sms aan je contactpersoon.
+3. Vertrouw geen bericht dat nu om codes, geld of een klik vraagt.
 
-**Hulp vragen bij levensgevaar**
+Bron: [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Nationaal Crisiscentrum: verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [Ready.gov: cyberveiligheid](https://www.ready.gov/cybersecurity)
 
-- Bel 112 voor ziekenwagen en brandweer, of 101 voor dringende politiehulp. Bellen naar 112 is gratis in heel Europa, met een gsm ook zonder actief abonnement, maar alleen met een simkaart. Werkt het netwerk, dan kan ook de app 112 BE.
-- Lukt bellen niet, probeer dan een ander toestel of een andere plek, of laat buren of omstanders bellen. Is 112 onbereikbaar, probeer 101. Werkt bellen helemaal niet, vraag hulp in je buurt, volg de radio en ga naar het informatie- en onthaalpunt van de gemeente als dat er is. Zie Noodnummers in de app, Als bellen niet lukt, en de gids Noodoproep.
+## Vooraf klaarleggen
 
-**Het net vrijhouden**
+- Een radio op batterijen of met slinger, met reservebatterijen, en de frequentie van je zender op een etiket.
+- Nummers en adressen op papier: gezin, buren, dokter, contactpersoon buiten de streek.
+- 1 ontmoetingspunt dicht bij huis en 1 verder weg.
+- De [kaart en gidsen offline](/app/offline/) op elk toestel in huis.
 
-- Bel alleen als het echt nodig is en stuur liever een sms of een bericht. Vermijd onnodig internetgebruik.
-- Een storing op zich is geen noodgeval. Bel de noodnummers niet om te vragen wat er aan de hand is.
-- Hou je gsm en powerbank opgeladen.
-
-Bron: [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [112.be: Hoe bel ik naar 112?](https://112.be/nl/how-call/hoe-bel-ik-naar-112) · [Vlaanderen.be: Noodoproepen](https://www.vlaanderen.be/noodoproepen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: een plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: informeer je](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je) · [Nationaal Crisiscentrum: verspreid de juiste informatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/verspreid-de-juiste-informatie) · [Denk vooruit: informatieboekje](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Nationaal Crisiscentrum: brochure OFF/ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
-
-### Buiten of onderweg
-
-- Moet je vertrekken, laat je familie en contactpersoon dan zodra het kan weten waar je naartoe gaat en wanneer je aankomt.
-- Verwittig buren die minder mobiel zijn of weinig steun hebben.
-
-Bron: [Denk vooruit: vragen en antwoorden](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
-
-### In de auto
-
-- Luister naar de autoradio voor nieuws en officiële berichten.
-
-Bron: [Denk vooruit: geen stroom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [Nationaal Crisiscentrum: brochure OFF/ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
-
-### Op het werk of op school
-
-- Bespreek met collega's hoe jullie elkaar bereiken als telefoon en internet uitvallen.
-- Ga na of de school van je kinderen voorbereid is op een noodsituatie.
-
-Bron: [Nationaal Crisiscentrum: maak een plan](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan)
-
-### Kinderen
-
-- Spreek met kinderen een ontmoetingspunt af voor als jullie elkaar niet kunnen bellen, en oefen het regelmatig.
-- Verdeel taken op voorhand, bijvoorbeeld wie de kinderen ophaalt.
-
-Bron: [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Denk vooruit: vragen en antwoorden](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
-
-### Kwetsbare personen
-
-- Een personenalarm en andere diensten aan huis kunnen uitvallen. Vraag je zorgdienst vooraf hoe ze bereikbaar blijven bij een lange storing.
-- Spreek met buren af wie bij hen gaat kijken als bellen niet lukt.
-- Doof, slechthorend of spraakbeperkt: registreer je vooraf in de app 112 BE en vraag de sms-nummers voor noodhulp aan.
-
-Bron: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Nationaal Crisiscentrum: maak een plan](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan) · [BEREC](https://www.berec.europa.eu/en/emergency-means)
-
-## Daarna
-
-- Wacht even voor je opnieuw belt of het internet op gaat, zodat het systeem kan stabiliseren.
-- Laat je contactpersoon en familie weten dat je veilig bent, en vraag bij kwetsbare naasten en buren na of alles in orde is.
-- Laad je toestellen en powerbank op en vul je noodpakket aan.
-- Werk je lijst met telefoonnummers en je noodplan bij als iets niet werkte.
-
-Bron: [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: brochure OFF/ON](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
-
-## Niet doen
-
-- Niet 112, 101 of andere noodnummers bellen voor informatie over de storing. Bij vroegere stroomstoringen raakten de noodnummers daardoor overbelast.
-- Niet 112 bellen alleen omdat je gsm "netwerk niet beschikbaar, alleen noodnummer" toont.
-- Geen onbevestigde berichten doorsturen.
-- Niet onnodig bellen of streamen terwijl het net overbelast is.
-
-Bron: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: informeer je](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je)
-
-## Meer informatie
-
-Vooraf, of als het internet werkt: 112.be en de app 112 BE, BE-Alert, het Nationaal Crisiscentrum, FOD Economie (telefonie bij een stroomtekort) en het BIPT (telecomregulator).
-
-Bron: [112.be](https://www.112.be/nl) · [BE-Alert](https://www.be-alert.be/nl/hoe-werkt-be-alert) · [Nationaal Crisiscentrum: informeer je](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Bron: [Nationaal Crisiscentrum: een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Nationaal Crisiscentrum: een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur)

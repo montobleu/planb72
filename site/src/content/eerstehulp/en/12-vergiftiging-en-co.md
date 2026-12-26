@@ -1,9 +1,9 @@
 ---
 titel: Poisoning and CO
 volgorde: 12
-kort: "With CO: your own safety first. If the network is working, call the Poison Centre (070 245 245) and follow the advice strictly. With unconsciousness, breathing difficulty or seizures: 112 or have someone get help."
+kort: "Do not induce vomiting. CO: open windows from outside, get everyone out, lay anyone unconscious on their side. Do not put yourself in danger."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for poisoning"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging
@@ -23,8 +23,14 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "NHS: Carbon monoxide poisoning"
+    url: https://www.nhs.uk/conditions/carbon-monoxide-poisoning/
+  - naam: "Antigifcentrum: Knoopbatterijen"
+    url: https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/
+  - naam: "CDC: What to Do to Protect Yourself During a Power Outage"
+    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -47,9 +53,13 @@ Poisoning can look like other conditions, such as a seizure, a stroke or a blood
 
 ### Carbon monoxide (CO)
 
-CO is colourless, odourless and tasteless. You do not notice it. The symptoms are often mistaken for flu, food poisoning or simply feeling unwell: headache, nausea and dizziness. In serious cases, CO leads to unconsciousness or death. If you find someone unconscious in an enclosed space, think of CO straight away. About half of the cases happen in the bathroom, often because of poor ventilation. The risk increases in the cold months, when windows are more often kept closed.
+CO has no colour, smell or taste. You do not notice it. The symptoms resemble flu or food poisoning: headache, nausea and dizziness. In severe cases, unconsciousness or death follows. Think of CO if:
 
-Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+- the symptoms get worse indoors and ease in the open air;
+- something is being burned indoors for heating or cooking, or a generator is running nearby;
+- you find someone unconscious in an enclosed space.
+
+Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/)
 
 ## What to do
 
@@ -65,7 +75,7 @@ Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap
 8. Unconscious but breathing normally: recovery position, preferably on the left side. Call 112 or have someone call. If you cannot get through, see Call 112 if.
 9. Unconscious and not breathing normally: call 112 or have someone call, and perform CPR. If there is a harmful product in or around the mouth, give chest compressions only, without mouth-to-mouth rescue breaths.
 10. Collect bottles, packaging and labels and give them to the emergency services.
-11. Treat a swallowed button battery as poisoning.
+11. Button battery swallowed: go to a hospital straight away, even without symptoms. Do not wait for help. Give nothing to eat or drink, except honey if the person is over 12 months old, swallows normally and swallowed the battery less than 12 hours ago: 2 coffee spoons (10 ml) every 10 minutes during the journey, no more than 6 times.
 12. Afterwards, take off your gloves and wash or disinfect your hands.
 
 ### Inhaled gas or fumes
@@ -92,9 +102,9 @@ Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap
 
 ### Product on the skin or in the eyes
 
-Rinse with clean running water. If the network is working, call the Poison Centre (see topic 7).
+Rinse with clean running water. If the network is working, call the Poison Centre (see [Chemical burns](/en/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/) and [Eye injury](/en/app/eerste-hulp/21-oogletsel/)).
 
-Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Knoopbatterijen](https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/)
 
 ## If help is a long time coming
 
@@ -102,10 +112,11 @@ Source: [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap
 - Place the casualty on their left side and monitor the breathing and level of consciousness continuously. Symptoms may only appear later.
 - Write down what happened: which product, how much, by which route and at what time. Keep packaging and labels. That information helps the emergency responders give the right care.
 - Do not induce vomiting. Do not give milk, water or activated charcoal, unless the Poison Centre explicitly says so.
-- If the network is working, you can also call the doctor on duty: 1733.
-- Prevent new cases: never leave an engine running in an enclosed space such as a garage. This applies to all combustion engines. Keep ventilation grilles clear and ventilate regularly. A CO alarm warns of raised concentrations, but does not prevent CO.
+- After CO: take everyone who had symptoms to a hospital, even if they feel better. Only there can it be measured and treated with oxygen. Do not drive if you had symptoms yourself. Do not go back into the room while the source is still there.
+- Find your own transport to a hospital in case of unconsciousness, seizures, difficulty breathing, a corrosive product, or an unknown product or medicine. Take the packaging with you.
+- Prevent new cases. Never use a barbecue, camping stove, generator or running engine in a home, tent or garage, even with the windows open. Do not heat with a gas oven. Place a generator outside, at least 6 metres from windows, doors and vents. Keep vents clear and use a battery-powered CO alarm.
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/)
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/) · [CDC: What to Do to Protect Yourself During a Power Outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
 ## Call 112 if
 
@@ -122,11 +133,10 @@ If the network is working, call the Poison Centre (070 245 245) for any possible
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in. Also say which product it is, how the person was exposed to it and when.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Also say which product it is, how the person was exposed to it and when. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Stay with the casualty, in a safe place and in fresh air. Monitor the breathing and the level of consciousness.
 - Collect bottles, packaging and labels, if this can be done safely, and give them to the emergency responders.
-- If you are giving CPR and are alone without a phone, see topic 2 (If you cannot get through).
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through).
 
 Source: [Poison Centre: When to call?](https://www.antigifcentrum.be/wanneer-bellen/) · [Poison Centre: CO campaign](https://www.antigifcentrum.be/co-campagne/) · [Gezondheid en Wetenschap: Poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Poisoning by inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO poisoning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

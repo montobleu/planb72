@@ -1,7 +1,7 @@
 ---
 titel: Chemische Verbrennungen, Tränengas und Dekontamination
 volgorde: 27
-kort: "Weg vom Stoff, Kleidung ausziehen und sofort mit viel fließendem Wasser spülen, bei einem ätzenden Produkt mindestens 30 Minuten. Beginnen Sie mit dem Spülen, bevor Sie etwas anderes tun. Schützen Sie sich und rufen Sie danach 112 und die Giftnotrufzentrale an oder lassen Sie Hilfe holen."
+kort: "Weg von dem Stoff, Kleidung ausziehen, sofort mit viel fließendem Wasser spülen, bei ätzenden Produkten mindestens 30 Minuten. Schützen Sie sich."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -38,7 +38,6 @@ origineel_datum: "2026-12-26"
 
 Quelle: [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ammoniak und Ammoniaklösungen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html)
 
-
 ## Was tun
 
 ### Ätzendes Produkt auf der Haut
@@ -55,7 +54,7 @@ Zuerst Wasser, dann der Rest.
 8. Decken Sie die Wunde danach locker mit einem nassen, möglichst sterilen Verband ab. Halten Sie die betroffene Person warm.
 9. Nehmen Sie die Verpackung oder ein Foto des Etiketts mit.
 
-Produkt im Auge: Spülen Sie mindestens 30 Minuten (siehe Thema 21). Produkt verschluckt: siehe Thema 12.
+Produkt im Auge: Spülen Sie mindestens 30 Minuten (siehe [Augenverletzung](/de/app/eerste-hulp/21-oogletsel/)). Produkt verschluckt: siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Tränengas oder Pfefferspray
 
@@ -64,7 +63,7 @@ Produkt im Auge: Spülen Sie mindestens 30 Minuten (siehe Thema 21). Produkt ver
 3. Spülen Sie brennende Augen 10 bis 15 Minuten mit normalem Wasser.
 4. Ziehen Sie Ihre Oberbekleidung aus und stecken Sie sie in einen Beutel. Schneiden Sie auf, was über den Kopf müsste.
 5. Waschen Sie Haut und Haare mit viel Wasser und Seife. Waschen Sie auch Ihre Brille, bevor Sie sie wieder aufsetzen.
-6. Helfen Sie Menschen mit Asthma, ihr eigenes Spray zu benutzen (siehe Thema 22).
+6. Helfen Sie Menschen mit Asthma, ihr eigenes Spray zu benutzen (siehe [Asthma und Atemnot](/de/app/eerste-hulp/22-astma-en-benauwdheid/)).
 
 ### Unbekannter Stoff oder Unfall mit vielen Menschen
 
@@ -83,10 +82,9 @@ Helfen Sie jemand anderem, tragen Sie Handschuhe und eine Maske, berühren Sie d
 2. Decken Sie kleine Wunden ab. Waschen Sie sich mit lauwarmem Wasser und Seife, ohne zu schrubben. Verwenden Sie keine Haarspülung.
 3. Ist jemand lebensgefährlich verletzt, geht diese Erste Hilfe der Dekontamination vor.
 
-Das vollständige Vorgehen steht im Ratgeber Nuklearer Unfall, Schutz suchen und Strahlung.
+Das vollständige Vorgehen steht in [Nuklearer Unfall, Schutz suchen und Strahlung](/de/app/gids/nucleair-schuilen-en-straling/).
 
 Quelle: [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Backofenreiniger und Entfetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Antigifcentrum: Ammoniak und Ammoniaklösungen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Gezondheid en Wetenschap: Verbrennungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [CDC: How to self-decontaminate after a radiation emergency](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Wenn Hilfe lange auf sich warten lässt
 
@@ -95,10 +93,10 @@ Quelle: [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentr
 - Beobachten Sie die Haut in den Tagen danach. Eine chemische Verbrennung kann tiefer werden, als sie zuerst schien.
 - Lassen Sie jede Stelle, die weiß oder grau ist, Blasen hat oder weiter schmerzt, von einem Arzt ansehen.
 - Achten Sie nach dem Einatmen von Dämpfen auf Husten, Pfeifen und Atemnot. Setzen Sie die betroffene Person aufrecht hin.
-- Weitere Wundversorgung: siehe Thema 7.
+- Weitere Wundversorgung: siehe [Brandwunden](/de/app/eerste-hulp/07-brandwonden/).
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Antigifcentrum: Ammoniak und Ammoniaklösungen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum: Backofenreiniger und Entfetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap: Verbrennungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Rufen Sie 112 an, wenn
 
@@ -110,12 +108,10 @@ Quelle: [Antigifcentrum: Ammoniak und Ammoniaklösungen](https://www.antigifcent
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Bei einer chemischen Verbrennung: Spülen Sie weiter und schicken Sie jemand anderen um Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Verbrennungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

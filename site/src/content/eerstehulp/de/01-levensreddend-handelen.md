@@ -1,9 +1,9 @@
 ---
 titel: Lebensrettende Maßnahmen
 volgorde: 1
-kort: "Die vier Schritte der Ersten Hilfe: Sicherheit, Zustand beurteilen, Hilfe alarmieren (112 oder jemanden schicken), weitere Erste Hilfe."
+kort: "Zuerst auf Sicherheit achten. Keine Reaktion und keine normale Atmung: wiederbeleben. Starke Blutung stoppen, warm halten, jemanden um Hilfe schicken."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Rode Kruis-Vlaanderen: Plakat Vier Schritte der Ersten Hilfe (Mai 2026)"
     url: https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf
@@ -34,7 +34,7 @@ bronnen:
   - naam: "Niederländische Aufsichtsbehörden: Nichterreichbarkeit der 112 am 24. Juni 2019"
     url: https://zoek.officielebekendmakingen.nl/blg-942150.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -74,12 +74,12 @@ Quelle: [Rode Kruis-Vlaanderen: Vier Schritte der Ersten Hilfe](https://www.rode
 5. Prüfen Sie das Bewusstsein. Rütteln Sie sanft an beiden Schultern und fragen Sie laut: "Ist alles in Ordnung?" Bei einem Säugling klopfen Sie auf die Fußsohle oder nehmen den Säugling hoch.
 6. Reagiert die Person, lassen Sie sie in der Lage liegen, in der Sie sie gefunden haben, solange sie nicht in Gefahr ist. Sprechen Sie ruhig. Fragen Sie, was passiert ist, was sie spürt, ob sie schwere Allergien hat und welche Krankheiten sie hat. Bitten Sie um Erlaubnis, bevor Sie sie untersuchen.
 7. Reagiert die Person nicht, rufen Sie laut um Hilfe, auch wenn Sie allein sind. Bestimmen Sie jemanden und bitten Sie diese Person direkt, zu helfen. Drehen Sie die Person auf den Rücken.
-8. Machen Sie die Atemwege frei. Knien Sie sich neben den Brustkorb. Legen Sie eine Hand auf die Stirn und neigen Sie den Kopf vorsichtig nach hinten. Legen Sie zwei Fingerspitzen der anderen Hand unter die Kinnspitze. Drücken Sie nicht auf den weichen Teil unter dem Kinn. Heben Sie das Kinn an und halten Sie es oben. Bei einem Säugling bringen Sie den Kopf in eine neutrale Position, nicht weiter nach hinten. Vermuten Sie eine Wirbelsäulenverletzung, neigen Sie den Kopf nicht nach hinten (siehe Thema 9).
+8. Machen Sie die Atemwege frei. Knien Sie sich neben den Brustkorb. Legen Sie eine Hand auf die Stirn und neigen Sie den Kopf vorsichtig nach hinten. Legen Sie zwei Fingerspitzen der anderen Hand unter die Kinnspitze. Drücken Sie nicht auf den weichen Teil unter dem Kinn. Heben Sie das Kinn an und halten Sie es oben. Bei einem Säugling bringen Sie den Kopf in eine neutrale Position, nicht weiter nach hinten. Vermuten Sie eine Wirbelsäulenverletzung, neigen Sie den Kopf nicht nach hinten (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 9. Prüfen Sie die Atmung. Halten Sie die Atemwege offen. Bringen Sie Ihr Ohr und Ihre Wange an Mund und Nase. Schauen Sie, ob sich der Brustkorb hebt und senkt, hören Sie auf Atemgeräusche und fühlen Sie, ob Luft kommt. Tun Sie dies nicht länger als 10 Sekunden. Zweifeln Sie, ob die Atmung normal ist, handeln Sie so, als wäre sie nicht normal.
 10. Rufen Sie 112 an oder lassen Sie jemanden anrufen und bitten Sie diese Person, Ihnen danach Bescheid zu geben, dass es geschehen ist. Sind Sie allein, schalten Sie Ihr Telefon auf Lautsprecher, damit Ihre Hände frei bleiben. Fassen Sie die Informationen in drei Fragen zusammen: wo, was und wer. Geben Sie bei einer bewusstlosen Person ihren Zustand, Ihren Namen und die genaue Adresse an. Beantworten Sie die Fragen der Leitstelle ruhig. Funktioniert die Verbindung, hilft Ihnen die Leitstelle bei den weiteren Schritten. Kommt kein Anruf zustande, schicken Sie jemanden mit denselben Informationen um Hilfe (siehe Rufen Sie 112 an, wenn).
-11. Atmet die Person nicht normal: Beginnen Sie sofort mit der Wiederbelebung und lassen Sie einen AED holen (siehe Thema 2).
-12. Atmet die Person normal, reagiert aber nicht: Bringen Sie sie in die stabile Seitenlage, außer Sie vermuten eine Wirbelsäulenverletzung. Prüfen Sie jede Minute, ob die Atmung normal bleibt (siehe Thema 5).
-13. Leisten Sie weitere Erste Hilfe in dieser Reihenfolge: Halten Sie die Atemwege frei, stillen Sie schwere Blutungen (Thema 3), kühlen Sie Brandwunden (Thema 7), versorgen Sie große Wunden und decken Sie sie ab, versorgen Sie Verletzungen an Knochen, Muskeln und Gelenken (Thema 8) und versorgen Sie danach die weniger schweren Verletzungen.
+11. Atmet die Person nicht normal: Beginnen Sie sofort mit der Wiederbelebung und lassen Sie einen AED holen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
+12. Atmet die Person normal, reagiert aber nicht: Bringen Sie sie in die stabile Seitenlage, außer Sie vermuten eine Wirbelsäulenverletzung. Prüfen Sie jede Minute, ob die Atmung normal bleibt (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+13. Leisten Sie weitere Erste Hilfe in dieser Reihenfolge: Halten Sie die Atemwege frei, stillen Sie schwere Blutungen ([Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)), kühlen Sie Brandwunden ([Brandwunden](/de/app/eerste-hulp/07-brandwonden/)), versorgen Sie große Wunden und decken Sie sie ab, versorgen Sie Verletzungen an Knochen, Muskeln und Gelenken ([Knochenbrüche](/de/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)) und versorgen Sie danach die weniger schweren Verletzungen.
 14. Bleiben Sie bei der betroffenen Person. Prüfen Sie regelmäßig erneut Bewusstsein und Atmung, denn der Zustand kann sich plötzlich verschlechtern. Beginnen Sie dann wieder bei Schritt 1 der vier Schritte.
 15. Geben Sie einer Person bei Bewusstsein nichts zu essen oder zu trinken. Erklären Sie, was passiert ist und was noch geschehen wird.
 16. Gibt es mehrere Betroffene: Rufen Sie zuerst 112 an, um das Ausmaß zu melden, und rufen Sie erneut an, sobald Sie mehr wissen. Können Sie nicht anrufen, zählen Sie die Betroffenen und geben Sie diese Zahl der Person mit, die Hilfe holt. Helfen Sie zuerst denen, die Probleme mit der Atmung oder dem Kreislauf haben.
@@ -99,17 +99,14 @@ Quelle: [Rode Kruis-Vlaanderen: Vier Schritte der Ersten Hilfe](https://www.rode
 
 An abgelegenen Orten und bei Katastrophen kann medizinische Hilfe Stunden oder Tage entfernt sein, weil Straßen, Telefon oder Krankenhäuser vorübergehend nicht funktionieren. Achten Sie dann auf Folgendes:
 
-- Tun Sie zuerst, was das Leben rettet. Atmung und Kreislauf gehen vor, danach der Rest. Wissen Sie, warum diese Reihenfolge gilt, damit Sie sie auch unter Druck einhalten.
+- Tun Sie zuerst, was Leben rettet. Atmung und Kreislauf gehen vor, danach der Rest.
 - Fehlendes Material ist kein Grund, nicht zu helfen. Verwenden Sie, was vorhanden ist, zum Beispiel ein Hemd, um auf eine Blutung zu drücken.
 - Achten Sie in einer unbekannten oder instabilen Umgebung besonders auf Ihre eigene Sicherheit, zum Beispiel bei Nachbeben nach einem Erdbeben.
 - Bei einem schweren Unfall wird der Transport wichtig. Sorgen Sie dafür, dass die Erste Hilfe während des Transports weitergehen kann.
-- Manchmal können Sie unter Anleitung eines Arztes oder einer Pflegekraft per Telefon oder Funk weiterhelfen.
 - Müssen Sie jemanden zu Fuß oder mit dem Auto um Hilfe schicken, geben Sie dieser Person genaue Informationen mit: wo, wie viele Betroffene und in welchem Zustand. So kann der Rettungsdienst das Richtige schicken (siehe Rufen Sie 112 an, wenn).
-- Medizinische Hilfe kann auch von anderswo kommen als vom Krankenwagen, zum Beispiel von einem Feldlazarett, einer örtlichen Pflegekraft oder dem Roten Kreuz.
 - In abgelegenen Gebieten kann es sinnvoll sein, in Richtung des nächstgelegenen Krankenhauses zu fahren und den Krankenwagen unterwegs zu treffen.
 - Versorgen Sie die Person weiter, bis professionelle Hilfe übernimmt oder bis die Person und ihre Umgebung sich selbst helfen können. Beobachten Sie weiter Bewusstsein und Atmung und notieren Sie Veränderungen.
-- Verhindern Sie Infektionen und weitere Verletzungen.
-- Bereiten Sie sich vor: Wissen Sie, welche Rettungsdienste es in Ihrer Nähe gibt, wo sie sind und wie Sie sie erreichen. Die Karte in der App (Schaltfläche Am nächsten) zeigt Feuerwehr, Polizei, Krankenhäuser und Gemeindehäuser. Wissen Sie in einem abgelegenen Gebiet auch, wie Sie ein Hilfesignal geben (siehe den Leitfaden Signale und Notcodes).
+- Die Karte in der App (Schaltfläche Am nächsten) zeigt Krankenhäuser, Feuerwehr und Polizei. Ein Notsignal geben: [Signale und Notcodes](/de/app/gids/signalen-en-noodcodes/).
 
 Halten Sie die betroffene Person warm, denn schwer Verletzte kühlen schnell aus und das erhöht das Sterberisiko:
 
@@ -131,7 +128,7 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - eine Gefahr besteht, die Sie selbst nicht beseitigen können, zum Beispiel Brand, Gas oder Chemikalien;
 - Sie unsicher sind.
 
-112 ist die Nummer für den Krankenwagen und die Feuerwehr. Für dringende Polizeihilfe ist es die 101. 112 ist in ganz Europa kostenlos. Rufen Sie 112 nicht bei gewöhnlichen Sturmschäden an.
+112 ist die Nummer für Rettungswagen und Feuerwehr. Für dringende Polizeihilfe ist es 101.
 
 **Kommt kein Anruf zustande: Hilfe holen ohne Telefon**
 
@@ -142,7 +139,7 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - Warten Sie nicht, bis jemand von selbst geht. Gehen Sie nicht davon aus, dass jemand anderes schon Hilfe holt. Sprechen Sie Umstehende direkt an und geben Sie jedem eine Aufgabe: Hilfe holen, einen AED holen, die Gefahr oder den Verkehr fernhalten oder bei der Versorgung helfen.
 - Geben Sie der Person, die Hilfe holt, genaue Informationen mit: wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind. Bitten Sie diese Person, Ihnen danach Bescheid zu geben, dass die Hilfe verständigt ist.
 - Kann diese Person von anderswo die 112 anrufen, sagt sie der Leitstelle, dass sie nicht vom Ort des Geschehens aus anruft.
-- Sind Sie allein und müssen Sie selbst weg, um Hilfe zu holen: Bringen Sie eine bewusstlose Person, die normal atmet, zuerst in die stabile Seitenlage (siehe Thema 5). Für die Wiederbelebung gilt eine eigene Regel für Erwachsene und Kinder (siehe Thema 2).
+- Sind Sie allein und müssen Sie selbst weg, um Hilfe zu holen: Bringen Sie eine bewusstlose Person, die normal atmet, zuerst in die stabile Seitenlage (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)). Für die Wiederbelebung gilt eine eigene Regel für Erwachsene und Kinder (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 - Wer Hilfe holt, bittet in der Nachbarschaft um Hilfe oder geht, wenn möglich, zur nächsten Polizeidienststelle, Feuerwache oder zum nächsten Krankenhaus (die Karte in der App zeigt sie, mit Am nächsten). Bei einem großen Ausfall kann die Gemeinde eine Informations- und Anlaufstelle öffnen.
 - Leisten Sie in der Zwischenzeit weiter Erste Hilfe.
 - Siehe auch Notrufnummern in der App, Wenn kein Anruf möglich ist.

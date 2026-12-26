@@ -5,6 +5,8 @@ volgorde: 6
 kort: "Préparer et aider en cas de mobilité réduite, de mauvaise audition ou vue, de démence et d'autisme, un réseau d'aide sans téléphone, descendre l'escalier sans ascenseur, un fauteuil roulant électrique sans courant, et des cartes pour communiquer sans parler."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
@@ -20,16 +22,12 @@ bronnen:
     url: "https://adata.org/factsheet/emergency-power"
   - naam: "UZ Leuven: Communicatietips bij gehoorverlies"
     url: "https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf"
-  - naam: "112.be: App 112 BE"
-    url: "https://112.be/nl/app"
   - naam: "RNIB: How to guide people with sight loss"
     url: "https://media.rnib.org.uk/documents/How_to_guide_people_with_sight_loss_2022.pdf"
   - naam: "UZ Leuven: Zorgen voor een persoon met dementie"
     url: "https://www.uzleuven.be/nl/brochure/701833"
   - naam: "NHS: Sudden confusion"
     url: "https://www.nhs.uk/symptoms/confusion/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Une personne qui a besoin chaque jour d'aide ou d'un appareil ressent une crise en premier. Un réseau de personnes proches et un plan sur papier font la plus grande différence. Demandez toujours à la personne elle-même ce qui fonctionne : elle connaît le mieux son corps et ses aides techniques. Pour les médicaments, l'oxygène et les autres appareils, voir [Médicaments et soins en situation d'urgence](/fr/app/gids/medicatie-en-zorg/).
@@ -42,25 +40,8 @@ Une personne qui a besoin chaque jour d'aide ou d'un appareil ressent une crise 
 4. Donnez un double de la clé à deux d'entre elles.
 5. Montrez-leur comment fonctionnent vos aides techniques, où sont vos médicaments et comment vous voulez être porté ou soutenu.
 6. Exercez-vous ensemble une fois par an : sortir de la maison, dans le noir et sans ascenseur.
-7. Demandez aux soins à domicile, au centre de jour ou à l'infirmier ce qu'ils font s'ils ne peuvent pas venir. Notez qui les remplace alors.
 
 **Affichez une feuille à l'intérieur de la porte d'entrée** avec : votre nom et votre date de naissance, ce que vous avez, ce dont vous avez besoin, vos médicaments et allergies, comment vous communiquez, ce que vous ne pouvez surtout pas faire, et les noms et adresses de votre réseau. Mettez une copie dans votre sac d'évacuation et donnez-en une à chaque aidant.
-
-Source : [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
-
-## À préparer en plus
-
-| Pour qui | À préparer |
-| --- | --- |
-| marche difficile | canne ou rollator de réserve, chaussures solides, gants, un sifflet |
-| fauteuil roulant | kit de réparation de pneus et pompe, batterie de réserve, un fauteuil manuel léger en réserve, un siège de portage ou un drap solide |
-| mauvaise audition | piles pour l'appareil auditif, boîte de séchage, bloc-notes et marqueur, lampe de poche pour pouvoir lire sur les lèvres |
-| mauvaise vue | lunettes de réserve, canne supplémentaire, repères tactiles ou grandes lettres sur les boîtes et les conserves, radio à piles |
-| démence | objet familier, photos, bracelet ou carte avec nom et adresse, photo récente |
-| autisme ou surcharge sensorielle rapide | protection auditive, lunettes de soleil, aliments habituels, un objet familier, pictogrammes |
-| tout le monde | médicaments, matériel d'incontinence, papiers, liste avec la marque et le type de chaque aide technique |
-
-Mettez l'aide technique dont vous avez besoin pour quitter la maison toujours au même endroit, à côté de votre lit.
 
 Source : [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
 
@@ -81,7 +62,7 @@ Source : [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Hespe
 
 Suivez cet ordre. Porter est le dernier recours, car une chute dans l'escalier est dangereuse pour tout le monde.
 
-1. **Pas d'incendie, de fumée ni d'autre danger :** restez où vous êtes et attendez de l'aide.
+1. **Pas d'incendie, de fumée ni d'autre danger :** restez en haut. Faites apporter de l'eau, de la nourriture et des médicaments, même pendant plusieurs jours. Voir [Vivre en appartement](/fr/app/gids/wonen-in-een-appartement/). Si la personne doit finalement descendre, faites-le de jour, avec assez d'aidants et sans hâte.
 2. **Danger à cet étage :** allez avec un accompagnant dans un endroit sûr, comme un autre compartiment coupe-feu ou une pièce à la porte fermée, près de l'escalier. Envoyez quelqu'un vers les secours avec l'endroit exact.
 3. **La personne peut un peu marcher :** soutenez-la dans l'escalier.
 4. **Danger de mort immédiat et aucune aide en route :** portez.
@@ -124,7 +105,7 @@ Source : [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](ht
 4. Une batterie de réserve n'aide que si vous la rechargez à temps. Inscrivez-le dans votre agenda.
 5. Demandez à l'avance à votre fournisseur si vous pouvez recharger par la voiture ou une station électrique portable, et avec quel convertisseur. Ne bricolez pas les câbles vous-même : cela peut provoquer un incendie et détruire la commande.
 6. En cas de panne, réduisez la vitesse et l'éclairage, roulez à plat et restez près de chez vous.
-7. Demandez où tourne un groupe électrogène dans les environs et si vous pouvez y recharger. Voir [Lumière et énergie sans courant du réseau](/fr/app/gids/licht-en-energie/).
+7. Cherchez dans le voisinage un groupe électrogène ou une grande batterie et convenez d'heures fixes pour recharger. Voir [Lumière et énergie sans courant du réseau](/fr/app/gids/licht-en-energie/).
 
 Pousser sans batterie est possible : mettez les moteurs en roue libre. Ne le faites jamais sur une pente, car le fauteuil ne freine alors plus. Exercez-vous à l'avance avec vos aidants.
 
@@ -143,9 +124,7 @@ Source : [ADA National Network: Emergency Power Planning](https://adata.org/fact
 
 Une sirène, une voiture à haut-parleur ou un coup à la porte ne s'entend pas. Convenez de qui vient avertir la personne en se déplaçant, aussi la nuit, avec une clé et une lampe.
 
-**Si le réseau fonctionne,** l'app 112 BE permet de joindre un service de secours et de discuter par écrit sans parler. Installez-la à l'avance et indiquez que vous entendez mal.
-
-Source : [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [112.be: App 112 BE](https://112.be/nl/app) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Source : [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
 
 ## Mauvaise vue
 
@@ -229,3 +208,19 @@ Source : [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
 En cas de problème médical aigu, agissez comme pour toute autre personne. Appelez le 112. Si l'appel ne passe pas, allez à un hôpital ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas). Pour évacuer avec tout le quartier, voir [Évacuer](/fr/app/gids/evacuatie/).
 
 Source : [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](https://ehs.weill.cornell.edu/sites/default/files/evacphysicallyimpaired.pdf) · [UZ Leuven: Zorgen voor een persoon met dementie](https://www.uzleuven.be/nl/brochure/701833) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+
+## À préparer en plus
+
+| Pour qui | À préparer |
+| --- | --- |
+| marche difficile | canne ou rollator de réserve, chaussures solides, gants, un sifflet |
+| fauteuil roulant | kit de réparation de pneus et pompe, batterie de réserve, un fauteuil manuel léger en réserve, un siège de portage ou un drap solide |
+| mauvaise audition | piles pour l'appareil auditif, boîte de séchage, bloc-notes et marqueur, lampe de poche pour pouvoir lire sur les lèvres |
+| mauvaise vue | lunettes de réserve, canne supplémentaire, repères tactiles ou grandes lettres sur les boîtes et les conserves, radio à piles |
+| démence | objet familier, photos, bracelet ou carte avec nom et adresse, photo récente |
+| autisme ou surcharge sensorielle rapide | protection auditive, lunettes de soleil, aliments habituels, un objet familier, pictogrammes |
+| tout le monde | médicaments, matériel d'incontinence, papiers, liste avec la marque et le type de chaque aide technique |
+
+Mettez l'aide technique dont vous avez besoin pour quitter la maison toujours au même endroit, à côté de votre lit.
+
+Source : [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)

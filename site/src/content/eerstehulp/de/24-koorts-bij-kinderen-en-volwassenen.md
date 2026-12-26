@@ -1,7 +1,7 @@
 ---
 titel: Fieber bei Kindern und Erwachsenen
 volgorde: 24
-kort: "Fieber selbst ist meist nicht gefährlich. Lassen Sie die kranke Person ruhen und trinken und ziehen Sie sie leicht an. Achten Sie auf Alarmzeichen - benommen oder verwirrt, schnelles oder schweres Atmen, fleckige oder blaue Haut, Flecken, die sich mit einem Glas nicht wegdrücken lassen. Sehen Sie eines davon, rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Ruhen und trinken lassen, leicht kleiden. Benommen, verwirrt, Atemnot oder Flecken, die unter einem Glas bleiben: sofort zu medizinischer Hilfe."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +47,7 @@ Achten Sie vor allem darauf, wie krank jemand ist. Das sagt mehr als die Zahl au
 - sehr schnelles Atmen, Stöhnen oder Atempausen;
 - fleckige, graue oder blaue Haut oder blaue Lippen;
 - violettrote Flecken, die sich nicht wegdrücken lassen;
-- ein Krampfanfall (siehe Thema 19);
+- ein Krampfanfall (siehe [Epileptischer Anfall](/de/app/eerste-hulp/19-epileptische-aanval/));
 - fühlt sich ungewöhnlich kalt an.
 
 **Zeichen einer Hirnhautentzündung**
@@ -57,7 +59,6 @@ Achten Sie vor allem darauf, wie krank jemand ist. Das sagt mehr als die Zahl au
 - manchmal rote oder violette Flecken auf der Haut.
 
 Quelle: [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Hirnhautentzündung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
 
 ## Was tun
 
@@ -81,32 +82,34 @@ Quelle: [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be
 ### Bei einem Alarmzeichen
 
 1. Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn. Sagen Sie, dass Sie an eine Sepsis oder Hirnhautentzündung denken.
-2. Lassen Sie die kranke Person so liegen, wie sie es am besten verträgt. Ist sie bewusstlos und atmet normal, bringen Sie sie in die stabile Seitenlage (siehe Thema 5).
+2. Lassen Sie die kranke Person so liegen, wie sie es am besten verträgt. Ist sie bewusstlos und atmet normal, bringen Sie sie in die stabile Seitenlage (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 3. Halten Sie sie warm, wenn sie sich kalt anfühlt.
 4. Halten Sie sie bei Verdacht auf Hirnhautentzündung von anderen getrennt. Waschen Sie sich die Hände und tragen Sie Handschuhe.
 5. Kontrollieren Sie jede Minute Bewusstsein und Atmung.
 
 Quelle: [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Hirnhautentzündung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Bei einem Alarmzeichen zählt jede Stunde. Suchen Sie selbst einen Transport zu einem Krankenhaus oder einer Hilfsstelle, wenn kein Rettungswagen kommt.
 - Notieren Sie jede Stunde Temperatur, Atmung, Trinken, Wasserlassen und wie klar die kranke Person ist.
+- Trinken: Ein Erwachsener braucht mindestens 2 Liter pro Tag und uriniert dann 3- bis 4-mal am Tag. Trinkt er schlecht, geben Sie alle 5 bis 10 Minuten einen Schluck.
+- Essen: Suppe, Brei oder Milch, in kleinen Portionen über den Tag verteilt.
+- Kann sich die kranke Person nicht selbst umdrehen, helfen Sie ihr oft am Tag, die Lage zu wechseln. Das beugt Druckgeschwüren und Lungenentzündung vor. Siehe [Kranke oder Verletzte zu Hause pflegen](/de/app/gids/thuis-verzorgen/).
+- Fieber mit Husten und schneller, flacher Atmung deutet auf eine Lungenentzündung hin. Suchen Sie dann medizinische Hilfe.
 - Bei älteren Menschen ist Verwirrtheit manchmal das einzige Zeichen einer schweren Infektion. Fieber kann bei ihnen fehlen, und eine Temperatur unter 36 °C kann ebenfalls auf eine Sepsis hindeuten.
 - Sepsis kommt häufiger vor bei Menschen über 65 Jahren, Babys unter 1 Jahr, Schwangeren und Frauen kurz nach der Geburt, Menschen mit geschwächter Abwehr, Diabetes, einer Wunde oder einer kürzlichen Operation. Holen Sie bei ihnen schneller Hilfe.
-- Kommt das Fieber nach großer Hitze oder Anstrengung, denken Sie an einen Hitzschlag. Der wird anders behandelt: sofort kühlen (siehe Thema 11).
-- Trinkt die kranke Person zu wenig, siehe Thema 23.
+- Kommt das Fieber nach großer Hitze oder Anstrengung, denken Sie an einen Hitzschlag. Der wird anders behandelt: sofort kühlen (siehe [Überhitzung und Hitzschlag](/de/app/eerste-hulp/11-oververhitting-en-hitteslag/)).
+- Trinkt die kranke Person zu wenig, siehe [Durchfall, Erbrechen und Austrocknung](/de/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
 
-Quelle: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Hirnhautentzündung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking)
-
+Quelle: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Hirnhautentzündung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Rufen Sie 112 an, wenn
 
 - die kranke Person eines der Alarmzeichen oben hat;
 - Flecken nicht verschwinden, wenn Sie mit einem Glas darauf drücken;
 - sich ihr Zustand schnell verschlechtert oder sie weniger bei Bewusstsein ist;
-- ein Kind zum ersten Mal einen Fieberkrampf hat (siehe Thema 19).
+- ein Kind zum ersten Mal einen Fieberkrampf hat (siehe [Epileptischer Anfall](/de/app/eerste-hulp/19-epileptische-aanval/)).
 
 Gehen Sie zu einem Arzt, wenn:
 
@@ -118,12 +121,10 @@ Gehen Sie zu einem Arzt, wenn:
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Sagen Sie der Person, die Hilfe holt, welches Alarmzeichen Sie gesehen haben und um wie viel Uhr.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Sepsis](https://www.gezondheidenwetenschap.be/richtlijnen/sepsis) · [Gezondheid en Wetenschap: Hirnhautentzündung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking) · [Gezondheid en Wetenschap: Fieber](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts) · [Gezondheid en Wetenschap: Fieberkrämpfe](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

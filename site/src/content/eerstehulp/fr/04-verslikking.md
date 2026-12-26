@@ -1,9 +1,9 @@
 ---
 titel: Étouffement
 volgorde: 4
-kort: "Si quelqu'un ne peut plus tousser, parler ou respirer : donnez 5 tapes dans le dos, puis 5 compressions abdominales (chez un bébé, 5 compressions thoraciques), et alternez."
+kort: "La personne tousse encore : laissez-la tousser. Sinon : 5 claques dans le dos, puis 5 compressions abdominales (bébé, femme enceinte : thoraciques). Répétez."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'étouffement"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking
@@ -22,7 +22,7 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -42,8 +42,6 @@ L'étouffement se produit le plus souvent pendant un repas. Demandez : "Vous vou
 - Elle porte une ou deux mains à la gorge et panique.
 - La tête peut devenir rouge ou bleue. Les lèvres, les oreilles, les doigts et les orteils deviennent bleuâtres.
 - La conscience peut disparaître progressivement.
-
-Sont plus à risque : les jeunes enfants, les personnes âgées, les personnes dont la conscience est diminuée ou qui ont une affection qui perturbe la déglutition et la toux (comme après un AVC, en cas de Parkinson, de paralysie cérébrale ou de démence), les personnes sous l'influence de l'alcool ou de drogues et les personnes qui ont une mauvaise dentition.
 
 Source : [Gezondheid en Wetenschap : Étouffement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [VRT NWS : la Croix-Rouge sur l'étouffement](https://www.vrt.be/vrtnws/nl/2026/09/23/rode-kruis-eerste-hulp-bij-iemand-die-stikt-heimlich/)
 
@@ -92,8 +90,8 @@ Chez un bébé, faites des compressions thoraciques, pas des compressions abdomi
 ### Si la victime perd connaissance
 
 1. Allongez prudemment la victime sur le sol.
-2. Appelez le 112 ou faites appeler si ce n'est pas encore fait. Faites chercher un DEA s'il y en a un à proximité. Si l'appel ne passe pas, voir Appelez le 112 si et le sujet 2.
-3. Commencez immédiatement la réanimation, avec compressions thoraciques et insufflations (voir le sujet 2). Les compressions augmentent la pression dans les voies respiratoires et peuvent déloger l'objet. Continuez, même si l'objet ne se déloge pas, jusqu'à l'arrivée des services de secours.
+2. Appelez le 112 ou faites appeler si ce n'est pas encore fait. Faites chercher un DEA s'il y en a un à proximité. Si l'appel ne passe pas, voir Appelez le 112 si et [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/).
+3. Commencez immédiatement la réanimation, avec compressions thoraciques et insufflations (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)). Les compressions augmentent la pression dans les voies respiratoires et peuvent déloger l'objet. Continuez, même si l'objet ne se déloge pas, jusqu'à l'arrivée des services de secours.
 4. Chez un bébé : donnez des insufflations et des compressions thoraciques comme pour la réanimation d'un bébé.
 5. Si vous voyez l'objet dans la bouche, retirez-le délicatement.
 
@@ -106,6 +104,7 @@ Source : [Gezondheid en Wetenschap : Étouffement](https://www.gezondheidenweten
 - Si l'objet est délogé et que la personne respire à nouveau normalement, restez auprès d'elle et surveillez sa respiration. Après des compressions abdominales, il peut y avoir des lésions internes, et un fragment de l'objet peut se trouver dans les poumons et causer des troubles plus tard.
 - Faites examiner la personne par un médecin dès que possible, même si le problème semble résolu. Vous vérifiez ainsi que l'objet ou les manœuvres n'ont pas causé de lésion.
 - Pendant les heures et les jours qui suivent, soyez attentif à une toux persistante, à des difficultés à avaler ou à la sensation qu'il y a encore quelque chose dans la gorge. Ce sont des raisons de consulter quand même un médecin.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [Gezondheid en Wetenschap : Étouffement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking)
 
@@ -119,9 +118,8 @@ Consultez aussi un médecin si la victime continue à tousser, a du mal à avale
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Si un enfant s'étouffe gravement, restez auprès de l'enfant et ne partez pas vous-même chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Étouffement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [Croix-Rouge de Belgique : mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021 : Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

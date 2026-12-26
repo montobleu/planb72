@@ -2,24 +2,18 @@
 titel: "Psychische Widerstandskraft und psychologische Erste Hilfe"
 module: gezondheid
 volgorde: 1
-kort: "Wie Sie vor, während und nach einer Notsituation mit Stress und Angst umgehen, wie Sie jemandem vor Ort mit psychologischer Erster Hilfe beistehen, wie Sie Kinder beruhigen, wie Sie schlafen und einen Tagesrhythmus beibehalten und wohin Sie sich nach der Krise wenden können."
+kort: "Wie Sie jemandem vor Ort mit psychologischer Erster Hilfe beistehen, wer sofort mehr Hilfe braucht, was Sie an sich selbst bemerken können, wie Sie lange Tage ohne Strom überstehen und wie Sie mit Verlust umgehen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
     url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "Nationales Krisenzentrum: Sprechen Sie darüber"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber"
-  - naam: "Nationales Krisenzentrum: Mein eigener Notfallplan (ausfüllbar)"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/MeinNotfallplan_PDF.pdf"
-  - naam: "Nationales Krisenzentrum: Ein Notfallpaket zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Denk vooruit: Informationsheft Bereid je voor op een noodsituatie"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
   - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
     url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "FÖD Wirtschaft: Fragen von Familien zur Stromknappheit"
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
   - naam: "WHO, War Trauma Foundation und World Vision International: Psychological first aid, guide for field workers (2011)"
     url: "https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf"
   - naam: "WHO: Publikationsseite Psychological first aid"
@@ -34,69 +28,33 @@ bronnen:
     url: "https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf"
   - naam: "Gezondheid en Wetenschap: Erste Hilfe bei einem erschütternden Ereignis"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis"
-  - naam: "Gezondheid en Wetenschap: Erste Hilfe bei Suizidgedanken"
-    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten"
-  - naam: "Gezondheid en Wetenschap: Erste Hilfe bei Trauer"
-    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
   - naam: "Gezondheid en Wetenschap: Erste Hilfe bei einer Panikattacke"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval"
+  - naam: "Nationales Krisenzentrum: Ein Notfallpaket zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
+  - naam: "Gezondheid en Wetenschap: Erste Hilfe bei Suizidgedanken"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten"
   - naam: "112.be: Häufig gestellte Fragen"
     url: "https://112.be/de/haeufig-gestellte-fragen"
-  - naam: "FÖD Wirtschaft: Fragen von Familien zur Stromknappheit"
-    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
-  - naam: "Ready.gov: Extreme Heat (Tipps für Familien)"
-    url: "https://www.ready.gov/heat"
-  - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
-    url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
-vertaling: machine
-origineel_datum: "2026-11-18"
+  - naam: "Denk vooruit: Informationsheft Bereid je voor op een noodsituatie"
+    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
+  - naam: "MCF (Schweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Gezondheid en Wetenschap: Erste Hilfe bei Trauer"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
+  - naam: "Nationales Krisenzentrum: Sprechen Sie darüber"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber"
+  - naam: "Nationales Krisenzentrum: Mein eigener Notfallplan (ausfüllbar)"
+    url: "https://krisenzentrum.be/sites/default/files/documents/files/MeinNotfallplan_PDF.pdf"
 ---
-
-Über Notsituationen und Risiken nachzudenken, kann Stress, Sorgen und Angst auslösen. Das ist normal. Eine gute Vorbereitung hilft praktisch und gibt Ruhe: Wer weiß, was zu tun ist, fühlt sich weniger machtlos und weniger ängstlich.
 
 Während einer Katastrophe funktionieren Telefon und Internet möglicherweise nicht. Psychische Unterstützung ist dann das, was Menschen vor Ort füreinander tun: psychologische Erste Hilfe. Die Hilfetelefone stehen ganz unten, für die Zeit nach der Krise.
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [FÖD Wirtschaft: Fragen von Familien zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Was Sie an sich selbst bemerken können
-
-Diese Reaktionen auf eine Krise, während und danach, kommen häufig vor:
-
-- Körperliche Beschwerden: Zittern, Kopfschmerzen, große Müdigkeit, Appetitlosigkeit, Schmerzen.
-- Weinen, Traurigkeit, Niedergeschlagenheit, Trauer.
-- Angst, auf der Hut oder schreckhaft sein, befürchten, dass etwas sehr Schlimmes passieren wird.
-- Schlaflosigkeit und Albträume.
-- Reizbarkeit und Wut.
-- Schuld und Scham, zum Beispiel weil Sie überlebt haben oder anderen nicht helfen oder sie nicht retten konnten.
-- Verwirrt sein, emotional abgestumpft, sich unwirklich oder benommen fühlen.
-
-Unerwartete Reaktionen von Körper und Geist sind normal. Manche Menschen sind nur leicht oder gar nicht aufgewühlt. Die meisten Menschen erholen sich gut, vor allem wenn ihre Grundbedürfnisse wieder gedeckt sind und sie Unterstützung von den Menschen um sie herum erhalten. Der weitaus größte Teil übersteht eine Katastrophe ohne professionelle Hilfe.
-
-Quelle: [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Impact: Leitlinie psychosoziale Hilfe bei Katastrophen und Krisen](https://arq.org/sites/default/files/2022-09/Richtlijn%20-%20Psychosociale%20hulp%20bij%20rampen%20en%20crises%20%28herziene%20uitgave%29.pdf)
-
-## Was vor, während und nach einer Notsituation hilft
-
-- Sprechen Sie über Ihre Gefühle und Probleme mit Familie, Freunden, Ihrem Hausarzt oder jemandem, dem Sie vertrauen. Das Gefühl, mit seinen Ängsten nicht allein zu sein, kann schon helfen. Gemeinsam verarbeitet man besser als allein: Suchen Sie Kontakt zu Menschen, die dasselbe erlebt haben.
-- Denken Sie in kleinen, machbaren Schritten. Behalten Sie tägliche Routinen bei und machen Sie einen Plan für den Tag. Schauen Sie nach einer Katastrophe nicht nur auf den Schaden, sondern planen und besprechen Sie gemeinsam die nächsten Schritte.
-- Schlafen Sie möglichst ausreichend, aber nicht den ganzen Tag. Trinken Sie genug und essen Sie regelmäßig und gesund. Bewegen Sie sich und gehen Sie nach Möglichkeit nach draußen.
-- Atmen Sie ruhig und tief, wenn die Anspannung steigt. Machen Sie Pausen und nehmen Sie sich Zeit zum Ausruhen. Suchen Sie Ablenkung und Entspannung: lesen, Musik hören, spazieren gehen, singen, beten oder mit Kindern spielen.
-- Verfolgen Sie nicht mehr Nachrichten und soziale Medien als nötig, und zwar zu festen Zeiten.
-- Helfen Sie anderen auf sichere Weise, zum Beispiel indem Sie zuhören oder ihnen helfen, sich vorzubereiten. Das gibt das Gefühl, etwas Sinnvolles zu tun, sodass Sie sich weniger hilflos fühlen.
-- Suchen Sie professionelle Hilfe, wenn Sie starke Angst haben. Halten Schlaflosigkeit und Albträume an, siehe Wann Sie später mehr Hilfe suchen.
-
-**Vermeiden Sie** Drogen, Rauchen und Alkohol, ständiges Arbeiten ohne Ruhe, sich von Angehörigen abzusondern, die Grundhygiene zu vernachlässigen, und Gewalt.
-
-Zum warmen Schlafen ohne Heizung siehe den Leitfaden zu Wärme und Kühle.
-
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf)
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [FÖD Wirtschaft: Fragen von Familien zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [WHO, War Trauma Foundation und World Vision International: Psychological first aid, guide for field workers (2011)](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
 
 ## Psychologische Erste Hilfe vor Ort
 
-Psychologische Erste Hilfe ist eine menschliche, unterstützende Reaktion auf jemanden, der leidet und Unterstützung brauchen kann. Jeder kann sie leisten, auch gewöhnliche Bürger. Sie ist keine professionelle Beratung und erfordert keine ausführliche Besprechung dessen, was geschehen ist. Meist geht es um den ersten Kontakt, während oder kurz nach dem Ereignis, überall dort, wo es sicher genug ist. Oft ist es ein einziges Gespräch von 30 bis 60 Minuten.
-
-Die Grundlage ist hinschauen, zuhören und verbinden. Die Erholung stützt sich auf Sicherheit, Ruhe, Selbstwirksamkeit (daran glauben, dass man es selbst und gemeinsam bewältigen kann), Verbundenheit und Hoffnung. Helfen Sie möglichst gemeinsam mit anderen, etwa einer Nachbarschaftsgruppe: Wer allein handelt, kann sich selbst in Gefahr bringen. Folgen Sie den Anweisungen der Behörden und behindern Sie die Rettungsarbeiten nicht.
+Das kann jeder, auch ohne Ausbildung. Fragen Sie niemanden über das Geschehene aus. Oft reicht ein einziges Gespräch von 30 bis 60 Minuten, während oder kurz nach dem Ereignis, wo es sicher ist. Helfen Sie möglichst gemeinsam mit anderen: Wer allein handelt, kann sich selbst in Gefahr bringen.
 
 **1. Sorgen Sie für Sicherheit**
 
@@ -134,7 +92,6 @@ Die Grundlage ist hinschauen, zuhören und verbinden. Die Erholung stützt sich 
 - Holen Sie zum Beispiel jemanden, der bei der Person bleiben kann, sorgen Sie dafür, dass die Kinder abgeholt werden, helfen Sie beim Transport an einen sicheren Ort, oder warten Sie bei ihr, bis mehr Hilfe da ist.
 - Lassen Sie die Person kleine Dinge selbst tun und selbst entscheiden, wo das möglich ist.
 - Geben Sie nur Informationen weiter, die Sie haben, und sagen Sie, was Sie nicht wissen und woher Ihre Informationen stammen. Halten Sie es einfach und geben Sie es am besten einer Gruppe gleichzeitig. Sagen Sie, ob und wann Sie mit Neuigkeiten zurückkommen, und kommen Sie dann auch zurück.
-- Sorgen Sie dafür, dass schutzbedürftige Menschen nicht übersehen werden.
 
 **4. Bleiben Sie zusammen**
 
@@ -177,42 +134,44 @@ Manche Menschen brauchen sofort mehr Hilfe als psychologische Erste Hilfe: wer s
 
 Quelle: [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [IFRC: A Guide to Psychological First Aid](https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf) · [Gezondheid en Wetenschap: Erste Hilfe bei Suizidgedanken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Familien zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
 
-## Kinder vor, während und nach einer Notsituation
+## Was Sie an sich selbst bemerken können
 
-Kinder merken schnell, dass etwas los ist, und verdienen besondere Aufmerksamkeit. Es geht ihnen besser, wenn ein stabiler, ruhiger Erwachsener bei ihnen ist.
+Diese Reaktionen auf eine Krise, während und danach, kommen häufig vor:
 
-**Mit Kindern sprechen**
+- Körperliche Beschwerden: Zittern, Kopfschmerzen, große Müdigkeit, Appetitlosigkeit, Schmerzen.
+- Weinen, Traurigkeit, Niedergeschlagenheit, Trauer.
+- Angst, auf der Hut oder schreckhaft sein, befürchten, dass etwas sehr Schlimmes passieren wird.
+- Schlaflosigkeit und Albträume.
+- Reizbarkeit und Wut.
+- Schuld und Scham, zum Beispiel weil Sie überlebt haben oder anderen nicht helfen oder sie nicht retten konnten.
+- Verwirrt sein, emotional abgestumpft, sich unwirklich oder benommen fühlen.
 
-- Sorgen Sie zuerst für eine ruhige Atmosphäre: Kinder spüren, was Erwachsene fühlen.
-- Nehmen Sie ihre Fragen und Sorgen ernst. Sagen Sie, dass es normal ist, Angst zu haben, traurig, wütend oder unsicher zu sein. Sind Sie selbst mitgenommen, erklären Sie, warum.
-- Antworten Sie ehrlich, einfach und eher kurz, angepasst an ihr Alter, ohne unnötige Details. Wissen Sie etwas nicht, sagen Sie das.
-- Drängen Sie kein Gespräch auf. Manche Kinder drücken sich besser durch Zeichnen oder im Spiel aus. Nachspielen, was geschehen ist, ist normal, solange es sicher bleibt.
-- Geben Sie positive Botschaften: Wir passen auf dich auf, wir sind für dich da, wir sind gut vorbereitet. Erklären Sie, an wen sie sich wenden können.
-- Behalten Sie die tägliche Routine so weit wie möglich bei: Vertraute Gewohnheiten geben Halt.
-- Im Voraus: Üben Sie einfache Sicherheitsregeln spielerisch. Beziehen Sie Kinder in das Notfallpaket ein und lassen Sie sie ein Kuscheltier dafür auswählen.
+Unerwartete Reaktionen von Körper und Geist sind normal. Manche Menschen sind nur leicht oder gar nicht aufgewühlt. Die meisten Menschen erholen sich gut, vor allem wenn ihre Grundbedürfnisse wieder gedeckt sind und sie Unterstützung von den Menschen um sie herum erhalten. Der weitaus größte Teil übersteht eine Katastrophe ohne professionelle Hilfe.
 
-**Was Sie beobachten und tun können**
+Quelle: [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Impact: Leitlinie psychosoziale Hilfe bei Katastrophen und Krisen](https://arq.org/sites/default/files/2022-09/Richtlijn%20-%20Psychosociale%20hulp%20bij%20rampen%20en%20crises%20%28herziene%20uitgave%29.pdf)
 
-Jedes Kind reagiert anders: manche zunächst gar nicht auffällig, andere mit Konzentrationsproblemen, Albträumen, Angst oder Reizbarkeit. Zeigen Sie Verständnis.
+## Die Tage überstehen
 
-| Alter | Mögliche Reaktionen | Was Sie tun |
-| --- | --- | --- |
-| Babys | | warm und sicher halten; von Lärm und Chaos fernhalten; kuscheln; möglichst feste Essens- und Schlafzeiten |
-| Kleine Kinder | Rückfall in früheres Verhalten wie Bettnässen oder Daumenlutschen; Klammern; immer wieder dasselbe Spiel über das Ereignis | oft wiederholen, dass sie in Sicherheit sind; erklären, dass es nicht ihre Schuld ist; nah bei sich bleiben lassen; geduldig sein bei Rückfällen |
-| Schulkinder | glauben, dass sie schuld sind; neue Ängste; sich allein fühlen; damit beschäftigt sein, Menschen zu retten | erklären, was geschehen ist und was jetzt geschieht; zuhören, ohne zu urteilen |
-| Jugendliche | nichts fühlen; sich von Freunden abgesondert fühlen; Risikoverhalten | Trauer zulassen und nicht erwarten, dass sie tapfer sind; klare Regeln; besprechen, wie sie Gefahren vermeiden; Gelegenheiten geben zu helfen |
+- **Machen Sie jeden Abend einen Plan für morgen, auf Papier:** feste Zeiten zum Aufstehen, Essen und Schlafen, eine machbare Aufgabe und etwas, das Sie gemeinsam tun.
+- Sprechen Sie über Ihre Gefühle mit Familie, Freunden, Nachbarn oder jemandem, dem Sie vertrauen. Suchen Sie Kontakt zu Menschen, die dasselbe erleben.
+- Schlafen Sie möglichst ausreichend, aber nicht den ganzen Tag. Trinken Sie genug und essen Sie regelmäßig und gesund. Bewegen Sie sich und gehen Sie nach Möglichkeit nach draußen.
+- Atmen Sie ruhig und tief, wenn die Anspannung steigt. Machen Sie Pausen und nehmen Sie sich Zeit zum Ausruhen. Suchen Sie Ablenkung und Entspannung: lesen, Musik hören, spazieren gehen, singen, beten oder mit Kindern spielen.
+- Verfolgen Sie nicht mehr Nachrichten und soziale Medien als nötig, und zwar zu festen Zeiten.
+- Helfen Sie anderen auf sichere Weise, zum Beispiel indem Sie zuhören oder ihnen helfen, sich vorzubereiten. Das gibt das Gefühl, etwas Sinnvolles zu tun, sodass Sie sich weniger hilflos fühlen.
 
-**Schützen.** Lassen Sie Kinder bei ihren Bezugspersonen. Schützen Sie sie vor grausamen Bildern, beunruhigenden Geschichten, den Medien und Menschen, die sie interviewen wollen.
+**Vermeiden Sie** Drogen, Rauchen und Alkohol, ständiges Arbeiten ohne Ruhe, sich von Angehörigen abzusondern, die Grundhygiene zu vernachlässigen, und Gewalt.
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf)
+Ideen ohne Strom stehen in [Spiele und Beschäftigung](/de/app/gids/spelletjes-en-bezigheid/). Schlechter Schlaf wegen Kälte: siehe [Warm bleiben ohne Heizung](/de/app/gids/warmte-en-koelte/).
 
-## Menschen mit einer Behinderung, Demenz oder einer psychischen Erkrankung
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf)
 
-- Menschen mit schweren psychischen Erkrankungen, gebrechliche ältere Menschen, Schwangere und Menschen mit Seh- oder Hörproblemen können zusätzliche Hilfe brauchen. Helfen Sie ihnen an einen sicheren Ort, fragen Sie nach ihrer Erkrankung und ihren Medikamenten, und bleiben Sie bei ihnen oder sorgen Sie dafür, dass jemand anderes bei ihnen bleibt.
-- Bei Demenz: Lassen Sie die Person nicht allein; auch wer normalerweise nicht wegläuft, kann das in einer unbekannten Umgebung tun. Nehmen Sie einen vertrauten Gegenstand mit, etwa ein Kissen oder eine Decke. Suchen Sie in der Notunterkunft eine ruhige Ecke, weg von den Ausgängen. Reagieren Sie bei Unruhe auf das Gefühl, das die Person ausdrückt.
-- Für Menschen, die mit einer unbekannten oder chaotischen Umgebung Mühe haben: ein Kopfhörer, der Geräusche dämpft, ein kleines Pop-up-Zelt oder Laken, um Reize zu verringern, vertraute Snacks, aufgeladene Geräte mit Videos und Beschäftigungen.
+## Kinder und Menschen, die mehr Unterstützung brauchen
 
-Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
+Kindern geht es besser, wenn ein stabiler, ruhiger Erwachsener bei ihnen ist. Lassen Sie sie bei ihren Betreuungspersonen und behalten Sie die täglichen Gewohnheiten bei. Antworten Sie ehrlich und kurz auf ihre Fragen. Was Sie je nach Alter sagen und tun, steht in [Kinder beruhigen und Struktur geben](/de/app/gids/kinderen-geruststellen/).
+
+Zu Demenz, Autismus und Reizüberflutung siehe [Ältere Menschen und Menschen mit Behinderung](/de/app/gids/ouderen-en-beperking/). Fragen Sie bei jemandem mit einer psychischen Erkrankung, welche Medikamente die Person nimmt. Plötzliches Absetzen kann gefährlich sein, siehe [Medikamente und Pflege](/de/app/gids/medicatie-en-zorg/).
+
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [WHO, War Trauma Foundation und World Vision International: Psychological first aid, guide for field workers (2011)](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
 
 ## Trauer und Verlust
 
@@ -222,13 +181,12 @@ Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) 
 - Kleine Aufmerksamkeiten können Halt geben, etwa eine Schüssel Suppe. Fragen Sie, was Sie tun können, und halten Sie Ihre Versprechen.
 - Will jemand nicht sprechen, respektieren Sie das, bleiben Sie aber in Kontakt. Ermutigen Sie die Person, mit Menschen zu sprechen, die ihr nahestehen. Melden Sie sich nach einigen Wochen und Monaten wieder: Die Unterstützung aus dem Umfeld nimmt dann ab, während Betroffene sie noch brauchen.
 - Kleine Kinder verstehen noch nicht immer, dass jemand, der stirbt, nicht zurückkommt, und können sich selbst die Schuld geben. Erklären Sie, dass es nicht ihre Schuld ist.
-- Haben Sie nach einer Katastrophe jemanden aus den Augen verloren, kann der Dienst Restoring Family Links von Rode Kruis-Vlaanderen bei der Suche helfen (siehe den Leitfaden zur Evakuierung).
+- Vermissen Sie jemanden, siehe [Vermisst und wiederfinden](/de/app/gids/vermist-en-herenigen/). Ist jemand gestorben, siehe [Todesfall in einer Krise](/de/app/gids/overlijden-in-een-crisis/).
 
-Quelle: [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [IFRC: A Guide to Psychological First Aid](https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf) · [Gezondheid en Wetenschap: Erste Hilfe bei Trauer](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [Rode Kruis-Vlaanderen: Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Impact: Leitlinie psychosoziale Hilfe bei Katastrophen und Krisen](https://arq.org/sites/default/files/2022-09/Richtlijn%20-%20Psychosociale%20hulp%20bij%20rampen%20en%20crises%20%28herziene%20uitgave%29.pdf) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
+Quelle: [WHO, War Trauma Foundation und World Vision International: Psychological first aid, guide for field workers (2011)](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [IFRC Reference Centre for Psychosocial Support: A Guide to Psychological First Aid (2018)](https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf) · [Gezondheid en Wetenschap: Erste Hilfe bei Trauer](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [Rode Kruis-Vlaanderen: Broschüre Wie gehen Sie mit einem erschütternden Ereignis um?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Impact (Arq): Multidisziplinäre Leitlinie psychosoziale Hilfe bei Katastrophen und Krisen (2014)](https://arq.org/sites/default/files/2022-09/Richtlijn%20-%20Psychosociale%20hulp%20bij%20rampen%20en%20crises%20%28herziene%20uitgave%29.pdf)
 
 ## Für sich selbst sorgen, wenn Sie anderen helfen
 
-- Überlegen Sie ehrlich, ob Sie bereit sind zu helfen, angesichts Ihrer eigenen Gesundheit und Sorgen.
 - Nehmen Sie sich Zeit zum Essen, Ausruhen und Entspannen, auch wenn es nur kurz ist. Teilen Sie die Arbeit auf, arbeiten Sie in Schichten und ruhen Sie sich regelmäßig aus.
 - Sie sind nicht dafür verantwortlich, alle Probleme zu lösen. Helfen Sie Menschen, sich selbst zu helfen.
 - Schränken Sie Alkohol, Koffein und Nikotin ein.
@@ -239,11 +197,9 @@ Quelle: [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uplo
 
 ## Wann Sie später mehr Hilfe suchen
 
-- Grübeln Sie weiter oder brauchen Sie ein Gespräch, zögern Sie nicht, Hilfe zu suchen.
 - Haben Sie nach der Katastrophe beunruhigende Gedanken oder Erinnerungen, sind Sie sehr nervös oder traurig, schlafen Sie schlecht oder trinken Sie viel Alkohol oder nehmen Sie Drogen, suchen Sie Unterstützung bei jemandem, dem Sie vertrauen. Dauern die Beschwerden länger als einen Monat, wenden Sie sich an eine medizinische Fachperson.
 - Menschen mit schweren oder lang anhaltenden Stressreaktionen können mehr Unterstützung brauchen als psychologische Erste Hilfe, vor allem wenn sie im Alltag nicht mehr zurechtkommen oder eine Gefahr für sich selbst oder andere sind.
 - Bleiben die Reaktionen auf einen Verlust etwa sechs Monate später unverändert, kann es sich um anhaltende Trauer handeln, und spezialisierte Hilfe ist angezeigt.
-- Machen Sie sich große Sorgen um Ihr Kind, holen Sie Rat beim Kinderarzt oder bei einer Fachkraft ein.
 
 Quelle: [Nationales Krisenzentrum: Sprechen Sie darüber](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [IFRC: A Guide to Psychological First Aid](https://mhpsshub.org/wp-content/uploads/2019/05/PFA-Guide-low-res.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
 

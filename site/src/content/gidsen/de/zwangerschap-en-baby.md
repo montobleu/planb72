@@ -5,6 +5,8 @@ volgorde: 5
 kort: "Schwanger in einer Krise, ein Geburtsplan ohne Netz, Warnzeichen bei Mutter und Baby, Pflege nach der Geburt, ein Neugeborenes auf der nackten Haut warm halten, sicher schlafen und Windeln ohne Geschäft."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "CDC: Urgent Maternal Warning Signs"
     url: "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
@@ -32,8 +34,6 @@ bronnen:
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_03.pdf"
   - naam: "Leefmilieu Brussel: Wasbare luiers"
     url: "https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Eine Schwangerschaft wartet nicht auf das Ende einer Krise. Mit einem Plan, einer Liste der Warnzeichen und genug Wärme für das Baby fangen Sie viel auf. Beginnt die Geburt und ist keine Fachkraft da, gehen Sie sofort zu [Geburt ohne medizinische Fachkraft](/de/app/eerste-hulp/26-noodbevalling/). Zum Stillen und zur Flasche siehe [Babynahrung in der Not](/de/app/gids/babyvoeding-in-nood/).
@@ -60,26 +60,7 @@ Rufen Sie die 112 an. Gelingt das nicht, lassen Sie sich in ein Krankenhaus brin
 
 Quelle: [CDC: Urgent Maternal Warning Signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75084)
 
-## Sich vorbereiten
-
-**Machen Sie einen Geburtsplan auf Papier,** zusammen mit Ihrer Hebamme oder Ihrem Arzt:
-
-1. Wo entbinden Sie? Wählen Sie einen ersten und einen zweiten Ort, falls Straßen gesperrt sind.
-2. Wie kommen Sie hin, mit welchem Auto und welchem Kraftstoff? Wer fährt, und wer, wenn diese Person nicht da ist?
-3. Wer kommt mit, und wer kümmert sich um andere Kinder?
-4. Welche Hebamme, welcher Arzt oder welche Pflegekraft wohnt in Gehweite? Lernen Sie sich vorher kennen.
-5. Wann brechen Sie auf? Ist der Weg lang oder droht Unwetter, fragen Sie, ob Sie in den letzten Wochen näher am Krankenhaus wohnen können.
-
-**Legen Sie ab 7 Monaten bereit, in einer Tasche:**
-
-- Ihre Schwangerschaftsunterlagen auf Papier: Blutgruppe, errechneter Termin, Krankheiten, Arzneimittel, frühere Geburten
-- saubere Kleidung für Sie, und 10 große Binden
-- saubere Tücher und Handtücher: für das Bett, zum Abtrocknen und zum Einwickeln des Babys
-- 2 Mützchen, Babykleidung, eine Decke und 20 Windeln
-- Wasser und Essen für Sie und Ihre Begleitung
-- eine Lampe, und Ihre Arzneimittel
-
-**Sorgen Sie für sich selbst**
+## Gesund bleiben während der Schwangerschaft
 
 - Trinken Sie genug sicheres Wasser und essen Sie abwechslungsreich. Eine Schwangere hat Vorrang, wenn Essen oder Wasser knapp ist.
 - Meiden Sie Rohmilch, rohes Fleisch, rohen Fisch und rohe Eier. Erhitzen Sie Essen durch und durch.
@@ -207,3 +188,24 @@ Quelle: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.af
 **Haut:** Wechseln Sie, sobald die Windel nass oder schmutzig ist, waschen Sie mit Wasser, tupfen Sie trocken und lassen Sie den Po täglich eine Weile an der Luft. Haben Sie wenige Windeln, lassen Sie das Baby öfter ohne auf einem doppelten Tuch liegen, in einem warmen Zimmer.
 
 Quelle: [Leefmilieu Brussel: Wasbare luiers](https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
+
+## Vorab: Geburtsplan und Tasche
+
+**Machen Sie einen Geburtsplan auf Papier,** zusammen mit Ihrer Hebamme oder Ihrem Arzt:
+
+1. Wo entbinden Sie? Wählen Sie einen ersten und einen zweiten Ort, falls Straßen gesperrt sind.
+2. Wie kommen Sie hin, mit welchem Auto und welchem Kraftstoff? Wer fährt, und wer, wenn diese Person nicht da ist?
+3. Wer kommt mit, und wer kümmert sich um andere Kinder?
+4. Welche Hebamme, welcher Arzt oder welche Pflegekraft wohnt in Gehweite? Lernen Sie sich vorher kennen.
+5. Wann brechen Sie auf? Ist der Weg lang oder droht Unwetter, fragen Sie, ob Sie in den letzten Wochen näher am Krankenhaus wohnen können.
+
+**Legen Sie ab 7 Monaten bereit, in einer Tasche:**
+
+- Ihre Schwangerschaftsunterlagen auf Papier: Blutgruppe, errechneter Termin, Krankheiten, Arzneimittel, frühere Geburten
+- saubere Kleidung für Sie, und 10 große Binden
+- saubere Tücher und Handtücher: für das Bett, zum Abtrocknen und zum Einwickeln des Babys
+- 2 Mützchen, Babykleidung, eine Decke und 20 Windeln
+- Wasser und Essen für Sie und Ihre Begleitung
+- eine Lampe, und Ihre Arzneimittel
+
+Quelle: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [CDC: Pregnancy and postpartum in an emergency](https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html)

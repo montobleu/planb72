@@ -2,130 +2,98 @@
 titel: "Médicaments et soins en situation d'urgence"
 module: gezondheid
 volgorde: 2
-kort: "Comment constituer une réserve de vos médicaments habituels, que faire de l'insuline et des autres médicaments sensibles à la chaleur sans électricité, oxygène à domicile et dialyse, ce que vous convenez à l'avance pour le cas où vous ne pourriez pas appeler votre soignant, où vous adresser si vos médicaments viennent à manquer, et comment prendre soin des personnes dépendantes de soins. Sans posologies."
+kort: "Ni pharmacie ni électricité : compter ce que vous avez, les médicaments à ne jamais arrêter d'un coup, garder l'insuline au frais sans réfrigérateur, l'oxygène et les autres appareils, que faire si la dialyse est interrompue, et ce que vous préparez à l'avance. Sans dosages."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
-  - naam: "Centre de crise National : Un kit d'urgence chez vous"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
-  - naam: "Centre de crise National : brochure Samen voorbereid (Préparés ensemble)"
-    url: "https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf"
-  - naam: "Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire"
-  - naam: "Centre de crise National : Perturbation de l'approvisionnement en médicaments"
-    url: "https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-materiel-medical"
-  - naam: "Centre de crise National : Vague de chaleur"
-    url: "https://centredecrise.be/fr/risques-en-belgique/risques-naturels/vague-de-chaleur-canicule"
-  - naam: "Centre de crise National : Un kit d'urgence sur place"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-en-dehors-de-la-maison"
-  - naam: "APB, apotheek.be : Ce que vous devez savoir sur la pharmacie de garde"
-    url: "https://www.pharmacie.be/Pharmacy/Article/ce-quil-faut-savoir-sur-la-pharmacie-de-garde~1235"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
-  - naam: "MCF (Suède) : In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "FDA: Safe Drug Use After a Natural Disaster"
     url: "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster"
+  - naam: "NHS : Diabetic ketoacidosis"
+    url: "https://www.nhs.uk/conditions/diabetic-ketoacidosis/"
+  - naam: "University Hospitals Bristol NHS : Epilepsy medication"
+    url: "https://uhbristol.nhs.uk/transition/epilepsy/treatment/medication/"
+  - naam: "NHS : Steroids"
+    url: "https://www.nhs.uk/medicines/steroids/"
+  - naam: "NHS : How and when to take propranolol"
+    url: "https://www.nhs.uk/medicines/propranolol/how-and-when-to-take-propranolol/"
+  - naam: "NHS : Antidepressants"
+    url: "https://www.nhs.uk/conditions/antidepressants/dosage"
+  - naam: "APB, apotheek.be : Ce que vous devez savoir sur la pharmacie de garde"
+    url: "https://www.pharmacie.be/Pharmacy/Article/ce-quil-faut-savoir-sur-la-pharmacie-de-garde~1235"
+  - naam: "NHS : Antibiotics"
+    url: "https://www.nhs.uk/conditions/antibiotics/"
+  - naam: "FDA : Don't Be Tempted to Use Expired Medicines"
+    url: "https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines"
   - naam: "FDA: Information Regarding Insulin Storage and Switching Between Products in an Emergency"
     url: "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
-  - naam: "Ready.gov: Older Adults"
-    url: "https://www.ready.gov/older-adults"
+  - naam: "Cochrane : Human insulin less temperature sensitive than previously thought"
+    url: "https://www.cochrane.org/news/human-insulin-less-temperature-sensitive-previously-thought"
+  - naam: "Annals of Medicine : Cooling devices for insulin storage without refrigeration"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936990/"
+  - naam: "Life for a Child : Keeping insulin cool"
+    url: "https://lifeforachild.org/2017/02/06/keeping-insulin-cool/"
   - naam: "Ready.gov: Power Outages"
     url: "https://www.ready.gov/power-outages"
-  - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
-  - naam: "OMS, War Trauma Foundation et World Vision International : Psychological first aid, guide for field workers (2011)"
-    url: "https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf"
+  - naam: "NHS Highland : Contingency planning for power outages, home oxygen"
+    url: "https://www.nhshighland.scot.nhs.uk/media/4dvlvcnv/contingency-planning-for-power-outages-home-oxygen.pdf"
+  - naam: "Cambridge University Hospitals NHS : Positions to ease breathlessness"
+    url: "https://www.cuh.nhs.uk/patient-information/leaflet-4-positions-to-ease-breathlessness"
   - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
     url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Centre de crise National : un plan à la maison"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-la-maison"
-  - naam: "Centre de crise National : un plan dans votre quartier ou association"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association"
-  - naam: "112.be : Questions fréquentes"
-    url: "https://112.be/fr/questions-frequentes"
-vertaling: machine
-origineel_datum: "2026-11-18"
+  - naam: "Ready.gov: People with Disabilities"
+    url: "https://www.ready.gov/disability"
+  - naam: "CMS : Preparing for Emergencies, A Guide for People on Dialysis"
+    url: "https://esrd.ipro.org/wp-content/uploads/2026/06/CMSPreparingforEmergencies_508-062026.pdf"
+  - naam: "Centre de crise National : Un kit d'urgence chez vous"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire"
 ---
 
-Quand vous composez votre kit d'urgence, tenez explicitement compte des médicaments que vous prenez chaque jour : en cas de crise, les services d'ambulance, les hôpitaux et les pharmacies peuvent être temporairement indisponibles. Ce guide traite de vos propres médicaments et aides techniques, et des soins aux personnes qui dépendent d'autres personnes ou d'appareils électriques.
+Sans pharmacie, vous devez vous débrouiller avec ce que vous avez à la maison. Comptez donc tout de suite combien de temps chaque médicament suffira encore, et cherchez une nouvelle réserve avant qu'il soit épuisé. Ce guide ne donne pas de dosages. Ne prenez des comprimés d'iode que sur recommandation des autorités, voir [Comprimés d'iode](/fr/app/gids/jodium/).
 
-Ce guide ne donne pas de posologies. Discutez de toute modification de votre traitement avec votre médecin ou votre pharmacien. Pour les comprimés d'iode lors d'un incident nucléaire : ne les prenez que sur recommandation des autorités. Voir les guides nucléaires.
+## La première heure
 
-Source : [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)
+1. Posez sur la table tous les médicaments de la maison, aussi ceux du sac à main, de la voiture et de la table de nuit.
+2. Notez par personne : nom et force de chaque médicament, à quoi il sert, combien et quand, combien il en reste, et pour combien de jours cela suffit.
+3. Mettez une croix à chaque médicament du tableau ci-dessous. C'est ceux-là que vous cherchez en premier.
+4. Gardez le réfrigérateur fermé s'il contient de l'insuline ou un autre médicament à conserver au frais.
+5. Regardez pour chaque appareil électrique combien de temps la batterie tient encore.
+6. Cherchez dès aujourd'hui ce qui sera épuisé dans quelques jours.
 
-## Quelle réserve
+**N'arrêtez jamais ces médicaments d'un coup**
 
-Gardez une réserve de vos médicaments habituels pour au moins 72 heures, de préférence plus. Si vous utilisez régulièrement des médicaments sur ordonnance ou du matériel jetable, par exemple pour le diabète, constituez si possible une réserve plus importante. Mettez aussi les médicaments indispensables pour au moins trois jours dans le sac d'évacuation.
+| Médicament | Ce qui peut arriver |
+| --- | --- |
+| Insuline | un dérèglement dangereux, en général dans les 24 heures et parfois plus vite : soif, urines abondantes, vomissements, mal de ventre, respiration profonde, somnolence |
+| Médicaments contre l'épilepsie | des crises, même chez une personne qui n'en avait plus depuis longtemps |
+| Comprimés de cortisone, depuis plus de 3 semaines ou à forte dose | épuisement, nausées, vertiges, douleurs aux articulations |
+| Bêtabloquants pour le cœur ou la tension | pouls irrégulier, sueurs, tremblements, aggravation de la maladie |
+| Médicaments contre la dépression | vertiges, angoisse, confusion, mauvais sommeil, idées noires |
 
-**Comment constituer une réserve**
+Si quelqu'un tombe malade parce qu'un médicament est épuisé, voir [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/).
 
-- Discutez avec votre médecin ou votre pharmacien de la manière de constituer une réserve d'urgence.
-- Sachez combien vous en avez à la maison. Si vous prévoyez que la pharmacie deviendra difficile d'accès, demandez à temps une nouvelle réserve.
-- Faites attention à la date de péremption et aux conditions de conservation.
-- Demandez à votre médecin ou à votre pharmacien si vos médicaments peuvent avoir un effet défavorable par temps chaud.
+Source : [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [NHS : Diabetic ketoacidosis](https://www.nhs.uk/conditions/diabetic-ketoacidosis/) · [University Hospitals Bristol NHS : Epilepsy medication](https://uhbristol.nhs.uk/transition/epilepsy/treatment/medication/) · [NHS : Steroids](https://www.nhs.uk/medicines/steroids/) · [NHS : How and when to take propranolol](https://www.nhs.uk/medicines/propranolol/how-and-when-to-take-propranolol/) · [NHS : Antidepressants](https://www.nhs.uk/conditions/antidepressants/dosage)
 
-Source : [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Centre de crise National : Vague de chaleur](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/vague-de-chaleur-canicule)
+## Si un médicament vient à manquer
 
-## La liste des médicaments
+1. **Allez à la pharmacie la plus proche,** même si elle est fermée. À l'extérieur est affichée une liste avec le nom et l'adresse des pharmacies de garde. La [carte](/fr/app/kaart/) de l'application montre les pharmacies et les hôpitaux sans internet.
+2. **Emportez :** l'emballage vide, votre ordonnance et votre liste. Un pharmacien ou un médecin qui ne vous connaît pas voit ainsi ce qu'il vous faut.
+3. **Pas de pharmacie ouverte :** essayez un hôpital, un médecin du quartier, un poste de secours ou le point d'information de la commune.
+4. **Demandez ce qui est prioritaire** s'il y en a trop peu, et comment diminuer sans danger. Ne divisez pas et n'espacez pas les prises de votre propre initiative.
+5. **Ne prenez pas le médicament de quelqu'un d'autre** sans l'avis d'un médecin ou d'un pharmacien. Surtout pas d'antibiotiques : un mauvais médicament n'aide pas.
+6. **Les médicaments périmés** peuvent être trop faibles ou dangereux. Ne comptez pas dessus. Ne prenez pas d'antibiotiques périmés : une infection peut alors s'aggraver.
+7. **Vital et presque épuisé :** partez vers un hôpital tant qu'il en reste pour quelques jours, pas le dernier jour.
 
-Demandez une liste de vos médicaments à votre médecin généraliste ou à votre pharmacien et rangez-la avec vos documents importants.
-
-Ce qui doit figurer sur la liste :
-
-- Le nom et le dosage de chaque médicament.
-- À quoi il sert.
-- Combien vous en prenez et quand.
-- Vos affections ou votre diagnostic.
-- Le matériel médical dont vous avez besoin.
-- Les allergies.
-
-Conservez aussi une copie de vos ordonnances et de vos cartes d'assurance avec votre réserve d'urgence. Portez une carte d'urgence avec des informations sur les maladies, les allergies, les aides techniques et les contacts d'urgence ; beaucoup de smartphones permettent une carte d'urgence numérique que vous pouvez aussi ouvrir quand l'écran est verrouillé. Une identification médicale, comme un bracelet, aide aussi.
-
-Source : [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
-
-## Conservation
-
-- Mettez les flacons et les emballages dans des contenants étanches, comme des boîtes en plastique avec couvercle, et rangez-les en hauteur s'il y a un risque d'inondation.
-- Organisez et protégez vos médicaments sur ordonnance, vos médicaments en vente libre et vos vitamines.
-- Pour les médicaments qui doivent être conservés au froid : voir plus loin, Autres médicaments qui doivent rester au frais.
-
-Source : [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
-
-## La pharmacie familiale
-
-Une trousse de base pour les premiers soins et les petits maux quotidiens :
-
-- Médicaments personnels.
-- Bandages, pansements, compresses et un pansement pour brûlures.
-- Ciseaux, pince à épiler et épingles de sûreté.
-- Des gants jetables.
-- Un désinfectant pour les plaies et pour la peau.
-- Antidouleurs et médicaments contre la fièvre.
-- Un thermomètre médical.
-- Des médicaments contre la diarrhée, les vomissements et les nausées.
-- Des électrolytes pour compenser la perte de liquide.
-- Des médicaments contre les symptômes du rhume, et des gouttes ou un spray nasal contre le nez bouché.
-- Des médicaments contre les brûlures d'estomac et des laxatifs.
-- Une compresse froide et un gel contre les gonflements pour les petites blessures de sport.
-- Des produits contre les coups de soleil et les piqûres d'insectes.
-- Une pommade pour les brûlures, les plaies et la cicatrisation.
-- Des lunettes de réserve et du liquide pour lentilles.
-- Des comprimés d'iode (gratuits en pharmacie).
-
-Gardez en plus des mouchoirs, des lingettes humides, du papier toilette, des serviettes hygiéniques et du gel désinfectant à la maison.
-
-Discutez avec votre pharmacien des produits à avoir chez vous et en quelle quantité.
-
-Source : [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+Source : [APB, apotheek.be : Ce que vous devez savoir sur la pharmacie de garde](https://www.pharmacie.be/Pharmacy/Article/ce-quil-faut-savoir-sur-la-pharmacie-de-garde~1235) · [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [NHS : Antibiotics](https://www.nhs.uk/conditions/antibiotics/) · [FDA : Don't Be Tempted to Use Expired Medicines](https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines)
 
 ## L'insuline sans électricité
 
-Ces directives se fondent sur les étiquettes des fabricants américains. Suivez toujours la notice de votre propre produit et les instructions de votre médecin.
+Suivez toujours la notice de votre propre produit et les instructions de votre médecin. **N'arrêtez jamais l'insuline, même si vous êtes malade ou ne mangez pas.**
 
 **Conservation normale.** Au réfrigérateur, environ 2 à 8 °C (36 à 46 °F). Non ouverte et conservée ainsi, l'insuline reste efficace jusqu'à la date de péremption.
 
@@ -139,6 +107,17 @@ Ces directives se fondent sur les étiquettes des fabricants américains. Suivez
 - Les températures extrêmes rendent l'insuline moins efficace : plus l'exposition est longue, plus le contrôle de votre glycémie est difficile. En situation d'urgence, il se peut que vous deviez quand même utiliser de l'insuline conservée au-dessus de 30 °C.
 - Certains produits ont une durée de conservation différente, comme une insuline administrée une fois par semaine qui peut être conservée jusqu'à 12 semaines sous 30 °C. Consultez la notice de votre propre produit.
 
+**Garder au frais sans réfrigérateur**
+
+1. Mettez l'insuline au sec dans un sachet ou une boîte propre et fermée, à l'endroit le plus frais de la maison, par exemple la cave. Jamais dans la voiture, près d'une fenêtre au soleil ou contre quelque chose qui peut geler.
+2. S'il fait chaud partout, fabriquez un pot rafraîchissant. Placez un petit pot en terre cuite non émaillé dans un plus grand. Remplissez l'espace entre les deux de sable mouillé et couvrez d'un linge humide.
+3. Placez le pot à l'intérieur, là où l'air circule, à l'abri du soleil et loin du mur. Remouillez le sable et le linge toutes les 24 heures.
+4. Un tel pot est en général 2 à 8 °C plus frais que la pièce. Il fonctionne le mieux dans l'air sec. Il ne devient jamais aussi froid qu'un réfrigérateur.
+
+**Ne jetez pas votre seule insuline** parce qu'elle est restée trop longtemps ou trop au chaud. Dans des études, des flacons et cartouches non ouverts d'insuline humaine sont restés efficaces 6 mois à 25 °C et 2 mois à 37 °C. C'est une raison de les utiliser en dernier recours, pas de les conserver au chaud. Mesurez alors plus souvent votre glycémie.
+
+**Si l'insuline s'épuise,** partez vers un hôpital avant la fin de la dernière dose.
+
 **Pompe à insuline**
 
 - Jetez l'insuline du set de perfusion (réservoir, tubulure, cathéter) après 48 heures, sauf si les instructions de votre pompe ou de votre insuline disent autre chose.
@@ -148,14 +127,9 @@ Ces directives se fondent sur les étiquettes des fabricants américains. Suivez
 
 **Passer à un autre produit d'insuline** se fait toujours sous la surveillance d'un médecin, avec un suivi étroit de la glycémie. Ce guide ne donne pas d'instructions à ce sujet.
 
-Source : [FDA: Information Regarding Insulin Storage and Switching Between Products in an Emergency](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency)
+Source : [FDA: Information Regarding Insulin Storage and Switching Between Products in an Emergency](https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency) · [Cochrane : Human insulin less temperature sensitive than previously thought](https://www.cochrane.org/news/human-insulin-less-temperature-sensitive-previously-thought) · [Annals of Medicine : Cooling devices for insulin storage without refrigeration](https://pmc.ncbi.nlm.nih.gov/articles/PMC9936990/) · [Life for a Child : Keeping insulin cool](https://lifeforachild.org/2017/02/06/keeping-insulin-cool/) · [NHS : Diabetic ketoacidosis](https://www.nhs.uk/conditions/diabetic-ketoacidosis/)
 
 ## Autres médicaments qui doivent rester au frais
-
-**À l'avance**
-
-- Gardez à portée de main une glacière et de la glace, des compresses froides ou des blocs réfrigérants congelés et suivez les instructions de conservation sur l'étiquette.
-- Demandez à votre médecin combien de temps votre médicament peut être conservé à une température plus élevée, et demandez des directives spécifiques pour les médicaments vitaux.
 
 **Après une interruption**
 
@@ -163,9 +137,43 @@ Source : [FDA: Information Regarding Insulin Storage and Switching Between Produ
 - Si le courant a été coupé plus d'une journée, jetez les médicaments qui doivent être conservés au froid, sauf si l'étiquette dit autre chose, et demandez immédiatement une nouvelle réserve à votre médecin ou à votre pharmacien.
 - Exception : si le médicament est vital, comme l'insuline, et qu'il n'y a pas de remplacement immédiat, utilisez-le jusqu'à ce que vous ayez une nouvelle réserve. Remplacez-le le plus vite possible.
 
-Dans tous les cas, prenez conseil le plus vite possible auprès de votre pharmacien ou de votre médecin.
+Gardez à l'avance une glacière et des blocs réfrigérants congelés à portée de main. Demandez à votre pharmacien combien de temps chaque médicament à garder au frais supporte une température plus élevée et notez-le sur l'emballage.
 
 Source : [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+
+## Oxygène et autres appareils électriques
+
+1. Regardez combien de temps la batterie tient encore et notez l'heure à laquelle elle sera vide.
+2. **Un concentrateur d'oxygène s'arrête dès que le courant est coupé.** Raccordez la bouteille de réserve comme on vous l'a appris. Une grande bouteille dure environ 10 à 20 heures, selon le débit prescrit.
+3. Laissez la personne se reposer, assise, légèrement penchée en avant avec les bras sur un coussin posé sur la table. Laissez les autres chercher et porter.
+4. **Pas de bougie, de feu ni de cigarette près de l'oxygène.** Utilisez une lampe de poche.
+5. Cherchez un endroit avec du courant : un voisin avec un générateur ou une batterie, le point d'information de la commune, un hôpital. Un hôpital garde en principe le courant le plus longtemps, une maison de repos pas toujours. Voir [Lumière et énergie sans courant du réseau](/fr/app/gids/licht-en-energie/).
+6. **Partez à temps.** Calculez la durée du trajet et partez quand il reste largement assez de batterie ou d'oxygène pour toute la route.
+
+Si la personne devient bleue ou confuse, ou ne peut plus terminer une phrase, c'est le [niveau 1 : partir maintenant](/fr/app/gids/ziek-zonder-arts/).
+
+Source : [NHS Highland : Contingency planning for power outages, home oxygen](https://www.nhshighland.scot.nhs.uk/media/4dvlvcnv/contingency-planning-for-power-outages-home-oxygen.pdf) · [Cambridge University Hospitals NHS : Positions to ease breathlessness](https://www.cuh.nhs.uk/patient-information/leaflet-4-positions-to-ease-breathlessness) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+
+## Si la dialyse est interrompue
+
+**Essayez d'obtenir une nouvelle dialyse dans les 3 jours qui suivent votre dernier traitement.** Allez à votre propre centre, puis à un autre centre ou à un hôpital. Commencez le régime d'urgence dès que vous pensez manquer une séance. Commencer trop tôt n'est pas nocif. Il ne remplace pas la dialyse, mais ralentit ce qui s'accumule dans votre sang.
+
+| Oui | Non |
+| --- | --- |
+| pain blanc, biscottes sans sel, céréales sans son | son, granola, céréales avec fruits secs ou noix |
+| fruits en boîte, égouttés : pêche, poire, ananas, compote de pommes | fruits secs et fruits au sirop épais |
+| légumes en boîte pauvres en sel, égouttés : carottes, haricots verts, petits pois, maïs | pommes de terre, tomates, haricots secs |
+| une petite portion de poisson ou de poulet en boîte sans sel | aliments salés, chips, soupe |
+| de l'eau, avec modération | boisson pour sportifs et boisson en poudre |
+
+- **Buvez beaucoup moins que d'habitude.** Convenez à l'avance de la quantité exacte avec votre centre. Le conseil habituel de 3 litres d'eau par jour ne vaut pas pour vous. Comptez aussi le lait, le jus et le liquide des fruits. Prenez au maximum 120 ml d'eau chaque fois que vous prenez vos médicaments.
+- **Contre la soif :** sucez un bonbon dur, mâchez du chewing-gum, rincez-vous la bouche et évitez le sel.
+- **En cas de diabète,** laissez les sucreries de côté, sauf si votre glycémie est trop basse.
+- **Dialyse péritonéale** impossible : le même régime peut s'appliquer.
+
+**Si vous êtes essoufflé, si votre corps gonfle ou si votre cœur bat irrégulièrement, partez immédiatement.**
+
+Source : [CMS : Preparing for Emergencies, A Guide for People on Dialysis](https://esrd.ipro.org/wp-content/uploads/2026/06/CMSPreparingforEmergencies_508-062026.pdf)
 
 ## Médicaments après un incendie ou une inondation
 
@@ -177,136 +185,15 @@ Source : [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs
 
 Source : [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster)
 
-## Appareils électriques : oxygène à domicile, ventilation et autres
+## À préparer à l'avance
 
-**À l'avance**
+- **Réserve.** Au moins 72 heures, de préférence plus, de chaque médicament habituel. Demandez une réserve plus large à votre médecin ou pharmacien et utilisez d'abord le plus ancien. Mettez-en pour 3 jours dans le sac d'évacuation.
+- **Liste sur papier** par personne : médicaments avec leur force, à quoi ils servent, combien et quand, maladies, allergies, aides techniques. Joignez une copie de vos ordonnances. La [fiche médicale](/fr/app/medische-kaart/) de l'application aide.
+- **Au sec et en hauteur,** sous clé pour les enfants.
+- **Pharmacie familiale :** antidouleur et médicament contre la fièvre, SRO, quelque chose contre la diarrhée, les nausées et les brûlures d'estomac, un laxatif, désinfectant, pommade pour plaies, produit contre les piqûres d'insectes, thermomètre. Voyez avec votre pharmacien ce qui convient à votre famille. Les pansements se trouvent dans [Trousse de secours](/fr/app/gids/ehbo-koffer/).
+- **Aides techniques :** lunettes de réserve, piles pour l'appareil auditif, batterie de réserve et chargeur pour chaque appareil, matériel d'incontinence, une canne en plus.
+- **Appareils :** notez le type, le numéro de série et l'autonomie de la batterie. Demandez à l'avance une bouteille d'oxygène de réserve ou une batterie supplémentaire, et exercez-vous à passer de l'une à l'autre.
+- **Dialyse ou autre traitement :** adresse d'un deuxième centre, transport, et aliments pour 6 jours de régime d'urgence.
+- **Une deuxième personne** avec une clé, qui sait où tout se trouve et comment fonctionnent vos médicaments et appareils. Voir [Personnes âgées et personnes en situation de handicap](/fr/app/gids/ouderen-en-beperking/).
 
-- Discutez avec vos soignants de ce que vous faites en cas de panne de machines électriques importantes, comme un appareil à oxygène ou un fauteuil roulant électrique.
-- Demandez à votre médecin ou à votre soignant ce que vous pouvez faire pour faire fonctionner un appareil médical à domicile lors d'une panne de courant.
-- Demandez à votre fournisseur d'énergie si vous pouvez être inscrit sur une liste de priorité pour le rétablissement du courant.
-- Gardez une réserve d'oxygène.
-- Faites une liste avec le type et le numéro de série de vos appareils médicaux, avec les éventuelles instructions d'utilisation.
-- Achetez une batterie supplémentaire pour les appareils à batterie et gardez-la chargée.
-- Vérifiez à l'avance combien de temps dure la batterie interne entièrement chargée de votre appareil. Si c'est moins longtemps que la coupure peut durer, vous avez besoin d'un accueil ailleurs : examinez ces possibilités à l'avance.
-- Si vous utilisez un appareil par intermittence, comme pour la dialyse à domicile, veillez à ce qu'il ne soit pas branché au moment d'un délestage annoncé.
-
-**Soins à domicile.** Lors d'une panne de courant, des appareils vitaux comme les respirateurs peuvent tomber en panne, et des services comme la téléassistance et les repas à domicile peuvent être interrompus. Demandez s'ils continuent et comment lors d'une panne de courant prolongée.
-
-Voir aussi le guide sur l'éclairage et l'énergie pour les piles, les batteries externes et les groupes électrogènes.
-
-Source : [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
-
-## Dialyse et autres traitements en centre
-
-- Si vous êtes sous dialyse ou suivez un autre traitement vital, connaissez l'emplacement et la disponibilité de plus d'un endroit qui peut vous aider.
-- Si vous recevez régulièrement un traitement dans une clinique ou un hôpital, renseignez-vous sur leur plan d'urgence et cherchez ensemble une adresse de réserve.
-- Prévoyez à l'avance un transport adapté, au cas où vous ne pourriez pas vous rendre vous-même à votre traitement lors d'une catastrophe.
-- Renseignez-vous auprès de votre centre de dialyse sur sa propre procédure d'urgence.
-
-Source : [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
-
-## Si vous ne pouvez pas appeler votre soignant
-
-Lors d'une coupure de courant, les antennes GSM tiennent une à deux heures, l'internet mobile tombe vite et la plupart des lignes fixes ne fonctionnent plus. La téléassistance peut aussi tomber en panne. Les personnes qui dépendent d'un appareil ou d'un traitement règlent donc à l'avance ce qui se passe si personne n'est joignable. Les accords sur votre appareil et votre centre de traitement figurent dans les deux sections ci-dessus.
-
-**Convenir à l'avance**
-
-- Convenez avec vos soignants de la façon de vous joindre en cas d'urgence, même sans téléphone ni internet.
-- Demandez à votre commune quelles solutions elle prévoit lors d'une coupure de courant, comme un point d'information et d'accueil pour la population, et où vous pouvez signaler une urgence si le réseau téléphonique tombe en panne.
-- Convenez avec vos voisins de la façon de vous joindre sans téléphone ni internet, et de qui a besoin d'une aide supplémentaire.
-
-**Sur papier**
-
-- Le nom, l'adresse et le numéro de téléphone de vos soignants et de vos personnes de contact, pour vous retrouver, même si votre GSM est vide.
-- Les structures médicales et les hôpitaux les plus proches et le transport adapté.
-- La liste de vos appareils et votre liste de médicaments.
-- Conservez ces documents dans un emballage étanche avec votre kit d'urgence.
-
-**Le moment venu, si l'appel ne passe pas**
-
-1. Suivez les accords que vous avez pris à l'avance.
-2. Demandez de l'aide dans votre quartier, auprès des voisins, de la famille et de votre réseau de soutien. Allez parler à vos voisins : peut-être ont-ils besoin d'aide ou peuvent-ils vous aider.
-3. Suivez les informations des autorités via une radio à piles ou l'autoradio. Lors d'une panne majeure, la commune peut ouvrir un point d'information et d'accueil.
-4. Si la batterie d'un appareil vital dure moins longtemps que la coupure, rendez-vous à l'endroit d'accueil convenu à l'avance.
-5. En cas de danger de mort : appelez le 112. Si l'appel ne passe pas : essayez un autre appareil ou faites appeler des voisins ou des passants. Si appeler ne fonctionne pas du tout, rendez-vous, si c'est possible, à l'hôpital, au commissariat de police ou à la caserne de pompiers le plus proche (la carte de l'application les montre, avec Le plus proche).
-
-À savoir : lors d'un délestage, les hôpitaux généraux et psychiatriques ne sont en principe pas délestés ou sont réalimentés en priorité ; les maisons de repos et les centres de soins, non.
-
-Source : [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire) · [Centre de crise National : un plan à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-la-maison) · [Centre de crise National : un plan dans votre quartier ou association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
-
-## Si vos médicaments viennent à manquer
-
-**Fonctionnement normal : la pharmacie de garde.** En dehors des heures d'ouverture, vous trouvez toujours en Belgique une pharmacie de garde à proximité :
-
-| Quand | Service de garde |
-| --- | --- |
-| Jours de semaine | de 19h00 à 9h00 |
-| Samedi | de 13h00 au lendemain matin 9h00 |
-| Dimanches et jours fériés | de 9h00 au lendemain matin 9h00 |
-
-- **Sans internet.** Chaque pharmacie affiche une liste de garde avec le nom, l'adresse et le numéro de téléphone des pharmacies de garde à proximité. Vous pouvez la lire de l'extérieur. Rendez-vous donc d'abord à la pharmacie la plus proche.
-- **Si le réseau fonctionne.** Cherchez alors aussi la pharmacie de garde sur apotheek.be. Dans certaines régions, après 22h00, vous devez appeler un numéro de téléphone gratuit pour savoir quelle pharmacie est de garde.
-- La nuit, beaucoup de pharmaciens servent par un guichet de garde.
-- Avec une ordonnance, le pharmacien ne peut pas facturer d'honoraires de garde ; sans ordonnance, il peut demander un supplément raisonnable, affiché de manière visible.
-
-**Le médecin généraliste de garde** est joignable au 1733, si le réseau fonctionne. Notez le numéro à l'avance sur votre liste papier.
-
-**En cas de pénurie de médicaments**
-
-- Demandez conseil à votre médecin généraliste ou à votre pharmacien sur votre traitement.
-- En préparation, tant qu'internet fonctionne : inscrivez-vous à Farmastatus (PharmaStatus) pour recevoir automatiquement des e-mails quand la disponibilité d'un médicament change, et lisez ce que vous pouvez faire vous-même sur farmainfo.be.
-- L'Agence fédérale des médicaments et des produits de santé (AFMPS) veille à l'approvisionnement ; les fabricants doivent signaler les indisponibilités.
-
-**Si les soins sont temporairement inaccessibles.** Voir Si vous ne pouvez pas appeler votre soignant. Les soins des affections chroniques font partie de ce dont les gens ont souvent besoin après une catastrophe (voir le guide sur l'évacuation).
-
-Source : [APB, apotheek.be : pharmacie de garde](https://www.pharmacie.be/Pharmacy/Article/ce-quil-faut-savoir-sur-la-pharmacie-de-garde~1235) · [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Centre de crise National : Perturbation de l'approvisionnement en médicaments](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-materiel-medical) · [OMS : Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Aides techniques
-
-Prévoyez dans votre kit :
-
-- Lunettes, lunettes de réserve, lentilles de contact et liquide pour lentilles.
-- Appareil auditif et piles supplémentaires.
-- Piles de rechange, batteries et chargeurs pour les aides techniques.
-- Aides à la mobilité ; une canne ou un déambulateur supplémentaire ; pour un fauteuil roulant électrique, si possible un fauteuil roulant manuel léger en réserve.
-- Un coussin d'assise supplémentaire si vous en avez besoin pour votre peau ou votre équilibre.
-
-Mettez aussi les médicaments et les aides techniques comme les appareils auditifs dans le sac d'évacuation. Rangez les aides techniques à un endroit fixe, pour les retrouver rapidement.
-
-Source : [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire)
-
-## Personnes dépendantes de soins
-
-**À la maison**
-
-- Préparez-vous à soigner vous-même pendant un certain temps, si nécessaire, les membres de la famille dépendants.
-- Construisez un réseau de soutien de famille, d'amis et d'autres personnes qui peuvent aider. Veillez à ce qu'au moins une personne ait une clé du logement, sache où se trouve la réserve d'urgence et sache comment utiliser les appareils vitaux ou administrer les médicaments.
-- Des personnes de votre entourage peuvent enregistrer votre adresse dans BE-Alert, pour qu'elles reçoivent aussi un message tant que le réseau fonctionne.
-- Si vous recevez de l'aide de la commune ou des soins à domicile, parlez avec votre famille, vos voisins, vos assistants ou votre responsable de soins de l'aide dont vous aurez besoin, et faites un plan avec vos médicaments et vos aides techniques.
-
-**En maison de repos et de soins.** Renseignez-vous sur la planification de l'alimentation de secours ou sur un raccordement à une alimentation de secours.
-
-**Par forte chaleur.** Les personnes avec une lésion de la moelle épinière, des troubles psychiques graves dont les médicaments perturbent le refroidissement du corps, ou une démence courent un risque supplémentaire. Demandez à votre médecin comment la chaleur agit sur vos médicaments, et demandez à quelqu'un de passer régulièrement. Voir le guide sur la chaleur et le froid.
-
-**Pour les responsables d'une école, d'une entreprise ou d'un établissement de soins :** prévoyez une trousse de base et une réserve de comprimés d'iode, que les organisations peuvent retirer gratuitement en pharmacie.
-
-Source : [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Centre de crise National : Un kit d'urgence sur place](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-en-dehors-de-la-maison)
-
-## Liste de contrôle
-
-- [ ] Réserve de médicaments habituels pour au moins 72 heures, de préférence plus, discutée avec le médecin ou le pharmacien.
-- [ ] Médicaments pour au moins trois jours dans le sac d'évacuation.
-- [ ] Liste des médicaments du médecin généraliste ou du pharmacien, avec les documents.
-- [ ] Copie des ordonnances.
-- [ ] Médicaments dans des boîtes étanches, rangés en hauteur.
-- [ ] Glacière et blocs réfrigérants pour les médicaments à conserver au froid.
-- [ ] Notice de votre insuline relue pour la conservation hors du réfrigérateur.
-- [ ] Plan pour chaque appareil médical électrique, discuté avec votre soignant, aussi pour le cas où l'appel ne passe pas.
-- [ ] Autonomie de la batterie de chaque appareil vital connue, et un endroit où vous pouvez aller autrement.
-- [ ] Sur papier : soignants et personnes de contact avec adresse et numéro de téléphone, et les hôpitaux les plus proches.
-- [ ] Piles de rechange et chargeurs pour les aides techniques.
-- [ ] En cas de dialyse ou d'autre traitement : une deuxième adresse et le plan d'urgence du centre.
-- [ ] Savoir où trouver la pharmacie de garde, même sans internet.
-- [ ] Le numéro du médecin généraliste de garde (1733) sur votre liste papier.
-
-Source : [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Centre de crise National : un plan à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-la-maison) · [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [APB, apotheek.be : pharmacie de garde](https://www.pharmacie.be/Pharmacy/Article/ce-quil-faut-savoir-sur-la-pharmacie-de-garde~1235)
+Source : [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [FDA: Safe Drug Use After a Natural Disaster](https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Centre de crise National : Un plan pour les personnes qui ont besoin d'une aide supplémentaire](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-ceux-qui-ont-besoin-dune-aide-supplementaire) · [CMS : Preparing for Emergencies, A Guide for People on Dialysis](https://esrd.ipro.org/wp-content/uploads/2026/06/CMSPreparingforEmergencies_508-062026.pdf)

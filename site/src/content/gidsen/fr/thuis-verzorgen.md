@@ -2,14 +2,18 @@
 titel: "Soigner un malade ou un blessé à la maison"
 module: gezondheid
 volgorde: 4
-kort: "S'occuper de quelqu'un pendant plusieurs jours quand aucun soin à domicile n'arrive : le lit, la toilette, changer de position, boire et manger, la fièvre, mesurer et noter, vous protéger et savoir quand cela n'est plus possible à la maison."
+kort: "S'occuper de quelqu'un pendant plusieurs jours quand aucun soin à domicile n'arrive : le lit, la toilette, changer de position, boire et manger, la fièvre, mesurer et noter, vous protéger, savoir quand cela n'est plus possible à la maison, et être là quand quelqu'un va mourir."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Hesperian: How to Take Care of a Sick Person"
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf"
   - naam: "NHS: Sepsis"
     url: "https://www.nhs.uk/conditions/sepsis/"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Koorts"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts"
   - naam: "MedlinePlus: Pulling a patient up in bed"
     url: "https://medlineplus.gov/ency/patientinstructions/000429.htm"
   - naam: "UZ Leuven: Decubituspreventie"
@@ -34,8 +38,8 @@ bronnen:
     url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=248&section=1.3"
   - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
     url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
-vertaling: machine
-origineel_datum: "2026-12-26"
+  - naam: "NHS Wirral : The last days of life"
+    url: "https://www.wchc.nhs.uk/?p=28722"
 ---
 
 Il arrive qu'une personne ne puisse pas aller à l'hôpital ou qu'aucun infirmier ne vienne. C'est alors vous qui soignez, jour et nuit. Bien soigner, c'est surtout : faire boire, garder propre et au sec, changer de position à temps, et chaque jour observer et noter de la même manière. Pour les médicaments et les appareils, voir [Médicaments et soins en situation d'urgence](/fr/app/gids/medicatie-en-zorg/).
@@ -50,12 +54,14 @@ Cherchez immédiatement de l'aide si vous voyez un de ces signes :
 - convulsions, nuque raide, ou taches qui ne pâlissent pas quand vous appuyez dessus
 - 12 heures sans uriner, ou une journée sans rien pouvoir boire
 - douleurs au ventre fortes et continues avec vomissements
-- fièvre au-dessus de 39 °C qui ne baisse pas, ou fièvre pendant plus de 4 jours
+- fièvre au-dessus de 39 °C qui ne baisse pas, ou fièvre pendant plus de 3 jours
 - forts frissons, peau pâle ou marbrée et sensation d'être très malade : cela peut être une infection du sang
 
 Appelez le 112. Si l'appel ne passe pas, transportez la personne ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas). **N'attendez pas que le transport devienne impossible.** Si la route est longue, dangereuse ou bientôt coupée, partez plus tôt.
 
-Source : [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/)
+Si vous hésitez sur la gravité ou devez transporter quelqu'un, voir [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/).
+
+Source : [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Koorts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts)
 
 ## La chambre et le lit
 
@@ -173,3 +179,17 @@ Source : [MedlinePlus: Vital signs](https://medlineplus.gov/ency/article/002341.
 Parlez au malade, même s'il répond peu. Dites ce que vous allez faire avant de le faire, et laissez la personne décider elle-même de ce qui est encore possible.
 
 Source : [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [UZ Leuven: Decubituspreventie](https://www.uzleuven.be/nl/media/cf30172b-7cf8-46ec-8dc7-3a0cd48d46b0/decubituspreventie.pdf) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
+
+## Quand quelqu'un va mourir
+
+Lors d'une longue maladie incurable, la fin peut survenir à la maison. Voici des signes habituels des derniers jours : dormir beaucoup, ne presque plus manger ni boire, mains et pieds froids ou marbrés, agitation, et respiration irrégulière avec des pauses. Les râles sont pénibles à entendre, mais la personne n'en souffre généralement pas. **Si la personne n'avait pas de maladie incurable, ce sont des signes d'alarme :** cherchez immédiatement de l'aide.
+
+1. Restez près d'elle et relayez-vous. Parlez doucement et dites qui est là, même sans réponse.
+2. Ne forcez pas à manger ou à boire. Donnez de petites gorgées à la cuillère à café, seulement si la personne est éveillée et avale sans tousser.
+3. Humidifiez souvent la bouche avec une brosse à dents souple et mouillée, et appliquez un baume sur les lèvres.
+4. Gardez la personne propre et au sec, et changez doucement sa position.
+5. Veillez à une lumière tamisée et au calme. Ne contredisez pas la personne si elle est confuse.
+
+Ce que vous faites ensuite se trouve dans [Décès pendant une crise](/fr/app/gids/overlijden-in-een-crisis/).
+
+Source : [NHS Wirral : The last days of life](https://www.wchc.nhs.uk/?p=28722)

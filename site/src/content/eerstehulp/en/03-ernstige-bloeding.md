@@ -1,9 +1,9 @@
 ---
 titel: Severe bleeding
 volgorde: 3
-kort: "Press hard on the wound for 10 minutes, then apply a pressure bandage and keep pressing until the emergency services arrive."
+kort: "Press hard on the wound for 10 minutes, apply a pressure dressing and keep pressing. Use a tourniquet only on an arm or leg, if pressure does not work."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for severe (external) bleeding"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig
@@ -27,15 +27,21 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MedlinePlus: How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
 
 - The wound is bleeding heavily. The blood is gushing or spurting out.
-- There may be signs of shock: drowsiness, confusion, dizziness on standing up, pale skin, sweating, shivering, cold hands and feet, nausea or retching, shallow and rapid breathing and eventually unconsciousness (see topic 6).
-- An adult has about 5 litres of blood. Someone who loses about half of it can no longer be saved. A person can bleed to death within 5 minutes. Even a cupful of blood can lead to rapid deterioration if the bleeding is not stopped early.
+- There may be signs of shock: drowsiness, confusion, dizziness on standing up, pale skin, sweating, shivering, cold hands and feet, nausea or retching, shallow and rapid breathing and eventually unconsciousness (see [Shock](/en/app/eerste-hulp/06-shock/)).
+- A person can bleed to death within 5 minutes. So start pressing straight away.
 
 Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -85,32 +91,34 @@ If pressure is not enough and a tourniquet is not possible or not available, a h
 
 ### Afterwards
 
-1. Keep the casualty lying on their back and warm. Cover them with clothing or a blanket (see topic 6).
+1. Keep the casualty lying on their back and warm. Cover them with clothing or a blanket (see [Shock](/en/app/eerste-hulp/06-shock/)).
 2. Check the level of consciousness and the breathing every minute.
 3. If the casualty becomes unconscious, open the airway and check the breathing. If they are not breathing normally, start CPR.
 4. If a body part has been completely severed: wrap it in a moist sterile dressing, put it in a clean plastic bag and seal it. Put 1 part ice cubes and 2 parts water in a second bag. Place the first bag in it and seal the second. The body part must not come into direct contact with water or ice. Make sure it goes to the hospital as well.
 5. Take off your gloves and wash or disinfect your hands. Never use the same gloves for a second casualty.
 
-### Nosebleed
-
-1. Have the casualty sit leaning forward.
-2. Have them blow their nose well.
-3. Pinch the nose closed for 10 minutes.
+Nosebleed: see [Chest and abdominal injury](/en/app/eerste-hulp/25-borst-en-buikletsel/).
 
 Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [Rode Kruis-Vlaanderen: First aid for bleeding](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-bloedingen.pdf) · [Gezondheid en Wetenschap: Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Croix-Rouge de Belgique: 2024 update](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [USU: Stop the Bleed](https://stopthebleed.usuhs.edu/) · [Indiana DHS: Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
 
 ## If help is a long time coming
 
-- Keep pressing until the emergency services arrive.
-- A tourniquet can save a life but can also have serious consequences, up to loss of the limb, especially if it stays on too long. Even so, it stays in place until the emergency services arrive. Loosening it is only done under the guidance of a healthcare professional.
-- Write down the time it was applied. A tourniquet that stays on too long damages tissue, and the time helps healthcare professionals decide who must be treated first.
-- In a disaster, an attack or violence with many injured people, you may use a tourniquet as a quick first measure: to help many injured people at the same time or to get someone with life-threatening bleeding out of the danger zone quickly.
-- Use what is available. A lack of bandages is no reason not to press: a shirt or towel works too.
+- Keep pressing until the bleeding stops. This can take 20 minutes, sometimes an hour or more. Take turns without releasing the pressure.
 - Keep the casualty warm. Remove wet clothing, put something between the casualty and the ground and protect them from the wind. Seriously injured people cool down quickly and that increases the risk of death.
 - Monitor the signs of shock and the level of consciousness every minute.
-- If someone has to go for help, give that person precise information to take with them about the location and the condition of the injured (see topic 1).
+- A tourniquet can save a life but can also have serious consequences, up to loss of the limb, especially if it stays on too long. Even so, it stays in place until the emergency services arrive. Loosening it is only done under the guidance of a healthcare professional.
+- If a tourniquet is in place, find your own transport to a hospital straight away if no ambulance is coming.
 
-Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+### Once the bleeding has stopped
+
+1. Leave the dressing in place. Keep the limb still and raised above the heart.
+2. Do not let the casualty walk on an injured leg.
+3. Check the fingers or toes beyond the pressure dressing regularly. If they turn pale, blue, cold or numb, loosen the pressure dressing slightly. If bleeding starts again, press again. This does not apply to a tourniquet: never loosen that.
+4. Over the following days, care for the wound as in [Wound care](/en/app/eerste-hulp/17-wondverzorging-en-infectie/). If the dressing sticks, loosen it first with clean water.
+
+**Transport the casualty yourself** if the bleeding does not stop, if there are signs of shock, if a body part has been severed, or if fingers or toes stay numb or pale.
+
+Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [DHS: Applying a Tourniquet](https://www.dhs.gov/sites/default/files/publications/STB_Applying_Tourniquet_08-06-2018_0.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MedlinePlus: How to make a splint](https://medlineplus.gov/ency/article/000040.htm)
 
 ## Call 112 if
 
@@ -120,12 +128,9 @@ Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwete
 - there is an object in the wound;
 - you have applied a tourniquet: say so and give the time.
 
-Explain clearly how the injury happened and what condition the casualty is in, so that the emergency service gives the right priority.
-
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 
 Source: [Gezondheid en Wetenschap: Severe bleeding](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-ernstige-bloeding-uitwendig) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Indiana DHS: Stop the Bleed](https://secure.in.gov/dhs/get-prepared/emergencies/stop-the-bleed-bleeding-control-for-the-injured) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

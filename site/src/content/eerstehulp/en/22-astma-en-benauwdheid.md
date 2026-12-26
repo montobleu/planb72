@@ -1,7 +1,7 @@
 ---
 titel: Asthma, shortness of breath and hyperventilation
 volgorde: 22
-kort: "Have someone who is struggling to breathe sit upright, loosen their clothing and let them use their own inhaler. If it lasts several minutes, the inhaler does not help after 10 minutes or the lips turn blue - call 112 or send for help. Only treat breathlessness as panic if you are certain that it is."
+kort: "Sit the person upright, loosen clothing and have them use their own inhaler. Blue lips, exhausted or no better after 10 minutes: get help at once."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -46,10 +46,9 @@ If breathing becomes slower and quieter while the person becomes exhausted or dr
 
 **False croup** in a young child: a barking cough, a hoarse voice and a high-pitched sound when breathing in, often at night.
 
-Breathlessness can also come from choking (topic 4), an allergic reaction (topic 15), a heart problem (topic 10), smoke or CO, or a chest injury (topic 25).
+Breathlessness can also come from choking ([Choking](/en/app/eerste-hulp/04-verslikking/)), an allergic reaction ([Allergic reaction](/en/app/eerste-hulp/15-allergische-reactie/)), a heart problem ([Stroke and heart attack](/en/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), smoke or CO, or a chest injury ([Chest and abdominal injury](/en/app/eerste-hulp/25-borst-en-buikletsel/)).
 
 Source: [Gezondheid en Wetenschap: Asthma and COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Shortness of breath](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: False croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## What to do
 
@@ -62,7 +61,7 @@ Source: [Gezondheid en Wetenschap: Asthma and COPD](https://www.gezondheidenwete
 5. Ask whether they have an inhaler and whether they have already used it. Let them use their own inhaler as prescribed, preferably with a spacer. Help if they ask.
 6. If it does not improve quickly or the attack is severe: Call 112 or have someone call. If you cannot get through, see Call 112 if.
 7. Stay with them until they are breathing normally again.
-8. If they become unconscious, open the airway and check breathing. If they are not breathing normally, give CPR (see topic 2).
+8. If they become unconscious, open the airway and check breathing. If they are not breathing normally, give CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Hyperventilation
 
@@ -83,7 +82,7 @@ After a shock, someone may tremble, cry, freeze or wander about aimlessly. That 
 2. Have them sit down. Give them a blanket or something to drink if they want it.
 3. Listen without judging and do not press them to talk.
 4. Watch for breathlessness, chest pain and injuries. Do not put them down to stress too quickly.
-5. There is more on this in topic 31.
+5. There is more on this in [Mental distress](/en/app/eerste-hulp/31-eerste-hulp-bij-psychische-nood/).
 
 ### False croup in a child
 
@@ -95,18 +94,17 @@ After a shock, someone may tremble, cry, freeze or wander about aimlessly. That 
 
 Source: [Gezondheid en Wetenschap: Asthma and COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Shortness of breath](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: False croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [Gezondheid en Wetenschap: Stress](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## If help is a long time coming
 
 - Let the person use their inhaler again according to their prescription or treatment plan. Note the time.
 - Have them sit upright, also to rest. Support the back and arms with cushions.
 - No inhaler to hand: rest, a supported position, loose clothing and a place by an open window make breathing easier.
-- Without electricity, a nebuliser and an oxygen machine do not work. How to arrange for this in advance is covered in the guide Medication and care.
+- Without electricity, a nebuliser and an oxygen machine do not work. How to arrange for this in advance is covered in [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
 - Keep smoke, cigarettes, dust and strong smells away.
 - Every few minutes, check whether they can still speak in sentences, what colour their lips are and whether they stay clear-headed. If that gets worse, transport them sitting up to medical help.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Asthma and COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Call 112 if
 
@@ -121,12 +119,10 @@ See a doctor for a first attack of breathlessness, for symptoms that come on qui
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Have someone stay with the person and keep reassuring them.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Asthma and COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Shortness of breath](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: False croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

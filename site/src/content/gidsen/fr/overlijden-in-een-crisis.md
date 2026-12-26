@@ -2,9 +2,11 @@
 titel: "Décès pendant une crise"
 module: samenleven
 volgorde: 6
-kort: "Que faire quand quelqu'un meurt et que l'aide ne vient pas tout de suite : constater, prendre soin du corps avec respect et le conserver, ce qui est dangereux ou non, identifier, les enfants et le deuil, et les formalités ensuite."
+kort: "Que faire quand quelqu'un meurt et que l'aide ne vient pas tout de suite : constater, prendre soin du corps avec respect et le conserver, inhumer en dernier recours, ce qui est dangereux ou non, identifier, les adieux, les enfants et le deuil."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS Wirral : les derniers jours, pour les proches"
     url: "https://www.wchc.nhs.uk/?p=28722"
@@ -18,6 +20,8 @@ bronnen:
     url: "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx"
   - naam: "OMS : questions sur les défunts après une catastrophe"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "HSE : Excavations"
+    url: "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
   - naam: "VRT NWS : que faire lorsqu'une personne décède"
     url: "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/"
   - naam: "Belgium.be : inhumation"
@@ -30,10 +34,6 @@ bronnen:
     url: "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin"
   - naam: "Gezondheid en Wetenschap : premiers secours en cas de deuil"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
-  - naam: "Flandre : démarches lors d’un décès"
-    url: "https://www.vlaanderen.be/regelingen-bij-een-overlijden"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Lors d'une crise grave, il peut s'écouler des heures ou des jours avant l'arrivée d'un médecin ou d'un entrepreneur de pompes funèbres. C'est lourd, mais rien ne presse. Dans la plupart des cas, une personne décédée n'est pas un danger pour la santé. Ce guide aide à faire ce qu'il faut, calmement et avec respect. **Les vivants passent toujours en premier** : aidez d'abord les blessés et les malades.
@@ -105,9 +105,22 @@ Source : [Marie Curie : soins après le décès](https://www.mariecurie.org.uk/p
 - Ne répandez pas de chaux et ne pulvérisez pas de désinfectant. Cela ne sert à rien.
 - Ne placez pas la personne près de nourriture, d'eau potable ou d'un puits.
 
-**N'inhumez pas vous-même.** En Belgique, ce n'est permis que dans un cimetière et avec l'autorisation de la commune. Si une catastrophe dure au point que la conservation n'est plus possible, les autorités organisent un cimetière temporaire avec des tombes individuelles et marquées. Renseignez-vous auprès de la commune ou de la police.
+Source : [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie : soins après le décès](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [OMS : questions sur les défunts après une catastrophe](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies)
 
-Source : [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie : soins après le décès](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [OMS : questions sur les défunts après une catastrophe](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [VRT NWS : que faire lorsqu'une personne décède](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be : inhumation](https://www.belgium.be/nl/familie/overlijden/begraven)
+## Inhumer est le dernier recours
+
+Une inhumation n'est permise que dans un cimetière et avec l'autorisation de la commune. Si une catastrophe dure au point que la conservation n'est plus possible, les autorités organisent un cimetière temporaire. Envoyez donc d'abord quelqu'un à la commune, à la police ou chez les pompiers, et réessayez chaque jour.
+
+**Seulement si personne n'est joignable et que la conservation n'est vraiment plus possible,** creusez une tombe provisoire. Faites en sorte qu'on puisse la retrouver et l'ouvrir plus tard.
+
+1. Attribuez d'abord un code et faites des photos et des notes, comme expliqué plus bas dans la partie sur l'identification.
+2. Choisissez un endroit à au moins 200 m de tout puits ou point d'eau potable et à 30 m d'une source, d'un ruisseau ou d'une rivière. Pas là où l'eau souterraine monte dans la fosse.
+3. Creusez pour chaque personne une tombe séparée de 1,5 m de profondeur. Les parois peuvent s'effondrer sur la personne qui creuse : donnez-leur une pente, plus douce encore en sol humide, et ne posez pas la terre au bord.
+4. Enveloppez la personne dans un drap et une bâche solide. Ne répandez pas de chaux.
+5. Mettez le code sur le corps et sur un repère fixe au-dessus de la tombe. Dessinez un plan avec les distances jusqu'à des points fixes, comme un mur ou un arbre.
+6. Signalez la tombe à la commune ou à la police dès que possible.
+
+Source : [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [HSE : Excavations](https://www.hse.gov.uk/construction/safetytopics/excavations.htm) · [VRT NWS : que faire lorsqu'une personne décède](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be : inhumation](https://www.belgium.be/nl/familie/overlijden/begraven)
 
 ## Ce qui est dangereux ou non
 
@@ -189,25 +202,10 @@ Voir aussi [Résilience mentale](/fr/app/gids/mentale-veerkracht/).
 
 Source : [Gezondheid en Wetenschap : premiers secours en cas de deuil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf)
 
-## Formalités quand tout fonctionne à nouveau
+## Quand les services fonctionnent à nouveau
 
-1. **Médecin :** demandez le certificat de décès. Après un accident ou un décès suspect, il y a aussi un rapport de police, et le parquet doit autoriser les funérailles.
-2. **Déclaration** le plus vite possible à la commune où la personne est décédée. L'entrepreneur de pompes funèbres s'en charge généralement. Il faut : le certificat, la carte d'identité du défunt et du déclarant, le permis de conduire et les dernières volontés s'il y en a.
-3. **L'autorisation** d'inhumer ou d'incinérer vient de cette même commune.
-4. **Prévenez** la banque, l'employeur, la mutualité, les assureurs, le notaire, le bailleur, l'énergie et le téléphone. La banque bloque les comptes jusqu'à ce que les héritiers soient connus.
-5. **La plaque d'immatriculation** et les autres documents sont à rendre au service compétent.
-6. **Demandez** s'il y a droit à une pension de survie ou à une intervention de la mutualité ou de l'assurance.
+1. Faites constater le décès par un médecin et demandez l'attestation.
+2. Déclarez le décès à la commune où la personne est morte, avec l'attestation et la carte d'identité. Une entreprise de pompes funèbres peut s'en charger.
+3. Remettez vos notes, photos et codes à la police ou à la commune, et gardez une copie.
 
-Gardez toutes vos notes, photos et factures : après une catastrophe, l'assurance et les autorités les demandent souvent.
-
-Source : [Flandre : déclaration de décès](https://www.vlaanderen.be/overlijdensaangifte) · [Flandre : démarches lors d’un décès](https://www.vlaanderen.be/regelingen-bij-een-overlijden) · [Belgium.be : inhumation](https://www.belgium.be/nl/familie/overlijden/begraven)
-
-## Liste de contrôle
-
-- [ ] En cas de doute : 112 et réanimation.
-- [ ] L'heure et les circonstances sont notées.
-- [ ] Un médecin est prévenu, ou quelqu'un est en route.
-- [ ] La personne est couchée à plat, couverte et au frais, avec un nom ou un code.
-- [ ] Tout le monde s'est lavé les mains.
-- [ ] Les enfants le savent, avec des mots simples.
-- [ ] La police ou la commune sait où se trouve la personne décédée.
+Source : [Flandre : déclaration de décès](https://www.vlaanderen.be/overlijdensaangifte)

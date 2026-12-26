@@ -5,6 +5,8 @@ volgorde: 5
 kort: "Être enceinte pendant une crise, un plan de naissance sans réseau, les signes d'alarme chez la mère et le bébé, les soins après la naissance, garder un nouveau-né au chaud peau contre peau, le sommeil sûr et les langes sans magasin."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "CDC: Urgent Maternal Warning Signs"
     url: "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
@@ -32,8 +34,6 @@ bronnen:
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_03.pdf"
   - naam: "Leefmilieu Brussel: Wasbare luiers"
     url: "https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Une grossesse n'attend pas la fin d'une crise. Avec un plan, une liste de signes d'alarme et assez de chaleur pour le bébé, vous faites déjà beaucoup. Si la naissance commence et qu'il n'y a pas de professionnel de santé, allez tout de suite à [Accoucher sans professionnel de santé](/fr/app/eerste-hulp/26-noodbevalling/). Pour l'allaitement et le biberon, voir [Nourrir un bébé en situation d'urgence](/fr/app/gids/babyvoeding-in-nood/).
@@ -60,26 +60,7 @@ Appelez le 112. Si l'appel ne passe pas, faites-vous conduire à un hôpital ou 
 
 Source : [CDC: Urgent Maternal Warning Signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75084)
 
-## Se préparer
-
-**Faites un plan de naissance sur papier,** avec votre sage-femme ou votre médecin :
-
-1. Où accouchez-vous ? Choisissez un premier lieu et un deuxième, au cas où des routes sont coupées.
-2. Comment y arrivez-vous, avec quelle voiture et quel carburant ? Qui conduit, et qui si cette personne n'est pas là ?
-3. Qui vous accompagne, et qui s'occupe des autres enfants ?
-4. Quelle sage-femme, quel médecin ou quel infirmier habite à distance de marche ? Faites connaissance à l'avance.
-5. Quand partez-vous ? Si la route est longue ou si une tempête menace, demandez à loger plus près de l'hôpital pendant les dernières semaines.
-
-**Préparez à partir de 7 mois, dans un seul sac :**
-
-- votre dossier de grossesse sur papier : groupe sanguin, date prévue, maladies, médicaments, accouchements précédents
-- des vêtements propres pour vous, et 10 grandes serviettes hygiéniques
-- des linges et des essuies propres : pour le lit, pour sécher le bébé et pour l'envelopper
-- 2 bonnets, des petits vêtements, une couverture et 20 langes
-- de l'eau et de la nourriture pour vous et la personne qui vous accompagne
-- une lampe, et vos médicaments
-
-**Prenez soin de vous**
+## Rester en bonne santé pendant la grossesse
 
 - Buvez assez d'eau sûre et mangez varié. Une femme enceinte a la priorité quand la nourriture ou l'eau est rare.
 - Évitez le lait cru, la viande crue, le poisson cru et les œufs crus. Chauffez les aliments à cœur.
@@ -207,3 +188,24 @@ Source : [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.a
 **Peau :** changez dès que le lange est mouillé ou sale, lavez à l'eau, séchez en tamponnant et laissez les fesses à l'air un moment chaque jour. Si vous avez peu de langes, laissez plus souvent le bébé sans lange sur un linge double, dans une pièce chaude.
 
 Source : [Leefmilieu Brussel: Wasbare luiers](https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
+
+## À l'avance : plan de naissance et sac
+
+**Faites un plan de naissance sur papier,** avec votre sage-femme ou votre médecin :
+
+1. Où accouchez-vous ? Choisissez un premier lieu et un deuxième, au cas où des routes sont coupées.
+2. Comment y arrivez-vous, avec quelle voiture et quel carburant ? Qui conduit, et qui si cette personne n'est pas là ?
+3. Qui vous accompagne, et qui s'occupe des autres enfants ?
+4. Quelle sage-femme, quel médecin ou quel infirmier habite à distance de marche ? Faites connaissance à l'avance.
+5. Quand partez-vous ? Si la route est longue ou si une tempête menace, demandez à loger plus près de l'hôpital pendant les dernières semaines.
+
+**Préparez à partir de 7 mois, dans un seul sac :**
+
+- votre dossier de grossesse sur papier : groupe sanguin, date prévue, maladies, médicaments, accouchements précédents
+- des vêtements propres pour vous, et 10 grandes serviettes hygiéniques
+- des linges et des essuies propres : pour le lit, pour sécher le bébé et pour l'envelopper
+- 2 bonnets, des petits vêtements, une couverture et 20 langes
+- de l'eau et de la nourriture pour vous et la personne qui vous accompagne
+- une lampe, et vos médicaments
+
+Source : [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [CDC: Pregnancy and postpartum in an emergency](https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html)

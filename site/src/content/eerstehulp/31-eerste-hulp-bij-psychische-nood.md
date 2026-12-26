@@ -1,7 +1,7 @@
 ---
 titel: Eerste hulp bij psychische nood
 volgorde: 31
-kort: "Blijf rustig, blijf bij de persoon en luister. Sluit eerst een lichamelijke oorzaak uit. Vraag bij wanhoop rechtstreeks of iemand aan zelfmoord denkt. Laat iemand in gevaar niet alleen en bel 112 of haal hulp."
+kort: "Blijf rustig, blijf bij de persoon en luister. Sluit eerst een lichamelijke oorzaak uit. Vraag rechtstreeks naar zelfmoord en laat niemand in gevaar alleen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -39,10 +39,9 @@ bronnen:
 - **Gedachten aan zelfmoord.** Praten over doodgaan of tot last zijn, geen uitweg zien, afscheid nemen, spullen weggeven of regelen, middelen verzamelen, meer drinken, zich terugtrekken.
 - **Dreigende agressie.** Roepen, staren, gespannen houding, rusteloos bewegen, met spullen gooien.
 
-**Denk eerst aan het lichaam.** Plotse verwardheid of vreemd gedrag kan komen door een te lage bloedsuiker (zie onderwerp 20), een beroerte (zie onderwerp 10), een hoofdletsel (zie onderwerp 9), hitte (zie onderwerp 11), een ernstige infectie (zie onderwerp 24) of CO-vergiftiging. Pijn in de borst kan een hartinfarct zijn (zie onderwerp 10).
+**Denk eerst aan het lichaam.** Plotse verwardheid of vreemd gedrag kan komen door een te lage bloedsuiker (zie [Diabetes](/app/eerste-hulp/20-diabetes-te-lage-of-te-hoge-suiker/)), een beroerte (zie [Beroerte en hartinfarct](/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), een hoofdletsel (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)), hitte (zie [Oververhitting en hitteslag](/app/eerste-hulp/11-oververhitting-en-hitteslag/)), een ernstige infectie (zie [Koorts](/app/eerste-hulp/24-koorts-bij-kinderen-en-volwassenen/)) of CO-vergiftiging. Pijn in de borst kan een hartinfarct zijn (zie [Beroerte en hartinfarct](/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 
 Bron: [Gezondheid en Wetenschap: Schokkende gebeurtenis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [Gezondheid en Wetenschap: Paniekaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Wat doen
 
@@ -54,14 +53,14 @@ Bron: [Gezondheid en Wetenschap: Schokkende gebeurtenis](https://www.gezondheide
 4. Vraag wat de persoon nu nodig heeft: water, warmte, een rustige plek, nieuws over familie.
 5. Breng hem bij iemand die hij vertrouwt.
 
-Meer hierover staat in de gids Mentale veerkracht en psychologische eerste hulp.
+Meer hierover staat in [Mentale veerkracht en psychologische eerste hulp](/app/gids/mentale-veerkracht/).
 
 ### Paniekaanval
 
 1. Blijf bij de persoon en blijf zelf kalm.
 2. Vraag of hij dit herkent en weet dat het een paniekaanval kan zijn. Kent hij dit niet, of twijfel je, behandel het dan als een lichamelijk probleem en zoek medische hulp.
 3. Zeg dat het binnen enkele minuten weer afneemt.
-4. Adem samen: rustig in door de neus en langzaam uit. Laat hem jouw ritme volgen (zie onderwerp 22).
+4. Adem samen: rustig in door de neus en langzaam uit. Laat hem jouw ritme volgen (zie [Astma en benauwdheid](/app/eerste-hulp/22-astma-en-benauwdheid/)).
 5. Vraag wat helpt en wie je kunt verwittigen.
 
 ### Verwardheid of psychose
@@ -81,7 +80,7 @@ Meer hierover staat in de gids Mentale veerkracht en psychologische eerste hulp.
 4. Is er een concreet plan, laat hem dan geen moment alleen. Haal weg wat hij kan gebruiken, zo veel mogelijk in overleg met hem.
 5. Zeg dat je dit niet alleen kunt dragen en vraag wie je erbij mag halen.
 6. Is het gevaar onmiddellijk: Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als.
-7. Heeft hij zichzelf al iets aangedaan, verzorg dan eerst dat letsel. Bij inname van een product of medicijnen: zie onderwerp 12.
+7. Heeft hij zichzelf al iets aangedaan, verzorg dan eerst dat letsel. Bij inname van een product of medicijnen: zie [Vergiftiging en CO](/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Dreigende agressie
 
@@ -92,12 +91,11 @@ Meer hierover staat in de gids Mentale veerkracht en psychologische eerste hulp.
 
 Bron: [Gezondheid en Wetenschap: Schokkende gebeurtenis](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Paniekaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Als hulp lang op zich laat wachten
 
 - Wissel elkaar af, zodat er altijd iemand bij de persoon is en jij kunt rusten.
 - Zorg voor een vast ritme: eten, drinken, slapen en een kleine taak.
-- Laat hem zijn eigen geneesmiddelen verder nemen zoals voorgeschreven (zie de gids Medicatie en zorg).
+- Laat hem zijn eigen geneesmiddelen verder nemen zoals voorgeschreven (zie [Medicatie en zorg in een noodsituatie](/app/gids/medicatie-en-zorg/)).
 - Hou alcohol en drugs weg.
 - Bij gevaar voor zelfmoord: hou geneesmiddelen, wapens, touwen en scherpe voorwerpen achter slot.
 - Zoek een arts, verpleegkundige of andere zorgverlener in de buurt als iemand niet meer voor zichzelf of zijn kinderen kan zorgen, een week niet slaapt en in de war is, of niet meer zegt wat hij van plan is.
@@ -111,7 +109,6 @@ Bron: [Gezondheid en Wetenschap: Schokkende gebeurtenis](https://www.gezondheide
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO: Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Nationaal Crisiscentrum: Praat erover (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Nationaal Crisiscentrum: Praat erover (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Nationaal Crisiscentrum: Praat erover (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
-
 ## Bel 112 als
 
 - iemand op het punt staat zichzelf of een ander iets aan te doen;
@@ -122,12 +119,10 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Laat iemand met een concreet plan niet alleen. Blijf zelf en stuur een ander om hulp.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Zelfmoordgedachten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap: Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap: Agressief gedrag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Gezondheid en Wetenschap: Paniekaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

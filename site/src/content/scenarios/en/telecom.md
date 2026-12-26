@@ -1,213 +1,141 @@
 ---
-titel: No phone or internet
+titel: "No phone or internet"
 volgorde: 2
-kort: "The mobile network, the landline or the internet is not working or is working badly."
+kort: "Mobile, landline or internet is not working or works badly. How to get help, find your family and get news, even after days."
 stappen:
-  - "Listen to a battery-powered radio or the car radio for official announcements."
-  - "If you cannot reach your family, go to the meeting point you agreed in advance."
-  - "Look out for neighbours and family who need extra help. Go and see them if you cannot call."
-  - "Call 112 only if someone's life is in danger. If that does not work, have someone else call or ask for help in your neighbourhood (see Emergency numbers, If you cannot call)."
-  - "If the network still works, only phone if it is really necessary and preferably send a text message."
-  - "Let a contact person outside the affected area know that you are safe, as soon as you can."
-  - "After the service is restored, wait a while before phoning or going online again, so that the network can stabilise."
+  - "Try one text message. It sometimes still gets through when calls do not."
+  - "Turn on a battery radio or the car radio and listen at fixed times."
+  - "Danger to life: try 112, even if your screen shows only an emergency number. If it does not work, use another phone, try another place or send someone to the police, fire service or hospital."
+  - "If you cannot reach your family, go to the agreed meeting point. Leave a note at home with the place and time."
+  - "Call in every day on neighbours and family who live alone or need care."
+  - "Put phones in flight mode and try at fixed times."
 niet:
   - "Do not call 112 or 101 for information about the outage."
-  - "Do not call 112 just because your mobile phone shows 'network not available, emergency calls only'."
-  - "Do not forward unconfirmed messages."
+  - "Do not pass on messages you cannot check."
+  - "Do not drive around for hours looking for signal: you will need your fuel later."
 status: concept
-datum: "2026-11-18"
-bronnen:
-  - naam: "National Crisis Center: disruption of the digital infrastructure"
-    url: https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure
-  - naam: "National Crisis Center: information during an emergency"
-    url: https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation
-  - naam: "National Crisis Center: stay informed"
-    url: https://crisiscenter.be/en/what-can-you-do/stay-informed
-  - naam: "National Crisis Center: evacuating"
-    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate
-  - naam: "National Crisis Center: an emergency kit at home"
-    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
-  - naam: "National Crisis Center: make a plan"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan
-  - naam: "National Crisis Center: OFF/ON brochure on electricity shortages"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf
-  - naam: "BE-Alert: how does BE-Alert work?"
-    url: https://www.be-alert.be/en/how-does-be-alert-work
-  - naam: "112.be"
-    url: https://112.be/en
-  - naam: "112.be: frequently asked questions"
-    url: https://112.be/en/frequently-asked-questions
-  - naam: "112.be: how do I call 112?"
-    url: https://112.be/en/how-call/how-call-112
-  - naam: "Vlaanderen.be: emergency calls"
-    url: https://www.vlaanderen.be/noodoproepen
-  - naam: "FPS Economy: questions from households about electricity shortages"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "National Crisis Center: a plan in your neighbourhood or association"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club
-  - naam: "National Crisis Center: brochure Prepared together"
-    url: "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf"
-  - naam: "National Crisis Center: spread the right information"
-    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/share-right-information
-  - naam: "Denk vooruit: information booklet Prepare for an emergency"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Red Cross Flanders: power and communication outage"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "BEREC: access to emergency services"
-    url: https://www.berec.europa.eu/en/emergency-means
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
-  - naam: "Denk vooruit: questions and answers (source file November 2025)"
-    url: https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf
-  - naam: "Denk vooruit: no power"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
-  - naam: "Ready.gov: make a plan"
-    url: https://www.ready.gov/plan
-  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe (2026)"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
-  - naam: "LetzPrepare: guide (Luxembourg)"
-    url: https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf
+datum: "2026-12-26"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
+bronnen:
+  - naam: "FPS Economy: questions from households about electricity shortages"
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
+  - naam: "German Bundestag (TAB): consequences of a long, large-scale power cut"
+    url: "https://dserver.bundestag.de/btd/17/056/1705672.pdf"
+  - naam: "National Crisis Center: disruption of the digital infrastructure"
+    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure"
+  - naam: "112.be: frequently asked questions"
+    url: "https://112.be/en/frequently-asked-questions"
+  - naam: "Berlin, Steglitz-Zehlendorf: review of the January 2026 power cut"
+    url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
+  - naam: "National Crisis Center: information during an emergency"
+    url: "https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation"
+  - naam: "Red Cross Flanders: power and communication outage"
+    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "Ready.gov: Get Tech Ready"
+    url: "https://www.ready.gov/get-tech-ready"
+  - naam: "National Crisis Center: a plan in your neighbourhood or association"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club"
+  - naam: "UK government: Community Emergency Plan Toolkit"
+    url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "National Crisis Center: disruption of electricity"
+    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply"
+  - naam: "Ready.gov: cybersecurity"
+    url: "https://www.ready.gov/cybersecurity"
+  - naam: "National Crisis Center: an emergency kit at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
 ---
 
-## Recognise
+If the power is out too, follow [Without power and internet: from the first hour to weeks](/en/app/gids/lange-uitval/).
 
-**Overloaded network**
+## What stops working
 
-- During exceptional events the mobile networks quickly become overloaded. Calls fail or drop out; messages sometimes still get through.
+| What | How long it still works without power |
+|---|---|
+| Wi-Fi, internet at home and landline through the router | stops at once |
+| Mobile internet | at once to 1 hour |
+| Calls and text messages by mobile | usually 1 to 2 hours, sometimes up to 8 hours, but the network is soon overloaded |
+| Radio | stays: large transmitters have emergency power for days |
 
-**Failure due to a power cut**
+Without a network, payment cards, personal alarms, navigation and warnings through BE-Alert stop too. So no message on your phone does not mean that nothing is happening.
 
-- Mobile masts last one to two hours without power; mobile internet (4G and 5G) probably drops out straight away.
-- A landline via the internet only works if the router, connection and handset have power. It is unlikely that your landline will still work; if you hear a dial tone, you can call the emergency services.
-- With enough signal you can call 112 via any operator. 100 and 101 are then not guaranteed.
+Source: [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [German Bundestag (TAB): consequences of a long, large-scale power cut](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [112.be: frequently asked questions](https://112.be/en/frequently-asked-questions)
 
-**Fault in or attack on the digital infrastructure**
+## First hours
 
-- A technical defect, a solar storm, a tornado or an attack on critical infrastructure can also cut phone and internet. Services that depend on them, such as paying by card, then stop working too.
+**Getting a message out**
 
-Source: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [Denk vooruit: questions and answers](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
+1. Send a short text to one person outside the area: who is safe, where you are, when you will try again. Let that person inform the others.
+2. If it does not work, try another place. At the edge of the affected area there is often still signal.
+3. After that, try at fixed times, for example at 8:00, 12:00 and 18:00. Leave the phone in flight mode in between.
 
-## Prepare
+**Getting help when life is in danger**
 
-**Arrangements with your family and your neighbours**
+1. Call 112. Your phone uses any network that is still there, including that of another operator. There does have to be a SIM card in it.
+2. If it does not work, try another phone, another place or 101.
+3. If nothing works, send 2 people to the nearest police station, fire station or hospital. The [map](/en/app/kaart/) shows them offline too. On the way, stop any emergency vehicle.
+4. Give them a note: address, what happened, how many injured, how they are doing and what time it is.
+5. Do not leave the casualty alone if there is another way.
 
-- Agree a meeting point with your family for when you cannot reach each other, and agree who needs extra help.
-- Choose a contact person outside your region whom everyone lets know that they are safe.
-- Agree with your neighbours how you will reach each other without phone or internet, and who has useful equipment, such as a battery-powered radio.
-- Keep your emergency plan and a list of important phone numbers on paper: family, friends, utility companies, GP and insurer.
+There is more in [Emergency call](/en/app/gids/noodoproep/).
 
-**Where to ask for help if you cannot call**
+**Finding your family.** Go to the agreed meeting point. If there is none, go home if that is safe. If you leave, hang a note on the inside of the door: where you are, with whom, since when, when you will be back.
 
-- Ask your municipal administration what the municipality provides when calling is no longer possible, for example an information and reception point.
-- Know where the nearest fire station, police and hospital are, near your home and your work. The map in the app shows them, with the Nearest button.
+Source: [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [112.be: frequently asked questions](https://112.be/en/frequently-asked-questions) · [Berlin, Steglitz-Zehlendorf: review of the January 2026 power cut](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [Red Cross Flanders: power and communication outage](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-**Receiving information without internet**
+## First days
 
-- Keep a battery-powered or wind-up radio ready, with FM and preferably DAB+, and tune it to your regional station now (see the Communication and alerting guide).
-- Register with BE-Alert for free (text message, voice call or email) and follow the channels of the municipality, province, police zone and fire service zone. They only reach you as long as the mobile network or internet works.
+**News without internet**
 
-**Power for your devices**
+- Listen 2 times a day at a fixed time and write down: time, station, what was said. You will find a station in [Communication and alerting](/en/app/gids/communicatie-en-alarmering/). Poor reception: see [Radio in practice](/en/app/gids/radio-in-de-praktijk/).
+- Go past the town hall or the municipality's information point every day. Look at the notice boards. A loudspeaker vehicle often cannot be understood indoors: go outside or ask.
+- Only pass on what you have from a station, the police or the municipality. See [Disinformation](/en/app/gids/desinformatie/).
 
-- Keep phones and laptops charged, with spare batteries and a charged power bank. A solar charger can also help.
+**Messages in the neighbourhood**
 
-**112 in other forms**
+- Agree on 1 place and 2 fixed times, for example 10:00 and 18:00.
+- Hang up a board there with 3 sections: news with source, wanted, offered. Do not put up names of people who are ill, alone or away.
+- Give notes to people who are going out anyway. Write the name, address, date and time on them.
+- Walkie-talkies work without a network over a short distance. Agree on a channel and listening times: the first 5 minutes of every hour. See [Radio in practice](/en/app/gids/radio-in-de-praktijk/).
 
-- Install and register the 112 BE app. It passes on your location and has a chat function for deaf and hard-of-hearing people and people with a speech impairment, but like calling it only works with a network.
-- Deaf and hard-of-hearing people can also ask for help by text message, via separate four-digit numbers (see the Emergency call guide).
+**Your phone is still useful.** The map, photos, torch and this guide work without a network. Turn the brightness down and recharge in the car or with a power bank. See [Digital preparation](/en/app/gids/digitale-voorbereiding/).
 
-**Money and payments**
+Source: [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [German Bundestag (TAB): consequences of a long, large-scale power cut](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf: review of the January 2026 power cut](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [National Crisis Center: a plan in your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [UK government: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready)
 
-- Keep cash at home, enough for basic needs for about 72 hours, for example 70 euros per adult and 30 euros per child.
+## Longer than three days
 
-Source: [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: emergency kit](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [LetzPrepare](https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf) · [BE-Alert](https://www.be-alert.be/en/how-does-be-alert-work) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Denk vooruit: questions and answers](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Ready.gov: make a plan](https://www.ready.gov/plan)
+- **Regular contact.** 1 time a day, send someone on foot or by bicycle to a place where there is signal or where news is posted, with all the notes from the street. Always with 2 people, in daylight, with an agreed time of return.
+- **Family further away.** Give your name and where you are staying to the shelter or information point. How to look for someone is explained in [Missing people and reuniting](/en/app/gids/vermist-en-herenigen/).
+- **Signals.** Agree with neighbours on a sign for help, such as 3 whistle blasts or a cloth at the window. See [Signals and emergency codes](/en/app/gids/signalen-en-noodcodes/).
+- **Doctor and pharmacy.** Making an appointment is no longer possible. Go there yourself with a note: symptoms, since when, which medicines.
+- **Paying.** Only cash still works. See [Cyberattack and payment outage](/en/app/wat-nu/cyberaanval-en-betalingen/).
 
-## During
+Source: [German Bundestag (TAB): consequences of a long, large-scale power cut](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf: review of the January 2026 power cut](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [UK government: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
 
-### At home
+## Who needs extra help
 
-**Following the news**
+- **Anyone who wears a personal alarm.** The button no longer works. Agree on 2 visits a day and a sign at the window, for example a curtain that is opened every morning.
+- **Deaf, hard of hearing or difficulty speaking.** The 112 BE app and emergency help by text only work with a network. Find a neighbour who writes down the news and who goes with you to get help.
+- **Children.** Give each child a piece of paper with their name, address, the agreed meeting point and a number.
+- **Anyone who does not speak the language.** Use the [phrasebook](/en/app/taalgids/), which works offline.
 
-- Listen to the battery-powered or wind-up radio, or the car radio. Also watch for police loudspeaker vans, information boards, leaflets and door-to-door communication.
-- If you do not have a radio, go to neighbours who have one, and pass the information on to those who are isolated.
-- If the network works, information also comes via BE-Alert, TV, websites and social media. Do not forward anything that does not come from an official source.
+Source: [112.be: frequently asked questions](https://112.be/en/frequently-asked-questions) · [UK government: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf) · [Red Cross Flanders: power and communication outage](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
 
-**Neighbours and family**
+## When it is over
 
-- Look out for neighbours or family who need extra help. If you cannot get through, go and see them.
-- If you cannot reach your family, go to the meeting point in your emergency plan.
+1. Wait a while before calling and browsing. The mobile network may need hours after the power is back.
+2. First send a text to your contact person.
+3. Do not trust any message that now asks for codes, money or a click.
 
-**Asking for help when someone's life is in danger**
+Source: [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [National Crisis Center: disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [Ready.gov: cybersecurity](https://www.ready.gov/cybersecurity)
 
-- Call 112 for an ambulance and the fire service, or 101 for urgent police assistance. Calling 112 is free throughout Europe, with a mobile phone even without an active subscription, but only with a SIM card. If the network works, the 112 BE app is also an option.
-- If you cannot get through, try another device or another place, or have neighbours or bystanders call. If 112 cannot be reached, try 101. If calling does not work at all, ask for help in your neighbourhood, follow the radio and go to the municipality's information and reception point if there is one. See Emergency numbers in the app, If you cannot call, and the Emergency call guide.
+## Prepare in advance
 
-**Keeping the network free**
+- A battery or wind-up radio, with spare batteries, and the frequency of your station on a label.
+- Numbers and addresses on paper: family, neighbours, doctor, contact person outside the area.
+- 1 meeting point close to home and 1 further away.
+- The [map and guides offline](/en/app/offline/) on every device in the house.
 
-- Only phone if it is really necessary and preferably send a text or a message. Avoid unnecessary internet use.
-- An outage in itself is not an emergency. Do not call the emergency numbers to ask what is going on.
-- Keep your mobile phone and power bank charged.
-
-Source: [112.be: frequently asked questions](https://112.be/en/frequently-asked-questions) · [112.be: how do I call 112?](https://112.be/en/how-call/how-call-112) · [Vlaanderen.be: emergency calls](https://www.vlaanderen.be/noodoproepen) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Red Cross Flanders: power and communication outage](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [BEREC](https://www.berec.europa.eu/en/emergency-means) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: a plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: stay informed](https://crisiscenter.be/en/what-can-you-do/stay-informed) · [National Crisis Center: spread the right information](https://crisiscenter.be/en/what-can-you-do/right-reflex/share-right-information) · [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [National Crisis Center: OFF/ON brochure](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
-
-### Outdoors or on the move
-
-- If you have to leave, let your family and contact person know as soon as you can where you are going and when you will arrive.
-- Warn neighbours with reduced mobility or little support.
-
-Source: [Denk vooruit: questions and answers](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
-
-### In the car
-
-- Listen to the car radio for news and official announcements.
-
-Source: [Denk vooruit: no power](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [National Crisis Center: OFF/ON brochure](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
-
-### At work or at school
-
-- Discuss with colleagues how you will reach each other if phone and internet fail.
-- Check whether your children's school is prepared for an emergency.
-
-Source: [National Crisis Center: make a plan](https://crisiscenter.be/en/what-can-you-do/make-plan)
-
-### Children
-
-- Agree a meeting point with children for when you cannot phone each other, and practise it regularly.
-- Share out tasks in advance, for example who collects the children.
-
-Source: [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [Denk vooruit: questions and answers](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
-
-### Vulnerable people
-
-- A personal alarm and other home services can fail. Ask your care service in advance how they can be reached during a long outage.
-- Agree with neighbours who will go and check on them if phoning does not work.
-- Deaf, hard of hearing or speech-impaired: register in advance in the 112 BE app and request the text message numbers for emergency help.
-
-Source: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [National Crisis Center: make a plan](https://crisiscenter.be/en/what-can-you-do/make-plan) · [BEREC](https://www.berec.europa.eu/en/emergency-means)
-
-## Afterwards
-
-- Wait a while before you phone again or go online, so that the system can stabilise.
-- Let your contact person and family know that you are safe, and check with vulnerable relatives and neighbours that everything is all right.
-- Recharge your devices and power bank and restock your emergency kit.
-- Update your list of phone numbers and your emergency plan if something did not work.
-
-Source: [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: emergency kit](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: OFF/ON brochure](https://crisiscentrum.be/sites/default/files/documents/files/OffOn-triptyque-N.pdf)
-
-## Do not
-
-- Do not call 112, 101 or other emergency numbers for information about the outage. During earlier power failures this overloaded the emergency numbers.
-- Do not call 112 just because your mobile phone shows "network not available, emergency calls only".
-- Do not forward unconfirmed messages.
-- Do not make unnecessary calls or stream while the network is overloaded.
-
-Source: [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [112.be: frequently asked questions](https://112.be/en/frequently-asked-questions) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [National Crisis Center: stay informed](https://crisiscenter.be/en/what-can-you-do/stay-informed)
-
-## More information
-
-In advance, or if the internet works: 112.be and the 112 BE app, BE-Alert, the National Crisis Center, the FPS Economy (telephony during an electricity shortage) and the BIPT (telecommunications regulator).
-
-Source: [112.be](https://112.be/en) · [BE-Alert](https://www.be-alert.be/en/how-does-be-alert-work) · [National Crisis Center: stay informed](https://crisiscenter.be/en/what-can-you-do/stay-informed) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Source: [National Crisis Center: an emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [National Crisis Center: a plan in your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: disruption of the digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure)

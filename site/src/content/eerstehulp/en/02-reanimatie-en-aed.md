@@ -1,9 +1,9 @@
 ---
 titel: CPR and AED
 volgorde: 2
-kort: "If someone does not respond and is not breathing normally: have someone call 112 or get help, give 30 chest compressions, give 2 rescue breaths and use an AED."
+kort: "Push hard and fast on the middle of the chest 30 times, give 2 breaths and repeat. Child or baby: start with 5 breaths. Have someone fetch an AED."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): How do you perform CPR?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren
@@ -30,7 +30,7 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -118,11 +118,10 @@ Call with the speaker on and keep performing CPR in the meantime. If the connect
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in. Send someone else to fetch an AED.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Send someone else to fetch an AED. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - If there are two of you: one performs CPR, the other goes to get help and brings an AED if possible.
 - If you are alone without a phone: for an adult, get help first and then start CPR; for a child, perform CPR for 1 minute first and then go and get help.
 - If you are alone, do not go to fetch an AED unless it is close by and visible. Start CPR.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Resuscitation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

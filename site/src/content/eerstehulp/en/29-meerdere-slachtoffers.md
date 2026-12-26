@@ -1,7 +1,7 @@
 ---
 titel: Several casualties
 volgorde: 29
-kort: "First report what happened and how many injured there are. Have everyone who can walk gather together. Then go to the silent casualties, stop severe bleeding and open airways, and only go back for fuller care after that."
+kort: "Have those who can walk sit together. Go first to the quiet ones: open the airway and stop heavy bleeding. Count the injured and send someone for help."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -33,7 +33,6 @@ The steps below are designed for helpers with basic first aid training. If you d
 
 Source: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf)
 
-
 ## What to do
 
 ### The first minutes
@@ -57,10 +56,10 @@ Always check a child under 2 years old among the first. In such a young child it
 
 Keep it short. Only stop what is costing someone their life now, then move on.
 
-1. **Bleeding severely?** Press on the wound. Have a bystander or the casualty keep pressing. If you have a tourniquet, you may use it here as a first quick measure for life-threatening bleeding from an arm or leg (see topic 3). **First.**
+1. **Bleeding severely?** Press on the wound. Have a bystander or the casualty keep pressing. If you have a tourniquet, you may use it here as a first quick measure for life-threatening bleeding from an arm or leg (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)). **First.**
 2. **Talking normally?** Look for a wound from a sharp or flying object in the neck, chest, back, armpits, abdomen, groin or buttocks. If there is one: **first.** If there is none: **next.**
 3. **Not talking, or confused?** Open the airway and check breathing for no more than 10 seconds. If they are breathing, put them in the recovery position. **First.**
-4. **Not breathing?** Open the airway. Only start CPR if there are enough helpers and nobody else will bleed to death or choke because of it (see topic 2). If there are too few helpers, lay the casualty on their side and move on.
+4. **Not breathing?** Open the airway. Only start CPR if there are enough helpers and nobody else will bleed to death or choke because of it (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)). If there are too few helpers, lay the casualty on their side and move on.
 
 ### After that
 
@@ -71,10 +70,9 @@ Keep it short. Only stop what is costing someone their life now, then move on.
 
 Source: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
-- Bring casualties together in one sheltered place if that can be done safely (see topic 28). Put those who go first closest to the access road.
+- Bring casualties together in one sheltered place if that can be done safely (see [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/)). Put those who go first closest to the access road.
 - Keep a card for each casualty: name, injury, what was done and the time. Pin it on.
 - Keep everyone warm with blankets, coats or cardboard under and over the body.
 - Have injured people who are fully conscious keep an eye on each other.
@@ -96,7 +94,6 @@ After that, follow the instructions of the emergency services.
 
 Source: [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Call 112 if
 
 - there is more than one injured person, even if the injuries seem minor;
@@ -105,12 +102,10 @@ Source: [NHS England: Ten Second Triage, non-clinical responders](https://www.en
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Send two people with a note: location, what happened, number of injured, number in the **first** group.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

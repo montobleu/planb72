@@ -1,9 +1,9 @@
 ---
 titel: Ertrinken
 volgorde: 14
-kort: "Gehen Sie ohne Ausbildung nicht selbst ins Wasser. Reichen oder werfen Sie etwas zu. Atmet die ertrinkende Person nicht: Geben Sie zuerst 5 Beatmungen und beginnen Sie dann mit der Wiederbelebung. Lassen Sie immer 112 anrufen oder Hilfe holen."
+kort: "Nicht selbst ins Wasser: etwas reichen oder werfen. Atmet die Person nicht, zuerst 5 Beatmungen, dann wiederbeleben. Abtrocknen und warm halten."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Ertrinken"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking
@@ -20,7 +20,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -33,10 +33,8 @@ Worauf Sie achten müssen:
 - Erbrechen;
 - Bewusstlosigkeit oder keine normale Atmung;
 - eine Kopf- oder Wirbelsäulenverletzung nach einem Sprung oder Sturz in flaches Wasser;
-- Unterkühlung: Das Wasser ist fast immer kälter als der Körper (siehe Thema 10);
+- Unterkühlung: Das Wasser ist fast immer kälter als der Körper (siehe [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/));
 - nach der Rettung können noch eine Lungenentzündung oder eine Hirnschädigung auftreten, auch wenn es zunächst gut auszusehen scheint.
-
-In Europa ist Ertrinken die vierthäufigste Todesursache bei Kindern von 5 bis 14 Jahren. Menschen über 50 Jahre ertrinken am häufigsten.
 
 Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -57,7 +55,7 @@ Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap
 3. Rufen Sie 112 an oder lassen Sie anrufen, wenn das noch nicht geschehen ist. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
 4. Bewusstlos und keine normale Atmung:
    - Geben Sie zuerst 5 Beatmungen. Nach Ertrinken ist der Verlauf besser, wenn die Person zuerst beatmet wird.
-   - Beginnen Sie danach mit der normalen Wiederbelebung: 30 Herzdruckmassagen und 2 Beatmungen (siehe Thema 2).
+   - Beginnen Sie danach mit der normalen Wiederbelebung: 30 Herzdruckmassagen und 2 Beatmungen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
    - Lassen Sie jemanden einen AED holen. Trocknen Sie den Brustkorb ab, bevor Sie die Elektroden aufkleben, und folgen Sie den Anweisungen des Geräts.
    - Machen Sie weiter, bis der Rettungsdienst übernimmt. Rechnen Sie mit einer möglichen Wirbelsäulenverletzung.
 5. Bewusstlos, aber normale Atmung: Bringen Sie die Person in die stabile Seitenlage. Vermuten Sie eine Wirbelsäulenverletzung, lassen Sie sie liegen, solange sie spontan atmet. Prüfen Sie jede Minute die Atmung.
@@ -66,7 +64,7 @@ Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap
 
 ### Kinder und Säuglinge
 
-Gehen Sie in denselben Schritten vor. Beatmen Sie einen Säugling über Mund und Nase zugleich, ein größeres Kind Mund zu Mund. Drücken Sie bei einem Säugling mit zwei Daumen, bei einem Kind mit einer oder zwei Händen (siehe Thema 2).
+Gehen Sie in denselben Schritten vor. Beatmen Sie einen Säugling über Mund und Nase zugleich, ein größeres Kind Mund zu Mund. Drücken Sie bei einem Säugling mit zwei Daumen, bei einem Kind mit einer oder zwei Händen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Wirbelsäulenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
@@ -76,9 +74,10 @@ Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap
 - Beatmungen sind hier besonders wichtig, weil die betroffene Person keinen Sauerstoff bekam. Geben Sie sie, wenn Sie können.
 - Wechseln Sie sich mit anderen Helfern alle 1 bis 2 Minuten ab, ohne die Wiederbelebung zu unterbrechen.
 - Muss die Person transportiert werden, führen Sie die Wiederbelebung während des Transports ohne Unterbrechung auf einem harten Untergrund durch.
-- Schützen Sie die Person vor weiterer Auskühlung: nasse Kleidung aus, abtrocknen, zudecken, vom Boden isolieren, Schutz vor Wind. Ist die Person unterkühlt und hat einen Kreislaufstillstand, führen Sie die Wiederbelebung ohne Unterbrechung durch, bis sie aufgewärmt ist (siehe Thema 10).
+- Schützen Sie die Person vor weiterer Auskühlung: nasse Kleidung aus, abtrocknen, zudecken, vom Boden isolieren, Schutz vor Wind. Ist die Person unterkühlt und hat einen Kreislaufstillstand, führen Sie die Wiederbelebung ohne Unterbrechung durch, bis sie aufgewärmt ist (siehe [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/)).
 - Auch eine Person, der es wieder gut zu gehen scheint, muss untersucht werden. Beobachten Sie sie in der Zwischenzeit ständig: Atmung, Bewusstsein und Temperatur. Später können eine Lungenentzündung oder eine Hirnschädigung auftreten.
-- Nach einem Sprung in flaches Wasser: Bewegen Sie die Person so wenig wie möglich und halten Sie den Kopf in einer Linie mit dem Rücken (siehe Thema 9).
+- Nach einem Sprung in flaches Wasser: Bewegen Sie die Person so wenig wie möglich und halten Sie den Kopf in einer Linie mit dem Rücken (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [Gezondheid en Wetenschap: Unterkühlung](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling)
 
@@ -93,10 +92,9 @@ Jede Person nach einem Ertrinkungsunfall muss untersucht werden, auch wenn es ni
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie jemanden einen AED holen, wenn einer in der Nähe ist.
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande). Dort steht, was Sie bei einem Erwachsenen und bei einem Kind tun.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande). Dort steht, was Sie bei einem Erwachsenen und bei einem Kind tun.
 
 Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

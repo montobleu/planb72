@@ -1,9 +1,9 @@
 ---
 titel: Reanimatie en AED
 volgorde: 2
-kort: "Reageert iemand niet en ademt hij niet normaal: laat 112 bellen of hulp halen, druk 30 keer op de borst, geef 2 beademingen en gebruik een AED."
+kort: "Duw 30 keer hard en snel midden op de borst, geef 2 beademingen en herhaal. Bij kind of baby: begin met 5 beademingen. Laat een AED halen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hoe moet je reanimeren?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren
@@ -116,11 +116,10 @@ Bel met de luidspreker aan en blijf intussen reanimeren. Werkt de verbinding, da
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn. Stuur iemand anders om een AED te halen.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Stuur iemand anders om een AED. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Zijn jullie met twee: de ene reanimeert, de andere gaat hulp halen en brengt een AED mee als dat kan.
 - Ben je alleen zonder telefoon: bij een volwassene haal je eerst hulp en begin je dan te reanimeren; bij een kind reanimeer je eerst 1 minuut en ga je dan hulp halen.
 - Ben je alleen, ga dan geen AED halen, tenzij hij vlakbij en zichtbaar is. Begin te reanimeren.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Reanimatie](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

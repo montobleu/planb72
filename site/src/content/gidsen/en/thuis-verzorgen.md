@@ -2,14 +2,18 @@
 titel: "Caring for a sick or injured person at home"
 module: gezondheid
 volgorde: 4
-kort: "Looking after someone at home for days when no home care comes, covering the bed, washing, turning, drinking and eating, fever, measuring and recording, protecting yourself and knowing when home is no longer enough."
+kort: "Looking after someone at home for days when no home care comes: the bed, washing, turning, drinking and eating, fever, measuring and recording, protecting yourself, knowing when home is no longer enough, and being there when someone is dying."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Hesperian: How to Take Care of a Sick Person"
     url: "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf"
   - naam: "NHS: Sepsis"
     url: "https://www.nhs.uk/conditions/sepsis/"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts"
   - naam: "MedlinePlus: Pulling a patient up in bed"
     url: "https://medlineplus.gov/ency/patientinstructions/000429.htm"
   - naam: "UZ Leuven: Decubituspreventie"
@@ -34,8 +38,8 @@ bronnen:
     url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=248&section=1.3"
   - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
     url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
-vertaling: machine
-origineel_datum: "2026-12-26"
+  - naam: "NHS Wirral: The last days of life"
+    url: "https://www.wchc.nhs.uk/?p=28722"
 ---
 
 Sometimes a person cannot get to hospital or no nurse comes. Then you provide the care, day and night. Good care is mostly this: giving drinks, keeping the person clean and dry, turning them on time, and observing and recording in the same way every day. For medicines and devices, see [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
@@ -50,12 +54,14 @@ Get help immediately for any of these signs:
 - seizures, a stiff neck, or spots that do not fade when you press on them
 - no urine for 12 hours, or unable to drink anything for a day
 - severe, constant stomach pain with vomiting
-- fever above 39 °C that does not come down, or fever for longer than 4 days
+- fever above 39 °C that does not come down, or fever for longer than 3 days
 - violent shivering, pale or blotchy skin and feeling very ill: this may be sepsis
 
 Call 112. If that does not work, transport the person or ask for help nearby (see Emergency numbers, If you cannot call). **Do not wait until transport becomes impossible.** If the road is long, unsafe or about to be cut off, leave earlier.
 
-Source: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/)
+If you are unsure how serious it is, or have to transport someone, see [Ill without a doctor](/en/app/gids/ziek-zonder-arts/).
+
+Source: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [NHS: Sepsis](https://www.nhs.uk/conditions/sepsis/) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts)
 
 ## The room and the bed
 
@@ -173,3 +179,17 @@ Source: [MedlinePlus: Vital signs](https://medlineplus.gov/ency/article/002341.h
 Talk to the patient, even if there is little response. Say what you are going to do before you do it, and let the person decide for themselves what is still possible.
 
 Source: [Hesperian: How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_04.pdf) · [UZ Leuven: Decubituspreventie](https://www.uzleuven.be/nl/media/cf30172b-7cf8-46ec-8dc7-3a0cd48d46b0/decubituspreventie.pdf) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
+
+## When someone is dying
+
+With a long, incurable illness the end may come at home. These are common signs of the last days: sleeping a lot, hardly eating or drinking, cold or blotchy hands and feet, restlessness, and irregular breathing with pauses. Rattling sounds distressing, but usually does not trouble the person. **If the person was not incurably ill, these are warning signs:** get help immediately.
+
+1. Stay with them and take turns. Talk softly and say who is there, even if there is no answer.
+2. Do not force food or drink. Give small sips from a teaspoon, only if the person is awake and swallows without coughing.
+3. Moisten the mouth often with a soft, wet toothbrush and apply balm to the lips.
+4. Keep the person clean and dry, and change position gently.
+5. Keep the light soft and the room calm. Do not contradict the person if they are confused.
+
+What you do afterwards is in [Death during a crisis](/en/app/gids/overlijden-in-een-crisis/).
+
+Source: [NHS Wirral: The last days of life](https://www.wchc.nhs.uk/?p=28722)

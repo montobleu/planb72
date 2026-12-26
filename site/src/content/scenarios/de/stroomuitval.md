@@ -1,302 +1,150 @@
 ---
-titel: Stromausfall
+titel: "Stromausfall"
 volgorde: 1
-kort: "Das Licht geht aus und kommt nicht sofort zurück, oder eine Abschaltung ist angekündigt."
+kort: "Der Strom fällt aus und kommt nicht gleich zurück. Zuerst Geräte, Wasser, Kühlung und Licht, danach Wärme, Kochen und Pflege für mehrere Tage."
 stappen:
-  - "Prüfen Sie, ob nur Ihre Wohnung ohne Strom ist: Haben die Nachbarn noch Licht, brennen die Straßenlaternen? So wissen Sie, ob es an Ihrer eigenen Installation oder am Netz liegt."
-  - "Schalten Sie Wärmegeräte aus (Kochfeld, Backofen, Bügeleisen, Wasserkocher, elektrische Heizung) und ziehen Sie den Stecker empfindlicher Geräte. Lassen Sie einen Schalter eingeschaltet, damit Sie merken, wann der Strom zurück ist."
-  - "Halten Sie Kühlschrank und Gefriergerät geschlossen. Ein geschlossenes Gefriergerät bleibt 24 bis 36 Stunden gefroren."
-  - "Benutzen Sie eine Taschenlampe statt Kerzen. Brennt doch eine Kerze, stellen Sie sie in einen Halter auf einen nicht brennbaren Untergrund und lassen Sie sie nie allein."
-  - "Verfolgen Sie die Nachrichten über ein batteriebetriebenes Radio oder das Autoradio. Funktioniert das Netz noch, telefonieren und surfen Sie nur, wenn es nötig ist, und schicken Sie lieber eine SMS."
-  - "Benutzen Sie nie einen Generator, Grill, Gaskocher oder Ofen ohne Abzug drinnen oder in der Garage. Kohlenmonoxid ist unsichtbar und geruchlos."
-  - "Gehen Sie bei Nachbarn, älteren Menschen und Menschen mit medizinischen Geräten vorbei, um zu sehen, ob sie Hilfe brauchen."
+  - "Prüfen Sie, ob nur Ihre Wohnung ohne Strom ist: Haben die Nachbarn noch Licht, brennen die Straßenlampen?"
+  - "Schalten Sie aus, was heiß wird, und ziehen Sie den Stecker empfindlicher Geräte. Lassen Sie 1 Lampe an, dann sehen Sie, wann der Strom zurück ist."
+  - "Füllen Sie sofort Flaschen, Töpfe, Eimer und die Badewanne mit Wasser. Der Druck kann innerhalb weniger Stunden wegfallen."
+  - "Helfen Sie allen, die von einem Gerät mit Strom abhängen, solange Sie noch telefonieren und fahren können."
+  - "Halten Sie Kühl- und Gefrierschrank geschlossen. Der Kühlschrank bleibt etwa 4 Stunden kalt, ein voller Gefrierschrank 24 bis 36 Stunden."
+  - "Verwenden Sie Generator, Grill, Holzkohle oder Campingkocher nur im Freien. Kohlenmonoxid sehen und riechen Sie nicht."
+  - "Ist der Strom nach einem halben Tag noch nicht zurück, gehen Sie von einem langen Ausfall aus: Leben Sie in einem Zimmer, essen Sie zuerst, was verdirbt, und sprechen Sie sich mit den Nachbarn ab."
 niet:
-  - "Keinen Generator, Grill, Campingkocher oder Motor drinnen, im Keller oder in einer geschlossenen Garage laufen lassen."
+  - "Kein Generator, Grill, Campingkocher oder laufender Motor drinnen, im Keller oder in der Garage, auch nicht bei offenem Fenster oder Tor."
   - "Nicht mit einem Gasherd oder Backofen heizen."
-  - "Nicht die 112 anrufen, um zu fragen, wann der Strom zurückkommt. Rufen Sie die 112 nur bei Gefahr für Menschen an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
-  - "Nicht alle Geräte gleichzeitig einschalten, wenn der Strom zurück ist."
+  - "Einen Generator nie selbst an die Hausinstallation anschließen."
+  - "Nicht die 112 anrufen, um zu fragen, wann der Strom zurückkommt. Rufen Sie die 112 an, wenn jemand in Gefahr ist. Gelingt das nicht, siehe Notrufnummern, Wenn kein Anruf möglich ist."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Störung der Stromversorgung"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung
-  - naam: "Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf
-  - naam: "Nationales Krisenzentrum: ein Notfallpaket für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "Nationales Krisenzentrum: einen Plan erstellen"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan
-  - naam: "Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft oder Ihrem Verein"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein
-  - naam: BE-Alert
-    url: https://www.be-alert.be/de
-  - naam: "FÖD Wirtschaft: Was ist ein Abschaltplan?"
-    url: https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/stromknappheit/lastabwurf/was-ist-ein-lastabwurfplan
-  - naam: "FÖD Wirtschaft: Wann wird der Abschaltplan aktiviert?"
-    url: https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/stromknappheit/lastabwurf/wann-wird-der-lastabwurfplan
-  - naam: "FÖD Wirtschaft: Zu welchem Block gehört Ihre Gemeinde?"
-    url: https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/strommangel/der-lastabwurfplan-und-sie/zu-welchem-lastabwurfabschnitt
+    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung"
   - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
+    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
   - naam: "Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall"
-    url: https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/
-  - naam: "ORES: plus d'électricité ou de gaz"
-    url: https://www.ores.be/faq/plus-delectricite-ou-de-gaz
+    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
+  - naam: "Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls"
+    url: "https://dserver.bundestag.de/btd/17/056/1705672.pdf"
+  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
+  - naam: "Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit"
+    url: "https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf"
+  - naam: "BBK: Hygiene in Notzeiten (Faltblatt, Feuerwehr Heilbronn)"
+    url: "https://feuerwehr.heilbronn.de/fileadmin/daten/feuerwehr/intern/berufsfeuerwehr/dateien/Flyer_Hygiene.pdf"
+  - naam: "CDC: Keep Food Safe After a Disaster or Emergency"
+    url: "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+  - naam: "Ready.gov: Power Outages"
+    url: "https://www.ready.gov/power-outages"
+  - naam: "MCF (Schweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CDC: Carbon Monoxide Poisoning"
+    url: "https://www.cdc.gov/carbon-monoxide/about/index.html"
   - naam: "Speel niet met vuur: CO"
-    url: https://speelnietmetvuur.be/co/
-  - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html
-  - naam: "BBK: Broschüre Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
-  - naam: "Denk vooruit: kein Strom"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom
-  - naam: "Denk vooruit: Fragen und Antworten (Quelldatei November 2025)"
-    url: https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf
-  - naam: "Ready.gov: power outages"
-    url: https://www.ready.gov/power-outages
-  - naam: "CDC: what to do to protect yourself during a power outage"
-    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
-  - naam: "CDC: keep food safe after a disaster or emergency"
-    url: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
-  - naam: "CDC: carbon monoxide poisoning"
-    url: https://www.cdc.gov/carbon-monoxide/about/index.html
-vertaling: machine
-origineel_datum: "2026-11-18"
+    url: "https://speelnietmetvuur.be/co/"
+  - naam: "Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026"
+    url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
+  - naam: "Britische Regierung: Community Emergency Plan Toolkit"
+    url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Nationales Krisenzentrum: ein Notfallpaket für zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
 ---
 
-## Erkennen
+Dauert es länger als einen halben Tag, folgen Sie dem Leitfaden [Ohne Strom und Internet: von der ersten Stunde bis zu mehreren Wochen](/de/app/gids/lange-uitval/). Hier steht, was speziell den Strom betrifft.
 
-Ein Stromausfall dauert meist einige Stunden. Bei großen Schäden kann er Tage dauern. Ursachen sind unter anderem Sturm, Eisregen, Überschwemmung, Schäden bei Grabungsarbeiten, Sabotage oder ein Cyberangriff.
+## Was wegfällt
 
-**Liegt es an Ihrer Wohnung oder am Netz?**
+**Zuerst prüfen: Ihre Wohnung oder die Straße?** Haben die Nachbarn noch Licht, liegt es an Ihrer eigenen Installation.
 
-- Prüfen Sie, ob Ihre Nachbarn noch Strom haben und ob die Straßenlaternen abends brennen.
-- Ist nur Ihre Wohnung ohne Strom, liegt die Ursache wahrscheinlich in Ihrer eigenen Installation. Schalten Sie dann den Hauptschalter aus, danach den Fehlerstromschutzschalter und die Sicherungen, und schalten Sie sie in derselben Reihenfolge wieder ein.
-- Bleibt der Strom weg, oder ist die ganze Straße ohne Strom, ist es eine Störung im Netz. Melden Sie sie Ihrem Netzbetreiber, wenn Telefon oder Internet noch funktioniert.
+1. Schalten Sie den Hauptschalter aus, danach den Fehlerstromschutzschalter und die Sicherungen.
+2. Schalten Sie sie in derselben Reihenfolge wieder ein.
+3. Fällt wieder etwas aus, lassen Sie diesen Stromkreis aus und ziehen Sie alle Stecker dieses Stromkreises. So bleibt der Rest des Hauses nutzbar.
 
-**Was bei einem Stromausfall ausfällt**
+**Ist die ganze Straße dunkel,** fällt mehr weg als das Licht:
 
-- Beleuchtung und alle Geräte am Netz: Kühlschrank, Gefriergerät, Elektroherd, Fernseher, Computer.
-- Die Zentralheizung: Heizkessel und Umwälzpumpe stehen still.
-- Aufzüge, automatische Türen und Tore, zum Beispiel der Garage.
-- Der Wasserdruck kann sinken. Je höher Sie wohnen, desto größer ist die Wahrscheinlichkeit, dass weniger Wasser aus dem Hahn kommt.
-- Festnetztelefon und Internet: Ihr Festnetz funktioniert wahrscheinlich nicht mehr. Ein Festnetzanschluss über das Internet braucht Strom für Router und Gerät.
-- Mobilfunknetz: Mobilfunkmasten halten ohne Strom ein bis zwei Stunden durch. Mobiles Internet fällt schnell aus, wahrscheinlich sofort. Das Netz wird auch schnell überlastet.
-- Geldautomaten, Zahlungsterminals und Tankstellen.
-- Ampeln, Züge, Straßenbahnen und U-Bahnen.
-- Hilfsmittel für die häusliche Pflege, wie Beatmungsgeräte, und Dienste wie ein Hausnotruf.
+- **Heizung.** Auch ein Gas- oder Ölkessel bleibt stehen: Regelung und Pumpe brauchen Strom.
+- **Kochen.** Elektrisch kochen geht nicht. Ein Gasherd, den Sie mit einem Streichholz anzünden können, funktioniert, solange Gas da ist. Ein Gerät mit elektronischer Zündung oder Sicherung funktioniert nicht.
+- **Wasser.** Der Druck sinkt, zuerst in hohen Stockwerken und an hoch gelegenen Orten.
+- **Telefon und Internet.** Festnetz und WLAN fallen sofort weg, die Mobilfunkmasten meist nach 1 bis 2 Stunden. Siehe [Kein Telefon oder Internet](/de/app/wat-nu/telecom/).
+- **Bezahlen und Tanken.** Kassen, Geldautomaten und Zapfsäulen stehen still.
+- **Türen und Aufzüge.** Suchen Sie die Handbedienung des Garagentors, solange Sie noch Licht haben.
 
-**Abschaltplan**
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
 
-Bei einem schweren Strommangel kann die Föderalregierung Teile des Landes bewusst vom Strom nehmen, um einen allgemeinen Blackout zu vermeiden.
+## Erste Stunden
 
-- Belgien ist in 8 Abschaltblöcke aufgeteilt. Normalerweise wird jeweils ein Block abgeschaltet, in einer festen Reihenfolge.
-- Eine Abschaltung dauert grundsätzlich etwa drei Stunden, meist zwischen 17 und 20 Uhr im Winter. Sie kann auch zu einem anderen Zeitpunkt erfolgen oder länger dauern.
-- Die Minister für Energie und Wirtschaft entscheiden am Vorabend, welcher Block an der Reihe ist, und geben das in den Medien bekannt.
-- Krankenhäuser und Notrufzentralen haben Vorrang und werden nicht oder als Erste wieder angeschlossen.
-- Die Blöcke folgen keinen Gemeindegrenzen. Eine Gemeinde, oder sogar eine Straße, kann auf mehrere Blöcke verteilt sein.
+1. **Geräte.** Schalten Sie Kochfeld, Backofen, Bügeleisen und Elektroheizung aus: Sie können unbeaufsichtigt wieder anspringen. Ziehen Sie den Stecker von Fernseher, Computer und Ladegeräten. Eine Überspannung bei der Rückkehr des Stroms kann sie beschädigen.
+2. **Wasser.** Füllen Sie alles, was sauber ist, mit Trinkwasser, danach Badewanne und Eimer für die Toilette.
+3. **Licht.** Verwenden Sie eine Taschenlampe oder eine Lampe mit Batterien. Eine Kerze steht in einem Halter auf einer nicht brennbaren Unterlage, weit weg von Vorhängen, und brennt nie unbeaufsichtigt oder während Sie schlafen.
+4. **Kühlung.** Halten Sie die Türen geschlossen. Legen Sie einen Beutel Eiswürfel oben in den Gefrierschrank: Ist das Eis später geschmolzen und wieder gefroren, waren die Lebensmittel aufgetaut.
+5. **Radio.** Schalten Sie ein Batterieradio oder das Autoradio ein. Stellen Sie das Auto dafür ins Freie.
+6. **Nachbarn.** Klingeln Sie bei allen, die Sauerstoff, ein Beatmungsgerät oder einen Treppenlift haben, und bei allen, die allein wohnen.
 
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [ORES](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [FÖD Wirtschaft: Was ist ein Abschaltplan?](https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/stromknappheit/lastabwurf/was-ist-ein-lastabwurfplan) · [FÖD Wirtschaft: Wann wird der Abschaltplan aktiviert?](https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/stromknappheit/lastabwurf/wann-wird-der-lastabwurfplan) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
+Quelle: [Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [BBK: Hygiene in Notzeiten (Faltblatt, Feuerwehr Heilbronn)](https://feuerwehr.heilbronn.de/fileadmin/daten/feuerwehr/intern/berufsfeuerwehr/dateien/Flyer_Hygiene.pdf) · [CDC: Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/)
 
-## Vorbereiten
+## Erste Tage
 
-**Wissen, woran Sie sind**
+**Wärme.** Leben Sie in einem Zimmer bei geschlossenen Türen. Hängen Sie Decken vor die Fenster, legen Sie Teppiche auf den Boden und tragen Sie mehrere Schichten. Öffnen Sie jeden Tag 10 Minuten die Fenster weit. Friert es und kühlt das Haus aus, können Leitungen platzen: Entleeren Sie sie. Siehe [Warm und kühl bleiben](/de/app/gids/warmte-en-koelte/) und [Gas, Wasser und Strom abstellen](/de/app/gids/huis-afsluiten/).
 
-- Erstellen Sie eine Liste von allem im Haus, was mit Strom funktioniert, und überlegen Sie, was Sie tun, wenn es ausfällt.
-- Finden Sie heraus, zu welchem Block des Abschaltplans Ihre Adresse gehört. Der zuverlässigste Weg ist die Website Ihres Netzbetreibers. Der FÖD Wirtschaft hat außerdem eine interaktive Karte pro Gemeinde.
-- Melden Sie sich bei BE-Alert an. So erfahren Sie rechtzeitig von einem drohenden Mangel oder einer Abschaltung, solange das Mobilfunknetz oder das Internet funktioniert.
-- Fragen Sie Ihre Gemeindeverwaltung, welche Lösungen Ihre Gemeinde bei einer Abschaltung vorsieht. Bürgermeister und Gouverneure haben Notfallmaßnahmen vorbereitet, zum Beispiel eine Informations- und Anlaufstelle für die Bevölkerung.
+**Kochen.** Nur im Freien oder auf einem Gerät, das für innen gemacht ist, bei offenem Fenster. Siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
 
-**Notfallpaket für mindestens 72 Stunden**
+**Essen.** Zuerst der Kühlschrank, dann der Gefrierschrank, dann die Vorräte.
 
-Sorgen Sie dafür, dass Sie mindestens drei Tage selbst zurechtkommen können.
-
-- Trinkwasser: Rechnen Sie mit 3 Litern pro Person und Tag, zum Trinken und Kochen. Mehr, wenn Sie können, zum Waschen und für die Toilette.
-- Lebensmittel, die Sie kalt essen oder ohne Strom, Gas oder Wasser zubereiten können, und ein Dosenöffner.
-- Eine Taschenlampe, am besten mit Kurbel. Funktioniert sie mit Batterien, legen Sie Ersatzbatterien bereit.
-- Ein Radio mit Batterien oder Kurbel.
-- Eine geladene Powerbank und ein Ladegerät.
-- Bargeld für etwa 72 Stunden, zum Beispiel 70 Euro pro Erwachsenen und 30 Euro pro Kind, weil Geldautomaten und Zahlungsterminals ausfallen.
-- Ein Vorrat notwendiger Medikamente für mindestens 72 Stunden.
-- Decken und warme Kleidung für den Winter.
-- Ein Feuerzeug oder Streichhölzer, Kerzen oder Teelichter.
-- Eine Papierliste mit wichtigen Telefonnummern.
-
-**Bei einer angekündigten Abschaltung oder einem langen Ausfall**
-
-- Laden Sie Ihr Handy und Ihre Powerbank vollständig auf. Denken Sie daran, dass auch das Telefonnetz gestört sein kann.
-- Legen Sie einen Beutel Eiswürfel ins Gefriergerät. Damit prüfen Sie hinterher, ob die Lebensmittel aufgetaut waren.
-- Stellen Sie kalte Mahlzeiten und Thermosflaschen mit warmem Wasser bereit, zum Beispiel für Babyfläschchen.
-- Benachrichtigen Sie Angehörige und Nachbarn. Vereinbaren Sie, wie Sie einander erreichen, wenn das Telefon nicht funktioniert.
-- Tanken Sie Ihr Auto voll: So bleiben Sie mobil, wenn Tankstellen ausfallen.
-
-**Brand und Kohlenmonoxid**
-
-- Bringen Sie Rauchmelder und einen CO-Melder an. Wählen Sie einen CO-Melder mit Batterie.
-- Halten Sie Löschmittel griffbereit, wie einen Feuerlöscher oder eine Löschdecke.
-- Kaufen Sie einen Gasofen, wählen Sie einen mit Sicherung gegen Sauerstoffmangel und einer Zündsicherung.
-
-**Eigener Notstrom**
-
-- Lassen Sie sich von einem zugelassenen Elektriker beraten, bevor Sie ein Notstromgerät kaufen. Legen Sie vorher fest, welche Geräte Sie gleichzeitig nutzen wollen. Geräte, die Wärme erzeugen, wie ein Wasserkocher oder ein Kochfeld, brauchen jedes schnell 1.500 bis 2.000 Watt.
-- Einen Generator an die Hausinstallation anschließen darf nur ein zugelassener Elektriker. Benachrichtigen Sie auch Ihren Netzbetreiber.
-- Ein Batteriesystem oder eine bestehende Photovoltaikanlage kann Notstrom liefern, aber nur, wenn sie dafür ausgelegt ist.
-
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: ein Plan in Ihrer Nachbarschaft](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [FÖD Wirtschaft: Zu welchem Block gehört Ihre Gemeinde?](https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/strommangel/der-lastabwurfplan-und-sie/zu-welchem-lastabwurfabschnitt) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf) · [Ready.gov: power outages](https://www.ready.gov/power-outages)
-
-## Während
-
-### Zu Hause
-
-**Geräte**
-
-- Schalten Sie sofort alle Wärmegeräte aus: Kochfeld, Backofen, Bügeleisen, Kaffeemaschine, Wasserkocher, Heizdecke und Heizung. So starten sie nicht unbeaufsichtigt, wenn der Strom zurückkommt.
-- Ziehen Sie den Stecker empfindlicher Geräte wie Fernseher, Computer, E-Bike und Elektroauto. Ein Stromstoß bei der Wiederherstellung kann sie beschädigen.
-- Stellen Sie aus demselben Grund den Thermostat der Zentralheizung so niedrig wie möglich.
-- Lassen Sie einen Schalter eingeschaltet, damit Sie merken, wann der Strom zurück ist.
-
-**Licht**
-
-- Beste Wahl: eine Taschenlampe oder Lampe mit Batterien oder Kurbel.
-- Notlösung: Kerzen. Stellen Sie sie in einen Kerzenhalter auf einen nicht brennbaren Untergrund, lassen Sie sie nie unbeaufsichtigt und löschen Sie sie, bevor Sie schlafen gehen. Lüften Sie den Raum regelmäßig, wenn Kerzen oder Flammen brennen.
-
-**Kühlschrank und Gefriergerät**
-
-- Öffnen Sie Kühlschrank und Gefriergerät so wenig wie möglich.
-- Lebensmittel tauen bei einer Unterbrechung von 3 bis 4 Stunden nicht auf. Bleibt die Tür des Gefriergeräts geschlossen, können sie 24 und sogar 36 Stunden tiefgefroren bleiben.
-
-**Warm bleiben**
-
-- Schließen Sie Fenster und Türen, um die Wärme drinnen zu halten.
-- Halten Sie sich in einem Raum auf und halten Sie dessen Türen geschlossen. Heizen Sie vor allem den kleinsten Raum.
-- Warme Kleidung und Decken können die Heizung eine Zeit lang ersetzen.
-- Lüften Sie trotzdem regelmäßig, vor allem wenn Kerzen brennen.
-- Sie können mit mehreren Menschen zusammenkommen, um Licht und Wärme zu teilen.
-
-**Kochen**
-
-- Essen Sie vorzugsweise Lebensmittel, die Sie kalt essen können.
-- Eine kleine Mahlzeit lässt sich auf einem Campingkocher zubereiten und, mit Garten oder Balkon, auf einem Holzkohle- oder Gasgrill. Tun Sie das immer draußen.
-- Benutzen Sie nie einen Grill, Gaskocher oder Holzkohle drinnen oder in der Garage, auch nicht bei offener Tür. Heizen Sie nie mit einem Gasherd oder Backofen.
+| Was | Behalten oder wegwerfen |
+|---|---|
+| Fleisch, Fisch, Milch, Eier, geschnittenes Gemüse und Reste, 4 Stunden oder länger ohne Kühlung | wegwerfen |
+| Gefrorenes mit Eiskristallen oder bei 4 °C oder kälter | zubereiten oder wieder einfrieren |
+| Gefrorenes, das wärmer wurde | wegwerfen |
+| Seltsamer Geruch, seltsame Farbe oder Beschaffenheit, oder Zweifel | wegwerfen, nie probieren |
 
 **Generator**
 
-- Lassen Sie einen Generator nie drinnen, im Keller oder in der Garage laufen, auch nicht bei offenen Türen und Fenstern.
-- Stellen Sie ihn draußen an einen trockenen, gut belüfteten Ort, mindestens 6 Meter (20 Fuß) von Fenstern, Türen und Lüftungsöffnungen entfernt. Bedenken Sie, dass ein Fenster oder eine Tür, die für das Kabel offen steht, die Wohnung auskühlen lässt und Einbrüche erleichtert.
-- Lassen Sie ihn abkühlen, bevor Sie nachtanken. Verschütteter Kraftstoff auf heißen Teilen kann Feuer fangen.
-- Schließen Sie Geräte mit robusten Verlängerungskabeln an. Berühren Sie den Generator nicht, wenn er oder die Geräte nass sind.
+- Stellen Sie ihn ins Freie, trocken, mindestens 6 Meter von Fenstern, Türen und Lüftungsöffnungen entfernt, mit dem Auspuff vom Haus weg.
+- Lassen Sie ihn abkühlen, bevor Sie nachtanken. Benzin auf einem heißen Teil fängt Feuer.
+- Schließen Sie Geräte direkt mit einem robusten Verlängerungskabel für außen an. Fassen Sie nichts an, wenn Generator, Kabel oder Ihre Hände nass sind.
+- Läuft er ohnehin, laden Sie alles gleichzeitig: Lampen, Akkus, Radios, Telefone, auch die der Nachbarn.
 
-**Telefon und Informationen**
+**Kohlenmonoxid.** Kopfschmerzen, Schwindel, Übelkeit oder Schwäche bei Feuer, Ofen oder Motor: Gehen Sie sofort mit allen ins Freie. Holen Sie Hilfe und gehen Sie nicht zurück. Siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/).
 
-- Verfolgen Sie die Nachrichten über ein batteriebetriebenes Radio oder das Autoradio.
-- Funktioniert das Mobilfunknetz noch, telefonieren Sie nur, wenn es wirklich nötig ist, und schicken Sie lieber eine SMS. So bleibt das Netz für Notrufe frei.
-- Ein Stromausfall an sich ist kein Notfall. Rufen Sie die 112 nur an, wenn jemand in Gefahr ist.
-- Kommt kein Anruf zustande, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe, und verfolgen Sie die Informationen der Behörden im Radio. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
+Quelle: [Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [CDC: Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [CDC: Carbon Monoxide Poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/)
 
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [BBK: Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Denk vooruit: kein Strom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/)
+## Länger als drei Tage
 
-### Draußen oder unterwegs
+- **Teilen Sie Ihren Strom ein.** Zuerst medizinische Geräte, dann das Radio, dann 1 Lampe pro Abend, erst danach Telefone. Der [Energieplaner](/de/app/energie/) zeigt, wie viele Stunden Ihre Batterien reichen.
+- **Finden Sie Strom.** Ein Auto, eine Powerbank mit Solarmodul, eine tragbare Batterie: siehe [Licht und Energie](/de/app/gids/licht-en-energie/). Haben Sie Solarmodule auf dem Dach, funktionieren diese meist nicht ohne Netz. Ausnahmen stehen in [Solarmodule und Batterien](/de/app/gids/zonnepanelen-en-batterijen/).
+- **Leben Sie mit der Sonne.** Kochen, abwaschen, reparieren und den Toiletteneimer leeren: alles bei Tageslicht.
+- **Sparen Sie Brennstoff.** Ein warmes Zimmer und einmal Kochen am Tag für mehrere Haushalte zusammen.
+- **Achten Sie auf Brandgefahr.** Überall wird jetzt mit Feuer gekocht, geheizt und beleuchtet, und die Feuerwehr hat weniger Wasser. Stellen Sie einen Eimer Wasser oder Sand neben jedes Feuer. Siehe [Brände verhüten und löschen](/de/app/gids/brandpreventie-en-blussen/).
+- **Wasser, Toilette, Rationierung und Tagesliste** stehen in [Ohne Strom und Internet](/de/app/gids/lange-uitval/).
 
-- Ampeln können ausfallen. Bewegen Sie sich so wenig wie möglich.
-- Züge, Straßenbahnen und U-Bahnen können stehen bleiben, manchmal zwischen zwei Stationen.
-- Geldautomaten und Tankstellen können außer Betrieb sein. Geschäfte können nicht kassieren, wenn Kassen und Türen ausfallen.
+Quelle: [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Quelle: [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
+## Wer zusätzliche Hilfe braucht
 
-### Im Auto
+- **Sauerstoff, Beatmung, Dialyse.** Suchen Sie gleich zu Beginn einen Ort mit Notstrom, zum Beispiel ein Krankenhaus. Warten Sie nicht, bis der Akku leer ist. Ein Pflegeheim hat nicht immer Notstrom.
+- **Medikamente, die kühl bleiben müssen.** War der Strom einen Tag oder länger weg, werfen Sie sie weg, außer die Packungsbeilage sagt etwas anderes. Hängt ein Leben davon ab, verwenden Sie sie, bis es neue gibt. Siehe [Medikamente und Pflege](/de/app/gids/medicatie-en-zorg/).
+- **Hoch oben in einem Mehrfamilienhaus.** Ohne Aufzug und ohne Wasserdruck ist ein tieferes Stockwerk oder ein anderes Haus oft besser. Ziehen Sie bei Tageslicht um. Siehe [Wohnen in einer Wohnung](/de/app/gids/wonen-in-een-appartement/).
+- **Ältere Menschen.** Viele sagen, dass es schon geht, und bleiben in der Kälte sitzen. Sehen Sie 2 Mal am Tag nach ihnen, bringen Sie ein warmes Getränk mit und schlagen Sie vor, zusammen in einem Haus zu wohnen.
+- **Säuglinge.** Siehe [Babynahrung in der Not](/de/app/gids/babyvoeding-in-nood/).
 
-- Begrenzen Sie Fahrten mit dem Auto, weil Ampeln möglicherweise nicht funktionieren.
-- Das Autoradio ist eine gute Nachrichtenquelle.
-- Lassen Sie den Motor nie in einer geschlossenen Garage laufen. Öffnen Sie immer zuerst das Garagentor.
+Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf) · [Britische Regierung: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
 
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [CDC: carbon monoxide](https://www.cdc.gov/carbon-monoxide/about/index.html)
+## Wenn es vorbei ist
 
-### Bei der Arbeit oder in der Schule
+1. Schalten Sie Geräte nacheinander ein. Beginnen Sie mit Kühlschrank und Heizung.
+2. Prüfen Sie die Eiswürfel und die Tabelle oben, bevor Sie etwas essen.
+3. Lassen Sie die Hähne laufen, bis das Wasser klar ist. Hören Sie nach, ob Sie es trinken dürfen.
+4. Prüfen Sie nach dem Frost alle Leitungen auf Lecks.
+5. Laden und füllen Sie sofort alles wieder auf.
 
-- Besprechen Sie im Voraus mit Kollegen, was Sie bei einer Notsituation am Arbeitsplatz tun.
-- Prüfen Sie, ob die Schule Ihrer Kinder vorbereitet ist.
-- Rechnen Sie mit dem Ausfall von Aufzügen, automatischen Türen und öffentlichem Verkehr, wenn Sie nach Hause müssen.
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [CDC: Keep Food Safe After a Disaster or Emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [Berlin, Steglitz-Zehlendorf: Nachbereitungsbericht zum Stromausfall im Januar 2026](https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf)
 
-Quelle: [Nationales Krisenzentrum: einen Plan erstellen](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf)
+## Vorab bereitlegen
 
-### Kinder
+Trinkwasser, 3 Liter pro Person und Tag, Lebensmittel, die Sie kalt essen können, Taschenlampen und ein Radio mit Ersatzbatterien, eine Powerbank, ein CO-Melder mit Batterie, Bargeld und eine Liste mit Nummern auf Papier. Ist eine Unterbrechung angekündigt, laden Sie alles auf, tanken Sie voll, füllen Sie Wasser und Thermosflaschen und legen Sie Flaschen mit Wasser in den Gefrierschrank: Sie halten ihn länger kalt und Sie können sie danach trinken. Siehe [Notvorrat](/de/app/gids/noodvoorraad/).
 
-- Packen Sie Babynahrung, Windeln und Ersatzkleidung in Ihr Notfallpaket.
-- Üben Sie spielerisch, was Sie tun, wenn der Strom ausfällt. Bleiben Sie selbst ruhig und begrenzen Sie beängstigende Bilder.
-
-Quelle: [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Denk vooruit: Fragen und Antworten](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/10/27/toolkit-denk-vooruit-campagne-najaar-2025/20251111-qa-denkvooruit-bronbestand.pdf)
-
-### Schutzbedürftige Personen
-
-**Auf medizinische Geräte angewiesen**
-
-- Erstellen Sie vorher mit Ihrem Arzt oder Ihrer Pflegekraft einen Plan für elektrische medizinische Geräte und für Medikamente, die kühl bleiben müssen.
-- Wenden Sie sich vorher an den Lieferanten Ihrer medizinischen Hilfsmittel, um zu besprechen, was bei einem Stromausfall geschieht.
-- Fragen Sie Ihren Arzt vorher, wie lange Ihre Medikamente höhere Temperaturen vertragen.
-- Nutzen Sie häusliche Pflege, einen Hausnotruf oder Essen auf Rädern, fragen Sie vorher, ob und wie diese Dienste bei einem langen Ausfall weiterarbeiten. Ein Hausnotruf kann selbst ausfallen. Wohnt jemand in einem Wohn- und Pflegezentrum, fragen Sie nach der Notstromversorgung.
-- Befolgen Sie während des Ausfalls den Plan, den Sie mit Ihrer Pflegekraft erstellt haben.
-
-**Medikamente, die kühl bleiben müssen**
-
-- Werfen Sie solche flüssigen Medikamente nach einem Tag oder länger ohne Strom weg, es sei denn, der Beipackzettel sagt etwas anderes. Fordern Sie so schnell wie möglich einen neuen Vorrat bei Ihrem Arzt oder Apotheker an.
-- Hängt ein Leben von dem Medikament ab, verwenden Sie es, bis ein neuer Vorrat da ist.
-
-**Nachbarn**
-
-- Sehen Sie nach Nachbarn oder Familienangehörigen, die zusätzliche Hilfe brauchen. Kommt kein Anruf zustande, gehen Sie bei ihnen vorbei.
-- Sie können zum Beispiel eine Powerbank leihen, um ein Telefon zu laden.
-
-Quelle: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Denk vooruit: kein Strom](https://www.denkvooruit.nl/risicos/risicos-in-nederland/geen-stroom) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf)
-
-### Haustiere und Tiere
-
-- Halten Sie Futter und Wasser für 72 Stunden, zwei Näpfe und die Medikamente Ihres Tieres bereit.
-
-Quelle: [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13)
-
-## Danach
-
-**Geräte wieder einschalten**
-
-- Schalten Sie nicht alle Geräte gleichzeitig ein. Warten Sie, bis das Netz wiederhergestellt ist, damit es nicht überlastet wird.
-- Telefonieren und surfen Sie nicht sofort massenhaft. Lassen Sie das Netz sich zuerst stabilisieren.
-
-**Lebensmittel kontrollieren**
-
-- Prüfen Sie den Beutel Eiswürfel. Ist das Eis geschmolzen und wieder gefroren, sind die Lebensmittel wahrscheinlich verdorben.
-- Werfen Sie Lebensmittel beim geringsten Zweifel an ihrer Frische weg, oder wenn sie einen seltsamen Geruch, eine seltsame Farbe oder Konsistenz haben.
-- Aufgetaute Tiefkühlware, die noch Eiskristalle enthält oder noch 4 °C oder kälter ist, dürfen Sie wieder einfrieren oder zubereiten.
-- Werfen Sie verderbliche Lebensmittel weg, die 4 Stunden oder länger ohne Kühlung standen: Fleisch, Fisch, geschnittenes Gemüse und Obst, Eier, Milch und Reste. Werfen Sie aufgetaute Tiefkühlware weg, die wärmer als 4 °C ist.
-- Ein Thermometer in Kühlschrank und Gefriergerät hilft, das zu beurteilen.
-
-**Aufräumen und auffüllen**
-
-- Füllen Sie Ihr Notfallpaket wieder auf.
-- Fragen Sie bei schutzbedürftigen Angehörigen und Nachbarn nach, ob alles in Ordnung ist.
-
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: power outages](https://www.ready.gov/power-outages)
-
-## Nicht tun
-
-- Keinen Generator, Grill, keine Holzkohle, keinen Campingkocher und keinen Motor drinnen, im Keller oder in einer geschlossenen Garage benutzen.
-- Nicht mit einem Gasherd oder Backofen heizen.
-- Keine Kerzen unbeaufsichtigt brennen lassen.
-- Einen Generator nicht selbst an die Hausinstallation anschließen.
-- Nicht die 112 für Informationen über den Stromausfall anrufen. In der Vergangenheit wurden Notrufnummern dadurch überlastet.
-- Nicht die 112 anrufen, nur weil Ihr Handy die Meldung "Netz nicht verfügbar, nur Notrufe" anzeigt.
-- Nicht alle Geräte gleichzeitig einschalten, wenn der Strom wiederhergestellt ist.
-
-Quelle: [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [BBK: Broschüre Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Nationales Krisenzentrum: Broschüre OFF/ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
-## Mehr Informationen
-
-Vorab zu lesen, oder wenn das Internet funktioniert:
-
-- Nationales Krisenzentrum zur Störung der Stromversorgung und zum Abschaltplan.
-- FÖD Wirtschaft: wie der Abschaltplan funktioniert, zu welchem Block Ihre Gemeinde gehört und was mit der Telefonie geschieht.
-- Ihr Netzbetreiber (Fluvius, ORES, Sibelga oder RESA) für Störungen und die Karte mit laufenden Unterbrechungen.
-- BE-Alert, um gewarnt zu werden.
-
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [FÖD Wirtschaft: Was ist ein Abschaltplan?](https://economie.fgov.be/de/themen/energie/sicherheit-der/strom/stromknappheit/lastabwurf/was-ist-ein-lastabwurfplan) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [ORES](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [BE-Alert](https://www.be-alert.be/de)
+Quelle: [Nationales Krisenzentrum: ein Notfallpaket für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/)

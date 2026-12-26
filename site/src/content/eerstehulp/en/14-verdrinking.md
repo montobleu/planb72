@@ -1,9 +1,9 @@
 ---
 titel: Drowning
 volgorde: 14
-kort: "Do not go into the water yourself without training. Reach out or throw something. If the drowning person is not breathing: first give 5 rescue breaths and then perform CPR. Always have someone call 112 or get help."
+kort: "Do not go into the water yourself: reach or throw something. Not breathing: give 5 breaths first, then CPR. Dry the person and keep them warm."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for drowning"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking
@@ -20,7 +20,7 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -33,10 +33,8 @@ What to look out for:
 - vomiting;
 - unconsciousness or no normal breathing;
 - a head or spinal injury after a dive or fall into shallow water;
-- hypothermia: the water is almost always colder than the body (see topic 10);
+- hypothermia: the water is almost always colder than the body (see [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/));
 - after the rescue, pneumonia or brain injury may still develop, even if things seem fine at first.
-
-In Europe, drowning is the fourth leading cause of death in children aged 5 to 14 years. People older than 50 years drown most often.
 
 Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -57,7 +55,7 @@ Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.
 3. Call 112 or have someone call if this has not yet been done. If you cannot get through, see Call 112 if.
 4. Unconscious and not breathing normally:
    - First give 5 rescue breaths. After drowning, the outcome is better if the casualty is given rescue breaths first.
-   - Then start normal CPR: 30 chest compressions and 2 rescue breaths (see topic 2).
+   - Then start normal CPR: 30 chest compressions and 2 rescue breaths (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
    - Have someone fetch an AED. Dry the chest before you attach the pads, and follow the instructions of the device.
    - Continue until the emergency services take over. Bear in mind a possible spinal injury.
 5. Unconscious but breathing normally: place the casualty in the recovery position. If you suspect a spinal injury, leave them lying as long as they are breathing spontaneously. Check the breathing every minute.
@@ -66,7 +64,7 @@ Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.
 
 ### Children and babies
 
-Follow the same steps. Give a baby rescue breaths over the mouth and nose together, an older child mouth-to-mouth. Press with two thumbs on a baby, with one or two hands on a child (see topic 2).
+Follow the same steps. Give a baby rescue breaths over the mouth and nose together, an older child mouth-to-mouth. Press with two thumbs on a baby, with one or two hands on a child (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
@@ -76,9 +74,10 @@ Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.
 - Rescue breaths are especially important here, because the casualty has not been getting oxygen. Give them if you can.
 - Take turns with other rescuers every 1 to 2 minutes without interrupting CPR.
 - If the casualty has to be transported, continue CPR without interruption on a firm surface during transport.
-- Protect the casualty from further cooling: remove wet clothing, dry them, cover them, insulate them from the ground, shelter them from the wind. If the casualty is hypothermic and in cardiac arrest, continue CPR without interruption until they have been rewarmed (see topic 10).
+- Protect the casualty from further cooling: remove wet clothing, dry them, cover them, insulate them from the ground, shelter them from the wind. If the casualty is hypothermic and in cardiac arrest, continue CPR without interruption until they have been rewarmed (see [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/)).
 - A casualty who seems well again must also be examined. Meanwhile, monitor them continuously: breathing, level of consciousness and temperature. Pneumonia or brain injury may develop later.
-- After a dive into shallow water: move the casualty as little as possible and keep the head in line with the back (see topic 9).
+- After a dive into shallow water: move the casualty as little as possible and keep the head in line with the back (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [Gezondheid en Wetenschap: Hypothermia](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling)
 
@@ -93,10 +92,9 @@ Every drowning casualty must be examined, even if it does not seem so serious.
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Have someone fetch an AED if there is one nearby.
-- If you are giving CPR and are alone without a phone, see topic 2 (If you cannot get through). It describes what to do for an adult and for a child.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through). It describes what to do for an adult and for a child.
 
 Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

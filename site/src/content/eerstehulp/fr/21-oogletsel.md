@@ -1,7 +1,7 @@
 ---
 titel: Lésion oculaire
 volgorde: 21
-kort: "Si un produit chimique est entré dans l'œil, rincez immédiatement à l'eau pendant au moins 30 minutes et cherchez de l'aide seulement ensuite. Si un objet est planté dans l'œil, laissez-le en place et couvrez les deux yeux sans appuyer. Ne frottez jamais un œil blessé."
+kort: "Produit chimique : rincez aussitôt au moins 30 minutes à l'eau. Objet dans l'œil : laissez-le, couvrez les deux yeux sans appuyer. Ne frottez jamais."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -38,7 +38,6 @@ origineel_datum: "2026-12-26"
 - **Coup d'arc ou ophtalmie des neiges.** Après une soudure, un soleil vif sur la neige ou l'eau, ou une lampe à bronzer : brûlure, impression de poussière dans les yeux, larmes, vue trouble, maux de tête et douleur à la lumière.
 
 Source : [Gezondheid en Wetenschap : Poussière dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Gezondheid en Wetenschap : Lésions oculaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap : Corps étranger dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap : Œil au beurre noir](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Que faire
 
@@ -88,35 +87,31 @@ D'abord l'eau, le reste ensuite. Chaque seconde compte.
 
 Source : [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum : Ammoniac et solutions d'ammoniaque](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum : Nettoyant pour four et dégraissant](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap : Poussière dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Gezondheid en Wetenschap : Corps étranger dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap : Lésions oculaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap : Œil au beurre noir](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Si les secours tardent à arriver
 
 - Trop peu d'eau propre pour rincer 30 minutes après une projection chimique : commencez tout de suite avec l'eau que vous avez et faites chercher plus d'eau entre-temps. Ne réutilisez pas l'eau de rinçage.
 - Après un produit corrosif ou un objet, gardez les deux yeux légèrement couverts jusqu'à ce qu'un médecin soit là. Guidez la victime à chaque pas.
 - Un coup d'arc passe généralement tout seul. S'il n'y a pas d'amélioration après 24 heures ou si cela s'aggrave, cherchez une aide médicale.
 - Un œil qui reste douloureux, rouge ou sensible à la lumière après une poussière doit être vu par un médecin.
-- Portez des lunettes de protection pour meuler, scier, déblayer des décombres et manipuler des produits chimiques.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [Gezondheid en Wetenschap : Lésions oculaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Antigifcentrum : Nettoyant pour four et dégraissant](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Poussière dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog)
-
 
 ## Appelez le 112 si
 
 - un objet est planté dans l'œil ou du sang ou du liquide s'en écoule ;
 - un produit corrosif ou inconnu est entré dans l'œil ;
 - la victime voit soudain mal ou ne voit plus ;
-- après un coup, un hématome apparaît autour des deux yeux, comme des lunettes, ou si la victime perd connaissance (voir le sujet 9).
+- après un coup, un hématome apparaît autour des deux yeux, comme des lunettes, ou si la victime perd connaissance (voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 Pour toute autre lésion de l'œil qui ne s'améliore pas vite, consultez un médecin. La victime ne peut pas conduire elle-même.
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - En cas de produit chimique : continuez à rincer et envoyez quelqu'un d'autre chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Corps étranger dans l'œil](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap : Lésions oculaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap : Œil au beurre noir](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [Antigifcentrum : Produits corrosifs](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

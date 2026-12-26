@@ -1,9 +1,9 @@
 ---
 titel: Kopf-, Nacken- und Rückenverletzungen
 volgorde: 9
-kort: "Vermuten Sie eine Verletzung an Nacken oder Rücken: Bewegen Sie die betroffene Person nicht, neigen Sie den Kopf nicht und lassen Sie 112 anrufen oder Hilfe holen. Nach einem Schlag auf den Kopf: Beobachten Sie die Person weiter."
+kort: "Nacken oder Rücken: nicht bewegen, Kopf ruhig halten. Schlag auf den Kopf: ruhen lassen, 24 Stunden beobachten. Benommen, Erbrechen, verwirrt: Hilfe suchen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Wirbelsäulenverletzungen"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels
@@ -19,8 +19,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "NHS: Head injury and concussion"
+    url: https://www.nhs.uk/conditions/head-injury-and-concussion/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -73,7 +75,7 @@ Quelle: [Gezondheid en Wetenschap: Wirbelsäulenverletzungen](https://www.gezond
 5. Bewusstlos, aber normale Atmung: Lassen Sie die Person so liegen, wie Sie sie gefunden haben, auf dem Rücken oder auf der Seite. Stützen Sie den Kopf sanft, damit er sich nicht bewegt. Prüfen Sie jede Minute Bewusstsein und Atmung.
 6. Atemnot: Schieben Sie nur den Kiefer nach oben, ohne den Kopf nach hinten zu neigen.
 7. Erbricht die Person, während sie auf dem Rücken liegt: Drehen Sie sie sofort auf die Seite, egal wie, damit das Erbrochene abfließen kann. Liegt sie auf dem Bauch: Lassen Sie das Erbrochene abfließen.
-8. Bewusstlos und atmet nicht mehr: Beginnen Sie mit der Wiederbelebung (siehe Thema 2).
+8. Bewusstlos und atmet nicht mehr: Beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 9. Muss die Person wegen einer Gefahr doch bewegt werden, tun Sie das mit mindestens zwei Helfern. Ein Helfer hält den Kopf in einer Linie mit dem Rücken.
 
 ### Verdacht auf einen Beckenbruch
@@ -90,7 +92,7 @@ Zeichen: Schmerzen an Hüfte, Becken, Leiste oder Knie, die bei Bewegung schlimm
 
 1. Sorgen Sie für Sicherheit. Waschen oder desinfizieren Sie Ihre Hände und ziehen Sie Einmalhandschuhe an.
 2. Finden Sie heraus, was passiert ist. Prüfen Sie Bewusstsein und Atmung.
-3. Leichte Kopfwunde: Versorgen Sie sie wie eine Hautwunde (siehe Thema 17). Kühlen Sie danach höchstens 20 Minuten.
+3. Leichte Kopfwunde: Versorgen Sie sie wie eine Hautwunde (siehe [Wundversorgung](/de/app/eerste-hulp/17-wondverzorging-en-infectie/)). Kühlen Sie danach höchstens 20 Minuten.
 4. Beule: Kühlen Sie mit Eiswürfeln in einem Beutel Wasser oder einem Kühlbeutel, höchstens 20 Minuten. Wickeln Sie das Eis in ein dünnes Tuch. Haben Sie kein Eis, verwenden Sie kaltes Wasser.
 5. Schwere Kopfwunde: Spülen Sie sie nicht mit Wasser oder Desinfektionsmittel aus. Lassen Sie einen losen Hautlappen liegen. Blutet sie stark, drücken Sie 10 Minuten auf die Wunde und legen Sie danach einen Druckverband an.
 6. Vermuten Sie eine Wirbelsäulenverletzung, lassen Sie die Person sich nicht bewegen.
@@ -109,11 +111,13 @@ Quelle: [Gezondheid en Wetenschap: Wirbelsäulenverletzungen](https://www.gezond
 - Halten Sie die betroffene Person so ruhig wie möglich und bewegen Sie sie so wenig wie möglich. Beobachten Sie weiter Atmung und Bewusstsein.
 - Eine bewusstlose Person mit vermuteter Wirbelsäulenverletzung, die normal atmet: Kommt Hilfe schnell, halten Sie nur die Atemwege offen, indem Sie den Kiefer anheben oder den Kopf neigen. Ist Hilfe noch weit entfernt und gibt es mindestens zwei Helfer, dürfen Sie die Person auf die Seite legen, während ein Helfer den Kopf in einer Linie mit dem Rücken hält.
 - Freie Atemwege haben Vorrang. Sie können eine eindeutig verletzte Person nur dann auf dem Rücken liegen lassen, wenn sie deutlich atmet und der Rettungsdienst schnell vor Ort ist. Sind Sie unsicher über die Verletzung, bringen Sie sie in die stabile Seitenlage.
-- Nach einem Schlag auf den Kopf ohne Alarmzeichen: Die Person darf ihren Tag fortsetzen, aber jemand muss sie in den folgenden 24 Stunden im Auge behalten, um Zeichen zu erkennen, die später auftreten. Eine Gehirnerschütterung kann sich über Stunden oder Tage entwickeln.
+- Nach einem Schlag auf den Kopf ohne Alarmzeichen: Jemand bleibt mindestens 24 Stunden bei der Person und achtet auf später auftretende Anzeichen. Schlafen ist erlaubt, wenn sie müde ist.
 - Ruhe ist meist die beste erste Behandlung. Lassen Sie die Person erst wieder Auto fahren, mit Maschinen arbeiten oder Kontaktsport treiben, wenn alle Beschwerden verschwunden sind.
+- Legen Sie in den ersten Tagen regelmäßig kurz Eis oder etwas Kaltes in einem Tuch auf die Beule. Kein Alkohol. Beschwerden können bis zu 2 Wochen dauern. Dauern sie länger, suchen Sie einen Arzt.
 - Halten Sie die betroffene Person warm, indem Sie sie mit trockenen Schichten zudecken und vor Wind schützen.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [NHS: Head injury and concussion](https://www.nhs.uk/conditions/head-injury-and-concussion/)
 
 ## Rufen Sie 112 an, wenn
 
@@ -127,8 +131,7 @@ Suchen Sie einen Arzt auf bei einer schweren Kopfwunde, wenn sich die Person nac
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 
 Quelle: [Gezondheid en Wetenschap: Kopfwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hoofdwonde) · [Gezondheid en Wetenschap: Wirbelsäulenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

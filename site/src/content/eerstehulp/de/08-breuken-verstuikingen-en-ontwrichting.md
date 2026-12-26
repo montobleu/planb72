@@ -1,9 +1,9 @@
 ---
 titel: Knochenbrüche, Verstauchungen und Verrenkungen
 volgorde: 8
-kort: "Halten Sie die Verletzung in der Lage ruhig, in der Sie sie vorfinden, kühlen Sie höchstens 20 Minuten und richten Sie nie selbst etwas gerade."
+kort: "Verletzung in der vorgefundenen Lage ruhig halten, höchstens 20 Minuten kühlen, vor dem Transport schienen und nie selbst etwas einrenken."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Knochenbrüchen"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken
@@ -17,8 +17,12 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "MedlinePlus: How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -63,7 +67,7 @@ Quelle: [Gezondheid en Wetenschap: Knochenbrüche](https://www.gezondheidenweten
 3. Entfernen Sie Ringe und Armbänder bei einem Bruch von Arm oder Hand.
 4. Kühlen Sie die Verletzung höchstens 20 Minuten lang, mit Eiswürfeln in einem Beutel Wasser oder mit einem Kühlbeutel. Haben Sie kein Eis, verwenden Sie kaltes Wasser. Wickeln Sie das Eis in ein dünnes Tuch und legen Sie es nie direkt auf die Haut.
 5. Hören Sie mit dem Kühlen auf, wenn es der Person unangenehm ist. Kommt der Schmerz zurück, dürfen Sie erneut kühlen, sobald die Haut wieder eine normale Temperatur hat.
-6. Prüfen Sie, ob eine Blutung vorliegt, äußerlich oder innerlich, und achten Sie auf Zeichen eines Schocks, vor allem bei einem Bruch des Oberschenkelknochens (siehe Thema 6).
+6. Prüfen Sie, ob eine Blutung vorliegt, äußerlich oder innerlich, und achten Sie auf Zeichen eines Schocks, vor allem bei einem Bruch des Oberschenkelknochens (siehe [Schock](/de/app/eerste-hulp/06-shock/)).
 7. Rufen Sie 112 an oder lassen Sie anrufen bei einem Bruch von Bein, Knöchel oder Fuß. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn. Bei einem geschlossenen Bruch von Arm, Handgelenk oder Hand darf die betroffene Person selbst ins Krankenhaus gehen.
 8. Notieren Sie die Uhrzeit der Verletzung. Das hilft dem Arzt.
 
@@ -101,15 +105,31 @@ Quelle: [Gezondheid en Wetenschap: Knochenbrüche](https://www.gezondheidenweten
 
 ## Wenn Hilfe lange auf sich warten lässt
 
-- Muss die betroffene Person bewegt werden und wird der Transport holprig oder ruckartig sein, zum Beispiel über eine lange Strecke in unwegsamem Gelände, schützen Sie die Gliedmaße, vor allem ein Bein, indem Sie sie schienen. Schienen Sie so, dass der Schmerz begrenzt bleibt, keine zusätzliche Verletzung entsteht und der Transport sicher und schnell möglich ist.
-- Schienen Sie in der Lage, in der Sie die Gliedmaße vorgefunden haben. Stabilisieren Sie sie, damit sie sich so wenig wie möglich bewegt.
-- Kühlen Sie wiederholt, wenn der Schmerz zurückkommt, jeweils höchstens 20 Minuten und erst, wenn die Haut wieder normal warm ist.
+- Kühlen Sie erneut, wenn der Schmerz wiederkommt, jeweils höchstens 20 Minuten und erst, wenn die Haut wieder normal warm ist.
 - Beobachten Sie bei einem Bruch eines großen Knochens die Zeichen eines Schocks und lassen Sie die betroffene Person liegen und halten Sie sie warm.
-- Achten Sie auf Gefühlsstörungen, zum Beispiel Kribbeln, Nadelstiche oder einen eingeschlafenen Fuß, und auf Zeichen eines Kompartmentsyndroms. Das sind Gründe, einen Arzt aufzusuchen.
-- Richten Sie ein Gelenk oder eine Gliedmaße in einer abnormalen Stellung nie gerade.
 - Verrenkungen und Brüche müssen immer von medizinischem Fachpersonal behandelt werden. Suchen Sie diese Versorgung, sobald es möglich ist.
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Knochenbrüche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Verrenkung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting)
+### Schienen
+
+Schienen Sie, wenn Sie die verletzte Person bewegen müssen oder wenn stunden- oder tagelang keine medizinische Fachkraft kommt.
+
+1. Versorgen Sie zuerst die Wunde. Spülen Sie einen offenen Bruch mit abgekochtem, abgekühltem Wasser, decken Sie ihn sauber ab und drücken Sie nie Knochen zurück.
+2. Nehmen Sie etwas Festes: ein Brett, einen Stock oder eine gerollte Zeitung. Eine gerollte Decke geht auch. Legen Sie weichen Stoff dazwischen.
+3. Schienen Sie in der Lage, in der Sie den Arm oder das Bein vorgefunden haben. Schließen Sie das Gelenk über und unter der Verletzung ein.
+4. Befestigen Sie die Schiene mit Stoffstreifen, einem Gürtel oder Klebeband, über und unter der Verletzung. Kein Knoten auf der Verletzung selbst.
+5. Einen gebrochenen Finger oder Zeh kleben Sie mit Tape an den Nachbarn. Einen Arm legen Sie in eine Schlinge aus einem Schal oder Hemd, an die Brust.
+6. Kontrollieren Sie Finger oder Zehen, in der ersten Stunde oft und danach mehrmals am Tag. Werden sie blass, kalt, geschwollen oder gefühllos, lockern Sie die Schiene. Verstärkt die Schiene den Schmerz, nehmen Sie sie ab.
+
+### Die Tage und Wochen danach
+
+- Ein gebrochener Arm muss etwa 1 Monat ruhig bleiben, danach noch 1 Monat ohne schwere Arbeit. Ein gebrochenes Bein etwa 2 Monate.
+- Eine Verstauchung braucht 3 bis 4 Wochen. Lassen Schmerz und Schwellung nach 48 Stunden nicht nach, suchen Sie medizinische Hilfe: Es kann ein Bruch sein.
+- Gebrochene Rippen: Binden Sie den Brustkorb nicht ein. Lassen Sie die Person ruhen und alle 2 Stunden 4- bis 5-mal tief durchatmen, auch wenn es wehtut. Das hilft, eine Lungenentzündung zu verhindern.
+- Versorgen Sie die Wunde eines offenen Bruchs jeden Tag, wie in [Wundversorgung](/de/app/eerste-hulp/17-wondverzorging-en-infectie/).
+
+**Bringen Sie die verletzte Person selbst ins Krankenhaus** bei einem offenen Bruch, einem Oberschenkelbruch, einer Verrenkung, einem schief stehenden Arm oder Bein, Fingern oder Zehen, die gefühllos, blass oder kalt bleiben, oder Anzeichen eines Kompartmentsyndroms. Warten Sie nicht: Eine Verrenkung lässt sich umso schwerer behandeln, je länger sie besteht.
+
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Knochenbrüche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Verrenkung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [MedlinePlus: How to make a splint](https://medlineplus.gov/ency/article/000040.htm) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Rufen Sie 112 an, wenn
 
@@ -123,8 +143,7 @@ Gehen Sie zu einem Arzt, wenn die Schwellung sehr ausgeprägt ist, die Gliedmaß
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 
 Quelle: [Gezondheid en Wetenschap: Knochenbrüche](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Verstauchung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verstuiking) · [Gezondheid en Wetenschap: Verrenkung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

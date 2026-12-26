@@ -1,7 +1,7 @@
 ---
 titel: Brûlures
 volgorde: 7
-kort: "Refroidissez immédiatement une brûlure à l'eau courante du robinet, au moins 10 et de préférence 20 minutes. Brûlures chimiques et électriques : toujours appeler le 112 ou faire chercher de l'aide."
+kort: "Refroidissez aussitôt à l'eau courante fraîche ou tiède, 10 minutes au moins, 20 de préférence. Couvrez sans serrer. Pas de glace, laissez les cloques intactes."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,13 +23,19 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "Hesperian : First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF : Burns"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html
+  - naam: "MSF : Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
 
-Une brûlure est causée par la chaleur (feu, vapeur, liquide ou objets chauds), des produits chimiques, l'électricité ou un rayonnement, dont le soleil. Même après que la source a disparu, la brûlure continue encore un moment dans les couches de la peau. C'est pourquoi il est si important de refroidir rapidement.
+Même après l'éloignement de la source, la brûlure continue un moment dans les couches de la peau. C'est pourquoi il est si important de refroidir vite.
 
 La gravité dépend de la profondeur et de l'étendue :
 
@@ -70,27 +76,15 @@ Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetensch
 1. Faites coucher la victime.
 2. Gardez-la au chaud.
 3. Évitez que la brûlure entre en contact avec le sol, pour qu'elle reste propre.
-4. Appelez le 112 ou faites appeler (voir le sujet 6).
+4. Appelez le 112 ou faites appeler (voir [État de choc](/fr/app/eerste-hulp/06-shock/)).
 
 ### Brûlure chimique
 
-1. Assurez votre propre sécurité. Ne touchez pas le produit sans gants qui y résistent. Aérez s'il y a des vapeurs.
-2. Appelez le 112 ou faites appeler. Si le téléphone fonctionne, appelez ensuite aussi le Centre Antipoisons au 070 245 245 pour un conseil sur les premiers secours. Gardez l'emballage à portée de main.
-3. Rincez la peau abondamment à l'eau courante tiède, au moins 30 minutes. Pour un produit basique comme un nettoyant pour four ou un déboucheur, 2 heures peuvent être nécessaires.
-4. Veillez à ce que le produit dilué ne coule pas sur la peau saine ou dans l'autre œil.
-5. Retirez les vêtements et les bijoux contaminés, sauf s'ils collent.
-
-### Produit chimique dans l'œil
-
-1. Rincez immédiatement l'œil à l'eau propre et tiède, au moins 30 minutes.
-2. Retirez les lentilles de contact pendant le rinçage.
-3. Tenez la tête de façon à ce que l'eau de rinçage ne coule pas dans l'autre œil ou sur la peau saine.
-4. N'appliquez pas d'autres produits sans avis médical.
-5. La victime a ensuite besoin d'aide et ne peut pas conduire elle-même.
+Enlevez les vêtements et bijoux contaminés, sauf s'ils collent, et rincez au moins 30 minutes avec beaucoup d'eau courante tiède. Pour un produit basique comme un nettoyant pour four ou un déboucheur, 2 heures peuvent être nécessaires. Ne touchez pas le produit à mains nues. Toutes les étapes se trouvent dans [Brûlures chimiques](/fr/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/). Produit dans l'œil : voir [Lésion oculaire](/fr/app/eerste-hulp/21-oogletsel/).
 
 ### Brûlure électrique
 
-1. Ne touchez pas la victime tant qu'elle est en contact avec la source de courant. Coupez d'abord le courant (voir le sujet 13).
+1. Ne touchez pas la victime tant qu'elle est en contact avec la source de courant. Coupez d'abord le courant (voir [Électrocution](/fr/app/eerste-hulp/13-elektrocutie/)).
 2. Appelez le 112 ou faites appeler.
 3. Refroidissez et couvrez les brûlures visibles comme ci-dessus.
 4. Tenez compte du fait qu'il peut y avoir des lésions internes.
@@ -108,13 +102,22 @@ Solutions lorsqu'il n'y a pas d'eau du robinet ni de matériel de pansement :
 
 Par ailleurs :
 
-- Laissez les cloques intactes. Une cloque percée s'infecte plus vite.
 - Surveillez la température, surtout chez les enfants et les personnes âgées. Refroidir longtemps à l'eau froide peut provoquer une hypothermie.
 - Gardez une victime ayant une grande brûlure couchée et au chaud. Surveillez la conscience et la respiration.
-- Les jours suivants, soyez attentif à une infection : si la peau autour de la brûlure devient chaude ou douloureuse, ou si la personne a de la fièvre, demandez un avis médical le plus vite possible.
-- Une brûlure est une plaie à risque pour le tétanos. En cas de plaie à risque, un rappel de vaccin peut être nécessaire si la dernière vaccination date de plus de 5 ans. Une personne qui n'est pas complètement vaccinée a besoin d'une protection supplémentaire. Parlez-en à un médecin dès que possible (voir le sujet 17).
+- Une brûlure est une plaie à risque pour le tétanos. En cas de plaie à risque, un rappel de vaccin peut être nécessaire si la dernière vaccination date de plus de 5 ans. Une personne qui n'est pas complètement vaccinée a besoin d'une protection supplémentaire. Parlez-en à un médecin dès que possible (voir [Soins des plaies](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/)).
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Tétanos](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus)
+### Les jours suivants
+
+1. Lavez-vous les mains. Changez le pansement tous les 2 jours, chaque jour si la plaie est infectée, ou dès qu'il est mouillé ou sale. Décollez un pansement collé avec de l'eau propre.
+2. Lavez doucement la plaie avec de l'eau bouillie puis refroidie. Séchez en tamponnant et couvrez de gaze propre, éventuellement avec une fine couche de miel ou de vaseline.
+3. Mettez de la gaze avec de la vaseline entre les doigts et orteils brûlés et toute autre peau qui se touche. Sinon, la peau se soude.
+4. Faites étendre complètement les doigts, bras et jambes brûlés plusieurs fois par jour, même si c'est douloureux. Ainsi, la cicatrice ne se rétracte pas. Le reste du temps, gardez le membre surélevé.
+5. Si la brûlure est plus grande que deux fois la main de la victime, faites-la boire beaucoup, de préférence de la SRO, jusqu'à ce qu'elle urine souvent. Pour une grande brûlure, cela représente environ 4 litres par jour pour un adulte. La recette se trouve dans [Diarrhée, vomissements et déshydratation](/fr/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+6. Donnez des aliments riches en protéines : œufs, haricots, poisson, viande ou lait.
+
+Une petite brûlure guérit en 2 semaines environ. **Transportez vous-même la victime chez un médecin ou à l'hôpital** pour l'une des raisons citées sous Appelez le 112 si, ou en cas d'infection : pus, mauvaise odeur, fièvre, ganglions gonflés, ou peau autour de la plaie qui devient chaude ou plus douloureuse.
+
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Tétanos](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [Hesperian : First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF : Burns](https://medicalguidelines.msf.org/en/viewport/CG/english/burns-18482397.html) · [MSF : Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html)
 
 ## Appelez le 112 si
 
@@ -131,8 +134,7 @@ Si le téléphone fonctionne, en cas de produit chimique, appelez toujours aussi
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 
 Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

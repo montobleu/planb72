@@ -20,8 +20,6 @@ bronnen:
     url: "https://adata.org/factsheet/emergency-power"
   - naam: "UZ Leuven: Communicatietips bij gehoorverlies"
     url: "https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf"
-  - naam: "112.be: App 112 BE"
-    url: "https://112.be/nl/app"
   - naam: "RNIB: How to guide people with sight loss"
     url: "https://media.rnib.org.uk/documents/How_to_guide_people_with_sight_loss_2022.pdf"
   - naam: "UZ Leuven: Zorgen voor een persoon met dementie"
@@ -40,25 +38,8 @@ Wie dagelijks hulp of een toestel nodig heeft, voelt een crisis het eerst. Een n
 4. Geef twee van hen een reservesleutel.
 5. Toon hen hoe je hulpmiddelen werken, waar je geneesmiddelen liggen en hoe je getild of ondersteund wil worden.
 6. Oefen samen één keer per jaar: het huis uit, in het donker en zonder lift.
-7. Vraag aan thuiszorg, dagcentrum of verpleegkundige wat ze doen als ze niet kunnen komen. Schrijf op wie dan invalt.
 
 **Hang een blad binnen aan de voordeur** met: je naam en geboortedatum, wat je hebt, wat je nodig hebt, je geneesmiddelen en allergieën, hoe je communiceert, wat je zeker niet mag of kan, en de namen en adressen van je netwerk. Steek een kopie in je vluchttas en geef er een aan elke helper.
-
-Bron: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
-
-## Extra klaarleggen
-
-| Voor wie | Leg klaar |
-| --- | --- |
-| slecht te been | reservestok of rollator, stevige schoenen, handschoenen, een fluitje |
-| rolstoel | bandenlapset en pomp, reservebatterij, een lichte duwrolstoel als reserve, een tilzitje of stevig laken |
-| slecht horen | batterijen voor het hoortoestel, droogdoosje, schrijfblok en stift, zaklamp om te kunnen liplezen |
-| slecht zien | reservebril, extra stok, voelbare merktekens of grote letters op dozen en blikken, radio met batterijen |
-| dementie | vertrouwd voorwerp, foto's, armband of kaartje met naam en adres, recente foto |
-| autisme of snel overprikkeld | gehoorbescherming, zonnebril, vast eten, een vertrouwd voorwerp, pictogrammen |
-| iedereen | geneesmiddelen, incontinentiemateriaal, papieren, lijst met merk en type van elk hulpmiddel |
-
-Zet het hulpmiddel dat je nodig hebt om het huis te verlaten altijd op dezelfde plaats, naast je bed.
 
 Bron: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
 
@@ -79,7 +60,7 @@ Bron: [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Hesperia
 
 Volg deze volgorde. Dragen is het laatste middel, want een val op de trap is voor iedereen gevaarlijk.
 
-1. **Geen brand, rook of ander gevaar:** blijf waar je bent en wacht op hulp.
+1. **Geen brand, rook of ander gevaar:** blijf boven. Laat water, eten en geneesmiddelen brengen, ook dagenlang. Zie [Wonen in een appartement](/app/gids/wonen-in-een-appartement/). Moet de persoon na een tijd toch naar beneden, doe het dan overdag, met genoeg helpers en zonder haast.
 2. **Gevaar op die verdieping:** ga met een begeleider naar een veilige plek, zoals een andere brandsectie of een kamer met gesloten deur, dicht bij de trap. Stuur iemand naar de hulpdiensten met de exacte plaats.
 3. **De persoon kan wat stappen:** ondersteun bij de trap.
 4. **Direct levensgevaar en geen hulp op komst:** draag.
@@ -122,7 +103,7 @@ Bron: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](https
 4. Een reservebatterij helpt alleen als je ze op tijd oplaadt. Zet het in je agenda.
 5. Vraag vooraf aan je leverancier of je kan laden via de auto of een powerstation, en met welke omvormer. Knutsel niet zelf aan de kabels: dat kan brand geven en de sturing vernielen.
 6. Zet bij een panne snelheid en verlichting laag, rij vlak en blijf dicht bij huis.
-7. Vraag waar in de buurt een noodstroomgroep draait en of je daar mag laden. Zie [Licht en energie zonder netstroom](/app/gids/licht-en-energie/).
+7. Zoek in de buurt een noodstroomgroep of grote batterij en spreek vaste uren af om te laden. Zie [Licht en energie zonder netstroom](/app/gids/licht-en-energie/).
 
 Duwen zonder batterij kan: zet de motoren in de vrijloop. Doe dat nooit op een helling, want dan remt de stoel niet meer. Oefen het vooraf met je helpers.
 
@@ -141,9 +122,7 @@ Bron: [ADA National Network: Emergency Power Planning](https://adata.org/factshe
 
 Een sirene, omroepwagen of klop op de deur wordt niet gehoord. Spreek af wie de persoon fysiek komt verwittigen, ook 's nachts, met een sleutel en een lamp.
 
-**Als het netwerk werkt,** kan je via de app 112 BE een hulpdienst bereiken en chatten zonder te spreken. Installeer ze vooraf en vul in dat je slecht hoort.
-
-Bron: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [112.be: App 112 BE](https://112.be/nl/app) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Bron: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
 
 ## Slecht zien
 
@@ -227,3 +206,19 @@ Bron: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) ·
 Bij een acuut medisch probleem handel je zoals bij iedereen. Bel 112. Lukt dat niet, ga naar een ziekenhuis of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt). Voor evacueren met de hele buurt, zie [Evacueren](/app/gids/evacuatie/).
 
 Bron: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](https://ehs.weill.cornell.edu/sites/default/files/evacphysicallyimpaired.pdf) · [UZ Leuven: Zorgen voor een persoon met dementie](https://www.uzleuven.be/nl/brochure/701833) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+
+## Extra klaarleggen
+
+| Voor wie | Leg klaar |
+| --- | --- |
+| slecht te been | reservestok of rollator, stevige schoenen, handschoenen, een fluitje |
+| rolstoel | bandenlapset en pomp, reservebatterij, een lichte duwrolstoel als reserve, een tilzitje of stevig laken |
+| slecht horen | batterijen voor het hoortoestel, droogdoosje, schrijfblok en stift, zaklamp om te kunnen liplezen |
+| slecht zien | reservebril, extra stok, voelbare merktekens of grote letters op dozen en blikken, radio met batterijen |
+| dementie | vertrouwd voorwerp, foto's, armband of kaartje met naam en adres, recente foto |
+| autisme of snel overprikkeld | gehoorbescherming, zonnebril, vast eten, een vertrouwd voorwerp, pictogrammen |
+| iedereen | geneesmiddelen, incontinentiemateriaal, papieren, lijst met merk en type van elk hulpmiddel |
+
+Zet het hulpmiddel dat je nodig hebt om het huis te verlaten altijd op dezelfde plaats, naast je bed.
+
+Bron: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)

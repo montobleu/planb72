@@ -1,7 +1,7 @@
 ---
 titel: "Diabetes: blood sugar too low or too high"
 volgorde: 20
-kort: "If someone with diabetes suddenly becomes pale, sweaty, shaky or confused and can still swallow, give them something with a lot of sugar at once. If you do not know whether their sugar is too low or too high, give sugar as well. Unconscious or no improvement: call 112 or send for help."
+kort: "Pale, sweaty, shaky or confused and able to swallow: give something very sugary at once, even if in doubt. Unconscious: nothing by mouth, on their side."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -43,7 +43,6 @@ Ask whether the person has diabetes. Look for a bracelet, a card, a sensor on th
 
 Source: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## What to do
 
 ### The person is awake and can swallow
@@ -62,7 +61,7 @@ A child who is awake but will not cooperate: place half a teaspoon of sugar unde
 
 1. Put nothing in the mouth.
 2. Call 112 or have someone call. If you cannot get through, see Call 112 if.
-3. Unconscious and breathing normally: recovery position (see topic 5). Not breathing normally: give CPR (see topic 2).
+3. Unconscious and breathing normally: recovery position (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)). Not breathing normally: give CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 4. If they carry an emergency medicine containing glucagon, someone who has learned to use it may give it as prescribed.
 
 ### Suspected high blood sugar
@@ -72,33 +71,30 @@ A child who is awake but will not cooperate: place half a teaspoon of sugar unde
 
 Source: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
 - After a hypo, measure the blood sugar again after 15 minutes and regularly after that. A hypo can come back. Do not leave the person alone for the first few hours.
 - Always keep sugar, glucose tablets or ordinary fizzy drink within reach, also in your emergency kit and when travelling.
 - Write down what the person ate, when they took insulin or tablets, and the readings you took.
-- Without insulin or with little food, things can go wrong in both directions. How to store insulin without electricity and what to agree with your doctor in advance is covered in the guide Medication and care.
+- Without insulin or with little food, things can go wrong in both directions. How to store insulin without electricity and what to agree with your doctor in advance is covered in [Medication and care in an emergency](/en/app/gids/medicatie-en-zorg/).
 - Someone with diabetes who is vomiting, has diarrhoea or cannot eat should seek medical help sooner than others.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [Gezondheid en Wetenschap: Severe diarrhoea](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
-
 
 ## Call 112 if
 
 - the person is or becomes unconscious, has seizures or cannot swallow;
 - they do not improve after you gave sugar;
 - they are drowsy or confused and you suspect high blood sugar;
-- you are not sure it is a hypo and a stroke is also possible (see topic 10).
+- you are not sure it is a hypo and a stroke is also possible (see [Stroke and heart attack](/en/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - If the person is awake, give sugar first and only then go for help.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

@@ -1,9 +1,9 @@
 ---
 titel: Unterkühlung und Erfrierung
 volgorde: 10
-kort: "Schützen Sie vor weiterer Auskühlung, ziehen Sie nasse Kleidung aus und wärmen Sie allmählich auf. Reiben Sie nie. Erfrorene Haut wärmen Sie nur auf, wenn sie nicht erneut gefrieren kann."
+kort: "Nasse Kleidung aus, einpacken, vom Boden isolieren, langsam erwärmen. Nicht reiben. Erfrorene Haut nur erwärmen, wenn sie nicht wieder gefriert."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Was tun bei Unterkühlung?"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
@@ -21,15 +21,17 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
 
 ### Unterkühlung
 
-Eine Unterkühlung beginnt, wenn die Körperkerntemperatur unter 35 °C sinkt. Dann sind viele Körperfunktionen beeinträchtigt. Das Risiko ist größer bei nassem Wetter oder nasser Kleidung, in unbeheizten Wohnungen, bei Obdachlosigkeit, beim Konsum von Alkohol oder Drogen und bei Menschen, die sich in der Kälte bewegen oder sich verirrt haben. Auch über 4 °C kann eine Unterkühlung auftreten, wenn jemand nass ist von Regen, Schweiß oder kaltem Wasser.
+Eine Unterkühlung beginnt, wenn die Kerntemperatur des Körpers unter 35 °C sinkt. Das kann auch drinnen in einer ungeheizten Wohnung passieren und über 4 °C bei jemandem, der von Regen, Schweiß oder kaltem Wasser nass ist.
 
 Beginnende Unterkühlung:
 
@@ -78,7 +80,7 @@ Quelle: [Gezondheid en Wetenschap: Unterkühlung](https://www.gezondheidenwetens
 11. Rufen Sie 112 an oder lassen Sie anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
 12. Beruhigen Sie die Person und beobachten Sie Atmung und Bewusstsein.
 13. Ist die Person wärmer, halten Sie sie trocken und in eine warme Decke gewickelt, auch um Kopf und Hals.
-14. Wird sie bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung (siehe Thema 2). Behandeln Sie sie vorsichtig und wärmen Sie während der Wiederbelebung weiter auf.
+14. Wird sie bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)). Behandeln Sie sie vorsichtig und wärmen Sie während der Wiederbelebung weiter auf.
 
 ### Erfrierung
 
@@ -101,14 +103,18 @@ Quelle: [Gezondheid en Wetenschap: Unterkühlung](https://www.gezondheidenwetens
 - Sorgen Sie für Schutz. In einer Umgebung mit wenigen Mitteln können Sie ein Feuer machen, um die Person aufzuwärmen, und einen Unterschlupf gegen die Kälte bauen. Legen Sie immer eine Schicht, zum Beispiel eine Decke, zwischen die Person und den Boden.
 - Wärmen Sie weiter auf und beobachten Sie Temperatur, Bewusstsein und Atmung.
 - Geben Sie ein warmes, alkoholfreies Getränk an jemanden, der voll bei Bewusstsein ist und schlucken kann. Geben Sie nichts an jemanden, der bewusstlos ist.
+- Es geht besser, wenn die Person wieder zittert, klar spricht und ihre Hände wieder benutzen kann. Hört das Zittern auf, während sie benommener wird, verschlechtert sich ihr Zustand: Erwärmen Sie aktiv und suchen Sie eine Fahrgelegenheit.
 - Halten Sie die Person nach dem Aufwärmen trocken und eingepackt, auch Kopf und Hals.
 - Unterkühlte Menschen mit Kreislaufstillstand müssen ohne Unterbrechung wiederbelebt werden, bis sie wieder aufgewärmt sind. Die Chancen auf Erholung nach einem Kreislaufstillstand durch leichte bis mäßige Unterkühlung sind ausgezeichnet. Bei Unterkühlung besteht eine Chance, dass die Person auf die Wiederbelebung anspricht, auch ohne Defibrillator. Müssen Sie die Person transportieren, führen Sie die Wiederbelebung während des Transports ohne Unterbrechung auf einem harten Untergrund durch.
-- Erfrierung: Wärmen Sie erfrorene Körperteile nur auf, wenn Sie die nötigen Mittel haben, wenn medizinische Versorgung mehr als 2 Stunden entfernt ist und wenn der Teil nicht erneut gefrieren kann. Ist medizinische Versorgung näher, wärmen Sie den Teil nicht selbst auf.
-- Lassen Sie jemanden mit erfrorenen Füßen oder Zehen nicht gehen, außer es muss wirklich sein. Das vergrößert den Schaden.
-- Nach dem Aufwärmen dürfen Sie Aloe vera auf die erfrorene Haut auftragen.
-- Sagen Sie jemandem, wohin Sie gehen und wann Sie zurück sein wollen, wenn Sie an einen kalten, abgelegenen Ort gehen.
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html)
+### Erfrierung: die Tage danach
+
+- Lassen Sie jemanden mit erfrorenen Füßen oder Zehen nicht gehen, außer es muss wirklich sein. Das vergrößert den Schaden.
+- Halten Sie den Körperteil trocken, warm und locker abgedeckt, mit Gaze zwischen den Fingern oder Zehen. Lassen Sie ihn nie wieder gefrieren.
+- Nach dem Aufwärmen dürfen Sie Aloe vera auf die erfrorene Haut auftragen.
+- Achten Sie jeden Tag auf Anzeichen einer Infektion und versorgen Sie offene Blasen wie in [Wundversorgung](/de/app/eerste-hulp/17-wondverzorging-en-infectie/). Wird die Haut dunkelblau oder schwarz oder entzündet sie sich, bringen Sie die Person selbst ins Krankenhaus.
+
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Rufen Sie 112 an, wenn
 
@@ -122,11 +128,10 @@ Fordern Sie bei jeder Unterkühlung medizinische Hilfe an. Lassen Sie eine Erfri
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Müssen Sie selbst weg, lassen Sie wenn möglich jemand anderen bei der betroffenen Person bleiben. Diese Person hält sie inzwischen warm: nasse Kleidung aus, etwas zwischen die Person und den Boden, trockene Schichten darum, Schutz vor dem Wind.
 - Lassen Sie Umstehende helfen, Wind und Regen abzuhalten, zum Beispiel mit einer Plane.
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande).
 
 Quelle: [Gezondheid en Wetenschap: Unterkühlung](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Prevent Hypothermia and Frostbite](https://www.cdc.gov/disasters/winter/staysafe/hypothermia.html) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

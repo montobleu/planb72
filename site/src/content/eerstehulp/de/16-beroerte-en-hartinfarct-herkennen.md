@@ -1,9 +1,9 @@
 ---
 titel: Schlaganfall und Herzinfarkt erkennen
 volgorde: 16
-kort: "Schiefer Mund, schwacher Arm, Mühe beim Sprechen: Rufen Sie 112 an oder lassen Sie Hilfe holen und notieren Sie die Uhrzeit. Drückende Schmerzen in der Brust: Rufen Sie 112 an, auch wenn es nach 5 Minuten vorbeigeht."
+kort: "Schiefer Mund, schwacher Arm, Sprachprobleme oder Druck auf der Brust: Uhrzeit notieren, ruhen lassen, schnellsten Weg ins Krankenhaus suchen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei einem Schlaganfall"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut
@@ -18,7 +18,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -88,7 +88,7 @@ Quelle: [Gezondheid en Wetenschap: Schlaganfall](https://www.gezondheidenwetensc
 7. Lassen Sie jemanden einen AED holen und in die Nähe der Person legen, für den Fall, dass er gebraucht wird.
 8. Beruhigen Sie die Person. Bleiben Sie bei ihr, bis der Rettungsdienst da ist, und beobachten Sie Atmung und Bewusstsein.
 9. Ändert sich der Zustand, zum Beispiel wenn die Person zusammenbricht, melden Sie das der 112, wenn die Verbindung funktioniert, oder den Helfern, wenn sie eintreffen.
-10. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung und verwenden Sie den AED (siehe Thema 2).
+10. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung und verwenden Sie den AED (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Quelle: [Gezondheid en Wetenschap: Schlaganfall](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Herzinfarkt](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -101,6 +101,7 @@ Quelle: [Gezondheid en Wetenschap: Schlaganfall](https://www.gezondheidenwetensc
 - Beobachten Sie Atmung und Bewusstsein ständig. Notieren Sie die Uhrzeit, zu der die Beschwerden begonnen haben, und jede Veränderung. Geben Sie das an das medizinische Personal weiter.
 - Auch wenn die Beschwerden eines Schlaganfalls verschwinden, muss die Person zu einem Arzt. Die Zeichen weisen auf eine Hirnschädigung hin.
 - Hat jemand eine bekannte Angina pectoris und nimmt seine eigenen Medikamente, ist 112 manchmal nicht nötig. Rufen Sie aber 112 an, wenn die Schmerzen nicht wie gewohnt innerhalb einiger Minuten nach der Einnahme der Medikamente verschwinden.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Herzinfarkt](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [Gezondheid en Wetenschap: Schlaganfall](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut)
 
@@ -114,12 +115,11 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 
 **Kommt kein Anruf zustande**
 
-- Die Zeit zählt: Warten Sie nicht ab. Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind. Bei einem Schlaganfall: auch, wann die Beschwerden begonnen haben.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Bei einem Schlaganfall: auch, wann die Beschwerden begannen. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Verteilen Sie die Aufgaben unter den Umstehenden: Hilfe holen, die betroffene Person im Auge behalten, die eigenen Medikamente oder einen AED holen.
 - Herzinfarkt: Bleiben Sie bei der betroffenen Person, bis Hilfe da ist. Lassen Sie sie sich nicht anstrengen.
 - Schlaganfall: Kann kein Krankenwagen schnell kommen, müssen Sie die betroffene Person manchmal selbst in ein Krankenhaus bringen (siehe Wenn Hilfe lange auf sich warten lässt).
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande).
 
 Quelle: [Gezondheid en Wetenschap: Schlaganfall](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Herzinfarkt](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

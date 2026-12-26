@@ -1,9 +1,9 @@
 ---
 titel: Life-saving action
 volgorde: 1
-kort: "The four steps of first aid: safety, assess the condition, raise the alarm (112 or send someone), further first aid."
+kort: "First check it is safe. No response and not breathing normally: start CPR. Stop heavy bleeding, keep the person warm and send someone for help."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Rode Kruis-Vlaanderen: poster Four steps in first aid (May 2026)"
     url: https://www.rodekruis.be/storage/main/2026-affiche-vier-stappen-in-eerste-hulp.pdf
@@ -34,7 +34,7 @@ bronnen:
   - naam: "Dutch inspectorates: Unavailability of 112 on 24 June 2019"
     url: https://zoek.officielebekendmakingen.nl/blg-942150.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -74,12 +74,12 @@ Source: [Rode Kruis-Vlaanderen: Four steps in first aid](https://www.rodekruis.b
 5. Check for a response. Gently shake both shoulders and ask loudly: "Are you all right?" With a baby, tap the sole of the foot or pick the baby up.
 6. If the casualty responds, leave them in the position in which you found them, as long as they are not in danger. Speak calmly. Ask what happened, what they feel, whether they have any serious allergies and what illnesses they have. Ask for permission before you examine them.
 7. If the casualty does not respond, shout loudly for help, even if you are alone. Point to someone and ask that person directly to help you. Turn the casualty onto their back.
-8. Open the airway. Kneel beside the chest. Place one hand on the forehead and gently tilt the head back. Place two fingertips of your other hand under the point of the chin. Do not press into the soft part under the chin. Lift the chin and keep it lifted. With a baby, bring the head into a neutral position, no further back. If you suspect a spinal injury, do not tilt the head back (see topic 9).
+8. Open the airway. Kneel beside the chest. Place one hand on the forehead and gently tilt the head back. Place two fingertips of your other hand under the point of the chin. Do not press into the soft part under the chin. Lift the chin and keep it lifted. With a baby, bring the head into a neutral position, no further back. If you suspect a spinal injury, do not tilt the head back (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 9. Check the breathing. Keep the airway open. Put your ear and cheek close to the mouth and nose. Look to see whether the chest rises and falls, listen for breath sounds and feel whether air is coming out. Do not do this for longer than 10 seconds. If you are in doubt whether breathing is normal, act as if it is not normal.
 10. Call 112, or have someone call and ask that person to let you know afterwards that the call has been made. If you are alone, put your phone on speaker so that your hands stay free. Sum up the information in three questions: where, what and who. For an unconscious person, give their condition, your name and the exact address. Answer the operator's questions calmly. If the connection works, the operator will help you with the next steps. If you cannot get through, send someone for help with the same information (see Call 112 if).
-11. If the casualty is not breathing normally: start CPR immediately and have someone fetch an AED (see topic 2).
-12. If the casualty is breathing normally but does not respond: place them in the recovery position, unless you suspect a spinal injury. Check every minute that breathing remains normal (see topic 5).
-13. Give further first aid in this order: keep the airway clear, control severe bleeding (topic 3), cool burns (topic 7), treat large wounds and cover them, treat injuries to bones, muscles and joints (topic 8), and then treat the less serious injuries.
+11. If the casualty is not breathing normally: start CPR immediately and have someone fetch an AED (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
+12. If the casualty is breathing normally but does not respond: place them in the recovery position, unless you suspect a spinal injury. Check every minute that breathing remains normal (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+13. Give further first aid in this order: keep the airway clear, control severe bleeding ([Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)), cool burns ([Burns](/en/app/eerste-hulp/07-brandwonden/)), treat large wounds and cover them, treat injuries to bones, muscles and joints ([Fractures](/en/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)), and then treat the less serious injuries.
 14. Stay with the casualty. Regularly recheck the response and the breathing, because the condition can suddenly get worse. Then start again at step 1 of the four steps.
 15. Do not give a conscious casualty anything to eat or drink. Explain what has happened and what is going to happen.
 16. If there are several casualties: call 112 first to report how serious it is and call again as soon as you know more. If you cannot call, count the casualties and give that number to whoever goes to get help. Help those with breathing or circulation problems first.
@@ -99,17 +99,14 @@ Source: [Rode Kruis-Vlaanderen: Four steps in first aid](https://www.rodekruis.b
 
 In remote places and in disasters, medical help can be hours or days away, because roads, telephones or hospitals temporarily do not work. Then pay attention to the following:
 
-- First do what saves life. Breathing and circulation come first, then the rest. Know why this order applies, so that you also follow it under pressure.
+- Do what saves life first. Breathing and circulation come first, then the rest.
 - A lack of equipment is no reason not to help. Use what is available, for example a shirt to press on a bleeding wound.
 - Pay extra attention to your own safety in an unfamiliar or unstable environment, for example during aftershocks after an earthquake.
 - After a serious accident, transport becomes important. Make sure first aid can continue during transport.
-- Sometimes you can continue helping under the guidance of a doctor or nurse by telephone or radio.
 - If you have to send someone for help on foot or by car, give that person precise information to take with them: where, how many casualties and in what condition. That way the emergency service can send the right help (see Call 112 if).
-- Medical help can also come from somewhere other than the ambulance, for example a field hospital, a local care provider or the Red Cross.
 - In remote areas it can be useful to drive towards the nearest hospital and meet the ambulance on the way.
 - Keep caring for the person until professional help takes over or until the person and those around them can cope on their own. Keep monitoring the level of consciousness and the breathing and write down any changes.
-- Prevent infection and further injury.
-- Be prepared: know which emergency services there are near you, where they are and how to reach them. The map in the app (Nearest button) shows fire stations, police stations, hospitals and town halls. In a remote area, also know how to signal for help (see the guide Signals and emergency codes).
+- The map in the app (Nearest button) shows hospitals, fire stations and police. Giving a distress signal: [Signals and emergency codes](/en/app/gids/signalen-en-noodcodes/).
 
 Keep the casualty warm, because seriously injured people cool down quickly and that increases the risk of death:
 
@@ -131,7 +128,7 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - there is a danger you cannot remove yourself, such as fire, gas or chemicals;
 - you are in doubt.
 
-112 is the number for the ambulance and the fire service. For urgent police assistance it is 101. 112 is free throughout Europe. Do not call 112 for ordinary storm damage.
+112 is the number for an ambulance and the fire service. For urgent police help it is 101.
 
 **If you cannot get through: getting help without a phone**
 
@@ -142,7 +139,7 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - Do not wait for someone to go of their own accord. Do not assume that someone else is already getting help. Point directly at a bystander and give each person a task: getting help, fetching an AED, keeping the danger or the traffic at a distance, or helping to give care.
 - Give whoever goes to get help precise information: where it is, what happened, how many casualties there are and what condition they are in. Ask that person to let you know afterwards that help has been alerted.
 - If that person can call 112 from somewhere else, they should tell the operator that they are not calling from the scene of the incident.
-- If you are alone and have to leave to get help yourself: first place an unconscious casualty who is breathing normally in the recovery position (see topic 5). For CPR there is a separate rule for adults and children (see topic 2).
+- If you are alone and have to leave to get help yourself: first place an unconscious casualty who is breathing normally in the recovery position (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)). For CPR there is a separate rule for adults and children (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 - Whoever goes for help asks for help in the neighbourhood or, if possible, goes to the nearest police station, fire station or hospital (the map in the app shows them, with Nearest). In a major outage, the municipality may open an information and reception point.
 - Keep giving first aid in the meantime.
 - See also Emergency numbers in the app, If you cannot call.

@@ -58,26 +58,7 @@ Bel 112. Lukt dat niet, laat je naar een ziekenhuis brengen of vraag hulp in je 
 
 Bron: [CDC: Urgent Maternal Warning Signs](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75084)
 
-## Je voorbereiden
-
-**Maak een geboorteplan op papier,** samen met je vroedvrouw of arts:
-
-1. Waar beval je? Kies een eerste plaats en een tweede, voor als wegen dicht zijn.
-2. Hoe raak je er, met welke auto en welke brandstof? Wie rijdt, en wie als die persoon er niet is?
-3. Wie gaat mee, en wie zorgt voor andere kinderen?
-4. Welke vroedvrouw, arts of verpleegkundige woont op wandelafstand? Ga vooraf kennismaken.
-5. Wanneer vertrek je? Is de weg lang of dreigt noodweer, vraag dan of je in de laatste weken dichter bij het ziekenhuis kan logeren.
-
-**Leg vanaf 7 maanden klaar, in één tas:**
-
-- je zwangerschapsdossier op papier: bloedgroep, uitgerekende datum, ziekten, geneesmiddelen, vorige bevallingen
-- propere kleren voor jou, en 10 grote maandverbanden
-- propere doeken en handdoeken: voor het bed, om de baby te drogen en om hem in te wikkelen
-- 2 mutsjes, kleertjes, een deken en 20 luiers
-- water en eten voor jou en wie meegaat
-- een lamp, en je geneesmiddelen
-
-**Zorg voor jezelf**
+## Gezond blijven tijdens de zwangerschap
 
 - Drink genoeg veilig water en eet gevarieerd. Een zwangere krijgt voorrang als eten of water schaars is.
 - Vermijd rauwe melk, rauw vlees, rauwe vis en rauwe eieren. Verhit eten door en door.
@@ -205,3 +186,24 @@ Bron: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro
 **Huid:** ververs zodra de luier nat of vuil is, was met water, dep droog en laat de billen elke dag even bloot. Heb je weinig luiers, laat de baby dan vaker zonder liggen op een dubbele doek, in een warme kamer.
 
 Bron: [Leefmilieu Brussel: Wasbare luiers](https://document.environnement.brussels/opac_css/elecfile/IF%20Afval%20Luiers%2003%20NL) · [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf)
+
+## Vooraf: geboorteplan en tas
+
+**Maak een geboorteplan op papier,** samen met je vroedvrouw of arts:
+
+1. Waar beval je? Kies een eerste plaats en een tweede, voor als wegen dicht zijn.
+2. Hoe raak je er, met welke auto en welke brandstof? Wie rijdt, en wie als die persoon er niet is?
+3. Wie gaat mee, en wie zorgt voor andere kinderen?
+4. Welke vroedvrouw, arts of verpleegkundige woont op wandelafstand? Ga vooraf kennismaken.
+5. Wanneer vertrek je? Is de weg lang of dreigt noodweer, vraag dan of je in de laatste weken dichter bij het ziekenhuis kan logeren.
+
+**Leg vanaf 7 maanden klaar, in één tas:**
+
+- je zwangerschapsdossier op papier: bloedgroep, uitgerekende datum, ziekten, geneesmiddelen, vorige bevallingen
+- propere kleren voor jou, en 10 grote maandverbanden
+- propere doeken en handdoeken: voor het bed, om de baby te drogen en om hem in te wikkelen
+- 2 mutsjes, kleertjes, een deken en 20 luiers
+- water en eten voor jou en wie meegaat
+- een lamp, en je geneesmiddelen
+
+Bron: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf) · [CDC: Pregnancy and postpartum in an emergency](https://www.cdc.gov/reproductive-health/emergency-preparation-response/safety-messages.html)

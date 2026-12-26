@@ -5,6 +5,8 @@ volgorde: 7
 kort: "Toothache, an abscess, a broken or knocked-out tooth and a lost filling when there is no dentist, when it becomes life-threatening, and how to keep teeth healthy with little water and no toothpaste."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "NHS: Toothache"
     url: "https://www.nhs.uk/conditions/toothache/"
@@ -28,8 +30,6 @@ bronnen:
     url: "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
   - naam: "NHS: Dentures"
     url: "https://www.nhs.uk/conditions/dentures/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Without a dentist, a small tooth problem can grow into a serious infection. Brushing and eating little sugar prevents most of it. This guide says what you can do yourself, what you must leave alone, and when you must not wait any longer.
@@ -77,9 +77,11 @@ Go to a dentist if the pain lasts longer than 2 days, does not improve with a pa
 
 **An abscess does not heal by itself,** not even if it bursts and the pain suddenly disappears. Do not pierce or squeeze it. Keep rinsing with salt water and find a dentist or doctor. Do not take antibiotics left over in the cupboard: the medicine may be the wrong one and the tooth still needs treatment.
 
+**If there is no dentist for days,** reduce the swelling with warmth. Hold a cloth soaked in warm water against the cheek and hold warm water in the mouth, close to the swelling. Repeat this many times a day. Check first that the water is not too hot. If a sign from the list at the top appears, leave for a hospital immediately.
+
 **Do not pull a tooth yourself.** A broken root, heavy bleeding or a broken jaw is much worse than the pain when there is no dentist.
 
-Source: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf)
+Source: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf) · [Hesperian: Treating Some Common Problems](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_07.pdf)
 
 ## A knocked-out tooth
 

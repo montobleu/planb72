@@ -1,9 +1,9 @@
 ---
 titel: Vergiftung und CO
 volgorde: 12
-kort: "Bei CO: zuerst Ihre eigene Sicherheit. Funktioniert das Netz, rufen Sie das Antigiftzentrum (070 245 245) an und befolgen Sie den Rat genau. Bei Bewusstlosigkeit, Atemnot oder Krampfanfällen: 112 oder lassen Sie Hilfe holen."
+kort: "Nicht erbrechen lassen. CO: Fenster von außen öffnen, alle ins Freie bringen, Bewusstlose auf die Seite legen. Bringen Sie sich nicht selbst in Gefahr."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Vergiftung"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging
@@ -23,8 +23,14 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "NHS: Carbon monoxide poisoning"
+    url: https://www.nhs.uk/conditions/carbon-monoxide-poisoning/
+  - naam: "Antigifcentrum: Knoopbatterijen"
+    url: https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/
+  - naam: "CDC: What to Do to Protect Yourself During a Power Outage"
+    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -47,9 +53,13 @@ Eine Vergiftung kann anderen Erkrankungen ähneln, zum Beispiel einem Anfall, ei
 
 ### Kohlenmonoxid (CO)
 
-CO ist farblos, geruchlos und geschmacklos. Sie bemerken es nicht. Die Beschwerden werden oft für Grippe, eine Lebensmittelvergiftung oder ein gewöhnliches Unwohlsein gehalten: Kopfschmerzen, Übelkeit und Schwindel. In schweren Fällen führt CO zu Bewusstlosigkeit oder zum Tod. Finden Sie jemanden bewusstlos in einem geschlossenen Raum, denken Sie sofort an CO. Etwa die Hälfte der Fälle ereignet sich im Badezimmer, oft durch schlechte Lüftung. Das Risiko steigt in den kalten Monaten, wenn die Fenster häufiger geschlossen bleiben.
+CO ist farblos, geruchlos und geschmacklos. Sie bemerken es nicht. Die Beschwerden ähneln einer Grippe oder Lebensmittelvergiftung: Kopfschmerzen, Übelkeit und Schwindel. In schweren Fällen folgen Bewusstlosigkeit oder Tod. Denken Sie an CO, wenn:
 
-Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+- die Beschwerden im Haus schlimmer werden und sich an der frischen Luft bessern;
+- drinnen mit Feuer geheizt oder gekocht wird oder ein Stromerzeuger in der Nähe läuft;
+- Sie jemanden bewusstlos in einem geschlossenen Raum finden.
+
+Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/)
 
 ## Was tun
 
@@ -65,7 +75,7 @@ Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenscha
 8. Bewusstlos, aber normale Atmung: stabile Seitenlage, vorzugsweise auf der linken Seite. Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
 9. Bewusstlos und keine normale Atmung: Rufen Sie 112 an oder lassen Sie jemanden anrufen, und beginnen Sie mit der Wiederbelebung. Befindet sich ein schädliches Produkt im oder um den Mund, geben Sie nur Herzdruckmassage, ohne Mund-zu-Mund-Beatmung.
 10. Sammeln Sie Flaschen, Verpackungen und Etiketten und geben Sie sie dem Rettungsdienst.
-11. Eine verschluckte Knopfzellenbatterie behandeln Sie wie eine Vergiftung.
+11. Knopfzelle verschluckt: Fahren Sie sofort ins Krankenhaus, auch ohne Beschwerden. Warten Sie nicht auf Hilfe. Geben Sie nichts zu essen oder zu trinken, außer Honig, wenn die Person älter als 12 Monate ist, normal schluckt und die Batterie vor weniger als 12 Stunden verschluckt hat: 2 Kaffeelöffel (10 ml) alle 10 Minuten während der Fahrt, höchstens 6-mal.
 12. Ziehen Sie danach Ihre Handschuhe aus und waschen oder desinfizieren Sie Ihre Hände.
 
 ### Eingeatmetes Gas oder Dämpfe
@@ -92,9 +102,9 @@ Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenscha
 
 ### Produkt auf der Haut oder in den Augen
 
-Spülen Sie mit sauberem fließendem Wasser. Funktioniert das Netz, rufen Sie das Antigiftzentrum an (siehe Thema 7).
+Spülen Sie mit sauberem fließendem Wasser. Funktioniert das Netz, rufen Sie das Antigiftzentrum an (siehe [Chemische Verbrennungen](/de/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/) und [Augenverletzung](/de/app/eerste-hulp/21-oogletsel/)).
 
-Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Knoopbatterijen](https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/)
 
 ## Wenn Hilfe lange auf sich warten lässt
 
@@ -102,10 +112,11 @@ Quelle: [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenscha
 - Legen Sie die Person auf die linke Seite und beobachten Sie Atmung und Bewusstsein ständig. Beschwerden können erst später auftreten.
 - Notieren Sie, was passiert ist: welches Produkt, wie viel, auf welchem Weg und um wie viel Uhr. Bewahren Sie Verpackungen und Etiketten auf. Diese Informationen helfen den Helfern, die richtige Versorgung zu geben.
 - Lassen Sie die Person nicht erbrechen. Geben Sie keine Milch, kein Wasser und keine Aktivkohle, außer das Antigiftzentrum sagt das ausdrücklich.
-- Funktioniert das Netz, können Sie auch den ärztlichen Bereitschaftsdienst anrufen: 1733.
-- Verhindern Sie neue Fälle: Lassen Sie nie einen Motor in einem geschlossenen Raum wie einer Garage laufen. Das gilt für alle Verbrennungsmotoren. Halten Sie Lüftungsgitter frei und lüften Sie regelmäßig. Ein CO-Melder warnt bei erhöhten Konzentrationen, verhindert CO aber nicht.
+- Nach CO: Bringen Sie alle, die Beschwerden hatten, ins Krankenhaus, auch wenn es ihnen besser geht. Nur dort kann es gemessen und mit Sauerstoff behandelt werden. Fahren Sie nicht selbst, wenn Sie Beschwerden hatten. Gehen Sie nicht zurück in den Raum, solange die Quelle noch da ist.
+- Suchen Sie selbst eine Fahrt ins Krankenhaus bei Bewusstlosigkeit, Krämpfen, Atemnot, einem ätzenden Produkt oder einem unbekannten Produkt oder Medikament. Nehmen Sie die Verpackung mit.
+- Verhindern Sie neue Fälle. Benutzen Sie nie einen Grill, Campingkocher, Stromerzeuger oder laufenden Motor im Haus, im Zelt oder in der Garage, auch nicht bei offenen Fenstern. Heizen Sie nicht mit einem Gasbackofen. Stellen Sie einen Stromerzeuger draußen auf, mindestens 6 Meter von Fenstern, Türen und Lüftungsgittern entfernt. Halten Sie Gitter frei und verwenden Sie einen batteriebetriebenen CO-Melder.
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/)
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/) · [CDC: What to Do to Protect Yourself During a Power Outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
 ## Rufen Sie 112 an, wenn
 
@@ -122,11 +133,10 @@ Funktioniert das Netz, rufen Sie das Antigiftzentrum (070 245 245) bei jeder mö
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind. Sagen Sie dabei, um welches Produkt es sich handelt, wie die Person ihm ausgesetzt war und wann.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Sagen Sie auch, um welches Produkt es geht, wie die Person damit in Kontakt kam und wann. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Bleiben Sie bei der betroffenen Person, an einem sicheren Ort und an der frischen Luft. Beobachten Sie Atmung und Bewusstsein.
 - Sammeln Sie Flaschen, Verpackungen und Etiketten, wenn das sicher möglich ist, und geben Sie sie den Helfern.
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande).
 
 Quelle: [Antigiftzentrum: Wann anrufen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigiftzentrum: CO-Kampagne](https://www.antigifcentrum.be/co-campagne/) · [Gezondheid en Wetenschap: Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftung durch Einatmen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

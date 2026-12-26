@@ -1,7 +1,7 @@
 ---
 titel: Eye injury
 volgorde: 21
-kort: "If a chemical got into the eye, rinse at once with water for at least 30 minutes, and only then seek help. If an object is stuck in the eye, leave it in and cover both eyes without pressing. Never rub an injured eye."
+kort: "Chemical in the eye: rinse at once with water for at least 30 minutes. Object in the eye: leave it in, cover both eyes without pressing. Never rub."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -38,7 +38,6 @@ origineel_datum: "2026-12-26"
 - **Arc eye or snow blindness.** After welding, bright sun on snow or water, or a sun lamp: burning, a feeling of grit in the eyes, tears, blurred vision, headache and pain in light.
 
 Source: [Gezondheid en Wetenschap: Speck of dirt in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Antigifcentrum: Corrosive products](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Gezondheid en Wetenschap: Eye injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Foreign object in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Black eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## What to do
 
@@ -88,35 +87,31 @@ Water first, everything else later. Every second counts.
 
 Source: [Antigifcentrum: Corrosive products](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ammonia and ammonia solutions](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum: Oven cleaner and degreaser](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap: Speck of dirt in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Gezondheid en Wetenschap: Foreign object in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Eye injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Black eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
 - Not enough clean water to rinse for 30 minutes after a chemical splash: start at once with the water you have and have someone look for more in the meantime. Do not reuse rinse water.
 - After a corrosive product or an object, keep both eyes loosely covered until there is a doctor. Guide the casualty at every step.
 - Arc eye usually goes away by itself. If it is no better after 24 hours or gets worse, seek medical help.
 - An eye that stays painful, red or sensitive to light after a speck of dirt needs to be seen by a doctor.
-- Wear safety goggles when grinding, sawing, clearing rubble and working with chemicals.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Eye injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Antigifcentrum: Oven cleaner and degreaser](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Speck of dirt in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog)
-
 
 ## Call 112 if
 
 - an object is stuck in the eye, or blood or fluid is coming out of the eye;
 - a corrosive or unknown product got into the eye;
 - the casualty suddenly sees poorly or not at all;
-- after a blow, bruising appears around both eyes, like a pair of glasses, or the casualty loses consciousness (see topic 9).
+- after a blow, bruising appears around both eyes, like a pair of glasses, or the casualty loses consciousness (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 For any other eye injury that does not quickly improve, see a doctor. The casualty must not drive.
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - With a chemical: keep rinsing and send someone else for help.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Foreign object in the eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Eye injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Black eye](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [Antigifcentrum: Corrosive products](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

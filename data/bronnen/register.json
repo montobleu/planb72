@@ -20166,5 +20166,142 @@
     "eigenaar": "Administration du cadastre et de la topographie",
     "url": "https://data.public.lu/fr/datasets/bd-l-lidar2024-releve-3d-du-territoire-luxembourgeois/",
     "land": "LU"
+  },
+  {
+    "id": "de-bundestag-tab-stromausfall-2011",
+    "naam": "Deutscher Bundestag (TAB): Gefährdung und Verletzbarkeit moderner Gesellschaften, am Beispiel eines großräumigen und langandauernden Ausfalls der Stromversorgung (Drucksache 17/5672)",
+    "eigenaar": "Deutscher Bundestag, Büro für Technikfolgen-Abschätzung (TAB)",
+    "url": "https://dserver.bundestag.de/btd/17/056/1705672.pdf",
+    "land": "DE",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ]
+  },
+  {
+    "id": "de-heilbronn-bbk-hygiene-in-notzeiten",
+    "naam": "BBK: Hygiene in Notzeiten (folder, verspreid door de brandweer van Heilbronn)",
+    "eigenaar": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK); bestand gehost door Feuerwehr Heilbronn",
+    "url": "https://feuerwehr.heilbronn.de/fileadmin/daten/feuerwehr/intern/berufsfeuerwehr/dateien/Flyer_Hygiene.pdf",
+    "land": "DE",
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ]
+  },
+  {
+    "id": "sja-stabiele-zijligging",
+    "naam": "St John Ambulance: The recovery position",
+    "eigenaar": "St John Ambulance",
+    "url": "https://www.sja.org.uk/first-aid-advice/recovery-position/",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "eerstehulp/05-bewusteloosheid-en-stabiele-zijligging"
+    ]
+  },
+  {
+    "id": "zorg-cuh-benauwd",
+    "naam": "Cambridge University Hospitals NHS: Positions to ease breathlessness",
+    "eigenaar": "Cambridge University Hospitals NHS Foundation Trust",
+    "url": "https://www.cuh.nhs.uk/patient-information/leaflet-4-positions-to-ease-breathlessness",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen samenvatten",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "zorg-uhbristol-epilepsie",
+    "naam": "University Hospitals Bristol NHS: Epilepsy medication",
+    "eigenaar": "University Hospitals Bristol and Weston NHS Foundation Trust",
+    "url": "https://uhbristol.nhs.uk/transition/epilepsy/treatment/medication/",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen samenvatten",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "zorg-cochrane-insuline",
+    "naam": "Cochrane: Human insulin less temperature sensitive than previously thought",
+    "eigenaar": "Cochrane",
+    "url": "https://www.cochrane.org/news/human-insulin-less-temperature-sensitive-previously-thought",
+    "land": "INT",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen samenvatten",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "zorg-lfac-insuline",
+    "naam": "Life for a Child: Keeping insulin cool",
+    "eigenaar": "Life for a Child",
+    "url": "https://lifeforachild.org/2017/02/06/keeping-insulin-cool/",
+    "land": "INT",
+    "soort": "pagina",
+    "licentie": "auteursrecht, alleen samenvatten",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "zorg-highland-zuurstof",
+    "naam": "NHS Highland: Contingency planning for power outages, home oxygen",
+    "eigenaar": "NHS Highland",
+    "url": "https://www.nhshighland.scot.nhs.uk/media/4dvlvcnv/contingency-planning-for-power-outages-home-oxygen.pdf",
+    "land": "GB",
+    "soort": "pdf",
+    "licentie": "auteursrecht, alleen samenvatten",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "zorg-cms-dialyse",
+    "naam": "CMS: Preparing for Emergencies, A Guide for People on Dialysis",
+    "eigenaar": "Centers for Medicare & Medicaid Services",
+    "url": "https://esrd.ipro.org/wp-content/uploads/2026/06/CMSPreparingforEmergencies_508-062026.pdf",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "uitgave van de Amerikaanse federale overheid, gehost door IPRO",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]

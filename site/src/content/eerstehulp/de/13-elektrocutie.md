@@ -1,9 +1,9 @@
 ---
 titel: Stromschlag und Elektrounfälle
 volgorde: 13
-kort: "Berühren Sie niemanden, der noch Kontakt mit dem Strom hat. Schalten Sie zuerst den Strom ab. Bei Hochspannung: Bleiben Sie mindestens 10 Meter entfernt und rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Niemanden berühren, der noch Kontakt mit dem Strom hat. Zuerst den Strom abschalten. Hochspannung oder Kabel am Boden: mindestens 10 Meter Abstand."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei einem Stromunfall"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval
@@ -18,17 +18,12 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
 
-Begriffe:
-
-- Elektrisierung: Kontakt mit einem schädlichen elektrischen Strom.
-- Elektrokution: eine Elektrisierung, die zu einem Kreislaufstillstand führt.
-- Niederspannung: Wechselspannung unter 1.000 Volt, zum Beispiel die Hausinstallation mit 230 Volt. Der Strom fließt durch den Körper.
-- Hochspannung: zum Beispiel ein Hochspannungsmast oder die Oberleitung der Bahn. Der Strom fließt vor allem über den Körper. Die betroffene Person kann weggeschleudert werden und hat immer schwere Verletzungen.
+Hochspannung ist ein Hochspannungsmast oder die Oberleitung der Bahn. Niederspannung ist die Anlage im Haus, 230 Volt.
 
 Bei Niederspannung kann die betroffene Person:
 
@@ -83,9 +78,9 @@ Hochspannung:
 
 ### Schritt 4: Leisten Sie weitere Erste Hilfe
 
-1. Atmet die Person nicht normal: Beginnen Sie mit der Wiederbelebung mit 30 Herzdruckmassagen (5 bis 6 cm tief, 100 bis 120 pro Minute) und 2 Beatmungen. Lassen Sie jemanden einen AED holen und folgen Sie den Anweisungen des AED (siehe Thema 2).
-2. Atmet sie normal, reagiert aber nicht: Bringen Sie sie in die stabile Seitenlage und prüfen Sie weiter Bewusstsein und Atmung (siehe Thema 5).
-3. Leisten Sie Erste Hilfe je nach Verletzungen. Kühlen Sie Brandwunden mit fließendem Wasser, mindestens 10 und am besten 20 Minuten, und decken Sie sie ab (siehe Thema 7).
+1. Atmet die Person nicht normal: Beginnen Sie mit der Wiederbelebung mit 30 Herzdruckmassagen (5 bis 6 cm tief, 100 bis 120 pro Minute) und 2 Beatmungen. Lassen Sie jemanden einen AED holen und folgen Sie den Anweisungen des AED (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
+2. Atmet sie normal, reagiert aber nicht: Bringen Sie sie in die stabile Seitenlage und prüfen Sie weiter Bewusstsein und Atmung (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+3. Leisten Sie Erste Hilfe je nach Verletzungen. Kühlen Sie Brandwunden mit fließendem Wasser, mindestens 10 und am besten 20 Minuten, und decken Sie sie ab (siehe [Brandwunden](/de/app/eerste-hulp/07-brandwonden/)).
 4. Wurde die Person durch Hochspannung weggeschleudert, gehen Sie von schweren Verletzungen aus.
 
 Quelle: [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Rode Kruis-Vlaanderen: Erste Hilfe bei Elektrounfällen](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
@@ -96,8 +91,9 @@ Quelle: [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetensch
 - Wiederbelebung allein bringt das Herz selten wieder in Gang. Lassen Sie jemanden einen AED suchen und setzen Sie die Wiederbelebung in der Zwischenzeit fort. Wechseln Sie sich mit anderen Helfern alle 1 bis 2 Minuten ab.
 - Elektrizität kann innere Verletzungen verursachen, die Sie nicht sehen, und Beschwerden können später auftreten. Beobachten Sie Bewusstsein und Atmung deshalb auch, wenn sich die betroffene Person gut fühlt.
 - Achten Sie in den folgenden Tagen auf Zeichen von Blutgerinnseln in den Beinen: Schwellung, Schmerzen, verfärbte Haut und geschwollene Venen. Holen Sie dann medizinische Hilfe.
-- Versorgen Sie Brandwunden wie in Thema 7. Haben Sie wenig Wasser, gießen Sie es über die Wunde in eine Schüssel und verwenden Sie es erneut. Achten Sie auf Zeichen einer Infektion: Wärme oder Schmerzen um die Brandwunde oder Fieber.
+- Versorgen Sie Brandwunden wie in [Brandwunden](/de/app/eerste-hulp/07-brandwonden/). Haben Sie wenig Wasser, gießen Sie es über die Wunde in eine Schüssel und verwenden Sie es erneut. Achten Sie auf Zeichen einer Infektion: Wärme oder Schmerzen um die Brandwunde oder Fieber.
 - Fühlte sich die betroffene Person nach einem Unfall mit Niederspannung kurz "seltsam", lassen Sie sie von einem Arzt untersuchen, sobald das möglich ist, auch wenn es nicht schwerwiegend erscheint.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -114,10 +110,9 @@ Suchen Sie nach einem Unfall mit Niederspannung einen Arzt auf, wenn die betroff
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Bitten Sie andere Umstehende, die Gefahrenstelle zu bewachen: Bei Hochspannung halten sie alle in mindestens 10 Metern Abstand.
-- Lassen Sie jemanden einen AED holen. Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Lassen Sie jemanden einen AED holen. Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande).
 
 Quelle: [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Erste Hilfe bei Elektrounfällen](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

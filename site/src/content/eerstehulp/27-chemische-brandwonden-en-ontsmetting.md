@@ -1,7 +1,7 @@
 ---
 titel: Chemische brandwonden, traangas en ontsmetting
 volgorde: 27
-kort: "Weg van de stof, kleding uit en meteen spoelen met veel stromend water, bij een bijtend product minstens 30 minuten. Begin te spoelen voor je iets anders doet. Bescherm jezelf en bel daarna 112 en het Antigifcentrum, of laat hulp halen."
+kort: "Ga weg van de stof, trek kleding uit en spoel meteen met veel stromend water, bij een bijtend product minstens 30 minuten. Bescherm jezelf."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -36,7 +36,6 @@ bronnen:
 
 Bron: [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ammoniak en ammoniakoplossingen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html)
 
-
 ## Wat doen
 
 ### Bijtend product op de huid
@@ -53,7 +52,7 @@ Eerst water, dan de rest.
 8. Dek de wonde daarna losjes af met een nat, zo steriel mogelijk verband. Hou het slachtoffer warm.
 9. Neem de verpakking of een foto van het etiket mee.
 
-Product in het oog: spoel minstens 30 minuten (zie onderwerp 21). Product ingeslikt: zie onderwerp 12.
+Product in het oog: spoel minstens 30 minuten (zie [Oogletsel](/app/eerste-hulp/21-oogletsel/)). Product ingeslikt: zie [Vergiftiging en CO](/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Traangas of pepperspray
 
@@ -62,7 +61,7 @@ Product in het oog: spoel minstens 30 minuten (zie onderwerp 21). Product ingesl
 3. Spoel branderige ogen 10 tot 15 minuten met gewoon water.
 4. Trek je bovenste kleren uit en stop ze in een zak. Knip los wat over je hoofd moet.
 5. Was je huid en haar met veel water en zeep. Was ook je bril voor je hem weer opzet.
-6. Help wie astma heeft bij het gebruik van zijn eigen puffer (zie onderwerp 22).
+6. Help wie astma heeft bij het gebruik van zijn eigen puffer (zie [Astma en benauwdheid](/app/eerste-hulp/22-astma-en-benauwdheid/)).
 
 ### Onbekende stof of ongeval met veel mensen
 
@@ -81,10 +80,9 @@ Help je iemand anders, draag dan handschoenen en een mondmasker, raak zijn klere
 2. Dek wondjes af. Was je met lauw water en zeep, zonder schrobben. Gebruik geen conditioner.
 3. Is iemand levensgevaarlijk gewond, dan gaat die eerste hulp voor op het ontsmetten.
 
-De volledige aanpak staat in de gids Nucleair ongeval, schuilen en straling.
+De volledige aanpak staat in [Nucleair ongeval, schuilen en straling](/app/gids/nucleair-schuilen-en-straling/).
 
 Bron: [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ovenreiniger en ontvetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Antigifcentrum: Ammoniak en ammoniakoplossingen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [CDC: How to self-decontaminate after a radiation emergency](https://cdc.gov/radiation-emergencies/prevention/self-decontaminate.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Als hulp lang op zich laat wachten
 
@@ -93,10 +91,10 @@ Bron: [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentr
 - Kijk de dagen erna naar de huid. Een chemische brandwonde kan dieper worden dan ze eerst leek.
 - Laat elke plek die wit of grijs is, blaren heeft of pijn blijft doen door een arts bekijken.
 - Let na het inademen van dampen op hoest, piepen en kortademigheid. Zet het slachtoffer rechtop.
-- Verdere verzorging van de wonde: zie onderwerp 7.
+- Verdere verzorging van de wonde: zie [Brandwonden](/app/eerste-hulp/07-brandwonden/).
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [Antigifcentrum: Ammoniak en ammoniakoplossingen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum: Ovenreiniger en ontvetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Bel 112 als
 
@@ -108,12 +106,10 @@ Bron: [Antigifcentrum: Ammoniak en ammoniakoplossingen](https://www.antigifcentr
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Bij een chemische brandwonde: blijf spoelen en stuur iemand anders om hulp.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Antigifcentrum: Bijtende (corrosieve) producten](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [CDC: Riot control agents](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

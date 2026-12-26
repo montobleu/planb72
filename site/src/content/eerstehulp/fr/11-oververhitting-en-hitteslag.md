@@ -1,9 +1,9 @@
 ---
 titel: Surchauffe et coup de chaleur
 volgorde: 11
-kort: "Arrêtez tout effort, amenez la personne dans un endroit frais et refroidissez-la immédiatement. En cas de confusion, de convulsions ou de plus de 39 °C : appelez le 112 ou faites chercher de l'aide."
+kort: "Arrêtez tout effort, allez au frais, ôtez des vêtements, refroidissez avec de l'eau et de l'air. Confusion ou plus de 39 °C : continuez et cherchez de l'aide."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas de coup de chaleur"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte
@@ -18,7 +18,7 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -95,12 +95,11 @@ Source : [Gezondheid en Wetenschap : Coup de chaleur](https://www.gezondheidenwe
 ## Si les secours tardent à arriver
 
 - Continuez à refroidir activement avec tout ce dont vous disposez : retirer les vêtements, eau fraîche, linges mouillés, ombre, éventer ou un ventilateur.
-- Veillez à ce que des moyens de refroidissement soient prêts aux endroits où le risque de surchauffe est élevé, pour qu'il n'y ait pas de retard.
 - Surveillez la température et la conscience. Essayez de faire descendre la température sous 39 °C et de l'y maintenir.
 - Après le refroidissement, gardez la personne au frais et faites-la se reposer. La plupart des personnes ayant une surchauffe légère à modérée se rétablissent complètement.
 - Déshydratation : faites boire suffisamment une personne bien consciente. En cas de déshydratation légère, l'eau suffit. En cas de déshydratation plus grave, donnez une solution de réhydratation orale. Si vous n'en avez pas, donnez du jus de pomme, de l'eau de coco ou de l'eau.
 - Demandez un avis médical en cas de déshydratation si l'état ne s'améliore pas rapidement, chez un bébé, un enfant ou une personne âgée, si quelqu'un perd plus de liquide qu'il ne peut en boire, si quelqu'un urine peu ou pas et que les urines sont foncées, ou en cas de fièvre ou de signes de surchauffe.
-- En voyage dans des régions isolées avec peu d'eau, emportez assez à boire. Évitez les efforts intenses au moment le plus chaud de la journée.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -118,10 +117,9 @@ Consultez un médecin si les crampes de chaleur persistent.
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité, et certainement pas dans un endroit chaud. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Demandez aux autres témoins d'aider à refroidir la victime et à faire de l'ombre.
 - Continuez entre-temps à refroidir avec tout ce dont vous disposez (voir Si les secours tardent à arriver).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Coup de chaleur](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte) · [Gezondheid en Wetenschap : Crampes de chaleur](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hittekrampen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

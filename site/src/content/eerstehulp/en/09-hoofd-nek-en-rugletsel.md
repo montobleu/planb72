@@ -1,9 +1,9 @@
 ---
 titel: Head, neck and back injuries
 volgorde: 9
-kort: "If you suspect a neck or back injury: do not move the casualty, do not tilt the head and have someone call 112 or get help. After a blow to the head: keep monitoring."
+kort: "Neck or back: do not move, keep the head still. Blow to the head: rest and watch for 24 hours. Drowsy, vomiting or confused: get help."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for spinal injuries"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels
@@ -19,8 +19,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "NHS: Head injury and concussion"
+    url: https://www.nhs.uk/conditions/head-injury-and-concussion/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -73,7 +75,7 @@ Source: [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwete
 5. Unconscious but breathing normally: leave the casualty as you found them, on their back or on their side. Gently support the head so that it does not move. Check the level of consciousness and the breathing every minute.
 6. Difficulty breathing: only push the jaw upwards, without tilting the head back.
 7. If the casualty vomits while lying on their back: turn them onto their side immediately, no matter how, so that the vomit can drain out. If they are lying on their front: let the vomit drain out.
-8. Unconscious and no longer breathing: start CPR (see topic 2).
+8. Unconscious and no longer breathing: start CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 9. If the casualty has to be moved after all because of danger, do so with at least two rescuers. One rescuer keeps the head in line with the back.
 
 ### Suspected pelvic fracture
@@ -90,7 +92,7 @@ Signs: pain in the hip, pelvis, groin or knee that gets worse on movement, being
 
 1. Make sure the scene is safe. Wash or disinfect your hands and put on disposable gloves.
 2. Find out what happened. Check the response and the breathing.
-3. Minor head wound: treat it as a skin wound (see topic 17). Then cool for no more than 20 minutes.
+3. Minor head wound: treat it as a skin wound (see [Wound care](/en/app/eerste-hulp/17-wondverzorging-en-infectie/)). Then cool for no more than 20 minutes.
 4. Bump: cool with ice cubes in a bag of water or a cold pack, for no more than 20 minutes. Wrap the ice in a thin cloth. If you have no ice, use cold water.
 5. Serious head wound: do not rinse it with water or antiseptic. Leave a loose flap of skin in place. If it is bleeding severely, press on the wound for 10 minutes and then apply a pressure bandage.
 6. If you suspect a spinal injury, do not let the casualty move.
@@ -109,11 +111,13 @@ Source: [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwete
 - Keep the casualty as still as possible and handle them as little as possible. Keep monitoring the breathing and the level of consciousness.
 - An unconscious casualty with a suspected spinal injury who is breathing normally: if help is coming soon, only keep the airway open by lifting the jaw or tilting the head. If help is still far away and there are at least two rescuers, you may place the casualty on their side while one rescuer keeps the head in line with the back.
 - An open airway has priority. You can only leave a clearly injured casualty on their back if they are clearly breathing and the emergency services will be on the scene soon. If you are in doubt about the injury, place them in the recovery position.
-- After a blow to the head without warning signs: the person may carry on with their day, but someone must keep an eye on them for the next 24 hours for signs that appear later. Concussion can develop over hours or days.
+- After a blow to the head without warning signs: have someone stay with the person for at least 24 hours and watch for signs that appear later. They may sleep if they are tired.
 - Rest is usually the best first treatment. Only let the person drive, work with machinery or play contact sport again once all symptoms have gone.
+- In the first few days, regularly hold ice or something cold wrapped in a cloth on the bump for short periods. No alcohol. Symptoms can last up to 2 weeks. If they last longer, find a doctor.
 - Keep the casualty warm by covering them with dry layers and protecting them from the wind.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: 2024 update](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf)
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Croix-Rouge de Belgique: 2024 update](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [NHS: Head injury and concussion](https://www.nhs.uk/conditions/head-injury-and-concussion/)
 
 ## Call 112 if
 
@@ -127,8 +131,7 @@ Consult a doctor for a serious head wound, if the casualty feels unwell after th
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 
 Source: [Gezondheid en Wetenschap: Head wound](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hoofdwonde) · [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 
