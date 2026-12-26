@@ -1,0 +1,130 @@
+[
+  {
+    "id": "buiten-tc397",
+    "naam": "US Army TC 3-97.61 Military Mountaineering",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/military-mountaineering-tc-3-97.61",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: beschutting-bouwen, knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-fm5125",
+    "naam": "US Army FM 5-125 Rigging Techniques",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/RiggingTechniquesProceduresAndApplicationsFM51252001",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-axman",
+    "naam": "US Forest Service: An Ax to Grind",
+    "eigenaar": "US Forest Service",
+    "url": "https://archive.org/details/an-ax-to-grind",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-tm9243",
+    "naam": "US Army TM 9-243 Use and Care of Hand Tools",
+    "eigenaar": "US Army",
+    "url": "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-npsvuur",
+    "naam": "National Park Service: Campfires",
+    "eigenaar": "National Park Service",
+    "url": "https://www.nps.gov/articles/campfires.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: vuur-maken. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-wapenwet",
+    "naam": "Belgisch Staatsblad: Wapenwet van 8 juni 2006",
+    "eigenaar": "FOD Justitie",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: gereedschap-en-messen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-nwswinter",
+    "naam": "US National Weather Service: Caught in a Winter Storm",
+    "eigenaar": "National Weather Service (NOAA)",
+    "url": "https://www.weather.gov/safety/winter-during",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: beschutting-bouwen. Samengevat in eigen woorden."
+  },
+  {
+    "id": "buiten-nsw",
+    "naam": "NSW Government: Construction of fibre rope",
+    "eigenaar": "NSW Government",
+    "url": "https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-1-general-rigging-principles/lifting-equipment/fibre-rope-and-slings/construction-fibre-rope",
+    "soort": "pagina",
+    "land": "AU",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in gidsen: knopen-en-touw. Samengevat in eigen woorden."
+  }
+]
