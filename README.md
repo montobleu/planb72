@@ -75,7 +75,7 @@ Dat neemt eerst de stijl- en scriptbestanden van de vorige versies mee (`scripts
 
 ## Regels die niet onderhandelbaar zijn
 
-1. **Geen eigen noodadvies.** Elke inhoudelijke zin over gezondheid, water, straling of chemie komt uit een bron in het register.
+1. **Geen eigen medisch of technisch advies.** Elke inhoudelijke zin over gezondheid, water, straling of chemie komt uit een bron in het register. Praktische tips mogen gezond verstand of een eigen berekening zijn.
 2. **Alleen erkende bronnen**, met bron, datum en licentie op elke pagina.
 3. **Twee paar ogen** op alles wat levens raakt, waarvan één met vakkennis.
 4. **Offline is de norm.** De app laadt niets van andere servers, behalve het statistiekscript van Nvivio (afgedwongen met een Content-Security-Policy).

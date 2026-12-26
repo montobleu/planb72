@@ -47,7 +47,10 @@ const landen = landenVoor(taal);
     const sterk = document.createElement('strong'); sterk.textContent = tk.liter(liter.toLocaleString(locale())); kop.append(sterk);
     const som = document.createElement('p'); som.className = 'klein'; som.textContent = tk.som(mensen, dagen, perDag, Math.ceil(liter / 6));
     const dier = document.createElement('p'); dier.className = 'klein'; dier.textContent = tk.dieren(dieren, dagen);
-    uit.replaceChildren(kop, som, dier);
+    // Per persoon 1,4 kg eten per dag en per dag één grote pan (140 g gas of 0,4 liter spiritus), zie de gids Noodvoorraad.
+    const getal = (n: number) => n.toLocaleString(locale(), { maximumFractionDigits: 1 });
+    const eten = document.createElement('p'); eten.textContent = tk.eten(Math.round(mensen * dagen * 1.4).toLocaleString(locale()), getal(dagen * 0.14), getal(dagen * 0.4));
+    uit.replaceChildren(kop, som, eten, ...(dieren ? [dier] : []));
   }
   form.addEventListener('input', reken);
   reken();

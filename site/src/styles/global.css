@@ -490,6 +490,12 @@ main.wrap { padding-top: 1.75rem; }
 .inhoud li::marker { color: var(--tekst-2); }
 .inhoud table { margin: 1rem 0; display: block; overflow-x: auto; }
 .inhoud td, .inhoud th { min-width: 8rem; }
+/* Op een telefoon passen tabellen tot vier kolommen in beeld; alleen bredere tabellen schuiven opzij. */
+@media (max-width: 640px) {
+  table { font-size: 0.9rem; hyphens: auto; hyphenate-limit-chars: 8 3 3; }
+  th, td { padding: 8px; }
+  .inhoud td, .inhoud th { min-width: 4.5rem; }
+}
 .inhoud blockquote { margin: 1rem 0; padding: 12px 18px; border-radius: var(--radius); background: var(--bg-2); }
 .bron ul { margin: 0.25rem 0 0.75rem; padding-left: 1.2rem; }
 

@@ -30,7 +30,7 @@ const nl = {
     ],
     bronnenTitel: 'Bronnen en validatie',
     bronnenTekst: [
-      'PlanB72 publiceert geen eigen advies. Elke richtlijn verwijst naar de officiële bron, met datum en licentie.',
+      'Medische, water- en stralingsinformatie is samengevat uit officiële en erkende bronnen, vermeld onderaan elke pagina. Praktische tips zijn deels gezond verstand of een eigen berekening.',
       'De teksten zijn samengevat uit officiële en erkende bronnen. Het nazicht door deskundigen moet nog gebeuren; een nagekeken tekst vermeldt wie hem heeft nagelezen.',
     ],
     bronnenLijst: [
@@ -188,7 +188,7 @@ const fr: Teksten = {
     ],
     bronnenTitel: 'Sources et validation',
     bronnenTekst: [
-      'PlanB72 ne publie aucun conseil propre. Chaque consigne renvoie à la source officielle, avec date et licence.',
+      'Les informations sur la santé, l’eau et la radioactivité sont résumées à partir de sources officielles et reconnues, citées au bas de chaque page. Certains conseils pratiques relèvent du bon sens ou de nos propres calculs.',
       'Les textes sont des synthèses de sources officielles et reconnues. La relecture par des experts doit encore avoir lieu ; un texte relu indique qui l\'a vérifié.',
     ],
     bronnenLijst: [
@@ -344,7 +344,7 @@ const de: Teksten = {
     ],
     bronnenTitel: 'Quellen und Prüfung',
     bronnenTekst: [
-      'PlanB72 veröffentlicht keine eigenen Empfehlungen. Jede Anweisung verweist auf die offizielle Quelle, mit Datum und Lizenz.',
+      'Angaben zu Gesundheit, Wasser und Strahlung sind aus offiziellen und anerkannten Quellen zusammengefasst, die am Ende jeder Seite stehen. Praktische Tipps beruhen teils auf gesundem Menschenverstand oder eigenen Berechnungen.',
       'Die Texte sind Zusammenfassungen offizieller und anerkannter Quellen. Die Prüfung durch Fachleute steht noch aus; ein geprüfter Text nennt, wer ihn geprüft hat.',
     ],
     bronnenLijst: [
@@ -500,7 +500,7 @@ const en: Teksten = {
     ],
     bronnenTitel: 'Sources and review',
     bronnenTekst: [
-      'PlanB72 publishes no advice of its own. Every instruction refers to the official source, with date and licence.',
+      'Information on health, water and radiation is summarised from official and recognised sources, listed at the bottom of each page. Some practical tips are common sense or our own calculation.',
       'The texts are summaries of official and recognised sources. Review by experts has yet to take place; a reviewed text states who checked it.',
     ],
     bronnenLijst: [

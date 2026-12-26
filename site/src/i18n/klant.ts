@@ -19,6 +19,7 @@ const nl = {
   signalen: { lamp: 'SOS met zaklamp', stop: 'Stop zaklamp', geenLamp: 'Zaklamp niet beschikbaar' },
   voorraad: {
     liter: (n: string) => `${n} liter water`,
+    eten: (kg: string, gas: string, spiritus: string) => `Eten: ongeveer ${kg} kg. Eén warme maaltijd per dag voor iedereen samen: ongeveer ${gas} kg gas of ${spiritus} liter spiritus.`,
     som: (m: number, d: number, l: number, packs: number) => `${m} × ${d} dagen × ${l} liter. Dat zijn ongeveer ${packs} packs van 6 liter.`,
     dieren: (n: number, d: number) => `Plus water en voer voor ${n} huisdier${n === 1 ? '' : 'en'} voor ${d} dagen.`,
   },
@@ -110,6 +111,7 @@ const fr: Klant = {
   signalen: { lamp: 'SOS avec la lampe de poche', stop: 'Arrêter la lampe', geenLamp: 'Lampe de poche non disponible' },
   voorraad: {
     liter: (n: string) => `${n} litres d'eau`,
+    eten: (kg: string, gas: string, spiritus: string) => `Nourriture : environ ${kg} kg. Un repas chaud par jour pour tous ensemble : environ ${gas} kg de gaz ou ${spiritus} litres d'alcool à brûler.`,
     som: (m: number, d: number, l: number, packs: number) => `${m} × ${d} jours × ${l} litres. Cela fait environ ${packs} packs de 6 litres.`,
     dieren: (n: number, d: number) => `Plus de l'eau et de la nourriture pour ${n} animal${n === 1 ? '' : 'aux'} pendant ${d} jours.`,
   },
@@ -210,6 +212,7 @@ const de: Klant = {
   signalen: { lamp: 'SOS mit Taschenlampe', stop: 'Taschenlampe aus', geenLamp: 'Taschenlampe nicht verfügbar' },
   voorraad: {
     liter: (n: string) => `${n} Liter Wasser`,
+    eten: (kg: string, gas: string, spiritus: string) => `Essen: etwa ${kg} kg. Eine warme Mahlzeit am Tag für alle zusammen: etwa ${gas} kg Gas oder ${spiritus} Liter Spiritus.`,
     som: (m: number, d: number, l: number, packs: number) => `${m} × ${d} Tage × ${l} Liter. Das sind etwa ${packs} Packungen zu 6 Liter.`,
     dieren: (n: number, d: number) => `Dazu Wasser und Futter für ${n} Haustier${n === 1 ? '' : 'e'} für ${d} Tage.`,
   },
@@ -310,6 +313,7 @@ const en: Klant = {
   signalen: { lamp: 'SOS with torch', stop: 'Stop torch', geenLamp: 'Torch not available' },
   voorraad: {
     liter: (n: string) => `${n} litres of water`,
+    eten: (kg: string, gas: string, spiritus: string) => `Food: about ${kg} kg. One hot meal a day for everyone together: about ${gas} kg of gas or ${spiritus} litres of methylated spirits.`,
     som: (m: number, d: number, l: number, packs: number) => `${m} × ${d} days × ${l} litres. That is about ${packs} packs of 6 litres.`,
     dieren: (n: number, d: number) => `Plus water and food for ${n} pet${n === 1 ? '' : 's'} for ${d} days.`,
   },
