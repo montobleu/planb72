@@ -1,0 +1,442 @@
+[
+  {
+    "id": "sl-american-academy-of-pediatrics-je-kinderen-terugvinden-na-ee",
+    "naam": "American Academy of Pediatrics: je kinderen terugvinden na een ramp",
+    "eigenaar": "American Academy of Pediatrics",
+    "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/aanslag, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-icrc-staying-alive",
+    "naam": "ICRC: Staying alive",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-cdc-letsels-door-ontploffingen",
+    "naam": "CDC: letsels door ontploffingen",
+    "eigenaar": "CDC",
+    "url": "https://stacks.cdc.gov/view/cdc/28987/cdc_28987_DS1.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-cisa-controlelijst-bij-een-bommelding",
+    "naam": "CISA: controlelijst bij een bommelding",
+    "eigenaar": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-the-brussels-times-contant-geld-thuis-nationale-bank",
+    "naam": "The Brussels Times: contant geld thuis (Nationale Bank)",
+    "eigenaar": "The Brussels Times",
+    "url": "https://www.brusselstimes.com/2463001/belgian-households-advised-to-keep-cash-at-home-for-payment-outages",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-icrc-humanitaire-corridors",
+    "naam": "ICRC: humanitaire corridors",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/how-humanitarian-corridors-work",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-ready-gov-cyberveiligheid",
+    "naam": "Ready.gov: cyberveiligheid",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/cybersecurity",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-nederlandse-defensie-explosief-of-verdacht-pakketje",
+    "naam": "Nederlandse Defensie: explosief of verdacht pakketje",
+    "eigenaar": "Nederlandse Defensie",
+    "url": "https://www.defensie.nl/onderwerpen/t/taken-in-nederland/explosieven-ruimen/explosief-of-verdacht-pakketje",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-de-nederlandsche-bank-contant-geld-in-je-noodpakket",
+    "naam": "De Nederlandsche Bank: contant geld in je noodpakket",
+    "eigenaar": "De Nederlandsche Bank",
+    "url": "https://www.dnb.nl/en/payments/cash-in-your-emergency-kit/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-vrt-nws-dovo-raap-nooit-zelf-een-obus-op",
+    "naam": "VRT NWS: DOVO, raap nooit zelf een obus op",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-denk-vooruit-elektronisch-betalingsverkeer",
+    "naam": "Denk vooruit: Elektronisch betalingsverkeer",
+    "eigenaar": "Denk vooruit",
+    "url": "https://english.denkvooruit.nl/risks/overview/electronic-payments",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-icrc-de-emblemen",
+    "naam": "ICRC: de emblemen",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/emblems",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict."
+  },
+  {
+    "id": "sl-vrt-nws-fraudstop-bij-bankfraude",
+    "naam": "VRT NWS: Fraudstop bij bankfraude",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/06/19/fraudstop-phishing-telefoonnummer-bank",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-gichd-markering-van-mijnenvelden",
+    "naam": "GICHD: markering van mijnenvelden",
+    "eigenaar": "GICHD",
+    "url": "https://gichd.org/fileadmin/uploads/gichd/Publications/Marking-and-Fencing-2008.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-hybride-dreigingen",
+    "naam": "Nationaal Crisiscentrum: Hybride dreigingen",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-icrc-de-regels-van-de-oorlog",
+    "naam": "ICRC: de regels van de oorlog",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-libanees-leger-waarschuwingstekens",
+    "naam": "Libanees leger: waarschuwingstekens",
+    "eigenaar": "Libanees leger",
+    "url": "https://www.lebarmy.gov.lb/en/node/973",
+    "soort": "pagina",
+    "land": "LB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-les-over-terrorisme",
+    "naam": "Nationaal Crisiscentrum: les over terrorisme",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/sites/default/files/documents/files/beready_3_les_terrorisme.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-vrt-nws-oproep-van-de-politie-over-obussen",
+    "naam": "VRT NWS: oproep van de politie over obussen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/05/07/obussen-westhoek-oproep-politie-na-nieuwe-vondst/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "id": "sl-protectuk-verdachte-voorwerpen",
+    "naam": "ProtectUK: verdachte voorwerpen",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/unattended-and-suspicious-items",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "id": "sl-protectuk-run-hide-tell",
+    "naam": "ProtectUK: Run Hide Tell",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-rode-kruis-vlaanderen-internationaal-humanitair-recht-in-vra",
+    "naam": "Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-unicef-kinderen-en-mijnveiligheid",
+    "naam": "UNICEF: kinderen en mijnveiligheid",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children",
+    "soort": "pagina",
+    "land": "UA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "id": "sl-nationaal-crisiscentrum-aanval-op-een-vitale-infrastructuur",
+    "naam": "Nationaal Crisiscentrum: Aanval op een vitale infrastructuur",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-vitale-infrastructuur",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "id": "sl-cisa-aanrijding-met-een-voertuig-als-wapen",
+    "naam": "CISA: aanrijding met een voertuig als wapen",
+    "eigenaar": "CISA",
+    "url": "https://cisa.gov/sites/default/files/2024-12/CISA_Vehicle_Ramming_Action_Guide_20241205_508.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-protectuk-aanval-met-wapens",
+    "naam": "ProtectUK: aanval met wapens",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/stay-safe-weapons-and-firearms-attack",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "id": "sl-dovidka-info-winter-zonder-stroom-gas-en-water",
+    "naam": "dovidka.info: winter zonder stroom, gas en water",
+    "eigenaar": "dovidka.info",
+    "url": "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/",
+    "soort": "pagina",
+    "land": "UA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  }
+]
