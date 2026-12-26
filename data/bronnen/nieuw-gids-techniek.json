@@ -973,5 +973,305 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "id": "gt-cisa-bu",
+    "naam": "CISA: Back Up Business Data",
+    "eigenaar": "Cybersecurity and Infrastructure Security Agency (Amerikaanse federale overheid)",
+    "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-cisa-ww",
+    "naam": "CISA: Use Strong Passwords",
+    "eigenaar": "Cybersecurity and Infrastructure Security Agency (Amerikaanse federale overheid)",
+    "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vlin-2fa",
+    "naam": "Veiliginternetten.nl: Wat is tweestapsverificatie en hoe stel ik het in?",
+    "eigenaar": "Veiliginternetten.nl",
+    "url": "https://veiliginternetten.nl/wat-tweestapsverificatie/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-sow-folder",
+    "naam": "Safeonweb: folder 2026 over phishing en oplichting",
+    "eigenaar": "Centrum voor Cybersecurity België",
+    "url": "https://www.belfius.be/common/nl/multimedia/mmdownloadablefile/Newsroom/pdf/2026/safeonweb-folder.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vl-kaart",
+    "naam": "Vlaanderen.be: Betaalkaart, identiteitsbewijs of rijbewijs verloren of gestolen",
+    "eigenaar": "Vlaamse overheid",
+    "url": "https://www.vlaanderen.be/gezin/nationaliteit-en-identiteit/identiteitsbewijzen/betaalkaart-identiteitsbewijs-of-rijbewijs-verloren-of-gestolen",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-gmaps",
+    "naam": "Google Maps Help: Gebieden downloaden en offline navigeren",
+    "eigenaar": "Google",
+    "url": "https://support.google.com/maps/answer/6291838?hl=nl",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-rdy-tech",
+    "naam": "Ready.gov: Get Tech Ready",
+    "eigenaar": "FEMA (Amerikaanse federale overheid)",
+    "url": "https://www.ready.gov/get-tech-ready",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fcc",
+    "naam": "FCC: Emergency Communications",
+    "eigenaar": "Federal Communications Commission (Amerikaanse federale overheid)",
+    "url": "https://www.fcc.gov/emergency",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vrt-doel",
+    "naam": "VRT NWS: Valse inzamelacties herkennen",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/02/14/valse-goede-doelen-herkennen/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-assu",
+    "naam": "Assuralia: De brandverzekering",
+    "eigenaar": "Assuralia",
+    "url": "https://cms.assuralia.be/sites/default/files/2024-04/assuralia-brandverzekering.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-kbc-schade",
+    "naam": "KBC: Wat moet je doen na een storm of overstroming?",
+    "eigenaar": "KBC",
+    "url": "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/wat-moet-je-doen-na-een-storm-of-overstroming.html",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-not-zv",
+    "naam": "Notaris.be: De zorgvolmacht",
+    "eigenaar": "Fednot",
+    "url": "https://www.notaris.be/erven-schenken/je-naasten-beschermen/de-zorgvolmacht",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vrt-zv",
+    "naam": "VRT NWS: Wat is een zorgvolmacht?",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/12/18/zorgvolmachten-in-de-lift-5-vragen-en-antwoorden/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-fdny",
+    "naam": "New York City Fire Department: Apartment Building Emergency Preparedness Guide",
+    "eigenaar": "New York City Fire Department",
+    "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/codes/nyc-apartment-building-emergency-guide.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-be-brand",
+    "naam": "Belgium.be: Snel en juist reageren bij brand",
+    "eigenaar": "Belgische federale overheid",
+    "url": "https://www.belgium.be/nl/huisvesting/huisvestingsproblemen/brand/in_geval_van_brand",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-vrt-toren",
+    "naam": "VRT NWS: Hoe brandveilig zijn woontorens?",
+    "eigenaar": "VRT",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/07/01/hoe-brandveilig-zijn-woontorens-eigenlijk-en-wat-kan-je-doen-al/",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-ont-hoog",
+    "naam": "Government of Ontario: Emergency Preparedness in High-rise Buildings",
+    "eigenaar": "Government of Ontario",
+    "url": "https://www.publications.gov.on.ca/store/20170501121/Free_Download_Files/301308.pdf",
+    "soort": "pdf",
+    "land": "CA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-tor-uit",
+    "naam": "City of Toronto: Power and Water Outages in Apartment Buildings",
+    "eigenaar": "City of Toronto",
+    "url": "https://www.toronto.ca/community-people/housing-shelter/rental-housing-standards/apartment-building-standards/electrical-inspections-for-high-rise-apartment-buildings/fact-sheet-temporary-power-and-water-outage/",
+    "soort": "pagina",
+    "land": "CA",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-max-lift",
+    "naam": "MAX Vandaag: Vast in de lift?",
+    "eigenaar": "Omroep MAX",
+    "url": "https://www.maxvandaag.nl/sessies/themas/huis-tuin-hobby/vast-in-de-lift-dit-kunt-u-het-beste-wel-en-niet-doen/",
+    "soort": "pagina",
+    "land": "NL",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gt-just-me",
+    "naam": "FOD Justitie: Mede-eigendom",
+    "eigenaar": "FOD Justitie",
+    "url": "https://justitie.belgium.be/sites/default/files/Mede-Eigendom%20NL.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]
