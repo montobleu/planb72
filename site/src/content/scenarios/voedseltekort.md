@@ -96,7 +96,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de voedselbevoorrading](https://c
 
 ### Buiten of onderweg
 
-- Ga vroeg, met zijn tweeën, met een lijst en cash. Keer om bij gedrang of ruzie: geen enkel product is dat waard. Zie [Gedrang in een mensenmassa](/app/wat-nu/mensenmassa/).
+- Ga vroeg, met zijn tweeën, met een lijst en cash. Keer om bij gedrang of ruzie: geen enkel product is dat waard. Zie [Veiligheid en inbraak](/app/gids/veiligheid-en-inbraak/).
 - Vraag ook bij boeren, bakkers en markten in de buurt.
 - Vissen, jagen en plukken heeft regels en risico's. Eet niets wat je niet kent, zie [Gevaren in de natuur](/app/gids/gevaren-in-de-natuur/).
 

@@ -91,7 +91,7 @@ Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-
 
 ## In sneeuw: geul of hol
 
-Kies een geul als je snel iets nodig hebt, en een hol als je langer blijft, de sneeuw diep is en je met twee kunt graven. Graaf nooit in of onder een helling waar een lawine kan komen, zie [Bergen en lawines](/app/gids/bergen-en-lawines/).
+Kies een geul als je snel iets nodig hebt, en een hol als je langer blijft, de sneeuw diep is en je met twee kunt graven. Graaf nooit in of onder een helling waar een lawine kan komen.
 
 **Sneeuwgeul**
 

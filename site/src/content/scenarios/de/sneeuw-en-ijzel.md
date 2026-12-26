@@ -135,7 +135,7 @@ Quelle: [Nationales Krisenzentrum: Schnee und Eis](https://krisenzentrum.be/de/r
 ### Kinder
 
 - Ziehen Sie Kindern mehrere Schichten an, mit Mütze und Fäustlingen. Lassen Sie sie sich regelmäßig drinnen aufwärmen.
-- Lassen Sie sie nicht unter Dachkanten, in gegrabenen Schneetunneln am Straßenrand oder auf gefrorenem Wasser spielen. Siehe [Ins Eis eingebrochen](/de/app/wat-nu/door-het-ijs/).
+- Lassen Sie sie nicht unter Dachkanten, in gegrabenen Schneetunneln am Straßenrand oder auf gefrorenem Wasser spielen. Siehe [Winter und Schnee im Freien](/de/app/gids/winter-en-sneeuw-buiten/).
 
 Quelle: [Nationales Krisenzentrum: Schnee und Eis](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/schnee) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
 
@@ -179,6 +179,6 @@ Quelle: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-0
 Vorab zu lesen, oder wenn das Internet funktioniert:
 
 - Nationales Krisenzentrum: Schnee. KMI: Warnungen vor Schnee und Glätte.
-- [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/) und [CO-Alarm](/de/app/wat-nu/co/) in dieser App.
+- [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/) und [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/) in dieser App.
 
 Quelle: [Nationales Krisenzentrum: Schnee und Eis](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/schnee) · [KMI: Erklärung der Warnungen](https://www.meteo.be/de/wetter/warnungen/erklarung-warnungen)

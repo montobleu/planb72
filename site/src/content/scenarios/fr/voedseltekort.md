@@ -98,7 +98,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en denr
 
 ### À l'extérieur ou en déplacement
 
-- Allez-y tôt, à deux, avec une liste et de l'argent liquide. Faites demi-tour en cas de bousculade ou de dispute : aucun produit n'en vaut la peine. Voir [Bousculade dans une foule](/fr/app/wat-nu/mensenmassa/).
+- Allez-y tôt, à deux, avec une liste et de l'argent liquide. Faites demi-tour en cas de bousculade ou de dispute : aucun produit n'en vaut la peine. Voir [Sécurité et cambriolage](/fr/app/gids/veiligheid-en-inbraak/).
 - Demandez aussi aux agriculteurs, aux boulangers et sur les marchés du voisinage.
 - La pêche, la chasse et la cueillette ont des règles et des risques. Ne mangez rien que vous ne connaissez pas, voir [Dangers dans la nature](/fr/app/gids/gevaren-in-de-natuur/).
 

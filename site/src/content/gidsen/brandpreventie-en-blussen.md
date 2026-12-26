@@ -36,7 +36,7 @@ bronnen:
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
 ---
 
-Wat je doet als je huis brandt, staat in de scenariokaart [Brand](/app/wat-nu/brand/). Deze gids gaat over wat je vooraf regelt en over de enkele minuten waarin blussen nog kan. Tijdens een stroomuitval stijgt het risico: mensen gebruiken kaarsen, kooktoestellen en noodverwarming, en de brandweer is mogelijk later ter plaatse.
+Wat je doet als je huis brandt, staat in de scenariokaart [Brand voorkomen en blussen](/app/gids/brandpreventie-en-blussen/). Deze gids gaat over wat je vooraf regelt en over de enkele minuten waarin blussen nog kan. Tijdens een stroomuitval stijgt het risico: mensen gebruiken kaarsen, kooktoestellen en noodverwarming, en de brandweer is mogelijk later ter plaatse.
 
 Bron: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
 

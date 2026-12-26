@@ -98,7 +98,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Lebensmittelversorgung](https://k
 
 ### Draußen oder unterwegs
 
-- Gehen Sie früh, zu zweit, mit Liste und Bargeld. Kehren Sie bei Gedränge oder Streit um: Kein Produkt ist das wert. Siehe [Gedränge in einer Menschenmenge](/de/app/wat-nu/mensenmassa/).
+- Gehen Sie früh, zu zweit, mit Liste und Bargeld. Kehren Sie bei Gedränge oder Streit um: Kein Produkt ist das wert. Siehe [Sicherheit und Einbruch](/de/app/gids/veiligheid-en-inbraak/).
 - Fragen Sie auch bei Landwirten, Bäckereien und Märkten in der Nähe.
 - Angeln, Jagen und Sammeln haben Regeln und Risiken. Essen Sie nichts, was Sie nicht kennen, siehe [Gefahren in der Natur](/de/app/gids/gevaren-in-de-natuur/).
 

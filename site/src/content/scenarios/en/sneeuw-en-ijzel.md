@@ -135,7 +135,7 @@ Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-
 ### Children
 
 - Dress children in layers, with a hat and mittens. Let them warm up indoors regularly.
-- Do not let them play under roof edges, in tunnels dug in snow beside the road or on frozen water. See [Fallen through the ice](/en/app/wat-nu/door-het-ijs/).
+- Do not let them play under roof edges, in tunnels dug in snow beside the road or on frozen water. See [Winter and snow outdoors](/en/app/gids/winter-en-sneeuw-buiten/).
 
 Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
 
@@ -179,6 +179,6 @@ Source: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-0
 To read beforehand, or when the internet works:
 
 - National Crisis Center: snow. RMI: warnings for snow and slippery roads.
-- [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/) and [CO alarm](/en/app/wat-nu/co/) in this app.
+- [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/) and [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/) in this app.
 
 Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [RMI: explanation of the warnings](https://www.meteo.be/en/weather/warnings/info-warnings)

@@ -77,7 +77,7 @@ Source: [National Crisis Center: failure of the oil supply](https://crisiscenter
 
 For more ways without heating: [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/). For cold and hypothermia: [Cold wave](/en/app/wat-nu/kou/).
 
-**If the gas fails completely.** Switch off the boiler and all gas appliances and close the gas valve at the meter. Otherwise gas can flow from an open appliance when the pressure returns. Only switch appliances back on when the network operator says you may. If you smell gas, follow [Gas leak](/en/app/wat-nu/gaslek/).
+**If the gas fails completely.** Switch off the boiler and all gas appliances and close the gas valve at the meter. Otherwise gas can flow from an open appliance when the pressure returns. Only switch appliances back on when the network operator says you may. If you smell gas, follow [Shutting off gas, water and electricity and turning them back on](/en/app/gids/huis-afsluiten/).
 
 **If the power or network fails.** Most boilers and pellet stoves do not work without power. A generator always stands outside, far from windows and doors. If you cannot get through to 112, try another phone or another place, or have others call. If 112 cannot be reached but other calls work, try 101. If no calls work at all, help together with the people nearby, or get help at the nearest police station, fire station or hospital (see Emergency numbers, If you cannot call).
 
@@ -102,7 +102,7 @@ Source: [National Crisis Center: failure of the oil supply](https://crisiscenter
 - Take the roof box and heavy items out of the car.
 - Combine shopping in one trip and bring things back for neighbours.
 - At the pump: engine off, no smoking, and fill only the tank or an approved jerrycan as shown on the sign.
-- If you break down, follow the steps for breakdowns in [Road accident](/en/app/wat-nu/verkeersongeval/).
+- If you break down, follow the steps for breakdowns in [Vehicle and bicycle](/en/app/gids/voertuig-en-fiets/).
 
 Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
 
@@ -160,6 +160,6 @@ Source: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Nati
 To read beforehand, or when the internet works:
 
 - National Crisis Center: oil disruption and natural gas disruption.
-- [CO alarm](/en/app/wat-nu/co/) and [Light and energy without mains electricity](/en/app/gids/licht-en-energie/) in this app.
+- [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/) and [Light and energy without mains electricity](/en/app/gids/licht-en-energie/) in this app.
 
 Source: [National Crisis Center: failure of the oil supply](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-oil-supply) · [National Crisis Center: failure of the natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)

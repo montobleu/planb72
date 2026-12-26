@@ -93,7 +93,7 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 
 ## Dans la neige : tranchée ou grotte
 
-Choisissez la tranchée s'il vous faut vite quelque chose, et la grotte si vous restez plus longtemps, que la neige est profonde et que vous pouvez creuser à deux. Ne creusez jamais dans ou sous une pente exposée aux avalanches, voyez [Montagne et avalanches](/fr/app/gids/bergen-en-lawines/).
+Choisissez la tranchée s'il vous faut vite quelque chose, et la grotte si vous restez plus longtemps, que la neige est profonde et que vous pouvez creuser à deux. Ne creusez jamais dans ou sous une pente exposée aux avalanches.
 
 **Tranchée**
 

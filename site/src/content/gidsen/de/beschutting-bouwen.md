@@ -93,7 +93,7 @@ Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 ## Im Schnee: Graben oder Höhle
 
-Wählen Sie einen Graben, wenn Sie schnell etwas brauchen, und eine Höhle, wenn Sie länger bleiben, der Schnee tief ist und Sie zu zweit graben können. Graben Sie nie in oder unter einem Hang, an dem eine Lawine abgehen kann, siehe [Berge und Lawinen](/de/app/gids/bergen-en-lawines/).
+Wählen Sie einen Graben, wenn Sie schnell etwas brauchen, und eine Höhle, wenn Sie länger bleiben, der Schnee tief ist und Sie zu zweit graben können. Graben Sie nie in oder unter einem Hang, an dem eine Lawine abgehen kann.
 
 **Schneegraben**
 

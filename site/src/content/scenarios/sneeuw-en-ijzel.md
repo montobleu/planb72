@@ -133,7 +133,7 @@ Bron: [Nationaal Crisiscentrum: sneeuw en ijzel](https://crisiscentrum.be/nl/ris
 ### Kinderen
 
 - Kleed kinderen in lagen, met muts en wanten. Laat ze geregeld binnen opwarmen.
-- Laat ze niet spelen onder dakranden, in uitgegraven sneeuwtunnels langs de weg of op bevroren water. Zie [Door het ijs gezakt](/app/wat-nu/door-het-ijs/).
+- Laat ze niet spelen onder dakranden, in uitgegraven sneeuwtunnels langs de weg of op bevroren water. Zie [Winter en sneeuw buiten](/app/gids/winter-en-sneeuw-buiten/).
 
 Bron: [Nationaal Crisiscentrum: sneeuw en ijzel](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/sneeuw) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
 
@@ -177,6 +177,6 @@ Bron: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/
 Vooraf te lezen, of als het internet werkt:
 
 - Nationaal Crisiscentrum: sneeuw. KMI: weerwaarschuwingen voor sneeuw en gladheid.
-- [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/) en [CO-alarm](/app/wat-nu/co/) in deze app.
+- [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/) en [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/) in deze app.
 
 Bron: [Nationaal Crisiscentrum: sneeuw en ijzel](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/sneeuw) · [KMI: uitleg bij de waarschuwingen](https://www.meteo.be/nl/weer/waarschuwingen/uitleg)

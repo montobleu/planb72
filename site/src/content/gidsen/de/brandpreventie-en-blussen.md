@@ -38,7 +38,7 @@ bronnen:
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
 ---
 
-Was Sie tun, wenn Ihr Haus brennt, steht in der Szenariokarte [Brand](/de/app/wat-nu/brand/). Dieser Leitfaden behandelt, was Sie vorher regeln, und die wenigen Minuten, in denen Löschen noch möglich ist. Bei einem Stromausfall steigt das Risiko: Menschen benutzen Kerzen, Kocher und Notheizungen, und die Feuerwehr ist möglicherweise später vor Ort.
+Was Sie tun, wenn Ihr Haus brennt, steht in der Szenariokarte [Brände verhüten und löschen](/de/app/gids/brandpreventie-en-blussen/). Dieser Leitfaden behandelt, was Sie vorher regeln, und die wenigen Minuten, in denen Löschen noch möglich ist. Bei einem Stromausfall steigt das Risiko: Menschen benutzen Kerzen, Kocher und Notheizungen, und die Feuerwehr ist möglicherweise später vor Ort.
 
 Quelle: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
 

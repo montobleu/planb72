@@ -38,7 +38,7 @@ bronnen:
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
 ---
 
-Ce que vous faites si votre maison brûle se trouve dans la fiche [Incendie](/fr/app/wat-nu/brand/). Ce guide porte sur ce que vous préparez à l'avance et sur les quelques minutes où il est encore possible d'éteindre. Pendant une panne de courant, le risque augmente : on utilise des bougies, des réchauds et des chauffages d'appoint, et les pompiers arrivent peut-être plus tard.
+Ce que vous faites si votre maison brûle se trouve dans la fiche [Prévenir et éteindre un incendie](/fr/app/gids/brandpreventie-en-blussen/). Ce guide porte sur ce que vous préparez à l'avance et sur les quelques minutes où il est encore possible d'éteindre. Pendant une panne de courant, le risque augmente : on utilise des bougies, des réchauds et des chauffages d'appoint, et les pompiers arrivent peut-être plus tard.
 
 Source : [Ready.gov : Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration : Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
 

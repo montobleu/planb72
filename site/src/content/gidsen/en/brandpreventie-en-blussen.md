@@ -38,7 +38,7 @@ bronnen:
     url: "https://www.anwb.nl/fiets/fietsaccu/fietsaccus-en-veiligheid"
 ---
 
-What to do if your home is on fire is in the scenario card [Fire](/en/app/wat-nu/brand/). This guide covers what you arrange in advance and the few minutes in which putting a fire out is still possible. During a power cut the risk goes up: people use candles, stoves and emergency heaters, and the fire service may take longer to arrive.
+What to do if your home is on fire is in the scenario card [Preventing and fighting fire](/en/app/gids/brandpreventie-en-blussen/). This guide covers what you arrange in advance and the few minutes in which putting a fire out is still possible. During a power cut the risk goes up: people use candles, stoves and emergency heaters, and the fire service may take longer to arrive.
 
 Source: [Ready.gov: Home Fires](https://www.ready.gov/home-fires) · [U.S. Fire Administration: Fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
 

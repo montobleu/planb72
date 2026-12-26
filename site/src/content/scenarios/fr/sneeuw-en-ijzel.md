@@ -135,7 +135,7 @@ Source : [Centre de crise National : neige et verglas](https://centredecrise.be/
 ### Enfants
 
 - Habillez les enfants en couches, avec bonnet et moufles. Faites-les rentrer régulièrement pour se réchauffer.
-- Ne les laissez pas jouer sous les bords de toit, dans des tunnels creusés dans la neige le long de la route ou sur de l'eau gelée. Voir [Tombé à travers la glace](/fr/app/wat-nu/door-het-ijs/).
+- Ne les laissez pas jouer sous les bords de toit, dans des tunnels creusés dans la neige le long de la route ou sur de l'eau gelée. Voir [Hiver et neige dehors](/fr/app/gids/winter-en-sneeuw-buiten/).
 
 Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Ready.gov: winter weather](https://www.ready.gov/winter-weather)
 
@@ -179,6 +179,6 @@ Source : [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-
 À lire à l'avance, ou quand Internet fonctionne :
 
 - Centre de crise National : neige. IRM : avertissements pour neige et routes glissantes.
-- [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/) et [Alarme CO](/fr/app/wat-nu/co/) dans cette app.
+- [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/) et [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/) dans cette app.
 
 Source : [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [IRM : explication des avertissements](https://www.meteo.be/fr/meteo/avertissements/explications-avertissements)

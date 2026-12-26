@@ -98,7 +98,7 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 
 ### Outdoors or on the move
 
-- Go early, in pairs, with a list and cash. Turn back if there is a crush or a fight: no product is worth that. See [Crush in a crowd](/en/app/wat-nu/mensenmassa/).
+- Go early, in pairs, with a list and cash. Turn back if there is a crush or a fight: no product is worth that. See [Safety and burglary](/en/app/gids/veiligheid-en-inbraak/).
 - Also ask farmers, bakers and markets nearby.
 - Fishing, hunting and foraging have rules and risks. Do not eat anything you do not know, see [Hazards in nature](/en/app/gids/gevaren-in-de-natuur/).
 

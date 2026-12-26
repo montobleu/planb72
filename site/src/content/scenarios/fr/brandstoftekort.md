@@ -77,7 +77,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en pét
 
 D'autres façons de faire sans chauffage : [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/). Pour le froid et l'hypothermie : [Vague de froid](/fr/app/wat-nu/kou/).
 
-**Si le gaz est totalement coupé.** Éteignez la chaudière et tous les appareils à gaz et fermez la vanne au compteur. Sinon, du gaz peut s'échapper d'un appareil ouvert quand la pression revient. Ne rallumez les appareils que lorsque le gestionnaire de réseau l'autorise. Si vous sentez du gaz, suivez [Fuite de gaz](/fr/app/wat-nu/gaslek/).
+**Si le gaz est totalement coupé.** Éteignez la chaudière et tous les appareils à gaz et fermez la vanne au compteur. Sinon, du gaz peut s'échapper d'un appareil ouvert quand la pression revient. Ne rallumez les appareils que lorsque le gestionnaire de réseau l'autorise. Si vous sentez du gaz, suivez [Couper et remettre le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
 
 **Si le courant ou le réseau tombe en panne.** La plupart des chaudières et des poêles à pellets ne fonctionnent pas sans courant. Un groupe électrogène reste toujours dehors, loin des fenêtres et des portes. Si l'appel au 112 ne passe pas, essayez un autre appareil ou un autre endroit, ou faites appeler d'autres personnes. Si le 112 reste injoignable mais que d'autres appels passent, essayez le 101. Si aucun appel ne passe, aidez-vous des personnes proches, ou allez chercher de l'aide au bureau de police, à la caserne de pompiers ou à l'hôpital le plus proche (voir Numéros d'urgence, Si l'appel ne passe pas).
 
@@ -102,7 +102,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en pét
 - Retirez le coffre de toit et les objets lourds de la voiture.
 - Regroupez les courses en un seul trajet et rapportez pour les voisins.
 - À la pompe : moteur coupé, ne pas fumer, et ne remplir que le réservoir ou un jerrican homologué comme l'indique le panneau.
-- Si vous tombez en panne, suivez les étapes prévues dans [Accident de la route](/fr/app/wat-nu/verkeersongeval/).
+- Si vous tombez en panne, suivez les étapes prévues dans [Véhicule et vélo](/fr/app/gids/voertuig-en-fiets/).
 
 Source : [Centre de crise National : défaillance de l'approvisionnement en pétrole](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-petrole) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
 
@@ -160,6 +160,6 @@ Source : [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Cen
 À lire à l'avance, ou quand Internet fonctionne :
 
 - Centre de crise National : perturbation du pétrole et perturbation du gaz naturel.
-- [Alarme CO](/fr/app/wat-nu/co/) et [Lumière et énergie sans courant du réseau](/fr/app/gids/licht-en-energie/) dans cette app.
+- [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/) et [Lumière et énergie sans courant du réseau](/fr/app/gids/licht-en-energie/) dans cette app.
 
 Source : [Centre de crise National : défaillance de l'approvisionnement en pétrole](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-petrole) · [Centre de crise National : défaillance de l'approvisionnement en gaz naturel](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-gaz-naturel)

@@ -93,7 +93,7 @@ Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 ## In snow: trench or cave
 
-Choose a trench if you need something quickly, and a cave if you are staying longer, the snow is deep and two of you can dig. Never dig in or below a slope where an avalanche can come down, see [Mountains and avalanches](/en/app/gids/bergen-en-lawines/).
+Choose a trench if you need something quickly, and a cave if you are staying longer, the snow is deep and two of you can dig. Never dig in or below a slope where an avalanche can come down.
 
 **Snow trench**
 

@@ -152,6 +152,6 @@ Source: [US National Weather Service: Caught in a Winter Storm](https://www.weat
 - Do not walk under roofs, cables or branches loaded with snow.
 - Do not grip metal with bare hands, and do not spill fuel on your skin: it freezes at once.
 - Keep batteries, phone and lighter warm on your body.
-- In the mountains there is also avalanche danger, see [Mountains and avalanches](/en/app/gids/bergen-en-lawines/).
+- In the mountains there is also avalanche danger.
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

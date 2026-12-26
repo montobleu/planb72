@@ -152,6 +152,6 @@ Source : [US National Weather Service: Caught in a Winter Storm](https://www.wea
 - Ne passez pas sous des toits, câbles ou branches chargés de neige.
 - Ne saisissez pas le métal à mains nues, et ne renversez pas de carburant sur la peau : elle gèle aussitôt.
 - Gardez piles, téléphone et briquet au chaud contre le corps.
-- En montagne s'ajoute le danger d'avalanche, voyez [Montagne et avalanches](/fr/app/gids/bergen-en-lawines/).
+- En montagne s'ajoute le danger d'avalanche.
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

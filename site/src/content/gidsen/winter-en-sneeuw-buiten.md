@@ -150,6 +150,6 @@ Bron: [US National Weather Service: Caught in a Winter Storm](https://www.weathe
 - Loop niet onder daken, kabels of takken vol sneeuw.
 - Vat metaal niet met blote handen aan, en mors geen brandstof op je huid: dat bevriest meteen.
 - Hou batterijen, telefoon en aansteker warm op je lichaam.
-- In de bergen komt er lawinegevaar bij, zie [Bergen en lawines](/app/gids/bergen-en-lawines/).
+- In de bergen komt er lawinegevaar bij.
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

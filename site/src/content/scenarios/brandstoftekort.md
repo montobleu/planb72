@@ -75,7 +75,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisi
 
 Voor meer manieren zonder verwarming: [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/). Voor kou en onderkoeling: [Koudegolf](/app/wat-nu/kou/).
 
-**Als het gas helemaal wegvalt.** Zet de ketel en alle gastoestellen uit en sluit de gaskraan aan de meter. Komt de druk terug, dan kan er anders gas uit een open toestel stromen. Zet toestellen pas weer aan als de netbeheerder zegt dat het mag. Ruik je gas, volg dan [Gaslek](/app/wat-nu/gaslek/).
+**Als het gas helemaal wegvalt.** Zet de ketel en alle gastoestellen uit en sluit de gaskraan aan de meter. Komt de druk terug, dan kan er anders gas uit een open toestel stromen. Zet toestellen pas weer aan als de netbeheerder zegt dat het mag. Ruik je gas, volg dan [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
 
 **Als de stroom of het netwerk uitvalt.** De meeste ketels en pelletkachels werken niet zonder stroom. Een stroomgroep staat altijd buiten, ver van ramen en deuren. Lukt bellen naar 112 niet, probeer dan een ander toestel of een andere plaats, of laat anderen bellen. Krijg je 112 niet maar lukken andere oproepen wel, probeer dan 101. Werkt geen enkele oproep, help dan met wie in de buurt is, of haal hulp bij het dichtstbijzijnde politiekantoor, een brandweerkazerne of een ziekenhuis (zie Noodnummers, Als bellen niet lukt).
 
@@ -100,7 +100,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisi
 - Haal dakkoffer en zware spullen uit de auto.
 - Combineer boodschappen in één rit en neem mee voor buren.
 - Aan de pomp: motor uit, niet roken, en vul alleen de tank of een goedgekeurde jerrycan zoals op het bord staat.
-- Val je stil, volg dan de stappen voor pech in [Verkeersongeval](/app/wat-nu/verkeersongeval/).
+- Val je stil, volg dan de stappen voor pech in [Voertuig en fiets](/app/gids/voertuig-en-fiets/).
 
 Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
 
@@ -158,6 +158,6 @@ Bron: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Nation
 Vooraf te lezen, of als het internet werkt:
 
 - Nationaal Crisiscentrum: verstoring van olie en verstoring van aardgas.
-- [CO-alarm](/app/wat-nu/co/) en [Licht en energie zonder netstroom](/app/gids/licht-en-energie/) in deze app.
+- [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/) en [Licht en energie zonder netstroom](/app/gids/licht-en-energie/) in deze app.
 
 Bron: [Nationaal Crisiscentrum: verstoring van de olievoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie) · [Nationaal Crisiscentrum: verstoring van de aardgasvoorziening](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)

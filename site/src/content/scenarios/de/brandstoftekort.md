@@ -77,7 +77,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzent
 
 Weitere Wege ohne Heizung: [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/). Zu Kälte und Unterkühlung: [Kältewelle](/de/app/wat-nu/kou/).
 
-**Wenn das Gas ganz ausfällt.** Schalten Sie Kessel und alle Gasgeräte aus und schließen Sie den Gashahn am Zähler. Sonst kann Gas aus einem offenen Gerät strömen, wenn der Druck zurückkommt. Schalten Sie Geräte erst wieder ein, wenn der Netzbetreiber es erlaubt. Riechen Sie Gas, folgen Sie [Gasleck](/de/app/wat-nu/gaslek/).
+**Wenn das Gas ganz ausfällt.** Schalten Sie Kessel und alle Gasgeräte aus und schließen Sie den Gashahn am Zähler. Sonst kann Gas aus einem offenen Gerät strömen, wenn der Druck zurückkommt. Schalten Sie Geräte erst wieder ein, wenn der Netzbetreiber es erlaubt. Riechen Sie Gas, folgen Sie [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
 
 **Wenn Strom oder Netz ausfällt.** Die meisten Kessel und Pelletöfen funktionieren nicht ohne Strom. Ein Stromerzeuger steht immer draußen, weit weg von Fenstern und Türen. Kommt der Anruf bei der 112 nicht zustande, versuchen Sie ein anderes Gerät oder einen anderen Ort, oder lassen Sie andere anrufen. Ist die 112 nicht erreichbar, andere Anrufe aber schon, versuchen Sie die 101. Ist kein Anruf möglich, helfen Sie zusammen mit den Menschen in der Nähe oder holen Sie Hilfe bei der nächsten Polizeidienststelle, Feuerwache oder im nächsten Krankenhaus (siehe Notrufnummern, Wenn kein Anruf möglich ist).
 
@@ -102,7 +102,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzent
 - Nehmen Sie Dachbox und schwere Sachen aus dem Auto.
 - Erledigen Sie Einkäufe in einer Fahrt und bringen Sie Nachbarn etwas mit.
 - An der Zapfsäule: Motor aus, nicht rauchen und nur den Tank oder einen zugelassenen Kanister füllen, wie auf dem Schild angegeben.
-- Bleiben Sie liegen, folgen Sie den Schritten bei einer Panne in [Verkehrsunfall](/de/app/wat-nu/verkeersongeval/).
+- Bleiben Sie liegen, folgen Sie den Schritten bei einer Panne in [Fahrzeug und Fahrrad](/de/app/gids/voertuig-en-fiets/).
 
 Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [IEA: 10-Point Plan to Cut Oil Use](https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use)
 
@@ -160,6 +160,6 @@ Quelle: [Ready.gov: power outages](https://www.ready.gov/power-outages) · [Nati
 Vorab zu lesen, oder wenn das Internet funktioniert:
 
 - Nationales Krisenzentrum: Störung der Ölversorgung und Störung der Erdgasversorgung.
-- [CO-Alarm](/de/app/wat-nu/co/) und [Licht und Energie ohne Netzstrom](/de/app/gids/licht-en-energie/) in dieser App.
+- [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/) und [Licht und Energie ohne Netzstrom](/de/app/gids/licht-en-energie/) in dieser App.
 
 Quelle: [Nationales Krisenzentrum: Ausfall der Ölversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-oelversorgung) · [Nationales Krisenzentrum: Ausfall der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
