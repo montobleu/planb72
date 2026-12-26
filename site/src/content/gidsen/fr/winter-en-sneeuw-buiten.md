@@ -7,19 +7,23 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US National Weather Service: Ice and Frost Safety"
-    url: "https://www.weather.gov/safety/winter-ice-frost"
+    url: https://www.weather.gov/safety/winter-ice-frost
   - naam: "VRT NWS : les pompiers sur les chutes à travers la glace"
-    url: "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/"
-  - naam: "Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
+    url: https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/
+  - naam: "ANWB (Pays-Bas) : patiner sur glace naturelle"
+    url: https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen
+  - naam: "Cheshire Fire and Rescue: ice safety"
+    url: https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Que faire en cas d'hypothermie ?"
+    url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
   - naam: "US National Weather Service: Cold Water Hazards and Safety"
-    url: "https://www.weather.gov/safety/coldwater"
+    url: https://www.weather.gov/safety/coldwater
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,6 +57,8 @@ Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76
 
 **Mains, tête, pieds.** Les moufles sont plus chaudes que les gants. Un bonnet et quelque chose autour du cou font plus qu'un pull de plus. N'ajoutez pas de chaussettes si les chaussures serrent alors. Portez chaussettes et moufles de rechange contre le corps : elles y sèchent. Mouillés et froids, le coton et le jean sont le pire choix.
 
+Superposer des couches, coudre des moufles et des chaussettes et sécher des chaussures mouillées : voir [Vêtements et chaussures](/fr/app/gids/kleding-en-schoenen/).
+
 **Yeux.** Le soleil sur la neige peut brûler les yeux, même sous de légers nuages. Portez des lunettes de soleil. En dépannage : une bande de carton ou de tissu avec deux fentes étroites et horizontales, et de la suie ou du charbon de bois sous les yeux.
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Caught in a Winter Storm](https://www.weather.gov/safety/winter-during)
@@ -75,7 +81,7 @@ Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76
 
 ## Faire fondre neige et glace
 
-Même par temps froid, il vous faut 2 à 3 litres de liquide par jour. Une urine jaune foncé dans la neige signifie que vous buvez trop peu.
+Buvez aussi par temps froid : comptez 3 litres d'eau par personne et par jour. Une urine jaune foncé dans la neige signifie que vous buvez trop peu.
 
 **Ne mangez pas de neige.** Cela vous refroidit de l'intérieur et coûte plus que cela ne rapporte.
 
@@ -83,7 +89,7 @@ Même par temps froid, il vous faut 2 à 3 litres de liquide par jour. Une urine
 2. Ne prenez que de la neige blanche, loin des routes, des toits et des animaux.
 3. Mettez d'abord un **fond d'eau** dans la casserole. La neige sèche peut brûler et fond plus lentement.
 4. Ajoutez la neige peu à peu et remuez.
-5. Faites bouillir l'eau au moins 5 minutes. La neige n'est pas plus propre que l'endroit où elle se trouve. D'autres méthodes figurent dans [Eau](/fr/app/gids/water/).
+5. Faites bouillir l'eau au moins 5 minutes. La neige n'est pas plus propre que l'endroit où elle se trouve. D'autres méthodes figurent dans [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
 
 **Sans réchaud**
 
@@ -97,7 +103,7 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 
 ## La glace sur l'eau
 
-**Le choix sûr : n'y allez pas.** Dans les zones naturelles flamandes, vous ne pouvez aller que sur la glace ouverte par le gestionnaire. La glace n'a jamais partout la même épaisseur.
+**Le choix sûr : n'y allez pas.** La glace n'a jamais partout la même épaisseur. Si vous devez quand même la traverser, n'y allez jamais seul ni dans l'obscurité. Suspendez à votre cou un sifflet et deux poinçons ou longs clous et prenez une corde, mais jamais autour du cou.
 
 | Ce que vous voyez | Ce que vous faites |
 | --- | --- |
@@ -112,17 +118,31 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 
 **Vous passez à travers**
 
-1. Le froid vous coupe le souffle. Gardez la tête hors de l'eau et attendez de respirer à nouveau calmement. Cela prend une à trois minutes.
-2. Tournez-vous vers le côté d'où vous venez : la glace y tenait.
-3. Posez les bras à plat sur la glace, battez des jambes jusqu'à être à l'horizontale et poussez-vous dehors.
-4. Si cela échoue, mettez les pieds contre le bord derrière vous et poussez-vous sur la glace, sur le dos.
-5. **Ne vous levez pas.** Roulez ou rampez, par le chemin d'où vous venez.
-6. Glace faible ? Cassez-la devant vous, en direction de la rive.
-7. Allez aussitôt au chaud et mettez des vêtements secs.
+1. Écartez les bras pour ne pas glisser sous la glace. Gardez la tête hors de l'eau.
+2. Le froid vous coupe le souffle. Attendez de respirer à nouveau calmement. Cela prend une à trois minutes. Ensuite vos mains perdent vite leur force : agissez alors tout de suite.
+3. Tournez-vous vers le côté d'où vous veniez : là, la glace vous portait.
+4. Posez les bras à plat sur la glace ou plantez-y vos poinçons, battez des jambes jusqu'à être à l'horizontale et hissez-vous dehors.
+5. Si cela ne marche pas, calez les pieds contre le bord derrière vous et poussez-vous sur la glace, sur le dos.
+6. **Ne vous levez pas.** Roulez ou rampez en suivant le chemin par lequel vous êtes venu.
+7. Glace fragile ? Cassez-la devant vous, en direction de la berge.
+8. Allez tout de suite dans un endroit chaud et mettez des vêtements secs.
 
-**Quelqu'un d'autre passe à travers.** N'allez pas jusqu'au bord. Appelez le 112. Si l'appel ne passe pas, envoyez quelqu'un chercher de l'aide. Criez à la personne ce qu'elle doit faire. Lancez ou glissez une corde, une échelle, une branche ou une écharpe. S'il faut approcher, couchez-vous à plat. Ensuite : [Hypothermie](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/) et au besoin [Noyade](/fr/app/eerste-hulp/14-verdrinking/).
+**Vous n'arrivez pas à grimper ?** Posez les bras sur la glace, gardez le visage hors de l'eau, bougez le moins possible et continuez à appeler ou à siffler.
 
-Source : [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS : les pompiers sur les chutes à travers la glace](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
+**Vous êtes passé sous la glace ?** On ne casse pas une glace épaisse par en dessous. Cherchez le trou et nagez vers lui sur le dos. Si vous ne le voyez pas, cherchez une zone sombre, la glace y est la plus mince. S'il y a de la neige sur la glace, cherchez une zone claire.
+
+**Quelqu'un d'autre passe à travers**
+
+1. Restez sur la berge. Appelez le 112. Si l'appel ne passe pas, envoyez quelqu'un à la maison la plus proche et restez vous-même près de la victime.
+2. Criez brièvement ce que la personne doit faire : se tenir, battre des jambes, rester à plat.
+3. Allongez-vous à plat ventre et tendez une échelle, une branche, une écharpe ou un manteau. Lâchez si vous êtes vous-même entraîné vers le trou.
+4. Trop loin ? Lancez une corde ou un objet qui flotte.
+5. Seulement s'il n'y a vraiment pas d'autre solution et que la glace vous porte : glissez à plat sur une échelle ou une planche, avec autour de la taille une corde que d'autres tiennent depuis la berge.
+6. Après le sauvetage, gardez la personne allongée, ôtez les vêtements mouillés, séchez-la et emballez-la chaudement. Ne la frictionnez pas, pas d'alcool.
+
+Ensuite : [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/) et si nécessaire [Noyade](/fr/app/eerste-hulp/14-verdrinking/).
+
+Source : [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS : les pompiers sur les chutes à travers la glace](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [ANWB (Pays-Bas) : patiner sur glace naturelle](https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen) · [Cheshire Fire and Rescue: ice safety](https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Que faire en cas d'hypothermie ?](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
 
 ## Bloqué en voiture dans la neige
 

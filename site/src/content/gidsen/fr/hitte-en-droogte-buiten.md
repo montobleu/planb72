@@ -7,15 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "NIOSH: Heat Stress Recommendations"
-    url: "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html"
+    url: https://www.cdc.gov/niosh/heat-stress/recommendations/index.html
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
-  - naam: "US National Weather Service: Dust Storms"
-    url: "https://www.weather.gov/safety/wind-dust-storm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -30,9 +28,23 @@ Par grande chaleur, l'eau détermine combien de temps vous tenez, et votre compo
 4. **Décidez :** rester ou partir. Si quelqu'un sait où vous êtes, restez près de votre véhicule ou de votre camp. On le trouve plus vite qu'une personne à pied, et il donne de l'ombre.
 5. **Rendez-vous visible** avec un grand signe contrasté. Voyez [Signaux et codes de détresse](/fr/app/gids/signalen-en-noodcodes/).
 
-Pour la chaleur à la maison, voyez [Chauffage et fraîcheur](/fr/app/gids/warmte-en-koelte/).
+Pour la chaleur à la maison, voyez [Rester au chaud sans chauffage, rester au frais sans électricité](/fr/app/gids/warmte-en-koelte/).
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+
+## Coup de chaleur et épuisement : voir à temps
+
+Surveillez-vous les uns les autres. La personne touchée est souvent la dernière à s'en rendre compte. Convenez de vous regarder toutes les heures.
+
+| Signe | Ce que c'est | Que faire |
+| --- | --- | --- |
+| Crampes aux jambes, aux bras ou au ventre | Crampe de chaleur | S'arrêter, ombre, boire, manger salé, étirer doucement le muscle |
+| Mal de tête, vertiges, pâle, moite, nauséeux | Épuisement par la chaleur | S'arrêter, ombre, desserrer les vêtements, mouiller et éventer, petites gorgées |
+| **Confus, titube, comportement étrange, convulsions, inconscient** | **Coup de chaleur : danger de mort** | **Refroidir aussitôt** et appeler le 112 |
+
+En cas de coup de chaleur, chaque minute compte. Couchez la personne à l'ombre et mouillez-la avec tout ce que vous avez, même de l'eau sale ou saumâtre, et éventez-la. Ne donnez rien à boire à une personne confuse ou inconsciente. Si l'appel ne passe pas, envoyez quelqu'un chercher de l'aide et continuez à refroidir. Les étapes complètes sont dans [Surchauffe et coup de chaleur](/fr/app/eerste-hulp/11-oververhitting-en-hitteslag/).
+
+Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)
 
 ## L'eau : boire, ne pas économiser
 
@@ -97,7 +109,7 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 - La nuit peut être froide, jusqu'à 10 °C et moins. Gardez une couche chaude avec vous.
 - Cherchez une route, une piste, une conduite ou une rangée de poteaux et suivez-la.
 
-Voyez [En route à pied](/fr/app/gids/te-voet-onderweg/) et [S'orienter sans GPS](/fr/app/gids/navigatie-zonder-gps/).
+Voyez [En route à pied](/fr/app/gids/te-voet-onderweg/) et [Naviguer sans GPS](/fr/app/gids/navigatie-zonder-gps/).
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)
 
@@ -128,51 +140,15 @@ Creusez à la fraîche. Si le sable devient humide, attendez que l'eau suinte da
 
 **Distillateur solaire.** Un trou de 1 m de large et 60 cm de profondeur avec un gobelet au fond et une bâche transparente par-dessus, avec une pierre au milieu. Il rapporte peu : il en faut trois ou plus pour une personne, et creuser coûte souvent plus d'eau que vous n'en gagnez. Ne le faites que si vous restez longtemps.
 
-Purifiez toujours l'eau du sol : voyez [Eau](/fr/app/gids/water/). Si vous n'avez rien pour purifier et pas d'autre eau, la déshydratation est le plus grand danger.
+Purifiez toujours l'eau du sol : voyez [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/). Si vous n'avez rien pour purifier et pas d'autre eau, la déshydratation est le plus grand danger.
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Tempête de sable et de poussière
-
-On la voit souvent venir comme un mur brun. Le plus grand danger est de se perdre ou d'être renversé.
-
-**À pied**
-
-1. Mettez-vous derrière un rocher, un mur ou un véhicule, du côté protégé du vent. Pas dans un lit de rivière à sec.
-2. Protégez vos yeux avec des lunettes et votre bouche et votre nez avec un linge, humide de préférence.
-3. **Marquez votre direction** avec une flèche de pierres ou un bâton, avant de ne plus rien voir.
-4. Couchez-vous dos au vent et attendez. Restez ensemble, avec une corde ou main dans la main.
-5. Ne repartez que lorsque vous voyez de nouveau loin.
-
-**En voiture**
-
-1. N'entrez pas dans le nuage de poussière. Si vous pouvez encore partir, faites demi-tour.
-2. Quittez la route **le plus loin possible** et arrêtez-vous.
-3. Éteignez **tous les feux**, serrez le frein à main et retirez le pied du frein. Sinon, d'autres conducteurs se dirigent vers vos feux.
-4. Fermez vitres et aérateurs. Restez assis jusqu'à ce que ce soit passé.
-
-Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Dust Storms](https://www.weather.gov/safety/wind-dust-storm)
 
 ## Animaux et autres dangers
 
 - Ne mettez jamais la main ou le pied là où vous ne pouvez pas regarder. Secouez chaussures, vêtements et sac de couchage avant de les mettre.
 - Ne marchez jamais pieds nus et utilisez une lampe la nuit.
-- Évitez ruines, grottes et tas de bois pour dormir : serpents, araignées et scorpions s'y trouvent.
 - En cas de morsure ou de piqûre : voyez [Dangers dans la nature](/fr/app/gids/gevaren-in-de-natuur/).
 - En période de sécheresse, une étincelle suffit. Ne faites pas de feu ouvert dans l'herbe sèche et ne vous garez pas sur de l'herbe haute et sèche.
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Coup de chaleur et épuisement : voir à temps
-
-Surveillez-vous les uns les autres. La personne touchée est souvent la dernière à s'en rendre compte. Convenez de vous regarder toutes les heures.
-
-| Signe | Ce que c'est | Que faire |
-| --- | --- | --- |
-| Crampes aux jambes, aux bras ou au ventre | Crampe de chaleur | S'arrêter, ombre, boire, manger salé, étirer doucement le muscle |
-| Mal de tête, vertiges, pâle, moite, nauséeux | Épuisement par la chaleur | S'arrêter, ombre, desserrer les vêtements, mouiller et éventer, petites gorgées |
-| **Confus, titube, comportement étrange, convulsions, inconscient** | **Coup de chaleur : danger de mort** | **Refroidir aussitôt** et appeler le 112 |
-
-En cas de coup de chaleur, chaque minute compte. Couchez la personne à l'ombre et mouillez-la avec tout ce que vous avez, même de l'eau sale ou saumâtre, et éventez-la. Ne donnez rien à boire à une personne confuse ou inconsciente. Si l'appel ne passe pas, envoyez quelqu'un chercher de l'aide et continuez à refroidir. Les étapes complètes sont dans [Surchauffe et coup de chaleur](/fr/app/eerste-hulp/11-oververhitting-en-hitteslag/).
-
-Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)

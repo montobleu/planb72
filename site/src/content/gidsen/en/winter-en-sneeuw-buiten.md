@@ -7,19 +7,23 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US National Weather Service: Ice and Frost Safety"
-    url: "https://www.weather.gov/safety/winter-ice-frost"
+    url: https://www.weather.gov/safety/winter-ice-frost
   - naam: "VRT NWS: Fire service on falling through ice"
-    url: "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/"
-  - naam: "Vlaanderen.be: What may you do as a visitor in Flemish nature?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
+    url: https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/
+  - naam: "ANWB (Netherlands): skating on natural ice"
+    url: https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen
+  - naam: "Cheshire Fire and Rescue: ice safety"
+    url: https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): What to do in case of hypothermia?"
+    url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
   - naam: "US National Weather Service: Cold Water Hazards and Safety"
-    url: "https://www.weather.gov/safety/coldwater"
+    url: https://www.weather.gov/safety/coldwater
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,6 +57,8 @@ Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 **Hands, head, feet.** Mittens are warmer than gloves. A hat and something round your neck do more than an extra jumper. Do not put on extra socks if that makes your shoes tight. Carry spare socks and mittens against your body: they dry there. When wet and cold, cotton and denim are the worst choice.
 
+Making layers, sewing mittens and socks and drying wet shoes are covered in [Clothing and shoes](/en/app/gids/kleding-en-schoenen/).
+
 **Eyes.** Sun on snow can burn your eyes, even under light cloud. Wear sunglasses. Makeshift: a strip of cardboard or cloth with two narrow, horizontal slits, and soot or charcoal under your eyes.
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Caught in a Winter Storm](https://www.weather.gov/safety/winter-during)
@@ -75,7 +81,7 @@ Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 ## Melting snow and ice
 
-In the cold, too, you need 2 to 3 litres of fluid a day. Dark yellow urine in the snow means you are drinking too little.
+Drink in the cold too: allow 3 litres of water per person per day. Dark yellow urine in the snow means you are drinking too little.
 
 **Do not eat snow.** It cools you from the inside and costs more than it gives.
 
@@ -83,7 +89,7 @@ In the cold, too, you need 2 to 3 litres of fluid a day. Dark yellow urine in th
 2. Take only white snow, away from roads, roofs and animals.
 3. First put a **little water** in the pan. Dry snow can scorch and melts more slowly.
 4. Add snow a little at a time and stir.
-5. Let the water boil for at least 5 minutes. Snow is no cleaner than the place where it lies. Other methods are in [Water](/en/app/gids/water/).
+5. Let the water boil for at least 5 minutes. Snow is no cleaner than the place where it lies. Other methods are in [Drinking water: storing, finding and purifying](/en/app/gids/water/).
 
 **Without a stove**
 
@@ -97,7 +103,7 @@ Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 ## Ice on water
 
-**The safe choice is: do not go on it.** In Flemish nature areas you may only go on ice that the manager has opened. Ice is never the same thickness everywhere.
+**The safe choice is: stay off it.** Ice is never equally thick everywhere. If you do have to cross, never go alone or in the dark. Hang a whistle and two spikes or long nails round your neck and take a rope, but never round your neck.
 
 | What you see | What you do |
 | --- | --- |
@@ -112,17 +118,31 @@ Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 **You fall through**
 
-1. The cold takes your breath away. Keep your head above water and wait until you breathe calmly again. That takes one to three minutes.
-2. Turn to the side you came from: the ice held there.
-3. Lay your arms flat on the ice, kick your legs until you are horizontal and push yourself out.
-4. If that fails, put your feet against the edge behind you and push yourself onto the ice on your back.
-5. **Do not stand up.** Roll or crawl away, along the route you came.
-6. Weak ice? Break it ahead of you, towards the bank.
-7. Go to a warm place at once and put on dry clothes.
+1. Spread your arms so that you do not shoot under the ice. Keep your head above water.
+2. The cold takes your breath away. Wait until you are breathing calmly again. That takes one to three minutes. After that your hands quickly lose strength, so then act at once.
+3. Turn to the side you came from: the ice held there.
+4. Lay your arms flat on the ice or stick your spikes into it, kick your legs until you are horizontal and push yourself out.
+5. If that does not work, put your feet against the edge behind you and push yourself onto the ice on your back.
+6. **Do not stand up.** Roll or crawl away, along the way you came.
+7. Weak ice? Break it in front of you, towards the bank.
+8. Go straight to a warm place and put on dry clothes.
 
-**Someone else falls through.** Do not go to the edge. Call 112. If the call does not go through, send someone for help. Shout what the person has to do. Throw or slide a rope, ladder, branch or scarf. If you have to get closer, lie flat. After that: [Hypothermia](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/) and if necessary [Drowning](/en/app/eerste-hulp/14-verdrinking/).
+**Cannot climb out?** Lay your arms on the ice, keep your face above water, move as little as possible and keep shouting or whistling.
 
-Source: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Fire service on falling through ice](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [Vlaanderen.be: What may you do as a visitor in Flemish nature?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
+**Ended up under the ice?** You cannot break thick ice from below. Look for the hole and swim to it on your back. If you cannot see it, look for a dark patch, where the ice is thinnest. If there is snow on the ice, look for a light patch.
+
+**Someone else falls through**
+
+1. Stay on the bank. Call 112. If you cannot get through, send someone to the nearest house and stay with the victim yourself.
+2. Shout briefly what the person should do: hold on, kick, stay flat.
+3. Lie flat and hold out a ladder, branch, scarf or coat. Let go if you are being pulled towards the hole yourself.
+4. Too far? Throw a rope or something that floats.
+5. Only if there really is no other way and the ice holds you: slide flat on a ladder or plank, with a rope round your waist held by others on the bank.
+6. After the rescue, keep the person lying down, take off wet clothing, dry them and wrap them up warmly. Do not rub them warm, no alcohol.
+
+Next: [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/) and if necessary [Drowning](/en/app/eerste-hulp/14-verdrinking/).
+
+Source: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Fire service on falling through ice](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [ANWB (Netherlands): skating on natural ice](https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen) · [Cheshire Fire and Rescue: ice safety](https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): What to do in case of hypothermia?](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
 
 ## Stuck in the car in snow
 

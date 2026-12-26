@@ -1,296 +1,184 @@
 ---
 titel: Overstroming
 volgorde: 3
-kort: "Water stijgt, een rivier treedt buiten haar oevers, de riolering kan de regen niet meer slikken of er is een waarschuwing voor overstroming."
+kort: "Het water stijgt, een dijk breekt, of je auto komt in het water: weg of naar boven, water en eten redden, en dagen volhouden tot het zakt."
 stappen:
-  - "Ga naar een hogere verdieping of hoger gelegen terrein als het water stijgt. Neem water, geneesmiddelen, je telefoon en een lader mee. Ga alleen het dak op als het echt nodig is, en geef van daar een teken voor hulp."
-  - "Leg zandzakjes of schotten voor kelderopeningen en buitendeuren. Zet tapijten, meubels, waardevolle spullen en papieren hoger."
-  - "Sluit gas, elektriciteit en water af als dat nodig is en veilig kan. Raak niets elektrisch aan dat onder water staat."
-  - "Loop, zwem of rij niet door stromend water. Blijf uit kelders, ondergrondse garages en onderdoorgangen bij hoogwater of wolkbreuk."
-  - "Luister naar de radio, op batterijen of in de auto, en let op omroepwagens van de politie. Werkt het netwerk, volg dan ook BE-Alert en de website van je gemeente."
-  - "Iemand in levensgevaar: bel 112. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt)."
-  - "Niet-dringende hulp van de brandweer: werkt het netwerk, vraag die dan via 1722.be, of bel 1722 als dat nummer actief is. Hou 112 vrij."
+  - "Vertrek nu naar hoger terrein als de hele weg nog droog is. Wacht niet op een bericht."
+  - "Staat de weg onder water, ga dan naar de hoogste verdieping, nooit naar een zolder zonder uitweg."
+  - "Neem mee naar boven: water, eten, geneesmiddelen, warme kleding, dekens, lamp, radio en telefoon."
+  - "Zet stroom en gas uit als je er droog bij kunt. Raak niets elektrisch aan dat nat is."
+  - "Vul bad, emmers en flessen zolang het kraanwater zuiver is."
+  - "Auto in het water: gordel los, zijruit open, meteen eruit, kleine kinderen eerst."
+  - "Hang een felle doek uit en geef 's nachts licht. Bel 112 bij levensgevaar, en blijf tekens geven als dat niet lukt."
 niet:
-  - "Niet schuilen in een kelder, een ondergrondse parking of een tunnel."
-  - "Niet door overstroomde straten rijden of rond afsluitingen rijden."
-  - "Niet in een gesloten zolder kruipen als je opgesloten raakt."
-  - "Geen kraanwater drinken tot de overheid zegt dat het veilig is."
+  - "Niet in een kelder, garage of tunnel schuilen of spullen redden."
+  - "Niet door stromend water lopen of rijden."
+  - "Niet in een gesloten zolder kruipen."
+  - "Geen overstromingswater drinken, ook niet gekookt."
+  - "Geen generator of barbecue binnen gebruiken."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: fluviale overstroming (rivier)"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier
   - naam: "Nationaal Crisiscentrum: pluviale overstroming (oppervlaktewater)"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "Nationaal Crisiscentrum: maak een plan"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan
-  - naam: "Nationaal Crisiscentrum: evacueren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
-  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
   - naam: "VMM: tips bij overstromingen"
     url: https://vmm.vlaanderen.be/tips/water/overstromingen
-  - naam: "VMM: brochure individuele bescherming tegen overstromingen"
-    url: https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen
-  - naam: Waterinfo Vlaanderen
-    url: https://www.waterinfo.vlaanderen.be/
-  - naam: "Waterinfo: watertoets"
-    url: https://www.waterinfo.vlaanderen.be/Watertoets
-  - naam: "SPW: hydrométrie Wallonie"
-    url: https://hydrometrie.wallonie.be/
-  - naam: "KMI: uitleg bij de waarschuwingen"
-    url: https://www.meteo.be/nl/weer/waarschuwingen/uitleg
-  - naam: "1722: niet-dringende hulp van de brandweer"
-    url: https://www.1722.be/nl/index.html
   - naam: "Vivalis: gezondheidsrisico's bij overstromingen in Brussel"
     url: https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf
-  - naam: "Vlaanderen: schadevergoeding Vlaams Rampenfonds aanvragen"
-    url: https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
+  - naam: "Nationaal Crisiscentrum: Kustoverstroming"
+    url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/kustoverstroming
   - naam: "Denk vooruit: overstroming"
     url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming
   - naam: "Ready.gov: floods"
     url: https://www.ready.gov/floods
+  - naam: "Environment Agency: zandzakken goed gebruiken"
+    url: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf
+  - naam: "Nationaal Crisiscentrum: falen van een dijk"
+    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dijk
+  - naam: "Nationaal Crisiscentrum: falen van een dam"
+    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dam
+  - naam: "VNA: gordel, ruit, eruit"
+    url: https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf
+  - naam: "ANWB: Auto te water"
+    url: https://www.anwb.nl/auto/rijden/auto-te-water
+  - naam: "ADAC: auto onder water"
+    url: https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/
+  - naam: "National Weather Service: flooded roads"
+    url: https://www.weather.gov/safety/flood-turn-around-dont-drown
+  - naam: "FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer"
+    url: https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf
   - naam: "CDC: keep food safe after a disaster or emergency"
     url: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
-  - naam: "Nationaal Crisiscentrum: verstoring van de digitale infrastructuur"
-    url: https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur
-  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
+  - naam: "Nationaal Crisiscentrum: evacueren"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
+  - naam: "Nationaal Crisiscentrum: Een plan voor dieren"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren
 ---
 
-## Herkennen
+## Wat valt weg
 
-**Soorten overstroming**
+- **Stroom en verwarming.** De stroom gaat eraf in het hele gebied, ook waar het droog is. Zie [Stroomuitval](/app/wat-nu/stroomuitval/).
+- **Drinkwater.** Kraanwater, putten en regenputten kunnen besmet raken.
+- **Riolering.** Putten en toiletten kunnen terugstromen in huis.
+- **Wegen en hulp.** Je kunt dagen vastzitten op een verdieping voor iemand je bereikt.
 
-- **Rivieroverstroming**: een rivier of beek treedt buiten haar oevers na lange of hevige regen. Het water stijgt meestal geleidelijk.
-- **Oppervlaktewater**: de riolering is overbelast of de bodem kan de regen niet meer opnemen. Dat is meestal een traag proces dat tijd laat om in veiligheid te komen.
-- **Flash flood**: zeer snel, gevaarlijk, met sterke stroming en meegesleurd puin.
+Bron: [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Nationaal Crisiscentrum: Pluviale overstroming (oppervlaktewater)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Nationaal Crisiscentrum: Kustoverstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/kustoverstroming)
 
-**Waarschuwingen**
+## Eerste uren
 
-- Het KMI geeft kleurcodes voor regen. Code geel bij bijvoorbeeld 25 tot 50 liter per m² in 24 uur, code oranje bij 51 tot 100 liter, code rood bij meer dan 100 liter per m² in 24 uur of bij grote wateroverlast met nog zware regen op komst. Code oranje kan tot 24 uur vooraf komen, code rood ten vroegste 12 uur vooraf.
-- Voor stormtij geeft het KMI een code op basis van de waterstand in Oostende en Antwerpen.
-- Bij gevaar verwittigt de overheid je via radio, tv en omroepwagens van de politie, en als het netwerk werkt ook via BE-Alert, websites en sociale media.
-- Werkt het internet, dan toont Waterinfo.be (Vlaanderen) waterstanden, de neerslagradar en berichten over overstromingen. In Wallonië toont hydrometrie.wallonie.be de waterstanden en debieten van de rivieren.
+**Weggaan of naar boven**
 
-Bron: [Nationaal Crisiscentrum: pluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [KMI: uitleg bij de waarschuwingen](https://www.meteo.be/nl/weer/waarschuwingen/uitleg) · [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW: hydrométrie](https://hydrometrie.wallonie.be/) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie)
+| Situatie | Wat je doet |
+|---|---|
+| Het water komt eraan en de hele weg is nog droog | Vertrek nu naar hoger terrein, weg van rivier, zee en vallei. Wacht niet op een bericht. |
+| De weg staat onder water, of het verkeer staat vast | Ga niet meer weg. Ga naar de hoogste verdieping van een stevig gebouw. |
+| Het water bereikt de hoogste verdieping | Ga langs een raam of dakraam op het dak en geef een teken |
 
-## Voorbereiden
+**Je gaat naar boven**
 
-**Ken je risico**
+1. Eerst mensen en dieren. Daarna water, eten, geneesmiddelen, warme en droge kleding, dekens, lamp, radio, telefoon en papieren.
+2. Zet de stroom uit en sluit het gas af, alleen als je er droog bij kunt. Staan stopcontacten of de kast in het water, ga die ruimte dan niet meer in.
+3. Vul boven bad, emmers en flessen zolang het kraanwater nog zuiver loopt.
+4. Leg gereedschap klaar om langs een raam of dakraam buiten te raken. Kruip nooit in een zolder zonder uitweg.
+5. Droog iedereen af en hou iedereen warm. Nat zijn leidt snel tot onderkoeling: zie [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
+6. Hang een felle doek uit het raam. Gebruik 's nachts een lamp en een fluitje: zie [Signalen en noodcodes](/app/gids/signalen-en-noodcodes/). Bel 112 bij levensgevaar. Lukt dat niet, blijf dan tekens geven.
 
-- Kijk met de watertoets op waterinfo.be of je woning in overstromingsgevoelig gebied ligt.
-- Weet waar je gas, elektriciteit en water afsluit.
-- Zoek de verdieping of de zolder die het langst droog blijft. Kijk ook welke vluchtweg je hebt als de voordeur geblokkeerd is, bijvoorbeeld een dakraam of een ladder.
-- Spreek af bij wie je terecht kunt als je je huis moet verlaten. Maak met buren afspraken over wie wie helpt en hoe jullie elkaar bereiken zonder telefoon of internet. Spreek met je familie af waar jullie elkaar terugvinden.
+**Het water stijgt traag**
 
-**Bescherm je woning tegen water van buiten**
+1. Zet de auto op hoger terrein, niet in de garage.
+2. Leg zandzakken voor deuren en kelderopeningen, of zet een schot in de deuropening en dicht de randen af. Geen zandzakken? Vul kussenslopen of vuilniszakken voor de helft met aarde. Voor een gewone deur en 20 cm water heb je er minstens 6 nodig, van ongeveer 15 kg. Leg ze zoals bakstenen, trap ze aan en hang plastic aan de waterkant.
+3. Stop putjes, douche en toilet beneden dicht met een zak zand of natte doeken met gewicht erop.
+4. Breng eten, papieren, tapijten en toestellen naar boven. Zet wat niet weg kan op stenen.
+5. Ga niet meer naar de kelder zodra er water in loopt.
 
-- Waterdichte schotten voor ramen en deuren.
-- Verluchtingsopeningen verhogen of afsluitbaar maken en de gevel waterdicht maken.
-- Een waterkering rond het gebouw: een aarden wal of een muurtje.
-- Lege zakjes klaar hebben die je met zand vult. Brandweer of technische dienst van de gemeente deelt vaak zandzakjes uit.
-- Dakgoten en grachten proper en vrij houden.
+Bron: [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Nationaal Crisiscentrum: Pluviale overstroming (oppervlaktewater)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [Nationaal Crisiscentrum: Kustoverstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/kustoverstroming) · [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Environment Agency: zandzakken goed gebruiken](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf)
 
-**Bescherm je woning tegen water uit de riolering**
+**Dijk, dam of zee**
 
-- Een terugslagklep op elke afvoerleiding, zodat rioolwater niet terug in huis of in de regenput stroomt.
-- Regenwater en afvalwater zoveel mogelijk gescheiden afvoeren.
-- Putjes beveiligen, bijvoorbeeld met een opblaasbare ballon.
-- Een pomp of pompput met een lange afvoerslang.
+- Water dat aan de droge kant uit de dijk of de grond komt, scheuren of een stuk dijk dat wegzakt: ga meteen weg en waarschuw iedereen die lager woont.
+- Breekt een dam in een vallei, ga dan zijwaarts de helling op, niet met de vallei mee.
+- Bij stormvloed blijf je weg van strand en zeedijk. Het volgende hoogtij, ongeveer 12 uur later, kan opnieuw water brengen.
 
-**In huis klaarleggen**
+Bron: [Nationaal Crisiscentrum: Kustoverstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/kustoverstroming) · [Nationaal Crisiscentrum: falen van een dijk](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dijk) · [Nationaal Crisiscentrum: falen van een dam](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dam)
 
-- Laarzen, emmers en aftrekkers.
-- Materiaal om meubels en toestellen hoger te zetten, zoals bakstenen of betonblokken.
-- Batterijen en noodverlichting. Geen kaarsen.
-- Een radio op batterijen of een opwindbare radio, liefst met DAB+ en FM, en een papieren lijst met belangrijke telefoonnummers.
-- Belangrijke papieren en waardevolle spullen hoog opgeborgen.
-- Een stookolietank vastgemaakt en met afgesloten openingen.
-- Een noodpakket voor 72 uur op een droge plek. Kelders en garages lopen sneller onder water. Voeg droge, warme dekens en handdoeken toe: onderkoeling is een risico.
+**Te voet**
 
-**Gezondheid**
+- Ga niet door stromend water: 15 cm kan je al omverduwen. Blijf van bruggen boven snelstromend water.
+- Moet je toch door ondiep, stilstaand water, voel dan met een stok voor elke stap. Putdeksels en stukken weg kunnen weg zijn.
+- Blijf weg van kabels, kelders, garages en tunnels.
 
-- Laat je arts nagaan of je inenting tegen tetanus in orde is.
-- Bewaar een voorraad geneesmiddelen voor meerdere dagen en een EHBO-doos hoog en bereikbaar.
-- Is je woning van voor 1998, laat dan nagaan of er asbest in zit. Een overstroming kan zulk materiaal beschadigen.
+**Je auto ligt in het water**
 
-Bron: [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Waterinfo: watertoets](https://www.waterinfo.vlaanderen.be/Watertoets) · [VMM: tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [VMM: brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Nationaal Crisiscentrum: Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
+1. **Gordel los.** Zit hij vast, snij hem door. De eerste minuut heb je de beste kans.
+2. **Zijruit open,** meteen, met de knop of hendel. Lukt dat niet, sla ze stuk in een hoek met een hamer. Gelaagd glas breekt niet: neem dan de achterruit.
+3. **Eruit door het raam,** kleine kinderen eerst. Verlies geen tijd met de deur, die houdt de waterdruk dicht. Ga niet eerst bellen.
+4. Zwem naar de kant, tel iedereen, trek natte kleren uit en warm op. Ademt iemand niet normaal, volg dan [Verdrinking](/app/eerste-hulp/14-verdrinking/).
 
-## Tijdens
+**Vast op een overstroomde weg.** Keer om voor het water. Valt de auto stil in ondiep, stilstaand water, stap dan uit en ga naar hoger terrein. Sta je in snel stromend water, blijf dan in de auto en klim door het raam op het dak als het water binnenkomt. Begint de auto te drijven: gordel, ruit, eruit.
 
-### Thuis
+**Je ziet iemand in het water.** Ga er zelf niet in. Roep "gordel los, raam open, eruit", gooi een touw of iets dat drijft en laat iemand 112 bellen of hulp halen.
 
-**Eerst: is er levensgevaar?**
+Bron: [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water) · [ADAC: auto onder water](https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/) · [Ready.gov: Floods](https://www.ready.gov/floods) · [National Weather Service: flooded roads](https://www.weather.gov/safety/flood-turn-around-dont-drown) · [FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf)
 
-- Iemand in levensgevaar: bel 112 of laat iemand bellen. Lukt bellen niet, vraag hulp in je buurt en volg de informatie van de overheid op de radio. Zie Noodnummers in de app, Als bellen niet lukt.
-- Hulp van de brandweer nodig zonder levensgevaar, bijvoorbeeld water in de kelder of in de straat: werkt het netwerk, dien dan een aanvraag in via 1722.be of het formulier van je brandweerzone, of bel 1722 als dat nummer actief is. Hou 112 vrij.
-- Schade maar geen hulp van de brandweer nodig: schakel een vakman in of herstel het zelf.
+## Eerste dagen
 
-**Water buiten houden**
+- **Drinken.** Drink 3 liter per persoon per dag uit je voorraad. Overstromingswater kan mest, stookolie en chemicaliën bevatten: koken haalt die er niet uit. Drink het niet. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
+- **Eten.** Eet eerst wat geen kou nodig heeft. Gooi alles weg wat nat werd, ook karton en bokalen met een schroefdeksel. Een gaaf blik mag je houden: haal het etiket eraf, was het met zeep en ontsmet het of kook het 2 minuten.
+- **Toilet.** Spoel niet door als de riolering terugkomt. Gebruik een emmer met zak: zie [Hygiëne en sanitair zonder kraanwater](/app/gids/hygiene-en-sanitair/).
+- **Handen en wonden.** Was handen met schoon water en zeep. Hou wonden uit het water en dek ze af: zie [Wondverzorging, infectie en tetanus](/app/eerste-hulp/17-wondverzorging-en-infectie/).
+- **Samen.** Roep of zwaai naar buren op andere verdiepingen en tel elke dag wie er is.
+- **Blijf zitten** tot het water weg is of iemand je komt halen, zolang je water, warmte en een droge plek hebt.
 
-- Leg met zandzakjes kleine dammen voor kelderopeningen en buitendeuren.
-- Plaats een waterdicht schot in de deuropening en dicht het af met silicone.
+Bron: [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [CDC: keep food safe after a disaster or emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
 
-**Spullen beschermen**
+## Langer dan drie dagen
 
-- Haal tapijten weg en zet meubels op een veilige hoogte.
-- Breng waardevolle spullen en belangrijke papieren, zoals contracten en facturen, naar een hogere verdieping.
-- Maak losse voorwerpen in de tuin vast, zodat ze niet wegdrijven.
+- Raakt je water op of wordt iemand ziek, plan dan een vertrek over droog terrein bij daglicht: zie [Evacueren](/app/gids/evacuatie/).
+- Koorts, diarree, uitslag of een wonde die roder wordt: zie [Ziek zonder arts](/app/gids/ziek-zonder-arts/).
+- Zet overdag ramen open om te drogen en stook in één kamer. Vocht en schimmel maken ziek.
+- Eet niets uit een overstroomde tuin en gebruik een overstroomde put of regenput niet om te drinken.
 
-**Nutsvoorzieningen**
+Bron: [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
 
-- Sluit zo nodig de hoofdkranen van gas en water en de elektriciteit af.
-- Schakel de stroom uit in ruimtes die onder water kunnen lopen, voor het water er is. Wie een overstroomde ruimte betreedt waar nog stroom op staat, loopt gevaar op een elektrische schok.
-- Staan stopcontacten, schakelaars, de verdeelkast of toestellen al onder water, raak ze dan niet aan en ga die ruimte niet binnen. Er is mogelijk levensgevaar.
-- In overstroomde gebieden schakelen de netbeheerders de stroom vaak zelf af, voor de duur van de overstroming en de reiniging.
+## Wie extra hulp nodig heeft
 
-**Stijgt het water in huis**
+- **Wie moeilijk trappen doet** of een toestel op stroom nodig heeft, vertrekt als eerste, zolang de weg droog is. Lukt dat niet, draag die persoon dan met buren naar boven voor het water binnen is.
+- **Kinderen** hou je bij de hand en uit het water. Trek ze een zwemvest aan als je dat hebt. Neem flesvoeding en luiers mee naar boven.
+- **Huisdieren** gaan mee naar boven met water en voer. **Vee** breng je naar hoger terrein voor het water komt. Lukt dat niet, zet dan stallen en hekken open.
 
-- Beste keuze als de overheid dat vraagt: evacueer tijdig.
-- Kan of mag je niet weg: ga naar de hoogste verdieping.
-- Ga alleen het dak op als het echt nodig is, en geef van daar een teken voor hulp.
-- Kruip niet in een gesloten zolder waar je niet meer uit raakt.
+Bron: [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Een plan voor dieren](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Ready.gov: Floods](https://www.ready.gov/floods)
 
-**Evacueren**
+## Als het voorbij is
 
-- Volg de raad van de hulpdiensten en wacht op hun instructies via de radio of omroepwagens van de politie. Soms is binnen blijven veiliger.
-- Help anderen verwittigen dat ze moeten evacueren.
-- Neem je identiteitskaart, geld, water, gsm en lader, sleutels, een lijst met telefoonnummers, noodzakelijke geneesmiddelen, hygiëneproducten, reservekleding en laarzen mee.
-- Sluit gas, water en elektriciteit af. Sluit ramen en deuren. De politie bewaakt de woningen.
-- Heb je geen familie of vrienden om naartoe te gaan, dan krijg je onderdak in een opvangcentrum van gemeente of provincie, bijvoorbeeld een sporthal of feestzaal. Daar geeft een contactpersoon ter plaatse de nodige informatie.
-- Laat je familie en een contactpersoon buiten het gebied weten waar je bent. Werkt het netwerk, stuur dan liever een sms of bericht dan te bellen.
-- Ga pas terug naar huis als de overheid zegt dat het veilig is.
+1. Wacht tot het water gezakt is en ga overdag kijken, met laarzen, handschoenen en een stok.
+2. Ga niet binnen bij scheuren, verzakking, gasgeur of water waar nog stroom op kan staan.
+3. Laat stroom en gas uit tot alles droog en nagekeken is: zie [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
+4. Kook kraanwater minstens 5 minuten tot je weet dat het weer veilig is. Zit er stookolie of een vreemde geur in, drink het dan niet, ook niet gekookt.
+5. Pomp de kelder leeg, haal modder weg, ontsmet en droog. De stappen staan in [Schoonmaken en drogen na een overstroming](/app/gids/na-overstroming-schoonmaken/). Hou kinderen weg van dat werk.
 
-Bron: [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [1722](https://www.1722.be/nl/index.html) · [VMM: tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Ready.gov: floods](https://www.ready.gov/floods) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-### Buiten of onderweg
-
-- Beperk je verplaatsingen en vermijd gevaarlijke zones.
-- Loop, zwem of rij niet door het water. 15 centimeter stromend water kan je al omverduwen.
-- Blijf van bruggen over snelstromend water.
-- Moet je toch door een overstroomde straat lopen, gebruik dan een stok om de grond af te tasten. Putdeksels en stukken wegdek kunnen weggespoeld zijn.
-- Overstromingswater kan vervuild zijn en puin verbergen. Afgevallen elektriciteitskabels kunnen het water onder stroom zetten.
-
-Bron: [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Ready.gov: floods](https://www.ready.gov/floods) · [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming)
-
-### In de auto
-
-- Zet je auto op voorhand op een veilige plek, en niet in je garage.
-- Rij nooit door een overstroomde weg en nooit rond een afsluiting. 30 centimeter water kan een voertuig meenemen.
-- Zit je vast in de auto, blijf er dan in. Stijgt het water in de auto, klim dan op het dak.
-
-Bron: [Nationaal Crisiscentrum: pluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### Op het werk of op school
-
-- Volg de instructies van de hulpdiensten en van de verantwoordelijken ter plaatse.
-- Spreek vooraf met collega's af wat je doet bij een noodsituatie op het werk, en ga na of de school van je kinderen voorbereid is.
-
-Bron: [Nationaal Crisiscentrum: maak een plan](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan) · [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier)
-
-### Kinderen
-
-- Neem babyvoeding, luiers, het gezondheidsboekje, reservekleding en wat speelgoed mee.
-- Hou kinderen weg van overstromingswater en van de schoonmaak. Kinderen horen niet mee op te ruimen.
-- Laat kinderen niet in een overstroomde tuin spelen.
-
-Bron: [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### Kwetsbare personen
-
-- Ouderen, kinderen, zwangere vrouwen, mensen met een chronische ziekte of een handicap en mensen die alleen leven lopen het meeste risico.
-- Ben je afhankelijk van stroom voor je gezondheid, plan dan op voorhand wat je doet als de stroom wordt afgesloten.
-- Spreek af wie wie helpt. Help buren die minder mobiel zijn, bijvoorbeeld met een lift naar veilig gebied.
-- Word je geëvacueerd, meld dan meteen je medische toestand.
-- Raak je essentiële geneesmiddelen kwijt, neem dan contact op met je arts of apotheker.
-- Geraakt je thuisverpleging niet tot bij jou, neem dan contact op met je gemeente of het OCMW.
-
-Bron: [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
-
-### Huisdieren en dieren
-
-- Plan vooraf hoe je dieren naar een droge plek brengt.
-- Neem je huisdier mee als het kan. Vraag op voorhand of familie of vrienden het kunnen opvangen, en hou een draagmand klaar. Kleine huisdieren zijn soms welkom in een opvangcentrum. Volg de instructies.
-- Kun je je dier niet meenemen, vertel de hulpdiensten dan waar het is en hoe het op vreemden reageert. Laat water en voer voor minstens 24 uur achter, kranten voor de uitwerpselen en een kledingstuk met jouw geur.
-
-Bron: [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
-
-## Daarna
-
-**Veilig terugkeren**
-
-- Ga pas terug als de overheid zegt dat het veilig is.
-- Raak geen nat elektrisch materiaal aan en sta niet in water. Schakel de elektriciteit uit als dat veilig kan.
-- Wees voorzichtig met de elektrische installatie.
-- Laat een generator of toestel op benzine alleen buiten draaien, weg van ramen.
-
-**Schoonmaken en ontsmetten**
-
-- Hou kinderen, kwetsbare personen en mensen met astma uit de buurt.
-- Draag handschoenen, laarzen, een veiligheidsbril, wegwerpkledij en liefst een masker van het type FFP2 of FFP3.
-- Reinig met water en detergent, spoel na met schoon water en ontsmet daarna met 15 ml bleekwater per liter water. Laat dat 10 tot 15 minuten inwerken en spoel goed na. Onverdund bleekwater is bijtend voor huid en slijmvliezen.
-- Werk van schoon naar vuil. Was regelmatig je handen.
-- Gooi materiaal weg dat niet te herstellen is: tapijt, kamerbreed tapijt, karton en textiel.
-- Was kleding die met overstromingswater in contact kwam bij voorkeur op 60 °C.
-- Laat het werk over aan een vakman bij stookolievervuiling of als er mogelijk asbest in het spel is.
-
-**Drogen en schimmel**
-
-- Verlucht en verwarm de ruimtes tegelijk, zodat het vocht weg kan.
-- Droog muren en vloeren snel. Laat minstens 10 cm ruimte tussen meubels en muur, ook als de muur droog lijkt.
-- Let op schimmelvlekken en schimmelgeur. Schakel een vakman in als de schimmel groter is dan 3 m² of terugkomt na het schoonmaken.
-
-**Drinkwater en voedsel**
-
-- Volg het advies van de overheid over het kraanwater. Drink flessenwater tot de kwaliteit van het kraanwater hersteld is.
-- Gooi voedsel weg dat met overstromingswater in contact kwam of slecht bewaard werd. Dat geldt ook voor verpakkingen die niet waterdicht zijn, zoals karton, en voor bokalen met schroef- of klikdeksel.
-- Reinig keukenoppervlakken en keukengerei met 15 ml bleekwater per liter water en was de vaat liefst in een hete vaatwasser van minstens 70 °C.
-- Eet niets uit een overstroomde tuin. Laat water uit een put of regenput en de grond analyseren voor je ze opnieuw gebruikt.
-
-**Gezondheid**
-
-- Let in de dagen en weken nadien op koorts, ernstige vermoeidheid, hoesten of ademhalingsproblemen, wonden of huiduitslag, misselijkheid, braken of diarree, en slaapproblemen of angst. Neem bij twijfel contact op met je huisarts. Buiten de kantooruren bel je 1733.
-- Stress en vermoeidheid na zo'n gebeurtenis zijn normaal. Blijven ze aanhouden, praat er dan over met een zorgverlener.
-
-**Schade en verzekering**
-
-- Neem foto's van de schade voor je verzekeringsdossier.
-- Neem zo snel mogelijk contact op met je verzekeraar. Overstromingsschade is gedekt door de brandverzekering, ook als de overstroming niet erkend wordt als ramp.
-- In Vlaanderen kan het Vlaams Rampenfonds in uitzonderlijke gevallen een deel van de schade vergoeden, alleen na een door de Vlaamse Regering erkende ramp. Meld de schade eerst aan je verzekeraar. Bij het Rampenfonds meld je de schade binnen 60 dagen na de schadedatum.
-
-Bron: [Ready.gov: floods](https://www.ready.gov/floods) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Nationaal Crisiscentrum: fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [VMM: tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Bron: [Ready.gov: Floods](https://www.ready.gov/floods) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier)
 
 ## Niet doen
 
-- Niet schuilen in kelders, ondergrondse parkings, tunnels of onderdoorgangen.
-- Niet door stromend water lopen, zwemmen of rijden, en niet rond een afsluiting rijden.
-- Geen elektrisch materiaal aanraken dat onder water staat of stond, en geen ondergelopen ruimte betreden waar nog stroom op kan staan.
-- Geen kaarsen gebruiken als noodverlichting.
-- Geen kraanwater drinken en geen voedsel eten dat met het water in contact kwam, tot het veilig is verklaard.
-- Je auto niet in de garage laten staan.
+- Niet schuilen in een kelder, garage, tunnel of onderdoorgang, en er niets gaan redden.
+- Niet door stromend water lopen, zwemmen of rijden: 30 cm kan een auto meenemen.
+- Niet in een gesloten zolder kruipen.
+- Geen nat elektrisch materiaal aanraken.
+- Geen generator, barbecue of kookvuur in huis, ook niet op de verdieping waar je vastzit: koolstofmonoxide doodt.
+- Niet op de dijk of aan zee gaan kijken.
 
-Bron: [Nationaal Crisiscentrum: pluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [Ready.gov: floods](https://www.ready.gov/floods) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [VMM: tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf)
+Bron: [Nationaal Crisiscentrum: Pluviale overstroming (oppervlaktewater)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/pluviale-overstroming-oppervlaktewater) · [Ready.gov: Floods](https://www.ready.gov/floods) · [Nationaal Crisiscentrum: Kustoverstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/kustoverstroming) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-Vooraf te lezen, of als het internet werkt:
+- Zoek uit hoe hoog het water bij jou kan komen en welke verdieping droog blijft. Is er geen, spreek dan een adres op hoger terrein af en een weg zonder tunnels of lage stukken.
+- Bewaar water, eten, lamp, radio, dekens, touw, fluitje, felle doek en gereedschap voor het dakraam op de hoogste verdieping, niet in de kelder.
+- Leg lege zakken, een schop, een schot voor de deur, laarzen, emmers en aftrekkers klaar.
+- Laat een terugslagklep in de afvoer zetten en maak een stookolietank vast.
+- Hang een hamer met gordelsnijder binnen handbereik van de bestuurder. Kijk na welke ruiten gehard zijn.
 
-- Waterinfo.be: waterstanden, neerslagradar en watertoets (Vlaanderen).
-- hydrometrie.wallonie.be: waterstanden en debieten (Wallonië).
-- KMI: weerwaarschuwingen en de KMI-app.
-- 1722.be: niet-dringende hulp van de brandweer.
-- VMM: brochure en technische fiches over het beschermen van je woning.
-- Vlaams Rampenfonds.
-
-Bron: [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW: hydrométrie](https://hydrometrie.wallonie.be/) · [KMI](https://www.meteo.be/nl/weer/waarschuwingen/uitleg) · [1722](https://www.1722.be/nl/index.html) · [VMM: brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Bron: [Denk vooruit: overstroming](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)

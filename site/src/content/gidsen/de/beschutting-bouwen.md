@@ -7,13 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army TC 3-97.61 Military Mountaineering"
-    url: "https://archive.org/details/military-mountaineering-tc-3-97.61"
+    url: https://archive.org/details/military-mountaineering-tc-3-97.61
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -31,7 +31,16 @@ Ein guter Unterstand hält Sie trocken, hält den Wind ab und hält Ihre Körper
 | 5 | Eine Hütte aus Ästen und Laub | Einige Stunden, nur bei reichlich Material |
 | 6 | Ein Schneegraben oder eine Schneehöhle | Eine bis einige Stunden, Sie werden nass |
 
-Beginnen Sie lange vor der Dunkelheit. Sind Sie nass, müde oder zittert jemand, nehmen Sie das Schnellste, nicht das Beste. Wie Sie den Platz wählen und was in belgischen Wäldern und Naturgebieten verboten ist, steht in [Überleben in der Natur](/de/app/gids/buiten-overleven/). Prüfen Sie auf jeden Fall drei Dinge: nichts, was von oben fallen kann, kein Platz, an den Wasser kommen kann, und windgeschützt.
+Beginnen Sie lange vor der Dunkelheit. Sind Sie nass, müde oder zittert jemand, nehmen Sie das Schnellste, nicht das Beste.
+
+**Den Platz wählen**
+
+- Nichts über Ihnen, was herabfallen kann: keine toten Bäume, losen Äste oder Felsen.
+- Kein Platz, an den Wasser kommen kann: kein Bachbett, keine Schlucht, kein Ufer unter der Hochwasserlinie.
+- Windgeschützt und etwas höher am Hang. In einem Tal sinkt nachts die kalte Luft ab.
+- Eben genug zum Liegen, mit trockenem Material in der Nähe.
+- Abseits von Insektennestern, hohem Gras mit Zecken und stacheligen oder giftigen Pflanzen.
+- An einer offenen Stelle, an der Sie Signale geben können.
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -39,7 +48,14 @@ Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 <svg viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Drei Aufbauten einer Plane. A: schräge Plane, die niedrige Seite zum Wind. B: Dachzelt mit First in der Mitte und zwei schrägen Seiten. C: zwei Lagen übereinander mit einer Luftschicht dazwischen, gegen die Sonne." style="display:block;width:100%;max-width:32rem;height:auto"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 170H210" stroke-width="1.5"/><path d="M175 170V40" stroke-width="7" stroke-opacity=".5"/><path d="M48 166L175 62" stroke-width="5"/><path d="M8 110h34m-9 -7l9 7l-9 7"/><circle cx="95" cy="159" r="6" stroke-width="2"/><path d="M104 161h58" stroke-width="8" stroke-opacity=".5"/><text x="110" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">A</text><path d="M240 170H440" stroke-width="1.5"/><path d="M268 160L340 62L412 160" stroke-width="5"/><path d="M268 160l-16 12m160 -12l16 12"/><circle cx="340" cy="62" r="5" fill="currentColor"/><circle cx="306" cy="159" r="6" stroke-width="2"/><path d="M315 161h58" stroke-width="8" stroke-opacity=".5"/><text x="340" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">B</text><path d="M470 170H670" stroke-width="1.5"/><path d="M490 170V62M650 170V62" stroke-width="7" stroke-opacity=".5"/><path d="M480 62H660" stroke-width="5"/><path d="M490 92H650" stroke-width="5"/><path d="M570 66v22m-5 -17l5 -5l5 5m-10 12l5 5l5 -5" stroke-width="1.5"/><circle cx="570" cy="22" r="10"/><circle cx="535" cy="159" r="6" stroke-width="2"/><path d="M544 161h58" stroke-width="8" stroke-opacity=".5"/><text x="570" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">C</text></g></svg>
 
-**A. Schräge Plane.** Für Wind aus einer Richtung und um an einem Feuer zu sitzen. Die niedrige Seite zeigt zum Wind, die offene Seite von ihm weg. Die Schritte stehen in [Überleben in der Natur](/de/app/gids/buiten-overleven/).
+**A. Schräge Plane.** Für Wind aus einer Richtung und um an einem Feuer zu sitzen. Die niedrige Seite zeigt zum Wind, die offene Seite von ihm weg.
+
+1. Wählen Sie zwei Bäume oder Pfähle im Abstand von 2 bis 3 Metern.
+2. Spannen Sie ein Seil auf Hüfthöhe zwischen die Bäume oder binden Sie die Ecken der Plane an die Bäume.
+3. Führen Sie die Plane schräg zum Boden, mit der Rückseite zum Wind, und befestigen Sie sie mit spitzen Stöcken durch die Ösen.
+4. Binden Sie an jedes Seil dicht an der Plane ein etwa 10 cm langes Stöckchen. So läuft kein Regenwasser am Seil entlang nach innen.
+5. Erwarten Sie Regen oder bleiben Sie länger, stellen Sie eine Stütze in die Mitte.
+6. Legen Sie Äste oder Ihren Rucksack an die Seiten.
 
 **B. Dachzelt.** Für Regen und drehenden Wind, und die beste Wahl für eine Nacht.
 
@@ -78,7 +94,15 @@ Quelle: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details
 
 ## Eine Hütte aus Ästen
 
-Die Bauschritte stehen in [Überleben in der Natur](/de/app/gids/buiten-overleven/). Das unterscheidet eine warme von einer kalten Hütte:
+1. Legen Sie eine lange Firststange mit einem Ende auf eine stabile Stütze (einen Baumstumpf, eine Gabel aus zwei kurzen Stöcken) oder binden Sie sie in Hüfthöhe an einen Baum.
+2. Stellen Sie große Äste schräg an beide Seiten der Firststange, wie Rippen eines Keils. Breit genug für Ihren Körper, steil genug, damit Wasser abläuft.
+3. Legen Sie feinere Äste quer über die Rippen, wie ein Gitter.
+4. Bedecken Sie alles mit trockenem, leichtem und weichem Material (Blätter, Gras, Kiefernnadeln), **mindestens 1 Meter dick**. Je dicker, desto besser.
+5. Legen Sie innen eine Schicht von **30 cm** Isoliermaterial aus.
+6. Legen Sie am Eingang einen Haufen Material bereit, den Sie zu sich heranziehen können, um die Öffnung zu schließen.
+7. Legen Sie zum Schluss Äste darauf, damit der Wind das Material nicht wegweht.
+
+**Das unterscheidet eine warme von einer kalten Hütte:**
 
 - **Größe.** Legen Sie sich auf den Boden und zeichnen Sie Ihren Umriss nach, mit einer Handbreit extra ringsum. Größer bauen heißt kalt schlafen.
 - **Festigkeit.** Hängen Sie sich an die Firststange, bevor Sie weiterbauen. Bewegt sie sich, beginnen Sie von vorn.
@@ -141,7 +165,7 @@ Quelle: [US National Weather Service: Caught in a Winter Storm](https://www.weat
 
 **Luft.** Jeder geschlossene Unterstand braucht zwei Öffnungen: eine niedrige, durch die Luft hereinkommt, und eine hohe, durch die sie entweicht. Das verhindert auch, dass alles durch Kondenswasser nass wird. Löschen Sie jede Flamme, bevor Sie schlafen. Kopfschmerzen, Benommenheit oder Übelkeit: sofort ins Freie, auch wenn es kalt ist.
 
-**Mit Feuer.** Nur draußen, vor der offenen Seite, und nie unter einer Kunststoffplane: Funken schmelzen Löcher hinein, und sie kann Feuer fangen. Die Abstände stehen in [Feuer machen](/de/app/gids/vuur-maken/).
+**Mit Feuer.** Nur draußen, vor der offenen Seite, und nie unter einer Kunststoffplane: Funken schmelzen Löcher hinein, und sie kann Feuer fangen. Die Abstände stehen in [Feuer machen, unterhalten und löschen](/de/app/gids/vuur-maken/).
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

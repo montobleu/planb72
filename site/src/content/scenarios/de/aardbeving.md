@@ -1,211 +1,137 @@
 ---
 titel: Erdbeben
 volgorde: 12
-kort: "Der Boden bebt. In Belgien sind schwere Erdbeben selten, sie können aber Schäden verursachen."
+kort: "Der Boden bebt oder ein Gebäude ist eingestürzt: Deckung suchen, Gas und Nachbeben, unter Trümmern eingeschlossen sein und wie es weitergeht, wenn das Haus nicht mehr sicher ist."
 stappen:
-  - "Drinnen: Gehen Sie unter einem stabilen Tisch, Schreibtisch oder Bett in Deckung und halten Sie sich fest, bis das Beben aufhört. Gibt es kein stabiles Möbelstück, setzen Sie sich an einer Innenwand auf den Boden und schützen Sie Kopf und Nacken mit den Armen."
-  - "Halten Sie sich von Fenstern, Spiegeln, Schränken und Gegenständen fern, die herunterfallen können."
-  - "Draußen: Gehen Sie auf eine freie Fläche, weg von Gebäuden, Bäumen, Masten, Leitungen und Brücken."
-  - "Im Auto: Halten Sie an einer sicheren Stelle an, ohne die Straße zu blockieren, und bleiben Sie im Fahrzeug."
-  - "Nach dem Beben: Rechnen Sie mit Nachbeben. Nehmen Sie die Treppe, nie den Aufzug. Zünden Sie kein Feuer an. Hören Sie Radio, um Anweisungen zu erhalten."
-  - "Riechen Sie Gas: Drehen Sie die Zufuhr ab, öffnen Sie Fenster und Türen, gehen Sie nach draußen und benachrichtigen Sie die Rettungsdienste."
-  - "Helfen Sie Verletzten, wenn Sie können. Rufen Sie die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
+  - "Kriechen Sie unter einen stabilen Tisch und halten Sie sich fest, bis das Beben aufhört. Kein Tisch: Setzen Sie sich an eine Innenwand und schützen Sie Kopf und Nacken."
+  - "Draußen: Gehen Sie auf eine freie Fläche, weg von Fassaden, Bäumen, Kabeln und Brücken."
+  - "Ziehen Sie Schuhe an, sehen Sie nach, wer verletzt ist, und zünden Sie nichts an."
+  - "Riechen Sie Gas oder ist das Gebäude beschädigt, gehen Sie über die Treppe hinaus und bleiben Sie weg."
+  - "Rechnen Sie mit Nachbeben und suchen Sie dann erneut Deckung."
+  - "Unter Trümmern: Bewegen Sie sich wenig, bedecken Sie den Mund und klopfen Sie an ein Rohr oder eine Wand."
+  - "Helfen Sie Verletzten und rufen Sie 112 an. Geht das nicht, schicken Sie jemanden zu Fuß um Hilfe."
 niet:
-  - "Benutzen Sie keinen Aufzug, um ein Gebäude zu verlassen."
-  - "Holen Sie Kinder nicht von der Schule ab."
-  - "Betreten Sie ein beschädigtes Gebäude nicht wieder."
+  - "Nicht während des Bebens nach draußen rennen."
+  - "Keinen Aufzug benutzen."
+  - "Kein Feuer und keine Flamme anzünden."
+  - "Nicht in ein beschädigtes Gebäude zurückgehen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Erdbeben"
     url: https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben
   - naam: "Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben"
     url: https://seismologie.be/de/haufig-gestellte-fragen
-  - naam: "Königliche Sternwarte von Belgien: Seismologie"
-    url: https://seismologie.be/de
+  - naam: "Ready.gov: Earthquakes"
+    url: https://www.ready.gov/earthquakes
+  - naam: "Ready.gov: Explosions"
+    url: https://www.ready.gov/explosions
+  - naam: "Nationales Krisenzentrum: Explosion explosiver Stoffe"
+    url: https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/detonation-explosionsfaehiger-stoffe
   - naam: "Nationales Krisenzentrum: evakuieren"
     url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
   - naam: "Nationales Krisenzentrum: Notfallpaket für zu Hause"
     url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "Ready.gov: Earthquakes"
-    url: https://www.ready.gov/earthquakes
-  - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
-    url: https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
-  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Erkennen
+## Was ausfällt
 
-Bei einem Erdbeben bebt oder zittert der Boden. Nach dem ersten Stoß können Nachbeben folgen, manchmal viel später.
+- **Ihr Haus.** Wände, Schornstein und Treppe können geschwächt sein. Nachbeben können den Rest erledigen, manchmal Tage später.
+- **Gas, Wasser und Strom.** Leitungen brechen. Gas tritt aus und kann explodieren.
+- **Hilfe.** Alle brauchen gleichzeitig Hilfe. In den ersten Stunden helfen Sie sich mit den Nachbarn selbst.
 
-**Erdbeben in Belgien.** Belgien liegt in einer sogenannten stabilen Zone. Dennoch haben größere Erdbeben hier in der Vergangenheit Schäden verursacht. Beispiele sind die Beben von 1382 und 1449 in der Nordsee, 1580 im Ärmelkanal, 1692 in Verviers, 1756 in Düren (Deutschland), 1938 in Zulzeke-Nukerke und 1992 in Roermond (Niederlande). Im Durchschnitt tritt in Belgien etwa einmal alle 40 Jahre ein Beben der Magnitude 5 oder mehr auf, und etwa einmal alle 315 Jahre ein Beben der Magnitude 6 oder mehr.
+Quelle: [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben](https://seismologie.be/de/haufig-gestellte-fragen) · [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes)
 
-**Die größte Gefahr** sind Schäden an Gebäuden oder deren Einsturz. Auch herabfallende Gegenstände, Glas, Gaslecks, beschädigte Elektrik und Brand sind ein Risiko. Die belgische Risikoanalyse hält ein schweres Erdbeben für wenig wahrscheinlich.
+## Erste Stunden
 
-Die Königliche Sternwarte überwacht die seismische Aktivität ständig und benachrichtigt die zuständigen Dienste, wenn ein Beben gespürt wird. Gemeinde, Provinz oder das Nationale Krisenzentrum arbeiten dann mit ihren allgemeinen Notfallplänen.
+**Während es bebt**
 
-Quelle: [Königliche Sternwarte: FAQ](https://seismologie.be/de/haufig-gestellte-fragen) · [Königliche Sternwarte](https://seismologie.be/de) · [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben)
+1. Gehen Sie auf Hände und Knie und kriechen Sie unter einen stabilen Tisch oder Schreibtisch. Halten Sie sich fest und bewegen Sie sich mit.
+2. Kein Tisch? Setzen Sie sich an eine Innenwand, weg von Fenstern und Schränken, und schützen Sie Kopf und Nacken mit beiden Armen.
+3. Im Bett: Drehen Sie sich auf den Bauch und legen Sie das Kissen über Kopf und Nacken.
+4. Stellen Sie sich nicht in einen Türrahmen. Laufen Sie nur hinaus, wenn der Ausgang ganz nah und sicher ist: Fassaden und Ziegel fallen herunter.
+5. Draußen: Gehen Sie auf eine freie Fläche, weg von Gebäuden, Bäumen und Kabeln, und gehen Sie tief.
+6. Im Auto: Halten Sie weg von Brücken und Gebäuden, ziehen Sie die Handbremse und bleiben Sie sitzen.
 
-## Vorbereiten
+**Das Beben hört auf**
 
-**Im Haus.**
+1. Ziehen Sie Schuhe an, bevor Sie einen Schritt tun: Es liegt Glas herum. Sehen Sie nach, ob Sie und die anderen verletzt sind.
+2. Zünden Sie nichts an und berühren Sie keinen Schalter, bis Sie sicher sind, dass kein Gas austritt.
+3. Riechen Sie Gas: Drehen Sie den Haupthahn zu, wenn er direkt erreichbar ist, öffnen Sie Türen und gehen Sie hinaus. Siehe [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
+4. Ist das Gebäude beschädigt, nehmen Sie Jacke, Wasser, Medikamente und Telefon mit und gehen Sie über die Treppe hinaus. Prüfen Sie jede Stufe und bleiben Sie an der Wandseite. Nehmen Sie nie den Aufzug.
+5. Bleiben Sie draußen auf einer freien Fläche, weiter von der Fassade entfernt, als das Gebäude hoch ist. Gehen Sie nicht zurück hinein.
+6. Spüren Sie ein Nachbeben, suchen Sie sofort wieder Deckung.
+7. Sind Sie am Meer, gehen Sie sofort auf höheres Gelände und bleiben Sie dort.
 
-- Befestigen Sie schwere Möbel an der Wand, damit sie nicht umkippen können: Bücherregale, Schränke, Kühlschrank, Boiler, Fernseher.
-- Hängen Sie Spiegel und Bilderrahmen sicher auf.
-- Hängen Sie keine schweren Gegenstände über Ihr Bett.
-- Stellen Sie schwere und zerbrechliche Dinge auf niedrige Regalböden.
-- Wissen Sie, wo Sie Gas, Wasser und Strom abstellen.
-- Prüfen Sie, ob Ihre Wohnung in einer Risikozone liegt. Bei einem Neubau: Wenden Sie den Eurocode 8 an, angepasst an Ihre Region. Diese europäische Norm gilt seit 2011 und legt fest, wie Gebäude Erdbeben standhalten müssen.
+Quelle: [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben](https://seismologie.be/de/haufig-gestellte-fragen) · [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben)
 
-**Mit Ihrer Familie.**
+**Unter Trümmern eingeschlossen**
 
-- Vereinbaren Sie, wie Sie sich schützen, wo Sie sich treffen und wie Sie einander wiederfinden, auch wenn Sie einander nicht erreichen können.
-- Üben Sie gemeinsam, wie man in Deckung geht. Nehmen Sie an Übungen teil oder verfolgen Sie sie.
-- Kennen Sie die offiziellen Risikoinformationen und die Sicherheitsanweisungen.
+1. Bewegen Sie sich so wenig wie möglich und wirbeln Sie keinen Staub auf. Bedecken Sie Nase und Mund mit Kleidung.
+2. Klopfen Sie an ein Rohr oder eine Wand oder pfeifen Sie. Klopfen Sie ein paarmal, hören Sie dann hin und beginnen Sie erneut, wenn Sie Stimmen hören.
+3. Rufen Sie nur als letztes Mittel: Dabei atmen Sie viel Staub ein.
+4. Leuchten Sie mit einer Lampe, wenn Sie Licht oder Stimmen bemerken. Benutzen Sie kein Streichholz oder Feuerzeug: Es kann Gas da sein.
+5. Schicken Sie eine kurze Nachricht mit Ihrem Standort und versuchen Sie 112. Schalten Sie das Telefon danach aus und später kurz wieder ein.
+6. Halten Sie Wärme: Ziehen Sie Kleidung und freie Stoffe um sich.
 
-**Notfallpaket.** Halten Sie ein Paket bereit mit einem batteriebetriebenen Radio, einer Taschenlampe, Trinkwasser, persönlichen Dokumenten, notwendigen Medikamenten, Decken, Ersatzkleidung, Konserven, einem Erste-Hilfe-Kasten und einer Pfeife, um Hilfe zu rufen. Sorgen Sie dafür, dass Sie mindestens 3 Tage selbst zurechtkommen.
+**Jemand anderes ist eingeschlossen**
 
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte: FAQ](https://seismologie.be/de/haufig-gestellte-fragen) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: digitale Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur)
+1. Rufen Sie, seien Sie still und hören Sie hin. Merken Sie sich die Stelle und markieren Sie sie.
+2. Schicken Sie jemanden um Hilfe: 112 oder zu Fuß zur Feuerwehr.
+3. Entfernen Sie nur lose, leichte Trümmer, die Sie ohne Kraft anheben können. Ziehen Sie nie an einem Balken oder einer Platte, die etwas stützt: Alles kann verrutschen.
+4. Kriechen Sie nicht in einen Hohlraum. Ein Nachbeben schließt ihn.
+5. Sprechen Sie weiter mit der eingeschlossenen Person. Ist ein Arm oder Bein eingeklemmt, lesen Sie zuerst [Einklemmung und Verletzungen durch eine Explosion](/de/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
-## Während
+Quelle: [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: Explosion explosiver Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/detonation-explosionsfaehiger-stoffe)
 
-Schützen Sie sich sofort.
+## Erste Tage
 
-### Zu Hause
+- **Schlafen Sie nicht in einem beschädigten Haus.** Risse durch die Wand, eine schiefe Fassade, klemmende Türen oder ein lockerer Schornstein: Bleiben Sie draußen. Siehe [Notreparaturen am Haus](/de/app/gids/noodherstellingen-woning/) und [Einen Unterstand bauen](/de/app/gids/beschutting-bouwen/).
+- **Gas und Strom** bleiben aus, bis Leitungen und Geräte geprüft sind.
+- **Heizen Sie nicht** mit einem Ofen, dessen Schornstein beschädigt ist: Kohlenmonoxid kann ins Haus gelangen.
+- **Wasser.** Nutzen Sie Ihren Vorrat. Kommt noch Wasser aus dem Hahn, füllen Sie alles und kochen Sie es mindestens 5 Minuten ab: Gebrochene Leitungen können Schmutzwasser ansaugen.
+- **Aufräumen.** Tragen Sie dicke Schuhe, Handschuhe und Maske. Heben Sie schwere Trümmer zu mehreren. Kinder helfen nicht mit.
+- **Sehen Sie nach den Nachbarn** und machen Sie gemeinsam eine Liste, wer da ist und wer fehlt: [Vermisst und wiederfinden](/de/app/gids/vermist-en-herenigen/).
 
-**Beste Wahl: Deckung unter einem stabilen Möbelstück.**
+Quelle: [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben](https://seismologie.be/de/haufig-gestellte-fragen)
 
-1. Gehen Sie auf Hände und Knie.
-2. Kriechen Sie unter einen stabilen Tisch, einen Schreibtisch oder ein Bett.
-3. Schützen Sie Kopf und Nacken mit einem Arm und einer Hand.
-4. Halten Sie sich mit der anderen Hand am Möbelstück fest. Bewegt es sich, bewegen Sie sich mit.
-5. Bleiben Sie so, bis das Beben aufhört.
+## Länger als drei Tage
 
-**Kein stabiles Möbelstück in der Nähe.** Setzen oder hocken Sie sich an eine Innenwand, weg von Fenstern. Beugen Sie sich nach vorn, um Ihren Oberkörper zu schützen, und halten Sie Kopf und Nacken mit beiden Armen fest. Auch eine tragende Wand oder eine Säule ist ein Schutzort.
+- Suchen Sie eine unbeschädigte Unterkunft: Familie, Nachbarn oder eine Notunterkunft. Siehe [Evakuieren](/de/app/gids/evacuatie/) und [Auf der Flucht und in der Unterkunft](/de/app/gids/op-de-vlucht-en-in-de-opvang/).
+- Holen Sie erst Sachen aus dem Haus, wenn jemand mit Bauverstand es angesehen hat. Gehen Sie zu zweit, bei Tag, kurz, und lassen Sie jemanden draußen warten.
+- Halten Sie Ihr Bett von Schränken und Fenstern fern, solange Nachbeben kommen.
+- Kein Strom, Wasser oder keine Toilette: siehe [Stromausfall](/de/app/wat-nu/stroomuitval/), [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/) und [Hygiene und Sanitär ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/).
 
-**Liegen Sie im Bett.** Drehen Sie sich auf den Bauch und bedecken Sie Kopf und Nacken mit einem Kissen.
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben](https://seismologie.be/de/haufig-gestellte-fragen)
 
-**Sind Sie nahe an einem Ausgang.** Ist der Ausgang ganz nah und der Weg nach draußen sicher, gehen Sie auf eine freie Fläche, weg von Gebäuden. Im Zweifel bleiben Sie, wo Sie sind, und gehen in Deckung.
-
-**Immer.**
-
-- Halten Sie sich von Fenstern, Spiegeln und Glas fern.
-- Stellen Sie sich nicht in einen Türrahmen.
-- Zünden Sie kein Feuer an.
-- Hören Sie danach Radio, um Anweisungen zu erhalten.
-
-### Draußen oder unterwegs
-
-- Bleiben Sie draußen. Gehen Sie auf eine freie Fläche.
-- Halten Sie sich fern von Gebäuden, Bäumen, Straßenlaternen, Stromleitungen und allem, was einstürzen kann, wie Brücken, Gesimsen und Dächern.
-- Sind Sie an einem öffentlichen Ort, suchen Sie Schutz an einer Stelle, an der Sie nicht in eine Menschenmenge geraten.
-- Gehen Sie in die Hocke, schützen Sie Ihren Kopf und halten Sie das durch, bis das Beben aufhört.
-- Sind Sie an der Küste, entfernen Sie sich so weit wie möglich vom Meer auf höher gelegenes Gelände. Bleiben Sie auch lange nach dem Beben von der Küste fern. Die meisten Tsunamis entstehen durch Beben unter dem Meeresboden.
-
-### Im Auto
-
-- Halten Sie an einer sicheren Stelle an, ohne die Straße zu blockieren. Lassen Sie Platz für die Rettungsdienste.
-- Ziehen Sie die Handbremse an.
-- Bleiben Sie im Fahrzeug, bis das Beben aufhört.
-- Hören Sie Radio.
-- Liegen Stromleitungen auf dem Fahrzeug, bleiben Sie drinnen und warten Sie auf die Rettungsdienste.
-
-### Bei der Arbeit oder in der Schule
-
-- Gehen Sie auf dieselbe Weise wie zu Hause in Deckung: unter einem stabilen Schreibtisch oder einem stabilen Tisch, oder an einer Innenwand.
-- Halten Sie die Personen, für die Sie verantwortlich sind, auf dem Laufenden.
-- Benutzen Sie nie den Aufzug, um das Gebäude zu verlassen. Nehmen Sie die Treppe.
-- Üben Sie vorher mit Kollegen, wie Sie sich schützen.
-
-### Kinder
-
-- Holen Sie Kinder nicht von der Schule ab. Die Schule kümmert sich um sie.
-- Bringen Sie Kindern vorher bei, wie sie sich unter einem Tisch schützen und festhalten.
-- Kinder helfen nach dem Beben nicht beim Aufräumen.
-
-### Schutzbedürftige Personen
+## Wer zusätzliche Hilfe braucht
 
 - **Mit einem Gehstock:** Gehen Sie in die Hocke und suchen Sie Deckung, oder setzen Sie sich auf einen Stuhl oder ein Bett und bedecken Sie Kopf und Nacken mit beiden Händen. Behalten Sie den Stock bei sich.
 - **Mit einem Rollator:** Stellen Sie die Räder fest, wenn das möglich ist, setzen Sie sich vorsichtig so tief wie möglich, bedecken Sie Kopf und Nacken und halten Sie sich fest.
 - **Im Rollstuhl:** Stellen Sie die Räder fest, bedecken Sie Kopf und Nacken und halten Sie sich fest.
 - Helfen Sie nach dem Beben Ihren Nachbarn, vor allem älteren Menschen und Menschen mit einer Behinderung, wenn Sie das sicher tun können.
-- Menschen mit Asthma, Lungenkrankheiten oder einer geschwächten Abwehr gehen besser nicht in Gebäude mit Lecks oder sichtbarem Schimmel.
 
-### Haustiere und Tiere
+- **Tiere** verstecken sich und können beißen. Schützen Sie zuerst sich selbst und lassen Sie sie danach ruhig zu Ihnen kommen. Nehmen Sie sie mit, wenn Sie gehen.
 
-- Schützen Sie zuerst sich selbst. Ihre eigene Sicherheit geht vor.
-- Müssen Sie nach dem Beben Ihre Wohnung verlassen, nehmen Sie Ihr Haustier mit, wenn das möglich ist. In einem Aufnahmezentrum sind kleine Haustiere manchmal erlaubt. Befolgen Sie die offiziellen Anweisungen.
-- Muss Ihr Tier zurückbleiben, lassen Sie Wasser und Futter für mindestens 24 Stunden da und sagen Sie den Rettungsdiensten, wie viele Tiere es sind und wo sie sich verstecken.
-
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte: FAQ](https://seismologie.be/de/haufig-gestellte-fragen) · [Ready.gov](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
-
-## Danach
-
-**Erste Minuten.**
-
-- Rechnen Sie mit Nachbeben. Spüren Sie eines, gehen Sie wieder in Deckung und halten Sie sich fest.
-- Prüfen Sie, ob Sie selbst verletzt sind. Helfen Sie anderen, wenn Sie können.
-- Rufen Sie bei Verletzten die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist). Siehe auch die Erste-Hilfe-Karten.
-- Zünden Sie kein Feuer an, rauchen Sie nicht und vermeiden Sie Funken.
-- Ist das Gebäude beschädigt, gehen Sie nach draußen und weg vom Gebäude. Gehen Sie nicht wieder hinein.
-- Nehmen Sie immer die Treppe, nie den Aufzug.
-
-**Sind Sie unter Trümmern eingeschlossen.**
-
-- Klopfen Sie an ein Rohr oder eine Wand, damit die Helfer Sie finden. Funktioniert das Netz, schicken Sie auch eine SMS.
-- Bedecken Sie Ihren Mund mit Ihrer Kleidung gegen Staub.
-- Benutzen Sie eine Pfeife, statt zu rufen.
-
-**Gas, Wasser und Strom.**
-
-- Leitungen können beschädigt sein. Kontrollieren Sie Gas, Wasser und Strom.
-- Riechen Sie ein Leck: Drehen Sie die Zufuhr ab, öffnen Sie Türen und Fenster, verlassen Sie das Gebäude und benachrichtigen Sie die Behörden.
-- Können Sie nach Hause zurück, stellen Sie Gas und Strom ab, um Lecks zu vermeiden.
-- Lassen Sie den Schornstein prüfen. Ein beschädigter Schornstein kann Kohlenmonoxid (CO) ins Haus gelangen lassen.
-
-**Ihre Wohnung.**
-
-- Prüfen Sie Ihre Wohnung auf Schäden an der Bausubstanz. Erscheint sie unsicher, gehen Sie nicht hinein und fragen Sie einen Fachmann um Rat, etwa die Feuerwehr oder einen Bauingenieur.
-- Fotografieren Sie die Schäden für Ihre Versicherung.
-- Tragen Sie beim Aufräumen Schutzkleidung und feste Schuhe. Bewegen Sie schweren Schutt nicht allein. Tragen Sie bei Schimmel eine Atemschutzmaske.
-
-**Kommunikation.**
-
-- Hören Sie Radio und befolgen Sie die Anweisungen der Behörden. Fällt der Strom aus, benutzen Sie ein batteriebetriebenes Radio oder das Autoradio. Achten Sie auch auf Lautsprecherwagen der Polizei.
-- Telefonieren Sie nur im echten Notfall. Funktioniert das Netz, schicken Sie lieber eine SMS: Das funktioniert oft besser und schont Ihren Akku.
-- Melden Sie gefährliche Situationen den Behörden.
-- Bieten Sie den Rettungsdiensten Ihre Hilfe an.
-- Können Sie nicht nach Hause: Bei größeren Notsituationen richtet die Gemeinde oder Provinz ein Aufnahmezentrum ein, zum Beispiel eine Sporthalle oder einen Festsaal. Dort gibt eine Kontaktperson vor Ort Informationen.
-- Haben Sie das Beben gespürt, füllen Sie die Umfrage auf seismologie.be aus, sobald das Internet funktioniert. Das hilft den Rettungsdiensten.
-
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Königliche Sternwarte: FAQ](https://seismologie.be/de/haufig-gestellte-fragen) · [Ready.gov](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Quelle: [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
 
 ## Nicht tun
 
-- Laufen Sie während des Bebens nicht in Panik nach draußen, wenn der Weg nicht sicher ist.
-- Stellen Sie sich nicht in einen Türrahmen.
-- Benutzen Sie keinen Aufzug.
-- Zünden Sie nach dem Beben kein Feuer, keine Kerze und keine Zigarette an.
-- Betreten Sie ein beschädigtes Gebäude nicht wieder.
-- Holen Sie Kinder nicht von der Schule ab.
-- Telefonieren Sie nicht ohne Notwendigkeit.
-- Fahren Sie nach einem schweren Beben nicht an die Küste.
+- Nicht während des Bebens nach draußen rennen.
+- Keinen Aufzug benutzen.
+- Kein Feuer, keine Kerze oder Zigarette anzünden.
+- Nicht in ein beschädigtes Gebäude zurückgehen, auch nicht für Sachen oder Tiere.
+- Keine schweren Trümmer wegziehen.
 
-Quelle: [Königliche Sternwarte: FAQ](https://seismologie.be/de/haufig-gestellte-fragen) · [Ready.gov](https://www.ready.gov/earthquakes)
+Quelle: [Königliche Sternwarte von Belgien: häufig gestellte Fragen zu Erdbeben](https://seismologie.be/de/haufig-gestellte-fragen) · [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Ready.gov: Explosions](https://www.ready.gov/explosions)
 
-## Mehr Informationen
+## Vorbereiten
 
-Vorab zu lesen, oder wenn das Internet funktioniert:
+- Schrauben Sie Schränke, Boiler und Fernseher an der Wand fest. Hängen Sie nichts Schweres über das Bett und stellen Sie Schweres nach unten.
+- Legen Sie Schuhe, Lampe und Pfeife neben das Bett.
+- Wissen Sie, wo Sie Gas, Wasser und Strom abstellen, und hängen Sie den Schlüssel dazu.
+- Vereinbaren Sie eine freie Fläche, auf der Sie sich draußen wiederfinden.
 
-- Aktuelle Beben und die Umfrage "Haben Sie ein Erdbeben gespürt?": [seismologie.be](https://seismologie.be/de)
-- Risiko und Empfehlungen: [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben)
-- Siehe auch die Karten **Gasleck** und **Brand** sowie die Erste-Hilfe-Karten.
-
-Quelle: [Königliche Sternwarte](https://seismologie.be/de)
+Quelle: [Nationales Krisenzentrum: Erdbeben](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/erdbeben) · [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [Nationales Krisenzentrum: Ein Notfallpaket für zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)

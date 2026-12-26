@@ -7,15 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "NIOSH: Heat Stress Recommendations"
-    url: "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html"
+    url: https://www.cdc.gov/niosh/heat-stress/recommendations/index.html
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
-  - naam: "US National Weather Service: Dust Storms"
-    url: "https://www.weather.gov/safety/wind-dust-storm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
 ---
 
 ## Eerst dit
@@ -28,9 +26,23 @@ In grote hitte bepaalt water hoe lang je het volhoudt, en bepaalt je gedrag hoev
 4. **Beslis:** blijven of gaan. Weet iemand waar je bent, blijf dan bij je voertuig of kamp. Dat wordt sneller gevonden dan een mens te voet, en het geeft schaduw.
 5. **Maak je zichtbaar** met een groot, afstekend teken. Zie [Signalen en noodcodes](/app/gids/signalen-en-noodcodes/).
 
-Voor hitte in huis, zie [Warmte en koelte](/app/gids/warmte-en-koelte/).
+Voor hitte in huis, zie [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/).
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+
+## Hitteziekte: op tijd zien
+
+Let op elkaar. Wie zelf een hitteziekte krijgt, merkt het vaak als laatste. Spreek af dat je elk uur naar elkaar kijkt.
+
+| Teken | Wat het is | Wat je doet |
+| --- | --- | --- |
+| Kramp in benen, armen of buik | Hittekramp | Stoppen, schaduw, drinken, zout eten, spier zacht rekken |
+| Hoofdpijn, duizelig, bleek, klam, misselijk | Uitputting door hitte | Stoppen, schaduw, kleren los, nat maken en wapperen, kleine slokken |
+| **Verward, wankelen, vreemd gedrag, stuipen, bewusteloos** | **Hitteslag: levensgevaar** | **Meteen koelen** en 112 bellen |
+
+Bij hitteslag telt elke minuut. Leg de persoon in de schaduw en maak hem nat met alles wat je hebt, ook met vuil of brak water, en wapper. Geef niets te drinken aan wie verward of bewusteloos is. Lukt bellen niet, stuur dan iemand om hulp en blijf koelen. De volledige stappen staan in [Oververhitting en hitteslag](/app/eerste-hulp/11-oververhitting-en-hitteslag/).
+
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)
 
 ## Water: drinken, niet sparen
 
@@ -126,51 +138,15 @@ Graaf in de koelte. Wordt het zand vochtig, wacht dan tot het water in de put si
 
 **Zonneput.** Een kuil van 1 m breed en 60 cm diep met een beker onderin en een doorzichtig zeil erover, met een steen in het midden. Hij levert weinig: je hebt er drie of meer nodig voor één persoon, en het graven kost vaak meer water dan je wint. Doe dit alleen als je lang blijft.
 
-Zuiver water uit de grond altijd: zie [Water](/app/gids/water/). Heb je niets om te zuiveren en geen ander water, dan is uitdroging het grotere gevaar.
+Zuiver water uit de grond altijd: zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/). Heb je niets om te zuiveren en geen ander water, dan is uitdroging het grotere gevaar.
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Zandstorm en stofstorm
-
-Je ziet hem vaak aankomen als een bruine muur. Het grootste gevaar is dat je verdwaalt of aangereden wordt.
-
-**Te voet**
-
-1. Zoek beschutting achter een rots, muur of voertuig, aan de kant uit de wind. Niet in een droge bedding.
-2. Bescherm je ogen met een bril en je mond en neus met een doek, liefst vochtig.
-3. **Duid je looprichting aan** met een pijl van stenen of een stok, voor je niets meer ziet.
-4. Ga liggen met je rug naar de wind en wacht. Blijf bij elkaar, met een touw of hand in hand.
-5. Loop pas verder als je weer ver kunt zien.
-
-**In de auto**
-
-1. Rij niet in de stofwolk. Kun je nog weg, keer dan om.
-2. Rij zo ver mogelijk **van de weg af** en stop.
-3. Doe **alle lichten uit**, trek de handrem aan en haal je voet van de rem. Anders rijden anderen op je lichten af.
-4. Sluit ramen en luchtroosters. Blijf zitten tot het voorbij is.
-
-Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Dust Storms](https://www.weather.gov/safety/wind-dust-storm)
 
 ## Dieren en andere gevaren
 
 - Steek nooit je hand of voet waar je niet kunt kijken. Klop schoenen, kleren en slaapzak uit voor je ze aantrekt.
 - Loop nooit blootsvoets en gebruik 's nachts een lamp.
-- Mijd ruïnes, grotten en houtstapels als slaapplaats: daar zitten slangen, spinnen en schorpioenen.
 - Bij een beet: zie [Gevaren in de natuur](/app/gids/gevaren-in-de-natuur/).
 - In droogte volstaat een vonk. Maak geen open vuur in dor gras en parkeer niet op hoog, droog gras.
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Hitteziekte: op tijd zien
-
-Let op elkaar. Wie zelf een hitteziekte krijgt, merkt het vaak als laatste. Spreek af dat je elk uur naar elkaar kijkt.
-
-| Teken | Wat het is | Wat je doet |
-| --- | --- | --- |
-| Kramp in benen, armen of buik | Hittekramp | Stoppen, schaduw, drinken, zout eten, spier zacht rekken |
-| Hoofdpijn, duizelig, bleek, klam, misselijk | Uitputting door hitte | Stoppen, schaduw, kleren los, nat maken en wapperen, kleine slokken |
-| **Verward, wankelen, vreemd gedrag, stuipen, bewusteloos** | **Hitteslag: levensgevaar** | **Meteen koelen** en 112 bellen |
-
-Bij hitteslag telt elke minuut. Leg de persoon in de schaduw en maak hem nat met alles wat je hebt, ook met vuil of brak water, en wapper. Geef niets te drinken aan wie verward of bewusteloos is. Lukt bellen niet, stuur dan iemand om hulp en blijf koelen. De volledige stappen staan in [Oververhitting en hitteslag](/app/eerste-hulp/11-oververhitting-en-hitteslag/).
-
-Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)

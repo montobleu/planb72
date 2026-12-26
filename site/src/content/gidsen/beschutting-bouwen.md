@@ -7,13 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army TC 3-97.61 Military Mountaineering"
-    url: "https://archive.org/details/military-mountaineering-tc-3-97.61"
+    url: https://archive.org/details/military-mountaineering-tc-3-97.61
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
 ---
 
 ## Wat beschutting moet doen
@@ -29,7 +29,16 @@ Een goed onderkomen houdt je droog, houdt de wind weg en houdt de warmte van je 
 | 5 | Een hut van takken en bladeren | Enkele uren, alleen als er veel materiaal ligt |
 | 6 | Een sneeuwgeul of sneeuwhol | Een tot enkele uren, je wordt nat |
 
-Begin ruim voor het donker. Ben je nat, moe of rilt iemand, kies dan het snelste, niet het beste. Hoe je de plek kiest en wat in Belgische bossen en natuurgebieden verboden is, staat in [Overleven in de natuur](/app/gids/buiten-overleven/). Controleer in elk geval drie dingen: niets dat van boven kan vallen, geen plek waar water kan komen, en uit de wind.
+Begin ruim voor het donker. Ben je nat, moe of rilt iemand, kies dan het snelste, niet het beste.
+
+**De plek kiezen**
+
+- Niets boven je dat kan vallen: geen dode bomen, losse takken of rotsen.
+- Geen plek waar water kan komen: geen beekbedding, ravijn of oever onder de hoogwaterlijn.
+- Uit de wind, en iets hoger op een helling. In een dal zakt 's nachts de koude lucht.
+- Vlak genoeg om te liggen, met droog materiaal in de buurt.
+- Weg van insectennesten, hoog gras met teken en stekelige of giftige planten.
+- Bij een open plek waar je signalen kunt geven.
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -37,7 +46,14 @@ Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-
 
 <svg viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Drie opstellingen van een zeil. A: schuin zeil met de lage kant naar de wind. B: daktent met een nok in het midden en twee schuine kanten. C: twee lagen zeil boven elkaar met een luchtlaag ertussen, tegen de zon." style="display:block;width:100%;max-width:32rem;height:auto"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 170H210" stroke-width="1.5"/><path d="M175 170V40" stroke-width="7" stroke-opacity=".5"/><path d="M48 166L175 62" stroke-width="5"/><path d="M8 110h34m-9 -7l9 7l-9 7"/><circle cx="95" cy="159" r="6" stroke-width="2"/><path d="M104 161h58" stroke-width="8" stroke-opacity=".5"/><text x="110" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">A</text><path d="M240 170H440" stroke-width="1.5"/><path d="M268 160L340 62L412 160" stroke-width="5"/><path d="M268 160l-16 12m160 -12l16 12"/><circle cx="340" cy="62" r="5" fill="currentColor"/><circle cx="306" cy="159" r="6" stroke-width="2"/><path d="M315 161h58" stroke-width="8" stroke-opacity=".5"/><text x="340" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">B</text><path d="M470 170H670" stroke-width="1.5"/><path d="M490 170V62M650 170V62" stroke-width="7" stroke-opacity=".5"/><path d="M480 62H660" stroke-width="5"/><path d="M490 92H650" stroke-width="5"/><path d="M570 66v22m-5 -17l5 -5l5 5m-10 12l5 5l5 -5" stroke-width="1.5"/><circle cx="570" cy="22" r="10"/><circle cx="535" cy="159" r="6" stroke-width="2"/><path d="M544 161h58" stroke-width="8" stroke-opacity=".5"/><text x="570" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">C</text></g></svg>
 
-**A. Schuin zeil.** Voor wind uit één richting, en om bij een vuur te zitten. De lage kant staat naar de wind, de open kant ervan weg. De stappen staan in [Overleven in de natuur](/app/gids/buiten-overleven/).
+**A. Schuin zeil.** Voor wind uit één richting, en om bij een vuur te zitten. De lage kant staat naar de wind, de open kant ervan weg.
+
+1. Kies twee bomen of palen op 2 tot 3 meter van elkaar.
+2. Span een touw op heuphoogte tussen de bomen, of bind de hoeken van het zeil aan de bomen.
+3. Leg het zeil schuin naar de grond, met de achterkant in de wind, en zet het vast met puntige stokken door de ogen.
+4. Bind een stokje van ongeveer 10 cm aan elk touw, vlak bij het zeil. Zo loopt regenwater niet langs het touw naar binnen.
+5. Verwacht je regen of blijf je langer, zet dan een steun in het midden.
+6. Leg takken of je rugzak tegen de zijkanten.
 
 **B. Daktent.** Voor regen en draaiende wind, en de beste keuze voor een nacht.
 
@@ -76,7 +92,15 @@ Bron: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/m
 
 ## Een hut van takken
 
-De bouwstappen staan in [Overleven in de natuur](/app/gids/buiten-overleven/). Dit maakt het verschil tussen een warme en een koude hut:
+1. Leg een lange nokstok met één kant op een stevige steun (een boomstronk, een vork van twee korte stokken) of bind hem op heuphoogte aan een boom.
+2. Zet grote takken schuin tegen beide kanten van de nokstok, als ribben van een wig. Breed genoeg voor je lichaam, steil genoeg om water af te voeren.
+3. Leg fijnere takken dwars over de ribben, als een rooster.
+4. Bedek alles met droog, licht en zacht materiaal (bladeren, gras, dennennaalden), **minstens 1 meter dik**. Hoe dikker, hoe beter.
+5. Leg binnen een laag van **30 cm** isolatiemateriaal.
+6. Leg aan de ingang een hoop materiaal klaar die je naar je toe kunt trekken om de opening te sluiten.
+7. Leg er tot slot takken bovenop, zodat de wind het materiaal niet wegblaast.
+
+**Dit maakt het verschil tussen een warme en een koude hut:**
 
 - **Maat.** Ga op de grond liggen en teken je omtrek af, met een handbreedte extra rondom. Groter bouwen betekent koud slapen.
 - **Stevigheid.** Hang aan de nokstok voor je verder bouwt. Beweegt hij, begin dan opnieuw.
@@ -139,7 +163,7 @@ Bron: [US National Weather Service: Caught in a Winter Storm](https://www.weathe
 
 **Lucht.** Elk gesloten onderkomen heeft twee openingen nodig: een lage waar lucht binnenkomt en een hoge waar ze weg kan. Dat voorkomt ook dat alles nat wordt van condens. Doof elke vlam voor je gaat slapen. Hoofdpijn, sufheid of misselijkheid: meteen naar buiten, ook als het koud is.
 
-**Vuur erbij.** Alleen buiten, voor de open kant, en nooit onder een kunststof zeil: vonken smelten er gaten in en het kan vlam vatten. De afstanden staan in [Vuur maken](/app/gids/vuur-maken/).
+**Vuur erbij.** Alleen buiten, voor de open kant, en nooit onder een kunststof zeil: vonken smelten er gaten in en het kan vlam vatten. De afstanden staan in [Vuur maken, onderhouden en doven](/app/gids/vuur-maken/).
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

@@ -2,38 +2,34 @@
 titel: "Displaced and in a reception centre"
 module: samenleven
 volgorde: 4
-kort: "Being unable to go home for a longer time: arriving at a reception centre, registering, your rights and privacy, safety of children and women, staying healthy, temporary protection in the EU, work and school, and returning."
+kort: "Unable to go home for a long time: choosing where to stay, setting up a shelter yourselves, the first day in a shelter, papers, safety of children and women, staying healthy, living together and returning."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "UNHCR: emergency shelter"
-    url: "https://emergency.unhcr.org/node/620"
+    url: https://emergency.unhcr.org/node/620
   - naam: "UNHCR: child protection"
-    url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
+    url: https://emergency.unhcr.org/protection/persons-risk/child-protection
   - naam: "National Crisis Center: Evacuating"
-    url: "https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate"
-  - naam: "Fedasil: house rules for reception centres"
-    url: "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf"
-  - naam: "UNICEF: family separation during crisis"
-    url: "https://www.unicef.org/protection/family-separation-during-crisis"
-  - naam: "Belgian Red Cross-Flanders: Restoring Family Links"
-    url: "https://en.rodekruis.be/wat-doen-we/hulp-wereldwijd/opsporen-van-vermiste-personen/"
-  - naam: "UNICEF: protecting displaced children"
-    url: "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine"
-  - naam: "Natural Hazards Center: safety in public shelters"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
+    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate
+  - naam: "UNHCR: emergency shelter standard"
+    url: https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard
   - naam: "CDC: infection control in evacuation centres"
-    url: "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html"
+    url: https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html
+  - naam: "Fedasil: house rules for reception centres"
+    url: https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf
+  - naam: "UNICEF: family separation during crisis"
+    url: https://www.unicef.org/protection/family-separation-during-crisis
+  - naam: "Belgian Red Cross-Flanders: Restoring Family Links"
+    url: https://en.rodekruis.be/wat-doen-we/hulp-wereldwijd/opsporen-van-vermiste-personen/
+  - naam: "UNICEF: protecting displaced children"
+    url: https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine
+  - naam: "Natural Hazards Center: safety in public shelters"
+    url: https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters
   - naam: "CISA: de-escalation"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
-  - naam: "European Commission: temporary protection"
-    url: "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en"
-  - naam: "Immigration Office: temporary protection"
-    url: "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming"
-  - naam: "Flanders: support for temporarily displaced people"
-    url: "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden"
+    url: https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf
   - naam: "dovidka.info: handling the threat of mining"
-    url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+    url: https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +41,6 @@ An evacuation usually lasts hours or days. Sometimes it becomes weeks or months,
 | Choice | Advantage | Watch out for |
 |---|---|---|
 | **Best:** family or friends | peace, privacy, familiar people | agree on costs, tasks and duration |
-| **Good:** temporary housing through the municipality, OCMW/CPAS or insurer | your own door and kitchen | ask for a written agreement and the end date |
 | **For a while:** reception centre | bed, food, help and information | little privacy, many people |
 | **Emergency solution:** car, tent or empty building | immediate shelter | cold, carbon monoxide, no help nearby |
 
@@ -54,6 +49,22 @@ An evacuation usually lasts hours or days. Sometimes it becomes weeks or months,
 **If a stranger offers you shelter**, do not go alone, do not hand over your papers and let someone know where you are. Shelter in return for unpaid work, money or sex is abuse: report it to the police.
 
 Source: [UNHCR: emergency shelter](https://emergency.unhcr.org/node/620) · [UNHCR: child protection](https://emergency.unhcr.org/protection/persons-risk/child-protection) · [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
+
+## Setting up a shelter yourselves
+
+If there is no shelter, a group of neighbours can sleep together in a school, hall or church that is dry and solid. Families who can get a house or room of their own will sleep better there.
+
+1. **Count the places.** Allow 3.5 m² of covered space per person, in cold weather 4.5 to 5.5 m² indoors. So in a hall of 100 m², about 20 people can sleep in winter.
+2. **Heat one low room** rather than a high hall and aim for 15 to 19 °C. Never bring a barbecue, generator or fire basket indoors.
+3. **Leave 1 m between the beds** of different families and a clear way to every exit.
+4. **Keep a separate room for the sick**, with their own toilet if possible. Do not put people with diarrhoea with people who have a fever and cough.
+5. **Put soap and water** by the toilets and where food is handed out. If that is not possible, put hand gel there.
+6. **Keep a list** of who sleeps there, with care needs and the address anyone moves on to.
+7. **Divide the tasks** on a sheet on the wall: water, food, toilets, rubbish, night watch, children. Rotate every day.
+
+Toilets without flushing water: [Hygiene and sanitation without tap water](/en/app/gids/hygiene-en-sanitair/). Sharing out food and help: [Organising help in your neighbourhood](/en/app/gids/buurthulp-organiseren/).
+
+Source: [UNHCR: emergency shelter standard](https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard) · [CDC: infection control in evacuation centres](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html)
 
 ## The first day in a reception centre
 
@@ -74,8 +85,6 @@ Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can
 
 - Show your documents, but only hand over the original to a competent authority and ask for a receipt.
 - Keep copies separately, on paper and on a memory stick.
-- Lost your papers? Say so when registering. Ask the police for a declaration of loss and then the municipality or your embassy for new ones.
-- You may ask why someone needs your details, who will see them and how to correct them.
 - Do not say in the dormitory how much money you have or where your house is standing empty.
 - Do not let anyone photograph your children without your consent. If you are under threat, say when registering that your name must not be passed on.
 
@@ -113,11 +122,11 @@ Source: [UNHCR: emergency shelter](https://emergency.unhcr.org/node/620) · [UNH
 - **Report at once** fever, cough, rash, vomiting or diarrhoea. Then stay apart and ask for a mask.
 - **Ventilate** the room several times a day.
 - **Drink enough** and eat at fixed times. Only water that is marked as drinkable.
-- **Medicines:** show your list and ask for a new prescription before the last week begins.
+- **Medicines:** show your list before the last week begins, not when the box is empty.
 - **Sleep:** earplugs, a cloth over your eyes, fixed times.
 - **Get moving every day** outdoors, even briefly.
 
-Sleeping badly, being startled and crying are ordinary reactions. If they last for weeks or you can no longer get through the day, ask for help. See [Mental resilience](/en/app/gids/mentale-veerkracht/).
+Sleeping badly, being startled and crying are ordinary reactions. If they last for weeks or you can no longer get through the day, ask for help. See [Mental resilience and psychological first aid](/en/app/gids/mentale-veerkracht/).
 
 Source: [CDC: infection control in evacuation centres](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html) · [Fedasil: house rules for reception centres](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
@@ -130,46 +139,14 @@ Source: [CDC: infection control in evacuation centres](https://archive.cdc.gov/w
 - In an argument: walk away, talk later, and ask a member of staff to mediate.
 - Before going away for several days, ask what that means for your place.
 
+- **As long as there is no school:** 1 to 2 hours of reading, arithmetic and play every day. See [Home schooling without electricity: approach, daily routine and learning materials](/en/app/gids/thuisonderwijs/).
+- **If you do not speak the language,** learn 20 words in the first week: help, doctor, water, toilet, child, ill, where, when, thank you.
+
 Source: [Fedasil: house rules for reception centres](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [CISA: de-escalation](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
-
-## Fleeing to another country
-
-**Temporary protection** is a European scheme for large groups of people who suddenly have to flee. The EU countries decide together when it applies and to whom. It was first used in March 2022, for people fleeing Ukraine.
-
-Those covered receive, among other things:
-
-- a residence permit for the duration of the protection;
-- information in a language they understand;
-- access to housing, social assistance and medical care;
-- education for those under 18 years old;
-- access to work, according to the rules of the country;
-- in certain cases, family reunification;
-- the right to apply for asylum as well.
-
-**In Belgium, for people who fled Ukraine** (situation in December 2026):
-
-1. Report in person to the registration centre of the Immigration Office in Brussels, with your identity papers and those of your children.
-2. You receive a certificate. Take it to the municipality where you live for your residence card.
-3. The protection currently runs until 4 March 2028. You renew your card at the municipality.
-4. If you apply for protection in another EU country, it ends in Belgium.
-
-A different scheme may apply to another conflict. If you are not covered by temporary protection, you can apply for asylum. Rules change: always ask an official service for the latest information and get help from a free legal service, not from someone who asks for money for "a faster file".
-
-Source: [European Commission: temporary protection](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en) · [Immigration Office: temporary protection](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: house rules for reception centres](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
-
-## Work, money and school
-
-- **Work.** Notify your employer quickly. With temporary protection you may work in Belgium immediately, with your card or the provisional document from the municipality. Do not sign anything you do not understand and do not hand over your passport.
-- **Money.** Ask the OCMW/CPAS in your municipality what support there is. Report damage to your insurer quickly, with photos and a list.
-- **School.** Enrol children as soon as possible, even if it is temporary. School provides stability. In Flanders, education is compulsory from 5 to 18 years, for newcomers from the 60th day after registration in the municipality. Younger children are welcome from 2.5 years.
-- **As long as there is no school:** 1 to 2 hours of reading, arithmetic and play every day. See [Home schooling](/en/app/gids/thuisonderwijs/).
-- **Language.** Learn 20 words in the first week: help, doctor, water, toilet, child, ill, where, when, thank you.
-
-Source: [Flanders: support for temporarily displaced people](https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden) · [Immigration Office: temporary protection](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: house rules for reception centres](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
 ## Returning or staying
 
-Only go back when the authorities say it is possible. Ask first:
+Only go back when the danger has passed. Find this out first, from the authorities or from people who have just come from there:
 
 1. Is the route safe and is there transport?
 2. Has the house been checked: stability, gas, electricity, water and, in a war zone, ammunition too?
@@ -177,16 +154,6 @@ Only go back when the authorities say it is possible. Ask first:
 4. What happens to your place in the centre and your rights if you leave?
 5. Can you go and look first with 1 or 2 adults?
 
-Say goodbye to the people you lived with and pass on your new address. If you cannot go back, ask for help with new housing, school and work. Returning to a country you fled must be voluntary: talk to your social worker first, and also ask whether a short visit has consequences for your protection.
+Say goodbye to the people you lived with and pass on your new address. What to check at your house is in [Evacuating](/en/app/gids/evacuatie/). If you are returning to a war zone, read [Mines and ammunition](/en/app/gids/mijnen-en-munitie/) first.
 
 Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [Fedasil: house rules for reception centres](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [dovidka.info: handling the threat of mining](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checklist
-
-- [ ] Everyone in the family is registered and we have the proof.
-- [ ] The staff know our medical needs.
-- [ ] We carry papers, money and medicines on our body.
-- [ ] The children have a card and know whom to ask for help.
-- [ ] I know where the exits are and who our contact person is.
-- [ ] The children are enrolled at school or have a daily schedule.
-- [ ] The insurer, employer and municipality know our temporary address.

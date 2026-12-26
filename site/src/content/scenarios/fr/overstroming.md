@@ -1,298 +1,186 @@
 ---
 titel: Inondation
 volgorde: 3
-kort: "L'eau monte, une rivière sort de son lit, les égouts ne parviennent plus à absorber la pluie ou un avertissement d'inondation est émis."
+kort: "L'eau monte, une digue cède ou votre voiture tombe à l'eau : partir ou monter, sauver eau et nourriture, et tenir des jours jusqu'à la décrue."
 stappen:
-  - "Montez à un étage supérieur ou sur un terrain plus élevé si l'eau monte. Emportez de l'eau, des médicaments, votre téléphone et un chargeur. Ne montez sur le toit que si c'est vraiment nécessaire, et faites de là un signe pour demander de l'aide."
-  - "Placez des sacs de sable ou des batardeaux devant les soupiraux et les portes extérieures. Mettez les tapis, les meubles, les objets de valeur et les papiers en hauteur."
-  - "Coupez le gaz, l'électricité et l'eau si c'est nécessaire et possible en sécurité. Ne touchez à rien d'électrique qui est sous l'eau."
-  - "Ne marchez, ne nagez et ne roulez pas dans de l'eau qui coule. Restez hors des caves, des garages souterrains et des passages souterrains en cas de crue ou d'orage violent."
-  - "Écoutez la radio, à piles ou dans la voiture, et soyez attentif aux véhicules de la police équipés de haut-parleurs. Si le réseau fonctionne, suivez aussi BE-Alert et le site web de votre commune."
-  - "Une personne est en danger de mort : appelez le 112. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
-  - "Aide non urgente des pompiers : si le réseau fonctionne, demandez-la via 1722.be, ou appelez le 1722 si ce numéro est activé. Gardez le 112 libre."
+  - "Partez maintenant vers un terrain plus élevé si toute la route est encore sèche. N'attendez pas de message."
+  - "Si la route est sous l'eau, montez à l'étage le plus haut, jamais dans un grenier sans issue."
+  - "Emportez en haut : eau, nourriture, médicaments, vêtements chauds, couvertures, lampe, radio et téléphone."
+  - "Coupez courant et gaz si vous pouvez y accéder au sec. Ne touchez rien d'électrique qui soit mouillé."
+  - "Remplissez baignoire, seaux et bouteilles tant que l'eau du robinet est claire."
+  - "Voiture dans l'eau : ceinture détachée, vitre latérale ouverte, sortez tout de suite, petits enfants d'abord."
+  - "Accrochez un tissu vif et faites de la lumière la nuit. Appelez le 112 en cas de danger de mort, et continuez à faire des signaux si c'est impossible."
 niet:
-  - "Ne pas se réfugier dans une cave, un parking souterrain ou un tunnel."
-  - "Ne pas rouler dans des rues inondées ni contourner des barrages."
-  - "Ne pas se réfugier dans un grenier fermé si vous risquez d'y être bloqué."
-  - "Ne pas boire l'eau du robinet tant que les autorités n'ont pas dit que c'est sûr."
+  - "Ne pas s'abriter ni sauver des affaires dans une cave, un garage ou un tunnel."
+  - "Ne pas marcher ni rouler dans l'eau qui coule."
+  - "Ne pas se réfugier dans un grenier fermé."
+  - "Ne pas boire l'eau d'inondation, même bouillie."
+  - "Ne pas utiliser de groupe électrogène ni de barbecue à l'intérieur."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : inondation fluviale (rivière)"
     url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere
   - naam: "Centre de crise National : inondation pluviale (eaux de surface)"
     url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement
-  - naam: "Centre de crise National : information pendant une situation d'urgence"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence
-  - naam: "Centre de crise National : faites un plan"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan
-  - naam: "Centre de crise National : évacuer"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer
-  - naam: "Centre de crise National : un kit d'urgence à la maison"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
   - naam: "VMM : conseils en cas d'inondation"
     url: https://vmm.vlaanderen.be/tips/water/overstromingen
-  - naam: "VMM : brochure protection individuelle contre les inondations"
-    url: https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen
-  - naam: Waterinfo Vlaanderen
-    url: https://www.waterinfo.vlaanderen.be/
-  - naam: "Waterinfo : watertoets"
-    url: https://www.waterinfo.vlaanderen.be/Watertoets
-  - naam: "SPW : hydrométrie Wallonie"
-    url: https://hydrometrie.wallonie.be/home.html
-  - naam: "IRM : explication des avertissements"
-    url: https://www.meteo.be/fr/meteo/avertissements/explications-avertissements
-  - naam: "1722 : aide non urgente des pompiers"
-    url: https://www.1722.be/fr/index.html
   - naam: "Vivalis : risques pour la santé lors d'inondations à Bruxelles"
     url: https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf
-  - naam: "Flandre : demander une indemnisation au Vlaams Rampenfonds"
-    url: https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
+  - naam: "Centre de crise National : Inondation côtière"
+    url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-cotiere
   - naam: "Denk vooruit : inondation"
     url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming
   - naam: "Ready.gov: floods"
     url: https://www.ready.gov/floods
+  - naam: "Environment Agency : bien utiliser les sacs de sable"
+    url: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf
+  - naam: "Centre de crise National : défaillance d'une digue"
+    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/defaillance-dune-digue
+  - naam: "Centre de crise National : défaillance d'un barrage"
+    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/defaillance-dun-barrage
+  - naam: "VNA (Pays-Bas) : voiture dans l'eau"
+    url: https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf
+  - naam: "ANWB : Auto te water"
+    url: https://www.anwb.nl/auto/rijden/auto-te-water
+  - naam: "ADAC (Allemagne) : voiture sous l'eau"
+    url: https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/
+  - naam: "National Weather Service: flooded roads"
+    url: https://www.weather.gov/safety/flood-turn-around-dont-drown
+  - naam: "SPF Intérieur : manuel de la centrale 112, pompiers"
+    url: https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf
   - naam: "CDC: keep food safe after a disaster or emergency"
     url: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
-  - naam: "Centre de crise National : brochure Préparés ensemble"
-    url: https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf
-  - naam: "Centre de crise National : perturbation de l'infrastructure numérique"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales
-  - naam: "Centre de crise National : un plan dans votre quartier"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
-  - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "Centre de crise National : un kit d'urgence à la maison"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
+  - naam: "Centre de crise National : évacuer"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer
+  - naam: "Centre de crise National : Un plan pour les animaux"
+    url: https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+## Ce qui ne fonctionne plus
 
-**Types d'inondation**
+- **Courant et chauffage.** Le courant est coupé dans toute la zone, même là où c'est sec. Voir [Panne de courant](/fr/app/wat-nu/stroomuitval/).
+- **Eau potable.** L'eau du robinet, des puits et des citernes peut être contaminée.
+- **Égouts.** Siphons et toilettes peuvent refouler dans la maison.
+- **Routes et secours.** Vous pouvez rester bloqué des jours à l'étage avant qu'on vous atteigne.
 
-- **Inondation par une rivière** : une rivière ou un ruisseau sort de son lit après des pluies longues ou intenses. L'eau monte généralement progressivement.
-- **Eaux de surface** : les égouts sont surchargés ou le sol ne peut plus absorber la pluie. C'est généralement un processus lent qui laisse le temps de se mettre en sécurité.
-- **Crue soudaine** : très rapide, dangereuse, avec un fort courant et des débris emportés.
+Source : [Centre de crise National : Inondation fluviale (rivière)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [Centre de crise National : Inondation pluviale (eaux de surface)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis : Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Centre de crise National : Inondation côtière](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-cotiere)
 
-**Avertissements**
+## Premières heures
 
-- L'IRM donne des codes couleur pour la pluie. Code jaune par exemple pour 25 à 50 litres par m² en 24 heures, code orange pour 51 à 100 litres, code rouge pour plus de 100 litres par m² en 24 heures ou en cas d'inondations importantes avec encore de fortes pluies attendues. Le code orange peut être émis jusqu'à 24 heures à l'avance, le code rouge au plus tôt 12 heures à l'avance.
-- Pour les marées de tempête, l'IRM donne un code sur la base du niveau de l'eau à Ostende et à Anvers.
-- En cas de danger, les autorités vous préviennent via la radio, la télévision et les véhicules de la police équipés de haut-parleurs, et si le réseau fonctionne aussi via BE-Alert, les sites web et les réseaux sociaux.
-- Si Internet fonctionne, Waterinfo.be (Flandre) affiche les niveaux d'eau, le radar des précipitations et les messages sur les inondations. En Wallonie, hydrometrie.wallonie.be affiche les niveaux d'eau et les débits des rivières.
+**Partir ou monter**
 
-Source : [Centre de crise National : inondation pluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [IRM : explication des avertissements](https://www.meteo.be/fr/meteo/avertissements/explications-avertissements) · [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW : hydrométrie](https://hydrometrie.wallonie.be/home.html) · [Centre de crise National : information pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence)
+| Situation | Ce que vous faites |
+|---|---|
+| L'eau arrive et toute la route est encore sèche | Partez maintenant vers un terrain plus élevé, loin de la rivière, de la mer et de la vallée. N'attendez pas de message. |
+| La route est sous l'eau, ou la circulation est bloquée | Ne partez plus. Montez à l'étage le plus haut d'un bâtiment solide. |
+| L'eau atteint l'étage le plus haut | Sortez sur le toit par une fenêtre ou une lucarne et faites des signaux |
 
-## Se préparer
+**Vous montez**
 
-**Connaissez votre risque**
+1. D'abord les personnes et les animaux. Ensuite eau, nourriture, médicaments, vêtements chauds et secs, couvertures, lampe, radio, téléphone et papiers.
+2. Coupez le courant et le gaz, seulement si vous pouvez y accéder au sec. Si des prises ou le tableau sont dans l'eau, n'entrez plus dans cette pièce.
+3. Remplissez en haut baignoire, seaux et bouteilles tant que l'eau du robinet coule encore claire.
+4. Préparez des outils pour sortir par une fenêtre ou une lucarne. Ne vous réfugiez jamais dans un grenier sans issue.
+5. Séchez tout le monde et gardez chacun au chaud. Être mouillé mène vite à l'hypothermie : voir [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
+6. Accrochez un tissu vif à la fenêtre. La nuit, utilisez une lampe et un sifflet : voir [Signaux et codes de détresse](/fr/app/gids/signalen-en-noodcodes/). Appelez le 112 en cas de danger de mort. Si c'est impossible, continuez à faire des signaux.
 
-- Vérifiez avec la watertoets sur waterinfo.be si votre logement se trouve dans une zone sensible aux inondations.
-- Sachez où couper le gaz, l'électricité et l'eau.
-- Repérez l'étage ou le grenier qui reste au sec le plus longtemps. Regardez aussi quelle issue de secours vous avez si la porte d'entrée est bloquée, par exemple une fenêtre de toit ou une échelle.
-- Convenez de chez qui vous pouvez aller si vous devez quitter votre maison. Prenez des accords avec vos voisins sur qui aide qui et sur la manière de vous joindre sans téléphone ni Internet. Convenez avec votre famille de l'endroit où vous retrouver.
+**L'eau monte lentement**
 
-**Protégez votre logement contre l'eau venant de l'extérieur**
+1. Mettez la voiture en hauteur, pas dans le garage.
+2. Placez des sacs de sable devant les portes et les ouvertures de cave, ou posez un panneau dans l'embrasure et étanchéifiez les bords. Pas de sacs de sable ? Remplissez à moitié de terre des taies d'oreiller ou des sacs-poubelle. Pour une porte ordinaire et 20 cm d'eau, il en faut au moins 6, d'environ 15 kg. Posez-les comme des briques, tassez-les du pied et tendez du plastique côté eau.
+3. Bouchez siphons, douche et toilettes du bas avec un sac de sable ou des chiffons mouillés lestés.
+4. Montez nourriture, papiers, tapis et appareils. Posez sur des pierres ce qui ne peut pas bouger.
+5. N'allez plus à la cave dès que l'eau y entre.
 
-- Des batardeaux étanches devant les fenêtres et les portes.
-- Rehausser les ouvertures de ventilation ou les rendre obturables et rendre la façade étanche.
-- Une barrière contre l'eau autour du bâtiment : un talus en terre ou un muret.
-- Avoir des sacs vides prêts à remplir de sable. Les pompiers ou le service technique de la commune distribuent souvent des sacs de sable.
-- Garder les gouttières et les fossés propres et dégagés.
+Source : [Centre de crise National : Inondation fluviale (rivière)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [Centre de crise National : Inondation pluviale (eaux de surface)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [Centre de crise National : Inondation côtière](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-cotiere) · [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Environment Agency : bien utiliser les sacs de sable](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf)
 
-**Protégez votre logement contre l'eau venant des égouts**
+**Digue, barrage ou mer**
 
-- Un clapet anti-retour sur chaque conduite d'évacuation, pour que les eaux d'égout ne refluent pas dans la maison ou dans la citerne d'eau de pluie.
-- Évacuer autant que possible séparément les eaux de pluie et les eaux usées.
-- Protéger les avaloirs, par exemple avec un ballon gonflable.
-- Une pompe ou un puits de pompage avec un long tuyau d'évacuation.
+- De l'eau qui sort de la digue ou du sol du côté sec, des fissures ou un morceau de digue qui s'affaisse : partez tout de suite et prévenez tous ceux qui habitent plus bas.
+- Si un barrage cède dans une vallée, montez sur le côté du versant, ne suivez pas la vallée.
+- En cas d'onde de tempête, restez loin de la plage et de la digue de mer. La marée haute suivante, environ 12 heures plus tard, peut ramener de l'eau.
 
-**À préparer dans la maison**
+Source : [Centre de crise National : Inondation côtière](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-cotiere) · [Centre de crise National : défaillance d'une digue](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/defaillance-dune-digue) · [Centre de crise National : défaillance d'un barrage](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/defaillance-dun-barrage)
 
-- Des bottes, des seaux et des raclettes.
-- Du matériel pour surélever les meubles et les appareils, comme des briques ou des blocs de béton.
-- Des piles et un éclairage de secours. Pas de bougies.
-- Une radio à piles ou à manivelle, de préférence avec DAB+ et FM, et une liste papier des numéros de téléphone importants.
-- Les papiers importants et les objets de valeur rangés en hauteur.
-- Une citerne à mazout fixée et avec les ouvertures fermées.
-- Un kit d'urgence pour 72 heures dans un endroit sec. Les caves et les garages sont inondés plus vite. Ajoutez des couvertures et des essuies secs et chauds : l'hypothermie est un risque.
+**À pied**
 
-**Santé**
+- Ne traversez pas d'eau qui coule : 15 cm peuvent déjà vous renverser. Évitez les ponts au-dessus d'un courant rapide.
+- Si vous devez quand même traverser une eau peu profonde et immobile, sondez avec un bâton avant chaque pas. Des taques d'égout et des morceaux de route peuvent manquer.
+- Restez loin des câbles, caves, garages et tunnels.
 
-- Faites vérifier par votre médecin si votre vaccination contre le tétanos est en ordre.
-- Conservez une réserve de médicaments pour plusieurs jours et une trousse de premiers secours en hauteur et à portée de main.
-- Si votre logement date d'avant 1998, faites vérifier s'il contient de l'amiante. Une inondation peut endommager ce type de matériau.
+**Votre voiture est dans l'eau**
 
-Source : [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [Waterinfo : watertoets](https://www.waterinfo.vlaanderen.be/Watertoets) · [VMM : conseils en cas d'inondation](https://vmm.vlaanderen.be/tips/water/overstromingen) · [VMM : brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Centre de crise National : Préparés ensemble](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Centre de crise National : infrastructure numérique](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales) · [Centre de crise National : un plan dans votre quartier](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association)
+1. **Détachez la ceinture.** Si elle est coincée, coupez-la. C'est dans la première minute que vous avez le plus de chances.
+2. **Ouvrez la vitre latérale,** tout de suite, avec le bouton ou la manivelle. Si c'est impossible, brisez-la dans un coin avec un marteau. Le verre feuilleté ne casse pas : prenez alors la vitre arrière.
+3. **Sortez par la fenêtre,** petits enfants d'abord. Ne perdez pas de temps avec la portière, la pression de l'eau la tient fermée. N'appelez pas d'abord.
+4. Nagez vers le bord, comptez tout le monde, enlevez les vêtements mouillés et réchauffez-vous. Si quelqu'un ne respire pas normalement, suivez [Noyade](/fr/app/eerste-hulp/14-verdrinking/).
 
-## Pendant
+**Bloqué sur une route inondée.** Faites demi-tour avant l'eau. Si la voiture cale dans une eau peu profonde et immobile, descendez et gagnez un terrain plus élevé. Dans un courant rapide, restez dans la voiture et montez sur le toit par la fenêtre si l'eau entre. Si la voiture se met à flotter : ceinture, vitre, dehors.
 
-### À la maison
+**Vous voyez quelqu'un dans l'eau.** N'y entrez pas vous-même. Criez "détachez la ceinture, ouvrez la vitre, sortez", lancez une corde ou un objet flottant et faites appeler le 112 ou chercher de l'aide.
 
-**D'abord : y a-t-il un danger de mort ?**
+Source : [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [ANWB : Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water) · [ADAC (Allemagne) : voiture sous l'eau](https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/) · [Ready.gov: Floods](https://www.ready.gov/floods) · [National Weather Service: flooded roads](https://www.weather.gov/safety/flood-turn-around-dont-drown) · [SPF Intérieur : manuel de la centrale 112, pompiers](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf)
 
-- Une personne est en danger de mort : appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, demandez de l'aide dans votre voisinage et suivez les informations des autorités à la radio. Voir Numéros d'urgence dans l'app, Si l'appel ne passe pas.
-- Vous avez besoin de l'aide des pompiers sans danger de mort, par exemple de l'eau dans la cave ou dans la rue : si le réseau fonctionne, introduisez une demande via 1722.be ou le formulaire de votre zone de secours, ou appelez le 1722 si ce numéro est activé. Gardez le 112 libre.
-- Des dégâts mais pas besoin de l'aide des pompiers : faites appel à un professionnel ou réparez vous-même.
+## Premiers jours
 
-**Garder l'eau dehors**
+- **Boire.** Buvez 3 litres par personne et par jour de votre réserve. L'eau d'inondation peut contenir du fumier, du mazout et des produits chimiques : l'ébullition ne les enlève pas. Ne la buvez pas. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
+- **Manger.** Mangez d'abord ce qui n'a pas besoin de froid. Jetez tout ce qui a été mouillé, aussi le carton et les bocaux à couvercle vissé. Vous pouvez garder une conserve intacte : enlevez l'étiquette, lavez-la au savon et désinfectez-la ou faites-la bouillir 2 minutes.
+- **Toilettes.** Ne tirez pas la chasse si les égouts refoulent. Utilisez un seau avec un sac : voir [Hygiène et sanitaires sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/).
+- **Mains et plaies.** Lavez-vous les mains à l'eau propre et au savon. Gardez les plaies hors de l'eau et couvrez-les : voir [Soins des plaies, infection et tétanos](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/).
+- **Ensemble.** Appelez les voisins d'autres étages ou faites-leur signe et comptez chaque jour qui est là.
+- **Restez où vous êtes** jusqu'à ce que l'eau soit partie ou qu'on vienne vous chercher, tant que vous avez de l'eau, de la chaleur et un endroit sec.
 
-- Construisez de petites digues avec des sacs de sable devant les soupiraux et les portes extérieures.
-- Placez un batardeau étanche dans l'embrasure de la porte et rendez-le étanche avec du silicone.
+Source : [Vivalis : Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [CDC: keep food safe after a disaster or emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Centre de crise National : Un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)
 
-**Protéger vos biens**
+## Plus de trois jours
 
-- Enlevez les tapis et placez les meubles à une hauteur sûre.
-- Montez les objets de valeur et les papiers importants, comme les contrats et les factures, à un étage supérieur.
-- Fixez les objets non attachés dans le jardin, pour qu'ils ne soient pas emportés par l'eau.
+- Si l'eau vient à manquer ou si quelqu'un tombe malade, prévoyez un départ par terrain sec et de jour : voir [Évacuer](/fr/app/gids/evacuatie/).
+- Fièvre, diarrhée, éruption ou plaie qui rougit : voir [Malade sans médecin](/fr/app/gids/ziek-zonder-arts/).
+- Ouvrez les fenêtres le jour pour sécher et chauffez une seule pièce. L'humidité et les moisissures rendent malade.
+- Ne mangez rien d'un jardin inondé et ne buvez pas l'eau d'un puits ou d'une citerne inondés.
 
-**Gaz, eau et électricité**
+Source : [Vivalis : Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
 
-- Si nécessaire, fermez les robinets principaux du gaz et de l'eau et coupez l'électricité.
-- Coupez le courant dans les pièces qui peuvent être inondées, avant que l'eau n'arrive. Une personne qui entre dans une pièce inondée encore sous tension risque une électrocution.
-- Si des prises, des interrupteurs, le tableau électrique ou des appareils sont déjà sous l'eau, n'y touchez pas et n'entrez pas dans cette pièce. Il peut y avoir un danger de mort.
-- Dans les zones inondées, les gestionnaires de réseau coupent souvent eux-mêmes le courant, pendant la durée de l'inondation et du nettoyage.
+## Qui a besoin d'une aide supplémentaire
 
-**Si l'eau monte dans la maison**
+- **Qui monte difficilement les escaliers** ou a besoin d'un appareil électrique part en premier, tant que la route est sèche. Si c'est impossible, portez cette personne à l'étage avec des voisins avant que l'eau n'entre.
+- **Les enfants** : tenez-les par la main et hors de l'eau. Mettez-leur un gilet de sauvetage si vous en avez un. Montez le lait pour nourrissons et les langes.
+- **Les animaux domestiques** montent avec vous, avec eau et nourriture. **Le bétail** va sur un terrain plus élevé avant l'arrivée de l'eau. Si c'est impossible, ouvrez étables et barrières.
 
-- Meilleur choix si les autorités le demandent : évacuez à temps.
-- Si vous ne pouvez pas ou ne devez pas partir : montez à l'étage le plus élevé.
-- Ne montez sur le toit que si c'est vraiment nécessaire, et faites de là un signe pour demander de l'aide.
-- Ne vous réfugiez pas dans un grenier fermé dont vous ne pourriez plus sortir.
+Source : [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Centre de crise National : Un plan pour les animaux](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux) · [Vivalis : Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Ready.gov: Floods](https://www.ready.gov/floods)
 
-**Évacuer**
+## Quand c'est terminé
 
-- Suivez les conseils des services de secours et attendez leurs consignes via la radio ou les véhicules de la police équipés de haut-parleurs. Parfois, rester à l'intérieur est plus sûr.
-- Aidez à prévenir les autres qu'ils doivent évacuer.
-- Emportez votre carte d'identité, de l'argent, de l'eau, votre GSM et son chargeur, vos clés, une liste de numéros de téléphone, vos médicaments indispensables, des produits d'hygiène, des vêtements de rechange et des bottes.
-- Coupez le gaz, l'eau et l'électricité. Fermez les fenêtres et les portes. La police surveille les habitations.
-- Si vous n'avez pas de famille ou d'amis chez qui aller, vous serez hébergé dans un centre d'accueil de la commune ou de la province, par exemple une salle de sport ou une salle des fêtes. Une personne de contact sur place y donne les informations nécessaires.
-- Faites savoir à votre famille et à une personne de contact en dehors de la zone où vous êtes. Si le réseau fonctionne, envoyez plutôt un SMS ou un message que de téléphoner.
-- Ne rentrez chez vous que lorsque les autorités disent que c'est sûr.
+1. Attendez que l'eau ait baissé et allez voir de jour, avec bottes, gants et bâton.
+2. N'entrez pas en cas de fissures, d'affaissement, d'odeur de gaz ou d'eau qui peut encore être sous tension.
+3. Laissez courant et gaz coupés jusqu'à ce que tout soit sec et contrôlé : voir [Couper et remettre le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
+4. Faites bouillir l'eau du robinet au moins 5 minutes jusqu'à ce que vous sachiez qu'elle est de nouveau sûre. Si elle contient du mazout ou a une odeur étrange, ne la buvez pas, même bouillie.
+5. Videz la cave à la pompe, enlevez la boue, désinfectez et séchez. Les étapes figurent dans [Nettoyer et sécher après une inondation](/fr/app/gids/na-overstroming-schoonmaken/). Tenez les enfants à l'écart de ce travail.
 
-Source : [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [1722](https://www.1722.be/fr/index.html) · [VMM : conseils en cas d'inondation](https://vmm.vlaanderen.be/tips/water/overstromingen) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Ready.gov: floods](https://www.ready.gov/floods) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Centre de crise National : information pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-### À l'extérieur ou en déplacement
-
-- Limitez vos déplacements et évitez les zones dangereuses.
-- Ne marchez, ne nagez et ne roulez pas dans l'eau. 15 centimètres d'eau courante peuvent déjà vous renverser.
-- Restez à l'écart des ponts au-dessus d'eaux à courant rapide.
-- Si vous devez quand même traverser une rue inondée à pied, utilisez un bâton pour tâter le sol. Des plaques d'égout et des morceaux de chaussée peuvent avoir été emportés.
-- L'eau de crue peut être polluée et cacher des débris. Des câbles électriques tombés peuvent mettre l'eau sous tension.
-
-Source : [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [Ready.gov: floods](https://www.ready.gov/floods) · [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming)
-
-### En voiture
-
-- Placez votre voiture à l'avance dans un endroit sûr, et pas dans votre garage.
-- Ne roulez jamais sur une route inondée et ne contournez jamais un barrage. 30 centimètres d'eau peuvent emporter un véhicule.
-- Si vous êtes bloqué dans la voiture, restez-y. Si l'eau monte dans la voiture, grimpez sur le toit.
-
-Source : [Centre de crise National : inondation pluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### Au travail ou à l'école
-
-- Suivez les consignes des services de secours et des responsables sur place.
-- Convenez à l'avance avec vos collègues de ce que vous faites en cas de situation d'urgence au travail, et vérifiez si l'école de vos enfants est préparée.
-
-Source : [Centre de crise National : faites un plan](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan) · [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere)
-
-### Enfants
-
-- Emportez de l'alimentation pour bébé, des langes, le carnet de santé, des vêtements de rechange et quelques jouets.
-- Tenez les enfants à l'écart de l'eau de crue et du nettoyage. Les enfants ne participent pas au rangement.
-- Ne laissez pas les enfants jouer dans un jardin inondé.
-
-Source : [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### Personnes vulnérables
-
-- Les personnes âgées, les enfants, les femmes enceintes, les personnes atteintes d'une maladie chronique ou d'un handicap et les personnes qui vivent seules courent le plus de risques.
-- Si vous dépendez de l'électricité pour votre santé, prévoyez à l'avance ce que vous ferez si le courant est coupé.
-- Convenez de qui aide qui. Aidez les voisins moins mobiles, par exemple en les conduisant vers une zone sûre.
-- Si vous êtes évacué, signalez immédiatement votre état de santé.
-- Si vous perdez vos médicaments essentiels, contactez votre médecin ou votre pharmacien.
-- Si vos soins infirmiers à domicile ne parviennent pas jusqu'à vous, contactez votre commune ou le CPAS.
-
-Source : [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
-
-### Animaux domestiques et autres animaux
-
-- Prévoyez à l'avance comment emmener vos animaux vers un endroit sec.
-- Emmenez votre animal domestique si possible. Demandez à l'avance si de la famille ou des amis peuvent l'accueillir, et gardez une caisse de transport prête. Les petits animaux domestiques sont parfois les bienvenus dans un centre d'accueil. Suivez les consignes.
-- Si vous ne pouvez pas emmener votre animal, dites aux services de secours où il se trouve et comment il réagit face aux inconnus. Laissez de l'eau et de la nourriture pour au moins 24 heures, des journaux pour les excréments et un vêtement qui porte votre odeur.
-
-Source : [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
-
-## Après
-
-**Rentrer en sécurité**
-
-- Ne rentrez que lorsque les autorités disent que c'est sûr.
-- Ne touchez pas de matériel électrique mouillé et ne vous tenez pas dans l'eau. Coupez l'électricité si vous pouvez le faire en sécurité.
-- Soyez prudent avec l'installation électrique.
-- Ne faites tourner un groupe électrogène ou un appareil à essence qu'à l'extérieur, loin des fenêtres.
-
-**Nettoyer et désinfecter**
-
-- Tenez les enfants, les personnes vulnérables et les personnes asthmatiques à l'écart.
-- Portez des gants, des bottes, des lunettes de protection, des vêtements jetables et de préférence un masque de type FFP2 ou FFP3.
-- Nettoyez avec de l'eau et du détergent, rincez à l'eau propre et désinfectez ensuite avec 15 ml d'eau de Javel par litre d'eau. Laissez agir 10 à 15 minutes et rincez bien. L'eau de Javel non diluée est corrosive pour la peau et les muqueuses.
-- Travaillez du propre vers le sale. Lavez-vous régulièrement les mains.
-- Jetez les matériaux qui ne peuvent pas être réparés : tapis, moquette, carton et textile.
-- Lavez les vêtements qui ont été en contact avec l'eau de crue de préférence à 60 °C.
-- Laissez le travail à un professionnel en cas de pollution au mazout ou si de l'amiante est peut-être en jeu.
-
-**Sécher et moisissures**
-
-- Aérez et chauffez les pièces en même temps, pour que l'humidité puisse s'évacuer.
-- Séchez rapidement les murs et les sols. Laissez au moins 10 cm d'espace entre les meubles et le mur, même si le mur semble sec.
-- Faites attention aux taches et à l'odeur de moisissure. Faites appel à un professionnel si la moisissure dépasse 3 m² ou si elle revient après le nettoyage.
-
-**Eau potable et nourriture**
-
-- Suivez l'avis des autorités sur l'eau du robinet. Buvez de l'eau en bouteille jusqu'à ce que la qualité de l'eau du robinet soit rétablie.
-- Jetez les aliments qui ont été en contact avec l'eau de crue ou qui ont été mal conservés. Cela vaut aussi pour les emballages qui ne sont pas étanches, comme le carton, et pour les bocaux avec couvercle à vis ou à clip.
-- Nettoyez les surfaces et les ustensiles de cuisine avec 15 ml d'eau de Javel par litre d'eau et lavez la vaisselle de préférence dans un lave-vaisselle chaud d'au moins 70 °C.
-- Ne mangez rien d'un jardin inondé. Faites analyser l'eau d'un puits ou d'une citerne d'eau de pluie et la terre avant de les réutiliser.
-
-**Santé**
-
-- Dans les jours et les semaines qui suivent, faites attention à la fièvre, à une fatigue importante, à la toux ou aux problèmes respiratoires, aux plaies ou aux éruptions cutanées, aux nausées, aux vomissements ou à la diarrhée, et aux problèmes de sommeil ou à l'anxiété. En cas de doute, contactez votre médecin généraliste. En dehors des heures de bureau, appelez le 1733.
-- Le stress et la fatigue après un tel événement sont normaux. S'ils persistent, parlez-en à un professionnel de la santé.
-
-**Dégâts et assurance**
-
-- Prenez des photos des dégâts pour votre dossier d'assurance.
-- Contactez votre assureur le plus vite possible. Les dégâts dus aux inondations sont couverts par l'assurance incendie, même si l'inondation n'est pas reconnue comme calamité.
-- En Flandre, le Vlaams Rampenfonds peut, dans des cas exceptionnels, indemniser une partie des dégâts, uniquement après une calamité reconnue par le gouvernement flamand. Déclarez d'abord les dégâts à votre assureur. Au Rampenfonds, vous déclarez les dégâts dans les 60 jours suivant la date du sinistre.
-
-Source : [Ready.gov: floods](https://www.ready.gov/floods) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [Centre de crise National : inondation fluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [VMM : conseils en cas d'inondation](https://vmm.vlaanderen.be/tips/water/overstromingen) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Source : [Ready.gov: Floods](https://www.ready.gov/floods) · [Vivalis : Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Centre de crise National : Inondation fluviale (rivière)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere)
 
 ## À ne pas faire
 
-- Ne pas se réfugier dans des caves, des parkings souterrains, des tunnels ou des passages souterrains.
-- Ne pas marcher, nager ou rouler dans de l'eau qui coule, et ne pas contourner un barrage en voiture.
-- Ne pas toucher de matériel électrique qui est ou a été sous l'eau, et ne pas entrer dans une pièce inondée qui peut encore être sous tension.
-- Ne pas utiliser de bougies comme éclairage de secours.
-- Ne pas boire l'eau du robinet ni manger d'aliments qui ont été en contact avec l'eau, tant que ce n'est pas déclaré sûr.
-- Ne pas laisser votre voiture dans le garage.
+- Ne pas s'abriter dans une cave, un garage, un tunnel ou un passage souterrain, et ne rien y sauver.
+- Ne pas marcher, nager ou rouler dans l'eau qui coule : 30 cm peuvent emporter une voiture.
+- Ne pas se réfugier dans un grenier fermé.
+- Ne pas toucher de matériel électrique mouillé.
+- Pas de groupe électrogène, de barbecue ou de feu de cuisson dans la maison, même à l'étage où vous êtes bloqué : le monoxyde de carbone tue.
+- Ne pas aller regarder sur la digue ou au bord de la mer.
 
-Source : [Centre de crise National : inondation pluviale](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [Ready.gov: floods](https://www.ready.gov/floods) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [VMM : conseils en cas d'inondation](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Inondations%20et%20risques%20sanotaires.pdf)
+Source : [Centre de crise National : Inondation pluviale (eaux de surface)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-pluviale-eaux-de-ruissellement) · [Ready.gov: Floods](https://www.ready.gov/floods) · [Centre de crise National : Inondation côtière](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-cotiere) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen)
 
-## Plus d'informations
+## À préparer
 
-À lire à l'avance, ou quand Internet fonctionne :
+- Cherchez jusqu'où l'eau peut monter chez vous et quel étage reste sec. S'il n'y en a pas, convenez d'une adresse en hauteur et d'un chemin sans tunnels ni points bas.
+- Gardez eau, nourriture, lampe, radio, couvertures, corde, sifflet, tissu vif et outils pour la lucarne à l'étage le plus haut, pas à la cave.
+- Préparez des sacs vides, une pelle, un panneau pour la porte, des bottes, des seaux et des raclettes.
+- Faites placer un clapet antiretour dans l'évacuation et fixez la cuve à mazout.
+- Accrochez un marteau avec coupe-ceinture à portée du conducteur. Vérifiez quelles vitres sont trempées.
 
-- Waterinfo.be : niveaux d'eau, radar des précipitations et watertoets (Flandre).
-- hydrometrie.wallonie.be : niveaux d'eau et débits (Wallonie).
-- IRM : avertissements météo et l'application de l'IRM.
-- 1722.be : aide non urgente des pompiers.
-- VMM : brochure et fiches techniques sur la protection de votre logement.
-- Vlaams Rampenfonds.
-
-Source : [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW : hydrométrie](https://hydrometrie.wallonie.be/home.html) · [IRM](https://www.meteo.be/fr/meteo/avertissements/explications-avertissements) · [1722](https://www.1722.be/fr/index.html) · [VMM : brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Source : [Denk vooruit : inondation](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [VMM : Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Centre de crise National : Inondation fluviale (rivière)](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/inondation-fluviale-ou-de-riviere) · [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [Centre de crise National : Un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)

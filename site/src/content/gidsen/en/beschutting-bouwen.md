@@ -7,13 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army TC 3-97.61 Military Mountaineering"
-    url: "https://archive.org/details/military-mountaineering-tc-3-97.61"
+    url: https://archive.org/details/military-mountaineering-tc-3-97.61
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -31,7 +31,16 @@ A good shelter keeps you dry, keeps the wind off and keeps your body heat with y
 | 5 | A hut of branches and leaves | Several hours, only with plenty of material |
 | 6 | A snow trench or snow cave | One to several hours, and you get wet |
 
-Start well before dark. If you are wet or tired, or someone is shivering, take the quickest option, not the best. How to choose the spot, and what is forbidden in Belgian forests and nature reserves, is in [Surviving outdoors](/en/app/gids/buiten-overleven/). Always check three things: nothing that can fall from above, no place where water can come, and out of the wind.
+Start well before dark. If you are wet or tired, or someone is shivering, take the quickest option, not the best.
+
+**Choosing the spot**
+
+- Nothing above you that can fall: no dead trees, loose branches or rocks.
+- No place where water can come: no stream bed, ravine or bank below the high-water line.
+- Out of the wind, and slightly higher on a slope. Cold air sinks into a valley at night.
+- Flat enough to lie down, with dry material nearby.
+- Away from insect nests, long grass with ticks and prickly or poisonous plants.
+- By an open spot where you can give signals.
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -39,7 +48,14 @@ Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 <svg viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three tarp set-ups. A: sloping tarp with the low side towards the wind. B: ridge tent with a ridge in the middle and two sloping sides. C: two layers above each other with an air gap between them, against the sun." style="display:block;width:100%;max-width:32rem;height:auto"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 170H210" stroke-width="1.5"/><path d="M175 170V40" stroke-width="7" stroke-opacity=".5"/><path d="M48 166L175 62" stroke-width="5"/><path d="M8 110h34m-9 -7l9 7l-9 7"/><circle cx="95" cy="159" r="6" stroke-width="2"/><path d="M104 161h58" stroke-width="8" stroke-opacity=".5"/><text x="110" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">A</text><path d="M240 170H440" stroke-width="1.5"/><path d="M268 160L340 62L412 160" stroke-width="5"/><path d="M268 160l-16 12m160 -12l16 12"/><circle cx="340" cy="62" r="5" fill="currentColor"/><circle cx="306" cy="159" r="6" stroke-width="2"/><path d="M315 161h58" stroke-width="8" stroke-opacity=".5"/><text x="340" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">B</text><path d="M470 170H670" stroke-width="1.5"/><path d="M490 170V62M650 170V62" stroke-width="7" stroke-opacity=".5"/><path d="M480 62H660" stroke-width="5"/><path d="M490 92H650" stroke-width="5"/><path d="M570 66v22m-5 -17l5 -5l5 5m-10 12l5 5l5 -5" stroke-width="1.5"/><circle cx="570" cy="22" r="10"/><circle cx="535" cy="159" r="6" stroke-width="2"/><path d="M544 161h58" stroke-width="8" stroke-opacity=".5"/><text x="570" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">C</text></g></svg>
 
-**A. Sloping tarp.** For wind from one direction, and for sitting by a fire. The low side faces the wind, the open side faces away from it. The steps are in [Surviving outdoors](/en/app/gids/buiten-overleven/).
+**A. Sloping tarp.** For wind from one direction, and for sitting by a fire. The low side faces the wind, the open side faces away from it.
+
+1. Choose two trees or poles 2 to 3 metres apart.
+2. Stretch a rope at hip height between the trees, or tie the corners of the tarpaulin to the trees.
+3. Slope the tarpaulin down to the ground, with its back to the wind, and fix it with pointed sticks through the eyelets.
+4. Tie a small stick of about 10 cm to each rope, close to the tarpaulin. That keeps rainwater from running in along the rope.
+5. If you expect rain or are staying longer, put a support in the middle.
+6. Put branches or your rucksack against the sides.
 
 **B. Ridge tent.** For rain and shifting wind, and the best choice for a night.
 
@@ -78,7 +94,15 @@ Source: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details
 
 ## A hut of branches
 
-The building steps are in [Surviving outdoors](/en/app/gids/buiten-overleven/). This is what separates a warm hut from a cold one:
+1. Lay a long ridgepole with one end on a sturdy support (a tree stump, a fork of two short sticks) or tie it to a tree at hip height.
+2. Lean large branches at an angle against both sides of the ridgepole, like the ribs of a wedge. Wide enough for your body, steep enough to shed water.
+3. Lay finer branches crosswise over the ribs, like a lattice.
+4. Cover everything with dry, light and soft material (leaves, grass, pine needles), **at least 1 metre thick**. The thicker, the better.
+5. Inside, put down a layer of **30 cm** of insulating material.
+6. At the entrance, have a pile of material ready that you can pull towards you to close the opening.
+7. Finally, lay branches on top, so that the wind does not blow the material away.
+
+**This is what separates a warm hut from a cold one:**
 
 - **Size.** Lie on the ground and mark your outline, with a hand's width extra all round. Building bigger means sleeping cold.
 - **Strength.** Hang from the ridgepole before you build on. If it moves, start again.
@@ -141,7 +165,7 @@ Source: [US National Weather Service: Caught in a Winter Storm](https://www.weat
 
 **Air.** Every closed shelter needs two openings: a low one where air comes in and a high one where it gets out. That also stops everything getting wet from condensation. Put out every flame before you sleep. Headache, drowsiness or nausea: get outside at once, even if it is cold.
 
-**With a fire.** Only outdoors, in front of the open side, and never under a synthetic tarp: sparks melt holes in it and it can catch fire. The distances are in [Making fire](/en/app/gids/vuur-maken/).
+**With a fire.** Only outdoors, in front of the open side, and never under a synthetic tarp: sparks melt holes in it and it can catch fire. The distances are in [Making, tending and putting out a fire](/en/app/gids/vuur-maken/).
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

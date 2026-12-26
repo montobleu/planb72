@@ -7,13 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army TC 3-97.61 Military Mountaineering"
-    url: "https://archive.org/details/military-mountaineering-tc-3-97.61"
+    url: https://archive.org/details/military-mountaineering-tc-3-97.61
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -31,7 +31,16 @@ Un bon abri vous garde au sec, arrête le vent et retient la chaleur de votre co
 | 5 | Une hutte de branches et de feuilles | Quelques heures, seulement si le matériau abonde |
 | 6 | Une tranchée ou une grotte de neige | D'une à quelques heures, vous serez mouillé |
 
-Commencez bien avant la nuit. Si vous êtes mouillé, fatigué, ou si quelqu'un frissonne, prenez le plus rapide, pas le meilleur. Le choix de l'emplacement et ce qui est interdit dans les forêts et réserves belges figurent dans [Survivre dans la nature](/fr/app/gids/buiten-overleven/). Vérifiez en tout cas trois choses : rien qui puisse tomber d'en haut, pas d'eau qui puisse monter, et à l'abri du vent.
+Commencez bien avant la nuit. Si vous êtes mouillé, fatigué, ou si quelqu'un frissonne, prenez le plus rapide, pas le meilleur.
+
+**Choisir l'emplacement**
+
+- Rien au-dessus de vous qui puisse tomber : pas d'arbres morts, de branches ou de rochers instables.
+- Pas d'endroit où l'eau peut monter : ni lit de ruisseau, ni ravin, ni berge sous la ligne des hautes eaux.
+- À l'abri du vent, et un peu plus haut sur une pente. Dans une vallée, l'air froid descend la nuit.
+- Assez plat pour s'allonger, avec du matériau sec à proximité.
+- Loin des nids d'insectes, des herbes hautes à tiques et des plantes épineuses ou toxiques.
+- Près d'un endroit dégagé où vous pouvez faire des signaux.
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -39,7 +48,14 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 
 <svg viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trois montages d'une bâche. A : bâche inclinée, côté bas face au vent. B : tente à deux pans avec un faîte au milieu. C : deux couches superposées séparées par une lame d'air, contre le soleil." style="display:block;width:100%;max-width:32rem;height:auto"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 170H210" stroke-width="1.5"/><path d="M175 170V40" stroke-width="7" stroke-opacity=".5"/><path d="M48 166L175 62" stroke-width="5"/><path d="M8 110h34m-9 -7l9 7l-9 7"/><circle cx="95" cy="159" r="6" stroke-width="2"/><path d="M104 161h58" stroke-width="8" stroke-opacity=".5"/><text x="110" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">A</text><path d="M240 170H440" stroke-width="1.5"/><path d="M268 160L340 62L412 160" stroke-width="5"/><path d="M268 160l-16 12m160 -12l16 12"/><circle cx="340" cy="62" r="5" fill="currentColor"/><circle cx="306" cy="159" r="6" stroke-width="2"/><path d="M315 161h58" stroke-width="8" stroke-opacity=".5"/><text x="340" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">B</text><path d="M470 170H670" stroke-width="1.5"/><path d="M490 170V62M650 170V62" stroke-width="7" stroke-opacity=".5"/><path d="M480 62H660" stroke-width="5"/><path d="M490 92H650" stroke-width="5"/><path d="M570 66v22m-5 -17l5 -5l5 5m-10 12l5 5l5 -5" stroke-width="1.5"/><circle cx="570" cy="22" r="10"/><circle cx="535" cy="159" r="6" stroke-width="2"/><path d="M544 161h58" stroke-width="8" stroke-opacity=".5"/><text x="570" y="200" font-size="20" fill="currentColor" stroke="none" text-anchor="middle">C</text></g></svg>
 
-**A. Bâche inclinée.** Pour un vent d'une seule direction, et pour s'asseoir près d'un feu. Le côté bas fait face au vent, le côté ouvert lui tourne le dos. Les étapes figurent dans [Survivre dans la nature](/fr/app/gids/buiten-overleven/).
+**A. Bâche inclinée.** Pour un vent d'une seule direction, et pour s'asseoir près d'un feu. Le côté bas fait face au vent, le côté ouvert lui tourne le dos.
+
+1. Choisissez deux arbres ou piquets distants de 2 à 3 mètres.
+2. Tendez une corde à hauteur de hanche entre les arbres, ou attachez les coins de la bâche aux arbres.
+3. Inclinez la bâche vers le sol, l'arrière face au vent, et fixez-la avec des piquets pointus à travers les œillets.
+4. Attachez un bâtonnet d'environ 10 cm à chaque corde, tout près de la bâche. L'eau de pluie ne coule alors pas le long de la corde vers l'intérieur.
+5. Si vous attendez de la pluie ou restez plus longtemps, placez un support au milieu.
+6. Placez des branches ou votre sac à dos contre les côtés.
 
 **B. Tente à deux pans.** Pour la pluie et le vent tournant, et le meilleur choix pour une nuit.
 
@@ -78,7 +94,15 @@ Source : [US Army TC 3-97.61 Military Mountaineering](https://archive.org/detail
 
 ## Une hutte de branches
 
-Les étapes de construction figurent dans [Survivre dans la nature](/fr/app/gids/buiten-overleven/). Voici ce qui sépare une hutte chaude d'une hutte froide :
+1. Posez une longue perche faîtière avec une extrémité sur un support solide (une souche, une fourche faite de deux bâtons courts) ou attachez-la à un arbre à hauteur de hanche.
+2. Placez de grosses branches en biais contre les deux côtés de la perche faîtière, comme les côtes d'un coin. Assez large pour votre corps, assez raide pour évacuer l'eau.
+3. Posez des branches plus fines en travers des côtes, comme une grille.
+4. Couvrez le tout de matériaux secs, légers et doux (feuilles, herbe, aiguilles de pin), sur **au moins 1 mètre d'épaisseur**. Plus c'est épais, mieux c'est.
+5. À l'intérieur, posez une couche de **30 cm** de matériau isolant.
+6. À l'entrée, préparez un tas de matériaux que vous pouvez tirer vers vous pour fermer l'ouverture.
+7. Pour finir, posez des branches par-dessus, afin que le vent n'emporte pas les matériaux.
+
+**Voici ce qui sépare une hutte chaude d'une hutte froide :**
 
 - **Taille.** Couchez-vous au sol et tracez votre contour, avec une largeur de main en plus tout autour. Construire plus grand, c'est dormir au froid.
 - **Solidité.** Suspendez-vous à la perche faîtière avant de continuer. Si elle bouge, recommencez.
@@ -141,7 +165,7 @@ Source : [US National Weather Service: Caught in a Winter Storm](https://www.wea
 
 **Air.** Tout abri fermé a besoin de deux ouvertures : une basse par où l'air entre et une haute par où il sort. Cela évite aussi que la condensation mouille tout. Éteignez toute flamme avant de dormir. Mal de tête, somnolence ou nausée : sortez immédiatement, même s'il fait froid.
 
-**Avec un feu.** Seulement dehors, devant le côté ouvert, et jamais sous une bâche synthétique : les étincelles y font des trous et elle peut prendre feu. Les distances figurent dans [Faire un feu](/fr/app/gids/vuur-maken/).
+**Avec un feu.** Seulement dehors, devant le côté ouvert, et jamais sous une bâche synthétique : les étincelles y font des trous et elle peut prendre feu. Les distances figurent dans [Faire, entretenir et éteindre un feu](/fr/app/gids/vuur-maken/).
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

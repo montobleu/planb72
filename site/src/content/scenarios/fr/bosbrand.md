@@ -1,192 +1,150 @@
 ---
 titel: Feu de nature
 volgorde: 13
-kort: "Un incendie dans un bois, une lande, des dunes ou un champ à proximité, ou les autorités avertissent d'un risque d'incendie élevé."
+kort: "Un feu de forêt, de lande ou de champ s'approche, ou une fumée épaisse stagne : de quel côté aller, quand décider vous-même de partir, que faire si vous êtes piégé et comment empêcher la fumée d'entrer."
 stappen:
-  - "Dans la nature : suivez les chemins pour vous éloigner du feu et de la fumée, de préférence perpendiculairement à la direction du vent. Ne courez jamais devant le feu."
-  - "Allez vers une voie publique, un grand espace revêtu ou une zone bâtie. Aidez les autres et adressez-vous aux personnes que vous croisez."
-  - "Appelez le 112 le plus vite possible et indiquez votre position avec des points de repère : chemins, étangs, tours d'observation, parkings. Pas de réseau : partez et prévenez les personnes que vous croisez en chemin. Voir aussi Numéros d'urgence, Si l'appel ne passe pas."
-  - "À la maison près de la nature : fermez les fenêtres et les portes et attendez les consignes des autorités."
-  - "Partez si les autorités le demandent. Coupez alors l'électricité et le gaz. N'évacuez pas de votre propre initiative."
-  - "Laissez les routes et les chemins forestiers libres pour les services de secours. Restez à l'écart de la zone de l'incendie."
+  - "Dehors : éloignez-vous du feu et de la fumée perpendiculairement au vent, vers une route, un endroit dégagé ou une zone bâtie."
+  - "Prévenez ceux que vous croisez. Appelez le 112 en donnant un point de repère. Si c'est impossible, continuez et prévenez la première maison."
+  - "Chez vous : si vous voyez des flammes ou si des étincelles tombent et que la route est libre, partez maintenant. Suivez ce que disent les secours si vous les entendez."
+  - "Si le feu est loin : fermez fenêtres, portes et grilles, coupez la ventilation et allez dans la pièce la plus éloignée de la fumée."
+  - "Éteignez poêles et bougies dans une pièce fermée. Si vous vous sentez somnolent ou avez mal à la tête, partez ou aérez."
+  - "Piégé : restez dans une maison solide ou dans la voiture sur un endroit dégagé, couché bas et couvert, jusqu'à ce que le feu soit passé."
 niet:
-  - "Ne fumez pas et ne faites ni feu ni barbecue dans les bois ou dans la nature."
-  - "Ne jetez pas de mégots, pas même par la fenêtre de la voiture."
-  - "Ne vous garez pas dans de l'herbe haute ou sèche."
+  - "Ne pas courir devant le feu."
+  - "Ne pas rouler dans une fumée épaisse."
+  - "Pas de feu, de mégot ni de barbecue dans la nature sèche."
+  - "Ne pas balayer cendre et suie à sec."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : feu de nature"
     url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret
-  - naam: "Agentschap Natuur en Bos : avertissements"
-    url: https://natuurenbos.be/waarschuwingen
-  - naam: "Service public de Wallonie : feux de nature et de forêt"
-    url: https://environnement.wallonie.be/feux
-  - naam: "Centre de crise National : évacuer"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer
-  - naam: "Centre de crise National : se mettre à l'abri"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri
+  - naam: "Pompiers des Pays-Bas : restez hors de la fumée"
+    url: https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/
+  - naam: "Suomi.fi: Wildfires and major building fires"
+    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires
   - naam: "Brandweer Nederland : feu de nature"
     url: https://www.brandweer.nl/onderwerpen/natuurbrand/
   - naam: "Brandweer Nederland : feu de nature à proximité"
     url: https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/
-  - naam: "Brandweer Nederland : conseils pour votre logement (de vacances) et ses abords"
-    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/
-  - naam: "Brandweer Nederland : conseils pour votre excursion"
-    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/
+  - naam: "NFCC : survivre à un feu de nature"
+    url: https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/
   - naam: "Ready.gov: Wildfires"
     url: https://www.ready.gov/wildfires
-  - naam: "Centre de crise National : informations pendant une situation d'urgence"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
-  - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie"
+    url: https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/
+  - naam: "University of California : piégé par un feu de nature"
+    url: https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire
+  - naam: "USGS: protecting against volcanic ash"
+    url: https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html
+  - naam: "Better Health Channel : eau de pluie après un feu de nature"
+    url: https://www.betterhealth.vic.gov.au/health/HealthyLiving/bushfires-and-water-tanks
+  - naam: "Brandweer Nederland : conseils pour votre excursion"
+    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/
+  - naam: "Brandweer Nederland : conseils pour votre logement (de vacances) et ses abords"
+    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+## Ce qui ne fonctionne plus
 
-Un feu de nature est un incendie dans un bois, une lande, des dunes, une prairie ou un champ. La chaleur, la sécheresse et le vent peuvent transformer une petite étincelle en un grand incendie. Les plus grands dangers sont d'être surpris et encerclé par le feu, et la fumée.
+- **L'air pur.** La fumée se déplace sur des kilomètres et stagne parfois des jours.
+- **Les routes.** Feu, fumée et circulation ferment la route. Partez donc tôt, ou pas du tout.
+- **Secours et messages.** Les pompiers sont occupés par le feu. Sans réseau, vous ne recevrez peut-être aucune alerte.
 
-**Risque d'incendie en Flandre.** L'Agentschap Natuur en Bos (ANB) attribue par province un code couleur au risque d'incendie dans les zones naturelles : vert, jaune, orange ou rouge. Vert signifie peu de danger : il n'y a pas de risque particulier et, en cas d'incendie, les pompiers interviennent avec des effectifs normaux. Plus le code est élevé, plus le danger est grand. En cas de risque d'incendie ou de tempête, les zones naturelles peuvent être fermées au public. Consultez le code sur natuurenbos.be avant de partir. Les propriétaires d'autres bois publics et privés courent le même risque.
+Source : [Centre de crise National : Incendie de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Pompiers des Pays-Bas : restez hors de la fumée](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/) · [Suomi.fi: Wildfires and major building fires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires)
 
-**Risque d'incendie en Wallonie.** En cas de sécheresse, le bourgmestre ou le gouverneur peut imposer une interdiction locale. Des panneaux d'information sont placés aux endroits sensibles. L'interdiction figure aussi sur le site web de la commune.
+## Premières heures
 
-**Information.** En cas d'incendie à proximité, suivez les canaux officiels de la commune et des autorités : la radio, la télévision et les véhicules de la police équipés de haut-parleurs, et si le réseau fonctionne aussi BE-Alert, les sites web et les réseaux sociaux. Ne vous fiez pas aux rumeurs ni aux messages de comptes inconnus sur les réseaux sociaux.
+**Vous êtes dehors**
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Agentschap Natuur en Bos](https://natuurenbos.be/waarschuwingen) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Centre de crise National : informations pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence)
+1. Regardez où va la fumée : le feu va dans le même sens. Éloignez-vous perpendiculairement. Si la fumée va vers le nord, allez vers l'est ou l'ouest.
+2. Suivez les chemins existants vers une route, une grande place revêtue, un champ nu ou une zone bâtie. Ne courez pas devant le feu.
+3. Marchez calmement : plus vous respirez fort, plus vous inhalez de fumée. Tenez un tissu devant le nez et la bouche.
+4. Emmenez tous ceux que vous croisez. Appelez le 112 en donnant un point de repère. Pas de réseau ? Continuez et prévenez la première maison.
 
-## Se préparer
+**Vous êtes chez vous**
 
-### Prévenir un incendie
+Si les autorités ou les pompiers demandent de partir ou de rester, faites-le tout de suite. Si vous n'entendez rien, décidez vous-même :
 
-- Ne fumez pas dans les bois ou dans la nature. N'y faites pas de feu, ni barbecue ni feu de camp. En Wallonie, faire du feu en forêt est expressément interdit.
-- Ne jetez jamais de mégots dans la nature, pas même par la fenêtre de la voiture.
-- Ne vous garez pas dans de l'herbe haute ou sèche. Le pot d'échappement ou le catalyseur devient assez chaud pour enflammer l'herbe.
-- Garez-vous uniquement sur les parkings officiels. Ne bloquez aucune barrière, aucun chemin ni aucune route forestière : les pompiers et l'ambulance doivent pouvoir y passer.
-- Soyez prudent avec les outils qui produisent des étincelles ou de la chaleur, comme une disqueuse ou un pistolet à air chaud.
-- En Wallonie, ne brûlez pas de déchets verts à moins de 25 mètres d'un bois. Gardez de l'eau à portée de main et suivez les règles communales.
-- Placez un barbecue sur un sol stable et incombustible, comme des pierres, du gravier ou des dalles, loin des plantes inflammables. Gardez un seau d'eau ou de sable à portée de main.
-- Le charbon de bois et les briquettes peuvent continuer à couver après usage. Jetez-les avec précaution.
-- Rapportez le verre et les déchets chez vous.
-- Emportez toujours un GSM quand vous allez dans la nature. Installez à l'avance l'application 112.
+| Situation | Ce que vous faites |
+|---|---|
+| Vous voyez des flammes ou des étincelles tombent, et la route qui s'éloigne du feu est libre | Partez maintenant, perpendiculairement au vent. À pied ou à vélo si la route est encombrée. |
+| Vous voyez ou sentez de la fumée, le feu est loin et ne vient pas vers vous | Restez à l'intérieur, empêchez la fumée d'entrer et regardez chaque demi-heure où va la fumée |
+| La route est coupée par le feu ou une fumée épaisse | Restez dans une maison solide : voir Piégé |
 
-### Votre logement en bordure d'un bois ou d'une lande
+Les personnes lentes, les enfants et les malades partent en premier. Fermez fenêtres, portes, gaz et courant, et prenez votre sac d'évacuation : voir [Évacuer](/fr/app/gids/evacuatie/).
 
-Si vous habitez près de la nature :
+Source : [Centre de crise National : Incendie de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Brandweer Nederland : feu de nature](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland : feu de nature à proximité](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [NFCC : survivre à un feu de nature](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [Suomi.fi: Wildfires and major building fires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires)
 
-- Nettoyez le toit et les gouttières au moins deux fois par an, au printemps et en automne. Faites-le plus souvent pendant les périodes sèches.
-- Faites ramoner le conduit de cheminée et installez un pare-étincelles.
-- N'empilez pas de bois de chauffage contre le logement.
-- Gardez une distance de 3 à 5 mètres entre la végétation et les bâtiments. Gardez la végétation inflammable à au moins 5 mètres d'une citerne de propane.
-- Les résineux et les conifères brûlent vite. Plantez-les à au moins 10 mètres des bâtiments. Le bouleau, le hêtre, le chêne, l'érable, le châtaignier, le peuplier et le noyer brûlent moins vite.
-- Enlevez les feuilles mortes, les branches et les déchets de taille. Tondez l'herbe court pendant les périodes sèches.
-- Posez du gravier ou des pierres comme coupe-feu. Gardez les chemins et les allées libres de plantes.
-- Veillez à ce que votre numéro de maison soit bien visible et que les pompiers puissent accéder à votre logement. Un camion de pompiers mesure jusqu'à 3,5 mètres de large et 4,2 mètres de haut.
-- Gardez prêt un tuyau d'arrosage qui atteint toutes les parties de votre terrain. Un étang avec une pompe peut aussi aider à garder humide un petit foyer.
+**Piégé**
 
-### Avec votre famille
+- **Dans la maison.** Remplissez d'eau baignoire, évier et seaux. Fermez tout et mettez des serviettes mouillées contre les fentes. Éloignez les meubles des fenêtres. Allez du côté le plus éloigné du feu, près d'une sortie, et restez bas. Éteignez les étincelles qui entrent. Il y aura du bruit et de la chaleur, mais le front de feu passe. Si la maison elle-même brûle, sortez vers un sol déjà brûlé.
+- **En voiture.** Garez-la hors de la route sur un endroit dégagé, de préférence derrière un mur, phares allumés. Fermez vitres et arrivée d'air. Couchez-vous sous le bord des vitres avec une couverture de laine ou de coton sur vous. Ne sortez qu'une fois le feu passé.
+- **Dehors.** Cherchez un mur, un rocher, un fossé ou un endroit nu sans végétation. Couvrez votre peau de laine ou de coton, couchez-vous sur le ventre et couvrez-vous de terre humide. Allez ensuite vers un sol déjà brûlé.
 
-- Gardez le réservoir de la voiture au moins à moitié plein, ou la batterie chargée, pour pouvoir partir rapidement.
-- Convenez de l'endroit où vous retrouver, de la manière de vous joindre et de ce que vous emportez.
-- Rassemblez les cartes d'identité, les médicaments, de l'eau, les affaires pour les animaux domestiques et les téléphones à un endroit fixe.
-- Connaissez votre itinéraire d'évacuation, même quand la circulation est dense. À pied ou à vélo, cela peut être plus rapide et plus sûr qu'en voiture.
-- Convenez à l'avance avec de la famille ou des amis de l'endroit où vous pouvez aller.
-- Préparez un kit d'urgence, avec aussi un masque N95 contre la fumée.
+Source : [University of California : piégé par un feu de nature](https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire) · [NFCC : survivre à un feu de nature](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires)
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland : logement](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/) · [Brandweer Nederland : excursion](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/) · [Brandweer Nederland : à proximité](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Ready.gov](https://www.ready.gov/wildfires)
+**Empêcher la fumée d'entrer**
 
-## Pendant
+1. Fermez fenêtres, portes, grilles et clapet de la cheminée. Coupez ventilation, hotte et climatisation qui prend l'air extérieur.
+2. Choisissez une pièce, la plus éloignée de la fumée. Mettez des serviettes mouillées contre la porte et bouchez les fentes avec du ruban adhésif.
+3. Éteignez poêle, chauffe-eau et tout appareil à flamme nue. N'allumez pas de bougies.
+4. Enlevez près de la porte les vêtements qui sentent la fumée.
+5. Restez assis au calme et buvez de l'eau. Un masque FFP2 bien ajusté arrête les poussières, pas les gaz. N'en mettez pas à un bébé ni à quelqu'un qui ne peut pas l'enlever seul.
+6. Le calfeutrage est pour peu de temps. Si vous vous sentez somnolent, si vous avez mal à la tête ou s'il fait trop chaud, partez ou aérez dès que la fumée est moins dense.
 
-### À la maison
+Essoufflé ou confus à cause de la fumée : voir [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/) et [Asthme, essoufflement et hyperventilation](/fr/app/eerste-hulp/22-astma-en-benauwdheid/). Si la fumée sent les produits chimiques, suivez [Nuage chimique](/fr/app/wat-nu/chemisch/).
 
-- Appelez le 112 si vous voyez un incendie ou si quelqu'un est en danger. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas).
-- Fermez les fenêtres et les portes.
-- N'évacuez pas de votre propre initiative. Attendez les recommandations des autorités via la radio et les véhicules à haut-parleurs, et si le réseau fonctionne via BE-Alert.
-- Vérifiez si vos voisins, les personnes âgées et les personnes en situation de handicap ont besoin d'aide.
-- Si vous devez partir : coupez l'électricité et le gaz, prenez votre kit d'urgence et partez immédiatement.
-- Si vous ne pouvez pas partir et qu'il n'y a pas d'ordre de départ : restez à l'intérieur, fenêtres et portes fermées. En cas de fumée : restez dans une pièce que vous pouvez isoler de l'air extérieur, et mettez la ventilation en recirculation ou fermez l'entrée d'air.
-- Si vous êtes vraiment bloqué : allumez les lumières pour que les secouristes vous trouvent. Appelez le 112 et indiquez votre position. Attendez-vous à un délai.
+Source : [Pompiers des Pays-Bas : restez hors de la fumée](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/) · [GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires)
 
-### À l'extérieur ou en déplacement
+## Premiers jours
 
-**Meilleur choix : s'éloigner du feu, perpendiculairement au vent.**
+- **Aérez quand l'air s'éclaircit,** souvent la nuit, après la pluie ou quand le vent tourne. Refermez si vous sentez la fumée.
+- **Montez la garde.** Convenez avec les voisins qui surveille le feu et le vent la nuit et comment réveiller tout le monde.
+- **Éteignez les étincelles autour de la maison** avec des seaux d'eau, une pelle et des chiffons mouillés, seulement si vous pouvez partir en sécurité. Ne montez pas sur le toit.
+- **Évitez les gros travaux dehors** et laissez jouer les enfants à l'intérieur. Ils respirent plus vite.
+- **Gardez votre sac prêt près de la porte** et la voiture dans le sens du départ.
 
-1. Suivez les chemins existants pour vous éloigner du feu et de la colonne de fumée.
-2. Marchez perpendiculairement à la direction dans laquelle l'incendie se déplace. Ne courez pas devant le feu et n'allez pas vers le feu. Si l'incendie vient du sud, allez vers l'est ou l'ouest, pas vers le nord.
-3. Allez vers une voie publique, un grand espace revêtu ou une zone bâtie.
-4. Aidez les autres personnes à rejoindre un endroit sûr.
-5. Appelez le 112 le plus vite possible ou utilisez l'application 112. Indiquez votre position avec des points de repère : chemins, étangs, tours d'observation, parkings.
+Source : [GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [NFCC : survivre à un feu de nature](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Brandweer Nederland : feu de nature à proximité](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Centre de crise National : Incendie de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret)
 
-**Pas de réseau ou l'appel ne passe pas ?** Partez le plus vite possible et prévenez les personnes que vous croisez en chemin (voir Numéros d'urgence, Si l'appel ne passe pas).
+## Qui a besoin d'une aide supplémentaire
 
-Ne prenez pas de risques et suivez les consignes des pompiers et des gardes forestiers.
+- **Les personnes malades du cœur ou des poumons** quittent la zone dès la première fumée ou vont dans la pièce propre, avec leurs médicaments.
+- **Qui utilise de l'oxygène** reste loin de toute flamme.
+- **Voisins peu mobiles :** passez les voir, fermez leurs fenêtres et convenez qui les emmène.
+- **Rentrez les animaux domestiques.** Mettez **le bétail** hors de la fumée, sur une prairie rase ou un endroit sans herbe sèche. Couvrez eau et nourriture.
 
-### En voiture
+Source : [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [Brandweer Nederland : feu de nature à proximité](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/)
 
-- Ne bloquez pas les chemins, les routes forestières ni les accès. Laissez la voie libre pour les pompiers et l'ambulance.
-- Suivez les consignes de la police et des pompiers. Si vous devez partir, prenez l'itinéraire indiqué par les autorités.
-- Si la route est encombrée ou fermée, envisagez de partir à pied ou à vélo.
+## Quand c'est terminé
 
-### Au travail ou à l'école
+1. Ne rentrez que lorsque le feu est parti. Allez-y de jour, avec chaussures épaisses, vêtements longs, gants de travail et masque.
+2. Faites le tour de la maison et éteignez ce qui rougeoie encore : sous le toit, dans les gouttières, tas de bois et buissons. Le premier jour, vérifiez à nouveau chaque heure.
+3. Restez loin des arbres carbonisés, des câbles au sol et de la cendre chaude : sous la cendre, le sol peut encore couver.
+4. Ouvrez les fenêtres. Mouillez suie et cendre, puis balayez-les ou ramassez-les. Ne balayez jamais à sec.
+5. Ne mangez pas de légumes couverts de suie, sauf si vous pouvez les éplucher. Ne laissez pas paître les animaux sur l'herbe couverte de cendre.
+6. Débranchez le tuyau de descente de votre tonneau ou citerne avant la pluie. Ne buvez pas l'eau si son odeur, son goût ou son aspect est anormal.
 
-- Suivez les consignes des autorités. S'il est demandé de rester à l'intérieur, les enfants restent aussi à l'intérieur à l'école.
-- N'allez pas chercher vos enfants si les autorités demandent de se mettre à l'abri. L'école fera savoir quand et comment vous pouvez venir les chercher.
-- Soyez prudent avec les outils qui produisent des étincelles ou de la chaleur à proximité de la nature.
-
-### Enfants
-
-- Convenez à l'avance avec vos enfants de ce qu'ils doivent faire et de l'endroit où vous vous retrouvez.
-- Mettez dans le sac d'urgence des enfants leur carnet de santé, des langes, des vêtements de rechange et quelques jouets.
-
-### Personnes vulnérables
-
-- Les personnes souffrant d'asthme, de BPCO ou d'une autre maladie pulmonaire sont particulièrement sensibles à la fumée. Limitez leur exposition avec un masque N95 ou une pièce fermée avec un purificateur d'air.
-- Si vous êtes malade, contactez votre médecin.
-- Prévoyez dans votre plan d'urgence des personnes à proximité pour aider les personnes moins mobiles. Proposez-leur de les emmener en cas d'évacuation.
-
-### Animaux domestiques et autres animaux
-
-- Convenez à l'avance de la manière de mettre vos animaux domestiques en sécurité.
-- Emportez une caisse de transport ou une cage, de la nourriture et les médicaments.
-- Les petits animaux domestiques sont parfois admis dans un centre d'accueil. Suivez les consignes officielles.
-- Si un animal doit rester sur place : dites aux services de secours combien d'animaux il y a et où ils se cachent. Laissez de l'eau et de la nourriture pour au moins 24 heures.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland : à proximité](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Centre de crise National : se mettre à l'abri](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/se-mettre-labri) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Ready.gov](https://www.ready.gov/wildfires) · [Centre de crise National : informations pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Après
-
-- N'entrez pas dans la zone sans l'autorisation des services de secours.
-- Ne rentrez chez vous que lorsque les autorités disent que c'est sûr.
-- Restez à l'écart des cendres chaudes, des arbres calcinés, des débris qui couvent et des restes incandescents. La chaleur dans le sol peut causer des brûlures ou un nouvel incendie.
-- Pour le nettoyage, portez des manches longues, un pantalon long, des gants de travail et des chaussures solides à semelles épaisses. Portez un masque et mouillez les débris pour limiter la poussière.
-- Prenez des photos des dégâts et contactez votre assureur.
-- N'appelez qu'en cas d'urgence. Si le réseau fonctionne, envoyez plutôt des messages, pour que le réseau reste libre.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Ready.gov](https://www.ready.gov/wildfires)
+Source : [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [University of California : piégé par un feu de nature](https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire) · [GGD Leefomgeving (Pays-Bas) : fumée et suie en cas d'incendie](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Better Health Channel : eau de pluie après un feu de nature](https://www.betterhealth.vic.gov.au/health/HealthyLiving/bushfires-and-water-tanks)
 
 ## À ne pas faire
 
-- Ne fumez pas dans les bois ou dans la nature.
-- Ne faites ni feu, ni feu de camp, ni barbecue dans les bois ou dans la nature.
-- Ne jetez pas de mégots, pas même par la fenêtre de la voiture.
-- Ne vous garez pas dans de l'herbe haute ou sèche et ne bloquez pas les chemins ni les routes forestières.
-- Ne courez pas devant le feu et n'allez pas vers le feu.
-- N'allez pas regarder. Restez à l'écart de la zone naturelle.
-- N'évacuez pas de votre propre initiative, mais partez immédiatement si les autorités le demandent.
+- Ne pas courir devant le feu et ne pas rouler dans une fumée épaisse.
+- Ne pas attendre de voir les flammes près de la maison pour partir.
+- Ne pas aller regarder et ne pas bloquer les chemins forestiers.
+- Pas de feu, de cigarette ni de barbecue dans la nature, et ne pas se garer dans l'herbe sèche : le pot d'échappement chaud peut l'enflammer.
+- Ne pas brûler de déchets verts par temps sec ou venteux.
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/)
+Source : [Centre de crise National : Incendie de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Brandweer Nederland : feu de nature](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland : conseils pour votre excursion](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/) · [Pompiers des Pays-Bas : restez hors de la fumée](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/)
 
-## Plus d'informations
+## À préparer
 
-À lire à l'avance, ou quand Internet fonctionne :
+- Nettoyez toit et gouttières au printemps et en automne. N'empilez pas le bois de chauffage contre la maison.
+- Gardez 3 à 5 mètres libres entre buissons et bâtiments, et 10 mètres pour les conifères. Tondez l'herbe court.
+- Préparez dehors des seaux, une pelle et un tonneau d'eau : sans courant, le tuyau d'arrosage peut être à sec.
+- Connaissez deux chemins pour partir, dont un à pied, et gardez le réservoir à moitié plein.
+- Mettez ruban adhésif, serviettes et masques FFP2 dans la pièce que vous pouvez garder sans fumée.
 
-- Risque d'incendie dans les zones naturelles flamandes : [natuurenbos.be/waarschuwingen](https://natuurenbos.be/waarschuwingen)
-- Risque d'incendie et interdictions en Wallonie : [environnement.wallonie.be/feux](https://environnement.wallonie.be/feux)
-- Risque et recommandations : [Centre de crise National : feu de nature](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret)
-- L'application 112, à installer à l'avance : [112.be](https://112.be/fr/application-mobile)
-- Voir aussi les fiches **Incendie** et **Chaleur**.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret)
+Source : [Brandweer Nederland : conseils pour votre logement (de vacances) et ses abords](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/) · [Centre de crise National : Incendie de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html)

@@ -2,20 +2,18 @@
 titel: "Outils et couteaux"
 module: vaardigheden
 volgorde: 4
-kort: "Utiliser, affûter et entretenir en sécurité couteau, scie et hache, l'outillage de base, ce que vous pouvez improviser et ce que dit la loi sur les armes."
+kort: "Utiliser, affûter et entretenir en sécurité couteau, scie et hache, l'outillage de base nécessaire et ce que vous pouvez improviser."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army TM 9-243 Use and Care of Hand Tools"
-    url: "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983"
+    url: https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983
   - naam: "US Forest Service: An Ax to Grind"
-    url: "https://archive.org/details/an-ax-to-grind"
+    url: https://archive.org/details/an-ax-to-grind
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
-  - naam: "Moniteur belge : loi sur les armes du 8 juin 2006"
-    url: "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel"
+    url: https://archive.org/details/fm-21-76-survival-manual
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -32,7 +30,7 @@ En situation de crise, une coupure est un gros problème, car les secours arrive
 6. Portez de bonnes chaussures et des lunettes pour fendre, scier du métal et frapper sur du métal.
 7. Rangez l'outil dès que vous le posez. Perdu dans l'herbe, il est introuvable et dangereux.
 
-Un couteau **tranchant** est plus sûr qu'un couteau émoussé : il demande moins de force et dérape moins. Gardez la trousse de secours à portée. Le soin d'une coupure est décrit dans [Soin des plaies et infection](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/), et une hémorragie importante dans [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/).
+Un couteau **tranchant** est plus sûr qu'un couteau émoussé : il demande moins de force et dérape moins. Gardez la trousse de secours à portée. Le soin d'une coupure est décrit dans [Soins des plaies, infection et tétanos](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/), et une hémorragie importante dans [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/).
 
 Source : [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983) · [US Forest Service: An Ax to Grind](https://archive.org/details/an-ax-to-grind)
 
@@ -164,11 +162,3 @@ Source : [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/detai
 On peut aiguiser du métal en le frottant patiemment sur une pierre plate et rugueuse, avec de l'eau. Portez des lunettes ou détournez le visage quand vous cassez de la pierre ou du verre.
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Ce que dit la loi
-
-- **Interdits** en Belgique, même chez soi : couteaux à cran d'arrêt et à lame jaillissante, couteaux papillon, couteaux à lancer, coups-de-poing américains et couteaux qui ressemblent à un autre objet.
-- **Port.** Vous ne pouvez porter une arme en vente libre que si vous pouvez justifier d'un motif légitime. Partez du principe que cela vaut aussi pour un grand couteau ou une hache en rue.
-- **En pratique :** transportez couteau et hache dans un étui, au fond du sac à dos, pas à la ceinture ni à portée de main dans la voiture. Si vous pouvez expliquer que vous allez camper ou travailler, vous avez un motif.
-
-Source : [Moniteur belge : loi sur les armes du 8 juin 2006](https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel)

@@ -2,89 +2,120 @@
 titel: Navigation ohne GPS
 module: buiten
 volgorde: 1
-kort: "Den Weg finden ohne Handy oder GPS: Karte und Kompass, Richtung bestimmen mit Sonne, Schattenstab, Uhr und Polarstern, Entfernungen mit Schritten schätzen, Koordinaten lesen und durchgeben und was Sie tun, wenn Sie sich verirrt haben."
+kort: "Den Weg finden ohne Handy oder GPS: was Sie tun, wenn Sie sich verirrt haben, Richtung mit Sonne und Sternen, die eigene Gegend mit einer Straßenkarte, Karte und Kompass und Entfernung mit Schritten messen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)"
-    url: https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation
-  - naam: "US Army ATP 3-50.21 Survival (2018, für die öffentliche Nutzung freigegeben), Kapitel 7"
-    url: https://archive.org/details/survival-atp-3-50-21
-  - naam: "NGI: Topografische Karten"
-    url: https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/
-  - naam: "NGI: FAQ (Kartografie und Koordinatensysteme)"
-    url: https://ngi.be/faq/
-  - naam: "NGI: Topomapviewer"
-    url: https://ngi.be/online-resources/topomapviewer/
   - naam: "National Park Service: Outdoor Emergency Plan"
     url: https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf
+  - naam: "US Army ATP 3-50.21 Survival (2018, für die öffentliche Nutzung freigegeben), Kapitel 7"
+    url: https://archive.org/details/survival-atp-3-50-21
+  - naam: "US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)"
+    url: https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation
   - naam: "National Park Service: Junior Ranger Park Explorer"
     url: https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm
-  - naam: "Deutscher Alpenverein: Erste Hilfe (Broschüre 2012)"
-    url: https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf
-  - naam: "Deutscher Alpenverein: So geht das, Notfall alpin"
-    url: https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83
-  - naam: "Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?"
-    url: https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur
-  - naam: "Nationales Krisenzentrum: Naturbrand"
-    url: https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand
-  - naam: "KMI: Wie schütze ich mich vor Blitzen?"
-    url: https://www.meteo.be/nl/switch-language/634?nis=21004
-  - naam: "112.be: Mobile Anwendung 112 BE"
-    url: https://112.be/de/mobile-anwendung
-  - naam: "Ready.gov: Evacuation"
-    url: https://www.ready.gov/evacuation
+  - naam: "US Army FM 21-18 Foot Marches"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
+  - naam: "NGI: Topografische Karten"
+    url: https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Warum das nötig ist
+## Verirrt: bleiben oder gehen
 
-Navigation (Karte, Kompass und GPS) gehört zu den zehn Grundausrüstungsgegenständen für alle, die in die Natur gehen. Üben Sie vorab mit Kompass oder GPS und nehmen Sie Ersatzbatterien mit. Fällt Ihr Handy oder GPS aus, müssen Sie auf eine Karte, einen Kompass oder die Hilfsmittel zurückgreifen, die Ihnen die Natur bietet.
+**Schritt 1: Halten Sie an und atmen Sie durch.** Nehmen Sie sich einen Moment Zeit, um in Ruhe nachzudenken. Treffen Sie nicht direkt nach dem Schock eine Entscheidung: Warten Sie, bis der erste Schreck vorbei ist, sehen Sie sich dann die Lage an und entscheiden Sie.
 
-Wer ohne GPS navigiert, kombiniert drei Dinge:
+**Schritt 2: Bestimmen Sie Ihren Standort.** Verwenden Sie Ihre Karte, Ihren Kompass, Ihr GPS oder sichtbare Orientierungspunkte.
 
-1. **Richtung**: mit einem Kompass oder ohne Kompass mit der Sonne, einem Schattenstab, einer Uhr oder den Sternen.
-2. **Entfernung**: mit Ihren Schritten oder durch Schätzen.
-3. **Das Gelände**: erkennbare Punkte der Karte in der Landschaft wiederfinden.
+**Schritt 3: Gehen Sie Ihren Weg zurück**, wenn das sicher möglich ist, bis Sie wieder auf Ihrer geplanten Route sind.
 
-Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
+**Schritt 4: Gelingt das nicht, bleiben Sie, wo Sie sind,** und geben Sie Signale. Wenn Sie sich fortbewegen, sind Sie schwerer zu finden. Bewegen Sie sich nur bei unmittelbarer Lebensgefahr fort. Haben Sie Empfang, rufen Sie 112 an. Treffen Sie jemanden, bitten Sie ihn, Hilfe zu holen. Siehe [Notruf](/de/app/gids/noodoproep/).
 
-## Bevor Sie aufbrechen
+**Während Sie warten**
 
-- **Nehmen Sie eine Karte mit.** Drucken Sie sie aus, laden Sie sie herunter oder besorgen Sie sie im Voraus. Nehmen Sie zum Wandern eine detaillierte topografische Karte. Üben Sie das Kartenlesen.
-- **Sehen Sie sich Ihre Route auf der Karte an.** Notieren Sie Orientierungspunkte unterwegs.
-- **Üben Sie mit Ihrem Kompass** oder Ihrem GPS, bevor Sie aufbrechen. Nehmen Sie Ersatzbatterien für Ihre Lampe mit.
-- **Hinterlassen Sie einen Tourenplan** bei jemandem, der nicht mitkommt: wohin Sie gehen, welche Route, wann Sie zurück sind.
-- **Nehmen Sie eine Pfeife und einen Spiegel mit.** Siehe den Leitfaden zu Signalen und Notcodes.
-- **Tragen Sie helle Kleidung**, damit Suchmannschaften Sie leichter sehen.
+- Suchen Sie Schutz vor Sonne, Regen, Wind oder Schnee.
+- Sehen Sie nach, was Sie bei sich haben, und gehen Sie sparsam damit um.
+- Halten Sie sich warm: Ziehen Sie zusätzliche Schichten an, wenn Ihnen kalt wird.
+- Geben Sie Signale: Pfeifen Sie dreimal, Pause, erneut dreimal. Blinken Sie SOS mit Ihrer Lampe. Blinken Sie mit Ihrem Spiegel zu Flugzeugen und Hubschraubern. Legen Sie Ihre Plane oder Steine in eine Form, die man von oben sieht.
+- Sparen Sie Ihre Kräfte und warten Sie geduldig.
+- Machen Sie bei hoher Brandgefahr kein Feuer.
 
-**Karten von Belgien (NGI).** Das Nationale Geographische Institut erstellt vier Reihen topografischer Karten:
+**Wann doch gehen?** Gründe, sich fortzubewegen: Der Ort bietet nicht genug Wasser, Nahrung oder Schutz, oder Sie können von dort nicht kommunizieren. Gehen Sie erst, wenn Sie sicher sind, dass Sie Wasser, Schutz, Nahrung und Hilfe erreichen können, oder wenn Sie nach mehreren Tagen Warten überzeugt sind, dass keine Hilfe kommt, und Sie für die Reise ausgerüstet sind. Verlassen Sie keinen sicheren Unterschlupf, um bei schlechtem Wetter aufzubrechen. Sind Sie verletzt oder haben Sie eine Kopfverletzung, schränkt das Ihre Fähigkeit ein, zu gehen und gute Entscheidungen zu treffen.
 
-| Reihe | Maßstab | 1 cm auf der Karte sind | Geeignet für |
-| --- | --- | --- | --- |
-| Topo25 | 1:25 000 | 250 m | Wandern und Radfahren. Kartenausschnitt 16 mal 10 km. Die Basiskarte des NGI; die Karten im Maßstab 1:10 000 und 1:20 000 werden nicht mehr hergestellt. |
-| Topo50 | 1:50 000 | 500 m | Eine Region erkunden. Kartenausschnitt 32 mal 20 km. Die fünfte Ausgabe wird bis 2028 für ganz Belgien erwartet. |
-| Topo100 | 1:100 000 | 1 km | Übersicht pro Provinz (neun Kartenblätter) |
-| Topo250 | 1:250 000 | 2,5 km | Übersicht über das Land |
+**Müssen Sie doch gehen**
 
-- Topo25 und Topo50 sind in der belgischen Projektion Lambert 2008 erstellt, zusätzlich mit einem UTM-Gitter (Zone 31, teilweise 32) und geografischen Koordinaten.
-- Im Kartenrand stehen die **Legende** und die **magnetische Missweisung**.
-- Auf klassischen topografischen Karten stehen **keine Straßennamen**.
-- Mit dem kostenlosen **Topomapviewer** des NGI (Web und App) können Sie die Karten ansehen, Entfernungen messen und einen Kartenausschnitt als PDF zum Ausdrucken speichern. Der Viewer braucht eine Internetverbindung; das PDF können Sie vorab ausdrucken.
+- Nutzen Sie Leitlinien im Gelände (einen Bach, eine Straße, einen Weg oder eine Hochspannungsleitung), um Ihre Richtung zu halten.
+- Beurteilen Sie unterwegs ständig Ihre Kräfte: Ruhe, Trinken, Essen, Verletzungen.
+- Achten Sie darauf, ob sich das Wetter ändert.
+- Halten Sie früh genug an, um vor der Dunkelheit noch einen Unterschlupf bauen zu können.
+- Achten Sie in einer Gruppe aufeinander, auch auf Kälte- und Hitzeschäden.
 
-**Kompass und Metall.** Metall und Elektrizität stören einen Kompass. Halten Sie diese Abstände ein:
+**Jemand ist verletzt.** Versorgen Sie ihn zuerst. Schicken Sie dann zwei Personen um Hilfe, mit einer schriftlichen Beschreibung des Ortes. Die anderen bleiben. Sind Sie allein mit dem Verletzten, lassen Sie ihn nur allein zurück, wenn es keine andere Möglichkeit gibt.
 
-| Was | Abstand |
+**Kindern** bringen Sie bei: Bleib, wo du bist, wenn du dich verirrt hast. Such dir einen Baum oder eine Bank und bleib dort. Hör, ob jemand deinen Namen ruft, wink und pfeif. Niemand ist dir böse.
+
+Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [National Park Service: Junior Ranger Park Explorer](https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm)
+
+## Richtung bestimmen ohne Kompass
+
+| Methode | Wann | Genauigkeit |
+| --- | --- | --- |
+| Schattenstab | Tagsüber, mit Sonne, 10 bis 15 Minuten Zeit | Einfach und genau |
+| Uhr mit Zeigern | Tagsüber, mit Sonne | Kann ungenau sein, vor allem näher am Äquator |
+| Polarstern | Nachts, klarer Himmel | Weniger als 1 Grad von geografisch Nord |
+| Sonnenauf- und -untergang | Grobe Richtung | Vor Mittag steht die Sonne im Osten, nach Mittag im Westen |
+
+**Der Schattenstab**
+
+1. Stecken Sie einen Stock oder Ast senkrecht an einer ebenen Stelle in den Boden, an der er einen deutlichen Schatten wirft.
+2. Markieren Sie die Spitze des Schattens mit einem Steinchen oder Zweig. **Diese erste Markierung ist immer Westen**, überall auf der Erde.
+3. Warten Sie 10 bis 15 Minuten, bis sich die Schattenspitze einige Zentimeter verschoben hat. Markieren Sie die neue Spitze.
+4. Ziehen Sie eine gerade Linie durch beide Markierungen: Das ist ungefähr die Ost-West-Linie.
+5. Stellen Sie sich so hin, dass die erste Markierung (West) links von Ihnen ist. Dann ist Norden vor Ihnen, Osten rechts und Süden hinter Ihnen.
+
+Eine Linie senkrecht zur Ost-West-Linie ist ungefähr die Nord-Süd-Linie.
+
+**Die Uhr (Nordhalbkugel, wie Belgien)**
+
+1. Halten Sie die Uhr flach und richten Sie den **Stundenzeiger auf die Sonne**.
+2. In der Mitte zwischen Stundenzeiger und **12 Uhr** liegt **Süden**. Gilt die Sommerzeit, nehmen Sie die Mitte zwischen Stundenzeiger und **13 Uhr**.
+3. Sind Sie unsicher, welche Seite Norden ist: Vor Mittag steht die Sonne im Osten, nach Mittag im Westen.
+
+Diese Methode kann Fehler verursachen und Sie im Kreis laufen lassen. Überprüfen Sie sie nach einer Stunde Gehen erneut, am besten mit einem Schattenstab.
+
+**Der Polarstern**
+
+1. Suchen Sie den Großen Bären (den „Großen Wagen“).
+2. Die beiden Sterne an der Vorderseite des Wagenkastens heißen **Zeigersterne**.
+3. Ziehen Sie eine gedachte Linie durch die Zeigersterne und verlängern Sie sie um etwa das **Fünffache** ihres Abstands zueinander.
+4. Dort steht der **Polarstern**, der letzte Stern in der Deichsel des Kleinen Bären. Er ist nicht der hellste Stern, aber er steht die ganze Nacht fast an derselben Stelle.
+5. Genau unter dem Polarstern, am Horizont, liegt Norden.
+
+Einen Stern tief am nördlichen Horizont können Sie etwa eine halbe Stunde lang als Zielpunkt verwenden. Gehen Sie nach Süden, überprüfen Sie Ihre Richtung jede Viertelstunde.
+
+Quelle: [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army ATP 3-50.21, Kapitel 7](https://archive.org/details/survival-atp-3-50-21)
+
+## In der eigenen Gegend ohne Bildschirm
+
+Meist müssen Sie nicht durch einen Wald, sondern zu Verwandten, einer Wasserstelle oder einem Dorf weiter weg. Das gelingt mit einer Straßenkarte, einem alten Atlas oder einer Skizze von jemandem, der den Weg kennt.
+
+1. Schreiben Sie die Dörfer und Kreuzungen Ihrer Strecke der Reihe nach auf einen Zettel, mit der Entfernung dazwischen. Die Schilder an der Straße tragen dieselben Namen.
+2. Berechnen Sie die Entfernung mit dem Maßstab (siehe die Tabelle). Legen Sie einen Faden entlang der Straße auf die Karte und messen Sie den Faden.
+3. Rechnen Sie zu Fuß mit 4 km pro Stunde am Tag auf befestigter Straße und 3 km pro Stunde im Dunkeln, Pausen nicht mitgezählt.
+4. Folgen Sie Leitlinien: einem Kanal, einer Bahnstrecke, einer Hochspannungsleitung oder einer großen Straße in Ihre Richtung. Gehen Sie daneben, nie auf den Gleisen oder der Autobahn.
+5. Wählen Sie einen Auffangpunkt: eine Brücke, einen Kirchturm oder eine Kreuzung, die Ihnen sagt, dass Sie zu weit sind.
+6. Streichen Sie jedes Dorf durch, das hinter Ihnen liegt. So wissen Sie bei Nebel oder im Dunkeln, wo Sie zuletzt sicher waren.
+7. Notieren Sie unterwegs auf Ihrem Zettel, wo es Wasser, ein offenes Geschäft oder eine Sperre gibt. Das ist wertvoll für alle, die nach Ihnen gehen.
+
+| Maßstab | 1 cm auf der Karte sind |
 | --- | --- |
-| Hochspannungsleitungen | 55 m |
-| Ein Fahrzeug | 18 m |
-| Telefondrähte und Stacheldraht | 10 m |
-| Ein Stahlhelm oder Gewehr | 0,5 m |
+| 1:25 000 | 250 m |
+| 1:50 000 | 500 m |
+| 1:100 000 | 1 km |
+| 1:250 000 | 2,5 km |
 
-Prüfen Sie Ihren Kompass regelmäßig an einer bekannten Richtung. Kontrollieren Sie auch, ob die Nadel frei dreht und nicht hängen bleibt.
-
-Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [NGI: Topografische Karten](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/) · [NGI: FAQ](https://ngi.be/faq/) · [NGI: Topomapviewer](https://ngi.be/online-resources/topomapviewer/) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
+Quelle: [US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [NGI: Topografische Karten](https://ngi.be/aanbod/kaarten-en-fotos/topografische-kaarten/)
 
 ## Karte und Kompass: die Grundlagen
 
@@ -118,48 +149,18 @@ Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subj
 - **Auffangpunkt**: ein auffälliger Punkt, der Ihnen sagt, dass Sie abbiegen müssen oder zu weit gegangen sind.
 - **Angriffspunkt**: der letzte leicht erkennbare Punkt vor Ihrem Ziel. Von dort gehen Sie genau mit Kompass und Schritten weiter. Am besten nicht mehr als 500 Meter von Ihrem Ziel entfernt.
 
+**Kompass und Metall.** Metall und Elektrizität stören einen Kompass. Halten Sie diese Abstände ein:
+
+| Was | Abstand |
+| --- | --- |
+| Hochspannungsleitungen | 55 m |
+| Ein Fahrzeug | 18 m |
+| Telefondrähte und Stacheldraht | 10 m |
+| Ein Stahlhelm oder Gewehr | 0,5 m |
+
+Prüfen Sie Ihren Kompass regelmäßig an einer bekannten Richtung. Kontrollieren Sie auch, ob die Nadel frei dreht und nicht hängen bleibt.
+
 Quelle: [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
-
-## Richtung bestimmen ohne Kompass
-
-| Methode | Wann | Genauigkeit |
-| --- | --- | --- |
-| Schattenstab | Tagsüber, mit Sonne, 10 bis 15 Minuten Zeit | Einfach und genau |
-| Uhr mit Zeigern | Tagsüber, mit Sonne | Kann ungenau sein, vor allem näher am Äquator |
-| Polarstern | Nachts, klarer Himmel | Weniger als 1 Grad von geografisch Nord |
-| Sonnenauf- und -untergang | Grobe Richtung | Vor Mittag steht die Sonne im Osten, nach Mittag im Westen |
-
-**Der Schattenstab**
-
-1. Stecken Sie einen Stock oder Ast senkrecht an einer ebenen Stelle in den Boden, an der er einen deutlichen Schatten wirft.
-2. Markieren Sie die Spitze des Schattens mit einem Steinchen oder Zweig. **Diese erste Markierung ist immer Westen**, überall auf der Erde.
-3. Warten Sie 10 bis 15 Minuten, bis sich die Schattenspitze einige Zentimeter verschoben hat. Markieren Sie die neue Spitze.
-4. Ziehen Sie eine gerade Linie durch beide Markierungen: Das ist ungefähr die Ost-West-Linie.
-5. Stellen Sie sich so hin, dass die erste Markierung (West) links von Ihnen ist. Dann ist Norden vor Ihnen, Osten rechts und Süden hinter Ihnen.
-
-Eine Linie senkrecht zur Ost-West-Linie ist ungefähr die Nord-Süd-Linie.
-
-**Schattenuhr.** Stellen Sie den Stock senkrecht auf den Schnittpunkt beider Linien. Das westliche Ende der Ost-West-Linie ist 6 Uhr, das östliche 18 Uhr, die Nord-Süd-Linie ist 12 Uhr. Der Schatten ist der Stundenzeiger. Jeder Tag hat so 12 ungleiche Stunden, von Sonnenaufgang (6 Uhr) bis Sonnenuntergang (18 Uhr). Um die Mittagszeit kommt die Zeit der Uhrzeit am nächsten.
-
-**Die Uhr (Nordhalbkugel, wie Belgien)**
-
-1. Halten Sie die Uhr flach und richten Sie den **Stundenzeiger auf die Sonne**.
-2. In der Mitte zwischen Stundenzeiger und **12 Uhr** liegt **Süden**. Gilt die Sommerzeit, nehmen Sie die Mitte zwischen Stundenzeiger und **13 Uhr**.
-3. Sind Sie unsicher, welche Seite Norden ist: Vor Mittag steht die Sonne im Osten, nach Mittag im Westen.
-
-Diese Methode kann Fehler verursachen und Sie im Kreis laufen lassen. Gleichen Sie Ihre Uhr deshalb mit einer Schattenuhr ab und überprüfen Sie sie nach einer Stunde Gehen erneut.
-
-**Der Polarstern**
-
-1. Suchen Sie den Großen Bären (den „Großen Wagen“).
-2. Die beiden Sterne an der Vorderseite des Wagenkastens heißen **Zeigersterne**.
-3. Ziehen Sie eine gedachte Linie durch die Zeigersterne und verlängern Sie sie um etwa das **Fünffache** ihres Abstands zueinander.
-4. Dort steht der **Polarstern**, der letzte Stern in der Deichsel des Kleinen Bären. Er ist nicht der hellste Stern, aber er steht die ganze Nacht fast an derselben Stelle.
-5. Genau unter dem Polarstern, am Horizont, liegt Norden.
-
-Einen Stern tief am nördlichen Horizont können Sie etwa eine halbe Stunde lang als Zielpunkt verwenden. Gehen Sie nach Süden, überprüfen Sie Ihre Richtung jede Viertelstunde.
-
-Quelle: [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army ATP 3-50.21, Kapitel 7](https://archive.org/details/survival-atp-3-50-21)
 
 ## Entfernungen messen und schätzen
 
@@ -187,108 +188,29 @@ Beispiel: Wer normalerweise 120 Schritte für 100 Meter braucht, kann bergauf 13
 - Lernen Sie, sich 100 Meter im Gelände vorzustellen. Bis 500 Meter zählen Sie, wie oft 100 Meter zwischen Ihnen und dem Punkt liegen.
 - Weiter als 500 Meter: Wählen Sie einen Punkt auf halber Strecke, schätzen Sie die Entfernung bis dorthin und verdoppeln Sie sie.
 
-**Entfernung zu einem Gewitter.** Zählen Sie die Sekunden zwischen Blitz und Donner und teilen Sie durch drei: Das ist ungefähr die Entfernung in Kilometern. Zählen Sie 10 Sekunden oder weniger, ist das Gewitter gefährlich nah.
+Quelle: [US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
 
-Quelle: [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [KMI: Wie schütze ich mich vor Blitzen?](https://www.meteo.be/nl/switch-language/634?nis=21004)
+## Ihren Standort beschreiben
 
-## Koordinaten lesen und durchgeben
+Schreiben Sie Ihren Standort für die Person auf, die Hilfe holt. Eine erkennbare Beschreibung funktioniert immer, Koordinaten nur, wenn der andere sie nutzen kann.
 
-**Geografische Koordinaten** geben einen Ort in Grad (°), Minuten (') und Sekunden (") an. Jedes Grad hat 60 Minuten, jede Minute 60 Sekunden.
+- Das letzte Dorf, die letzte Kreuzung oder Hausnummer, bei der Sie sicher waren, und wie lange und in welche Richtung Sie danach gegangen sind.
+- Was Sie sehen: Brücke, Teich, Kirchturm, Mast, Parkplatz, Nummer auf einem Pfahl.
+- Koordinaten von einem GPS-Gerät oder Handy, das auch ohne Netz funktioniert: Notieren Sie alle Ziffern, mit N (Nord) und E (Ost).
+- Auf einer topografischen Karte lesen Sie den Gitterwert zuerst nach rechts, dann nach oben.
+- Wie viele Sie sind, wer verletzt ist und welche Farbe Ihre Kleidung hat.
 
-- **Breite**: wie weit nördlich oder südlich des Äquators, von 0° bis 90°. Sagen Sie immer **N** oder **S** (auf Englisch N oder S).
-- **Länge**: wie weit östlich oder westlich des Meridians von Greenwich, von 0° bis 180°. Sagen Sie immer **O** oder **W** (auf Englisch E oder W).
-- Belgien liegt auf der Nordhalbkugel und östlich von Greenwich.
+Quelle: [US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf)
 
-**Gitterkoordinaten** (Lambert 2008 oder UTM auf den NGI-Karten): Lesen Sie immer zuerst **nach rechts**, dann **nach oben**. Zuerst den Ost-West-Wert, dann den Nord-Süd-Wert.
+## Bevor Sie aufbrechen
 
-**Welches System?** Lambert 2008 ist das offizielle belgische Koordinatensystem. Es schließt an das europäische System ETRS89 an und verwendet dasselbe Referenzmodell wie die Satellitennavigation. Es gibt auch weltweite Systeme wie WGS 84. Das NGI bietet mit cConvert ein offizielles Umrechnungswerkzeug an. Sagen Sie beim Durchgeben immer, welches System Sie verwenden.
+- **Legen Sie eine Karte bereit**, von Ihrer Gegend und von der Strecke zu Ihrem Ziel. Drucken Sie sie aus, solange es geht. Nehmen Sie zum Wandern eine topografische Karte.
+- **Sehen Sie sich Ihre Route auf der Karte an.** Notieren Sie Orientierungspunkte unterwegs.
+- **Üben Sie mit Ihrem Kompass** oder Ihrem GPS, bevor Sie aufbrechen. Nehmen Sie Ersatzbatterien für Ihre Lampe mit.
+- **Hinterlassen Sie einen Tourenplan** bei jemandem, der nicht mitkommt: wohin Sie gehen, welche Route, wann Sie zurück sind.
+- **Nehmen Sie eine Pfeife und einen Spiegel mit.** Siehe [Signale und Notcodes](/de/app/gids/signalen-en-noodcodes/).
+- **Tragen Sie helle Kleidung**, damit Suchmannschaften Sie leichter sehen.
 
-**Ihren Standort an die Hilfsdienste durchgeben, oder an die Person, die für Sie Hilfe holt**
+- **Kennen Sie Ihre Route rückwärts** ebenso gut wie vorwärts. Schauen Sie sich unterwegs regelmäßig um: Der Rückweg sieht anders aus.
 
-| Was Sie haben | Was Sie durchgeben |
-| --- | --- |
-| Die App 112 BE (wenn das Netz funktioniert) | Rufen Sie über die App an: Die Notrufzentrale sieht Ihren Standort. Bestätigen Sie ihn mündlich. |
-| Ein Handy mit GPS | Die GPS-Koordinaten Ihres Geräts |
-| Eine Karte | Den Namen des Weges oder Gebiets, von dem Sie aufgebrochen sind, Ihren letzten bekannten Standort, Koordinaten von der Karte, wenn Sie diese lesen können |
-| Nichts | Erkennbare Punkte: Wege, Weiher, Aussichtstürme, Parkplätze, markante Punkte, in den Bergen die Höhe |
-
-Sagen Sie auch, welche Kleidung Sie tragen (Farbe), was Sie bei sich haben und ob jemand ein medizinisches Problem hat. Haben Sie keinen Empfang und holt jemand anderes Hilfe, geben Sie ihm dieselben Angaben mit.
-
-Quelle: [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [NGI: FAQ](https://ngi.be/faq/) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Nationales Krisenzentrum: Naturbrand](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand) · [Deutscher Alpenverein: Erste Hilfe](https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf) · [112.be: Mobile Anwendung 112 BE](https://112.be/de/mobile-anwendung)
-
-## Den Weg zurückfinden und Spuren hinterlassen
-
-- **Bleiben Sie auf den Wegen.** In flämischen Wäldern und Naturgebieten ist das auch die Regel: Fußgänger dürfen nur die vorgesehenen Straßen und Wege benutzen, außer in abgegrenzten Spielzonen. So verirren Sie sich auch weniger leicht.
-- **Achten Sie unterwegs auf** Wegkreuzungen, Infotafeln und Orientierungspunkte. Prüfen Sie regelmäßig, ob Sie noch auf Ihrer geplanten Route sind.
-- **Kennen Sie Ihre Route rückwärts** ebenso gut wie vorwärts. Schauen Sie sich regelmäßig um: Der Rückweg sieht anders aus.
-- **Hinterlassen Sie eine Informationsspur**: einen Tourenplan bei jemandem zu Hause. Müssen Sie bei einer Notsituation aufbrechen, hinterlassen Sie eine Nachricht, wann Sie aufgebrochen sind und wohin Sie gehen.
-
-Quelle: [Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21, Kapitel 7](https://archive.org/details/survival-atp-3-50-21) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Verirrt: bleiben oder gehen
-
-**Schritt 1: Halten Sie an und atmen Sie durch.** Nehmen Sie sich einen Moment Zeit, um in Ruhe nachzudenken. Treffen Sie nicht direkt nach dem Schock eine Entscheidung: Warten Sie, bis der erste Schreck vorbei ist, sehen Sie sich dann die Lage an und entscheiden Sie.
-
-**Schritt 2: Bestimmen Sie Ihren Standort.** Verwenden Sie Ihre Karte, Ihren Kompass, Ihr GPS oder sichtbare Orientierungspunkte.
-
-**Schritt 3: Gehen Sie Ihren Weg zurück**, wenn das sicher möglich ist, bis Sie wieder auf Ihrer geplanten Route sind.
-
-**Schritt 4: Bitten Sie um Hilfe**, wenn das nicht gelingt. Haben Sie Empfang, rufen Sie 112 an (siehe den Leitfaden zum Notruf). Kein Empfang: Sprechen Sie jemanden an, dem Sie begegnen, und bitten Sie ihn, an einen Ort mit Empfang zu gehen und dort 112 anzurufen. Ist niemand da, bleiben Sie, wo Sie sind, und geben Sie Signale (siehe weiter unten).
-
-**Schritt 5: Bleiben Sie, wo Sie sind.** Wenn Sie sich fortbewegen, ist es schwieriger, Sie zu finden. Bewegen Sie sich nur bei unmittelbarer Lebensgefahr fort.
-
-**Während Sie warten**
-
-- Suchen Sie Schutz vor Sonne, Regen, Wind oder Schnee.
-- Sehen Sie nach, was Sie bei sich haben, und gehen Sie sparsam damit um.
-- Halten Sie sich warm: Ziehen Sie zusätzliche Schichten an, wenn Ihnen kalt wird.
-- Geben Sie Signale: Pfeifen Sie dreimal, Pause, erneut dreimal. Blinken Sie SOS mit Ihrer Lampe. Blinken Sie mit Ihrem Spiegel zu Flugzeugen und Hubschraubern. Legen Sie Ihre Plane oder Steine in eine Form, die man von oben sieht.
-- Sparen Sie Ihre Kräfte und warten Sie geduldig.
-- Machen Sie bei hoher Brandgefahr kein Feuer.
-
-**Wann doch gehen?** Gründe, sich fortzubewegen: Der Ort bietet nicht genug Wasser, Nahrung oder Schutz, oder Sie können von dort nicht kommunizieren. Gehen Sie erst, wenn Sie sicher sind, dass Sie Wasser, Schutz, Nahrung und Hilfe erreichen können, oder wenn Sie nach mehreren Tagen Warten überzeugt sind, dass keine Hilfe kommt, und Sie für die Reise ausgerüstet sind. Verlassen Sie keinen sicheren Unterschlupf, um bei schlechtem Wetter aufzubrechen. Sind Sie verletzt oder haben Sie eine Kopfverletzung, schränkt das Ihre Fähigkeit ein, zu gehen und gute Entscheidungen zu treffen.
-
-**Müssen Sie doch gehen**
-
-- Nutzen Sie Leitlinien im Gelände (einen Bach, eine Straße, einen Weg oder eine Hochspannungsleitung), um Ihre Richtung zu halten.
-- Beurteilen Sie unterwegs ständig Ihre Kräfte: Ruhe, Trinken, Essen, Verletzungen.
-- Achten Sie darauf, ob sich das Wetter ändert.
-- Halten Sie früh genug an, um vor der Dunkelheit noch einen Unterschlupf bauen zu können.
-- Achten Sie in einer Gruppe aufeinander, auch auf Kälte- und Hitzeschäden.
-
-Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21, Kapitel 7](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
-
-## Jemand ist verletzt
-
-- Schicken Sie zwei oder mehr Personen los, um die Hilfsdienste zu benachrichtigen. Die anderen bleiben bei dem Verletzten.
-- Sind Sie allein mit dem Verletzten: Versorgen Sie ihn so gut wie möglich und holen Sie dann Hilfe.
-- Geben Sie den Personen, die losgehen, eine genaue Ortsbeschreibung mit.
-- Bewegen Sie den Verletzten nur bei unmittelbarer Lebensgefahr.
-- Lassen Sie einen Verletzten nur allein zurück, wenn es keine andere Möglichkeit gibt.
-- Machen Sie sich sichtbar: Legen Sie Ihre Plane oder Steine in eine Form, die man von oben sieht.
-
-Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Deutscher Alpenverein: So geht das, Notfall alpin](https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83)
-
-## Nach Person
-
-| Wer | Was passt |
-| --- | --- |
-| Kinder | Bringen Sie ihnen bei: Wenn du dich verirrt hast, **bleib, wo du bist**. Such dir einen Baum (oder eine Bank, einen Laternenpfahl, einen großen Stein) und bleib dort. Hör, ob jemand deinen Namen ruft. Wink mit den Armen, blas in deine Pfeife, blink mit deiner Lampe. Deine Familie ist nicht böse. |
-| Eltern | Erstellen Sie einen Tourenplan und geben Sie ihn jemandem, der nicht mitkommt. Nehmen Sie die zehn Grundausrüstungsgegenstände mit (Karte und Kompass, Licht, Erste Hilfe, Wasser, Nahrung, zusätzliche Kleidung, Unterschlupf, Sonnenschutz, Feuer, Werkzeug). Halten Sie die Gruppe zusammen; muss jemand die Gruppe verlassen, dann mit einem Partner. |
-| Gruppen | Bleiben Sie zusammen. Vereinbaren Sie, wie in einem Familiennotfallplan, einen Treffpunkt. |
-| Wer allein geht | Hinterlassen Sie immer einen Tourenplan bei jemandem, der zu Hause bleibt. |
-| Wer verletzt ist oder sich schwer bewegen kann | Bleiben Sie vor Ort und geben Sie Signale. |
-
-Quelle: [National Park Service: Junior Ranger Park Explorer](https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Nach Ort
-
-| Ort | Was passt |
-| --- | --- |
-| Wald oder Naturgebiet in Flandern | Bleiben Sie auf den Wegen; das ist auch die Regel. Rufen Sie 112 an und nennen Sie erkennbare Punkte (Wege, Weiher, Aussichtstürme, Parkplätze). Fliehen Sie bei einem Brand über bestehende Wege vom Feuer weg, am besten quer zum Wind, zu einer öffentlichen Straße oder einer geschlossenen Ortschaft. Kein Empfang bei einem Brand: Evakuieren Sie so schnell wie möglich und sprechen Sie Menschen an, denen Sie begegnen. |
-| Berge | Geben Sie das alpine Notsignal, wenn Sie kein Telefon haben, aber in Sicht- oder Hörweite eines Tals oder einer Hütte sind. Nennen Sie bei einem Notruf markante Geländepunkte, die Höhe und möglichst Koordinaten. |
-| Nachts | Verwenden Sie den Polarstern. Ihre Schritte werden im Dunkeln kürzer. Wählen Sie Zielpunkte mit einer deutlichen Form. Halten Sie früh genug an, um noch einen Unterschlupf zu bauen. |
-| Nebel, Regen, Schnee | Ihre Schritte werden kürzer. Zählen Sie mehr Schritte pro 100 Meter. Verwenden Sie den Kompass und Leitlinien im Gelände. |
-| Bei einem Gewitter | Zählen Sie die Sekunden zwischen Blitz und Donner. Bei 10 Sekunden oder weniger: Suchen Sie einen sicheren Unterschlupf. |
-
-Quelle: [Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Nationales Krisenzentrum: Naturbrand](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/naturbrand) · [Deutscher Alpenverein: Erste Hilfe](https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [KMI: Wie schütze ich mich vor Blitzen?](https://www.meteo.be/nl/switch-language/634?nis=21004) · [US Army ATP 3-50.21, Kapitel 7](https://archive.org/details/survival-atp-3-50-21)
+Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army FM 3-25.26 Map Reading and Land Navigation (2001, für die öffentliche Nutzung freigegeben)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)

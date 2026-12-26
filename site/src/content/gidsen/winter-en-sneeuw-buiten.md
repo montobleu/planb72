@@ -7,19 +7,23 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US National Weather Service: Ice and Frost Safety"
-    url: "https://www.weather.gov/safety/winter-ice-frost"
+    url: https://www.weather.gov/safety/winter-ice-frost
   - naam: "VRT NWS: Brandweer over door het ijs zakken"
-    url: "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/"
-  - naam: "Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
+    url: https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/
+  - naam: "ANWB: schaatsen op natuurijs"
+    url: https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen
+  - naam: "Cheshire Fire and Rescue: ice safety"
+    url: https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wat doen bij onderkoeling?"
+    url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
   - naam: "US National Weather Service: Cold Water Hazards and Safety"
-    url: "https://www.weather.gov/safety/coldwater"
+    url: https://www.weather.gov/safety/coldwater
 ---
 
 ## Waar het op aankomt
@@ -51,6 +55,8 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 
 **Handen, hoofd, voeten.** Wanten zijn warmer dan handschoenen. Een muts en iets rond je hals doen meer dan een extra trui. Doe geen extra paar sokken aan als je schoenen daardoor knellen. Draag reservesokken en -wanten tegen je lichaam: daar drogen ze. Katoen en jeans zijn nat en koud de slechtste keuze.
 
+Laagjes maken, wanten en sokken naaien en natte schoenen drogen staat in [Kleding en schoenen](/app/gids/kleding-en-schoenen/).
+
 **Ogen.** Zon op sneeuw kan je ogen verbranden, ook bij lichte bewolking. Draag een zonnebril. Noodoplossing: een strook karton of stof met twee smalle, horizontale spleten, en roet of houtskool onder je ogen.
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Caught in a Winter Storm](https://www.weather.gov/safety/winter-during)
@@ -73,7 +79,7 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 
 ## Sneeuw en ijs smelten
 
-Ook in de kou heb je 2 tot 3 liter vocht per dag nodig. Donkergele urine in de sneeuw betekent dat je te weinig drinkt.
+Ook in de kou drink je: reken op 3 liter water per persoon per dag. Donkergele urine in de sneeuw betekent dat je te weinig drinkt.
 
 **Eet geen sneeuw.** Dat koelt je van binnen af en kost meer dan het oplevert.
 
@@ -81,7 +87,7 @@ Ook in de kou heb je 2 tot 3 liter vocht per dag nodig. Donkergele urine in de s
 2. Neem alleen witte sneeuw, weg van wegen, daken en dieren.
 3. Doe eerst een **bodempje water** in de pot. Droge sneeuw kan aanbranden en smelt trager.
 4. Voeg telkens een beetje sneeuw toe en roer.
-5. Laat het water minstens 5 minuten koken. Sneeuw is niet zuiverder dan de plek waar ze ligt. Andere methodes staan in [Water](/app/gids/water/).
+5. Laat het water minstens 5 minuten koken. Sneeuw is niet zuiverder dan de plek waar ze ligt. Andere methodes staan in [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
 
 **Zonder brander**
 
@@ -95,7 +101,7 @@ Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-
 
 ## IJs op water
 
-**De veilige keuze is: ga er niet op.** In Vlaamse natuurgebieden mag je alleen op ijs dat de beheerder heeft opengesteld. IJs is nooit overal even dik.
+**De veilige keuze is: ga er niet op.** IJs is nooit overal even dik. Moet je er toch over, ga dan nooit alleen of in het donker. Hang een fluitje en twee priemen of lange spijkers om je nek en neem een touw mee, maar nooit om je nek.
 
 | Wat je ziet | Wat je doet |
 | --- | --- |
@@ -110,17 +116,31 @@ Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-
 
 **Je zakt erdoor**
 
-1. De kou beneemt je de adem. Hou je hoofd boven water en wacht tot je weer rustig ademt. Dat duurt een tot drie minuten.
-2. Draai je naar de kant waar je vandaan kwam: daar hield het ijs.
-3. Leg je armen plat op het ijs, trappel met je benen tot je horizontaal ligt en duw jezelf eruit.
-4. Lukt dat niet, zet je voeten dan tegen de rand achter je en duw je op je rug het ijs op.
-5. **Sta niet op.** Rol of kruip weg, langs de weg waarlangs je kwam.
-6. Zwak ijs? Breek het voor je uit, in de richting van de kant.
-7. Ga meteen naar een warme plek en trek droge kleding aan.
+1. Spreid je armen, zodat je niet onder het ijs schiet. Hou je hoofd boven water.
+2. De kou beneemt je de adem. Wacht tot je weer rustig ademt. Dat duurt een tot drie minuten. Daarna verliezen je handen snel kracht, dus dan doe je het meteen.
+3. Draai je naar de kant waar je vandaan kwam: daar hield het ijs.
+4. Leg je armen plat op het ijs of prik je priemen erin, trappel met je benen tot je horizontaal ligt en duw jezelf eruit.
+5. Lukt dat niet, zet je voeten dan tegen de rand achter je en duw je op je rug het ijs op.
+6. **Sta niet op.** Rol of kruip weg, langs de weg waarlangs je kwam.
+7. Zwak ijs? Breek het voor je uit, in de richting van de kant.
+8. Ga meteen naar een warme plek en trek droge kleding aan.
 
-**Iemand anders zakt erdoor.** Ga niet naar de rand. Bel 112. Lukt bellen niet, stuur dan iemand om hulp. Roep wat de persoon moet doen. Werp of schuif een touw, ladder, tak of sjaal toe. Moet je dichterbij, ga dan plat liggen. Daarna: [Onderkoeling](/app/eerste-hulp/10-onderkoeling-en-bevriezing/) en zo nodig [Verdrinking](/app/eerste-hulp/14-verdrinking/).
+**Lukt klimmen niet?** Leg je armen op het ijs, hou je gezicht boven water, beweeg zo weinig mogelijk en blijf roepen of fluiten.
 
-Bron: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Brandweer over door het ijs zakken](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [Vlaanderen.be: Wat mag u als bezoeker doen in de Vlaamse natuur?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
+**Onder het ijs geraakt?** Dik ijs breek je van onder niet stuk. Zoek het gat en zwem er op je rug naartoe. Zie je het niet, zoek dan een donkere plek, daar is het ijs het dunst. Ligt er sneeuw op het ijs, zoek dan een lichte plek.
+
+**Iemand anders zakt erdoor**
+
+1. Blijf aan de kant. Bel 112. Lukt bellen niet, stuur dan iemand naar het dichtstbijzijnde huis en blijf zelf bij het slachtoffer.
+2. Roep kort wat de persoon moet doen: vasthouden, trappelen, plat blijven.
+3. Ga plat liggen en steek een ladder, tak, sjaal of jas uit. Laat los als je zelf naar het gat getrokken wordt.
+4. Te ver? Gooi een touw of iets dat drijft.
+5. Alleen als het echt niet anders kan en het ijs jou draagt: schuif plat op een ladder of plank, met een touw om je middel dat anderen aan de kant vasthouden.
+6. Hou de persoon na de redding liggend, trek natte kleding uit, droog af en pak warm in. Niet warm wrijven, geen alcohol.
+
+Verder: [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/) en zo nodig [Verdrinking](/app/eerste-hulp/14-verdrinking/).
+
+Bron: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Brandweer over door het ijs zakken](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [ANWB: schaatsen op natuurijs](https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen) · [Cheshire Fire and Rescue: ice safety](https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Wat doen bij onderkoeling?](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
 
 ## Vast in de auto in sneeuw
 

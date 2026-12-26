@@ -7,17 +7,17 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-18 Foot Marches"
-    url: "https://archive.org/details/fm-21-18-foot-marches-1990"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "Croix-Rouge de Flandre : premiers secours, leçon 7, plaies cutanées"
-    url: "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf"
+    url: https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
   - naam: "Vlaamse Codex : code de la route (arrêté royal du 1er décembre 1975)"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782"
+    url: https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -39,7 +39,7 @@ origineel_datum: "2026-12-26"
 - **Le plus lent fixe l'allure.** Placez cette personne en tête.
 - Prévoyez un point où passer la nuit et un point à mi-chemin où vous arrêter. Arrivez avant la nuit, au moins deux heures avant le coucher du soleil si vous devez encore préparer un couchage.
 
-Faut-il rester ou partir, et avec quoi : voyez [Évacuation](/fr/app/gids/evacuatie/). Trouver son chemin sans téléphone : voyez [Navigation sans GPS](/fr/app/gids/navigatie-zonder-gps/).
+Faut-il rester ou partir, et avec quoi : voyez [Évacuer](/fr/app/gids/evacuatie/). Trouver son chemin sans téléphone : voyez [Naviguer sans GPS](/fr/app/gids/navigatie-zonder-gps/).
 
 Source : [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
@@ -82,6 +82,8 @@ Ce sont vos pieds qui décident si vous arriverez. Regardez-les avant d'avoir ma
 6. **Un point chaud ou rouge ?** Arrêtez-vous **tout de suite**, pas à la prochaine pause. Séchez et collez dessus un sparadrap lisse ou du ruban de sport.
 7. **Le soir :** lavez, séchez bien, aussi entre les orteils, et reposez-vous pieds nus. Dormez en chaussettes sèches.
 
+Réparer, sécher et imperméabiliser des chaussures : voir [Vêtements et chaussures](/fr/app/gids/kleding-en-schoenen/).
+
 Des pieds mouillés et froids pendant des heures peuvent être gravement abîmés, même au-dessus de zéro. Picotements, perte de sensibilité et peau blanche et fripée en sont le début. Séchez-les et réchauffez-les, ne frottez pas, et ne repartez pas en chaussettes mouillées.
 
 Source : [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
@@ -91,7 +93,7 @@ Source : [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-fo
 1. Lavez-vous les mains et mettez des gants jetables si vous en avez.
 2. **L'ampoule ne gêne pas :** laissez-la intacte. Couvrez-la pour que rien ne frotte.
 3. **L'ampoule gêne ou va se déchirer, et elle est fermée :** nettoyez la peau, percez-la au bord inférieur avec une aiguille désinfectée et faites sortir doucement le liquide. Laissez la peau en place. Couvrez d'un pansement pour ampoules ou d'un pansement stérile.
-4. **L'ampoule est déjà ouverte :** soignez-la comme une plaie. Rincez à l'eau propre, séchez en tamponnant et couvrez. Voyez [Soin des plaies et infection](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/).
+4. **L'ampoule est déjà ouverte :** soignez-la comme une plaie. Rincez à l'eau propre, séchez en tamponnant et couvrez. Voyez [Soins des plaies, infection et tétanos](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/).
 5. Supprimez la cause : un pli, un caillou, des chaussettes mouillées, un lacet trop lâche.
 
 Ne percez pas vous-même l'ampoule d'une personne diabétique ou à l'immunité affaiblie : demandez à un médecin. Faites de même si l'endroit devient rouge, chaud, gonflé ou purulent. Cela vaut pour les ampoules de frottement, pas pour les cloques de brûlure ou de gelure.
@@ -102,7 +104,7 @@ Source : [Croix-Rouge de Flandre : premiers secours, leçon 7, plaies cutanées]
 
 - **Buvez avant d'avoir soif,** par petites quantités : environ un demi-litre par heure de marche, un litre par chaleur et gros effort.
 - **Contrôle :** une urine foncée signifie qu'il faut boire davantage.
-- **À porter :** 1,5 à 2 litres par adulte. Prévoyez un itinéraire qui passe là où vous pouvez remplir. Purifiez l'eau des ruisseaux et étangs, voyez [Eau](/fr/app/gids/water/).
+- **À porter :** 1,5 à 2 litres par adulte. Prévoyez un itinéraire qui passe là où vous pouvez remplir. Purifiez l'eau des ruisseaux et étangs, voyez [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
 - **Sel.** Mangez quelque chose de salé en buvant si vous transpirez beaucoup. Des litres d'eau sans manger peuvent être dangereux.
 - **Mangez** un petit quelque chose toutes les heures : noix, pain, fruits secs, biscuits.
 - **Chaleur :** marchez avant 10 heures et après 16 heures. Entre les deux, reposez-vous à l'ombre. Voyez [Chaleur et sécheresse dehors](/fr/app/gids/hitte-en-droogte-buiten/).
@@ -128,9 +130,8 @@ Une voiture est plus dangereuse pour vous que la plupart des choses que vous fuy
 1. Utilisez dans cet ordre ce qui existe : trottoir, accotement, piste cyclable, et seulement ensuite la chaussée.
 2. Sur la chaussée, marchez à **gauche**, face à la circulation, le plus près possible du bord. Si vous ne voyez rien venir dans un virage, passez un moment du côté où l'on vous voit le mieux.
 3. Marchez en file.
-4. Un groupe avec un guide peut marcher à droite. À partir de cinq personnes avec un guide, il peut aussi marcher à gauche, en file indienne.
-5. **Traverser :** à angle droit, sur un passage pour piétons s'il y en a un à moins de 20 m environ. Arrêtez-vous, regardez et écoutez. Traversez tous ensemble, pas en ordre dispersé.
-6. Ne marchez jamais le long ou en travers d'une autoroute ou d'une voie ferrée. On entend un train trop tard.
+4. **Traverser :** perpendiculairement à la route, à un endroit où vous voyez loin des deux côtés. Arrêtez-vous, regardez et écoutez. Traversez avec tout le groupe en même temps, pas en file étirée.
+5. Ne marchez jamais le long ou en travers d'une autoroute ou d'une voie ferrée. Vous entendez un train trop tard.
 
 Si les feux ne fonctionnent pas, partez du principe que personne ne s'arrête.
 

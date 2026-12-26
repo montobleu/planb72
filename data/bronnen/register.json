@@ -20806,5 +20806,185 @@
     "eigenaar": "NHS Greater Glasgow and Clyde",
     "url": "https://www.nhsggc.scot/?p=83335",
     "land": "GB"
+  },
+  {
+    "id": "ucar-wolken",
+    "naam": "UCAR: wolken bij een weerfront",
+    "eigenaar": "UCAR Center for Science Education",
+    "url": "https://scied.ucar.edu/learning-zone/clouds/cloud-form-weather-fronts",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "ea-zandzakken",
+    "naam": "Environment Agency: zandzakken goed gebruiken",
+    "eigenaar": "Environment Agency (VK)",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf",
+    "land": "GB",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "ucanr-natuurbrand",
+    "naam": "University of California: ingesloten door een natuurbrand",
+    "eigenaar": "UC Agriculture and Natural Resources",
+    "url": "https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "nfcc-natuurbrand",
+    "naam": "NFCC: overleven bij een natuurbrand",
+    "eigenaar": "National Fire Chiefs Council (VK)",
+    "url": "https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "betterhealth-regenwater",
+    "naam": "Better Health Channel: regenwater na een natuurbrand",
+    "eigenaar": "Department of Health, Victoria",
+    "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/bushfires-and-water-tanks",
+    "land": "AU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "scenarios"
+    ]
+  },
+  {
+    "id": "tennessee-kleding",
+    "naam": "University of Tennessee: kleding herstellen",
+    "eigenaar": "University of Tennessee Extension, 4-H",
+    "url": "https://4h.tennessee.edu/wp-content/uploads/sites/47/2022/08/Activity-10.pdf",
+    "land": "US",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "oxfam-rits",
+    "naam": "Oxfam: een kapotte rits herstellen",
+    "eigenaar": "Oxfam GB",
+    "url": "https://www.oxfam.org.uk/oxfam-in-action/oxfam-blog/how-to-fix-a-broken-zipper/",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "ifixit-zool",
+    "naam": "iFixit: een losse zool lijmen",
+    "eigenaar": "iFixit",
+    "url": "https://www.ifixit.com/Guide/Repair+walking+boots-+shoes-+trainers+with+detached+sole/189822",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "ifixit-ritsschuiver",
+    "naam": "iFixit: een ritsschuiver bijstellen",
+    "eigenaar": "iFixit",
+    "url": "https://www.ifixit.com/Guide/Repairing+Zipper+Slider/35496",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "hellosewing-wanten",
+    "naam": "Hello Sewing: wanten uit een trui",
+    "eigenaar": "Hello Sewing",
+    "url": "https://hellosewing.com/sweater-mittens/",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "lonesentry-voetdoeken",
+    "naam": "US War Department: voetdoeken wikkelen",
+    "eigenaar": "Lone Sentry (heruitgave van US War Department, 1942)",
+    "url": "https://lonesentry.com/articles/ttt08/foot-bandages.html",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "scoutlife-natte-schoenen",
+    "naam": "Scout Life: droge voeten in natte schoenen",
+    "eigenaar": "Scouting America",
+    "url": "https://scoutlife.org/outdoors/ask-the-gear-guy/6522/preventing-soggy-socks/comment-page-1",
+    "land": "US",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
   }
 ]

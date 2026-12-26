@@ -2,20 +2,18 @@
 titel: "Tools and knives"
 module: vaardigheden
 volgorde: 4
-kort: "Using, sharpening and maintaining a knife, saw and axe safely, which basic tools you need, what you can improvise and what the weapons law says."
+kort: "Using, sharpening and maintaining a knife, saw and axe safely, which basic tools you need and what you can improvise."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army TM 9-243 Use and Care of Hand Tools"
-    url: "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983"
+    url: https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983
   - naam: "US Forest Service: An Ax to Grind"
-    url: "https://archive.org/details/an-ax-to-grind"
+    url: https://archive.org/details/an-ax-to-grind
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
-  - naam: "Belgian Official Gazette: Weapons Act of 8 June 2006"
-    url: "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel"
+    url: https://archive.org/details/fm-21-76-survival-manual
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -32,7 +30,7 @@ In a crisis a cut is a big problem, because help comes more slowly. Work more sl
 6. Wear sturdy shoes and glasses when chopping, sawing metal and striking metal.
 7. Put it away as soon as you lay it down. Loose in the grass it is impossible to find and dangerous.
 
-A **sharp** knife is safer than a blunt one: you need less force and it slips less. Keep the first-aid kit ready. How to treat a cut is in [Wound care and infection](/en/app/eerste-hulp/17-wondverzorging-en-infectie/), and heavy bleeding in [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/).
+A **sharp** knife is safer than a blunt one: you need less force and it slips less. Keep the first-aid kit ready. How to treat a cut is in [Wound care, infection and tetanus](/en/app/eerste-hulp/17-wondverzorging-en-infectie/), and heavy bleeding in [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/).
 
 Source: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983) · [US Forest Service: An Ax to Grind](https://archive.org/details/an-ax-to-grind)
 
@@ -164,11 +162,3 @@ Source: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/detail
 You can sharpen metal by patiently rubbing it with water over a rough, flat stone. Wear glasses or look away when you break stone or glass.
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## What the law says
-
-- **Forbidden** in Belgium, even at home: flick knives and gravity knives with a lock, butterfly knives, throwing knives, knuckledusters and knives that look like another object.
-- **Carrying.** You may carry a freely available weapon only if you can show a lawful reason for it. Assume this also applies to a large knife or an axe in the street.
-- **In practice:** transport knife and axe in a cover, at the bottom of your rucksack, not on your belt and not within reach in the car. If you can explain that you are going camping or working, you have a reason.
-
-Source: [Belgian Official Gazette: Weapons Act of 8 June 2006](https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel)

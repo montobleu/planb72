@@ -2,351 +2,156 @@
 titel: "Evakuieren"
 module: evacuatie
 volgorde: 1
-kort: "Wann Sie aufbrechen und wann nicht, was Sie mitnehmen, wie Sie Ihr Haus zurücklassen, zu Fuß, mit dem Auto oder ohne Auto, mit Kindern, älteren Menschen, Menschen mit einer Behinderung, Haustieren und Vieh, und was in der Notunterkunft und bei der Rückkehr geschieht."
+kort: "Aufbrechen, ohne dass jemand es organisiert: wann Sie bleiben oder gehen, wohin, was Sie mitnehmen, wie Sie das Haus zurücklassen, mit Kindern, Nachbarn und Tieren, und wie Sie zurückkehren."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "Nationales Krisenzentrum: Flussüberschwemmung"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Tiere"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere"
-  - naam: "Nationales Krisenzentrum: Kommunikation (Informationsnummer 1771)"
-    url: "https://krisenzentrum.be/de/was-tut-das-nationale-krisenzentrum/kommunikation"
-  - naam: "Nationales Krisenzentrum: Information der Bevölkerung"
-    url: "https://krisenzentrum.be/de/was-tun-die-behoerden/krisenmanagement/information-der-bevoelkerung"
-  - naam: "Nationales Krisenzentrum: Nuklearer Notfallplan für das belgische Staatsgebiet"
-    url: "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf"
-  - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
-    url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
   - naam: "Ready.gov: Evacuation"
-    url: "https://www.ready.gov/evacuation"
+    url: https://www.ready.gov/evacuation
+  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
+    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
+  - naam: "US Army FM 21-18 Foot Marches"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
   - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
-  - naam: "Nationales Krisenzentrum: Störung der digitalen Infrastruktur"
-    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur"
-  - naam: "Nationales Krisenzentrum: Notfallpläne"
-    url: "https://crisiscentrum.be/nl/wat-doen-overheden/voorbereiding/noodplannen"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Ihr Zuhause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause"
-  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Denk vooruit: Informationsheft Bereid je voor op een noodsituatie"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
-  - naam: "Ready.gov: Older Adults"
-    url: "https://www.ready.gov/older-adults"
-  - naam: "Ready.gov: Pets"
-    url: "https://www.ready.gov/pets"
-  - naam: "Diereninrampen.nl: Red je dier bij een ramp"
-    url: "https://www.diereninrampen.nl/red-je-dier-bij-een-ramp"
-  - naam: "BE-Alert: Notified, wherever you are"
-    url: "https://www.be-alert.be/de/wie-werden-sie-alarmiert/alarmiert-wo-auch-immer-sie-sich-aufhalten"
+    url: https://www.ready.gov/kit
+  - naam: "Nationales Krisenzentrum: Flussüberschwemmung"
+    url: https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe
   - naam: "WHO: Psychological first aid, guide for field workers"
-    url: "https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf"
+    url: https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf
+  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen
+  - naam: "Ready.gov: People with Disabilities"
+    url: https://www.ready.gov/disability
+  - naam: "Ready.gov: Older Adults"
+    url: https://www.ready.gov/older-adults
+  - naam: "Ready.gov: Pets"
+    url: https://www.ready.gov/pets
+  - naam: "Diereninrampen.nl: Red je dier bij een ramp"
+    url: https://www.diereninrampen.nl/red-je-dier-bij-een-ramp
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Evakuieren bedeutet, dass Sie das Gebäude oder Gebiet, in dem Sie sich befinden, wegen einer Gefahr verlassen müssen. Das muss schnell geschehen, und Sie haben nicht viel Zeit dafür. Deshalb ist Vorbereitung wichtig. Dieser Leitfaden folgt der Reihenfolge: vorab, die Entscheidung zum Aufbruch, der Aufbruch, unterwegs, die Notunterkunft und die Rückkehr.
+## Bleiben oder gehen
 
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
+Zu Hause haben Sie ein Bett, Vorräte und Nachbarn, die Sie kennen. Aufbrechen kostet Kraft, und Sie wissen nicht sicher, was Sie finden. Bleiben Sie also, solange es geht, aber entscheiden Sie, solange Sie noch Kraft, Wasser und Tageslicht haben. Wer wartet, bis alles aufgebraucht ist, geht zu spät.
 
-## Wann Sie evakuieren und wann nicht
+| Situation | Was Sie tun |
+| --- | --- |
+| Brand, Einsturz, schnell steigendes Wasser | Sofort weg, ohne Sachen zu suchen |
+| Giftige oder radioaktive Wolke draußen | **Drinnen bleiben**, Fenster und Türen zu. Gehen Sie erst, wenn Sie dazu aufgefordert werden oder die Wolke vorbei ist. |
+| Kämpfe in der Nähe | Suchen Sie Schutz. Gehen Sie in einem ruhigen Moment, nicht während des Beschusses. |
+| Es gibt kein sicheres Wasser und keine Quelle in der Nähe mehr | Gehen Sie jetzt, mit dem Wasser, das Sie noch haben |
+| Sie bekommen jemanden nicht mehr warm oder kühl | Gehen Sie zuerst zu Nachbarn mit einem Ofen oder kühlen Keller, erst dann weiter weg |
+| Jemand braucht ein Gerät, Dialyse oder tägliche Pflege, die zu Hause nicht mehr gelingt | Gehen Sie früh, am ersten Tag |
+| Das Haus ist trocken, warm, sicher und es gibt Wasser | Bleiben |
 
-**Sofort nach draußen, ohne auf Anweisungen zu warten**
+Hören Sie über Radio, Lautsprecherwagen oder Rettungskräfte, dass Sie gehen oder gerade Schutz suchen sollen, folgen Sie dem: Sie wissen, wo die Gefahr ist. Hören Sie nichts, entscheiden Sie selbst, gemeinsam mit Ihren Nachbarn. Siehe auch [Chemische Wolke](/de/app/wat-nu/chemisch/), [Nuklearalarm](/de/app/wat-nu/nucleair/) und [Kriegsgefahr oder Krieg](/de/app/wat-nu/gewapend-conflict/).
 
-- Bei einer Notsituation in Ihrem eigenen Haus oder an Ihrem Arbeitsplatz, etwa einem Brand: Wenn Sie Rauch oder Feuer sehen oder den Rauchmelder oder Feueralarm hören, gehen Sie so schnell wie möglich über einen sicheren Fluchtweg nach draußen.
-- Wenn Sie in unmittelbarer Gefahr sind.
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
 
-**Auf Anordnung der Behörden oder der Hilfsdienste**
+## Wohin und auf welchem Weg
 
-- Bei einer größeren Notsituation in Ihrer Umgebung, etwa einer Überschwemmung, einem Brand, einem Gasleck oder einem Unfall mit gefährlichen Stoffen, kann es sein, dass eine ganze Straße oder ein ganzes Viertel evakuiert werden muss.
-- Evakuieren Sie dann nie aus eigenem Antrieb. Warten Sie auf konkrete Anweisungen der Behörden oder Hilfsdienste. Manchmal ist es sicherer, Schutz in einem Gebäude zu suchen, als nach draußen zu gehen.
-- Befolgen Sie immer zuerst die Anweisungen der Hilfsdienste und der Behörden: Bürgermeister, Gouverneur.
+1. **Wählen Sie eine echte Adresse**, keine Richtung. In dieser Reihenfolge: Nachbarn oder Verwandte in Gehweite, Verwandte oder Freunde außerhalb des betroffenen Gebiets, eine geöffnete Notunterkunft.
+2. **Wählen Sie eine zweite Adresse** in einer anderen Richtung, falls der Weg versperrt ist.
+3. **Fragen Sie nach Neuigkeiten** bei allen, die aus dieser Richtung kommen: Gibt es dort Strom, Wasser, Platz, und ist der Weg frei?
+4. **Zeichnen Sie die Strecke** auf Papier, mit einem Halt zum Übernachten und Stellen, um Wasser aufzufüllen. Meiden Sie Brücken, tief gelegene Straßen am Wasser, Wald bei Sturm und Feuer und Straßen mit herabgefallenen Kabeln.
+5. **Wählen Sie das Verkehrsmittel.** Zu Fuß mit Rucksack rechnen Sie am ersten Tag mit 10 bis 15 km. Mit dem Fahrrad kommen Sie weiter und brauchen keinen Kraftstoff. Nehmen Sie das Auto nur, wenn der Tank für die ganze Fahrt reicht und der Weg frei ist.
+6. **Brechen Sie beim ersten Licht auf**, damit Sie vor der Dunkelheit ankommen.
 
-**Wie Sie davon erfahren, auch ohne Netz**
+Einzelheiten: [Zu Fuß unterwegs](/de/app/gids/te-voet-onderweg/), [Fahrzeug und Fahrrad](/de/app/gids/voertuig-en-fiets/) und [Navigation ohne GPS](/de/app/gids/navigatie-zonder-gps/).
 
-- Hören Sie Radio über ein batteriebetriebenes Radio, ein Kurbelradio oder das Autoradio.
-- Die Polizei kann mit Lautsprecherwagen durch die Straße fahren.
-- Die Behörden können auch von Tür zu Tür gehen oder Informationstafeln und Faltblätter verwenden.
-- Befolgen Sie die Anweisungen der Hilfsdienste vor Ort.
-
-**Funktioniert das Netz,** kommen die Anweisungen auch über BE-Alert, Fernsehen, offizielle Websites und soziale Medien. Bei einer Evakuierung können die Behörden allen in der Zone eine SMS senden, auch denen, die nicht bei BE-Alert registriert sind.
-
-Erhalten Sie die Anweisung aufzubrechen, brechen Sie früh genug auf, um nicht von einem Unwetter eingeschlossen zu werden.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [BE-Alert: Notified, wherever you are](https://www.be-alert.be/de/wie-werden-sie-alarmiert/alarmiert-wo-auch-immer-sie-sich-aufhalten) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Vorab vorbereiten
-
-Das Krisenzentrum:
-
-- Erstellen Sie einen Notfallplan für Ihr Zuhause. Sorgen Sie dafür, dass alle den schnellsten und einfachsten Weg nach draußen kennen.
-- Treffen Sie Absprachen mit Familie oder Freunden, wo Sie unterkommen können, wenn Sie nicht mehr in Ihr Haus oder Ihr Viertel können.
-- Überlegen Sie, was Sie mit Ihren Haustieren tun, und wie sie transportiert und untergebracht werden.
-- Achten Sie besonders auf Familienmitglieder mit besonderen Bedürfnissen. Brauchen Sie Hilfe beim Evakuieren, treffen Sie Absprachen mit Menschen in Ihrer Umgebung.
-- Hängen Sie die Hausschlüssel neben die Tür. Bewahren Sie sie immer am selben Ort auf.
-- Verteilen Sie die Aufgaben, zum Beispiel, wer die Kinder mitnimmt.
-- Halten Sie ein Notfallpaket für die Evakuierung an einem zentralen, leicht erreichbaren Ort bereit.
-- Vereinbaren Sie mit Ihrer Familie, wo Sie sich wiederfinden, wenn Sie einander nicht erreichen können, zum Beispiel weil Telefon und Internet nicht funktionieren.
-- Sorgen Sie dafür, dass alle im Haushalt die Kontaktpersonen mit Adresse und Telefonnummer kennen, und bewahren Sie eine Liste auf Papier auf.
-- Üben Sie den Plan regelmäßig. Den Weg nach draußen bei dichtem Rauch zu finden, ist nicht einfach; üben Sie es deshalb auch mit verbundenen Augen.
-- Kennen Sie mehrere Orte, an die Sie gehen können, zum Beispiel zu Freunden in einer anderen Gemeinde, in verschiedenen Richtungen.
-- Kennen Sie alternative Routen und andere Verkehrsmittel, um Ihre Gegend zu verlassen.
-- Wissen Sie, dass Ihr Evakuierungsweg je nach Katastrophe zu Fuß sein kann.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Nationales Krisenzentrum: Ein Plan für Ihr Zuhause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
+Quelle: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
 ## Was Sie mitnehmen
 
-**Mit einer Fluchttasche:** Nehmen Sie den Rucksack mit Ihrem Notfallpaket mit. Den Inhalt finden Sie im Leitfaden zum Notfallpaket und zur Fluchttasche.
+Steht eine Fluchttasche bereit, nehmen Sie sie. Wenn nicht, packen Sie in dieser Reihenfolge und hören Sie auf, wenn die Tasche zu schwer wird:
 
-**Ohne Fluchttasche:** Nehmen Sie mindestens Folgendes mit:
+1. Medikamente, Brille, Hörgerät, medizinische Hilfsmittel und die Liste, was jeder einnimmt.
+2. Wasser: 3 Liter pro Person und Tag. Tragen Sie mindestens 1,5 bis 2 Liter und füllen Sie unterwegs nach.
+3. Ausweise, Bargeld, Schlüssel und eine Papierliste mit Telefonnummern und Adressen.
+4. Eine warme Schicht, Regenkleidung, Mütze und Ersatzsocken pro Person. Bei Hochwasser auch Stiefel.
+5. Essen, das nicht gekocht werden muss, für 2 bis 3 Tage.
+6. Lampe, Batterie- oder Kurbelradio, Telefon mit Ladegerät, Papierkarte, Pfeife.
+7. Seife, Toilettenpapier, Binden, Windeln und Säuglingsnahrung.
+8. Eine Decke oder einen Schlafsack und eine Plane oder große Müllsäcke.
 
-- Personalausweis.
-- Geld.
-- Einige Flaschen Wasser.
-- Handy und Ladegerät.
-- Schlüssel.
-- Eine Liste mit wichtigen Telefonnummern, auf Papier.
-- Wichtige Medikamente.
-- Eine Tasche mit Hygieneartikeln.
+Ziehen Sie feste Schuhe und eine lange Hose an. Mehr je Person in [Notpaket und Fluchttasche](/de/app/gids/noodpakket-en-vluchttas/).
 
-Bei einer Überschwemmung auch Ersatzkleidung und Stiefel.
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
-**Radio und Karte.** Nehmen Sie ein batteriebetriebenes Radio oder ein Kurbelradio mit, und eine Papierkarte Ihrer Gegend oder Stadt.
+## Bevor Sie die Tür schließen
 
-**Kleidung.** Tragen Sie feste Schuhe und Kleidung, die etwas Schutz bietet: lange Hose, lange Ärmel, einen Hut.
+1. Löschen Sie Ofen, Kerzen und Feuer. Ziehen Sie Stecker, damit nichts anspringt, wenn der Strom zurückkommt.
+2. Schließen Sie Gas und Wasser. Bei Frost entleeren Sie auch die Leitungen: siehe [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
+3. Droht Wasser: Schalten Sie den Strom ab, solange es noch trocken ist, und legen Sie Vorräte und Papiere hoch.
+4. Essen oder verteilen Sie, was schnell verdirbt. Bringen Sie den Müll hinaus.
+5. Schließen Sie Fenster, Läden und Türen. Geben Sie einem Nachbarn, der bleibt, einen Schlüssel.
+6. Hängen Sie den Zettel innen auf, wo ihn findet, wer Sie sucht.
 
-**Bei unmittelbarer Gefahr** verlieren Sie keine Zeit mit dem Zusammensuchen von Dokumenten oder Sachen. Evakuieren Sie so schnell wie möglich.
+**Auf dem Zettel:** wer gegangen ist, Tag und Uhrzeit, die Zieladresse, der Weg dorthin und die zweite Adresse. Hängen Sie ihn nicht von der Straße aus sichtbar auf: Sonst weiß jeder, dass das Haus leer steht.
 
-Erstellen Sie vorab eine Liste, was Sie mitnehmen, wenn Sie schnell weg müssen und eine Zeit lang nicht zurückkönnen.
+Vereinbaren Sie mit Ihrer Familie einen Treffpunkt in der Nähe und einen außerhalb der Gegend. Jemand fehlt: [Vermisst und wiederfinden](/de/app/gids/vermist-en-herenigen/).
 
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
 
-## Das Haus zurücklassen
+## Gemeinsam aufbrechen
 
-**Prüfen Sie vor dem Aufbruch**
+Eine Gruppe ist sicherer, trägt mehr und verirrt sich seltener. Klopfen Sie vor dem Aufbruch bei den Nachbarn, vor allem bei denen, die allein wohnen oder schlecht zu Fuß sind.
 
-1. Schalten Sie elektrische Geräte aus, etwa Kaffeemaschine, Backofen und Bügeleisen. Kühlschrank und Gefriergerät dürfen eingeschaltet bleiben.
-2. Schließen Sie Fenster und Türen.
-3. Haben Sie eine Alarmanlage, schalten Sie sie ein.
-4. Drehen Sie Wasser und Gas ab.
+- **Verteilen Sie Aufgaben:** wer mit der Karte vorangeht, wer den Schluss bildet, wer das Wasser hat, wer auf welches Kind achtet.
+- **Kinder** tragen eine Karte mit ihrem Namen, Ihrem Namen und den Adressen. Lassen Sie sie ein kleines Spielzeug aussuchen. Lassen Sie sie bei ihren Eltern; begleitet ein Elternteil einen Verletzten, notieren Sie wohin.
+- **Ein Kind ohne Eltern** lassen Sie nicht allein. Bringen Sie es zu den Rettungskräften oder zur Leitung einer Notunterkunft und notieren Sie, wo Sie es gefunden haben.
+- **Wer nicht gehen kann,** kommt in Rollstuhl, Schubkarre oder Bollerwagen mit oder fährt als Erster im Auto. Suchen Sie vorher einen Weg ohne Treppen, denn der Aufzug geht nicht. Nehmen Sie Hilfsmittel und Ladegeräte mit.
+- **Bei Demenz** lassen Sie die Person nie allein. Nehmen Sie ein vertrautes Kissen oder eine Decke mit und antworten Sie auf die Angst: Sie sind da, Sie gehen gemeinsam.
+- **Kann jemand wirklich nicht mit,** lassen Sie jemanden bei ihm, mit Wasser, Essen, Wärme und einer Absprache, wann Hilfe kommt.
 
-**Können Sie das nicht tun,** verlassen Sie die Wohnung trotzdem, wie die Behörden es verlangen. Bei der Rückkehr erhalten Sie bei Bedarf Unterstützung von den zuständigen Diensten.
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [WHO: Psychological first aid, guide for field workers](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
 
-**Bei einer Überschwemmung** stellen Sie Gas, Strom und Wasser bei Bedarf ab, auf jeden Fall den Strom für die Räume, die überflutet werden können. Parken Sie Ihr Auto an einem sicheren Ort, nicht in der Garage.
+## Tiere
 
-**Eine Nachricht.** Hinterlassen Sie eine Nachricht, auf der steht, wann Sie aufgebrochen sind und wohin Sie gehen. So wissen andere, wohin Sie gegangen sind.
+- Nehmen Sie Ihr Tier mit, wenn es geht, in einer Transportbox oder an der Leine. Nehmen Sie Wasser, Futter und einen Napf mit.
+- Muss es bleiben, stellen Sie Wasser und Futter für mehrere Tage in verschiedenen Behältern bereit, legen Sie Zeitungen auf den Boden und lassen Sie ein Kleidungsstück mit Ihrem Geruch da. Lassen Sie es nicht in einem Käfig eingesperrt und binden Sie es nicht an.
+- Schreiben Sie an die Tür, welche Tiere drinnen sind und wo sie sich verstecken.
+- Bringen Sie Vieh und Pferde früh weg, bevor die Straße voll ist. Geht das nicht, wählen Sie selbst zwischen einem festen Stall und einer offenen Weide, je nach Gefahr.
 
-Während der Evakuierung treffen die lokalen Polizeidienste Sicherheitsmaßnahmen in der Evakuierungszone.
+Mehr in [Tiere in einer Notsituation](/de/app/gids/dieren/).
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
 
-## Wohin
+## Unterwegs und Ankunft
 
-Es gibt zwei Möglichkeiten:
+- Gehen Sie nicht durch Wasser auf der Straße und bleiben Sie weit weg von herabgefallenen Kabeln: Sie können unter tödlicher Spannung stehen.
+- Nehmen Sie mit dem Auto keine kleinen Nebenstraßen, die Sie nicht kennen. Ist die Straße versperrt, kehren Sie um zu Ihrer zweiten Adresse.
+- Halten Sie an, bevor Sie erschöpft sind. Zwei Stunden vor Sonnenuntergang wählen Sie Ihren Schlafplatz, siehe [Einen Unterstand bauen](/de/app/gids/beschutting-bouwen/).
+- Kommen Sie bei Menschen an, sagen Sie gleich, wie viele Sie sind, wer Pflege braucht und was Sie selbst mitbringen. Bieten Sie an, Wasser, Holz und Essen zu holen.
+- Geben Sie so schnell wie möglich jemandem Bescheid, dass Sie in Sicherheit sind: per SMS, wenn das Netz geht, sonst mit einem Zettel über jemanden, der zurückkehrt.
 
-| Ziel | Was Sie wissen müssen |
-| --- | --- |
-| Familie oder Freunde außerhalb der betroffenen Zone | fragen Sie vorab, ob sie Sie aufnehmen wollen; vereinbaren Sie, ob Haustiere mitkommen dürfen |
-| Ein Aufnahmezentrum, zum Beispiel eine Sporthalle oder ein Festsaal | bei größeren Notsituationen stellen die Behörden (Gemeinde, Provinz) eine Unterkunft bereit; die Hilfsdienste geben Ihnen die Informationen |
+Dauert es länger als ein paar Tage oder schlafen Sie mit vielen in einem Saal: [Auf der Flucht und in der Unterkunft](/de/app/gids/op-de-vlucht-en-in-de-opvang/).
 
-Über die offiziellen Kommunikationskanäle erhalten Sie Informationen, wohin Sie gehen müssen. Ohne Netz sind das das Radio, Lautsprecherwagen der Polizei und die Hilfsdienste vor Ort (siehe oben). Wählen Sie vorab Ziele in verschiedenen Richtungen, damit Sie Möglichkeiten haben, wenn eine Straße gesperrt ist.
+Quelle: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
 
-**Die Aufnahme in Ihrer Gemeinde.** Jede Gemeinde muss in ihrem allgemeinen Not- und Interventionsplan festlegen, wo sich die Aufnahme- und Unterbringungszentren befinden und wer den Transport regelt. Bei einer längeren Stromunterbrechung können Bürgermeister auch eine Informations- und Anlaufstelle für die Bevölkerung öffnen. Fragen Sie vorab bei Ihrer Gemeinde nach, welche Lösungen es gibt. Die Karte in der App (Schaltfläche Am nächsten) zeigt die Gemeindehäuser.
+## Zurückkehren
 
-Wer nicht selbst evakuieren kann, erhält Hilfe und bei der Ankunft an einem sicheren Ort auch vorübergehend eine Unterkunft und Essen.
+1. Fragen Sie Leute, die von dort kommen, ob der Weg frei ist, ob es Wasser gibt und ob die Gefahr vorbei ist.
+2. Gehen Sie zuerst zu zweit als Erwachsene nachsehen, bei Tag, mit Lampe, Handschuhen, festen Schuhen, Wasser und Essen.
+3. Gehen Sie um das Haus herum, bevor Sie eintreten. Risse, eine schiefe Fassade, Gasgeruch oder Kabel im Wasser: nicht hineingehen.
+4. Öffnen Sie die Fenster. Lassen Sie Gas und Strom aus, bis Sie sicher sind, dass alles trocken und heil ist, siehe [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
+5. Kochen Sie Leitungswasser mindestens 5 Minuten ab, bis Sie wissen, dass es sicher ist.
+6. Benutzen Sie einen Generator nur im Freien und schließen Sie ihn nie an die Hausinstallation an.
 
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Notfallpläne](https://crisiscentrum.be/nl/wat-doen-overheden/voorbereiding/noodplannen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Nach Wasser im Haus: [Reinigen und Trocknen nach einem Hochwasser](/de/app/gids/na-overstroming-schoonmaken/). Schäden an Dach, Fenstern oder Wänden: [Notreparaturen am Haus](/de/app/gids/noodherstellingen-woning/).
 
-## Wie Sie sich fortbewegen
+Quelle: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe)
 
-**Zu Fuß.** Meistens evakuieren Sie zu Fuß. Sorgen Sie dann für eine Fluchttasche, die Sie tragen können, auch wenn Sie mit öffentlichen Verkehrsmitteln aufbrechen.
+## Jetzt schon vereinbaren
 
-**Mit dem Bus.** Es ist möglich, dass Sie mit einem Bus zum Aufnahmezentrum fahren können. Die Hilfsdienste oder Ihre Gemeinde geben es bekannt.
+- Fragen Sie bei zwei Adressen in verschiedenen Richtungen, ob Sie dort unterkommen können, auch mit Tieren.
+- Lernen Sie Telefonnummern und Adressen auswendig, auch die Kinder.
+- Vereinbaren Sie, wer die Kinder abholt und wer bei einem Nachbarn nachsieht.
+- Legen Sie eine Papierkarte mit den Strecken zur Fluchttasche und halten Sie den Tank halb voll.
+- Gehen Sie die Strecke einmal, mit der Tasche auf dem Rücken. Dann wissen Sie, was herausmuss.
 
-**Mit dem Auto.** Bei einer langen Strecke ist es mit Ihrem eigenen Fahrzeug möglich.
-
-- Tanken Sie voll, wenn eine Evakuierung wahrscheinlich wird. Tankstellen können in einer Notsituation geschlossen sein und bei einem Stromausfall keinen Kraftstoff pumpen.
-- Folgen Sie den empfohlenen Evakuierungsrouten. Nehmen Sie keine Nebenstraßen: Diese können versperrt sein.
-- Nehmen Sie Wasser und haltbare Lebensmittel für die Fahrt mit.
-- Achten Sie auf Gefahren wie weggespülte Straßen oder Brücken und heruntergefallene Stromkabel.
-- Fahren Sie nicht durch überflutete Gebiete.
-- Halten Sie Abstand zu heruntergefallenen Stromkabeln; sie können unter tödlicher Spannung stehen.
-- Nehmen Sie Nachbarn zur Unterkunft mit, wenn sie das brauchen, vor allem Menschen, die weniger mobil sind oder ein kleineres soziales Netz haben.
-
-**Ohne Auto.** Überlegen Sie vorab, wie Sie aufbrechen. Besprechen Sie es mit Familie, Freunden oder der Gemeinde, um zu sehen, welche Hilfe es gibt. Für alle, die eine angepasste Beförderung brauchen: Planen Sie diese vorab mit Verkehrsunternehmen und der Gemeinde.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
-
-## Familie benachrichtigen und wiederfinden
-
-**Ohne Netz**
-
-- Gehen Sie zu dem Treffpunkt, den Sie vorab mit Ihrer Familie vereinbart haben.
-- Hinterlassen Sie zu Hause eine Nachricht, wann Sie aufgebrochen sind und wohin Sie gehen.
-- Im Aufnahmezentrum gibt die Kontaktperson vor Ort Informationen.
-
-**Wenn das Netz funktioniert**
-
-- Sobald Sie in Sicherheit sind, kontaktieren Sie Ihre Familie. Sagen Sie, wohin Sie gehen und wann Sie dort voraussichtlich ankommen.
-- Bei einer großflächigen Notsituation verwenden Sie lieber SMS oder Messenger-Apps. Massenhaftes Telefonieren kann das Netz überlasten.
-- Teilen Sie Ihrer Kontaktperson außerhalb der Zone mit, wo Sie sind und ob Familienmitglieder getrennt wurden.
-
-**Wenn Sie jemanden aus den Augen verloren haben**
-
-Rode Kruis-Vlaanderen hat einen Dienst Restoring Family Links, der vermisste Personen sucht und den Kontakt zwischen Familienmitgliedern wiederherstellt, unter anderem nach einer Naturkatastrophe. Sie erreichen den Dienst über ein Formular, per E-Mail oder Telefon, also wenn das Netz funktioniert. Angelegenheiten, für die die Polizei zuständig ist, bearbeitet der Dienst nicht. Der Dienst empfiehlt:
-
-- Telefonnummern von Familienmitgliedern auswendig zu lernen.
-- Kinder wichtige Informationen behalten zu lassen, etwa den Namen ihrer Eltern.
-- Ihre geplante Route mit Familie und Freunden zu teilen und zu festen Zeiten mitzuteilen, wo Sie sind.
-- Sofort das örtliche Rote Kreuz zu kontaktieren, wenn Sie den Kontakt zu Ihrer Familie verlieren.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
-
-## Kinder
-
-- Vereinbaren Sie vorab, wer die Kinder mitnimmt.
-- Bringen Sie Kindern die Schritte des Plans bei, mit besonderem Augenmerk auf die Notrufnummern und einen sicheren Fluchtweg.
-- Halten Sie Kinder bei ihren Eltern oder Bezugspersonen und lassen Sie sie nicht getrennt werden. Wird ein Elternteil zur medizinischen Versorgung weggebracht, versuchen Sie, die Kinder mitgehen zu lassen, oder notieren Sie, wohin der Elternteil gebracht wird.
-- Finden Sie ein Kind ohne Eltern, lassen Sie es nicht allein und bringen Sie es mit einer vertrauenswürdigen Kinderschutzorganisation oder den Hilfsdiensten in Kontakt. Versuchen Sie nicht, es auf eigene Faust mit seiner Familie zusammenzuführen.
-- Lassen Sie ein Kind ein Kuscheltier oder kleines Spielzeug mitnehmen, das es selbst auswählt.
-
-Wie Sie Kinder beruhigen, lesen Sie im Leitfaden zur psychischen Widerstandskraft.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Ältere Menschen und Menschen mit einer Behinderung
-
-- Sind Sie schlecht zu Fuß: Üben Sie ab und zu, ob Sie das Haus schnell verlassen können, auch wenn der Aufzug nicht funktioniert oder nicht benutzt werden darf. Überlegen Sie, wer Ihnen helfen kann und wie Sie diese Person erreichen.
-- Denken Sie an Alternativen, um mit anderen zu kommunizieren, auch wenn Sie kein Telefon oder Internet haben. Vereinbaren Sie das vorab mit den Menschen, die Ihnen helfen.
-- Sitzen Sie im Rollstuhl: Schauen Sie, über welchen Weg Sie evakuieren können, wenn der Aufzug nicht funktioniert. Denken Sie an eine rollstuhlgerechte Unterkunft.
-- Blind oder sehbehindert: Bewahren Sie Ihre Hilfsmittel, etwa einen Stock, an einem Ort auf, an dem Sie sie schnell wiederfinden.
-- Lassen Sie jemanden Ihre Adresse bei BE-Alert registrieren, damit auch diese Person gewarnt wird.
-- Bauen Sie ein Unterstützungsnetz auf und vereinbaren Sie, wer Ihnen hilft, das Gebäude zu verlassen.
-- Überlegen Sie, wie Sie Ihre Hilfsmittel bei einer Evakuierung mitnehmen oder wie Sie sie ersetzen, wenn sie verloren gehen.
-- Bei Demenz: Lassen Sie die Person nicht allein; auch wer normalerweise nicht wegläuft, kann das in einer unbekannten Umgebung tun. Nehmen Sie ein Kissen, eine Decke oder einen anderen vertrauten Gegenstand mit. Suchen Sie in der Notunterkunft eine ruhige Ecke, weg von den Ausgängen. Reagieren Sie bei Unruhe auf das Gefühl: Sagen Sie zum Beispiel, dass Sie verstehen, dass die Person Angst hat und nach Hause will, und dass Sie bei ihr sind.
-- Für Menschen, die in einer unbekannten, belebten Umgebung Mühe haben: Laken und Schnur oder ein kleines Pop-up-Zelt, um Reize zu verringern, und ein Kopfhörer, der Geräusche dämpft.
-
-**Das Krisenzentrum bittet Nachbarn**, bei der Evakuierung einer ganzen Straße, eines Viertels oder eines Wohnhauses zu schauen, ob andere Hilfe brauchen, vor allem weniger mobile Menschen.
-
-Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
-
-## Haustiere
-
-**Dürfen sie mit**
-
-- Es ist möglich, dass Sie kleine Haustiere mitnehmen dürfen. Die Hilfsdienste und die Behörden sagen, ob Haustiere im Aufnahmezentrum zugelassen sind. Manchmal ist das nicht der Fall.
-- Gehen Sie zu Familie oder Freunden, vereinbaren Sie vorab, ob Ihre Tiere mitkommen dürfen, und denken Sie an den Transport: Reisetasche, kleiner Käfig.
-- Müssen Sie evakuieren, nehmen Sie Ihr Tier mit, wenn es geht. Ist es für Sie nicht sicher, dann auch nicht für Ihr Tier. Lassen Sie es nicht zurück, und schon gar nicht eingesperrt.
-
-**Kann oder darf Ihr Tier nicht mit**
-
-1. Teilen Sie den Hilfsdiensten mit, dass sich Tiere in Ihrer Wohnung befinden. Sagen Sie, wo sich das Tier oft versteckt oder wie es auf Fremde reagiert.
-2. Stellen Sie ausreichend Wasser und Futter für 24 Stunden bereit.
-3. Legen Sie Zeitungen für die Ausscheidungen auf den Boden.
-4. Lassen Sie ein Kleidungsstück mit Ihrem Geruch zurück, um Ihr Tier zu beruhigen.
-
-Können Sie nach 24 Stunden noch nicht nach Hause, erhalten Sie meist angepasste Empfehlungen für Ihre Haustiere.
-
-**Vorab.** Gewöhnen Sie Ihr Tier an die Transportbox: Lassen Sie sie an Orten offen stehen, an denen sich das Tier oft aufhält, geben Sie Leckerlis dazu und legen Sie eine vertraute Decke hinein. Notieren Sie, wo sich Ihre Tiere verstecken, damit Sie sie schnell finden. Bringen Sie einen Aufkleber an Fenster oder Tür an, auf dem steht, welche und wie viele Haustiere Sie haben.
-
-Mehr im Leitfaden zu Tieren.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Red je dier bij een ramp](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
-
-## Vieh und Pferde
-
-Für Pferde, Ziegen, Schweine und anderes Vieh:
-
-- Sorgen Sie dafür, dass alle Tiere identifizierbar sind, große Tiere mit einem Chip oder einer Ohrmarke.
-- Evakuieren Sie Tiere, wo möglich, früher. Legen Sie vorab eine Haupt- und eine Ausweichroute fest.
-- Sorgen Sie für Fahrzeuge und Anhänger für jede Tierart sowie für erfahrene Betreuer und Fahrer.
-- Sorgen Sie dafür, dass es am Zielort Futter, Wasser, einen Tierarzt und Material gibt.
-- Ist eine Evakuierung nicht möglich, muss der Halter entscheiden, ob er große Tiere in einen Stall bringt oder draußen freilässt.
-
-Bei einem nuklearen Unfall in Belgien wird eine Evakuierung von Vieh nur in Betracht gezogen, wenn die Bevölkerung evakuiert wird, es in der Zone zu wenige Ställe gibt und die Zone klein genug ist. Sie erfolgt erst, nachdem die Bevölkerung geschützt ist. Siehe den Leitfaden zu Tieren.
-
-Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Nationales Krisenzentrum: Nuklearer Notfallplan](https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf)
-
-## In der Notunterkunft
-
-- Im Aufnahmezentrum gibt Ihnen die Kontaktperson vor Ort die nötigen Informationen, auch darüber, wann Sie nach Hause zurückdürfen.
-- Gemeinden, Provinzen oder das Krisenzentrum können eine Informationsnummer einrichten, um Fragen der Einwohner zu beantworten. Sie können dafür die nationale Informationsnummer 1771 nutzen, die Tag und Nacht innerhalb einer Stunde einsatzbereit sein kann. Sie kann auch heikle Anrufe zu möglichen Opfern bearbeiten. Sie wird nur bei einer Notsituation geöffnet und hilft nur, wenn das Netz funktioniert.
-- Nach einer Katastrophe brauchen Menschen oft: Unterkunft, Essen, Wasser und sanitäre Einrichtungen; Versorgung von Verletzungen oder chronischen Krankheiten; verständliche und korrekte Informationen; Kontakt zu Angehörigen; Unterstützung, die zu Kultur oder Glauben passt; und Einbeziehung in wichtige Entscheidungen.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Kommunikation](https://krisenzentrum.be/de/was-tut-das-nationale-krisenzentrum/kommunikation) · [Nationales Krisenzentrum: Information der Bevölkerung](https://krisenzentrum.be/de/was-tun-die-behoerden/krisenmanagement/information-der-bevoelkerung) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Wie lange und Rückkehr
-
-**Wie lange.** Je nach Situation. Sie können nach Hause, sobald es sicher ist. Das kann schon nach einigen Stunden sein, aber auch mehrere Tage dauern.
-
-**Woher Sie wissen, dass Sie zurückdürfen**
-
-- Im Aufnahmezentrum: über die Kontaktperson vor Ort.
-- Bei Familie oder Freunden: Hören Sie Radio. Funktioniert das Netz, schauen Sie auch auf die Website der Gemeinde oder rufen Sie die Informationsnummer an.
-
-**Bei der Rückkehr**
-
-- Fragen Sie die Behörden sowohl an Ihrem Aufenthaltsort als auch zu Hause, ob Sie reisen können.
-- Zurückzukehren, bevor Trümmer beseitigt sind, ist gefährlich.
-- Teilen Sie Familie und Freunden mit, wann Sie aufbrechen und wann Sie ankommen.
-- Laden Sie Ihre Geräte auf und halten Sie Ersatzbatterien bereit, falls der Stromausfall anhält.
-- Tanken Sie voll und nehmen Sie Wasser und Lebensmittel für die Fahrt mit.
-- Halten Sie Abstand zu heruntergefallenen Stromkabeln und melden Sie sie dem Netzbetreiber.
-- Verwenden Sie einen Generator nur im Freien und schließen Sie ihn nie an die Elektroinstallation Ihrer Wohnung an.
-
-**Nach einer Überschwemmung**
-
-- Reinigen Sie das Haus und desinfizieren Sie die beschädigten Räume.
-- Lüften Sie ausreichend und heizen Sie auch, damit die Feuchtigkeit entweichen kann.
-- Hören Sie auf die Empfehlungen der Behörden zum Leitungswasser.
-- Fotografieren Sie die Schäden für Ihre Versicherung und kontaktieren Sie Ihren Versicherer so schnell wie möglich.
-- Erkundigen Sie sich, ob der Katastrophenfonds eingreift.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/flussueberschwemmung-oder-hochwasser-anderer-wasserlaeufe)
-
-## Gemeinsam evakuieren
-
-Müssen Sie mit einer ganzen Straße, einem Viertel oder einem Wohnhaus evakuieren, bittet das Krisenzentrum, anderen zu helfen:
-
-- Nehmen Sie andere zur Unterkunft mit.
-- Helfen Sie, andere zu benachrichtigen, dass sie evakuieren müssen. Funktioniert das Netz, tun Sie das am besten per Textnachricht, damit das Netz für wichtige Anrufe frei bleibt.
-- Achten Sie vor allem auf Nachbarn, die weniger mobil sind oder ein kleineres soziales Netz haben.
-- Erstellen Sie gemeinsam mit anderen Bewohnern einen Evakuierungsplan für das Gebäude, die Straße oder das Viertel.
-- Stellen Sie sich als Notfallkontakt für Freunde und Familie zur Verfügung, falls diese evakuieren müssen.
-
-Helfen Sie, aber bringen Sie sich nie selbst in Gefahr.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
-
-## Checkliste Aufbruch
-
-- [ ] Anweisung der Behörden oder unmittelbare Gefahr.
-- [ ] Fluchttasche oder das Minimum: Personalausweis, Geld, Wasser, Handy und Ladegerät, Schlüssel, Telefonliste auf Papier, Medikamente, Hygieneartikel.
-- [ ] Batteriebetriebenes Radio und eine Karte der Gegend.
-- [ ] Feste Schuhe, lange Kleidung; bei Überschwemmung Stiefel und Ersatzkleidung.
-- [ ] Elektrische Geräte aus; Kühlschrank und Gefriergerät an.
-- [ ] Fenster und Türen zu, Alarmanlage an.
-- [ ] Wasser und Gas abgedreht, wenn möglich.
-- [ ] Haustiere in der Transportbox, oder Wasser und Futter für 24 Stunden und Hilfsdienste benachrichtigt.
-- [ ] Nachricht: wann aufgebrochen, wohin.
-- [ ] Nachbarn, die Hilfe brauchen, benachrichtigt.
-- [ ] Treffpunkt mit der Familie bekannt.
-- [ ] Kontaktperson außerhalb der Zone benachrichtigt, wenn das Netz funktioniert, am besten per SMS.
-
-Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Störung der digitalen Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-digitalen-infrastruktur) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)

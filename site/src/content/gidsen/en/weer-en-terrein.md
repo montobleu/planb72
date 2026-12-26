@@ -2,290 +2,134 @@
 titel: Weather and terrain
 module: buiten
 volgorde: 4
-kort: "The RMI warning codes and their thresholds, thunderstorms and clouds, storms, flood-prone places, the coast and tides, why you do not cross a river, slippery conditions, and for those travelling abroad: mountains, snow and the European avalanche danger scale."
+kort: "Reading the weather yourself when there is no forecast: clouds, wind and barometer, counting thunder, and where water in the landscape becomes dangerous."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "RMI: Explanation of our warnings"
-    url: https://www.meteo.be/en/weather/warnings/info-warnings
+  - naam: "US Army TC 3-97.61 Military Mountaineering"
+    url: https://archive.org/details/military-mountaineering-tc-3-97.61
+  - naam: "KNMI: clouds"
+    url: https://www.knmi.nl/kennis-en-datacentrum/uitleg/wolken
+  - naam: "UCAR Center for Science Education: How Clouds Form, weather fronts"
+    url: https://scied.ucar.edu/learning-zone/clouds/cloud-form-weather-fronts
   - naam: "RMI: How do I protect myself against lightning?"
     url: https://www.meteo.be/nl/switch-language/634?nis=21004
+  - naam: "KNMI: Beaufort wind scale"
+    url: https://www.knmi.nl/kennis-en-datacentrum/uitleg/windschaal-van-beaufort
   - naam: "RMI: Weather words, thunderstorm"
     url: https://www.meteo.be/nl/info/weerwoorden/onweer
-  - naam: "National Crisis Center: Wind and storm"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/wind
-  - naam: "National Crisis Center: Lightning"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/lightning
-  - naam: "National Crisis Center: Fluvial flooding (river)"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood
+  - naam: "US National Weather Service: Lightning Safety Tips"
+    url: https://www.weather.gov/safety/lightning-tips
   - naam: "National Crisis Center: Pluvial flooding (surface water)"
     url: https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding
-  - naam: "National Crisis Center: Coastal flooding"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood
-  - naam: "National Crisis Center: Snow"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/snow
-  - naam: "National Crisis Center: Wildfire"
-    url: https://crisiscenter.be/en/risks-belgium/natural-risks/wildfires
-  - naam: "Waterinfo Vlaanderen: Watertoets (flood-prone areas)"
-    url: https://waterinfo.vlaanderen.be/watertoets
-  - naam: "Vlaamse Milieumaatschappij: Tips for floods"
-    url: https://vmm.vlaanderen.be/tips/water/overstromingen
-  - naam: "Vlaanderen.be: Swimming or doing water sports safely in open water"
-    url: https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/veilig-zwemmen-of-watersporten-in-open-water
-  - naam: "Rijkswaterstaat: Tide"
-    url: https://www.rijkswaterstaat.nl/water/waterdata-en-waterberichtgeving/waterdata/getij
   - naam: "Ready.gov: Floods"
     url: https://www.ready.gov/floods
-  - naam: "Rode Kruis-Vlaanderen via Gezondheid en Wetenschap: First aid for drowning"
-    url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking
-  - naam: "112.be: Frequently asked questions"
-    url: https://112.be/en/frequently-asked-questions
   - naam: "US Army FM 21-76 Survival Manual (public domain, copy on archive.org)"
     url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army ATP 3-50.21 Survival (2018, approved for public release)"
     url: https://archive.org/details/survival-atp-3-50-21
-  - naam: "EAWS (European Avalanche Warning Services): Avalanche danger scale"
-    url: https://www.avalanches.org/standards/avalanche-danger-scale/
-  - naam: "WSL-Institut für Schnee- und Lawinenforschung SLF: Danger levels"
-    url: https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/
-  - naam: "Deutscher Alpenverein: Erste Hilfe (brochure 2012)"
-    url: https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf
-  - naam: "Deutscher Alpenverein: So geht das, Notfall alpin"
-    url: https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83
-  - naam: "Rega: How to raise the alarm correctly"
-    url: https://rega.ch/en/news/news-from-the-world-of-rega/detail/how-to-raise-the-alarm-correctly
-  - naam: "Rode Kruis-Vlaanderen via Gezondheid en Wetenschap: First aid for winter sports"
-    url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wintersport
-  - naam: "National Park Service: Outdoor Emergency Plan"
-    url: https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf
-  - naam: "FPS Economy: questions from households about electricity shortage"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "National Crisis Center: brochure Prepared together"
-    url: https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf
+  - naam: "Rijkswaterstaat: Tide"
+    url: https://www.rijkswaterstaat.nl/water/waterdata-en-waterberichtgeving/waterdata/getij
+  - naam: "National Crisis Center: Coastal flooding"
+    url: https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood
+  - naam: "RMI: Explanation of our warnings"
+    url: https://www.meteo.be/en/weather/warnings/info-warnings
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## The RMI warning codes
+## First: look for yourself every day
 
-The RMI issues warnings several times a day for dangerous **wind, rain, thunderstorms, slippery conditions, fog, storm surge, cold and heat**. They apply per province and for a specific period. The colours have been agreed at European level.
+Without internet, TV or radio there is no weather forecast. You cannot predict next week's weather, but you can see whether it will get better or worse over the next few hours to a day. That is enough to decide whether to fetch water, dry laundry, set off or tie everything down.
 
-| Code | Meaning | When issued |
+1. Look outside every morning, afternoon and evening from the same spot.
+2. Write down four things: which clouds, how much wind and from which direction, warmer or colder, and the barometer reading if you have one.
+3. Compare with last time. The change matters, not the reading itself.
+4. If two or three things change for the worse at once, expect bad weather and do your outdoor work now.
+
+Source: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/military-mountaineering-tc-3-97.61)
+
+## Reading the clouds
+
+| What you see | What often follows |
+| --- | --- |
+| Thin white feathers or threads high in the sky, coming from the west and quickly thickening | Worse weather. Rain is often still 24 to 36 hours away. |
+| A ring around the sun or moon, or a sun that fades behind a thin veil | Worse weather on the way |
+| An even grey layer that covers the sun and keeps getting lower | Rain, possibly within about 6 hours |
+| Dark grey and even, the sun is completely gone | Prolonged rain or snow |
+| Separate white heaped clouds, scattered in a blue sky | Dry weather |
+| Small tufts of cloud with turrets, in the morning on a warm, humid day | Thunderstorms later in the day |
+| A heaped cloud growing upwards like a column, sometimes with a flat top | Thunderstorm, heavy shower, hail and gusts, very soon |
+| A low, dark roll or shelf in front of a shower | Severe gusts: go inside at once |
+
+These signs give a likelihood, not a certainty. If in doubt, assume the worse of the two.
+
+Source: [KNMI: clouds](https://www.knmi.nl/kennis-en-datacentrum/uitleg/wolken) · [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/military-mountaineering-tc-3-97.61) · [UCAR Center for Science Education: How Clouds Form, weather fronts](https://scied.ucar.edu/learning-zone/clouds/cloud-form-weather-fronts) · [RMI: How do I protect myself against lightning?](https://www.meteo.be/nl/switch-language/634?nis=21004)
+
+## Wind, air pressure and temperature
+
+| It is getting worse | It is getting better |
+| --- | --- |
+| The wind clearly changes direction or picks up strongly | The wind stays in the same direction and drops |
+| The clouds get thicker and lower | The clouds break up and rise |
+| The barometer falls | The barometer rises |
+| The air gets damper, you can see less far | The air gets drier, you can see further |
+| It suddenly gets colder: a front is passing | It slowly warms up |
+
+Steady drizzle usually lasts a long time. Many homes still have a barometer on the wall. Set the loose pointer on the fixed one and check a few hours later which way the needle has moved. An altimeter that lies still and rises shows the same as a falling barometer.
+
+**How strong is the wind?**
+
+| What you notice | Roughly | What to do |
 | --- | --- | --- |
-| **Green** | Nothing in particular | |
-| **Yellow** | **Be vigilant** | At the earliest 48 hours in advance |
-| **Orange** | **Be prepared and follow the advice** | At the earliest 24 hours in advance |
-| **Red** | **Take action and follow the advice strictly** | At the earliest 12 hours in advance |
+| Hair blows about, clothes flap | 20 to 28 km/h | Good drying weather for laundry |
+| An umbrella is hard to hold | 39 to 49 km/h | Bring loose garden items in, no open fire |
+| Hard to walk or cycle into the wind | 50 to 61 km/h | Keep out of woods and parks, take tarpaulins down |
+| Roof tiles blow off, children are blown over | 75 to 88 km/h | Stay inside, away from windows |
+| Adults are blown over, major damage to buildings | 89 to 102 km/h | Stay inside, on the lowest floor |
 
-In case of great uncertainty, a code can also be issued at shorter notice.
+More in [Storm](/en/app/wat-nu/storm/).
 
-**How you receive the warnings**
+Source: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/military-mountaineering-tc-3-97.61) · [KNMI: Beaufort wind scale](https://www.knmi.nl/kennis-en-datacentrum/uitleg/windschaal-van-beaufort)
 
-1. **Radio.** Follow the weather forecast first of all on radio and TV. During a power cut, the internet and mobile networks may fail: keep a battery radio, a wind-up radio or the car radio to hand.
-2. **If the internet works,** also check the RMI website or app.
-3. **Reading the weather yourself.** Clouds and thunder also tell you something, especially outdoors (see Reading clouds and thunderstorms).
+## Thunder: counting and sheltering
 
-**How to read a warning**
-
-- "Very locally" is less than a quarter of a province, "locally" a quarter to half, "widespread" at least half.
-- A colour code for a province means that the threshold of that colour will be exceeded with at least a 65 per cent probability over at least a quarter of the province, or that the threshold of the next, higher colour may be exceeded over a smaller area or with a lower probability.
-- A first warning often applies to a larger area. As the event draws closer, it becomes more precise.
-- **The text from the forecasting office is the most important part**, more than the colour. Always read the accompanying text.
-- The RMI forecasts the weather, not the damage. Whether there will be flooding also depends on local conditions.
-- The RMI also issues a warning for **carbon monoxide poisoning** (without a colour) when windless weather with a strong temperature inversion hinders the discharge of flue gases.
-
-**Thresholds per colour**
-
-| Phenomenon | Yellow | Orange | Red |
-| --- | --- | --- | --- |
-| Wind | Gusts of 80 to 100 km/h (70 to 90 km/h with leaves on the trees, 15 April to 15 November) | Widespread 101 to 130 km/h (91 to 120 km/h with leaves) | Widespread more than 130 km/h (more than 120 km/h with leaves) |
-| Rain | 20 to 30 l/m² in 1 hour, or 20 to 40 in 6 hours, or 25 to 50 in 24 hours | 31 to 50 l/m² in 1 hour, or 41 to 60 in 6 hours, or 51 to 100 in 24 hours | Already major flooding and more heavy rain on the way, or more than 50 in 1 hour, 60 in 6 hours or 100 in 24 hours |
-| Thunderstorm | Rain as for yellow, or locally severe gusts, or hail of 1 to 2 cm | Rain as for orange, or widespread severe gusts, or hail of 3 to 5 cm | Rain as for red, or widespread extreme gusts, or hail larger than 5 cm |
-| Slippery conditions | 1 to 5 cm of fresh snow in 6 hours, or 5 to 10 cm in 24 hours, or locally freezing rain, patches of hoar frost or ice | 3 to 5 cm in 1 hour, or 6 to 10 cm in 6 hours, or 11 to 25 cm in 24 hours, or widespread freezing rain or patches of ice | Very slippery everywhere and fresh snow, or more than 5 cm in 1 hour, 10 cm in 6 hours or 25 cm in 24 hours, or intense general freezing rain |
-| Fog | Widespread visibility below 200 m, or locally below 50 m | Widespread visibility below 50 m | No red code for fog |
-| Storm surge | 5.60 to 6.20 m TAW at Ostend, or 6.60 to 7.20 m TAW at Antwerp | 6.21 to 6.50 m TAW at Ostend, or 7.21 to 7.50 m TAW at Antwerp | More than 6.50 m TAW at Ostend, or more than 7.50 m TAW at Antwerp |
-
-Hourly amounts are forecast only one hour in advance.
-
-**What the words mean**
-
-- **Freezing rain**: rain or wet snow that freezes on contact.
-- **Patches of hoar frost**: hoar frost or moisture freezing on a road surface that was not wet from a shower.
-- **Patches of ice**: wet patches or remaining snow that freeze later.
-
-**What to do with orange or red for storm or flooding:** if you need the fire service but nobody's life is in danger, use the online counter 1722.be if the network works, or call 1722 if that number is active. Call 112 only if a life is in danger or a rescue is needed. If you cannot get through, see Emergency numbers in the app, If you cannot call.
-
-**Note:** the Agentschap Natuur en Bos has a **separate** colour code for the risk of wildfires (green, yellow, orange, red). It is independent of the RMI codes.
-
-Source: [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings) · [National Crisis Center: Wind and storm](https://crisiscenter.be/en/risks-belgium/natural-risks/wind) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [FPS Economy: questions from households about electricity shortage](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [National Crisis Center: Wildfire](https://crisiscenter.be/en/risks-belgium/natural-risks/wildfires)
-
-## Reading clouds and thunderstorms
-
-Outdoors, or without radio and internet, you can watch for signs in the sky yourself. We leave out popular weather lore.
-
-- **Small tufts of cloud with turrets** (altocumulus castellanus, a type of high heaped cloud) indicate that thunderstorms may follow later in the day.
-- **Clouds with strong, column-shaped vertical growth** (cumulonimbus, the actual thunderclouds) announce that a thunderstorm is possible very soon or nearby. Thunderstorms always go with a cumulonimbus.
 - **Thunder** is rarely heard further away than 10 km.
 - **A hissing sound** indicates immediate lightning danger: adopt the safety position at once.
 - **10-second rule**: count the seconds between the flash and the thunder and divide by three for the distance in km. If you count 10 seconds or less, the storm is dangerously close: look for a safe shelter.
 
-**When are there thunderstorms?** On average there are thunderstorms in Belgium on about 95 days a year, most from May to September inclusive. In summer there are more thunderstorms inland, in autumn and early winter more at the coast, because the seawater is then still relatively warm. Thunderstorms arise mainly when the atmosphere is unstable, such as on days with warm, moist air near the ground or very cold air higher up.
+- Shelter in a solid building or a closed car with a metal roof. A tent, carport or canopy does not protect you.
+- **Wait 30 minutes after the last thunder** before going outside again. Start again from zero with every new clap of thunder.
 
-**What to do:** go inside and stay inside, windows and doors closed. Outside: shelter in a building (away from the windows) or a car with a metal body. Avoid metal structures, trees, summits and hills, fences, forest edges and open plains. Do not walk during a lightning strike: stand still and crouch. More in the guide on dangers in nature.
+What to do if there is nowhere to shelter is in [Hazards in nature](/en/app/gids/gevaren-in-de-natuur/).
 
-Source: [RMI: How do I protect myself against lightning?](https://www.meteo.be/nl/switch-language/634?nis=21004) · [RMI: Weather words, thunderstorm](https://www.meteo.be/nl/info/weerwoorden/onweer) · [National Crisis Center: Lightning](https://crisiscenter.be/en/risks-belgium/natural-risks/lightning)
+Source: [RMI: How do I protect myself against lightning?](https://www.meteo.be/nl/switch-language/634?nis=21004) · [RMI: Weather words, thunderstorm](https://www.meteo.be/nl/info/weerwoorden/onweer) · [US National Weather Service: Lightning Safety Tips](https://www.weather.gov/safety/lightning-tips)
 
-## Storm and wind
+## Water in the landscape
 
-| Name | Average wind speed |
-| --- | --- |
-| Storm | From 75 km/h (9 Beaufort) |
-| Severe storm | From 89 km/h (10 Beaufort) |
-| Violent storm | From 103 km/h (11 Beaufort) |
-| Hurricane (force) | From 117 km/h (12 Beaufort) |
-
-**Preparing:** secure loose objects or bring them inside (garden furniture, trampoline). Keep an eye on the weather forecast. Keep pets inside.
-
-**During:** go inside and stay inside. Close windows and doors. Listen to the weather forecast and follow the recommendations.
-
-**If you have to travel anyway**
-
-- **Never shelter under a tree** in strong winds.
-- Do not drive on flooded roads.
-- Do not park near trees.
-- If there is lightning: stay away from metal structures, do not walk, stand still and crouch.
-
-**Outside in a forest or in the field:** do not build your shelter under dead trees or loose branches that could fall. For the RMI wind codes, the threshold is lower between 15 April and 15 November, because the trees are then in leaf.
-
-Source: [National Crisis Center: Wind and storm](https://crisiscenter.be/en/risks-belgium/natural-risks/wind) · [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings) · [US Army FM 21-76](https://archive.org/details/fm-21-76-survival-manual)
-
-## Flood-prone places
-
-**Three types of flooding in Belgium**
-
-| Type | What | Where and why it is dangerous |
-| --- | --- | --- |
-| **River** (fluvial) | A river bursts its banks and floods lower-lying land | Along rivers and in valleys |
-| **Rain** (pluvial) | More rain than the soil or sewers can absorb | Water in the street is usually a slow process. **Flash floods** after very heavy rain rise very quickly, carry debris along and have a strong current, especially where the valley floor lies much lower than the surroundings. |
-| **Sea** (coastal) | Storm surge and strong wind together with high tide | Waves can overtop dykes, erode dunes and flood quays. Areas below or just above sea level, such as the **Flemish Polders**, are most at risk. |
-
-**Knowing whether you live or are staying in a flood-prone area**
-
-Look this up in advance, while the internet works:
-
-- On the **Watertoets map** of Waterinfo Vlaanderen you can see the flood-prone areas (2019 version) and the maps that go with the Watertoets decree.
-- Find out about the zones that are vulnerable to flooding.
-- During high water, **Waterinfo** has current water levels and forecasts for flooding, precipitation, drought and tides. Without internet: listen to the radio.
-
-**Outside in the field**
+In heavy rain, do not only look at what falls on you, but also at what fell upstream. In a narrow valley the water can rise sharply in a short time and carry debris along, even if it is dry where you are.
 
 - Do not choose your sleeping place or shelter where water can rise quickly, not in the bed of a stream, and not by water below the high-water mark.
-- Limit your movements and avoid dangerous zones.
 - Do **not** walk, swim or drive through floodwater: just 15 cm of moving water can knock you over and 30 cm can sweep a car away.
 - Stay away from bridges over fast-flowing water.
 
-**At home**: see the scenario on flooding. In short: keep gutters clear, sandbags and watertight barriers, put papers and valuables up high, know where to shut off your gas and electricity, do not leave the car in the garage.
+- **Do not cross a river or fast stream.** Look for a bridge, or wait: after a shower a stream often drops again.
+- Avoid rock ledges across the water, whirlpools and river mouths.
 
-Source: [National Crisis Center: Fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [National Crisis Center: Pluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood) · [Waterinfo Vlaanderen: Watertoets](https://waterinfo.vlaanderen.be/watertoets) · [Vlaamse Milieumaatschappij: Tips for floods](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Ready.gov: Floods](https://www.ready.gov/floods) · [US Army FM 21-76](https://archive.org/details/fm-21-76-survival-manual)
+**By the sea and along tidal rivers** it is high tide about every 12 hours and 25 minutes. Note the time once and work it out from there: about 50 minutes later each day. About two days after the full and new moon the water comes highest (spring tide). If a strong wind then blows in from the sea, the danger of flooding is greatest.
 
-## Coast and tides
+If the water is rising near your home, see [Flood](/en/app/wat-nu/overstroming/).
 
-**How tides work.** Ebb and flood are caused by the gravitational pull of the moon, and to a lesser extent of the sun. Along the coast there are two high tides and two low tides every 24 hours and 50 minutes; one tidal cycle lasts about 12 hours and 25 minutes.
+Source: [National Crisis Center: Pluvial flooding (surface water)](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [Ready.gov: Floods](https://www.ready.gov/floods) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [Rijkswaterstaat: Tide](https://www.rijkswaterstaat.nl/water/waterdata-en-waterberichtgeving/waterdata/getij) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood)
 
-| Tide | When | Effect |
-| --- | --- | --- |
-| **Spring tide** | About two days after full and new moon | High tide extra high, low tide extra low |
-| **Neap tide** | A few days after the first and last quarter | High tide less high, low tide less low |
+## If the radio works: the colour codes
 
-The weather can make the water level differ from the calculated tide. In a storm the water can come higher: the RMI then issues a warning for **storm surge** (see the table of thresholds above).
+Listen to the weather forecast at least once a day on a battery radio, a wind-up radio or the car radio. The warning gives a colour, per province:
 
-**Where to find the data for the Belgian coast**
+- **Yellow:** be watchful, secure loose items.
+- **Orange:** the weather is becoming dangerous, postpone journeys.
+- **Red:** stay inside and do what is asked.
 
-- **Getijtafels Kust** (coastal tide tables): the times of high and low tide, published each year by the Flemish government. Look them up in advance or print them: then you also have them without internet.
-- **kustweerbericht.be**: sea and coastal weather forecast, waves, tide, wind and visibility at sea.
+The explanation matters more than the colour. Frost, snow and black ice: see [Snow and black ice](/en/app/wat-nu/sneeuw-en-ijzel/) and [Severe cold](/en/app/wat-nu/kou/). Heat: see [Heat](/en/app/wat-nu/hitte/).
 
-**Swimming in the sea**
-
-- Swim only where **lifeguard posts are open**. In July and August there are 82 along the coast, every day from 10:30 to 18:30. In May, June and from 1 to 15 September there are fewer, sometimes only at weekends.
-- Look at the **signs and coloured flags** on the beach: they show where and when you may swim.
-- Water quality at the sea usually deteriorates after heavy showers.
-
-**In a storm surge or coastal flood**: follow the instructions of the authorities. The Polders are the most vulnerable.
-
-Source: [Rijkswaterstaat: Tide](https://www.rijkswaterstaat.nl/water/waterdata-en-waterberichtgeving/waterdata/getij) · [Vlaanderen.be: Swimming or doing water sports safely in open water](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/veilig-zwemmen-of-watersporten-in-open-water) · [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood)
-
-## Crossing rivers and streams: do not do it
-
-PlanB72 does not give techniques for crossing a river: they are meant for soldiers who are trained and equipped. For civilians:
-
-- **Do not walk, swim or drive through moving water.** Just 15 cm of moving water can knock you over. Turn back.
-- In Belgium, **swimming in navigable waterways** (rivers, canals, harbour docks) is prohibited where it is not permitted. Many bodies of water in nature areas are polluted, too deep, too cold or dangerous in some other way.
-- Bridges over fast-flowing water can be washed away without warning.
-- Also avoid these places: a rock ledge across the river (often indicates dangerous rapids), a river mouth (wide, strong current, tides), and whirlpools (which can pull you under water).
-
-**Someone has fallen into the water:** see to your own safety, try to rescue without going into the water yourself, call 112 or have someone call. If you cannot get through, send someone to fetch help (see the guide on dangers in nature, If you cannot get through). Only go into the water if you are trained for it: a drowning person who is conscious will cling to the rescuer in panic.
-
-Source: [Ready.gov: Floods](https://www.ready.gov/floods) · [Vlaanderen.be: Swimming or doing water sports safely in open water](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/veilig-zwemmen-of-watersporten-in-open-water) · [US Army ATP 3-50.21](https://archive.org/details/survival-atp-3-50-21) · [Rode Kruis-Vlaanderen: First aid for drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf)
-
-## Snow, freezing rain and slippery conditions in Belgium
-
-- Stay inside as much as possible. Listen to the weather forecast and follow the warnings about road safety.
-- If you have to go outside: wear several layers, cover your whole body, wear a hat.
-- **By car:** watch your speed, be extra careful on bends. Put a blanket, an ice scraper and a small bottle of water in the car. Take hot drinks or water with you for when you are stuck in a traffic jam.
-- **By bicycle:** watch your speed and keep your distance, so that you have to brake less.
-- If the network works, report slippery roads via the RMI app, so that gritting services can respond faster.
-
-Source: [National Crisis Center: Snow](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings)
-
-## Mountains and snow: for those travelling abroad
-
-**Emergency numbers.** 112 works throughout the EU and in Switzerland. In Switzerland you can also call the air rescue service Rega directly on 1414, or from abroad on +41 333 333 333; Rega itself mainly recommends its emergency app. Save the numbers of the local mountain rescue in your phone. Without signal: the alpine distress signal (six signals per minute, see the guide on signals). If you are in a group and someone is injured, send two or more people to raise the alarm; the others stay with the injured person (see the guide on the emergency call).
-
-**The European avalanche danger scale** (used in all Alpine countries)
-
-| Level | Name | What it means | How often |
-| --- | --- | --- | --- |
-| 1 | Low | Generally stable. Triggering an avalanche is usually only possible with a high additional load on a few very steep, extreme spots. Only small and medium-sized natural avalanches. | About 20 per cent of the season, about 5 per cent of avalanche deaths |
-| 2 | Moderate | Increased danger in certain places. Triggering possible, mainly with a high additional load on the indicated steep slopes. Often no alarm signs, which does not mean it is safe. | About 50 per cent of the season, about 30 per cent of deaths |
-| 3 | Considerable | Dangerous. Triggering possible, even with a low additional load. Recent avalanches, cracks and "whumpf" sounds. | About 30 per cent of the season, about 50 per cent of deaths |
-| 4 | High | Very dangerous. Triggering likely, even with a low load, on many steep slopes. Many large natural avalanches possible. | A few days per winter, about 10 per cent of deaths |
-| 5 | Very high | Exceptional. Numerous very large natural avalanches, even on moderately steep slopes. | Very rarely, about 1 per cent of deaths |
-
-In practice, the most dangerous level for those going off-piste is level 3: that is where most deaths occur.
-
-**What to do at each level**
-
-| Level | Advice |
-| --- | --- |
-| 1 | Extremely steep slopes one at a time. Watch out for the danger of falling. |
-| 2 | Plan your route carefully, especially on slopes with the aspect and altitude mentioned. Very steep slopes one at a time. |
-| 3 | The most critical level for those going off-piste. Choose the safest possible route and limit your risk. Avoid very steep slopes with the aspect and altitude mentioned. **Those who are inexperienced stay on the open pistes and routes.** |
-| 4 | Stay on moderately steep terrain, avoid the runout zones of large avalanches. **Those who are inexperienced stay on the open pistes and routes.** |
-| 5 | Do not leave the open pistes and routes. Avalanches can reach roads and villages in the valley. |
-
-A danger level applies to a whole region, not to a single slope, and is always a forecast that you must assess on the spot.
-
-**Moving in mountains and snow**
-
-- Avoid places where avalanches of earth, rock or snow can fall, and deep crevasses in ice fields.
-- Lee slopes (the side sheltered from the wind) collect snow blown off the windward side and form slabs.
-- A loose layer of snow at the bottom is more dangerous than a compacted one.
-- Do not travel during a snowstorm.
-- Cross thin ice by spreading your weight: lie flat and crawl.
-- Do not cross glaciers during the day.
-
-**Health during winter sports.** Cold and alcohol increase the risk of hypothermia; alcohol widens the small blood vessels in the skin. You can also get sunstroke in winter. After a fall: if in doubt, treat it as a fracture.
-
-Source: [EAWS: Avalanche danger scale](https://www.avalanches.org/standards/avalanche-danger-scale/) · [SLF: Danger levels](https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/) · [Rega: How to raise the alarm correctly](https://rega.ch/en/news/news-from-the-world-of-rega/detail/how-to-raise-the-alarm-correctly) · [Deutscher Alpenverein: Erste Hilfe](https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf) · [Deutscher Alpenverein: So geht das, Notfall alpin](https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83) · [US Army ATP 3-50.21](https://archive.org/details/survival-atp-3-50-21) · [Rode Kruis-Vlaanderen: First aid for winter sports](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wintersport) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf)
-
-## Per place
-
-| Place | What to watch out for |
-| --- | --- |
-| At home | Follow RMI warnings, especially via the radio. In a storm: stay inside, secure loose objects. In case of flooding: 1722 if nobody's life is in danger and the network works. |
-| On foot in forest or fields | In a thunderstorm: away from isolated trees, forest edges, open plains. In a storm: never shelter under a tree. No sleeping place in the bed of a stream. |
-| In the car | Do not drive through water. Do not park near trees in a storm. A metal car is a good shelter in a thunderstorm. Blanket, ice scraper and water in the car in winter. |
-| At the coast | Swim only in supervised zones. Look up the tide tables in advance. Follow storm surge via the radio, and via kustweerbericht.be and the RMI if the network works. |
-| In the mountains | Read the avalanche bulletin and danger level. Inexperienced: stay on the pistes from level 3. Save the emergency numbers. |
-
-Source: [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings) · [National Crisis Center: Wind and storm](https://crisiscenter.be/en/risks-belgium/natural-risks/wind) · [RMI: How do I protect myself against lightning?](https://www.meteo.be/nl/switch-language/634?nis=21004) · [Ready.gov: Floods](https://www.ready.gov/floods) · [National Crisis Center: Snow](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Vlaanderen.be: Swimming safely](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/veilig-zwemmen-of-watersporten-in-open-water) · [SLF: Danger levels](https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/) · [US Army FM 21-76](https://archive.org/details/fm-21-76-survival-manual)
+Source: [RMI: Explanation of our warnings](https://www.meteo.be/en/weather/warnings/info-warnings)

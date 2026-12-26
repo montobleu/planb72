@@ -2,20 +2,18 @@
 titel: "Gereedschap en messen"
 module: vaardigheden
 volgorde: 4
-kort: "Mes, zaag en bijl veilig gebruiken, slijpen en onderhouden, welk basisgereedschap je nodig hebt, wat je kunt improviseren en wat de wapenwet zegt."
+kort: "Mes, zaag en bijl veilig gebruiken, slijpen en onderhouden, welk basisgereedschap je nodig hebt en wat je kunt improviseren."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army TM 9-243 Use and Care of Hand Tools"
-    url: "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983"
+    url: https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983
   - naam: "US Forest Service: An Ax to Grind"
-    url: "https://archive.org/details/an-ax-to-grind"
+    url: https://archive.org/details/an-ax-to-grind
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
-  - naam: "Belgisch Staatsblad: Wapenwet van 8 juni 2006"
-    url: "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel"
+    url: https://archive.org/details/fm-21-76-survival-manual
 ---
 
 ## Regels die altijd gelden
@@ -30,7 +28,7 @@ Een snijwond is in een crisis een groot probleem, want hulp komt trager. Werk la
 6. Draag stevige schoenen en een bril bij hakken, zagen in metaal en slaan op metaal.
 7. Berg het op zodra je het neerlegt. Los in het gras is het onvindbaar en gevaarlijk.
 
-Een **scherp** mes is veiliger dan een bot mes: je hebt minder kracht nodig en het glijdt minder af. Leg de verbanddoos klaar. Hoe je een snee verzorgt, staat in [Wondverzorging en infectie](/app/eerste-hulp/17-wondverzorging-en-infectie/), en bij hevig bloeden in [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/).
+Een **scherp** mes is veiliger dan een bot mes: je hebt minder kracht nodig en het glijdt minder af. Leg de verbanddoos klaar. Hoe je een snee verzorgt, staat in [Wondverzorging, infectie en tetanus](/app/eerste-hulp/17-wondverzorging-en-infectie/), en bij hevig bloeden in [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/).
 
 Bron: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983) · [US Forest Service: An Ax to Grind](https://archive.org/details/an-ax-to-grind)
 
@@ -162,11 +160,3 @@ Bron: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/details/
 Metaal kun je scherp maken door het geduldig over een ruwe, platte steen te wrijven, met water. Draag een bril of kijk weg als je steen of glas breekt.
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Wat de wet zegt
-
-- **Verboden** in België, ook in huis: spring- en valmessen met slot, vlindermessen, werpmessen, boksbeugels en messen die op een ander voorwerp lijken.
-- **Dragen.** Een vrij verkrijgbaar wapen mag je alleen dragen als je daar een wettige reden voor kunt aantonen. Ga ervan uit dat dit ook geldt voor een groot mes of een bijl op straat.
-- **In de praktijk:** vervoer mes en bijl in een hoes, onderin je rugzak, niet aan je riem en niet binnen handbereik in de auto. Kun je uitleggen dat je gaat kamperen of werken, dan heb je een reden.
-
-Bron: [Belgisch Staatsblad: Wapenwet van 8 juni 2006](https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel)

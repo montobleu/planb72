@@ -2,347 +2,154 @@
 titel: "Evacueren"
 module: evacuatie
 volgorde: 1
-kort: "Wanneer je vertrekt en wanneer niet, wat je meeneemt, hoe je je huis achterlaat, te voet, met de auto of zonder auto, met kinderen, ouderen, mensen met een beperking, huisdieren en vee, en wat er gebeurt in de opvang en bij de terugkeer."
+kort: "Vertrekken zonder dat iemand het organiseert: wanneer je blijft of gaat, waarheen, wat je meeneemt, hoe je je huis achterlaat, met kinderen, buren en dieren, en hoe je terugkeert."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: Evacueren"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren"
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: "https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf"
-  - naam: "Nationaal Crisiscentrum: Fluviale overstroming (rivier)"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier"
-  - naam: "Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft"
-  - naam: "Nationaal Crisiscentrum: Een plan voor dieren"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren"
-  - naam: "Nationaal Crisiscentrum: Communicatie (informatienummer 1771)"
-    url: "https://crisiscentrum.be/nl/wat-doet-het-nationaal-crisiscentrum/communicatie"
-  - naam: "Nationaal Crisiscentrum: Informatie aan de bevolking"
-    url: "https://crisiscentrum.be/nl/wat-doen-overheden/crisisbeheer/informatie-aan-de-bevolking"
-  - naam: "Nationaal Crisiscentrum: Nucleair noodplan voor het Belgische grondgebied"
-    url: "https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf"
-  - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
-    url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
-  - naam: "MCF (Zweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
   - naam: "Ready.gov: Evacuation"
-    url: "https://www.ready.gov/evacuation"
+    url: https://www.ready.gov/evacuation
+  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
+    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
+  - naam: "US Army FM 21-18 Foot Marches"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
   - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
-  - naam: "Nationaal Crisiscentrum: Informatie tijdens een noodsituatie"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie"
-  - naam: "Nationaal Crisiscentrum: Verstoring van de digitale infrastructuur"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur"
-  - naam: "Nationaal Crisiscentrum: Noodplannen"
-    url: "https://crisiscentrum.be/nl/wat-doen-overheden/voorbereiding/noodplannen"
-  - naam: "Nationaal Crisiscentrum: Een plan bij je thuis"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis"
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Denk vooruit: informatieboekje Bereid je voor op een noodsituatie"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
-  - naam: "Ready.gov: Older Adults"
-    url: "https://www.ready.gov/older-adults"
-  - naam: "Ready.gov: Pets"
-    url: "https://www.ready.gov/pets"
-  - naam: "Diereninrampen.nl: Red je dier bij een ramp"
-    url: "https://www.diereninrampen.nl/red-je-dier-bij-een-ramp"
-  - naam: "BE-Alert: Notified, wherever you are"
-    url: "https://www.be-alert.be/en/how-does-be-alert-work/notified-wherever-you-are"
+    url: https://www.ready.gov/kit
+  - naam: "Nationaal Crisiscentrum: Fluviale overstroming (rivier)"
+    url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier
   - naam: "WHO: Psychological first aid, guide for field workers"
-    url: "https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf"
+    url: https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf
+  - naam: "Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft
+  - naam: "Ready.gov: People with Disabilities"
+    url: https://www.ready.gov/disability
+  - naam: "Ready.gov: Older Adults"
+    url: https://www.ready.gov/older-adults
+  - naam: "Ready.gov: Pets"
+    url: https://www.ready.gov/pets
+  - naam: "Diereninrampen.nl: Red je dier bij een ramp"
+    url: https://www.diereninrampen.nl/red-je-dier-bij-een-ramp
 ---
 
-Evacueren betekent dat je het gebouw of gebied waar je bent moet verlaten wegens gevaar. Dat moet snel gebeuren en je hebt er niet veel tijd voor. Daarom is voorbereiding belangrijk. Deze gids volgt de volgorde: vooraf, het besluit om te vertrekken, het vertrek, onderweg, de opvang en de terugkeer.
+## Blijven of vertrekken
 
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
+Thuis heb je een bed, voorraad en buren die je kennen. Vertrekken kost kracht en je weet niet zeker wat je vindt. Blijf dus zolang het kan, maar beslis terwijl je nog kracht, water en daglicht hebt. Wie wacht tot alles op is, vertrekt te laat.
 
-## Wanneer je evacueert en wanneer niet
+| Situatie | Wat je doet |
+| --- | --- |
+| Brand, instorting, water dat snel stijgt | Meteen weg, zonder spullen te zoeken |
+| Giftige of radioactieve wolk buiten | **Binnen blijven**, ramen en deuren dicht. Vertrek pas als dat gevraagd wordt of als de wolk voorbij is. |
+| Gevechten in de buurt | Schuil. Vertrek in een rustig moment, niet tijdens beschietingen. |
+| Er is geen veilig water meer en geen bron in de buurt | Vertrek nu, met het water dat je nog hebt |
+| Je krijgt niemand meer warm of koel | Ga eerst naar buren met een kachel of koele kelder, dan pas verder weg |
+| Iemand heeft een toestel, dialyse of dagelijkse zorg nodig die thuis niet meer lukt | Vertrek vroeg, op de eerste dag |
+| Het huis is droog, warm, veilig en er is water | Blijven |
 
-**Meteen naar buiten, zonder op instructies te wachten**
+Hoor je via de radio, een omroepwagen of de hulpdiensten dat je moet vertrekken of net moet schuilen, volg dat dan: zij weten waar het gevaar zit. Hoor je niets, dan beslis je zelf, samen met je buren. Zie ook [Chemische wolk](/app/wat-nu/chemisch/), [Nucleair alarm](/app/wat-nu/nucleair/) en [Oorlogsdreiging of oorlog](/app/wat-nu/gewapend-conflict/).
 
-- Bij een noodsituatie in je eigen huis of werkplaats, zoals brand: als je rook of vuur ziet of de rookmelder of het brandalarm hoort, ga je zo snel mogelijk naar buiten via een veilige vluchtweg.
-- Als je onmiddellijk gevaar loopt.
+Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
 
-**Op bevel van de overheid of de hulpdiensten**
+## Waarheen en langs welke weg
 
-- Bij een grotere noodsituatie in je omgeving, zoals een overstroming, brand, gaslek of ongeval met gevaarlijke stoffen, kan een hele straat of wijk moeten evacueren.
-- Evacueer dan nooit op eigen initiatief. Wacht op specifieke instructies van de overheid of hulpdiensten. Soms is het veiliger om te schuilen dan naar buiten te gaan.
-- Volg altijd eerst de instructies van de hulpdiensten en de overheid: burgemeester, gouverneur.
+1. **Kies een echt adres**, geen richting. In deze volgorde: buren of familie op wandelafstand, familie of vrienden buiten het getroffen gebied, een opvangplek die open is.
+2. **Kies een tweede adres** in een andere richting, voor als de weg dicht is.
+3. **Vraag nieuws** aan wie uit die richting komt: is er daar stroom, water, plaats, en is de weg vrij?
+4. **Teken de route** op papier, met een tussenstop om te overnachten en plekken om water te vullen. Mijd bruggen, laaggelegen wegen bij water, bos bij storm en brand, en straten met neergevallen kabels.
+5. **Kies het vervoer.** Reken te voet met een rugzak op 10 tot 15 km de eerste dag. Met de fiets kom je verder en heb je geen brandstof nodig. Neem de auto alleen als de tank genoeg is voor de hele rit en de weg vrij is.
+6. **Vertrek bij het eerste licht**, zodat je er voor het donker bent.
 
-**Hoe je het hoort, ook zonder netwerk**
+Uitwerking: [Te voet onderweg](/app/gids/te-voet-onderweg/), [Voertuig en fiets](/app/gids/voertuig-en-fiets/) en [Navigatie zonder gps](/app/gids/navigatie-zonder-gps/).
 
-- Luister naar de radio op batterijen, een opwindradio of de autoradio.
-- De politie kan met omroepwagens door de straat rijden.
-- De overheid kan ook deur aan deur gaan, of informatieborden en folders gebruiken.
-- Volg de instructies van de hulpdiensten ter plaatse.
-
-**Werkt het netwerk,** dan komen de instructies ook via BE-Alert, tv, officiële websites en sociale media. Bij een evacuatie kan de overheid iedereen in de zone een sms sturen, ook wie niet ingeschreven is op BE-Alert.
-
-Krijg je de instructie om te vertrekken, vertrek dan vroeg genoeg om niet ingesloten te raken door noodweer.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [BE-Alert: Notified, wherever you are](https://www.be-alert.be/en/how-does-be-alert-work/notified-wherever-you-are) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Vooraf voorbereiden
-
-- Maak een noodplan voor je huis. Zorg dat iedereen de snelste en makkelijkste weg naar buiten kent.
-- Maak afspraken met familie of vrienden over waar je terechtkunt als je niet meer in je huis of wijk kunt.
-- Spreek met je familie af waar je elkaar terugvindt als jullie elkaar niet kunnen bereiken, bijvoorbeeld omdat telefoon en internet niet werken.
-- Zorg dat iedereen in huis de contactpersonen kent, met adres en telefoonnummer, en hou een lijst op papier.
-- Denk na over wat je doet met je huisdieren, en over hun vervoer en opvang.
-- Besteed extra aandacht aan gezinsleden met specifieke noden. Heb je hulp nodig om te evacueren, maak dan afspraken met mensen in je omgeving.
-- Hang de huissleutels bij de deur. Bewaar ze altijd op dezelfde plaats.
-- Verdeel de taken, bijvoorbeeld wie de kinderen meeneemt.
-- Hou een noodpakket voor evacuatie klaar op een centrale, makkelijk bereikbare plek.
-- Oefen het plan regelmatig. De weg naar buiten vinden bij hevige rook is niet makkelijk; oefen het daarom ook geblinddoekt.
-- Ken meerdere plaatsen waar je naartoe kunt, bijvoorbeeld bij vrienden in een andere gemeente, in verschillende richtingen.
-- Ken alternatieve routes en andere vervoermiddelen om je streek te verlaten.
-- Weet dat je evacuatieroute, afhankelijk van de ramp, te voet kan zijn.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Nationaal Crisiscentrum: Een plan bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-bij-je-thuis) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
+Bron: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
 ## Wat je meeneemt
 
-**Met een vluchttas:** neem de rugzak met je noodpakket mee. De inhoud staat in de gids over het noodpakket en de vluchttas.
+Staat er een vluchttas klaar, neem die dan. Zo niet, pak dan in deze volgorde en stop als de tas te zwaar wordt:
 
-**Zonder vluchttas:** neem minstens dit mee:
+1. Geneesmiddelen, bril, gehoorapparaat, medische hulpmiddelen en de lijst met wat ieder neemt.
+2. Water: 3 liter per persoon per dag. Draag minstens 1,5 tot 2 liter en vul onderweg bij.
+3. Identiteitskaarten, cash, sleutels en een papieren lijst met telefoonnummers en adressen.
+4. Een warme laag, regenkledij, muts en reservesokken per persoon. Bij hoog water ook laarzen.
+5. Eten dat je niet hoeft te koken, voor 2 tot 3 dagen.
+6. Lamp, radio op batterijen of met slinger, telefoon met lader, papieren kaart, fluitje.
+7. Zeep, toiletpapier, maandverband, luiers en flesvoeding.
+8. Een deken of slaapzak en een zeil of grote vuilniszakken.
 
-- Identiteitskaart.
-- Geld.
-- Enkele flesjes water.
-- Gsm en oplader.
-- Sleutels.
-- Een lijst met belangrijke telefoonnummers, op papier.
-- Belangrijke geneesmiddelen.
-- Een tasje met hygiënische producten.
+Trek stevige schoenen en een lange broek aan. Meer per persoon in [Noodpakket en vluchttas](/app/gids/noodpakket-en-vluchttas/).
 
-Bij een overstroming ook reservekleding en laarzen.
+Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
-**Kleding.** Draag stevige schoenen en kleding die enige bescherming geeft: lange broek, lange mouwen, een hoed.
+## Voor je de deur dichttrekt
 
-**Radio en kaart.** Neem een radio op batterijen of een opwindradio mee, en een papieren kaart van je streek of stad.
+1. Doof kachel, kaarsen en vuur. Trek stekkers uit, zodat niets aanspringt als de stroom terugkomt.
+2. Sluit gas en water af. Vriest het, laat dan ook de leidingen leeglopen: zie [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
+3. Bij dreigend water: zet de stroom af zolang het nog droog is, leg voorraad en papieren hoog.
+4. Eet of verdeel wat snel bederft. Neem het vuilnis mee naar buiten.
+5. Sluit ramen, luiken en deuren. Geef een sleutel aan een buur die blijft.
+6. Hang het briefje binnen op, waar wie je zoekt het vindt.
 
-**Bij direct gevaar** verlies je geen tijd met het verzamelen van documenten of spullen. Evacueer zo snel mogelijk.
+**Op het briefje:** wie er vertrok, dag en uur, het adres waar je heen gaat, langs welke weg, en het tweede adres. Hang het niet zichtbaar aan de straatkant: dan weet iedereen dat het huis leeg is.
 
-Maak vooraf een lijst van wat je meeneemt als je snel weg moet en een tijd niet terug kunt.
+Spreek met je gezin één ontmoetingsplek af in de buurt en één buiten de streek. Iemand kwijt: [Vermist en herenigen](/app/gids/vermist-en-herenigen/).
 
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [Denk vooruit: informatieboekje](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
 
-## Het huis achterlaten
+## Samen vertrekken
 
-**Controleer voor je vertrekt**
+Een groep is veiliger, draagt meer en verdwaalt minder. Klop aan bij de buren voor je gaat, zeker bij wie alleen woont of slecht te been is.
 
-1. Schakel elektrische toestellen uit, zoals de koffiezet, oven en strijkijzer. Koelkast en diepvries mogen ingeschakeld blijven.
-2. Sluit ramen en deuren.
-3. Heb je een alarmsysteem, schakel het in.
-4. Sluit water en gas af.
+- **Verdeel taken:** wie loopt vooraan met de kaart, wie sluit de rij, wie heeft het water, wie let op welk kind.
+- **Kinderen** dragen een kaartje met hun naam, jouw naam en de adressen. Laat ze een klein speeltje kiezen. Hou ze bij hun ouders; gaat een ouder met een gewonde mee, noteer dan waarheen.
+- **Een kind zonder ouders** laat je niet alleen. Breng het naar de hulpdiensten of de verantwoordelijke van een opvangplek en noteer waar je het vond.
+- **Wie niet kan stappen** gaat in een rolstoel, kruiwagen, bolderkar of als eerste mee met de auto. Zoek vooraf een weg zonder trappen, want de lift werkt niet. Neem hulpmiddelen en laders mee.
+- **Bij dementie** laat je de persoon nooit alleen. Neem een vertrouwd kussen of deken mee en antwoord op de angst: je bent er, je gaat samen.
+- **Kan iemand echt niet mee,** laat dan iemand blijven, met water, eten, warmte en een afspraak wanneer er hulp komt.
 
-**Kun je dat niet doen,** verlaat dan toch de woning zoals de overheid vraagt. Bij terugkeer krijg je indien nodig ondersteuning van de bevoegde diensten.
+Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [WHO: Psychological first aid, guide for field workers](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf) · [Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
 
-**Bij een overstroming** sluit je gas, elektriciteit en water af als dat nodig is, zeker de stroom voor de ruimtes die kunnen overstromen. Zet je auto op een veilige plaats, niet in de garage.
+## Dieren
 
-**Een briefje.** Laat een briefje achter waarop staat wanneer je vertrok en waar je naartoe gaat. Zo weten anderen waar je naartoe bent.
+- Neem je dier mee als het kan, in een reismand of aan de leiband. Neem water, voer en een kom mee.
+- Moet het blijven, zet dan water en voer klaar voor meerdere dagen in verschillende bakken, leg kranten op de vloer en laat een kledingstuk met jouw geur achter. Laat het niet opgesloten in een kooi en bind het niet vast.
+- Schrijf op de deur welke dieren er binnen zijn en waar ze zich verstoppen.
+- Verplaats vee en paarden vroeg, voor de weg vol staat. Lukt dat niet, kies dan zelf tussen een stevige stal en een open weide, volgens het gevaar.
 
-Gedurende de evacuatie nemen de lokale politiediensten veiligheidsmaatregelen in de evacuatiezone.
+Meer in [Dieren in een noodsituatie](/app/gids/dieren/).
 
-Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Bron: [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Red je dier bij een ramp](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
 
-## Waarheen
+## Onderweg en aankomen
 
-Er zijn twee mogelijkheden:
+- Ga niet door water op de weg en blijf ver weg van neergevallen kabels: er kan dodelijke spanning op staan.
+- Neem met de auto geen kleine binnenwegen die je niet kent. Is de weg versperd, keer dan om naar je tweede adres.
+- Stop voor je uitgeput bent. Twee uur voor zonsondergang kies je waar je slaapt, zie [Beschutting bouwen](/app/gids/beschutting-bouwen/).
+- Kom je bij mensen aan, zeg dan meteen hoeveel jullie zijn, wie zorg nodig heeft en wat je zelf meebrengt. Bied aan om water, hout en eten te helpen halen.
+- Laat zo snel mogelijk iemand weten dat je veilig bent: een sms als het netwerk werkt, anders een briefje met iemand die terugkeert.
 
-| Bestemming | Wat je moet weten |
-| --- | --- |
-| Familie of vrienden buiten de getroffen zone | vraag vooraf of zij jullie willen opvangen; spreek af of je huisdieren mee mogen |
-| Een onthaalcentrum, bijvoorbeeld een sporthal of feestzaal | bij grotere noodsituaties voorziet de overheid (gemeente, provincie) een opvangplek; de hulpdiensten geven je de informatie |
+Duurt het langer dan een paar dagen, of slaap je met velen in een zaal: [Op de vlucht en in de opvang](/app/gids/op-de-vlucht-en-in-de-opvang/).
 
-Je krijgt via de officiële communicatiekanalen informatie over waar je naartoe moet. Zonder netwerk zijn dat de radio, omroepwagens van de politie en de hulpdiensten ter plaatse (zie hoger). Kies vooraf bestemmingen in verschillende richtingen, zodat je opties hebt als een weg afgesloten is.
+Bron: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
 
-**Het onthaal van je gemeente.** Elke gemeente moet in haar algemeen nood- en interventieplan vastleggen waar de onthaal- en huisvestingscentra zijn en wie het vervoer regelt. Bij een langdurige stroomonderbreking kunnen burgemeesters ook een informatie- en onthaalpunt voor de bevolking openen. Vraag vooraf aan je gemeente welke oplossingen er zijn. De kaart in de app (knop Dichtstbij) toont de gemeentehuizen.
+## Terugkeren
 
-Wie niet zelf kan evacueren, krijgt hulp, en bij aankomst op een veilige plaats ook tijdelijke huisvesting en eten.
+1. Vraag aan wie ervandaan komt of de weg vrij is, of er water is en of het gevaar voorbij is.
+2. Ga eerst met twee volwassenen kijken, overdag, met lamp, handschoenen, stevige schoenen, water en eten.
+3. Loop buiten rond het huis voor je binnengaat. Scheuren, een scheve gevel, gasgeur of kabels in het water: niet binnengaan.
+4. Zet ramen open. Laat gas en stroom uit tot je zeker weet dat alles droog en heel is, zie [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
+5. Kook kraanwater minstens 5 minuten tot je weet dat het veilig is.
+6. Gebruik een generator alleen buiten en sluit hem nooit aan op de installatie van je huis.
 
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Noodplannen](https://crisiscentrum.be/nl/wat-doen-overheden/voorbereiding/noodplannen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Na water in huis: [Schoonmaken en drogen na een overstroming](/app/gids/na-overstroming-schoonmaken/). Schade aan dak, ramen of muren: [Noodherstellingen aan de woning](/app/gids/noodherstellingen-woning/).
 
-## Hoe je je verplaatst
+Bron: [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier)
 
-**Te voet.** Meestal evacueer je te voet. Zorg dan voor een vluchttas die je kunt dragen, ook als je met het openbaar vervoer vertrekt.
+## Nu al afspreken
 
-**Met de bus.** Het is mogelijk dat je met een bus naar het onthaalcentrum kunt. De hulpdiensten of je gemeente laten het weten.
+- Vraag aan twee adressen in verschillende richtingen of jullie er terechtkunnen, met dieren erbij.
+- Leer telefoonnummers en adressen uit het hoofd, ook de kinderen.
+- Spreek af wie de kinderen ophaalt en wie bij een buur gaat kijken.
+- Leg een papieren kaart met de routes bij de vluchttas en hou de tank halfvol.
+- Loop de route één keer, met de tas op je rug. Dan weet je wat eruit moet.
 
-**Met de auto.** Bij een lange afstand kan het met je eigen voertuig.
-
-- Tank vol als een evacuatie waarschijnlijk wordt. Tankstations kunnen in een noodsituatie dicht zijn en kunnen bij een stroomuitval geen brandstof pompen.
-- Volg de aanbevolen evacuatieroutes. Neem geen binnenwegen: die kunnen versperd zijn.
-- Neem water en houdbaar voedsel mee voor de rit.
-- Let op gevaren zoals weggespoelde wegen of bruggen en neergevallen stroomkabels.
-- Rij niet door overstroomde gebieden.
-- Blijf weg van neergevallen elektriciteitskabels; ze kunnen onder dodelijke spanning staan.
-- Geef buren een lift naar de opvangplek als ze dat nodig hebben, vooral wie minder mobiel is of een kleiner sociaal vangnet heeft.
-
-**Zonder auto.** Bedenk vooraf hoe je vertrekt. Bespreek het met familie, vrienden of de gemeente om te zien welke hulp er is. Voor wie aangepast vervoer nodig heeft: plan dat vooraf met vervoersmaatschappijen en de gemeente.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
-
-## Familie verwittigen en terugvinden
-
-**Zonder netwerk**
-
-- Ga naar de ontmoetingsplek die je vooraf met je familie afsprak.
-- Laat thuis een briefje achter met wanneer je vertrok en waar je naartoe gaat.
-- In het onthaalcentrum geeft de contactpersoon ter plaatse informatie.
-
-**Als het netwerk werkt**
-
-- Zodra je in veiligheid bent, contacteer je je gezin. Zeg waar je naartoe gaat en wanneer je daar denkt aan te komen.
-- Bij een grootschalige noodsituatie gebruik je liever sms of berichtenapps. Massaal bellen kan het netwerk overbelasten.
-- Laat je contactpersoon buiten de zone weten waar je bent, en of familieleden gescheiden zijn geraakt.
-
-**Als je iemand kwijt bent**
-
-Rode Kruis-Vlaanderen heeft een dienst Restoring Family Links die vermiste personen opspoort en het contact tussen familieleden herstelt, onder meer na een natuurramp. Je bereikt de dienst via formulier, mail of telefoon, dus als het netwerk werkt. Zaken die onder de politie vallen, behandelt de dienst niet. De dienst raadt aan:
-
-- Telefoonnummers van familieleden uit het hoofd te leren.
-- Kinderen belangrijke informatie te laten onthouden, zoals de naam van hun ouders.
-- Je geplande route met familie en vrienden te delen en op vaste tijden te melden waar je bent.
-- Meteen het lokale Rode Kruis te contacteren als je het contact met je familie verliest.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Rode Kruis-Vlaanderen: Restoring Family Links](https://www.rodekruis.be/restoringfamilylinks/en/about-us)
-
-## Kinderen
-
-- Spreek vooraf af wie de kinderen meeneemt.
-- Leer kinderen de stappen van het plan, met extra aandacht voor de noodnummers en een veilige vluchtweg.
-- Hou kinderen bij hun ouders of verzorgers en laat ze niet gescheiden raken. Wordt een ouder voor medische zorg weggebracht, probeer de kinderen dan mee te laten gaan, of noteer waar de ouder naartoe gaat.
-- Vind je een kind zonder ouders, laat het dan niet alleen en breng het in contact met een betrouwbare kinderbeschermingsorganisatie of de hulpdiensten. Probeer het niet op eigen houtje te herenigen.
-- Laat een kind een knuffel of klein speeltje meenemen dat het zelf kiest.
-
-Hoe je kinderen geruststelt, lees je in de gids over mentale veerkracht.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Ouderen en mensen met een beperking
-
-- Ben je slecht te been: oefen af en toe of je het huis snel kunt verlaten, ook als de lift niet werkt of niet gebruikt mag worden. Denk na wie je kan helpen en hoe je die contacteert.
-- Denk aan alternatieven om met anderen te communiceren, ook als je geen telefoon of internet hebt. Spreek dat vooraf af met de mensen die je helpen.
-- Zit je in een rolstoel: bekijk langs welke weg je kunt evacueren als de lift niet werkt. Denk na over een rolstoelvriendelijke opvangplaats.
-- Blind of slechtziend: bewaar je hulpmiddelen, zoals een stok, op een plaats waar je ze snel terugvindt.
-- Laat iemand je adres registreren in BE-Alert, zodat ook die persoon gewaarschuwd wordt.
-- Bouw een steunnetwerk en spreek af wie je helpt het gebouw te verlaten.
-- Bedenk hoe je je hulpmiddelen meeneemt bij een evacuatie, of hoe je ze vervangt als ze verloren gaan.
-- Bij dementie: laat de persoon niet alleen; ook wie normaal niet wegloopt, kan dat in een onbekende omgeving doen. Neem een kussen, deken of ander vertrouwd voorwerp mee. Zoek in de opvang een rustige hoek, weg van de uitgangen. Reageer bij onrust op de emotie: zeg bijvoorbeeld dat je begrijpt dat de persoon bang is en naar huis wil, en dat je erbij bent.
-- Voor wie moeite heeft in een onbekende, drukke omgeving: lakens en touw of een kleine pop-uptent om prikkels te beperken, en een koptelefoon die geluid dempt.
-
-**Het Crisiscentrum vraagt buren** om bij een evacuatie van een hele straat, wijk of appartementsgebouw te kijken of anderen hulp nodig hebben, vooral wie minder mobiel is.
-
-Bron: [Nationaal Crisiscentrum: Een plan voor wie extra hulp nodig heeft](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-wie-extra-hulp-nodig-heeft) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults)
-
-## Huisdieren
-
-**Mogen ze mee**
-
-- Het is mogelijk dat je kleine huisdieren mag meenemen. De hulpdiensten en de overheid zeggen of huisdieren toegelaten zijn in het onthaalcentrum. Soms is dat niet zo.
-- Ga je naar familie of vrienden, spreek dan vooraf af of je dieren mee mogen, en denk na over het vervoer: reistas, kleine kooi.
-- Moet je evacueren, neem je dier dan mee als het kan. Is het niet veilig voor jou, dan ook niet voor je dier. Laat het niet achter, en zeker niet opgesloten.
-
-**Kan of mag je dier niet mee**
-
-1. Laat de hulpdiensten weten dat er dieren in je woning zijn. Vertel waar het dier zich vaak verstopt of hoe het reageert op onbekenden.
-2. Zet voldoende water en voer klaar voor 24 uur.
-3. Leg kranten op de vloer voor uitwerpselen.
-4. Laat een kledingstuk met jouw geur achter om je dier gerust te stellen.
-
-Kun je na 24 uur nog niet naar huis, dan krijg je meestal aangepaste aanbevelingen voor je huisdieren.
-
-**Vooraf.** Laat je dier wennen aan de reismand: laat ze openstaan op plaatsen waar het dier vaak komt, geef er snoepjes bij en leg er een vertrouwde deken in. Noteer waar je dieren zich verstoppen, zodat je ze snel vindt. Hang een sticker op raam of deur met welke en hoeveel huisdieren je hebt.
-
-Meer in de gids over dieren.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Pets](https://www.ready.gov/pets) · [Diereninrampen.nl: Red je dier bij een ramp](https://www.diereninrampen.nl/red-je-dier-bij-een-ramp)
-
-## Vee en paarden
-
-Voor paarden, geiten, varkens en ander vee:
-
-- Zorg dat alle dieren identificeerbaar zijn, grote dieren met een chip of oormerk.
-- Evacueer dieren waar mogelijk vroeger. Leg vooraf een hoofd- en een reserveroute vast.
-- Zorg voor voertuigen en aanhangwagens voor elk type dier, en voor ervaren begeleiders en chauffeurs.
-- Zorg dat de bestemming voer, water, dierenarts en materiaal heeft.
-- Is evacueren niet mogelijk, dan moet de eigenaar beslissen of hij grote dieren in een stal zet of buiten loslaat.
-
-Bij een nucleair ongeval in België wordt de evacuatie van vee alleen overwogen als de bevolking geëvacueerd wordt, er te weinig stallen zijn in de zone en de zone klein genoeg is. Het gebeurt pas nadat de bevolking beschermd is. Zie de gids over dieren.
-
-Bron: [Ready.gov: Pets](https://www.ready.gov/pets) · [Nationaal Crisiscentrum: Een plan voor dieren](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren) · [Nationaal Crisiscentrum: Nucleair noodplan](https://crisiscentrum.be/sites/default/files/documents/files/20240616_Nucleair%20Noodplan.pdf)
-
-## In de opvang
-
-- In het onthaalcentrum geeft de contactpersoon ter plaatse de nodige informatie, ook over wanneer je terug naar huis mag.
-- Gemeenten, provincies of het Crisiscentrum kunnen een informatienummer openen om vragen van inwoners op te vangen. Ze kunnen daarvoor het nationale informatienummer 1771 gebruiken, dat dag en nacht binnen het uur operationeel kan zijn. Het kan ook gevoelige oproepen over mogelijke slachtoffers behandelen. Het wordt alleen bij een noodsituatie geopend en helpt alleen als het netwerk werkt.
-- Na een ramp hebben mensen vaak nodig: onderdak, eten, water en sanitair; zorg voor verwondingen of chronische ziekten; begrijpelijke en juiste informatie; contact met naasten; steun die past bij cultuur of geloof; en betrokken worden bij belangrijke beslissingen.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: Communicatie](https://crisiscentrum.be/nl/wat-doet-het-nationaal-crisiscentrum/communicatie) · [Nationaal Crisiscentrum: Informatie aan de bevolking](https://crisiscentrum.be/nl/wat-doen-overheden/crisisbeheer/informatie-aan-de-bevolking) · [WHO: Psychological first aid](https://psychiatry.uw.edu/wp-content/uploads/2020/04/1.-WHO_PFA_2011.pdf)
-
-## Hoe lang en terugkeren
-
-**Hoe lang.** Afhankelijk van de situatie. Je kunt naar huis zodra het veilig is. Dat kan al na enkele uren zijn, maar ook meerdere dagen duren.
-
-**Hoe je weet dat je terug mag**
-
-- In het opvangcentrum: via de contactpersoon ter plaatse.
-- Bij familie of vrienden: luister naar de radio. Werkt het netwerk, kijk dan ook op de website van de gemeente of bel het informatienummer.
-
-**Bij de terugkeer**
-
-- Vraag de overheid zowel waar je verblijft als thuis of je kunt reizen.
-- Terugkeren voor puin is opgeruimd, is gevaarlijk.
-- Laat familie en vrienden weten wanneer je vertrekt en wanneer je aankomt.
-- Laad je toestellen op en voorzie reservebatterijen, voor als de stroomuitval aanhoudt.
-- Tank vol en neem water en voedsel mee voor de rit.
-- Blijf weg van neergevallen stroomkabels en meld ze aan de netbeheerder.
-- Gebruik een generator alleen buiten en sluit hem nooit aan op de elektrische installatie van je woning.
-
-**Na een overstroming**
-
-- Maak het huis schoon en ontsmet de beschadigde ruimtes.
-- Verlucht voldoende en verwarm ook, zodat het vocht kan wegtrekken.
-- Luister naar de aanbevelingen van de overheid over het leidingwater.
-- Neem foto's van de schade voor je verzekering en contacteer je verzekeraar zo snel mogelijk.
-- Informeer je of het Rampenfonds tussenkomt.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Nationaal Crisiscentrum: Fluviale overstroming](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/fluviale-overstroming-rivier)
-
-## Samen evacueren
-
-Moet je met een hele straat, wijk of appartementsgebouw evacueren, dan vraagt het Crisiscentrum om anderen te helpen:
-
-- Geef een lift naar de opvangplek.
-- Help anderen verwittigen dat ze moeten evacueren. Werkt het netwerk, doe het dan liefst via tekstbericht, zodat het netwerk vrij blijft voor belangrijke oproepen.
-- Kijk vooral naar buren die minder mobiel zijn of een kleiner sociaal vangnet hebben.
-- Maak samen met andere bewoners een evacuatieplan voor het gebouw, de straat of de wijk.
-- Stel je beschikbaar als noodcontact voor vrienden en familie, voor als zij moeten evacueren.
-
-Help, maar breng jezelf nooit in gevaar.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
-
-## Checklist vertrek
-
-- [ ] Instructie van de overheid of onmiddellijk gevaar.
-- [ ] Vluchttas, of het minimum: identiteitskaart, geld, water, gsm en oplader, sleutels, telefoonlijst op papier, geneesmiddelen, hygiëne.
-- [ ] Radio op batterijen en een kaart van de streek.
-- [ ] Stevige schoenen, lange kleding; bij overstroming laarzen en reservekleding.
-- [ ] Elektrische toestellen uit; koelkast en diepvries aan.
-- [ ] Ramen en deuren dicht, alarm aan.
-- [ ] Water en gas dicht, als het kan.
-- [ ] Huisdieren in de reismand, of water en voer voor 24 uur en hulpdiensten verwittigd.
-- [ ] Briefje: wanneer vertrokken, waarheen.
-- [ ] Buren die hulp nodig hebben verwittigd.
-- [ ] Ontmoetingsplek met de familie gekend.
-- [ ] Contactpersoon buiten de zone verwittigd als het netwerk werkt, liefst per sms.
-
-Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Verstoring van de digitale infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-de-digitale-infrastructuur) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)

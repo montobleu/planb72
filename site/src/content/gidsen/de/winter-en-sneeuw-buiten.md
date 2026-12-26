@@ -7,19 +7,23 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US National Weather Service: Caught in a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.weather.gov/safety/winter-during
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US National Weather Service: Ice and Frost Safety"
-    url: "https://www.weather.gov/safety/winter-ice-frost"
+    url: https://www.weather.gov/safety/winter-ice-frost
   - naam: "VRT NWS: Feuerwehr zum Einbrechen im Eis"
-    url: "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/"
-  - naam: "Vlaanderen.be: Was dürfen Sie als Besucher in der flämischen Natur tun?"
-    url: "https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur"
+    url: https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/
+  - naam: "ANWB (Niederlande): Schlittschuhlaufen auf Natureis"
+    url: https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen
+  - naam: "Cheshire Fire and Rescue: ice safety"
+    url: https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Was tun bei Unterkühlung?"
+    url: https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling
   - naam: "US National Weather Service: Cold Water Hazards and Safety"
-    url: "https://www.weather.gov/safety/coldwater"
+    url: https://www.weather.gov/safety/coldwater
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,6 +57,8 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 **Hände, Kopf, Füße.** Fäustlinge sind wärmer als Fingerhandschuhe. Eine Mütze und etwas um den Hals bewirken mehr als ein zusätzlicher Pullover. Ziehen Sie kein zweites Paar Socken an, wenn die Schuhe dadurch drücken. Tragen Sie Ersatzsocken und -fäustlinge am Körper: Dort trocknen sie. Nass und kalt sind Baumwolle und Jeans die schlechteste Wahl.
 
+Schichten zusammenstellen, Fäustlinge und Socken nähen und nasse Schuhe trocknen: siehe [Kleidung und Schuhe](/de/app/gids/kleding-en-schoenen/).
+
 **Augen.** Sonne auf Schnee kann die Augen verbrennen, auch bei leichter Bewölkung. Tragen Sie eine Sonnenbrille. Notlösung: ein Streifen Karton oder Stoff mit zwei schmalen, waagerechten Schlitzen und Ruß oder Holzkohle unter den Augen.
 
 Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Caught in a Winter Storm](https://www.weather.gov/safety/winter-during)
@@ -75,7 +81,7 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 ## Schnee und Eis schmelzen
 
-Auch bei Kälte brauchen Sie 2 bis 3 Liter Flüssigkeit pro Tag. Dunkelgelber Urin im Schnee bedeutet, dass Sie zu wenig trinken.
+Trinken Sie auch bei Kälte: Rechnen Sie mit 3 Litern Wasser pro Person und Tag. Dunkelgelber Urin im Schnee bedeutet, dass Sie zu wenig trinken.
 
 **Essen Sie keinen Schnee.** Das kühlt Sie von innen aus und kostet mehr, als es bringt.
 
@@ -83,7 +89,7 @@ Auch bei Kälte brauchen Sie 2 bis 3 Liter Flüssigkeit pro Tag. Dunkelgelber Ur
 2. Nehmen Sie nur weißen Schnee, fern von Straßen, Dächern und Tieren.
 3. Geben Sie zuerst einen **kleinen Rest Wasser** in den Topf. Trockener Schnee kann anbrennen und schmilzt langsamer.
 4. Geben Sie nach und nach Schnee dazu und rühren Sie.
-5. Lassen Sie das Wasser mindestens 5 Minuten kochen. Schnee ist nicht sauberer als der Ort, an dem er liegt. Andere Methoden stehen in [Wasser](/de/app/gids/water/).
+5. Lassen Sie das Wasser mindestens 5 Minuten kochen. Schnee ist nicht sauberer als der Ort, an dem er liegt. Andere Methoden stehen in [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
 
 **Ohne Kocher**
 
@@ -97,7 +103,7 @@ Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 ## Eis auf Gewässern
 
-**Die sichere Wahl ist: nicht betreten.** In flämischen Naturgebieten dürfen Sie nur auf Eis, das der Verwalter freigegeben hat. Eis ist nie überall gleich dick.
+**Die sichere Wahl: Gehen Sie nicht darauf.** Eis ist nie überall gleich dick. Müssen Sie trotzdem hinüber, gehen Sie nie allein oder im Dunkeln. Hängen Sie sich eine Pfeife und zwei Ahlen oder lange Nägel um den Hals und nehmen Sie ein Seil mit, aber nie um den Hals.
 
 | Was Sie sehen | Was Sie tun |
 | --- | --- |
@@ -112,17 +118,31 @@ Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 
 **Sie brechen ein**
 
-1. Die Kälte nimmt Ihnen den Atem. Halten Sie den Kopf über Wasser und warten Sie, bis Sie wieder ruhig atmen. Das dauert eine bis drei Minuten.
-2. Drehen Sie sich zu der Seite, von der Sie kamen: Dort hielt das Eis.
-3. Legen Sie die Arme flach auf das Eis, strampeln Sie mit den Beinen, bis Sie waagerecht liegen, und schieben Sie sich hinaus.
-4. Gelingt das nicht, stemmen Sie die Füße gegen die Kante hinter Ihnen und schieben Sie sich rücklings auf das Eis.
-5. **Stehen Sie nicht auf.** Rollen oder kriechen Sie weg, auf dem Weg, auf dem Sie kamen.
-6. Schwaches Eis? Brechen Sie es vor sich auf, in Richtung Ufer.
-7. Gehen Sie sofort an einen warmen Ort und ziehen Sie trockene Kleidung an.
+1. Breiten Sie die Arme aus, damit Sie nicht unter das Eis rutschen. Halten Sie den Kopf über Wasser.
+2. Die Kälte nimmt Ihnen den Atem. Warten Sie, bis Sie wieder ruhig atmen. Das dauert eine bis drei Minuten. Danach verlieren Ihre Hände schnell an Kraft, handeln Sie dann also sofort.
+3. Drehen Sie sich zu der Seite, von der Sie kamen: Dort hielt das Eis.
+4. Legen Sie die Arme flach auf das Eis oder stechen Sie Ihre Ahlen hinein, strampeln Sie mit den Beinen, bis Sie waagerecht liegen, und schieben Sie sich hinaus.
+5. Gelingt das nicht, stemmen Sie die Füße gegen den Rand hinter Ihnen und schieben Sie sich auf dem Rücken auf das Eis.
+6. **Stehen Sie nicht auf.** Rollen oder kriechen Sie auf dem Weg zurück, den Sie gekommen sind.
+7. Schwaches Eis? Brechen Sie es vor sich auf, in Richtung Ufer.
+8. Gehen Sie sofort an einen warmen Ort und ziehen Sie trockene Kleidung an.
 
-**Jemand anders bricht ein.** Gehen Sie nicht an die Kante. Rufen Sie 112. Kommt der Anruf nicht durch, schicken Sie jemanden um Hilfe. Rufen Sie der Person zu, was sie tun soll. Werfen oder schieben Sie Seil, Leiter, Ast oder Schal hin. Müssen Sie näher heran, legen Sie sich flach hin. Danach: [Unterkühlung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/) und nötigenfalls [Ertrinken](/de/app/eerste-hulp/14-verdrinking/).
+**Sie kommen nicht hinauf?** Legen Sie die Arme auf das Eis, halten Sie das Gesicht über Wasser, bewegen Sie sich so wenig wie möglich und rufen oder pfeifen Sie weiter.
 
-Quelle: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Feuerwehr zum Einbrechen im Eis](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [Vlaanderen.be: Was dürfen Sie als Besucher in der flämischen Natur tun?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
+**Unter das Eis geraten?** Dickes Eis lässt sich von unten nicht aufbrechen. Suchen Sie das Loch und schwimmen Sie auf dem Rücken dorthin. Sehen Sie es nicht, suchen Sie eine dunkle Stelle, dort ist das Eis am dünnsten. Liegt Schnee auf dem Eis, suchen Sie eine helle Stelle.
+
+**Jemand anderes bricht ein**
+
+1. Bleiben Sie am Ufer. Rufen Sie 112 an. Kommt kein Anruf zustande, schicken Sie jemanden zum nächsten Haus und bleiben Sie selbst beim Opfer.
+2. Rufen Sie kurz, was die Person tun soll: festhalten, strampeln, flach bleiben.
+3. Legen Sie sich flach hin und reichen Sie eine Leiter, einen Ast, einen Schal oder eine Jacke. Lassen Sie los, wenn Sie selbst zum Loch gezogen werden.
+4. Zu weit weg? Werfen Sie ein Seil oder etwas, das schwimmt.
+5. Nur wenn es wirklich nicht anders geht und das Eis Sie trägt: Schieben Sie sich flach auf einer Leiter oder einem Brett vor, mit einem Seil um die Taille, das andere am Ufer festhalten.
+6. Lassen Sie die Person nach der Rettung liegen, ziehen Sie nasse Kleidung aus, trocknen Sie sie ab und packen Sie sie warm ein. Nicht warm reiben, kein Alkohol.
+
+Weiter: [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/) und falls nötig [Ertrinken](/de/app/eerste-hulp/14-verdrinking/).
+
+Quelle: [US National Weather Service: Ice and Frost Safety](https://www.weather.gov/safety/winter-ice-frost) · [VRT NWS: Feuerwehr zum Einbrechen im Eis](https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/) · [ANWB (Niederlande): Schlittschuhlaufen auf Natureis](https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen) · [Cheshire Fire and Rescue: ice safety](https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Was tun bei Unterkühlung?](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-onderkoeling) · [US National Weather Service: Cold Water Hazards and Safety](https://www.weather.gov/safety/coldwater)
 
 ## Im Schnee mit dem Auto festgefahren
 

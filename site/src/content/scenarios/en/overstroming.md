@@ -1,298 +1,186 @@
 ---
 titel: Flood
 volgorde: 3
-kort: "Water is rising, a river is bursting its banks, the sewers can no longer cope with the rain or there is a flood warning."
+kort: "The water is rising, a dyke breaks or your car ends up in water: leave or go up, save water and food, and hold out for days until it goes down."
 stappen:
-  - "Go to a higher floor or higher ground if the water is rising. Take water, medicines, your phone and a charger with you. Only go onto the roof if it is really necessary, and signal for help from there."
-  - "Place sandbags or flood barriers in front of cellar openings and outside doors. Move carpets, furniture, valuables and papers higher up."
-  - "Shut off the gas, electricity and water if necessary and if it is safe to do so. Do not touch anything electrical that is under water."
-  - "Do not walk, swim or drive through flowing water. Stay out of cellars, underground garages and underpasses during high water or a cloudburst."
-  - "Listen to the radio, battery-powered or in the car, and watch for police loudspeaker vans. If the network works, also follow BE-Alert and your municipality's website."
-  - "Someone's life is in danger: call 112. If that does not work, have someone else call or ask for help nearby (see Emergency numbers, If you cannot call)."
-  - "Non-urgent help from the fire service: if the network works, request it via 1722.be, or call 1722 if that number is active. Keep 112 free."
+  - "Leave now for higher ground if the whole road is still dry. Do not wait for a message."
+  - "If the road is under water, go to the top floor, never to an attic with no way out."
+  - "Take upstairs: water, food, medicines, warm clothes, blankets, torch, radio and phone."
+  - "Turn off power and gas if you can reach them without getting wet. Do not touch anything electrical that is wet."
+  - "Fill the bath, buckets and bottles while the tap water is clear."
+  - "Car in the water: belt off, side window open, out at once, small children first."
+  - "Hang out a bright cloth and show a light at night. Call 112 if life is in danger, and keep signalling if that fails."
 niet:
-  - "Do not shelter in a cellar, an underground car park or a tunnel."
-  - "Do not drive through flooded streets or around barriers."
-  - "Do not climb into a closed attic if you become trapped."
-  - "Do not drink tap water until the authorities say it is safe."
+  - "Do not shelter or rescue belongings in a cellar, garage or tunnel."
+  - "Do not walk or drive through moving water."
+  - "Do not crawl into a closed attic."
+  - "Do not drink floodwater, not even boiled."
+  - "Do not use a generator or barbecue indoors."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: fluvial flooding (river)"
     url: https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood
   - naam: "National Crisis Center: pluvial flooding (surface water)"
     url: https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding
-  - naam: "National Crisis Center: information during an emergency"
-    url: https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation
-  - naam: "National Crisis Center: make a plan"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan
-  - naam: "National Crisis Center: evacuating"
-    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate
-  - naam: "National Crisis Center: an emergency kit at home"
-    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
   - naam: "VMM: tips for floods"
     url: https://vmm.vlaanderen.be/tips/water/overstromingen
-  - naam: "VMM: brochure on individual protection against floods"
-    url: https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen
-  - naam: Waterinfo Vlaanderen
-    url: https://www.waterinfo.vlaanderen.be/
-  - naam: "Waterinfo: water test"
-    url: https://www.waterinfo.vlaanderen.be/Watertoets
-  - naam: "SPW: hydrométrie Wallonie"
-    url: https://hydrometrie.wallonie.be/
-  - naam: "RMI: explanation of the warnings"
-    url: https://www.meteo.be/en/weather/warnings/info-warnings
-  - naam: "1722: non-urgent help from the fire service"
-    url: https://www.1722.be/en/index.html
   - naam: "Vivalis: health risks of floods in Brussels"
     url: https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf
-  - naam: "Flanders: applying for compensation from the Flemish Disaster Fund"
-    url: https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen
-  - naam: "BBK: brochure Stromausfall, Vorsorge und Selbsthilfe"
-    url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13
+  - naam: "National Crisis Center: Coastal flooding"
+    url: https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood
   - naam: "Denk vooruit: flood"
     url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming
   - naam: "Ready.gov: floods"
     url: https://www.ready.gov/floods
+  - naam: "Environment Agency: how to use sandbags properly"
+    url: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf
+  - naam: "National Crisis Center: dike failure"
+    url: https://crisiscenter.be/en/risks-belgium/technological-risks/dike-failure
+  - naam: "National Crisis Center: dam failure"
+    url: https://crisiscenter.be/en/risks-belgium/technological-risks/dam-failure
+  - naam: "VNA (Netherlands): vehicle in the water"
+    url: https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf
+  - naam: "ANWB: Auto te water"
+    url: https://www.anwb.nl/auto/rijden/auto-te-water
+  - naam: "ADAC (Germany): car under water"
+    url: https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/
+  - naam: "National Weather Service: flooded roads"
+    url: https://www.weather.gov/safety/flood-turn-around-dont-drown
+  - naam: "FPS Interior: manual of the 112 centre, fire service"
+    url: https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf
   - naam: "CDC: keep food safe after a disaster or emergency"
     url: https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html
-  - naam: "National Crisis Center: brochure Prepared together"
-    url: https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf
-  - naam: "National Crisis Center: disruption of the digital infrastructure"
-    url: https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure
-  - naam: "National Crisis Center: a plan in your neighbourhood"
-    url: https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club
-  - naam: "112.be: Frequently asked questions"
-    url: https://112.be/en/frequently-asked-questions
-  - naam: "FPS Economy: questions from households about electricity shortages"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "National Crisis Center: an emergency kit at home"
+    url: https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home
+  - naam: "National Crisis Center: evacuating"
+    url: https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate
+  - naam: "National Crisis Center: A plan for animals"
+    url: https://crisiscenter.be/en/what-can-you-do/make-plan/animals
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Recognise
+## What stops working
 
-**Types of flooding**
+- **Power and heating.** The power goes off across the whole area, even where it is dry. See [Power cut](/en/app/wat-nu/stroomuitval/).
+- **Drinking water.** Tap water, wells and rainwater tanks can become contaminated.
+- **Sewers.** Drains and toilets can flow back into the house.
+- **Roads and help.** You may be stuck on an upper floor for days before anyone reaches you.
 
-- **River flooding**: a river or stream bursts its banks after prolonged or heavy rain. The water usually rises gradually.
-- **Surface water**: the sewers are overloaded or the ground can no longer absorb the rain. This is usually a slow process that leaves time to get to safety.
-- **Flash flood**: very fast, dangerous, with a strong current and debris swept along.
+Source: [National Crisis Center: River flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [National Crisis Center: Pluvial flooding (surface water)](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood)
 
-**Warnings**
+## First hours
 
-- The RMI issues colour codes for rain. Code yellow for example for 25 to 50 litres per m² in 24 hours, code orange for 51 to 100 litres, code red for more than 100 litres per m² in 24 hours or for major flooding with more heavy rain on the way. Code orange can come up to 24 hours in advance, code red at the earliest 12 hours in advance.
-- For storm surges the RMI issues a code based on the water level in Ostend and Antwerp.
-- In case of danger the authorities warn you via radio, TV and police loudspeaker vans, and if the network works also via BE-Alert, websites and social media.
-- If the internet works, Waterinfo.be (Flanders) shows water levels, the rainfall radar and flood reports. In Wallonia hydrometrie.wallonie.be shows the water levels and flow rates of the rivers.
+**Leave or go up**
 
-Source: [National Crisis Center: pluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [RMI: explanation of the warnings](https://www.meteo.be/en/weather/warnings/info-warnings) · [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW: hydrométrie](https://hydrometrie.wallonie.be/) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation)
+| Situation | What to do |
+|---|---|
+| The water is coming and the whole road is still dry | Leave now for higher ground, away from river, sea and valley. Do not wait for a message. |
+| The road is under water, or traffic is at a standstill | Do not leave any more. Go to the top floor of a solid building. |
+| The water reaches the top floor | Get onto the roof through a window or skylight and signal |
 
-## Prepare
+**You are going up**
 
-**Know your risk**
+1. People and animals first. Then water, food, medicines, warm dry clothes, blankets, torch, radio, phone and papers.
+2. Switch off the power and turn off the gas, only if you can reach them without getting wet. If sockets or the fuse box are in the water, do not enter that room any more.
+3. Upstairs, fill the bath, buckets and bottles while the tap water still runs clear.
+4. Have tools ready to get out through a window or skylight. Never crawl into an attic with no way out.
+5. Dry everyone off and keep them warm. Being wet quickly leads to hypothermia: see [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
+6. Hang a bright cloth from the window. At night use a torch and a whistle: see [Signals and emergency codes](/en/app/gids/signalen-en-noodcodes/). Call 112 if life is in danger. If that fails, keep signalling.
 
-- Use the water test (watertoets) on waterinfo.be to check whether your home is in a flood-prone area.
-- Know where to shut off the gas, electricity and water.
-- Find the floor or the attic that stays dry the longest. Also check what escape route you have if the front door is blocked, for example a roof window or a ladder.
-- Agree with whom you can stay if you have to leave your home. Make arrangements with neighbours about who helps whom and how you will reach each other without phone or internet. Agree with your family where you will find each other again.
+**The water is rising slowly**
 
-**Protect your home against water from outside**
+1. Move the car to higher ground, not into the garage.
+2. Put sandbags in front of doors and cellar openings, or fit a board in the doorway and seal the edges. No sandbags? Half-fill pillowcases or bin bags with soil. For an ordinary door and 20 cm of water you need at least 6, of about 15 kg each. Lay them like bricks, stamp them down and hang plastic on the water side.
+3. Plug drains, shower and toilet downstairs with a sandbag or weighted wet cloths.
+4. Take food, papers, carpets and appliances upstairs. Stand anything you cannot move on bricks.
+5. Do not go into the cellar any more once water is running in.
 
-- Watertight barriers for windows and doors.
-- Raise air vents or make them closable, and make the facade watertight.
-- A flood defence around the building: an earth bank or a low wall.
-- Have empty bags ready that you can fill with sand. The fire service or the municipality's technical department often hands out sandbags.
-- Keep gutters and ditches clean and clear.
+Source: [National Crisis Center: River flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [National Crisis Center: Pluvial flooding (surface water)](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood) · [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Environment Agency: how to use sandbags properly](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/892489/Sandbags-and-how-to-use-them-properly-for-flood-protection.pdf)
 
-**Protect your home against water from the sewers**
+**Dyke, dam or sea**
 
-- A non-return valve on every drain pipe, so that sewage does not flow back into the house or the rainwater tank.
-- Drain rainwater and waste water separately as far as possible.
-- Protect drains, for example with an inflatable plug.
-- A pump or sump with a long discharge hose.
+- Water coming out of the dyke or the ground on the dry side, cracks, or a section of dyke slipping: leave at once and warn everyone who lives lower down.
+- If a dam breaks in a valley, go sideways up the slope, not along the valley.
+- In a storm surge, stay away from the beach and sea wall. The next high tide, about 12 hours later, can bring water again.
 
-**Have ready at home**
+Source: [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood) · [National Crisis Center: dike failure](https://crisiscenter.be/en/risks-belgium/technological-risks/dike-failure) · [National Crisis Center: dam failure](https://crisiscenter.be/en/risks-belgium/technological-risks/dam-failure)
 
-- Boots, buckets and floor squeegees.
-- Material to raise furniture and appliances, such as bricks or concrete blocks.
-- Batteries and emergency lighting. No candles.
-- A battery-powered or wind-up radio, preferably with DAB+ and FM, and a paper list of important phone numbers.
-- Important papers and valuables stored high up.
-- A heating oil tank that is secured and has its openings sealed.
-- An emergency kit for 72 hours in a dry place. Cellars and garages flood more quickly. Add dry, warm blankets and towels: hypothermia is a risk.
+**On foot**
 
-**Health**
+- Do not walk through moving water: 15 cm can already knock you over. Keep off bridges over fast-flowing water.
+- If you must cross shallow, still water, feel with a stick before every step. Manhole covers and pieces of road may be gone.
+- Stay away from cables, cellars, garages and tunnels.
 
-- Have your doctor check that your tetanus vaccination is up to date.
-- Keep a supply of medicines for several days and a first aid kit high up and within reach.
-- If your home dates from before 1998, have it checked for asbestos. A flood can damage such material.
+**Your car is in the water**
 
-Source: [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [Waterinfo: water test](https://www.waterinfo.vlaanderen.be/Watertoets) · [VMM: tips for floods](https://vmm.vlaanderen.be/tips/water/overstromingen) · [VMM: brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [National Crisis Center: emergency kit](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [National Crisis Center: Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: digital infrastructure](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-digital-infrastructure) · [National Crisis Center: plan in your neighbourhood](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club)
+1. **Belt off.** If it is stuck, cut it. Your best chance is in the first minute.
+2. **Side window open,** at once, with the button or handle. If that fails, smash it in a corner with a hammer. Laminated glass does not break: use the rear window instead.
+3. **Out through the window,** small children first. Do not waste time on the door, the water pressure keeps it shut. Do not phone first.
+4. Swim to the side, count everyone, take off wet clothes and warm up. If someone is not breathing normally, follow [Drowning](/en/app/eerste-hulp/14-verdrinking/).
 
-## During
+**Stuck on a flooded road.** Turn back before the water. If the car stalls in shallow, still water, get out and go to higher ground. In fast-flowing water, stay in the car and climb through the window onto the roof if water comes in. If the car starts to float: belt, window, out.
 
-### At home
+**You see someone in the water.** Do not go in yourself. Shout "belt off, window open, get out", throw a rope or something that floats and have someone call 112 or fetch help.
 
-**First: is anyone's life in danger?**
+Source: [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water) · [ADAC (Germany): car under water](https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/) · [Ready.gov: Floods](https://www.ready.gov/floods) · [National Weather Service: flooded roads](https://www.weather.gov/safety/flood-turn-around-dont-drown) · [FPS Interior: manual of the 112 centre, fire service](https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf)
 
-- Someone's life is in danger: call 112 or have someone call. If you cannot get through, ask for help nearby and follow the information from the authorities on the radio. See Emergency numbers in the app, If you cannot call.
-- You need help from the fire service but no one's life is in danger, for example water in the cellar or in the street: if the network works, submit a request via 1722.be or your fire service zone's form, or call 1722 if that number is active. Keep 112 free.
-- Damage but no help from the fire service needed: call in a professional or repair it yourself.
+## First days
 
-**Keeping water out**
+- **Drinking.** Drink 3 litres per person per day from your supply. Floodwater can contain manure, heating oil and chemicals: boiling does not remove them. Do not drink it. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
+- **Eating.** First eat what needs no refrigeration. Throw away everything that got wet, including cardboard and jars with screw lids. You can keep an undamaged tin: take off the label, wash it with soap and disinfect it or boil it for 2 minutes.
+- **Toilet.** Do not flush if the sewer is backing up. Use a bucket with a bag: see [Hygiene and sanitation without tap water](/en/app/gids/hygiene-en-sanitair/).
+- **Hands and wounds.** Wash your hands with clean water and soap. Keep wounds out of the water and cover them: see [Wound care, infection and tetanus](/en/app/eerste-hulp/17-wondverzorging-en-infectie/).
+- **Together.** Call or wave to neighbours on other floors and count every day who is there.
+- **Stay put** until the water is gone or someone comes for you, as long as you have water, warmth and a dry place.
 
-- Use sandbags to build small dams in front of cellar openings and outside doors.
-- Fit a watertight barrier in the doorway and seal it with silicone.
+Source: [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [CDC: keep food safe after a disaster or emergency](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Ready.gov: Floods](https://www.ready.gov/floods) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
 
-**Protecting your belongings**
+## Longer than three days
 
-- Take up carpets and put furniture at a safe height.
-- Take valuables and important papers, such as contracts and invoices, to a higher floor.
-- Secure loose objects in the garden so that they do not float away.
+- If your water runs out or someone falls ill, plan to leave over dry ground in daylight: see [Evacuating](/en/app/gids/evacuatie/).
+- Fever, diarrhoea, a rash or a wound getting redder: see [Ill without a doctor](/en/app/gids/ziek-zonder-arts/).
+- Open windows during the day to dry out and heat one room. Damp and mould make people ill.
+- Eat nothing from a flooded garden and do not drink from a flooded well or rainwater tank.
 
-**Utilities**
+Source: [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
 
-- If necessary, shut off the main gas and water valves and the electricity.
-- Switch off the power in rooms that may flood, before the water arrives. Anyone entering a flooded room where the power is still on risks an electric shock.
-- If sockets, switches, the fuse box or appliances are already under water, do not touch them and do not enter that room. There may be a danger to life.
-- In flooded areas the network operators often switch off the power themselves, for the duration of the flood and the clean-up.
+## Who needs extra help
 
-**If the water rises in the house**
+- **Anyone who struggles with stairs** or needs a powered device leaves first, while the road is dry. If that is not possible, carry the person upstairs with neighbours before the water is in.
+- **Children**: hold their hands and keep them out of the water. Put a life jacket on them if you have one. Take infant formula and nappies upstairs.
+- **Pets** go upstairs with you, with water and food. **Livestock** goes to higher ground before the water arrives. If that is not possible, open stables and gates.
 
-- Best option if the authorities ask you to: evacuate in good time.
-- If you cannot or may not leave: go to the highest floor.
-- Only go onto the roof if it is really necessary, and signal for help from there.
-- Do not climb into a closed attic that you can no longer get out of.
+Source: [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: A plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Ready.gov: Floods](https://www.ready.gov/floods)
 
-**Evacuating**
+## When it is over
 
-- Follow the advice of the emergency services and wait for their instructions via the radio or police loudspeaker vans. Sometimes staying inside is safer.
-- Help warn others that they need to evacuate.
-- Take your identity card, money, water, mobile phone and charger, keys, a list of phone numbers, essential medicines, hygiene products, spare clothing and boots.
-- Shut off the gas, water and electricity. Close windows and doors. The police keep watch over the homes.
-- If you have no family or friends to go to, you will be given shelter in a reception centre run by the municipality or province, for example a sports hall or function room. A contact person on site provides the necessary information there.
-- Let your family and a contact person outside the area know where you are. If the network works, send a text or message rather than phoning.
-- Only return home when the authorities say it is safe.
+1. Wait until the water has gone down and go and look in daylight, with boots, gloves and a stick.
+2. Do not go in if there are cracks, subsidence, a smell of gas or water that may still be live.
+3. Leave power and gas off until everything is dry and checked: see [Shutting off gas, water and electricity and turning them back on](/en/app/gids/huis-afsluiten/).
+4. Boil tap water for at least 5 minutes until you know it is safe again. If it contains heating oil or smells strange, do not drink it, not even boiled.
+5. Pump out the cellar, remove mud, disinfect and dry. The steps are in [Cleaning and drying after a flood](/en/app/gids/na-overstroming-schoonmaken/). Keep children away from this work.
 
-Source: [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [1722](https://www.1722.be/en/index.html) · [VMM: tips for floods](https://vmm.vlaanderen.be/tips/water/overstromingen) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [Ready.gov: floods](https://www.ready.gov/floods) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate) · [National Crisis Center: information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-### Outdoors or on the move
-
-- Limit your journeys and avoid dangerous areas.
-- Do not walk, swim or drive through the water. Even 15 centimetres of flowing water can knock you over.
-- Stay off bridges over fast-flowing water.
-- If you do have to walk through a flooded street, use a stick to feel the ground. Manhole covers and sections of road surface may have been washed away.
-- Floodwater can be contaminated and hide debris. Fallen power lines can electrify the water.
-
-Source: [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [Ready.gov: floods](https://www.ready.gov/floods) · [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming)
-
-### In the car
-
-- Move your car to a safe place in advance, and not into your garage.
-- Never drive through a flooded road and never around a barrier. 30 centimetres of water can carry a vehicle away.
-- If you are trapped in the car, stay in it. If the water rises inside the car, climb onto the roof.
-
-Source: [National Crisis Center: pluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### At work or at school
-
-- Follow the instructions of the emergency services and of the people in charge on site.
-- Agree in advance with colleagues what you will do in an emergency at work, and check whether your children's school is prepared.
-
-Source: [National Crisis Center: make a plan](https://crisiscenter.be/en/what-can-you-do/make-plan) · [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood)
-
-### Children
-
-- Take baby food, nappies, the child's health record book, spare clothing and some toys with you.
-- Keep children away from floodwater and from the clean-up. Children should not help with clearing up.
-- Do not let children play in a flooded garden.
-
-Source: [National Crisis Center: emergency kit](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Ready.gov: floods](https://www.ready.gov/floods)
-
-### Vulnerable people
-
-- Older people, children, pregnant women, people with a chronic illness or a disability and people who live alone are most at risk.
-- If you depend on electricity for your health, plan in advance what you will do if the power is cut off.
-- Agree who helps whom. Help neighbours with reduced mobility, for example with a lift to a safe area.
-- If you are evacuated, report your medical condition immediately.
-- If you lose your essential medicines, contact your doctor or pharmacist.
-- If your home nursing cannot reach you, contact your municipality or the OCMW (public social welfare centre).
-
-Source: [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
-
-### Pets and animals
-
-- Plan in advance how you will bring animals to a dry place.
-- Take your pet with you if possible. Ask in advance whether family or friends can take it in, and keep a pet carrier ready. Small pets are sometimes welcome in a reception centre. Follow the instructions.
-- If you cannot take your animal with you, tell the emergency services where it is and how it reacts to strangers. Leave water and food for at least 24 hours, newspaper for droppings and an item of clothing with your scent.
-
-Source: [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [National Crisis Center: evacuating](https://crisiscenter.be/en/what-can-you-do/right-reflex/evacuate)
-
-## Afterwards
-
-**Returning safely**
-
-- Only return when the authorities say it is safe.
-- Do not touch wet electrical equipment and do not stand in water. Switch off the electricity if it is safe to do so.
-- Be careful with the electrical installation.
-- Only run a generator or petrol-powered appliance outdoors, away from windows.
-
-**Cleaning and disinfecting**
-
-- Keep children, vulnerable people and people with asthma away.
-- Wear gloves, boots, safety glasses, disposable clothing and preferably an FFP2 or FFP3 mask.
-- Clean with water and detergent, rinse with clean water and then disinfect with 15 ml of bleach per litre of water. Leave it to act for 10 to 15 minutes and rinse well. Undiluted bleach is corrosive to skin and mucous membranes.
-- Work from clean to dirty. Wash your hands regularly.
-- Throw away material that cannot be repaired: rugs, fitted carpet, cardboard and textiles.
-- Preferably wash clothing that came into contact with floodwater at 60 °C.
-- Leave the work to a professional if there is heating oil contamination or if asbestos may be involved.
-
-**Drying and mould**
-
-- Ventilate and heat the rooms at the same time, so that the moisture can escape.
-- Dry walls and floors quickly. Leave at least 10 cm of space between furniture and the wall, even if the wall seems dry.
-- Watch for mould stains and a mouldy smell. Call in a professional if the mould covers more than 3 m² or comes back after cleaning.
-
-**Drinking water and food**
-
-- Follow the advice of the authorities about tap water. Drink bottled water until the quality of the tap water has been restored.
-- Throw away food that came into contact with floodwater or was not stored properly. This also applies to packaging that is not watertight, such as cardboard, and to jars with screw or clip lids.
-- Clean kitchen surfaces and utensils with 15 ml of bleach per litre of water and preferably wash the dishes in a hot dishwasher of at least 70 °C.
-- Do not eat anything from a flooded garden. Have water from a well or rainwater tank and the soil analysed before you use them again.
-
-**Health**
-
-- In the days and weeks afterwards, watch for fever, severe tiredness, coughing or breathing problems, wounds or skin rashes, nausea, vomiting or diarrhoea, and sleep problems or anxiety. If in doubt, contact your GP. Outside office hours, call 1733.
-- Stress and tiredness after such an event are normal. If they persist, talk about it with a healthcare professional.
-
-**Damage and insurance**
-
-- Take photos of the damage for your insurance claim.
-- Contact your insurer as soon as possible. Flood damage is covered by fire insurance, even if the flood is not recognised as a disaster.
-- In Flanders the Flemish Disaster Fund (Vlaams Rampenfonds) can in exceptional cases compensate part of the damage, only after a disaster recognised by the Flemish Government. Report the damage to your insurer first. Report the damage to the Disaster Fund within 60 days of the date of the damage.
-
-Source: [Ready.gov: floods](https://www.ready.gov/floods) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [National Crisis Center: fluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [VMM: tips for floods](https://vmm.vlaanderen.be/tips/water/overstromingen) · [CDC: food safety](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) · [Flemish Disaster Fund](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Source: [Ready.gov: Floods](https://www.ready.gov/floods) · [Vivalis: Gezondheidsrisico's bij overstromingen in Brussel](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [National Crisis Center: River flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood)
 
 ## Do not
 
-- Do not shelter in cellars, underground car parks, tunnels or underpasses.
-- Do not walk, swim or drive through flowing water, and do not drive around a barrier.
-- Do not touch electrical equipment that is or was under water, and do not enter a flooded room where the power may still be on.
-- Do not use candles as emergency lighting.
-- Do not drink tap water or eat food that came into contact with the water until it has been declared safe.
-- Do not leave your car in the garage.
+- Do not shelter in a cellar, garage, tunnel or underpass, and do not go there to save things.
+- Do not walk, swim or drive through moving water: 30 cm can carry a car away.
+- Do not crawl into a closed attic.
+- Do not touch wet electrical equipment.
+- No generator, barbecue or cooking fire in the house, not even on the floor where you are stuck: carbon monoxide kills.
+- Do not go to watch on the dyke or by the sea.
 
-Source: [National Crisis Center: pluvial flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [Ready.gov: floods](https://www.ready.gov/floods) · [BBK: brochure Stromausfall](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=13) · [VMM: tips for floods](https://vmm.vlaanderen.be/tips/water/overstromingen) · [Vivalis](https://www.vivalis.brussels/sites/default/files/2026-07/Overstromingen%20en%20gezondheidsrisico%27s.pdf)
+Source: [National Crisis Center: Pluvial flooding (surface water)](https://crisiscenter.be/en/risks-belgium/natural-risks/surface-water-flooding) · [Ready.gov: Floods](https://www.ready.gov/floods) · [National Crisis Center: Coastal flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/coastal-flood) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen)
 
-## More information
+## Keep ready
 
-To read beforehand, or when the internet works:
+- Find out how high the water can get where you live and which floor stays dry. If there is none, agree on an address on higher ground and a route without tunnels or low stretches.
+- Keep water, food, torch, radio, blankets, rope, whistle, bright cloth and tools for the skylight on the top floor, not in the cellar.
+- Have empty sacks, a shovel, a board for the door, boots, buckets and squeegees ready.
+- Have a non-return valve fitted in the drain and secure a heating oil tank.
+- Keep a hammer with a belt cutter within the driver's reach. Check which windows are toughened glass.
 
-- Waterinfo.be: water levels, rainfall radar and water test (Flanders).
-- hydrometrie.wallonie.be: water levels and flow rates (Wallonia).
-- RMI: weather warnings and the RMI app.
-- 1722.be: non-urgent help from the fire service.
-- VMM: brochure and technical sheets on protecting your home.
-- Flemish Disaster Fund.
-
-Source: [Waterinfo Vlaanderen](https://www.waterinfo.vlaanderen.be/) · [SPW: hydrométrie](https://hydrometrie.wallonie.be/) · [RMI](https://www.meteo.be/en/weather/warnings/info-warnings) · [1722](https://www.1722.be/en/index.html) · [VMM: brochure](https://vmm.vlaanderen.be/publicaties/individuele-bescherming-tegen-overstromingen) · [Flemish Disaster Fund](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Source: [Denk vooruit: flood](https://www.denkvooruit.nl/risicos/risicos-in-nederland/overstroming) · [VMM: Tips bij overstromingen](https://vmm.vlaanderen.be/tips/water/overstromingen) · [National Crisis Center: River flooding](https://crisiscenter.be/en/risks-belgium/natural-risks/fluvial-riverine-flood) · [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf) · [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
