@@ -7,7 +7,7 @@ type Tekst = {
   titel: string; lead: string; zonderScript: string;
   toestel: string; toestelLeeg: string;
   catalogus: string; catalogusUitleg: string; taalVeld: string;
-  aanbevolen: string;
+  aanbevolen: string; andere: string;
   ruimte: (vrij: string) => string;
   eigen: string; eigenUitleg: string; eigenKnop: string; eigenKiwix: string;
   herkomst: string; herkomstUitleg: string;
@@ -45,7 +45,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     toestel: 'Op dit toestel', toestelLeeg: 'Er staat nog geen naslagwerk op dit toestel. Begin met het aanbevolen pakket hieronder, zolang je internet hebt.',
     catalogus: 'Downloaden', catalogusUitleg: 'Download via wifi. Je kunt onderbreken en later verdergaan. Houd de pagina open tot de download klaar is.',
     taalVeld: 'Taal van de naslagwerken',
-    aanbevolen: 'Aanbevolen',
+    aanbevolen: 'Aanbevolen', andere: 'Andere naslagwerken',
     ruimte: (v) => `Vrije ruimte voor deze app: ongeveer ${v}.`,
     eigen: 'Eigen bestand openen', eigenUitleg: 'Heb je een ZIM-bestand op je schijf of op een USB-stick, dan lees je het hier rechtstreeks. Het bestand blijft staan waar het staat. Is het in delen geknipt (.zimaa, .zimab, ...), kies dan alle delen tegelijk.',
     eigenKnop: 'Bestand kiezen', eigenKiwix: 'Meer dan duizend andere ZIM-bestanden vind je in de bibliotheek van Kiwix. Kijk daar zelf na wat je ermee mag doen.',
@@ -110,7 +110,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     toestel: 'Sur cet appareil', toestelLeeg: 'Aucun ouvrage n’est encore installé sur cet appareil. Commencez par le paquet recommandé ci-dessous tant que vous avez internet.',
     catalogus: 'Télécharger', catalogusUitleg: 'Téléchargez en wifi. Vous pouvez interrompre et reprendre plus tard. Gardez la page ouverte jusqu’à la fin.',
     taalVeld: 'Langue des ouvrages',
-    aanbevolen: 'Recommandé',
+    aanbevolen: 'Recommandé', andere: 'Autres ouvrages',
     ruimte: (v) => `Espace libre pour cette application : environ ${v}.`,
     eigen: 'Ouvrir votre propre fichier', eigenUitleg: 'Si vous avez un fichier ZIM sur votre disque ou sur une clé USB, vous pouvez le lire directement ici. Le fichier reste où il est. S’il est découpé (.zimaa, .zimab, ...), choisissez toutes les parties en même temps.',
     eigenKnop: 'Choisir un fichier', eigenKiwix: 'La bibliothèque de Kiwix propose plus de mille autres fichiers ZIM. Vérifiez-y vous-même ce que vous pouvez en faire.',
@@ -175,7 +175,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     toestel: 'Auf diesem Gerät', toestelLeeg: 'Auf diesem Gerät ist noch kein Nachschlagewerk. Beginnen Sie mit dem empfohlenen Paket unten, solange Sie Internet haben.',
     catalogus: 'Herunterladen', catalogusUitleg: 'Laden Sie über WLAN herunter. Sie können unterbrechen und später fortfahren. Lassen Sie die Seite geöffnet, bis der Download fertig ist.',
     taalVeld: 'Sprache der Nachschlagewerke',
-    aanbevolen: 'Empfohlen',
+    aanbevolen: 'Empfohlen', andere: 'Weitere Nachschlagewerke',
     ruimte: (v) => `Freier Speicher für diese App: ungefähr ${v}.`,
     eigen: 'Eigene Datei öffnen', eigenUitleg: 'Wenn Sie eine ZIM-Datei auf der Festplatte oder einem USB-Stick haben, lesen Sie sie hier direkt. Die Datei bleibt, wo sie ist. Ist sie in Teile geteilt (.zimaa, .zimab, ...), wählen Sie alle Teile gleichzeitig.',
     eigenKnop: 'Datei wählen', eigenKiwix: 'Mehr als tausend weitere ZIM-Dateien finden Sie in der Bibliothek von Kiwix. Prüfen Sie dort selbst, was Sie damit tun dürfen.',
@@ -240,7 +240,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
     toestel: 'On this device', toestelLeeg: 'There is no reference work on this device yet. Start with the recommended package below while you have internet.',
     catalogus: 'Download', catalogusUitleg: 'Download over wifi. You can pause and continue later. Keep the page open until the download has finished.',
     taalVeld: 'Language of the reference works',
-    aanbevolen: 'Recommended',
+    aanbevolen: 'Recommended', andere: 'Other reference works',
     ruimte: (v) => `Free space for this app: about ${v}.`,
     eigen: 'Open your own file', eigenUitleg: 'If you have a ZIM file on your drive or on a USB stick, you can read it here directly. The file stays where it is. If it is split into parts (.zimaa, .zimab, ...), choose all parts at once.',
     eigenKnop: 'Choose a file', eigenKiwix: 'The Kiwix library has more than a thousand other ZIM files. Check there what you may do with them.',

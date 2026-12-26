@@ -107,6 +107,7 @@ const l = t.lezer;
   #bib-lijst h3 { margin-top: 1.75rem; }
   #bib-lijst p { max-width: var(--regel); }
   .bib-lijst { list-style: none; padding: 0; margin: 0.75rem 0; border-top: 1px solid var(--rand); }
+  .bib-lijst:empty { display: none; }
   .bib-lijst > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rand); }
   .bib-lijst > li.aanbevolen { border: 1px solid var(--rand); border-left: 5px solid var(--info); background: var(--info-bg); padding: 14px 16px; }
   .bib-lijst .tekst { display: grid; gap: 2px; }

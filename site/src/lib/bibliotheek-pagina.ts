@@ -2,7 +2,7 @@
 import { bewaar, lees, vraagBlijvendeOpslag } from './app';
 import {
   bestandVan, bronAdres, naarHash, opslagId, opToestel, PAKKETTEN, pakketVan, uitHash, verwijder, vrijeRuimte,
-  type Pakket, type Plek, type Staat, type Versie,
+  type Pakket, type Plek, type Soort, type Staat, type Versie,
 } from './bibliotheek';
 import type { Bericht, Foutcode, Opdracht } from './bibliotheek-download.worker';
 import type { Antwoord, Info, Vragen } from './bibliotheek.worker';
@@ -261,7 +261,7 @@ function tekenStand(id: string) {
 /** Eén regel: naam, inhoud, knoppen, en daaronder voortgang of een fout. */
 function regel(o: { naam: string; uitleg: string; details: (Node | string)[]; acties: HTMLElement[]; id?: string; stand?: string; aanbevolen?: boolean; taal?: string }) {
   const kop = el('strong', { textContent: o.naam });
-  const tekst = el('div', { className: 'tekst' }, el('span', {}, kop, ...(o.aanbevolen ? [' ', el('span', { className: 'label officieel', textContent: t.aanbevolen })] : [])), el('span', { textContent: o.uitleg }), el('span', { className: 'klein' }, ...o.details));
+  const tekst = el('div', { className: 'tekst' }, el('span', {}, kop, ...(o.aanbevolen ? [' ', el('span', { className: 'label officieel', textContent: t.aanbevolen })] : [])), ...(o.uitleg ? [el('span', { textContent: o.uitleg })] : []), el('span', { className: 'klein' }, ...o.details));
   const li = el('li', { className: o.aanbevolen ? 'aanbevolen' : '' }, tekst, el('div', { className: 'acties' }, ...o.acties));
   const vak = el('div', { className: 'stand' });
   if (o.id) {
@@ -273,6 +273,9 @@ function regel(o: { naam: string; uitleg: string; details: (Node | string)[]; ac
   if (toestand.has(o.id ?? '') || vak.childNodes.length) li.append(vak);
   return li;
 }
+
+/** Soorten met meer dan één pakket per taal krijgen een eigen kop. */
+const GROEPEN = new Set<Soort>(['wikipedia', 'geneeskunde', 'boeken', 'reizen']);
 
 const licentieLink = (p: Pakket) => el('a', { href: p.licentie_url, target: '_blank', rel: 'noopener noreferrer', textContent: p.licentie });
 
@@ -312,7 +315,7 @@ function teken() {
   $('bib-leeg').hidden = toestel.length > 0;
 
   const taal = $<HTMLSelectElement>('bib-taal').value;
-  const groepen = new Map<string, HTMLElement[]>();
+  const groepen = new Map<Soort | null, HTMLElement[]>();
   for (const p of PAKKETTEN) {
     if (p.taal !== taal) continue;
     // Een halve download van de vorige versie mag nog afgemaakt worden.
@@ -328,17 +331,18 @@ function teken() {
     else if (deel) acties.push(knop(t.hervatten, () => void plan(versieTaak(p, versie)), 'knop hoofd', naam));
     else acties.push(knop(t.downloaden, () => void plan(versieTaak(p, versie)), p.aanbevolen ? 'knop hoofd' : 'knop', naam));
     if (deel && (bezig ? rij[0]?.id === id : true)) acties.push(knop(t.annuleren, () => void annuleer(id), 'knop', naam));
+    // Onder een eigen kop is de naam al gezegd: dan staat de inhoud vooraan.
+    const groep = GROEPEN.has(p.soort) ? p.soort : null;
     const li = regel({
-      naam: pakketNaam(t, p), uitleg: pakketInhoud(t, p), id, aanbevolen: p.aanbevolen, acties,
+      naam: groep ? pakketInhoud(t, p) : pakketNaam(t, p), uitleg: groep ? '' : pakketInhoud(t, p), id, aanbevolen: p.aanbevolen, acties,
       details: [`${grootte(versie.bytes)} · ${maand(versie === p ? p.datum : /_(\d{4}-\d{2})/.exec(versie.bestand)![1])} · `, licentieLink(p), ...(p.extern ? [el('br'), t.externUitleg] : [])],
       stand: deel && !bezig ? t.onvolledig(grootte(deel.binnen), grootte(deel.bytes)) : undefined,
     });
-    const groep = p.soort === 'wikipedia' || p.soort === 'geneeskunde' ? t.soort[p.soort] : ['boeken', 'reizen'].includes(p.soort) ? t.soort[p.soort] : null;
-    const kop = groep ? groep[0] : '';
-    groepen.set(kop, [...(groepen.get(kop) ?? []), li]);
+    groepen.set(groep, [...(groepen.get(groep) ?? []), li]);
   }
-  $('bib-catalogus').replaceChildren(...[...groepen].flatMap(([kop, lijst]) => [
-    ...(kop ? [el('h3', { textContent: kop }), ...(Object.values(t.soort).filter(([k]) => k === kop).slice(0, 1).map(([, u]) => el('p', { className: 'dempen', textContent: u })))] : [el('h3', { textContent: tl.documenten })]),
+  $('bib-catalogus').replaceChildren(...[...groepen].flatMap(([groep, lijst]) => [
+    el('h3', { textContent: groep ? t.soort[groep][0] : t.andere }),
+    ...(groep ? [el('p', { className: 'dempen', textContent: t.soort[groep][1] })] : []),
     el('ul', { className: 'bib-lijst' }, ...lijst),
   ]));
   for (const x of rij) tekenStand(x.id);

@@ -74,6 +74,7 @@ const EIGEN = `
 .zim-body :is(h1, h2, h3, h4, h5, h6) { color: var(--tekst); font-family: var(--font); line-height: 1.25; }
 .zim-body h1 { font-size: 1.7rem; } .zim-body h2 { font-size: 1.35rem; } .zim-body h3 { font-size: 1.15rem; }
 .zim-body a[href] { color: var(--link); }
+.zim-body a[href].extern { background-image: none !important; padding-inline-end: 0 !important; }
 .zim-body a[href].extern::after { content: "\\2197"; font-size: 0.8em; margin-inline-start: 0.15em; text-decoration: none; display: inline-block; }
 .zim-body a:not([href]) { color: inherit; text-decoration: none; }
 .zim-body :focus-visible { outline: 3px solid var(--merk); outline-offset: 2px; }
