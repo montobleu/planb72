@@ -162,7 +162,7 @@ export function startNabij() {
     const reden = await groep!.plaats(tekst, rubriek, waar);
     verzend.disabled = false;
     const fouten: Record<string, string> = t.groep.fouten;
-    op('groep-fout').textContent = reden === null ? '' : fouten[reden] ?? fouten.anders;
+    form.querySelector('.fout')!.textContent = reden === null ? '' : fouten[reden] ?? fouten.anders;
     if (reden === null) form.reset();
     if (!rubriek) veld.focus();
   }

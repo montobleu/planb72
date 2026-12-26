@@ -47,6 +47,7 @@ const delen = ['groep', 'direct', 'papier', 'werkt'];
               <input id="chat-tekst" type="text" maxlength="1000" autocomplete="off" enterkeyhint="send" required />
               <button class="knop hoofd" type="submit">{t.verzenden}</button>
             </div>
+            <p class="fout" role="alert"></p>
           </form>
         </div>
         <div>
@@ -66,6 +67,7 @@ const delen = ['groep', 'direct', 'papier', 'werkt'];
               <textarea id="bord-tekst" rows="3" maxlength="1000" required></textarea>
               <label for="bord-plaats">{t.groep.plaats}</label>
               <input id="bord-plaats" type="text" maxlength="120" autocomplete="off" />
+              <p class="fout" role="alert"></p>
               <div class="knoppen"><button class="knop hoofd" type="submit">{t.groep.ophangen}</button></div>
             </form>
           </details>
