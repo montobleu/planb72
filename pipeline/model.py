@@ -27,21 +27,36 @@ UIT = HIER / "out" / "model"
 HF = "https://huggingface.co"
 LIBS = "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/146ed9cd4b4062e967b017fd2291f7106b50599f/web-llm-models/v0_2_87/base"
 
+BIBLIOTHEEK = ("https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/lib/index.js", "model/webllm-0.2.89/index.js")
+
+QWEN = {"buffer": 134217728, "verzoek": {"extra_body": {"enable_thinking": False}}, "record": {
+    "overrides": {"context_window_size": 4096, "max_history_size": 1, "conv_config": {"stop_token_ids": [248046, 248044]}}}}
+
 # Alleen modellen met een vrije licentie (Apache 2.0), voorgecompileerd voor WebLLM.
 # "versie" komt in de sleutel: verhoog ze bij elk ander bestand, want browsers bewaren per adres.
+# "webllm" gaat ongewijzigd naar de site: de instellingen uit de modellijst van WebLLM 0.2.89.
 BRONNEN = {
+    "gemma-4-e2b-q4f16": {
+        "naam": "Gemma 4 E2B", "licentie": "Apache-2.0", "herkomst": "google/gemma-4-E2B-it",
+        "repo": "mlc-ai/gemma-4-E2B-it-q4f16_1-MLC", "commit": "633df598b7a473759367855273c63912c9e2bc9a",
+        "wasm": "gemma-4-E2B-it-q4f16_1_cs512-webgpu.wasm", "versie": "1",
+        "webllm": {"buffer": 201326592, "verzoek": {}, "record": {
+            "model_manifest": "mlc-model-manifest.json", "overrides": {"context_window_size": 4096}}},
+    },
     "qwen3.5-2b-q4f16": {
         "naam": "Qwen3.5 2B", "licentie": "Apache-2.0", "herkomst": "Qwen/Qwen3.5-2B",
         "repo": "mlc-ai/Qwen3.5-2B-q4f16_1-MLC", "commit": "dd74e9c8a20c4546df85c844103bff87b6dcacad",
         "wasm": "Qwen3.5-2B-q4f16_1_cs1k-webgpu.wasm", "versie": "1",
+        "webllm": QWEN,
     },
     "qwen3.5-0.8b-q4f16": {
         "naam": "Qwen3.5 0.8B", "licentie": "Apache-2.0", "herkomst": "Qwen/Qwen3.5-0.8B",
         "repo": "mlc-ai/Qwen3.5-0.8B-q4f16_1-MLC", "commit": "0ec138972555613c1d7812a821778ad0398c8790",
         "wasm": "Qwen3.5-0.8B-q4f16_1_cs1k-webgpu.wasm", "versie": "1",
+        "webllm": QWEN,
     },
 }
-NODIG = re.compile(r"^(mlc-chat-config\.json|tensor-cache\.json|tokenizer\.json|params_shard_\d+\.bin)$")
+NODIG = re.compile(r"^(mlc-chat-config\.json|mlc-model-manifest\.json|tensor-cache\.json|tokenizer\.json|params_shard_\d+\.bin)$")
 
 
 def sha256(pad):
@@ -80,6 +95,7 @@ def vastleggen(mid):
     werk = [(f"{HF}/{b['repo']}/resolve/{b['commit']}/{x['path']}", f"{basis}/{x['path']}", (x.get("lfs") or {}).get("oid"))
             for x in boom if NODIG.match(x["path"])]
     werk.append((f"{LIBS}/{b['wasm']}", f"{basis}/model.wasm", None))
+    werk.append((*BIBLIOTHEEK, None))
     bestanden = []
     for url, sleutel, verwacht in werk:
         pad = UIT / "bestanden" / sleutel
@@ -93,6 +109,7 @@ def vastleggen(mid):
     bestanden.sort(key=lambda f: f["sleutel"])
     LIJST.write_text(json.dumps({
         "id": mid, "naam": b["naam"], "licentie": b["licentie"], "herkomst": b["herkomst"], "basis": f"/data/{basis}/",
+        "bibliotheek": BIBLIOTHEEK[1], "webllm": b["webllm"],
         "bytes": sum(f["bytes"] for f in bestanden), "bestanden": bestanden,
     }, indent=1, ensure_ascii=False) + "\n")
     print(f"{LIJST}: {len(bestanden)} bestanden")

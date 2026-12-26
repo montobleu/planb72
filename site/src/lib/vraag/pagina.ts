@@ -1,9 +1,13 @@
 // De pagina /app/vraag/: index laden, zoeken en de passages letterlijk uit de bewaarde pagina's tonen.
 import { VRAAG } from '../../i18n/tools/vraag';
 import { isTaal, pad, type Taal } from '../../i18n/talen';
-import { acutePaginas, leesIndex, zoek, type Treffer, type VraagIndex } from './index.ts';
+import { acutePaginas, leesIndex, zoek, type Treffer, type Uitslag, type VraagIndex } from './index.ts';
+import { magSamenvatten } from './controle.ts';
 import { blokkenVan } from './blokken.ts';
 import { stam, woorden } from './taal.ts';
+
+/** Samenvatten door een taalmodel. Uit: de kwaliteit is niet goed genoeg om te tonen (metingen in docs/vraag.md). */
+const LAAG2 = false;
 
 const l = document.documentElement.lang;
 const taal: Taal = isTaal(l) ? l : 'nl';
@@ -101,6 +105,17 @@ function kortIn(wortel: ParentNode) {
   });
 }
 
+async function samenvatting(vraag: string, u: Uitslag, passages: HTMLElement[], nogDezeVraag: () => boolean) {
+  const treffers = voegSamen(u.treffers.slice(0, 5));
+  const stukken = treffers.map((x, i) => ({ titel: x.pagina.titel, kop: x.passage.kop, tekst: (passages[i].querySelector('.tekst')?.textContent ?? '').replace(/\s+/g, ' ').trim() }));
+  const mag = magSamenvatten(vraag, taal, { ...u, treffers }, stukken);
+  if (!mag) return;
+  passages.forEach((p, i) => { p.id = `passage-${i + 1}`; });
+  const { maakPaneel } = await import('./paneel.ts');
+  const paneel = await maakPaneel(vraag, mag.map((i) => stukken[i]), mag.map((i) => `passage-${i + 1}`), taal);
+  if (paneel && nogDezeVraag()) document.querySelector('#antwoord > h2')?.before(paneel);
+}
+
 let beurt = 0;
 async function beantwoord(vraag: string) {
   const deze = ++beurt;
@@ -136,6 +151,7 @@ async function beantwoord(vraag: string) {
   document.getElementById('voorbeelden')!.hidden = true;
   doel.replaceChildren(nieuw);
   if (u.sterk) kortIn(doel);
+  if (LAAG2) void samenvatting(vraag, u, passages, () => deze === beurt);
   // Op een aanraakscherm het toetsenbord sluiten, anders bedekt het het antwoord.
   if (matchMedia('(pointer: coarse)').matches) document.getElementById('vraag')!.blur();
   status.scrollIntoView({ block: 'nearest' });
