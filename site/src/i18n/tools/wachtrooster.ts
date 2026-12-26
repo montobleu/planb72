@@ -2,9 +2,9 @@ import type { Taal } from '../talen';
 
 const nl = {
   titel: 'Wachtrooster en timers',
-  uitleg: 'Verdeel de waakbeurten eerlijk: iedereen waakt even lang, de nachturen worden gespreid en wie net gewaakt heeft, komt niet meteen opnieuw aan de beurt.',
+  uitleg: 'Verdeel de waakbeurten eerlijk: iedereen waakt zo gelijk mogelijk, de nachturen worden gespreid en wie net gewaakt heeft, komt niet meteen opnieuw aan de beurt.',
   personen: 'Wie waakt mee', persoonUitleg: 'Eén naam per regel.', voorbeeld: (n: number) => `Persoon ${n}`,
-  start: 'Begin', einde: 'Einde', beurt: 'Lengte van een beurt', samen: 'Hoeveel personen tegelijk', dagen: 'Aantal dagen',
+  start: 'Begin', einde: 'Einde', beurt: 'Lengte van een beurt', gelijk: 'Gelijk verdeeld', samen: 'Hoeveel personen tegelijk', dagen: 'Aantal dagen',
   minuten: (n: number) => (n < 60 ? `${n} minuten` : n % 60 ? `${Math.floor(n / 60)} uur ${n % 60} minuten` : `${n / 60} uur`),
   rooster: 'Rooster', dag: (n: number) => `Dag ${n}`, wanneer: 'Wanneer', wie: 'Wie', verdeling: 'Verdeling', totaal: 'Totaal', nacht: 'Tussen 0 en 6 uur', beurten: 'Beurten',
   tekort: 'Geef minstens één naam op.', teWeinig: 'Met zo weinig personen waakt iedereen de hele tijd of twee keer na elkaar. Neem kortere beurten of vraag iemand extra.',
@@ -19,9 +19,9 @@ const nl = {
 export type Wacht = typeof nl;
 const fr: Wacht = {
   titel: 'Tours de garde et minuteurs',
-  uitleg: "Répartissez les gardes équitablement : chacun veille aussi longtemps, les heures de nuit sont partagées et personne ne reprend juste après son tour.",
+  uitleg: "Répartissez les gardes équitablement : les durées sont aussi égales que possible, les heures de nuit sont partagées et personne ne reprend juste après son tour.",
   personen: 'Qui participe', persoonUitleg: 'Un nom par ligne.', voorbeeld: (n) => `Personne ${n}`,
-  start: 'Début', einde: 'Fin', beurt: "Durée d'un tour", samen: 'Nombre de personnes à la fois', dagen: 'Nombre de jours',
+  start: 'Début', einde: 'Fin', beurt: "Durée d'un tour", gelijk: 'Répartition égale', samen: 'Nombre de personnes à la fois', dagen: 'Nombre de jours',
   minuten: (n) => (n < 60 ? `${n} minutes` : n % 60 ? `${Math.floor(n / 60)} h ${n % 60}` : n === 60 ? '1 heure' : `${n / 60} heures`),
   rooster: 'Tableau de garde', dag: (n) => `Jour ${n}`, wanneer: 'Quand', wie: 'Qui', verdeling: 'Répartition', totaal: 'Total', nacht: 'Entre 0 h et 6 h', beurten: 'Tours',
   tekort: 'Indiquez au moins un nom.', teWeinig: "Avec si peu de personnes, chacun veille tout le temps ou deux fois de suite. Prenez des tours plus courts ou demandez de l'aide.",
@@ -35,9 +35,9 @@ const fr: Wacht = {
 };
 const de: Wacht = {
   titel: 'Wachplan und Timer',
-  uitleg: 'Teilen Sie die Wachen gerecht ein: Alle wachen gleich lang, die Nachtstunden werden verteilt, und wer gerade gewacht hat, ist nicht sofort wieder dran.',
+  uitleg: 'Teilen Sie die Wachen gerecht ein: Alle wachen möglichst gleich lang, die Nachtstunden werden verteilt, und wer gerade gewacht hat, ist nicht sofort wieder dran.',
   personen: 'Wer wacht mit', persoonUitleg: 'Ein Name pro Zeile.', voorbeeld: (n) => `Person ${n}`,
-  start: 'Beginn', einde: 'Ende', beurt: 'Länge einer Wache', samen: 'Personen gleichzeitig', dagen: 'Anzahl Tage',
+  start: 'Beginn', einde: 'Ende', beurt: 'Länge einer Wache', gelijk: 'Gleichmäßig verteilt', samen: 'Personen gleichzeitig', dagen: 'Anzahl Tage',
   minuten: (n) => (n < 60 ? `${n} Minuten` : n % 60 ? `${Math.floor(n / 60)} Std. ${n % 60} Min.` : n === 60 ? '1 Stunde' : `${n / 60} Stunden`),
   rooster: 'Wachplan', dag: (n) => `Tag ${n}`, wanneer: 'Wann', wie: 'Wer', verdeling: 'Verteilung', totaal: 'Gesamt', nacht: 'Zwischen 0 und 6 Uhr', beurten: 'Wachen',
   tekort: 'Geben Sie mindestens einen Namen ein.', teWeinig: 'Mit so wenigen Personen wachen alle durchgehend oder zweimal hintereinander. Wählen Sie kürzere Wachen oder bitten Sie jemanden dazu.',
@@ -51,9 +51,9 @@ const de: Wacht = {
 };
 const en: Wacht = {
   titel: 'Watch rota and timers',
-  uitleg: 'Share out the watches fairly: everyone is on watch for the same time, the night hours are spread, and nobody starts again straight after a watch.',
+  uitleg: 'Share out the watches fairly: everyone is on watch for as equal a time as possible, the night hours are spread, and nobody starts again straight after a watch.',
   personen: 'Who takes part', persoonUitleg: 'One name per line.', voorbeeld: (n) => `Person ${n}`,
-  start: 'Start', einde: 'End', beurt: 'Length of a watch', samen: 'People on watch together', dagen: 'Number of days',
+  start: 'Start', einde: 'End', beurt: 'Length of a watch', gelijk: 'Shared equally', samen: 'People on watch together', dagen: 'Number of days',
   minuten: (n) => (n < 60 ? `${n} minutes` : n % 60 ? `${Math.floor(n / 60)} h ${n % 60} min` : n === 60 ? '1 hour' : `${n / 60} hours`),
   rooster: 'Rota', dag: (n) => `Day ${n}`, wanneer: 'When', wie: 'Who', verdeling: 'Distribution', totaal: 'Total', nacht: 'Between midnight and 6:00', beurten: 'Watches',
   tekort: 'Enter at least one name.', teWeinig: 'With so few people, everyone is on watch all the time or twice in a row. Choose shorter watches or ask someone else to help.',

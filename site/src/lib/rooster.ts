@@ -79,3 +79,12 @@ export const klok = (min: number) => {
 };
 /** Duur van start tot einde; gelijk betekent 24 uur. */
 export const tussen = (start: number, einde: number) => ((einde - start + DAG - 1) % DAG) + 1;
+
+/** Lengte van een beurt waarbij iedereen even vaak aan de beurt komt, hoogstens drie uur per keer. */
+export function gelijkeBeurt(personen: number, duur: number, samen: number): number {
+  if (personen <= samen) return Math.min(duur, 180);
+  for (let keer = 1; ; keer++) {
+    const lengte = (duur * samen) / (personen * keer);
+    if (lengte <= 180 && (personen * keer) % samen === 0) return Math.max(15, Math.ceil(lengte));
+  }
+}

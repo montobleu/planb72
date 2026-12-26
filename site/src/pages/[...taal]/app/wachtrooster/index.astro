@@ -20,7 +20,7 @@ const SNEL = [1, 5, 10, 15, 30, 60];
     <div class="veldenrij">
       <div><label for="start">{t.start}</label><input id="start" type="time" value="22:00" required /></div>
       <div><label for="einde">{t.einde}</label><input id="einde" type="time" value="07:00" required /></div>
-      <div><label for="beurt">{t.beurt}</label><select id="beurt">{BEURTEN.map((b) => <option value={b} selected={b === 120}>{t.minuten(b)}</option>)}</select></div>
+      <div><label for="beurt">{t.beurt}</label><select id="beurt"><option value="gelijk">{t.gelijk}</option>{BEURTEN.map((b) => <option value={b}>{t.minuten(b)}</option>)}</select></div>
       <div><label for="samen">{t.samen}</label><select id="samen">{[1, 2, 3, 4].map((n) => <option>{n}</option>)}</select></div>
       <div><label for="dagen">{t.dagen}</label><input id="dagen" type="number" min="1" max="14" value="1" inputmode="numeric" /></div>
     </div>
@@ -70,7 +70,7 @@ const SNEL = [1, 5, 10, 15, 30, 60];
   import { $, el, id, teksten, uur, duur, uitgesteld, SchermWakker } from '../../../../lib/toolhulp';
   import { WACHT } from '../../../../i18n/tools/wachtrooster';
   import { GEMEEN } from '../../../../i18n/tools/gemeen';
-  import { maakRooster, minuten, klok, tussen, type Beurt } from '../../../../lib/rooster';
+  import { gelijkeBeurt, maakRooster, minuten, klok, tussen, type Beurt } from '../../../../lib/rooster';
 
   const t = teksten(WACHT);
   const g = teksten(GEMEEN);
@@ -117,7 +117,7 @@ const SNEL = [1, 5, 10, 15, 30, 60];
     const lengte = tussen(start, minuten(veld('einde').value));
     const dagen = Math.min(14, Math.max(1, Math.floor(Number(veld('dagen').value)) || 1));
     const samen = Number(veld('samen').value) || 1;
-    const beurt = Number(veld('beurt').value) || 120;
+    const beurt = Number(veld('beurt').value) || gelijkeBeurt(namen.length || 1, lengte, samen);
     // Loopt de nacht van gisteren nog (het is 2 uur en we begonnen om 22 uur), dan hoort het rooster bij gisteren.
     const d = nacht();
     const minNu = (Date.now() - d.getTime()) / 60000;

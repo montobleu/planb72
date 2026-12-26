@@ -3,7 +3,7 @@
 .veldenrij { display: grid; gap: 0 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); align-items: end; }
 .knoppen.dicht { margin: 0.75rem 0; gap: 8px; }
 .knop.klein-knop { min-height: 44px; padding: 0 14px; font-size: 0.95rem; color: var(--tekst); }
-.knop[aria-pressed="true"], .knop:has(> input:checked) { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
+.knop[aria-pressed="true"], .knop[aria-pressed="true"]:hover, .knop:has(> input:checked) { background: var(--merk); color: var(--merk-tekst); border-color: var(--merk); }
 .uitkomst-groot { font-size: 1.6rem; font-weight: 700; line-height: 1.25; margin: 0; font-variant-numeric: tabular-nums; }
 input[type="time"], input[type="datetime-local"] {
   width: 100%; min-height: 46px; padding: 10px 12px; background: var(--bg); color: var(--tekst);

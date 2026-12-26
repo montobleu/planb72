@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { slagen, tempoVan, ademBlok, wisselNr } from '../src/lib/reanimatie.ts';
-import { maakRooster, nachtminuten, minuten, klok, tussen } from '../src/lib/rooster.ts';
+import { maakRooster, nachtminuten, minuten, klok, tussen, gelijkeBeurt } from '../src/lib/rooster.ts';
 import { advies, bleekmiddel, druppelsPerLiter, kooktijd, SOORTEN, MIDDELEN } from '../src/lib/waterzuiveren.ts';
 import { GROEPEN, behoefte, bereken as voedsel, PRODUCTEN } from '../src/lib/voedselplan.ts';
 import { bruikbaar, nominaal, bereken as energie, zonPerDag, zonuren, ZONNEPLEKKEN, generatorUren } from '../src/lib/energieplan.ts';
@@ -54,6 +54,13 @@ test('rooster: twee samen, korte laatste beurt, randgevallen', () => {
   assert.deepEqual(r.beurten.map((b) => b.tot - b.van), [120, 120, 120, 120, 20]);
   assert.ok(r.beurten.every((b) => b.wie.length === 2));
   assert.deepEqual(maakRooster({ personen: [], start: 0, duur: 60, beurt: 60, samen: 1 }).beurten, []);
+  // Automatische lengte: in één nacht waakt iedereen even lang.
+  for (const n of [2, 3, 4, 5, 6]) for (const samen of [1, 2]) {
+    if (n < 2 * samen) continue;
+    const r = maakRooster({ personen: Array(n).fill('x'), start: 1320, duur: 540, beurt: gelijkeBeurt(n, 540, samen), samen });
+    const m = r.totalen.map((x) => x.minuten);
+    assert.ok(Math.max(...m) - Math.min(...m) <= 5, `${n} personen, ${samen} samen: ${m}`);
+  }
   // Drie nachten van 22 tot 7 uur met drie personen: over de nachten heen eerlijk.
   const drie = maakRooster({ personen: ['a', 'b', 'c'], start: 1320, duur: 540, beurt: 120, samen: 1, dagen: 3 });
   assert.equal(drie.beurten.length, 15);
