@@ -4,19 +4,41 @@ import { LAGEN } from '../../../../lib/lagen';
 import { APP } from '../../../../i18n/app';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
 import { landen } from '../../../../lib/data';
+import { SATELLIET } from '../../../../i18n/tools/satelliet';
+import { HOOGTEKLEUREN } from '../../../../lib/hoogte';
 const kaders = Object.fromEntries(landen.map((l) => [l.code.toLowerCase(), { bbox: l.bbox, centrum: l.centrum }]));
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].kaart;
+const b = SATELLIET[taal];
 const groepen = [...new Set(LAGEN.map((l) => l.groep))];
 ---
 <App taal={taal} titel={t.titel} tab="kaart" volledig>
   <main id="inhoud" class="kaart-pagina">
     <h1 class="sr-only">{t.titel}</h1>
     <div id="kaart" role="region" aria-label={t.titel} data-kaders={JSON.stringify(kaders)}></div>
+    <p id="beeld-melding" class="beeld-melding klein" role="status" hidden></p>
     <div class="kaart-paneel">
       <details id="paneel" open>
         <summary>{t.lagen}</summary>
+        <fieldset class="beeldkeuze">
+          <legend class="klein">{b.beeld}</legend>
+          {(['kaart', 'satelliet', 'namen'] as const).map((m) => (
+            <label><input type="radio" name="kaartbeeld" value={m} checked={m === 'kaart'} />{b.modi[m]}</label>
+          ))}
+        </fieldset>
+        <fieldset class="beeldkeuze">
+          <legend class="klein">{b.hoogte}</legend>
+          <label><input type="checkbox" data-hoogte="relief" />{b.relief}</label>
+          <label><input type="checkbox" data-hoogte="kleuren" />{b.kleuren}</label>
+          <div id="hoogte-legende" class="hoogte-legende klein" hidden>
+            <span id="hoogte-laag" aria-label={b.laag}></span><span class="balk" aria-hidden="true" style={`background:linear-gradient(to right, ${HOOGTEKLEUREN.join(', ')})`}></span><span id="hoogte-hoog" aria-label={b.hoog}></span>
+          </div>
+          <label><input type="checkbox" data-hoogte="lijnen" />{b.lijnen}</label>
+          <p id="lijnen-stap" class="klein" hidden></p>
+          <label><input type="checkbox" data-hoogte="punt" checked />{b.punt}</label>
+          <details class="klein"><summary>{b.uitlegKop}</summary><p>{b.uitleg}</p></details>
+        </fieldset>
         {groepen.map((g) => (
           <fieldset style="margin:.4rem 0;padding:4px 8px">
             <legend class="klein">{t.groepen[g]}</legend>
@@ -96,7 +118,9 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   import { volgStraatniveau } from '../../../../lib/straatniveau';
   import { overzicht, opToestel, kiesZichtbaar } from '../../../../lib/kaarten';
   import { gekozenLanden } from '../../../../lib/landkeuze';
-  import { layers, namedFlavor } from '@protomaps/basemaps';
+  import { pakketLagen, smaakVan } from '../../../../lib/kaartstijl';
+  import { maakBeeldlagen, ankers, type Modus } from '../../../../lib/beeldlagen';
+  import { SATELLIET } from '../../../../i18n/tools/satelliet';
   import type { FeatureCollection, Point } from 'geojson';
   import { LAGEN, SCHUIL_LABEL } from '../../../../lib/lagen';
   import { lees, bewaar, positie, afstandKm, richting, km } from '../../../../lib/app';
@@ -130,8 +154,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   const zichtbaar = kiesZichtbaar(pakketten, lokaal, LANDEN);
 
   const bronnen: Record<string, maplibregl.SourceSpecification> = {};
-  const basislagen: maplibregl.LayerSpecification[] = [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : '#1b1f24' } }];
-  const smaak = namedFlavor(licht ? 'light' : 'dark');
+  const basislagen: maplibregl.LayerSpecification[] = [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } }];
   for (const p of zichtbaar) {
     const bestand = lokaal.get(p.id);
     let url = `pmtiles://${location.origin}${p.pad}`;
@@ -142,10 +165,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     }
     // bounds: tegels buiten het pakket worden niet gevraagd.
     bronnen[p.id] = { type: 'vector', url, bounds: p.bbox, attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://protomaps.com">Protomaps</a>' };
-    for (const laag of layers(p.id, smaak, { lang: taal })) {
-      if (laag.type === 'background') continue;
-      basislagen.push({ ...laag, id: `${p.id}-${laag.id}` } as maplibregl.LayerSpecification);
-    }
+    basislagen.push(...pakketLagen(p.id, licht, taal));
   }
   if (zichtbaar.length === 0) status.textContent = tk.geenKaart;
   else if (!navigator.onLine) status.textContent = tk.offline(zichtbaar.map(naamVan).join(', '));
@@ -155,7 +175,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     glyphs: `${location.origin}/kaart/fonts/{fontstack}/{range}.pbf`,
     sprite: `${location.origin}/kaart/sprites/${licht ? 'light' : 'dark'}`,
     sources: bronnen,
-    layers: basislagen,
+    layers: [...basislagen, ...ankers],
   };
 
   const bewaardBeeld = lees<{ c: [number, number]; z: number } | null>('kaartbeeld', null);
@@ -170,7 +190,81 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   });
   (window as any).__kaart = kaart; // handig bij het nakijken in de browserconsole
   // Met verbinding: regio's op straatniveau (met straatnamen) laden zodra ze in beeld komen.
-  volgStraatniveau(kaart, { pakketten, aanwezig: new Set(zichtbaar.map((p) => p.id)), licht, taal });
+  const aanwezig = new Set(zichtbaar.map((p) => p.id));
+  volgStraatniveau(kaart, { pakketten, aanwezig, licht, taal, gewijzigd: (id, erbij) => beeld.basisGewijzigd(id, erbij) });
+
+  // ---------- Satellietbeeld en hoogte (lib/beeldlagen.ts) ----------
+  const ts = SATELLIET[taal];
+  const beeldMelding = document.getElementById('beeld-melding')!;
+  const getal = (n: number) => n.toLocaleString(locale(), { maximumFractionDigits: 0 });
+  const meter = (n: number) => n.toLocaleString(locale(), { maximumFractionDigits: Math.abs(n) < 100 ? 1 : 0 });
+  const beeld = maakBeeldlagen(kaart, {
+    pakketten, lokaal, aanwezig, taal, licht,
+    attributie: {
+      satelliet: '© <a href="https://esa-worldcover.org">ESA WorldCover</a> 2021, Copernicus Sentinel',
+      hoogte: '© DLR e.V. 2010-2014, © Airbus Defence and Space GmbH 2014-2018 (Copernicus, EU, ESA) · AHN · Digitaal Vlaanderen · ACT Luxembourg',
+    },
+    bijStand: ({ ontbreekt, laag, hoog, interval }) => {
+      const teksten = ontbreekt.map((s) => (s === 'satelliet'
+        ? (navigator.onLine ? ts.geenBeeldOnline : ts.geenBeeldOffline)
+        : (navigator.onLine ? ts.geenHoogteOnline : ts.geenHoogteOffline)));
+      beeldMelding.hidden = !teksten.length;
+      const tekst = teksten.length ? `${teksten.map(esc).join(' ')}${navigator.onLine ? '' : ` <a href="${appPad('/app/pakket/')}">${esc(ts.downloaden)}</a>`}` : '';
+      if (beeldMelding.innerHTML !== tekst) beeldMelding.innerHTML = tekst;
+      document.getElementById('hoogte-legende')!.hidden = laag === undefined || !hoogteStand.kleuren;
+      if (laag !== undefined && hoog !== undefined) {
+        document.getElementById('hoogte-laag')!.textContent = `${getal(laag)} m`;
+        document.getElementById('hoogte-hoog')!.textContent = `${getal(hoog)} m`;
+      }
+      const stap = document.getElementById('lijnen-stap')!;
+      stap.hidden = !interval || !hoogteStand.lijnen;
+      if (interval) stap.textContent = ts.lijnenOm(interval);
+    },
+  });
+  type HoogteStand = { modus: Modus; relief: boolean; kleuren: boolean; lijnen: boolean; punt: boolean };
+  const hoogteStand: HoogteStand = { modus: 'kaart', relief: false, kleuren: false, lijnen: false, punt: true, ...lees<Partial<HoogteStand>>('kaartbeeldlagen', {}) };
+  const beeldKeuzes = [...document.querySelectorAll<HTMLInputElement>('input[name="kaartbeeld"]')];
+  const hoogteVinkjes = [...document.querySelectorAll<HTMLInputElement>('input[data-hoogte]')];
+  beeldKeuzes.forEach((r) => (r.checked = r.value === hoogteStand.modus));
+  hoogteVinkjes.forEach((v) => (v.checked = hoogteStand[v.dataset.hoogte as 'relief']));
+  const zetBeeld = () => { bewaar('kaartbeeldlagen', hoogteStand); return beeld.zet(hoogteStand); };
+  beeldKeuzes.forEach((r) => r.addEventListener('change', () => { if (r.checked) { hoogteStand.modus = r.value as Modus; zetBeeld(); } }));
+  hoogteVinkjes.forEach((v) => v.addEventListener('change', () => { hoogteStand[v.dataset.hoogte as 'relief'] = v.checked; zetBeeld(); }));
+
+  /** Hoogte op een punt, met hoger terrein in de buurt (overstroming). */
+  let hoogteMarker: maplibregl.Marker | null = null;
+  async function toonHoogte(lon: number, lat: number) {
+    const r = await beeld.omgeving(lon, lat);
+    if (!r) {
+      if (hoogteStand.relief || hoogteStand.kleuren || hoogteStand.lijnen) {
+        new maplibregl.Popup({ maxWidth: '280px' }).setLngLat([lon, lat]).setHTML(esc(navigator.onLine ? ts.geenHoogteOnline : ts.geenHoogteOffline)).addTo(kaart);
+      }
+      return;
+    }
+    const waar = (p: { lon: number; lat: number }) => ts.streken[Math.round(richting(lat, lon, p.lat, p.lon).graden / 45) % 8];
+    const knop = (p: { lon: number; lat: number }) => `<button type="button" class="link" data-hoger="${p.lon.toFixed(5)},${p.lat.toFixed(5)}">${esc(ts.toon)}</button>`;
+    const regels = [
+      `<strong>${esc(ts.opPunt(meter(r.hier)))}</strong>`,
+      r.dichtst ? `${esc(ts.dichtstHoger(getal(r.dichtst.hoogte - r.hier), km(r.dichtst.afstand / 1000), waar(r.dichtst)))}. ${knop(r.dichtst)}` : esc(ts.geenHoger),
+      r.hoogste ? `${esc(ts.hoogste(meter(r.hoogste.hoogte), km(r.hoogste.afstand / 1000), waar(r.hoogste)))}. ${knop(r.hoogste)}` : '',
+    ].filter(Boolean);
+    const popup = new maplibregl.Popup({ maxWidth: '300px', className: 'hoogte-popup' }).setLngLat([lon, lat]).setHTML(regels.map((x) => `<p>${x}</p>`).join('')).addTo(kaart);
+    popup.on('close', () => { hoogteMarker?.remove(); hoogteMarker = null; });
+    popup.getElement().querySelectorAll<HTMLButtonElement>('[data-hoger]').forEach((k) => k.addEventListener('click', () => {
+      const p = k.dataset.hoger!.split(',').map(Number) as [number, number];
+      hoogteMarker?.remove();
+      hoogteMarker = new maplibregl.Marker({ color: '#8dbb6b' }).setLngLat(p).addTo(kaart);
+      kaart.fitBounds(new maplibregl.LngLatBounds([lon, lat], [lon, lat]).extend(p), { padding: 80, maxZoom: Math.max(14, kaart.getZoom()), animate: !matchMedia('(prefers-reduced-motion: reduce)').matches });
+    }));
+  }
+  kaart.on('click', (e) => {
+    if (!hoogteStand.punt || !beeld.heeft.hoogte || kiesModus || Date.now() - gekozenOp < 400) return;
+    // Een tik op een punt van een kaartlaag opent de pop-up van dat punt.
+    const eigen = [...vinkjes.map((v) => v.dataset.laag!), 'nucleair-site'].filter((id) => kaart.getLayer(id));
+    const r = 6;
+    if (eigen.length && kaart.queryRenderedFeatures([[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]], { layers: eigen }).length) return;
+    toonHoogte(e.lngLat.lng, e.lngLat.lat);
+  });
   kaart.on('error', (e) => {
     console.error('Kaartfout', e.error);
     // Een online kaartpakket dat niet bereikbaar is, is geen probleem als er een kaart op het toestel staat.
@@ -412,6 +506,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   }
 
   kaart.on('load', async () => {
+    if (hoogteStand.modus !== 'kaart' || hoogteStand.relief || hoogteStand.kleuren || hoogteStand.lijnen) zetBeeld();
     for (const v of vinkjes) await zetLaag(v.dataset.laag!, v.checked);
     if (vraag === 'nucleair') {
       const b = LANDEN.map((c) => kaders[c]?.bbox).filter(Boolean);

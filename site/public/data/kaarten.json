@@ -4331,6 +4331,27 @@
       "pad": "/data/nl-zh-z15.pmtiles",
       "r2": "nl-zh-z15.pmtiles",
       "build": "20261118"
+    },
+    {
+      "id": "lu-satelliet",
+      "naam": "Luxemburg, satelliet",
+      "omschrijving": "Satellietbeeld, 10 m per beeldpunt",
+      "groep": "satelliet",
+      "land": "lu",
+      "bbox": [
+        5.73,
+        49.44,
+        6.54,
+        50.19
+      ],
+      "maxzoom": 13,
+      "zak": false,
+      "bytes": 7775175,
+      "pad": "/data/lu-satelliet.pmtiles",
+      "r2": "lu-satelliet.pmtiles",
+      "sha256": "c5c0fac38ee6c0175a5072af8dab1ba7df84c9692f5494d38e072a9ef148888e",
+      "build": "2021",
+      "bron": "© ESA WorldCover 2021, bevat gewijzigde Copernicus Sentinel-gegevens (2021), CC BY 4.0"
     }
   ]
 }

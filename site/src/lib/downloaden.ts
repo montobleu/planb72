@@ -19,6 +19,9 @@ const lagenCache = (land: string) => `pb72-pakket-${land}`;
 /** Instellingen die de service worker leest (talen); geen pakketcache, dus niet als pagina geserveerd. */
 const INSTELLINGEN = 'pb72-instellingen';
 
+/** Soorten die als kaartbestand (PMTiles) bewaard worden, zoals lib/kaarten.ts ze zoekt. */
+const isKaart = (b: Blok) => ['basiskaart', 'straat', 'satelliet', 'hoogte'].includes(b.soort);
+
 /** De catalogus: met verbinding vers (en bewaard voor offline), anders de bewaarde. */
 export async function laadCatalogus(): Promise<Catalogus | null> {
   if (navigator.onLine) {
@@ -53,7 +56,7 @@ export async function aanwezigheid(cat: Catalogus): Promise<Aanwezig> {
   for (const b of cat.blokken) {
     if (b.kern) continue;
     let binnen: Bestand[] = [];
-    if (b.soort === 'basiskaart' || b.soort === 'straat') binnen = b.bestanden.filter((f) => kaarten.has(f.id!));
+    if (isKaart(b)) binnen = b.bestanden.filter((f) => kaarten.has(f.id!));
     else if (b.soort === 'routes') binnen = b.bestanden.filter((f) => routes.has(f.id!));
     else if (b.soort === 'lagen') {
       try {
@@ -110,7 +113,7 @@ export async function verwijderOud(o: Oud) {
 /** Een blok helemaal verwijderen, met al zijn bestanden. */
 export async function verwijderBlok(b: Blok) {
   for (const f of b.bestanden) {
-    if (b.soort === 'basiskaart' || b.soort === 'straat') await kaartVerwijder(f.id!);
+    if (isKaart(b)) await kaartVerwijder(f.id!);
     else if (b.soort === 'routes') await verwijderRoute({ id: f.id!, pad: f.pad });
   }
   if (b.soort === 'lagen') { try { await caches.delete(lagenCache(b.land!)); } catch {} }
