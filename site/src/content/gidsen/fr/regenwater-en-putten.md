@@ -45,7 +45,7 @@ L'eau du ciel, d'un puits ou d'un ruisseau n'est pas potable tant que vous ne l'
 | Source, ruisseau, étang | Nettoyer, toilettes | Filtrer et faire bouillir |
 | Eau qui sent le carburant ou les produits chimiques, ou de couleur étrange | Rien | Jamais |
 
-**Faire bouillir tue les germes, mais n'enlève ni carburant, ni pesticides, ni nitrates, ni métaux lourds.** Toutes les façons de purifier l'eau se trouvent dans [Eau](/fr/app/gids/water/).
+**Faire bouillir au moins 5 minutes tue les germes, mais n'enlève ni carburant, ni pesticides, ni nitrates, ni métaux lourds.** Toutes les façons de purifier l'eau se trouvent dans [Eau](/fr/app/gids/water/).
 
 Ne donnez jamais une eau douteuse à des bébés, des femmes enceintes ou des malades s'il reste de l'eau en bouteille. Ce sont eux qui tombent malades le plus vite.
 

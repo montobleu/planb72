@@ -83,7 +83,7 @@ Même par temps froid, il vous faut 2 à 3 litres de liquide par jour. Une urine
 2. Ne prenez que de la neige blanche, loin des routes, des toits et des animaux.
 3. Mettez d'abord un **fond d'eau** dans la casserole. La neige sèche peut brûler et fond plus lentement.
 4. Ajoutez la neige peu à peu et remuez.
-5. Faites bouillir l'eau une bonne minute. La neige n'est pas plus propre que l'endroit où elle se trouve. D'autres méthodes figurent dans [Eau](/fr/app/gids/water/).
+5. Faites bouillir l'eau au moins 5 minutes. La neige n'est pas plus propre que l'endroit où elle se trouve. D'autres méthodes figurent dans [Eau](/fr/app/gids/water/).
 
 **Sans réchaud**
 

@@ -189,7 +189,7 @@ Source: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details
 
 ## Joining poles: square lashing
 
-For a table, a carrying frame or the framework of a shelter. Allow 3 to 5 m of cord.
+For a table, a carrying frame or the framework of a hut. Allow 3 to 5 m of cord.
 
 1. Tie a clove hitch around the upright pole, just below where the crosspiece will go.
 2. Take the cord in front of the crosspiece, behind the upright, in front of the crosspiece again and behind the upright. Do that three to four times, tight and neatly side by side.

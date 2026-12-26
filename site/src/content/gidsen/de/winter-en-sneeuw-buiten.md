@@ -83,7 +83,7 @@ Auch bei Kälte brauchen Sie 2 bis 3 Liter Flüssigkeit pro Tag. Dunkelgelber Ur
 2. Nehmen Sie nur weißen Schnee, fern von Straßen, Dächern und Tieren.
 3. Geben Sie zuerst einen **kleinen Rest Wasser** in den Topf. Trockener Schnee kann anbrennen und schmilzt langsamer.
 4. Geben Sie nach und nach Schnee dazu und rühren Sie.
-5. Lassen Sie das Wasser eine volle Minute kochen. Schnee ist nicht sauberer als der Ort, an dem er liegt. Andere Methoden stehen in [Wasser](/de/app/gids/water/).
+5. Lassen Sie das Wasser mindestens 5 Minuten kochen. Schnee ist nicht sauberer als der Ort, an dem er liegt. Andere Methoden stehen in [Wasser](/de/app/gids/water/).
 
 **Ohne Kocher**
 

@@ -141,7 +141,7 @@ Source: [US National Weather Service: Caught in a Winter Storm](https://www.weat
 
 **Air.** Every closed shelter needs two openings: a low one where air comes in and a high one where it gets out. That also stops everything getting wet from condensation. Put out every flame before you sleep. Headache, drowsiness or nausea: get outside at once, even if it is cold.
 
-**With a fire.** Only in front of an open roof, about 1 m from the edge, and never under a synthetic tarp. See [Making fire](/en/app/gids/vuur-maken/).
+**With a fire.** Only outdoors, in front of the open side, and never under a synthetic tarp: sparks melt holes in it and it can catch fire. The distances are in [Making fire](/en/app/gids/vuur-maken/).
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

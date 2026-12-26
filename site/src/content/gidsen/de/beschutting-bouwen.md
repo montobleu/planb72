@@ -141,7 +141,7 @@ Quelle: [US National Weather Service: Caught in a Winter Storm](https://www.weat
 
 **Luft.** Jeder geschlossene Unterstand braucht zwei Öffnungen: eine niedrige, durch die Luft hereinkommt, und eine hohe, durch die sie entweicht. Das verhindert auch, dass alles durch Kondenswasser nass wird. Löschen Sie jede Flamme, bevor Sie schlafen. Kopfschmerzen, Benommenheit oder Übelkeit: sofort ins Freie, auch wenn es kalt ist.
 
-**Mit Feuer.** Nur vor einem offenen Dach, etwa 1 m vom Rand entfernt, und nie unter einer Kunststoffplane. Siehe [Feuer machen](/de/app/gids/vuur-maken/).
+**Mit Feuer.** Nur draußen, vor der offenen Seite, und nie unter einer Kunststoffplane: Funken schmelzen Löcher hinein, und sie kann Feuer fangen. Die Abstände stehen in [Feuer machen](/de/app/gids/vuur-maken/).
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

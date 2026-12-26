@@ -20,11 +20,11 @@ origineel_datum: "2026-12-26"
 
 ## First decide whether you need a fire
 
-A fire costs time, wood and attention, and it can turn into a blaze. Make one only if it solves something: warming up, boiling water, drying wet clothes or being seen. Dry clothing, shelter and insulation from the ground often help sooner. See [Surviving outdoors](/en/app/gids/buiten-overleven/).
+A fire costs time, wood and attention, and it can turn into a blaze. Make one only if it solves something: warming up, boiling water, drying wet clothes or being seen. Dry clothing, protection from wind and rain and insulation from the ground often help sooner. See [Surviving outdoors](/en/app/gids/buiten-overleven/).
 
 - **Rules.** In Flanders, fire is forbidden in forests and nature reserves, and minimum distances apply nearby. You need the owner's permission. The distances and the fire danger codes are in [Surviving outdoors](/en/app/gids/buiten-overleven/). Elsewhere, always find out first what applies.
 - **Drought and wind.** In a long drought or strong wind, make no open fire, even where it is normally allowed.
-- **Never indoors.** Do not make an open fire or use a barbecue or charcoal in a house, garage, tent, car or closed shelter. You cannot see or smell carbon monoxide, and it can knock you out without warning. Headache, drowsiness or nausea near a fire: get outside at once. See [Poisoning and CO](/en/app/eerste-hulp/12-vergiftiging-en-co/).
+- **Never indoors.** Do not make an open fire or use a barbecue or charcoal in a house, garage, tent, car or closed hut. You cannot see or smell carbon monoxide, and it can knock you out without warning. Headache, drowsiness or nausea near a fire: get outside at once. See [Poisoning and CO](/en/app/eerste-hulp/12-vergiftiging-en-co/).
 
 Source: [Vlaanderen.be: Making fire in or near a nature area](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/vuur-maken-in-of-nabij-een-natuurgebied-kampvuur-kookvuur-fakkeltocht) · [National Park Service: Campfires](https://www.nps.gov/articles/campfires.htm) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -133,7 +133,7 @@ Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-
 4. Take three times as much kindling as in dry weather.
 5. Build a tepee and keep the fire small and hot at first. Dry the next wood beside it.
 
-If it does not work after a few attempts, stop before your matches are used up and your hands are cold. See to shelter and dry clothing first, and dry tinder against your body in the meantime.
+If it does not work after a few attempts, stop before your matches are used up and your hands are cold. See to protection from wind and rain and dry clothing first, and dry tinder against your body in the meantime.
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

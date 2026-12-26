@@ -139,7 +139,7 @@ Bron: [US National Weather Service: Caught in a Winter Storm](https://www.weathe
 
 **Lucht.** Elk gesloten onderkomen heeft twee openingen nodig: een lage waar lucht binnenkomt en een hoge waar ze weg kan. Dat voorkomt ook dat alles nat wordt van condens. Doof elke vlam voor je gaat slapen. Hoofdpijn, sufheid of misselijkheid: meteen naar buiten, ook als het koud is.
 
-**Vuur erbij.** Alleen voor een open afdak, op ongeveer 1 m van de rand, en nooit onder een kunststof zeil. Zie [Vuur maken](/app/gids/vuur-maken/).
+**Vuur erbij.** Alleen buiten, voor de open kant, en nooit onder een kunststof zeil: vonken smelten er gaten in en het kan vlam vatten. De afstanden staan in [Vuur maken](/app/gids/vuur-maken/).
 
 Bron: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

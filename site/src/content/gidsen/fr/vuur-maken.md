@@ -20,11 +20,11 @@ origineel_datum: "2026-12-26"
 
 ## Décider d'abord si vous avez besoin d'un feu
 
-Un feu demande du temps, du bois et de l'attention, et il peut devenir un incendie. N'en faites un que s'il résout un problème : vous réchauffer, faire bouillir de l'eau, sécher des vêtements ou être vu. Des vêtements secs, un abri et une isolation du sol aident souvent plus vite. Voyez [Survivre dans la nature](/fr/app/gids/buiten-overleven/).
+Un feu demande du temps, du bois et de l'attention, et il peut devenir un incendie. N'en faites un que s'il résout un problème : vous réchauffer, faire bouillir de l'eau, sécher des vêtements ou être vu. Des vêtements secs, une protection contre le vent et la pluie et une isolation du sol aident souvent plus vite. Voyez [Survivre dans la nature](/fr/app/gids/buiten-overleven/).
 
 - **Règles.** En Flandre, le feu est interdit dans les forêts et les réserves naturelles, et des distances s'appliquent aussi à proximité. Il vous faut l'accord du propriétaire. Les distances et les codes de danger d'incendie figurent dans [Survivre dans la nature](/fr/app/gids/buiten-overleven/). Ailleurs, renseignez-vous toujours d'abord sur ce qui s'applique.
 - **Sécheresse et vent.** Par longue sécheresse ou vent fort, ne faites pas de feu ouvert, même là où c'est normalement permis.
-- **Jamais à l'intérieur.** Ne faites pas de feu ouvert et n'utilisez ni barbecue ni charbon de bois dans une maison, un garage, une tente, une voiture ou un abri fermé. Le monoxyde de carbone ne se voit pas et ne se sent pas, et il peut vous faire perdre connaissance sans avertissement. Mal de tête, somnolence ou nausée près d'un feu : sortez immédiatement. Voyez [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
+- **Jamais à l'intérieur.** Ne faites pas de feu ouvert et n'utilisez ni barbecue ni charbon de bois dans une maison, un garage, une tente, une voiture ou une hutte fermée. Le monoxyde de carbone ne se voit pas et ne se sent pas, et il peut vous faire perdre connaissance sans avertissement. Mal de tête, somnolence ou nausée près d'un feu : sortez immédiatement. Voyez [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
 
 Source : [Vlaanderen.be : Faire du feu dans ou à proximité d'une zone naturelle](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur/vuur-maken-in-of-nabij-een-natuurgebied-kampvuur-kookvuur-fakkeltocht) · [National Park Service: Campfires](https://www.nps.gov/articles/campfires.htm) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 
@@ -133,7 +133,7 @@ Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp
 4. Prenez trois fois plus de petit bois que par temps sec.
 5. Montez un tipi et gardez d'abord le feu petit et vif. Séchez le bois suivant à côté.
 
-Si cela ne marche pas après quelques essais, arrêtez avant d'avoir épuisé vos allumettes et d'avoir les mains froides. Assurez d'abord un abri et des vêtements secs, et séchez pendant ce temps de l'amadou contre votre corps.
+Si cela ne marche pas après quelques essais, arrêtez avant d'avoir épuisé vos allumettes et d'avoir les mains froides. Assurez d'abord un endroit sans vent ni pluie et des vêtements secs, et séchez pendant ce temps de l'amadou contre votre corps.
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

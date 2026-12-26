@@ -81,7 +81,7 @@ Ook in de kou heb je 2 tot 3 liter vocht per dag nodig. Donkergele urine in de s
 2. Neem alleen witte sneeuw, weg van wegen, daken en dieren.
 3. Doe eerst een **bodempje water** in de pot. Droge sneeuw kan aanbranden en smelt trager.
 4. Voeg telkens een beetje sneeuw toe en roer.
-5. Laat het water een volle minuut koken. Sneeuw is niet zuiverder dan de plek waar ze ligt. Andere methodes staan in [Water](/app/gids/water/).
+5. Laat het water minstens 5 minuten koken. Sneeuw is niet zuiverder dan de plek waar ze ligt. Andere methodes staan in [Water](/app/gids/water/).
 
 **Zonder brander**
 

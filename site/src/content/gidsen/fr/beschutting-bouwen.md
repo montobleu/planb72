@@ -141,7 +141,7 @@ Source : [US National Weather Service: Caught in a Winter Storm](https://www.wea
 
 **Air.** Tout abri fermé a besoin de deux ouvertures : une basse par où l'air entre et une haute par où il sort. Cela évite aussi que la condensation mouille tout. Éteignez toute flamme avant de dormir. Mal de tête, somnolence ou nausée : sortez immédiatement, même s'il fait froid.
 
-**Avec un feu.** Seulement devant un abri ouvert, à environ 1 m du bord, et jamais sous une bâche synthétique. Voyez [Faire un feu](/fr/app/gids/vuur-maken/).
+**Avec un feu.** Seulement dehors, devant le côté ouvert, et jamais sous une bâche synthétique : les étincelles y font des trous et elle peut prendre feu. Les distances figurent dans [Faire un feu](/fr/app/gids/vuur-maken/).
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
 

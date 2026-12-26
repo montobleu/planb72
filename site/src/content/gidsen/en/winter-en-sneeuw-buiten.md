@@ -83,7 +83,7 @@ In the cold, too, you need 2 to 3 litres of fluid a day. Dark yellow urine in th
 2. Take only white snow, away from roads, roofs and animals.
 3. First put a **little water** in the pan. Dry snow can scorch and melts more slowly.
 4. Add snow a little at a time and stir.
-5. Let the water boil for a full minute. Snow is no cleaner than the place where it lies. Other methods are in [Water](/en/app/gids/water/).
+5. Let the water boil for at least 5 minutes. Snow is no cleaner than the place where it lies. Other methods are in [Water](/en/app/gids/water/).
 
 **Without a stove**
 

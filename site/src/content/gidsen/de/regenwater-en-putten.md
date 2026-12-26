@@ -45,7 +45,7 @@ Wasser vom Himmel, aus einem Brunnen oder Bach ist kein Trinkwasser, bis Sie es 
 | Quelle, Bach, Teich | Putzen, Toilette | Filtern und abkochen |
 | Wasser, das nach Kraftstoff oder Chemikalien riecht oder eine fremde Farbe hat | Nichts | Nie |
 
-**Abkochen tötet Krankheitserreger, entfernt aber keinen Kraftstoff, keine Pestizide, kein Nitrat und keine Schwermetalle.** Alle Wege, Wasser aufzubereiten, stehen in [Wasser](/de/app/gids/water/).
+**Mindestens 5 Minuten abkochen tötet Krankheitserreger, entfernt aber keinen Kraftstoff, keine Pestizide, kein Nitrat und keine Schwermetalle.** Alle Wege, Wasser aufzubereiten, stehen in [Wasser](/de/app/gids/water/).
 
 Geben Sie Wasser, dem Sie nicht trauen, nie Babys, Schwangeren und Kranken, solange es noch Flaschenwasser gibt. Sie werden davon am schnellsten krank.
 

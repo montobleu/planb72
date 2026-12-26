@@ -52,7 +52,7 @@ Bron: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-
 
 **Bergop** neem je korte passen en zet je je hele voet neer. Ga op een steile helling schuin heen en weer. **Bergaf** hou je je rug recht en je knieën licht gebogen. Stap over takken en stenen heen, niet erop.
 
-Wissel van tempo noch van volgorde om iemand op te jagen. Een groep die uit elkaar valt, verliest mensen. Tel bij elke stop.
+Verander het tempo of de volgorde niet om iemand op te jagen. Een groep die uit elkaar valt, verliest mensen. Tel bij elke stop.
 
 Bron: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 

@@ -189,7 +189,7 @@ Source : [US Army TC 3-97.61 Military Mountaineering](https://archive.org/detail
 
 ## Relier des perches : le brêlage carré
 
-Pour une table, un cadre de portage ou l'ossature d'un abri. Comptez de 3 à 5 m de cordon.
+Pour une table, un cadre de portage ou l'ossature d'une hutte. Comptez de 3 à 5 m de cordon.
 
 1. Faites un nœud de cabestan autour de la perche verticale, juste sous l'endroit où viendra la traverse.
 2. Passez le cordon devant la traverse, derrière la perche verticale, de nouveau devant la traverse et derrière la verticale. Faites-le trois à quatre fois, serré et bien rangé.
@@ -219,7 +219,7 @@ Source : [US Army FM 5-125 Rigging Techniques](https://archive.org/details/Riggi
 - **Les chocs** pèsent bien plus qu'un poids immobile. Ne laissez jamais une charge tomber dans une corde.
 - **Les arêtes vives** coupent une corde tendue. Glissez dessous un chiffon ou une veste.
 - **Contrôlez :** ouvrez la corde et regardez entre les torons. Poudre, fibres cassées, zones aplaties, parties dures ou fondues, odeur de moisi : écartez la corde ou coupez la partie abîmée.
-- **Rangez** au sec, à l'abri du soleil, suspendue, loin de l'acide de batterie, de l'huile et du carburant. Laissez d'abord dégeler une corde gelée. Rincez la boue et le sable à l'eau.
+- **Rangez** au sec, loin du soleil, suspendue, loin de l'acide de batterie, de l'huile et du carburant. Laissez d'abord dégeler une corde gelée. Rincez la boue et le sable à l'eau.
 - Détendez un peu une corde en fibre naturelle avant la pluie : elle rétrécit et arrache sinon les sardines.
 
 Source : [US Army FM 5-125 Rigging Techniques](https://archive.org/details/RiggingTechniquesProceduresAndApplicationsFM51252001) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/military-mountaineering-tc-3-97.61)

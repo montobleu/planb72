@@ -45,7 +45,7 @@ Water from the sky, a well or a stream is not drinking water until you have trea
 | Spring, stream, pond | Cleaning, toilet | Filter and boil |
 | Water that smells of fuel or chemicals, or has a strange colour | Nothing | Never |
 
-**Boiling kills germs, but does not remove fuel, pesticides, nitrate or heavy metals.** All the ways to purify water are in [Water](/en/app/gids/water/).
+**Boiling for at least 5 minutes kills germs, but does not remove fuel, pesticides, nitrate or heavy metals.** All the ways to purify water are in [Water](/en/app/gids/water/).
 
 Never give water you do not trust to babies, pregnant women or sick people while there is still bottled water. They fall ill from it soonest.
 

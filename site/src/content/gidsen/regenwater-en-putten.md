@@ -43,7 +43,7 @@ Water uit de lucht, een put of een beek is geen drinkwater tot je het behandeld 
 | Bron, beek, vijver | Schoonmaken, toilet | Filteren en koken |
 | Water dat naar brandstof of chemische stoffen ruikt, of met een vreemde kleur | Niets | Nooit |
 
-**Koken doodt ziektekiemen, maar haalt geen brandstof, pesticiden, nitraat of zware metalen weg.** Alle manieren om water te zuiveren staan in [Water](/app/gids/water/).
+**Minstens 5 minuten koken doodt ziektekiemen, maar haalt geen brandstof, pesticiden, nitraat of zware metalen weg.** Alle manieren om water te zuiveren staan in [Water](/app/gids/water/).
 
 Geef water dat je niet vertrouwt nooit aan baby's, zwangere vrouwen en zieken als er nog flessenwater is. Zij worden er het snelst ziek van.
 
