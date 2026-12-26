@@ -243,8 +243,11 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
     if (stap === interval && kaart.getSource('pb72-lijnen')) return;
     interval = stap;
     const tegels = [`pb72lijnen://${stap}/{z}/{x}/{y}`];
-    const s = kaart.getSource('pb72-lijnen') as maplibregl.VectorTileSource | undefined;
-    if (s) { s.setTiles(tegels); return; }
+    // Opnieuw maken en niet setTiles: dan blijven de lijnen van het vorige interval staan.
+    if (kaart.getSource('pb72-lijnen')) {
+      for (const id of ['pb72-lijn', 'pb72-lijn-tekst']) if (kaart.getLayer(id)) kaart.removeLayer(id);
+      kaart.removeSource('pb72-lijnen');
+    }
     kaart.addSource('pb72-lijnen', { type: 'vector', tiles: tegels, minzoom: 7, maxzoom: 15, attribution: o.attributie.hoogte });
     const opBeeld = stand.modus !== 'kaart';
     erbij({
