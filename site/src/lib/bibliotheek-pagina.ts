@@ -455,8 +455,11 @@ function bericht(kop: string, uitleg: string, ...extra: Node[]) {
 }
 
 let beurt = 0;
+/** Tijdens het wisselen krimpt de pagina en verspringt ze: die plaats hoort bij geen enkel artikel. */
+let wisselt = false;
 async function toonPlek(plek: Plek) {
   const ik = ++beurt;
+  wisselt = true;
   $('bib-stap').textContent = '';
   const wacht = setTimeout(() => { if (ik === beurt) $('bib-stap').textContent = tl.laden; }, 250);
   try {
@@ -532,6 +535,7 @@ async function toonPlek(plek: Plek) {
       $('bib-stap').textContent = '';
       bladwijzerknop();
       naarPlaats(plek);
+      wisselt = false;
     }
   }
 }
@@ -621,6 +625,7 @@ async function route() {
   $('bib-lezer').hidden = !plek;
   if (plek) return toonPlek(plek);
   beurt++;
+  wisselt = false;
   maakLeeg();
   huidig = null;
   document.title = `${t.titel} · PlanB72`;
@@ -630,7 +635,7 @@ async function route() {
 
 export async function startBibliotheek() {
   history.scrollRestoration = 'manual';
-  addEventListener('scroll', () => plaatsen.set(stapNr, scrollY), { passive: true });
+  addEventListener('scroll', () => { if (!wisselt) plaatsen.set(stapNr, scrollY); }, { passive: true });
   letters();
 
   $('bib-taal').addEventListener('change', teken);
