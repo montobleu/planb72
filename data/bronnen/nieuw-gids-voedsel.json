@@ -1335,12 +1335,252 @@
     ]
   },
   {
+    "id": "gv-who-emro-ors",
+    "naam": "WHO EMRO: Acute diarrhoeal diseases in complex emergencies",
+    "eigenaar": "WHO",
+    "url": "https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-msf-plan-a",
+    "naam": "MSF: Plan A, rehydration (WHO)",
+    "eigenaar": "Artsen Zonder Grenzen",
+    "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-diarree",
+    "naam": "WHO: Diarrhoeal disease",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-cholera",
+    "naam": "WHO: Cholera",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cholera",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-mazelen",
+    "naam": "WHO: Measles",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-who-tyfus",
+    "naam": "WHO: Typhoid",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid",
+    "soort": "pagina",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-griep",
+    "naam": "Gezondheid en Wetenschap: Griep",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/griep",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-gw-doorligwonden",
+    "naam": "Gezondheid en Wetenschap: Voorkomen van doorligwonden",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/voorkomen-van-doorligwonden",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-uzl-decubitus",
+    "naam": "UZ Leuven: Decubituspreventie",
+    "eigenaar": "UZ Leuven",
+    "url": "https://www.uzleuven.be/nl/media/cf30172b-7cf8-46ec-8dc7-3a0cd48d46b0/decubituspreventie.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-doorligwonden",
+    "naam": "NHS: Pressure ulcers",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/conditions/pressure-ulcers/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-optrekken",
+    "naam": "MedlinePlus: Pulling a patient up in bed",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000429.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-wassen",
+    "naam": "MedlinePlus: Bathing a patient in bed",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000427.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-mlp-waarden",
+    "naam": "MedlinePlus: Vital signs",
+    "eigenaar": "National Library of Medicine",
+    "url": "https://medlineplus.gov/ency/article/002341.htm",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
     "id": "gv-gw-koorts",
     "naam": "Gezondheid en Wetenschap: Koorts bij een kind",
     "eigenaar": "Gezondheid en Wetenschap",
     "url": "https://www.gezondheidenwetenschap.be/richtlijnen/koorts-bij-een-kind",
     "soort": "pagina",
     "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-ou-ademhaling",
+    "naam": "Open University: Assess and classify the sick child",
+    "eigenaar": "The Open University",
+    "url": "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=248&section=1.3",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-sepsis",
+    "naam": "NHS: Sepsis",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/conditions/sepsis/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-eten",
+    "naam": "South Tees NHS: Feeding safely",
+    "eigenaar": "South Tees Hospitals NHS",
+    "url": "https://www.southtees.nhs.uk/staff-area/resources/feeding-safely-routines-for-care-home-residents/",
+    "soort": "pagina",
+    "land": "GB",
     "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
     "toestemming": "na te zien",
     "route": "nazicht",
@@ -1478,6 +1718,66 @@
     "land": "US",
     "licentie": "publiek domein (Amerikaanse federale overheid)",
     "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-ziek",
+    "naam": "CDC: Preventing Spread of Respiratory Viruses When You're Sick",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-cdc-noro",
+    "naam": "CDC: How to Prevent Norovirus",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/norovirus/prevention/index.html",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-uitdroging",
+    "naam": "NHS: Dehydration",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/conditions/dehydration/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-hesperian-onderzoek",
+    "naam": "Hesperian: How to Examine a Sick Person",
+    "eigenaar": "Hesperian Health Guides",
+    "url": "https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2024/en_wtnd_2024_03.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
     "route": "nazicht",
     "frequentie": "wekelijks",
     "gebruikt_in": [
