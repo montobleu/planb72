@@ -1,9 +1,10 @@
 // node --test tests/vraag.test.ts   (de meting op de evaluatieset vraagt eerst `npm run build`)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { afstand, splits, stam, woorden } from '../src/lib/vraag/taal.ts';
-import { acutePaginas, isGevoelig, leesIndex, maakIndex, zoek } from '../src/lib/vraag/index.ts';
+import { acutePaginas, isGevoelig, leesIndex, maakIndex, zoek, type Uitslag } from '../src/lib/vraag/index.ts';
+import { getallen, keur, magSamenvatten } from '../src/lib/vraag/controle.ts';
 
 test('woorden: accenten, apostrof, getallen', () => {
   assert.deepEqual(woorden("L'eau du café à 1,5 km"), ['l', 'eau', 'du', 'cafe', 'a', '1,5', 'km']);
@@ -62,6 +63,51 @@ test('index: bouwen, lezen en zoeken geven dezelfde plaatsen terug', () => {
   assert.equal(zoek(ix, 'kaarzen').treffers[0].pagina.pad, 'gids/licht');
   assert.equal(zoek(ix, 'voetbaluitslagen').sterk, false);
   assert.equal(zoek(ix, '').treffers.length, 0);
+});
+
+test('laag 2: getallen met eenheid', () => {
+  assert.deepEqual(getallen('1.500 watt, twee liter, 4,0 °C en 12:30', 'nl'), [
+    { getal: '1500', eenheid: 'w' }, { getal: '2', eenheid: 'l' }, { getal: '4', eenheid: 'graden' }, { getal: '12', eenheid: '' }, { getal: '30', eenheid: '' }]);
+});
+
+test('laag 2: de controle houdt onderbouwde zinnen en weert de rest', () => {
+  const stukken = [{ titel: 'Drinkwater', kop: 'Hoeveel', tekst: 'Reken op 3 liter water per persoon per dag. Bewaar het water koel en donker.' }, { titel: 'Kaarsen', kop: 'Veilig', tekst: 'Laat kaarsen nooit onbewaakt branden. Zet ze op een vuurvast oppervlak.' }];
+  const reden = (a: string) => { const o = keur(a, stukken, 'nl'); return o.goed ? 'goed' : o.reden; };
+  assert.equal(reden('Reken op 3 liter water per persoon per dag [1]. Laat kaarsen nooit onbewaakt branden [2].'), 'goed');
+  assert.equal(reden('Reken op drie liter water per persoon [1].'), 'goed');
+  assert.match(reden('Voor 4 personen is dat 12 liter water per dag [1].'), /getal/);
+  assert.match(reden('Reken op 3 dagen water per persoon [1].'), /getal/); // juiste getal, verkeerde eenheid
+  assert.match(reden('Reken op 3 liter water per persoon per dag [2].'), /getal/); // verkeerde passage
+  assert.match(reden('Bewaar het water koel en donker.'), /zonder verwijzing/);
+  assert.match(reden('Bewaar het water koel [1]. Het blijft dan goed'), /zonder verwijzing/);
+  assert.match(reden('Bewaar het water koel [7].'), /bestaat niet/);
+  assert.match(reden('Bewaar het water koel [1]. Bewaar het water koel [1].'), /herhaling/);
+  assert.match(reden('Koop filters bij een speciaalzaak voordat de crisis begint [1].'), /woorden/);
+  assert.match(reden('NIET GEVONDEN'), /niet gevonden/);
+  assert.match(reden('Neem bij koorts een pil met water [1].'), /gevoelig/);
+  // Bekende grens, vastgelegd zodat niemand op de controle alleen vertrouwt: een omgekeerde betekenis met de juiste woorden komt erdoor.
+  assert.equal(reden('Laat kaarsen onbewaakt branden op een vuurvast oppervlak [2].'), 'goed');
+});
+
+test('laag 2: nooit bij acute of gevoelige onderwerpen', () => {
+  const u = (vrij: boolean, sterk = true) => ({ sterk, treffers: [{ pagina: { pad: 'gids/x', titel: 'X', vrij } }, { pagina: { pad: 'gids/y', titel: 'Y', vrij: true } }] }) as unknown as Uitslag;
+  const water = [{ titel: 'Warmte', kop: 'Kleding', tekst: 'Draag lagen.' }, { titel: 'Warmte', kop: 'Kamer', tekst: 'Kies een kamer.' }];
+  assert.deepEqual(magSamenvatten('hoe blijf ik warm', 'nl', u(true), water), [0, 1]);
+  assert.equal(magSamenvatten('hoe blijf ik warm', 'nl', u(false), water), null);
+  assert.equal(magSamenvatten('hoe blijf ik warm', 'nl', u(true, false), water), null);
+  assert.equal(magSamenvatten('hij is bewusteloos', 'nl', u(true), water), null);
+  assert.equal(magSamenvatten('is deze paddenstoel eetbaar', 'nl', u(true), water), null);
+  assert.equal(magSamenvatten('hoe blijf ik warm', 'nl', u(true), [{ ...water[0], tekst: 'Pas op voor koolmonoxide.' }, water[1]]), null);
+});
+
+test('acuut: eerst het begin van de handelingen', { skip: !existsSync('dist/app/vraag/index.bin') && 'eerst npm run build' }, () => {
+  for (const [taal, vraag, pagina, kop] of [['nl', 'hij bloedt heel hard', '03-', 'Wat doen'], ['fr', 'elle saigne beaucoup', '03-', 'Que faire'], ['de', 'starke Blutung am Arm', '03-', 'Was tun'], ['en', 'heavy bleeding from the arm', '03-', 'What to do'], ['nl', 'mijn vrouw is bewusteloos', '05-', 'Wat doen']] as const) {
+    const ix = leesIndex(new Uint8Array(readFileSync(`dist/${taal === 'nl' ? '' : `${taal}/`}app/vraag/index.bin`)));
+    const eerste = zoek(ix, vraag).treffers[0];
+    assert.ok(eerste.pagina.pad.startsWith(`eerste-hulp/${pagina}`), `${vraag}: ${eerste.pagina.pad}`);
+    const begin = ix.passages.find((x) => ix.paginas[x.pagina] === eerste.pagina && x.kop.startsWith(kop));
+    assert.deepEqual(eerste.passage, begin, vraag);
+  }
 });
 
 test('evaluatieset: top 3 minstens 90 % per taal', { skip: !existsSync('dist/app/gids') && 'eerst npm run build' }, async () => {

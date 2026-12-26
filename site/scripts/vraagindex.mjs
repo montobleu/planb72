@@ -56,11 +56,14 @@ function passagesVan(blokken, pagina) {
     if (!tekst) return;
     const n = tekst.split(' ').length;
     // Een inleidend zinnetje ("Zo doe je het:") blijft bij de lijst die erop volgt.
-    if (nu && nu.woorden + n > WOORDEN_PER_PASSAGE && !/:$/.test(nu.tekst)) sluit();
+    // Een tabel blijft bij de tekst die haar kolommen uitlegt.
+    const tabel = !!zoek(b, (x) => isEl(x, 'table'));
+    if (nu && nu.woorden + n > WOORDEN_PER_PASSAGE && !/:$/.test(nu.tekst) && (!tabel || nu.tabel)) sluit();
     if (!nu) nu = { pagina, anker, kop, begin: i, aantal: 0, tekst: '', woorden: 0 };
     nu.aantal = i - nu.begin + 1;
     nu.tekst = net(`${nu.tekst} ${tekst}`);
     nu.woorden += n;
+    nu.tabel ||= tabel;
     // De eerste stappen van een scenario zijn een passage op zich.
     if (klassen(b).includes('eerste-stappen')) sluit();
   });

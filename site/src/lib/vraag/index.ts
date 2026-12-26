@@ -347,8 +347,9 @@ export function zoek(ix: VraagIndex, vraag: string, aantal = 6): Uitslag {
     const p = ix.paginas.findIndex((x) => x.pad === acuut[0]);
     const doen = (i: number) => ix.passages[i].pagina === p && (acuut[0].startsWith('wat-nu/') ? !ix.passages[i].anker : ix.passages[i].kop.startsWith(WAT_DOEN[ix.taal]));
     const alle = ix.passages.map((_, i) => i).filter(doen);
+    // Altijd het begin van de handelingen, ook als een later stuk beter scoort: eerst druk zetten, dan pas een knelverband.
     // Bij Wat nu de laatste zonder kop: na de inleiding komen de eerste stappen.
-    const i = acuut[0].startsWith('wat-nu/') ? alle.at(-1) : (rang.find(doen) ?? alle[0]);
+    const i = acuut[0].startsWith('wat-nu/') ? alle.at(-1) : alle[0];
     if (i !== undefined) {
       score[i] = Math.max(score[i], (score[rang[0]] ?? 0) + 0.01);
       rang.splice(0, rang.length, i, ...rang.filter((r) => r !== i));

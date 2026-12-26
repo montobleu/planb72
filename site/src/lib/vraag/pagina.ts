@@ -132,8 +132,15 @@ async function beantwoord(vraag: string) {
     }
     status.textContent = t.nietGevonden;
   }
+  // De voorbeelden zijn niet meer nodig en duwen op een telefoon het antwoord uit beeld.
+  document.getElementById('voorbeelden')!.hidden = true;
   doel.replaceChildren(nieuw);
   if (u.sterk) kortIn(doel);
+  // Op een aanraakscherm het toetsenbord sluiten, anders bedekt het het antwoord.
+  if (matchMedia('(pointer: coarse)').matches) document.getElementById('vraag')!.blur();
+  status.scrollIntoView({ block: 'nearest' });
+  const eerste = doel.firstElementChild!;
+  if (eerste.getBoundingClientRect().top > innerHeight * 0.6) status.scrollIntoView({ block: 'start' });
 }
 
 export function startVraag() {
