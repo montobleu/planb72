@@ -621,7 +621,7 @@
     "eigenaar": "FEMA",
     "url": "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf",
     "land": "US",
-    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting, 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting, 28-slachtoffer-verplaatsen, 29-meerdere-slachtoffers, 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pdf",
@@ -637,7 +637,7 @@
     "eigenaar": "Rode Kruis Tervuren",
     "url": "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen, 29-meerdere-slachtoffers. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pdf",
@@ -670,5 +670,101 @@
     "url": "https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf",
     "land": "DE",
     "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-nhs-tst",
+    "naam": "NHS England: Ten Second Triage, non-clinical responders",
+    "eigenaar": "NHS England",
+    "url": "https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf",
+    "land": "GB",
+    "opmerking": "Gebruikt in eerstehulp: 29-meerdere-slachtoffers. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-verplettering",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Verplettering",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-crush",
+    "naam": "CDC (ACEP): Crush injury and crush syndrome",
+    "eigenaar": "CDC (ACEP)",
+    "url": "https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-blast",
+    "naam": "CDC: Blast injuries, essential facts",
+    "eigenaar": "CDC",
+    "url": "https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-psychose",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Psychose",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 31-eerste-hulp-bij-psychische-nood. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-agressie",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Agressief gedrag",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 31-eerste-hulp-bij-psychische-nood. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
   }
 ]
