@@ -25,7 +25,7 @@ type Tekst = {
   geenRuimte: (nodig: string, vrij: string) => string; nietBlijvend: string; geenOpslag: string;
   fouten: Record<Foutcode, string>;
   zimFouten: Record<'geen-zim' | 'afgekapt' | 'versie' | 'beschadigd' | 'weg', string>;
-  verwijderVraag: (naam: string) => string; verwijderUitleg: (grootte: string) => string; behouden: string;
+  verwijderVraag: (naam: string) => string; komtVrij: (grootte: string) => string; alleenOnline: string; behouden: string;
   lezer: {
     alle: string; terug: string; vooruit: string; hoofdpagina: string; willekeurig: string;
     zoek: string; zoekIn: (naam: string) => string; geen: string; aantal: (n: number) => string; bezig: string; synoniem: (titel: string) => string;
@@ -91,7 +91,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
       'geen-zim': 'Dit is geen ZIM-bestand.', afgekapt: 'Het bestand is niet volledig. Bij een geknipt bestand kies je alle delen tegelijk.',
       versie: 'Deze soort ZIM-bestand wordt niet ondersteund.', beschadigd: 'Het bestand is beschadigd of niet leesbaar.', weg: 'Het bestand is niet meer bereikbaar. Zit de USB-stick er nog in? Kies het bestand opnieuw.',
     },
-    verwijderVraag: (n) => `${n} verwijderen?`, verwijderUitleg: (g) => `Er komt ${g} vrij. Opnieuw downloaden kan alleen met internet.`, behouden: 'Behouden',
+    verwijderVraag: (n) => `${n} verwijderen?`, komtVrij: (g) => `Er komt ${g} vrij.`, alleenOnline: 'Opnieuw downloaden kan alleen met internet.', behouden: 'Behouden',
     lezer: {
       alle: 'Alle naslagwerken', terug: 'Terug', vooruit: 'Vooruit', hoofdpagina: 'Hoofdpagina', willekeurig: 'Willekeurig artikel',
       zoek: 'Zoek een titel', zoekIn: (n) => `Zoek een titel in ${n}`, geen: 'Geen titel gevonden. Probeer een ander of korter woord. De tekst van de artikels wordt niet doorzocht.', aantal: (n) => (n === 1 ? '1 titel' : `${n} titels`), bezig: 'Zoeken', synoniem: (t) => `zie ${t}`,
@@ -156,7 +156,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
       'geen-zim': 'Ce n’est pas un fichier ZIM.', afgekapt: 'Le fichier est incomplet. Pour un fichier découpé, choisissez toutes les parties en même temps.',
       versie: 'Ce type de fichier ZIM n’est pas pris en charge.', beschadigd: 'Le fichier est endommagé ou illisible.', weg: 'Le fichier n’est plus accessible. La clé USB est-elle toujours branchée ? Choisissez à nouveau le fichier.',
     },
-    verwijderVraag: (n) => `Supprimer ${n} ?`, verwijderUitleg: (g) => `Cela libère ${g}. Un nouveau téléchargement n’est possible qu’avec internet.`, behouden: 'Conserver',
+    verwijderVraag: (n) => `Supprimer ${n} ?`, komtVrij: (g) => `Cela libère ${g}.`, alleenOnline: 'Un nouveau téléchargement n’est possible qu’avec internet.', behouden: 'Conserver',
     lezer: {
       alle: 'Tous les ouvrages', terug: 'Précédent', vooruit: 'Suivant', hoofdpagina: 'Page d’accueil', willekeurig: 'Article au hasard',
       zoek: 'Chercher un titre', zoekIn: (n) => `Chercher un titre dans ${n}`, geen: 'Aucun titre trouvé. Essayez un autre mot ou un mot plus court. La recherche ne porte pas sur le texte des articles.', aantal: (n) => (n === 1 ? '1 titre' : `${n} titres`), bezig: 'Recherche', synoniem: (t) => `voir ${t}`,
@@ -221,7 +221,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
       'geen-zim': 'Das ist keine ZIM-Datei.', afgekapt: 'Die Datei ist unvollständig. Wählen Sie bei einer geteilten Datei alle Teile gleichzeitig.',
       versie: 'Diese Art von ZIM-Datei wird nicht unterstützt.', beschadigd: 'Die Datei ist beschädigt oder nicht lesbar.', weg: 'Die Datei ist nicht mehr erreichbar. Steckt der USB-Stick noch? Wählen Sie die Datei erneut.',
     },
-    verwijderVraag: (n) => `${n} löschen?`, verwijderUitleg: (g) => `Dadurch werden ${g} frei. Erneut herunterladen können Sie nur mit Internet.`, behouden: 'Behalten',
+    verwijderVraag: (n) => `${n} löschen?`, komtVrij: (g) => `Dadurch werden ${g} frei.`, alleenOnline: 'Erneut herunterladen können Sie nur mit Internet.', behouden: 'Behalten',
     lezer: {
       alle: 'Alle Nachschlagewerke', terug: 'Zurück', vooruit: 'Vor', hoofdpagina: 'Hauptseite', willekeurig: 'Zufälliger Artikel',
       zoek: 'Titel suchen', zoekIn: (n) => `Titel suchen in ${n}`, geen: 'Kein Titel gefunden. Versuchen Sie ein anderes oder kürzeres Wort. Der Text der Artikel wird nicht durchsucht.', aantal: (n) => `${n} Titel`, bezig: 'Suche läuft', synoniem: (t) => `siehe ${t}`,
@@ -286,7 +286,7 @@ export const BIBLIOTHEEK: Record<Taal, Tekst> = {
       'geen-zim': 'This is not a ZIM file.', afgekapt: 'The file is incomplete. For a split file, choose all parts at once.',
       versie: 'This kind of ZIM file is not supported.', beschadigd: 'The file is damaged or cannot be read.', weg: 'The file can no longer be reached. Is the USB stick still plugged in? Choose the file again.',
     },
-    verwijderVraag: (n) => `Delete ${n}?`, verwijderUitleg: (g) => `This frees ${g}. You can only download it again with internet.`, behouden: 'Keep',
+    verwijderVraag: (n) => `Delete ${n}?`, komtVrij: (g) => `This frees ${g}.`, alleenOnline: 'You can only download it again with internet.', behouden: 'Keep',
     lezer: {
       alle: 'All reference works', terug: 'Back', vooruit: 'Forward', hoofdpagina: 'Main page', willekeurig: 'Random article',
       zoek: 'Search for a title', zoekIn: (n) => `Search for a title in ${n}`, geen: 'No title found. Try another or a shorter word. The text of the articles is not searched.', aantal: (n) => (n === 1 ? '1 title' : `${n} titles`), bezig: 'Searching', synoniem: (t) => `see ${t}`,

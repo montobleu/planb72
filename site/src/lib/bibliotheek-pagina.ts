@@ -363,7 +363,7 @@ async function annuleer(id: string) {
 async function vraagVerwijder(s: Staat, naam: string) {
   const d = $<HTMLDialogElement>('bib-verwijder');
   d.querySelector('h1')!.textContent = t.verwijderVraag(naam);
-  d.querySelector('p')!.textContent = t.verwijderUitleg(grootte(s.bytes));
+  d.querySelector('p')!.textContent = [t.komtVrij(grootte(s.bytes)), pakketVan(s.pakket) ? t.alleenOnline : ''].join(' ');
   d.returnValue = '';
   d.addEventListener('close', async () => {
     if (d.returnValue !== 'ja') return;
