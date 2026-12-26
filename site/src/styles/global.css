@@ -216,6 +216,10 @@ main > p, main > ul, main > ol, main > dl, main section > p, .lead { max-width: 
 }
 /* Titels naast elkaar op één lijn, ook als de uitleg niet even lang is. */
 @media (min-width: 640px) { .tegel:has(> .klein) { align-content: start; padding-block: 14px; } }
+/* Begin hier: de ingang bij een lange uitval, boven de twaalf behoeften. */
+.begin { display: grid; gap: 2px; margin-block: 12px; padding: 16px 20px; border-radius: var(--radius-groot); background: var(--merk); color: var(--merk-tekst); text-decoration: none; }
+.begin strong { font-size: 1.1rem; }
+.begin:hover { text-decoration: underline; }
 /* Vier vaste kolommen op een breed scherm (startscherm). */
 @media (min-width: 1000px) { .raster.vier { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* Korte namen zonder uitleg: ook op een telefoon twee naast elkaar. */

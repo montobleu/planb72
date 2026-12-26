@@ -10,8 +10,3 @@ const t = BEHOEFTE[taal];
 <div class="raster kort">
   {BEHOEFTE_IDS.map((id) => <a class="tegel" href={pad(taal, `/app/nodig/${id}/`)}><strong>{t.items[id][0]}</strong></a>)}
 </div>
-<style>
-  .begin { display: grid; gap: 2px; margin-block: 12px; padding: 16px 20px; border-radius: var(--radius-groot); background: var(--merk); color: var(--merk-tekst); text-decoration: none; }
-  .begin strong { font-size: 1.1rem; }
-  .begin:hover { text-decoration: underline; }
-</style>
