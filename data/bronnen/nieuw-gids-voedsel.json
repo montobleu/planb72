@@ -1710,6 +1710,141 @@
     ]
   },
   {
+    "id": "gv-ready-beperking",
+    "naam": "Ready.gov: People with Disabilities",
+    "eigenaar": "FEMA",
+    "url": "https://www.ready.gov/disability",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-ready-ouderen",
+    "naam": "Ready.gov: Older Adults",
+    "eigenaar": "FEMA",
+    "url": "https://www.ready.gov/older-adults",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-ada-stroom",
+    "naam": "ADA National Network: Emergency Power Planning",
+    "eigenaar": "ADA National Network",
+    "url": "https://adata.org/factsheet/emergency-power",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-weill-trap",
+    "naam": "Weill Cornell Medicine: Evacuating Physically Impaired Individuals",
+    "eigenaar": "Weill Cornell Medicine",
+    "url": "https://ehs.weill.cornell.edu/sites/default/files/evacphysicallyimpaired.pdf",
+    "soort": "pdf",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-rnib-begeleiden",
+    "naam": "RNIB: How to guide people with sight loss",
+    "eigenaar": "RNIB",
+    "url": "https://media.rnib.org.uk/documents/How_to_guide_people_with_sight_loss_2022.pdf",
+    "soort": "pdf",
+    "land": "GB",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-uzl-gehoor",
+    "naam": "UZ Leuven: Communicatietips bij gehoorverlies",
+    "eigenaar": "UZ Leuven",
+    "url": "https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf",
+    "soort": "pdf",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-uzl-dementie",
+    "naam": "UZ Leuven: Zorgen voor een persoon met dementie",
+    "eigenaar": "UZ Leuven",
+    "url": "https://www.uzleuven.be/nl/brochure/701833",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-duke-autisme",
+    "naam": "Duke University: Disaster Preparedness Tips for Families",
+    "eigenaar": "Duke Center for Autism",
+    "url": "https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "auteursrecht, alleen verwijzing en eigen samenvatting",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-be-112app",
+    "naam": "112.be: App 112 BE",
+    "eigenaar": "FOD Binnenlandse Zaken",
+    "url": "https://112.be/nl/app",
+    "soort": "pagina",
+    "land": "BE",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
     "id": "gv-nhs-tandpijn",
     "naam": "NHS: Toothache",
     "eigenaar": "NHS",
@@ -2104,6 +2239,21 @@
     "naam": "NHS: Dentures",
     "eigenaar": "NHS",
     "url": "https://www.nhs.uk/conditions/dentures/",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ]
+  },
+  {
+    "id": "gv-nhs-verward",
+    "naam": "NHS: Sudden confusion",
+    "eigenaar": "NHS",
+    "url": "https://www.nhs.uk/symptoms/confusion/",
     "soort": "pagina",
     "land": "GB",
     "licentie": "Open Government Licence v3.0",
