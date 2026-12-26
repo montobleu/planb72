@@ -26,12 +26,12 @@ const t = COORD[taal];
 
   <section id="uitkomst" hidden>
     <h2 id="stelsels-kop">{t.stelselTitel}</h2>
+    <p class="sr-only" role="status" id="kopie-status"></p>
     <table class="waarden stelsels" aria-labelledby="stelsels-kop">
       <thead class="sr-only"><tr>{t.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
       <tbody id="rijen"></tbody>
     </table>
     <p class="klein">{t.buiten}</p>
-    <p class="sr-only" role="status" id="kopie-status"></p>
   </section>
 
   <h2>{t.tweeTitel}</h2>
@@ -133,8 +133,9 @@ const t = COORD[taal];
         const goed = await kopieer(w);
         k.textContent = goed ? t.gekopieerd : t.kopieer;
         id('kopie-status').textContent = goed ? `${t.gekopieerd}: ${naam}` : t.kopieFout;
+        id('kopie-status').className = goed ? 'sr-only' : 'fout'; // mislukt: ook zichtbaar melden
         if (!goed) { const r = document.createRange(); r.selectNodeContents(tr.querySelector('.waarde')!); getSelection()?.removeAllRanges(); getSelection()?.addRange(r); }
-        setTimeout(() => { k.textContent = t.kopieer; id('kopie-status').textContent = ''; }, 2000);
+        setTimeout(() => { k.textContent = t.kopieer; id('kopie-status').textContent = ''; }, goed ? 2000 : 8000);
       });
       l.addEventListener('click', () => voorlezen(naam, w));
       acties.append(k, l); td.append(acties);
