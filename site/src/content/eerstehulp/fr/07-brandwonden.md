@@ -3,8 +3,10 @@ titel: Brûlures
 volgorde: 7
 kort: "Refroidissez immédiatement une brûlure à l'eau courante du robinet, au moins 10 et de préférence 20 minutes. Brûlures chimiques et électriques : toujours appeler le 112 ou faire chercher de l'aide."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
+  - naam: "Antigifcentrum : Nettoyant pour four et dégraissant"
+    url: https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas de brûlures"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden
   - naam: "Rode Kruis-Vlaanderen : affiche Premiers secours en cas de brûlures (mai 2026)"
@@ -22,7 +24,7 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -74,13 +76,13 @@ Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetensch
 
 1. Assurez votre propre sécurité. Ne touchez pas le produit sans gants qui y résistent. Aérez s'il y a des vapeurs.
 2. Appelez le 112 ou faites appeler. Si le téléphone fonctionne, appelez ensuite aussi le Centre Antipoisons au 070 245 245 pour un conseil sur les premiers secours. Gardez l'emballage à portée de main.
-3. Rincez la peau à l'eau courante jusqu'à ce que la douleur diminue.
+3. Rincez la peau abondamment à l'eau courante tiède, au moins 30 minutes. Pour un produit basique comme un nettoyant pour four ou un déboucheur, 2 heures peuvent être nécessaires.
 4. Veillez à ce que le produit dilué ne coule pas sur la peau saine ou dans l'autre œil.
 5. Retirez les vêtements et les bijoux contaminés, sauf s'ils collent.
 
 ### Produit chimique dans l'œil
 
-1. Rincez immédiatement l'œil à l'eau propre.
+1. Rincez immédiatement l'œil à l'eau propre et tiède, au moins 30 minutes.
 2. Retirez les lentilles de contact pendant le rinçage.
 3. Tenez la tête de façon à ce que l'eau de rinçage ne coule pas dans l'autre œil ou sur la peau saine.
 4. N'appliquez pas d'autres produits sans avis médical.
@@ -93,7 +95,7 @@ Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetensch
 3. Refroidissez et couvrez les brûlures visibles comme ci-dessus.
 4. Tenez compte du fait qu'il peut y avoir des lésions internes.
 
-Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen : Premiers secours en cas de brûlures](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap : Accident électrique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Source : [Gezondheid en Wetenschap : Brûlures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen : Premiers secours en cas de brûlures](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap : Accident électrique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum : Nettoyant pour four et dégraissant](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/)
 
 ## Si les secours tardent à arriver
 

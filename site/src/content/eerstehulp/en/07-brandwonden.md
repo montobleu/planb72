@@ -3,8 +3,10 @@ titel: Burns
 volgorde: 7
 kort: "Cool a burn immediately under running tap water, for at least 10 and preferably 20 minutes. Chemical and electrical burns: always call 112 or have someone get help."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
+  - naam: "Antigifcentrum: Oven cleaner and degreaser"
+    url: https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for burns"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden
   - naam: "Rode Kruis-Vlaanderen: poster First aid for burns (May 2026)"
@@ -22,7 +24,7 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -74,13 +76,13 @@ Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/
 
 1. Ensure your own safety. Do not touch the product without gloves that are resistant to it. Ventilate if there are fumes.
 2. Call 112 or have someone call. If the phone works, then also call the Poison Centre on 070 245 245 for advice on first aid. Keep the packaging at hand.
-3. Rinse the skin with running water until the pain eases.
+3. Rinse the skin with plenty of lukewarm running water, for at least 30 minutes. For an alkaline product such as oven cleaner or drain cleaner, 2 hours may be needed.
 4. Make sure the diluted product does not run over healthy skin or into the other eye.
 5. Remove contaminated clothing and jewellery, unless they are stuck to the skin.
 
 ### Chemical in the eye
 
-1. Rinse the eye immediately with clean water.
+1. Rinse the eye immediately with clean, lukewarm water, for at least 30 minutes.
 2. Remove contact lenses while rinsing.
 3. Hold the head so that the rinsing water does not run into the other eye or over healthy skin.
 4. Do not apply any other products without medical advice.
@@ -93,7 +95,7 @@ Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/
 3. Cool and cover the visible burns as above.
 4. Bear in mind that there may be internal injuries.
 
-Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: First aid for burns](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Source: [Gezondheid en Wetenschap: Burns](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: First aid for burns](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Electrical accident](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Oven cleaner and degreaser](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/)
 
 ## If help is a long time coming
 

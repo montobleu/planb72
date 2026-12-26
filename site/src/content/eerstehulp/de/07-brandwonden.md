@@ -3,8 +3,10 @@ titel: Brandwunden
 volgorde: 7
 kort: "Kühlen Sie eine Brandwunde sofort mit fließendem Leitungswasser, mindestens 10 und am besten 20 Minuten. Chemische und elektrische Brandwunden: immer 112 anrufen oder Hilfe holen lassen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
+  - naam: "Antigifcentrum: Backofenreiniger und Entfetter"
+    url: https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Brandwunden"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden
   - naam: "Rode Kruis-Vlaanderen: Plakat Erste Hilfe bei Brandwunden (Mai 2026)"
@@ -22,7 +24,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -74,13 +76,13 @@ Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetensch
 
 1. Sorgen Sie für Ihre eigene Sicherheit. Berühren Sie das Produkt nicht ohne Handschuhe, die dagegen beständig sind. Lüften Sie, wenn Dämpfe vorhanden sind.
 2. Rufen Sie 112 an oder lassen Sie anrufen. Funktioniert das Telefon, rufen Sie danach auch das Antigiftzentrum unter 070 245 245 an, um Rat zur Ersten Hilfe zu erhalten. Halten Sie die Verpackung bereit.
-3. Spülen Sie die Haut mit fließendem Wasser, bis der Schmerz nachlässt.
+3. Spülen Sie die Haut mit viel lauwarmem, fließendem Wasser, mindestens 30 Minuten. Bei einem basischen Produkt wie Backofenreiniger oder Rohrreiniger können 2 Stunden nötig sein.
 4. Achten Sie darauf, dass das verdünnte Produkt nicht über gesunde Haut oder in das andere Auge läuft.
 5. Ziehen Sie verunreinigte Kleidung und Schmuck aus, außer sie kleben fest.
 
 ### Chemisches Produkt im Auge
 
-1. Spülen Sie das Auge sofort mit sauberem Wasser.
+1. Spülen Sie das Auge sofort mit sauberem, lauwarmem Wasser, mindestens 30 Minuten.
 2. Entfernen Sie Kontaktlinsen während des Spülens.
 3. Halten Sie den Kopf so, dass das Spülwasser nicht in das andere Auge oder über gesunde Haut läuft.
 4. Bringen Sie ohne ärztlichen Rat keine anderen Produkte auf.
@@ -93,7 +95,7 @@ Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetensch
 3. Kühlen Sie die sichtbaren Brandwunden und decken Sie sie wie oben beschrieben ab.
 4. Rechnen Sie damit, dass innere Verletzungen vorliegen können.
 
-Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Erste Hilfe bei Brandwunden](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Quelle: [Gezondheid en Wetenschap: Brandwunden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Erste Hilfe bei Brandwunden](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Stromunfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Backofenreiniger und Entfetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/)
 
 ## Wenn Hilfe lange auf sich warten lässt
 

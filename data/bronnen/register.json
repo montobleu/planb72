@@ -11352,5 +11352,3163 @@
     "url": "https://docs.foursquare.com/data-products/docs/access-fsq-os-places",
     "land": "EU",
     "opmerking": "Niet rechtstreeks gebruikt. Sinds 2026 alleen via het Foursquare Places Portal (account en toegangstoken, Iceberg-catalogus) of als gated dataset op Hugging Face (foursquare/fsq-os-places): bij het aanvaarden geef je organisatie, functie en land op en sta je Foursquare toe de naam en het logo van de organisatie in marketing te gebruiken. De publieke S3-bucket is leeg. Velden die Overture niet heeft: date_refreshed, date_closed, unresolved_flags (closed, doesnt_exist, privatevenue, ...). Het Foursquare-deel van Overture Maps Places (3,6 miljoen plekken, Apache-2.0) komt wel binnen via eu-overture-places. Beslissing van het kernteam nodig (aanvraag in docs/kaartdata.md)."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-teek",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Een teek verwijderen",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-insect",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Insectenbeten en insectensteken",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-mens",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Mensenbeet",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kat",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Krab van een kat",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-rabies",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hondsdolheid",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hondsdolheid",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-erc25fa",
+    "naam": "European Resuscitation Council Guidelines 2025: First Aid",
+    "eigenaar": "European Resuscitation Council Guidelines 2025",
+    "url": "https://doi.org/10.1016/j.resuscitation.2025.110752",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 18-beten-en-steken, 20-diabetes-te-lage-of-te-hoge-suiker, 22-astma-en-benauwdheid, 25-borst-en-buikletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-epilepsie",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Epilepsie",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-koortsstuip",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koortsstuipen",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 19-epileptische-aanval, 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-diabetes",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Diabetes",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-diarree",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Ernstige diarree",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 20-diabetes-te-lage-of-te-hoge-suiker, 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oogvuil",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Vuiltje in het oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-bijtend",
+    "naam": "Antigifcentrum: Bijtende (corrosieve) producten",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oog",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Oogletsels",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-oogvoorwerp",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Vreemd voorwerp in het oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-blauwoog",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Blauw oog",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-ammoniak",
+    "naam": "Antigifcentrum: Ammoniak en ammoniakoplossingen",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-ag-oven",
+    "naam": "Antigifcentrum: Ovenreiniger en ontvetter",
+    "eigenaar": "Antigifcentrum",
+    "url": "https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-astma",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Astma en COPD",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kortadem",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Kortademigheid",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-hyper",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hyperventilatie",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-kroep",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Valse kroep",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-stress",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Stress",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 22-astma-en-benauwdheid. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-uitdroging",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Uitdroging",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-dd",
+    "naam": "WHO: Diarrhoeal disease",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-msf",
+    "naam": "Médecins Sans Frontières: WHO rehydration plan in patients with diarrhoea",
+    "eigenaar": "Médecins Sans Frontières",
+    "url": "https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-braken",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Braken",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-orsl",
+    "naam": "WHO (Eastern Mediterranean): Oral rehydration solution",
+    "eigenaar": "WHO (Eastern Mediterranean)",
+    "url": "https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 23-diarree-braken-en-uitdroging. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-koorts",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Koorts",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koorts",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-sepsis",
+    "naam": "Gezondheid en Wetenschap: Sepsis",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/sepsis",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-meningitis",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hersenvliesontsteking",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hersenvliesontsteking",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 24-koorts-bij-kinderen-en-volwassenen. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-klaplong",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Klaplong",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-buikwonde",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Buikwonde",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-schot",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Schotwonde",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-bloedneus",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Bloedneus",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-bevallen",
+    "naam": "Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-erc25nls",
+    "naam": "European Resuscitation Council Guidelines 2025: Newborn Resuscitation and Support of Transition of Infants at Birth",
+    "eigenaar": "European Resuscitation Council Guidelines 2025",
+    "url": "https://doi.org/10.1016/j.resuscitation.2025.110766",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-pcpnc",
+    "naam": "WHO: Pregnancy, Childbirth, Postpartum and Newborn Care",
+    "eigenaar": "WHO",
+    "url": "https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-riot",
+    "naam": "CDC: Riot control agents",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cert",
+    "naam": "FEMA: CERT Basic Training, Participant Manual",
+    "eigenaar": "FEMA",
+    "url": "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting, 28-slachtoffer-verplaatsen, 29-meerdere-slachtoffers, 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-rk-les2",
+    "naam": "Rode Kruis Tervuren: Eerste hulp, les 2",
+    "eigenaar": "Rode Kruis Tervuren",
+    "url": "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen, 29-meerdere-slachtoffers. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-dguv",
+    "naam": "DGUV Information 204-007: Handbuch zur Ersten Hilfe",
+    "eigenaar": "DGUV Information 204-007",
+    "url": "https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf",
+    "land": "DE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-drk",
+    "naam": "Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen",
+    "eigenaar": "Deutsches Rotes Kreuz",
+    "url": "https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf",
+    "land": "DE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-nhs-tst",
+    "naam": "NHS England: Ten Second Triage, non-clinical responders",
+    "eigenaar": "NHS England",
+    "url": "https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf",
+    "land": "GB",
+    "opmerking": "Gebruikt in eerstehulp: 29-meerdere-slachtoffers. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-verplettering",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Verplettering",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-crush",
+    "naam": "CDC (ACEP): Crush injury and crush syndrome",
+    "eigenaar": "CDC (ACEP)",
+    "url": "https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-blast",
+    "naam": "CDC: Blast injuries, essential facts",
+    "eigenaar": "CDC",
+    "url": "https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 30-beknelling-en-explosieletsel. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-psychose",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Psychose",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 31-eerste-hulp-bij-psychische-nood. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-agressie",
+    "naam": "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Agressief gedrag",
+    "eigenaar": "Gezondheid en Wetenschap; eerstehulptips uit het handboek Help! Eerste hulp voor iedereen van Rode Kruis-Vlaanderen (CEBaP)",
+    "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 31-eerste-hulp-bij-psychische-nood. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vlaanderen-overlijdensaangifte",
+    "naam": "Vlaanderen: overlijdensaangifte",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/overlijdensaangifte",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-american-academy-of-pediatrics-je-kinderen-terugvinden-na-ee",
+    "naam": "American Academy of Pediatrics: je kinderen terugvinden na een ramp",
+    "eigenaar": "American Academy of Pediatrics",
+    "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/vermist-en-herenigen, scenarios/aanslag, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-icrc-staying-alive",
+    "naam": "ICRC: Staying alive",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, gidsen/mijnen-en-munitie, gidsen/veiligheid-en-inbraak, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-belgium-be-begraven",
+    "naam": "Belgium.be: begraven",
+    "eigenaar": "Belgium.be",
+    "url": "https://www.belgium.be/nl/familie/overlijden/begraven",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-besafe-omzendbrief-buurtinformatienetwerken",
+    "naam": "BeSafe: omzendbrief buurtinformatienetwerken",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-besafe-folder-buurtinformatienetwerk",
+    "naam": "BeSafe: folder buurtinformatienetwerk",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-cdc-letsels-door-ontploffingen",
+    "naam": "CDC: letsels door ontploffingen",
+    "eigenaar": "CDC",
+    "url": "https://stacks.cdc.gov/view/cdc/28987/cdc_28987_DS1.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-cisa-controlelijst-bij-een-bommelding",
+    "naam": "CISA: controlelijst bij een bommelding",
+    "eigenaar": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2025-08/Bomb_Threat_Checklist_082025_508.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-the-brussels-times-contant-geld-thuis-nationale-bank",
+    "naam": "The Brussels Times: contant geld thuis (Nationale Bank)",
+    "eigenaar": "The Brussels Times",
+    "url": "https://www.brusselstimes.com/2463001/belgian-households-advised-to-keep-cash-at-home-for-payment-outages",
+    "land": "BE",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-cdc-hygi-ne-in-opvangcentra",
+    "naam": "CDC: hygiëne in opvangcentra",
+    "eigenaar": "CDC",
+    "url": "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-fema-cert-handboek-zoeken-en-redden",
+    "naam": "FEMA: CERT-handboek, zoeken en redden",
+    "eigenaar": "FEMA",
+    "url": "https://www.cert-la.com/downloads/manuals/CERT_PM_Unit5_Jan2011.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-child-focus-weglopen-voor-ouders",
+    "naam": "Child Focus: weglopen, voor ouders",
+    "eigenaar": "Child Focus",
+    "url": "https://childfocus.be/nl-be/Verdwijningen/Weglopen/Ouders",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-icrc-humanitaire-corridors",
+    "naam": "ICRC: humanitaire corridors",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/how-humanitarian-corridors-work",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-marie-curie-zorg-na-het-overlijden",
+    "naam": "Marie Curie: zorg na het overlijden",
+    "eigenaar": "Marie Curie",
+    "url": "https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death",
+    "land": "GB",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-ready-gov-cyberveiligheid",
+    "naam": "Ready.gov: cyberveiligheid",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/cybersecurity",
+    "land": "US",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-the-debunking-handbook-2020",
+    "naam": "The Debunking Handbook 2020",
+    "eigenaar": "The Debunking Handbook 2020",
+    "url": "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-cisa-een-conflict-laten-afkoelen",
+    "naam": "CISA: een conflict laten afkoelen",
+    "eigenaar": "CISA",
+    "url": "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-nederlandse-defensie-explosief-of-verdacht-pakketje",
+    "naam": "Nederlandse Defensie: explosief of verdacht pakketje",
+    "eigenaar": "Nederlandse Defensie",
+    "url": "https://www.defensie.nl/onderwerpen/t/taken-in-nederland/explosieven-ruimen/explosief-of-verdacht-pakketje",
+    "land": "NL",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-een-dief-op-heterdaad-betrappen",
+    "naam": "VRT NWS: een dief op heterdaad betrappen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-de-nederlandsche-bank-contant-geld-in-je-noodpakket",
+    "naam": "De Nederlandsche Bank: contant geld in je noodpakket",
+    "eigenaar": "De Nederlandsche Bank",
+    "url": "https://www.dnb.nl/en/payments/cash-in-your-emergency-kit/",
+    "land": "NL",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-dovo-raap-nooit-zelf-een-obus-op",
+    "naam": "VRT NWS: DOVO, raap nooit zelf een obus op",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2025/07/16/dovo-roept-op-raap-nooit-zelf-obus-op-nadat-landbouwer-uit-d/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-denk-vooruit-elektronisch-betalingsverkeer",
+    "naam": "Denk vooruit: Elektronisch betalingsverkeer",
+    "eigenaar": "Denk vooruit",
+    "url": "https://english.denkvooruit.nl/risks/overview/electronic-payments",
+    "land": "NL",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-dienst-vreemdelingenzaken-tijdelijke-bescherming",
+    "naam": "Dienst Vreemdelingenzaken: tijdelijke bescherming",
+    "eigenaar": "Dienst Vreemdelingenzaken",
+    "url": "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-child-focus-eerste-hulp-bij-verdwijningen",
+    "naam": "Child Focus: Eerste Hulp Bij Verdwijningen",
+    "eigenaar": "Child Focus",
+    "url": "https://ehbv.be/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-icrc-de-emblemen",
+    "naam": "ICRC: de emblemen",
+    "eigenaar": "ICRC",
+    "url": "https://icrc.org/en/document/emblems",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nationaal-crisiscentrum-factchecking",
+    "naam": "Nationaal Crisiscentrum: Factchecking",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-fedasil-huishoudelijk-reglement-van-de-opvang",
+    "naam": "Fedasil: huishoudelijk reglement van de opvang",
+    "eigenaar": "Fedasil",
+    "url": "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-vrt-nws-fraudstop-bij-bankfraude",
+    "naam": "VRT NWS: Fraudstop bij bankfraude",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/06/19/fraudstop-phishing-telefoonnummer-bank",
+    "land": "BE",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-full-fact-ai-beelden-herkennen",
+    "naam": "Full Fact: AI-beelden herkennen",
+    "eigenaar": "Full Fact",
+    "url": "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/",
+    "land": "GB",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-gichd-markering-van-mijnenvelden",
+    "naam": "GICHD: markering van mijnenvelden",
+    "eigenaar": "GICHD",
+    "url": "https://gichd.org/fileadmin/uploads/gichd/Publications/Marking-and-Fencing-2008.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-natural-hazards-center-veiligheid-in-openbare-opvang",
+    "naam": "Natural Hazards Center: veiligheid in openbare opvang",
+    "eigenaar": "Natural Hazards Center",
+    "url": "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters",
+    "land": "US",
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/op-de-vlucht-en-in-de-opvang, gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-wet-van-20-juli-1990-over-de-voorlopige-hechtenis-belgisch-s",
+    "naam": "Wet van 20 juli 1990 over de voorlopige hechtenis (Belgisch Staatsblad)",
+    "eigenaar": "Wet van 20 juli 1990 over de voorlopige hechtenis (Belgisch Staatsblad)",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nationaal-crisiscentrum-hoe-werkt-desinformatie",
+    "naam": "Nationaal Crisiscentrum: Hoe werkt desinformatie",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-canadian-virtual-hospice-zorg-voor-het-lichaam",
+    "naam": "Canadian Virtual Hospice: zorg voor het lichaam",
+    "eigenaar": "Canadian Virtual Hospice",
+    "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx",
+    "land": "CA",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-nationaal-crisiscentrum-hybride-dreigingen",
+    "naam": "Nationaal Crisiscentrum: Hybride dreigingen",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen",
+    "land": "BE",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-icrc-de-regels-van-de-oorlog",
+    "naam": "ICRC: de regels van de oorlog",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-besafe-inbraakpreventie",
+    "naam": "BeSafe: inbraakpreventie",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-inbrekers-betrappen",
+    "naam": "VRT NWS: inbrekers betrappen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vlaanderen-gemeentelijke-vrijwilligerskorpsen",
+    "naam": "Vlaanderen: gemeentelijke vrijwilligerskorpsen",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/lokaal-bestuur/gemeentelijke-vrijwilligerskorpsen",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-libanees-leger-waarschuwingstekens",
+    "naam": "Libanees leger: waarschuwingstekens",
+    "eigenaar": "Libanees leger",
+    "url": "https://www.lebarmy.gov.lb/en/node/973",
+    "land": "LB",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-nationaal-crisiscentrum-les-over-terrorisme",
+    "naam": "Nationaal Crisiscentrum: les over terrorisme",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/sites/default/files/documents/files/beready_3_les_terrorisme.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-besafe-diefstal-met-list",
+    "naam": "BeSafe: diefstal met list",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-who-paho-icrc-ifrc-management-of-dead-bodies-after-disasters",
+    "naam": "WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters",
+    "eigenaar": "WHO, PAHO, ICRC, IFRC",
+    "url": "https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis, gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nederlands-jeugdinstituut-verlies-en-rouw-in-het-gezin",
+    "naam": "Nederlands Jeugdinstituut: verlies en rouw in het gezin",
+    "eigenaar": "Nederlands Jeugdinstituut",
+    "url": "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin",
+    "land": "NL",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-oproep-van-de-politie-over-obussen",
+    "naam": "VRT NWS: oproep van de politie over obussen",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/05/07/obussen-westhoek-oproep-politie-na-nieuwe-vondst/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nationaal-crisiscentrum-desinformatie-wat-ouders-en-leerkrac",
+    "naam": "Nationaal Crisiscentrum: Desinformatie, wat ouders en leerkrachten kunnen doen",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-protectuk-verdachte-voorwerpen",
+    "naam": "ProtectUK: verdachte voorwerpen",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/unattended-and-suspicious-items",
+    "land": "GB",
+    "opmerking": "Gebruikt in: scenarios/explosie-en-verdacht-voorwerp."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vlaanderen-regelingen-bij-een-overlijden",
+    "naam": "Vlaanderen: regelingen bij een overlijden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/regelingen-bij-een-overlijden",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-icrc-familiebanden-herstellen",
+    "naam": "ICRC: familiebanden herstellen",
+    "eigenaar": "ICRC",
+    "url": "https://www.icrc.org/en/what-we-do/restoring-family-links",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-protectuk-run-hide-tell",
+    "naam": "ProtectUK: Run Hide Tell",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/advice-and-guidance/response/run-hide-tell",
+    "land": "GB",
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-rode-kruis-vlaanderen-internationaal-humanitair-recht-in-vra",
+    "naam": "Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden",
+    "eigenaar": "Rode Kruis-Vlaanderen",
+    "url": "https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-strafwetboek-boek-1-belgisch-staatsblad",
+    "naam": "Strafwetboek, boek 1 (Belgisch Staatsblad)",
+    "eigenaar": "Strafwetboek, boek 1 (Belgisch Staatsblad)",
+    "url": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nhs-wirral-de-laatste-dagen-voor-familie",
+    "naam": "NHS Wirral: de laatste dagen, voor familie",
+    "eigenaar": "NHS Wirral",
+    "url": "https://www.wchc.nhs.uk/?p=28722",
+    "land": "GB",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-britse-overheid-community-emergency-plan-toolkit",
+    "naam": "Britse overheid: Community Emergency Plan Toolkit",
+    "eigenaar": "Britse overheid",
+    "url": "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf",
+    "land": "GB",
+    "opmerking": "Gebruikt in: gidsen/buurthulp-organiseren, gidsen/desinformatie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-europese-commissie-tijdelijke-bescherming",
+    "naam": "Europese Commissie: tijdelijke bescherming",
+    "eigenaar": "Europese Commissie",
+    "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en",
+    "land": "EU",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-desinformatie-met-ai",
+    "naam": "VRT NWS: desinformatie met AI",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-unhcr-onderdak-in-noodsituaties",
+    "naam": "UNHCR: onderdak in noodsituaties",
+    "eigenaar": "UNHCR",
+    "url": "https://emergency.unhcr.org/node/620",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-unicef-kinderen-en-mijnveiligheid",
+    "naam": "UNICEF: kinderen en mijnveiligheid",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children",
+    "land": "UA",
+    "opmerking": "Gebruikt in: gidsen/mijnen-en-munitie, scenarios/explosie-en-verdacht-voorwerp, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-unicef-ontheemde-kinderen-beschermen",
+    "naam": "UNICEF: ontheemde kinderen beschermen",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-unicef-gescheiden-gezinnen-in-een-crisis",
+    "naam": "UNICEF: gescheiden gezinnen in een crisis",
+    "eigenaar": "UNICEF",
+    "url": "https://www.unicef.org/protection/family-separation-during-crisis",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang, gidsen/vermist-en-herenigen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-uz-leuven-kinderen-betrekken-bij-afscheid",
+    "naam": "UZ Leuven: kinderen betrekken bij afscheid",
+    "eigenaar": "UZ Leuven",
+    "url": "https://uzleuven.be/nl/brochure/701659",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-fod-justitie-verboden-wapens",
+    "naam": "FOD Justitie: verboden wapens",
+    "eigenaar": "FOD Justitie",
+    "url": "https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-nationaal-crisiscentrum-aanval-op-een-vitale-infrastructuur",
+    "naam": "Nationaal Crisiscentrum: Aanval op een vitale infrastructuur",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-vitale-infrastructuur",
+    "land": "BE",
+    "opmerking": "Gebruikt in: scenarios/cyberaanval-en-betalingen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vlaanderen-begeleiding-van-tijdelijk-ontheemden",
+    "naam": "Vlaanderen: begeleiding van tijdelijk ontheemden",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/op-de-vlucht-en-in-de-opvang."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-cisa-aanrijding-met-een-voertuig-als-wapen",
+    "naam": "CISA: aanrijding met een voertuig als wapen",
+    "eigenaar": "CISA",
+    "url": "https://cisa.gov/sites/default/files/2024-12/CISA_Vehicle_Ramming_Action_Guide_20241205_508.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-vrt-nws-wat-mag-en-moet-als-iemand-sterft",
+    "naam": "VRT NWS: wat mag en moet als iemand sterft",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "sl-protectuk-aanval-met-wapens",
+    "naam": "ProtectUK: aanval met wapens",
+    "eigenaar": "ProtectUK",
+    "url": "https://www.protectuk.police.uk/stay-safe-weapons-and-firearms-attack",
+    "land": "GB",
+    "opmerking": "Gebruikt in: scenarios/aanslag."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-nationaal-crisiscentrum-wat-is-misinformatie-en-desinformati",
+    "naam": "Nationaal Crisiscentrum: Wat is misinformatie en desinformatie",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/desinformatie."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-who-en-rode-kruis-gezondheidsrisico-van-overledenen",
+    "naam": "WHO en Rode Kruis: gezondheidsrisico van overledenen",
+    "eigenaar": "WHO en Rode Kruis",
+    "url": "https://www.who.int/news/item/15-09-2023-dead-bodies-from-natural-disasters-and-conflict-do-not-generally-pose-health-risks--red-cross-and-who-say",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-who-vragen-over-overledenen-na-een-ramp",
+    "naam": "WHO: vragen over overledenen na een ramp",
+    "eigenaar": "WHO",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies",
+    "land": "INT",
+    "opmerking": "Gebruikt in: gidsen/desinformatie, gidsen/overlijden-in-een-crisis."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen",
+      "scenarios"
+    ],
+    "id": "sl-dovidka-info-winter-zonder-stroom-gas-en-water",
+    "naam": "dovidka.info: winter zonder stroom, gas en water",
+    "eigenaar": "dovidka.info",
+    "url": "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/",
+    "land": "UA",
+    "opmerking": "Gebruikt in: gidsen/gewapend-conflict, scenarios/gewapend-conflict."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "sl-besafe-veilig-wonen",
+    "naam": "BeSafe: veilig wonen",
+    "eigenaar": "BeSafe",
+    "url": "https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in: gidsen/veiligheid-en-inbraak."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-kmib-fr",
+    "naam": "IRM : se protéger de la foudre",
+    "eigenaar": "IRM",
+    "url": "https://www.meteo.be/fr/infos/faq/comment-se-proteger-contre/comment-se-proteger-de-la-foudre",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nwso",
+    "naam": "National Weather Service: lightning outdoors",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/lightning-outdoors",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nwsl",
+    "naam": "National Weather Service: lightning tips",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/lightning-tips",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-faq112-de",
+    "naam": "112.be: Häufig gestellte Fragen",
+    "eigenaar": "112.be",
+    "url": "https://112.be/de/haeufig-gestellte-fragen",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-faq112-en",
+    "naam": "112.be: Frequently asked questions",
+    "eigenaar": "112.be",
+    "url": "https://112.be/en/frequently-asked-questions",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-kmic-fr",
+    "naam": "IRM : explication des avertissements",
+    "eigenaar": "IRM",
+    "url": "https://www.meteo.be/fr/meteo/avertissements/explications-avertissements",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-kmic-de",
+    "naam": "KMI: Erklärung der Warnungen",
+    "eigenaar": "KMI",
+    "url": "https://www.meteo.be/de/wetter/warnungen/erklarung-warnungen",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-kmic-en",
+    "naam": "RMI: explanation of the warnings",
+    "eigenaar": "RMI",
+    "url": "https://www.meteo.be/en/weather/warnings/info-warnings",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-kmit",
+    "naam": "KMI: windhoos in Sint-Katelijne-Waver en Putte",
+    "eigenaar": "KMI",
+    "url": "https://www.meteo.be/nl/info/nieuwsoverzicht/windhoos-in-sint-katelijne-waver-en-putte-gedetecteerd-op-radarbeelden",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vrtt",
+    "naam": "VRT NWS: hoe uitzonderlijk is een windhoos",
+    "eigenaar": "VRT NWS",
+    "url": "https://www.vrt.be/vrtnws/nl/2024/01/04/een-windhoos-of-tornado-hoe-uitzonderlijk-is-dat-en-kan-je-dat/",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nwst",
+    "naam": "National Weather Service: during a tornado",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/tornado-during",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-s1722-fr",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/fr/index.html",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-s1722-de",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/de/index.html",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-s1722-en",
+    "naam": "1722",
+    "eigenaar": "1722",
+    "url": "https://www.1722.be/en/index.html",
+    "land": "BE"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-fema",
+    "naam": "FEMA: snow load safety",
+    "eigenaar": "FEMA",
+    "url": "https://www.fema.gov/sites/default/files/2020-07/fema_snow_load_2014.pdf",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nwsw",
+    "naam": "National Weather Service: during a winter storm",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/winter-during",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-leuven",
+    "naam": "Stad Leuven: sneeuw en ijzel",
+    "eigenaar": "Stad Leuven",
+    "url": "https://leuven.be/sneeuw",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-aard",
+    "naam": "Nationaal Crisiscentrum: aardverschuiving",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/aardverschuiving",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bodem",
+    "naam": "Nationaal Crisiscentrum: bodemverzakking",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bodemverzakking-en-opheffing",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-oever",
+    "naam": "Nationaal Crisiscentrum: erosie van rivieroevers",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/erosie-van-rivieroevers",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rland",
+    "naam": "Ready.gov: landslides",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/landslides-debris-flow",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-usgss",
+    "naam": "USGS: sinkholes",
+    "eigenaar": "USGS",
+    "url": "https://www.usgs.gov/water-science-school/science/sinkholes",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-usgsl",
+    "naam": "USGS: landslide preparedness",
+    "eigenaar": "USGS",
+    "url": "https://www.usgs.gov/programs/landslide-hazards/landslide-preparedness",
+    "land": "US"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-esn",
+    "naam": "Gemeente Esneux: wat te doen bij een bodeminstorting",
+    "eigenaar": "Gemeente Esneux",
+    "url": "https://www.esneux.be/uploads/Effondrement_sol_-_glissement_terrain_002.pdf",
+    "land": "BE"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-ifrcl",
+    "naam": "IFRC: landslide, what to do",
+    "eigenaar": "IFRC",
+    "url": "https://www.ifrc.org/sites/default/files/2021-06/14-LANDSLIDE-HR.pdf",
+    "land": "INT"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-wal",
+    "naam": "Wallonië: melding van een instorting of aardverschuiving",
+    "eigenaar": "Wallonië",
+    "url": "https://wallonie.be/fr/inondations/vous-etes-une-commune-sinistree/que-faire-en-cas-de-signalement-deffondrement-ou-de-glissement-de-terrain",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-awv",
+    "naam": "Wegen en Verkeer: ongevallen op de weg",
+    "eigenaar": "Wegen en Verkeer",
+    "url": "https://wegenenverkeer.be/ongevallen-op-de-weg",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-dijk",
+    "naam": "Nationaal Crisiscentrum: falen van een dijk",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dijk",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-dam",
+    "naam": "Nationaal Crisiscentrum: falen van een dam",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/falen-van-een-dam",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nwsf",
+    "naam": "National Weather Service: flooded roads",
+    "eigenaar": "National Weather Service",
+    "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-anwb",
+    "naam": "ANWB: auto te water",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/auto/rijden/auto-te-water",
+    "land": "NL"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vna",
+    "naam": "VNA: gordel, ruit, eruit",
+    "eigenaar": "VNA",
+    "url": "https://www.vna-lease.nl/uploads/files/xxheurv3/infographic-voertuig-te-water-final.pdf",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-adac",
+    "naam": "ADAC: auto onder water",
+    "eigenaar": "ADAC",
+    "url": "https://www.adac.de/verkehr/verkehrssicherheit/gefahrensituation/auto-unter-wasser/",
+    "land": "DE"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-hb112",
+    "naam": "FOD Binnenlandse Zaken: handleiding noodcentrale 112, brandweer",
+    "eigenaar": "FOD Binnenlandse Zaken",
+    "url": "https://www.civieleveiligheid.be/sites/default/files/explorer/partie_112/spf_handleiding_brandweer_interactief_2de-editie-05-2020.pdf",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-knmi",
+    "naam": "KNMI: ijsdikte en schaatsijs",
+    "eigenaar": "KNMI",
+    "url": "https://www.knmi.nl/kennis-en-datacentrum/uitleg/ijsdikte-en-schaatsijs",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-nosijs",
+    "naam": "NOS: door het ijs zakken",
+    "eigenaar": "NOS",
+    "url": "https://nos.nl/artikel/2219719-deze-schaatsers-zakten-door-het-ijs-wat-doe-je-als-het-jou-overkomt",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-weero",
+    "naam": "Weeronline: tips voor natuurijs",
+    "eigenaar": "Weeronline",
+    "url": "https://www.weeronline.nl/nieuws/negen-tips-schaatsen-op-natuurijs",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vrtijs",
+    "naam": "VRT NWS en Brandweerzone Centrum: door het ijs zakken",
+    "eigenaar": "VRT NWS en Brandweerzone Centrum",
+    "url": "https://www.vrt.be/vrtnws/nl/2021/02/12/eerste-hulp-bij-door-het-ijs-zakken-blijf-kalm-en-hou-je-hoofd/",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-anwbi",
+    "naam": "ANWB: schaatsen op natuurijs",
+    "eigenaar": "ANWB",
+    "url": "https://www.anwb.nl/eropuit/dagje-uit/tips/schaatsen",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-chesh",
+    "naam": "Cheshire Fire and Rescue: ice safety",
+    "eigenaar": "Cheshire Fire and Rescue",
+    "url": "https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety",
+    "land": "GB"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-infra",
+    "naam": "Infrabel: veiligheid aan overwegen",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/nl/veiligheid-aan-overwegen",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-infra-fr",
+    "naam": "Infrabel : sécurité aux passages à niveau",
+    "eigenaar": "Infrabel",
+    "url": "https://infrabel.be/fr/securite-aux-passages-niveau",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rkwervel",
+    "naam": "Rode Kruis Nederland: nek- en wervelletsel",
+    "eigenaar": "Rode Kruis Nederland",
+    "url": "https://www.rodekruis.nl/ehbo/ehbo-tips/nek-en-wervelletsel/",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-spoor",
+    "naam": "Nationaal Crisiscentrum: spoorongeval",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/spoorongeval",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-crush",
+    "naam": "G. Keith Still: crowd risks",
+    "eigenaar": "G. Keith Still",
+    "url": "https://www.gkstill.com/ExpertWitness/CrowdRiskAnalysis.html",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-cgtn",
+    "naam": "CGTN: how to survive a crowd crush",
+    "eigenaar": "CGTN",
+    "url": "https://newsus.cgtn.com/news/2022-11-17/How-to-survive-a-crowd-crush-1f1abNkOhCU/index.html",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-cdcm",
+    "naam": "CDC: travel to mass gatherings",
+    "eigenaar": "CDC",
+    "url": "https://wwwnc.cdc.gov/travel/page/travel-to-mass-gatherings",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-massa",
+    "naam": "Nationaal Crisiscentrum: massa-evenement",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/massa-evenement",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-notv",
+    "naam": "Ernährungsvorsorge: Notvorrat",
+    "eigenaar": "Ernährungsvorsorge",
+    "url": "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/",
+    "land": "DE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-olie",
+    "naam": "Nationaal Crisiscentrum: verstoring van de olievoorziening",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-olie",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-avp",
+    "naam": "FAVV: Afrikaanse varkenspest",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/afrikaanse-varkenspest",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-avp-fr",
+    "naam": "AFSCA : peste porcine africaine",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/peste-porcine-africaine",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-iea",
+    "naam": "IEA: 10-Point Plan to Cut Oil Use",
+    "eigenaar": "IEA",
+    "url": "https://www.iea.org/reports/a-10-point-plan-to-cut-oil-use",
+    "land": "INT"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-lucht",
+    "naam": "Nationaal Crisiscentrum: luchtvervuiling",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/gezondheidsrisicos/chronische-luchtvervuiling",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bwrook",
+    "naam": "Brandweer Nederland: blijf uit de rook",
+    "eigenaar": "Brandweer Nederland",
+    "url": "https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-ggd",
+    "naam": "GGD Leefomgeving: rook- en roetoverlast bij brand",
+    "eigenaar": "GGD Leefomgeving",
+    "url": "https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/",
+    "land": "NL"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-usgsa",
+    "naam": "USGS: protecting against volcanic ash",
+    "eigenaar": "USGS",
+    "url": "https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rvol",
+    "naam": "Ready.gov: volcanoes",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/volcanoes",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-isl",
+    "naam": "Ísland.is: volcanic eruption and health",
+    "eigenaar": "Ísland.is",
+    "url": "https://island.is/en/volcanic-eruption-health",
+    "land": "IS"
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-itw",
+    "naam": "Protezione Civile: maremoto, cosa fare",
+    "eigenaar": "Protezione Civile",
+    "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/pieghevole-io-non-rischio-maremoto_-_cosa_fare.pdf",
+    "land": "IT"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rtsu",
+    "naam": "Ready.gov: tsunamis",
+    "eigenaar": "Ready.gov",
+    "url": "https://www.ready.gov/tsunamis",
+    "land": "US"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-tsunami",
+    "naam": "Nationaal Crisiscentrum: tsunami",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tsunami",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-can",
+    "naam": "Gobierno de Canarias: semáforo volcánico",
+    "eigenaar": "Gobierno de Canarias",
+    "url": "https://www.gobiernodecanarias.org/infovolcanlapalma/semaforo/",
+    "land": "ES"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-islg",
+    "naam": "Government of Iceland: volcanic activity in Reykjanes",
+    "eigenaar": "Government of Iceland",
+    "url": "https://www.government.is/topics/public-safety-and-security/volcanic-activity-in-reykjanes/",
+    "land": "IS"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bz",
+    "naam": "FOD Buitenlandse Zaken: Belgen in nood",
+    "eigenaar": "FOD Buitenlandse Zaken",
+    "url": "https://diplomatie.belgium.be/nl/reisadviezen/belgen-nood",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bz-fr",
+    "naam": "SPF Affaires étrangères : Belges en détresse",
+    "eigenaar": "SPF Affaires étrangères",
+    "url": "https://diplomatie.belgium.be/fr/conseils-aux-voyageurs/belges-en-detresse",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bz-de",
+    "naam": "FÖD Auswärtige Angelegenheiten: Belgier in Notsituationen",
+    "eigenaar": "FÖD Auswärtige Angelegenheiten",
+    "url": "https://diplomatie.belgium.be/de/reiseberatungen/belgier-notsituationen",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-bz-en",
+    "naam": "FPS Foreign Affairs: Belgians in distress",
+    "eigenaar": "FPS Foreign Affairs",
+    "url": "https://diplomatie.belgium.be/en/travel-advice/belgians-distress",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-trav",
+    "naam": "Vlaanderen: Travellers Online",
+    "eigenaar": "Vlaanderen",
+    "url": "https://www.vlaanderen.be/cultuur-sport-en-vrije-tijd/toerisme/registreer-uw-buitenlandse-reis-op-travellers-online",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vulkaan",
+    "naam": "Nationaal Crisiscentrum: vulkaanuitbarsting in het buitenland",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/vulkaanuitbarsting",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vogel",
+    "naam": "FAVV: vogelgriep",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/vogelgriep",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-vogel-fr",
+    "naam": "AFSCA : grippe aviaire",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/grippe-aviaire",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-mkz",
+    "naam": "FAVV: mond-en-klauwzeer",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/themas/dieren/dierengezondheid/dierziekten/mond-en-klauwzeer",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-mkz-fr",
+    "naam": "AFSCA : fièvre aphteuse",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/themes/animaux/sante-animale/maladies-animales/fievre-aphteuse-fa",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rab",
+    "naam": "FAVV: hondsdolheid en reizen met gezelschapsdieren",
+    "eigenaar": "FAVV",
+    "url": "https://favv-afsca.be/nl/hondsdolheid-en-reizen-met-gezelschapsdieren",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-rab-fr",
+    "naam": "AFSCA : rage et voyages avec des animaux de compagnie",
+    "eigenaar": "AFSCA",
+    "url": "https://favv-afsca.be/fr/la-rage-et-comment-voyager-sans-soucis",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-gwrab",
+    "naam": "Gezondheid en Wetenschap: hondsdolheid",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/vermoeden-van-hondsdolheid-rabies",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-dierz",
+    "naam": "Nationaal Crisiscentrum: ziekte onder dieren",
+    "eigenaar": "Nationaal Crisiscentrum",
+    "url": "https://crisiscentrum.be/nl/risicos-belgie/gezondheidsrisicos/ziekte-onder-dieren",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-wanda",
+    "naam": "Wanda (Instituut voor Tropische Geneeskunde): rabiës",
+    "eigenaar": "Wanda (Instituut voor Tropische Geneeskunde)",
+    "url": "https://www.wanda.be/nl/a-z-index/rabies",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-wanda-fr",
+    "naam": "Wanda (Institut de Médecine Tropicale) : rage",
+    "eigenaar": "Wanda (Institut de Médecine Tropicale)",
+    "url": "https://www.wanda.be/fr/a-z-index/rage/",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-wanda-en",
+    "naam": "Wanda (Institute of Tropical Medicine): rabies",
+    "eigenaar": "Wanda (Institute of Tropical Medicine)",
+    "url": "https://www.wanda.be/en/a-z-index/rabies/",
+    "land": "BE"
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "scenarios"
+    ],
+    "id": "gids-scenarios-anb",
+    "naam": "Natuur en Bos: vogelgriep in Vlaanderen",
+    "eigenaar": "Natuur en Bos",
+    "url": "https://natuurenbos.be/dossiers/vogelgriep-vlaanderen-info-en-richtlijnen",
+    "land": "BE"
   }
 ]

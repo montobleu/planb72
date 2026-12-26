@@ -255,9 +255,9 @@ These helplines are there for a conversation once the phone or the internet work
 | --- | --- | --- |
 | Your GP | | talking about your feelings |
 | GP on duty | 1733 | outside surgery hours |
-| Tele-Onthaal | call 106 or chat via tele-onthaal.be | anyone who needs to talk to someone |
+| Tele-Onthaal | call 106 or chat via tele-onthaal.be; in French 107, in German 108 | anyone who needs to talk to someone |
 | Awel | 102 or awel.be | children and young people |
-| Zelfmoordlijn 1813 | 1813 or zelfmoord1813.be; also chat with volunteers and email | |
+| Zelfmoordlijn 1813 | 1813 or zelfmoord1813.be; also chat with volunteers and email; in French 0800 32 123 | |
 | Hulplijn geweld (violence helpline) | 1712 or 1712.be | relationship tensions and violence, all ages |
 
 Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [National Crisis Center: Talk about it](https://crisiscenter.be/en/what-can-you-do/zorg-voor-jezelf/talk-about-it) · [National Crisis Center: My own emergency plan](https://crisiscenter.be/sites/default/files/documents/files/MyEmergencyPlan_interactive%20PDF.pdf)

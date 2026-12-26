@@ -255,9 +255,9 @@ Ces lignes d'écoute sont là pour parler à quelqu'un quand le téléphone ou i
 | --- | --- | --- |
 | Votre médecin généraliste | | parler de vos sentiments |
 | Médecin généraliste de garde | 1733 | en dehors des heures |
-| Tele-Onthaal | appelez le 106 ou chattez via tele-onthaal.be | toute personne qui a besoin de parler |
+| Tele-Onthaal | appelez le 106 ou chattez via tele-onthaal.be; en français 107, en allemand 108 | toute personne qui a besoin de parler |
 | Awel | 102 ou awel.be | enfants et jeunes |
-| Zelfmoordlijn 1813 | 1813 ou zelfmoord1813.be ; aussi un chat avec des bénévoles et un e-mail | |
+| Zelfmoordlijn 1813 | 1813 ou zelfmoord1813.be ; aussi un chat avec des bénévoles et un e-mail; en français 0800 32 123 | |
 | Hulplijn geweld (ligne d'aide violence) | 1712 ou 1712.be | tensions relationnelles et violence, tous âges |
 
 Source : [Centre de crise National : brochure Samen voorbereid](https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf) · [Centre de crise National : Parlez-en](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Centre de crise National : Mon propre plan d'urgence](https://centredecrise.be/sites/default/files/documents/files/MonPlandurgence_PDF%20interactif.pdf)
