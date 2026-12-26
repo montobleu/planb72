@@ -92,7 +92,7 @@ const t = COORD[taal];
   import { afstandPeiling, decimaal, gradenMinuten, gradenMinutenSeconden, herken, inBelgie, inNederland, naarLambert2008, naarLambert72, naarMGRS, naarRD, naarUTM, SPELLING, type Punt, type Vlak } from '../../../../lib/geodesie';
   import { toestelPlaats } from '../../../../lib/plaats';
   import { el, fmt, id, kopieer, meldFout, nietVerzenden, taal } from '../../../../lib/tools-dom';
-  const t = COORD[taal()], frans = taal() === 'fr', letters = klant().windstreken;
+  const t = COORD[taal()], frans = taal() === 'fr', punten = frans ? '\u00a0:' : ':', letters = klant().windstreken;
   const punt = id<HTMLInputElement>('punt'), twee = id<HTMLInputElement>('twee');
   type Id = keyof typeof t.stelsels;
   let een: Punt | null = null;
@@ -156,7 +156,7 @@ const t = COORD[taal];
     if (r.afstand < 0.5) { uit.replaceChildren(el('p', t.zelfde)); return; }
     const m = r.afstand, a = m < 1000 ? `${fmt(m)} m` : `${fmt(m / 1000, m < 10000 ? 2 : m < 100000 ? 1 : 0)} km`;
     const graden = (g: number) => `${fmt(Math.round(g) % 360)}° (${letters[Math.round(g / 45) % 8]})`;
-    uit.replaceChildren(el('p', `${t.afstand}: ${a}`, 'groot'), el('p', `${t.heen}: ${graden(r.peiling)}`), el('p', `${t.terug}: ${graden(r.terug)}`));
+    uit.replaceChildren(el('p', `${t.afstand}${punten} ${a}`, 'groot'), el('p', `${t.heen}${punten} ${graden(r.peiling)}`), el('p', `${t.terug}${punten} ${graden(r.terug)}`));
   }
 
   punt.addEventListener('input', () => toon());

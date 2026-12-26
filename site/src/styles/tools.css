@@ -43,7 +43,7 @@ table.waarden tbody th { background: none; }
 table.waarden .actief { font-weight: 700; }
 :is(.cijfers, .waarden) :is(td, th) { padding-inline: 10px; }
 .cijfers :is(td, th) { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.kopieer { min-height: 44px; padding: 0 12px; font-size: 0.9rem; }
+.kopieer { white-space: nowrap; min-height: 44px; padding: 0 12px; font-size: 0.9rem; }
 
 /* Snelkoppelingen naar de onderdelen van een lange pagina. */
 .onderdelen { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 1rem 0; }
