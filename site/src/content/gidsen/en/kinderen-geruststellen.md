@@ -2,51 +2,51 @@
 titel: "Reassuring children and giving structure"
 module: kinderen
 volgorde: 1
-kort: "How to talk with children about an emergency at each age, how to recognise and deal with stress in children, how to keep a daily routine, and what to do with loud noises, when sheltering, when leaving or in a reception centre."
+kort: "How to talk to children of each age about an emergency, recognise and deal with stress, keep up a daily routine without electricity or school, and what to do about darkness, loud noises, sheltering, leaving or staying in a reception centre."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: brochure Samen voorbereid (Prepared together)"
     url: "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf"
-  - naam: "National Crisis Center: Talk about it"
-    url: "https://crisiscenter.be/en/what-can-you-do/zorg-voor-jezelf/talk-about-it"
-  - naam: "Rode Kruis-Vlaanderen: brochure on coping with a shocking event (Hoe ga je om met een schokkende gebeurtenis?)"
-    url: "https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf"
-  - naam: "Rode Kruis-Vlaanderen: brochure on terrorism and what comes after (Terrorisme en dan verder)"
-    url: "https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf"
-  - naam: "UNICEF: How to talk to your children about conflict and war"
-    url: "https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war"
-  - naam: "UNICEF: How to recognize signs of distress in children"
-    url: "https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress"
-  - naam: "UNICEF: How to support your child during conflict and crisis situations"
-    url: "https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations"
-  - naam: "WHO: Helping children cope with stress (poster, 2020)"
-    url: "https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf"
   - naam: "WHO: publication page Psychological first aid"
     url: "https://www.who.int/publications/i/item/9789241548205"
-  - naam: "Yapaka: Comment aider les enfants en cas d'événement tragique ?"
-    url: "https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique"
-  - naam: "Kind en Gezin: helping your child fall asleep more easily"
-    url: "https://www.kindengezin.be/nl/thema/slapen/samen-groeien-gezond-slapen/hoe-slapen-groeit/hoe-je-kind-helpen-om-vlotter-te-slapen"
+  - naam: "Rode Kruis-Vlaanderen: brochure on terrorism and what comes after (Terrorisme en dan verder)"
+    url: "https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf"
+  - naam: "WHO: Helping children cope with stress (poster, 2020)"
+    url: "https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf"
+  - naam: "Rode Kruis-Vlaanderen: brochure on coping with a shocking event (Hoe ga je om met een schokkende gebeurtenis?)"
+    url: "https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf"
   - naam: "Kind en Gezin: basic needs"
     url: "https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften"
+  - naam: "UNICEF: How to talk to your children about conflict and war"
+    url: "https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war"
+  - naam: "UNICEF: How to support your child during conflict and crisis situations"
+    url: "https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations"
+  - naam: "Yapaka: Comment aider les enfants en cas d'événement tragique ?"
+    url: "https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique"
+  - naam: "UNICEF: How to recognize signs of distress in children"
+    url: "https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress"
+  - naam: "Kind en Gezin: helping your child fall asleep more easily"
+    url: "https://www.kindengezin.be/nl/thema/slapen/samen-groeien-gezond-slapen/hoe-slapen-groeit/hoe-je-kind-helpen-om-vlotter-te-slapen"
   - naam: "ONE: Sommeil de votre enfant"
     url: "https://www.one.be/familles/developpement/sommeil-de-votre-enfant"
   - naam: "Gezond Leven: how much toddlers and pre-schoolers should move and sleep"
     url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap"
-  - naam: "IFRC Reference Centre for Psychosocial Support and World Vision: Operational guidance for child friendly spaces (2018)"
-    url: "https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf"
   - naam: "UNHCR Emergency Handbook: Child protection"
     url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
+  - naam: "IFRC Reference Centre for Psychosocial Support and World Vision: Operational guidance for child friendly spaces (2018)"
+    url: "https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf"
+  - naam: "National Crisis Center: Talk about it"
+    url: "https://crisiscenter.be/en/what-can-you-do/zorg-voor-jezelf/talk-about-it"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 Children quickly notice that something is wrong. They overhear conversations and sense the worries of adults. What helps them most is a calm adult nearby, staying with their family, honest explanations at their level, and a day that is as much like an ordinary day as possible. Most children recover within a few weeks after a distressing event.
 
-This guide is about children. Your own stress and psychological first aid for adults are covered in the guide on mental resilience and psychological first aid.
+Your own stress and support for adults are covered in [mental resilience](/en/app/gids/mentale-veerkracht/).
 
-Source: [National Crisis Center: brochure Samen voorbereid](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [Rode Kruis-Vlaanderen: Terrorisme en dan verder](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf)
+Source: [National Crisis Center: brochure Samen voorbereid (Prepared together)](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: publication page Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [Rode Kruis-Vlaanderen: brochure on terrorism and what comes after (Terrorisme en dan verder)](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf)
 
 ## What helps children most
 
@@ -59,7 +59,7 @@ Source: [National Crisis Center: brochure Samen voorbereid](https://crisiscenter
 7. **Being able to do something.** Let children help, such as laying the table, carrying water or reading to a younger child. That gives them the feeling that they can do something.
 8. **Away from distressing images and stories.** Do not let children keep seeing the same images or hearing adults talk about it.
 
-Source: [National Crisis Center: brochure Samen voorbereid](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: Helping children cope with stress](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Rode Kruis-Vlaanderen: Hoe ga je om met een schokkende gebeurtenis?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Kind en Gezin: basic needs](https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften)
+Source: [National Crisis Center: brochure Samen voorbereid (Prepared together)](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: Helping children cope with stress (poster, 2020)](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Rode Kruis-Vlaanderen: brochure on coping with a shocking event (Hoe ga je om met een schokkende gebeurtenis?)](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Kind en Gezin: basic needs](https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften)
 
 ## Talking about the situation
 
@@ -87,7 +87,7 @@ Source: [National Crisis Center: brochure Samen voorbereid](https://crisiscenter
 - Come back to it. A fixed moment, for example once a week, when children can ask questions, helps.
 - Give information in advance and in small pieces rather than all at once.
 
-Source: [UNICEF: How to talk to your children about conflict and war](https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [Rode Kruis-Vlaanderen: Hoe ga je om met een schokkende gebeurtenis?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Yapaka: Comment aider les enfants en cas d'événement tragique ?](https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique) · [WHO: Helping children cope with stress](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf)
+Source: [UNICEF: How to talk to your children about conflict and war](https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [Rode Kruis-Vlaanderen: brochure on coping with a shocking event (Hoe ga je om met een schokkende gebeurtenis?)](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf) · [Yapaka: Comment aider les enfants en cas d'événement tragique ?](https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique) · [WHO: Helping children cope with stress (poster, 2020)](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf)
 
 ## By age
 
@@ -98,7 +98,7 @@ Source: [UNICEF: How to talk to your children about conflict and war](https://ww
 | Primary school children (6 to 12 years) | explain what happened and what is happening now; say that it is not their fault; answer questions honestly; give small tasks; let drawing, writing or play help them express what they feel |
 | Teenagers (12 to 18 years) | talk honestly and as with an adult; ask what they have heard or read; allow sadness without expecting them to be brave; listen without judging; clear agreements; discuss what dangers there are and how they can avoid them; give real responsibility; allow them to talk with people their own age |
 
-Source: [WHO: Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations)
+Source: [WHO: publication page Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations)
 
 ## Recognising stress
 
@@ -115,7 +115,7 @@ Children react in different ways. Many reactions are normal after a distressing 
 
 **Serious signs.** A child who is almost always very quiet or withdrawn, hides, no longer responds or speaks, is constantly extremely worried, wants to hurt others, or is confused, needs more help (see the end of this guide).
 
-Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [WHO: Helping children cope with stress](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Rode Kruis-Vlaanderen: Terrorisme en dan verder](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf)
+Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [WHO: Helping children cope with stress (poster, 2020)](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Rode Kruis-Vlaanderen: brochure on terrorism and what comes after (Terrorisme en dan verder)](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf)
 
 ## What to do about stress
 
@@ -128,7 +128,7 @@ Source: [UNICEF: How to recognize signs of distress in children](https://www.uni
 - **Patience with regression.** Bedwetting, thumb-sucking or no longer wanting to sleep alone usually pass by themselves. Do not punish it.
 - **Do something nice together.** A game, a walk, cooking together.
 
-Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [UNICEF: How to talk to your children about conflict and war](https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war) · [Rode Kruis-Vlaanderen: Hoe ga je om met een schokkende gebeurtenis?](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf)
+Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [UNICEF: How to talk to your children about conflict and war](https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war) · [Rode Kruis-Vlaanderen: brochure on coping with a shocking event (Hoe ga je om met een schokkende gebeurtenis?)](https://www.rodekruis.be/storage/main/2018-031-brochure-schokkende-gebeurtenissen-lr.pdf)
 
 ## With loud noises, sheltering or leaving
 
@@ -137,7 +137,21 @@ Source: [UNICEF: How to recognize signs of distress in children](https://www.uni
 - **If you have to leave.** Explain the steps in order: first this, then that. Let the child bring their own cuddly toy or toy. Involve children in the emergency kit beforehand: let them choose something to put in it themselves.
 - **In a new place.** Set up fixed habits as quickly as possible: a fixed place to sleep, a fixed time for eating and for playing.
 
-Source: [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [National Crisis Center: brochure Samen voorbereid](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: Helping children cope with stress](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf)
+Source: [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [National Crisis Center: brochure Samen voorbereid (Prepared together)](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [WHO: Helping children cope with stress (poster, 2020)](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf)
+
+## Darkness, silence and longing for ordinary life
+
+For a child, weeks without electricity are above all strange: the house is dark, quiet and cold, and everything takes longer.
+
+- **Darkness.** Give each child their own small lamp and show them how it works. Go round the house together before bedtime. Make shadow figures on the wall. Never leave children alone with a candle.
+- **Sleep together** in one room. It is warmer and more reassuring.
+- **No screens.** The first few days often bring boredom and arguments. That passes. Say when something fun is coming: after dinner we will play a game.
+- **Different food.** Let children help choose and cook. Keep a small regular moment with something tasty, for example on Sundays.
+- **No school and no friends.** Arrange fixed times with other families in the street.
+- **A paper calendar.** Cross off each day together and write down one good thing. Do not promise a date when everything will work again.
+- **Questions about shortages.** Say what there is: "We have water and food for this week, and tomorrow we will fetch some more."
+
+Source: [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [Kind en Gezin: basic needs](https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften) · [UNICEF: How to talk to your children about conflict and war](https://www.unicef.org/parenting/child-care/how-talk-your-children-about-conflict-and-war) · [National Crisis Center: brochure Samen voorbereid (Prepared together)](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf)
 
 ## Keeping a daily routine
 
@@ -145,7 +159,7 @@ A more or less predictable day, with clear agreements, is a basic need of a chil
 
 - **The same start and end every day.** Getting up, getting dressed, having breakfast together and going over the day. In the evening, the same ritual in the same order.
 - **A daily plan you can see.** Draw or write the day on a sheet of paper: eating, playing, learning, outside, rest. Young children understand drawings better than clock times.
-- **Learning and playing.** Plan time for learning, for safe play and for relaxation. See the guide on home schooling without electricity for a daily routine by age.
+- **Learning and playing.** Plan time for learning, for safe play and for relaxation. There is a daily routine for each age in [home schooling](/en/app/gids/thuisonderwijs/), and games without electricity in [games and activities](/en/app/gids/spelletjes-en-bezigheid/).
 - **Tasks.** Give each child a fixed small task.
 - **News.** Keep the news away from young children. Follow it yourself at fixed times, not all day.
 - **Weekly rituals.** A fixed games time, a story on Sunday, a moment to ask questions.
@@ -159,18 +173,18 @@ A more or less predictable day, with clear agreements, is a basic need of a chil
 - After a move or a distressing event, children often sleep worse for a while. Comfort them and stay nearby.
 - Guideline values, naps included: babies from 4 to 11 months 12 to 16 hours, toddlers from 1 to 2 years 11 to 14 hours, pre-schoolers from 3 to 5 years 10 to 13 hours. Above all, look at your own child.
 
-Source: [Kind en Gezin: basic needs](https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [WHO: Helping children cope with stress](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Yapaka: Comment aider les enfants en cas d'événement tragique ?](https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique) · [Kind en Gezin: helping your child fall asleep more easily](https://www.kindengezin.be/nl/thema/slapen/samen-groeien-gezond-slapen/hoe-slapen-groeit/hoe-je-kind-helpen-om-vlotter-te-slapen) · [ONE: Sommeil de votre enfant](https://www.one.be/familles/developpement/sommeil-de-votre-enfant) · [Gezond Leven: how much toddlers and pre-schoolers should move and sleep](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap)
+Source: [Kind en Gezin: basic needs](https://www.kindengezin.be/nl/thema/ontwikkeling-en-gedrag/sociale-en-emotionele-ontwikkeling/basisbehoeften) · [UNICEF: How to support your child during conflict and crisis situations](https://www.unicef.org/parenting/emergencies/how-support-your-child-during-conflict-and-crisis-situations) · [WHO: Helping children cope with stress (poster, 2020)](https://www.who.int/docs/default-source/coronaviruse/helping-children-cope-with-stress-print.pdf) · [Yapaka: Comment aider les enfants en cas d'événement tragique ?](https://www.yapaka.be/texte/texte-comment-aider-les-enfants-en-cas-devenement-tragique) · [Kind en Gezin: helping your child fall asleep more easily](https://www.kindengezin.be/nl/thema/slapen/samen-groeien-gezond-slapen/hoe-slapen-groeit/hoe-je-kind-helpen-om-vlotter-te-slapen) · [ONE: Sommeil de votre enfant](https://www.one.be/familles/developpement/sommeil-de-votre-enfant) · [Gezond Leven: how much toddlers and pre-schoolers should move and sleep](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap)
 
 ## In a reception centre
 
 - Stay together as a family. Ask for places next to each other.
 - Make your own corner with familiar things: a blanket, a cuddly toy, a photo.
 - Keep your own habits from home, even in a busy room.
-- Ask whether there is a safe, supervised space for children, or help set one up with other parents. How to do that is explained in the guide on games and activities without electricity.
+- Ask whether there is a safe, supervised space for children, or help set one up with other parents. How to do that is explained in [games and activities](/en/app/gids/spelletjes-en-bezigheid/).
 - Ask children what they need and what they want to do.
 - **A child without parents.** Never leave the child alone. Report it immediately to the person in charge of the centre or to the emergency services. Do not try to trace the family yourself if there is a service that does this.
 
-Source: [WHO: Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [UNHCR Emergency Handbook: Child protection](https://emergency.unhcr.org/protection/persons-risk/child-protection) · [IFRC and World Vision: Operational guidance for child friendly spaces](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
+Source: [WHO: publication page Psychological first aid](https://www.who.int/publications/i/item/9789241548205) · [UNHCR Emergency Handbook: Child protection](https://emergency.unhcr.org/protection/persons-risk/child-protection) · [IFRC Reference Centre for Psychosocial Support and World Vision: Operational guidance for child friendly spaces (2018)](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
 
 ## Looking after yourself as a parent
 
@@ -192,4 +206,4 @@ Seek help from a GP, a nurse or the care workers at the reception centre if:
 - the child went through something very distressing, such as the loss of a parent or violence;
 - you are very worried, or can no longer look after your children yourself.
 
-Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [Rode Kruis-Vlaanderen: Terrorisme en dan verder](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf) · [IFRC and World Vision: Operational guidance for child friendly spaces](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
+Source: [UNICEF: How to recognize signs of distress in children](https://www.unicef.org/parenting/child-care/how-to-recognize-signs-of-distress) · [Rode Kruis-Vlaanderen: brochure on terrorism and what comes after (Terrorisme en dan verder)](https://www.rodekruis.be/storage/main/rodekruis-vlaanderen-terrorismeendanverder.pdf) · [IFRC Reference Centre for Psychosocial Support and World Vision: Operational guidance for child friendly spaces (2018)](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
