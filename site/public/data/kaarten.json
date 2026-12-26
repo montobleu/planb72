@@ -4388,10 +4388,10 @@
       ],
       "maxzoom": 12,
       "zak": false,
-      "bytes": 14003963,
+      "bytes": 10488807,
       "pad": "/data/lu-hoogte.pmtiles",
       "r2": "lu-hoogte.pmtiles",
-      "sha256": "0698ce3c696027d66cdcf9c4f8d0935d040e917dfbe02c82e090251899a87dd8",
+      "sha256": "d1129f7dd87640c07fe79e6fb0043735a4272f8d16fbfcaafbb56755d1d17a1e",
       "build": "20261226",
       "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen; Luxemburg: Lidar 2024, ACT (CC0)"
     },
@@ -4436,6 +4436,27 @@
       "sha256": "356cae89ea26faf479529900d622bdb950f424d692558416dd77962bdcba1c1b",
       "build": "20261226",
       "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Nederland: AHN (CC0); Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen; Luxemburg: Lidar 2024, ACT (CC0)"
+    },
+    {
+      "id": "nl-hoogte",
+      "naam": "Nederland, hoogte",
+      "omschrijving": "Reliëf, hoogtelijnen en hoogte op een punt",
+      "groep": "hoogte",
+      "land": "nl",
+      "bbox": [
+        2.93,
+        50.74,
+        7.24,
+        54.02
+      ],
+      "maxzoom": 12,
+      "zak": false,
+      "bytes": 94585145,
+      "pad": "/data/nl-hoogte.pmtiles",
+      "r2": "nl-hoogte.pmtiles",
+      "sha256": "bca2abeed58dd5d1cc03bf7e234a40ebc0f6841dd0b643df519bc741539972e3",
+      "build": "20261226",
+      "bron": "Hoogte: gemaakt met Copernicus WorldDEM-30 © DLR e.V. 2010-2014 en © Airbus Defence and Space GmbH 2014-2018, geleverd onder COPERNICUS door de Europese Unie en ESA; alle rechten voorbehouden; Nederland: AHN (CC0); Vlaanderen: Digitaal Hoogtemodel Vlaanderen II, bron: Digitaal Vlaanderen"
     }
   ]
 }
