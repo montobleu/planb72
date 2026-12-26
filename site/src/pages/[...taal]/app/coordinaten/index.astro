@@ -1,0 +1,182 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import { COORD } from '../../../../i18n/tools/coordinaten';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+import '../../../../styles/tools.css';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = COORD[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <form novalidate>
+    <label for="punt">{t.punt}</label>
+    <input id="punt" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" aria-describedby="punt-hint punt-status" />
+    <p class="hint" id="punt-hint">{t.hint}</p>
+    <p class="hint" id="punt-status" role="status"></p>
+    <div class="knoppen dicht">
+      <button class="knop hoofd" type="button" id="mijn">{t.mijn}</button>
+      <button class="knop" type="button" id="naar-kaart" disabled>{t.kaart}</button>
+      <button class="knop" type="button" id="wis">{t.wis}</button>
+    </div>
+  </form>
+
+  <section id="uitkomst" hidden>
+    <h2 id="stelsels-kop">{t.stelselTitel}</h2>
+    <p class="sr-only" role="status" id="kopie-status"></p>
+    <table class="waarden stelsels" aria-labelledby="stelsels-kop">
+      <thead class="sr-only"><tr>{t.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
+      <tbody id="rijen"></tbody>
+    </table>
+    <p class="klein">{t.buiten}</p>
+  </section>
+
+  <h2>{t.tweeTitel}</h2>
+  <form novalidate>
+    <label for="twee">{t.twee}</label>
+    <input id="twee" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" aria-describedby="twee-hint twee-status" />
+    <p class="hint" id="twee-hint">{t.tweeHint}</p>
+    <p class="hint" id="twee-status" role="status"></p>
+    <div class="knoppen dicht"><button class="knop" type="button" id="wissel">{t.wissel}</button></div>
+  </form>
+  <div class="uitkomst" id="afstand" role="status" hidden></div>
+  <p class="klein">{t.noord}</p>
+
+  <h2>{t.nauwTitel}</h2>
+  <ul>{t.nauw.map((n) => <li>{n}</li>)}</ul>
+  <p class="melding waarschuwing">{t.verwar}</p>
+
+  <dialog id="lees" aria-labelledby="lees-kop">
+    <h2 id="lees-kop"><span class="klein">{t.leesTitel}</span><br /><span id="lees-stelsel"></span></h2>
+    <p class="reus" id="lees-waarde"></p>
+    <p class="gespeld" id="lees-gespeld"></p>
+    <p class="klein">{t.leesUitleg}</p>
+    <form method="dialog"><button class="knop hoofd">{t.sluit}</button></form>
+  </dialog>
+  <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'signalen-en-noodcodes', 'noodoproep']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://www.vlaanderen.be/digitaal-vlaanderen/van-lambert-1972-naar-lambert-2008/omzettingsmethoden',
+    'https://orbi.uliege.be/bitstream/2268/131003/1/BEREF',
+    'https://www.vlaanderen.be/datavindplaats/catalogus/testdata-transformatie-lambert-72-naar-lambert-2008-coordinaten',
+    'https://www.nsgi.nl/coordinatenstelsels-en-transformaties/coordinatentransformaties/rdnap-etrs89-rdnaptrans',
+    'https://earth-info.nga.mil/',
+  ]} />
+</App>
+<style>
+  #punt, #twee { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .stelsels :global(td), .stelsels :global(th) { vertical-align: middle; }
+  .stelsels :global(th small) { display: block; font-weight: 400; color: var(--tekst-2); font-size: 0.85rem; }
+  .stelsels :global(td.waarde) { font-size: 1.1rem; user-select: all; }
+  .stelsels :global(td:last-child) { width: 1%; }
+  .stelsels :global(.acties) { display: flex; gap: 8px; justify-content: flex-end; }
+  /* Smal scherm: naam, waarde en knoppen onder elkaar. */
+  @media (max-width: 640px) {
+    .stelsels, .stelsels :global(tbody), .stelsels :global(tr), .stelsels :global(td), .stelsels :global(tbody th) { display: block; }
+    .stelsels :global(tr) { padding: 10px; border-bottom: 1px solid var(--rand); }
+    .stelsels :global(td), .stelsels :global(tbody th) { border: 0; padding: 2px 0; width: auto !important; }
+    .stelsels :global(.acties) { justify-content: flex-start; margin-top: 6px; }
+  }
+  dialog { width: min(100vw - 24px, 44rem); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid var(--rand-sterk); border-radius: var(--radius); background: var(--bg); color: var(--tekst); padding: 20px; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.7); }
+  dialog h2 { margin-top: 0; }
+  .reus { font-size: clamp(2rem, 9vw, 3.6rem); font-weight: 700; line-height: 1.25; margin: 0.5rem 0; font-variant-numeric: tabular-nums; }
+  .gespeld { font-size: 1.3rem; line-height: 1.6; }
+</style>
+<script>
+  import { COORD } from '../../../../i18n/tools/coordinaten';
+  import { appPad, klant } from '../../../../i18n/klant';
+  import { bewaar, lees } from '../../../../lib/app';
+  import { afstandPeiling, decimaal, gradenMinuten, gradenMinutenSeconden, herken, inBelgie, inNederland, naarLambert2008, naarLambert72, naarMGRS, naarRD, naarUTM, SPELLING, type Punt, type Vlak } from '../../../../lib/geodesie';
+  import { toestelPlaats } from '../../../../lib/plaats';
+  import { el, fmt, id, kopieer, meldFout, nietVerzenden, taal } from '../../../../lib/tools-dom';
+  const t = COORD[taal()], frans = taal() === 'fr', punten = frans ? '\u00a0:' : ':', letters = klant().windstreken;
+  const punt = id<HTMLInputElement>('punt'), twee = id<HTMLInputElement>('twee');
+  type Id = keyof typeof t.stelsels;
+  let een: Punt | null = null;
+
+  function stelsels(p: Punt): [Id, string][] {
+    const xy = (v: Vlak) => `${v.x.toFixed(0)}, ${v.y.toFixed(0)}`, uit: [Id, string][] = [['graden', decimaal(p)], ['dms', gradenMinutenSeconden(p)], ['dm', gradenMinuten(p)]];
+    if (p.lat >= -80 && p.lat <= 84) { const u = naarUTM(p); uit.push(['utm', `${u.zone}${u.band} ${Math.floor(u.x)} ${Math.floor(u.y)}`], ['mgrs', naarMGRS(p)]); }
+    if (inBelgie(p)) uit.push(['lambert72', xy(naarLambert72(p))], ['lambert2008', xy(naarLambert2008(p))]);
+    if (inNederland(p)) uit.push(['rd', xy(naarRD(p))]);
+    return uit;
+  }
+  /** Letter voor letter: letters volgens het spellingsalfabet, cijfers als woord. */
+  const gespeld = (s: string) => [...s].map((c) => (c === ' ' ? ' ·' : /\d/.test(c) ? ` ${t.cijfers[Number(c)]}` : SPELLING[c] ? ` ${SPELLING[c]}` : t.tekens[c] ? ` ${t.tekens[c]}` : '')).join('').replace(/komma ·|virgule ·|Komma ·|comma ·/g, '·').replace(/( ·)+/g, ' ·').trim();
+
+  function voorlezen(naam: string, waarde: string) {
+    id('lees-stelsel').textContent = naam;
+    id('lees-waarde').textContent = waarde;
+    id('lees-gespeld').textContent = gespeld(waarde);
+    id<HTMLDialogElement>('lees').showModal();
+  }
+
+  function toon(status?: string) {
+    const h = punt.value.trim() ? herken(punt.value, frans) : null;
+    een = h?.punt ?? null;
+    const s = id('punt-status');
+    s.classList.toggle('fout', !!punt.value.trim() && !h);
+    meldFout(punt, s, punt.value.trim() && !h ? t.fout : '');
+    if (h) s.textContent = status ?? t.herkend(t.stelsels[h.formaat][0]);
+    id('uitkomst').hidden = !een;
+    id<HTMLButtonElement>('naar-kaart').disabled = !een;
+    if (een) id('rijen').replaceChildren(...stelsels(een).map(([i, w]) => {
+      const [naam, uitleg] = t.stelsels[i], tr = el('tr'), th = el('th', naam), td = el('td'), acties = el('div', '', 'acties');
+      th.scope = 'row'; th.append(el('small', uitleg));
+      const k = el('button', t.kopieer, 'knop kopieer'), l = el('button', t.lees, 'knop kopieer');
+      k.type = l.type = 'button';
+      k.setAttribute('aria-label', `${t.kopieer}: ${naam}`); l.setAttribute('aria-label', `${t.lees}: ${naam}`);
+      k.addEventListener('click', async () => {
+        const goed = await kopieer(w);
+        k.textContent = goed ? t.gekopieerd : t.kopieer;
+        id('kopie-status').textContent = goed ? `${t.gekopieerd}: ${naam}` : t.kopieFout;
+        id('kopie-status').className = goed ? 'sr-only' : 'fout'; // mislukt: ook zichtbaar melden
+        if (!goed) { const r = document.createRange(); r.selectNodeContents(tr.querySelector('.waarde')!); getSelection()?.removeAllRanges(); getSelection()?.addRange(r); }
+        setTimeout(() => { k.textContent = t.kopieer; id('kopie-status').textContent = ''; }, goed ? 2000 : 8000);
+      });
+      l.addEventListener('click', () => voorlezen(naam, w));
+      acties.append(k, l); td.append(acties);
+      tr.append(th, el('td', w, 'waarde'), td);
+      return tr;
+    }));
+    bewaar('coordinaten', [punt.value.slice(0, 200), twee.value.slice(0, 200)]);
+    afstand();
+  }
+
+  function afstand() {
+    const h = twee.value.trim() ? herken(twee.value, frans) : null, s = id('twee-status'), uit = id('afstand');
+    s.classList.toggle('fout', !!twee.value.trim() && !h);
+    meldFout(twee, s, twee.value.trim() && !h ? t.fout : '');
+    if (h) s.textContent = t.herkend(t.stelsels[h.formaat][0]);
+    uit.hidden = !(een && h);
+    if (!een || !h) return;
+    const r = afstandPeiling(een, h.punt);
+    if (r.afstand < 0.5) { uit.replaceChildren(el('p', t.zelfde)); return; }
+    const m = r.afstand, a = m < 1000 ? `${fmt(m)} m` : `${fmt(m / 1000, m < 10000 ? 2 : m < 100000 ? 1 : 0)} km`;
+    const graden = (g: number) => `${fmt(Math.round(g) % 360)}° (${letters[Math.round(g / 45) % 8]})`;
+    uit.replaceChildren(el('p', `${t.afstand}${punten} ${a}`, 'groot'), el('p', `${t.heen}${punten} ${graden(r.peiling)}`), el('p', `${t.terug}${punten} ${graden(r.terug)}`));
+  }
+
+  punt.addEventListener('input', () => toon());
+  twee.addEventListener('input', () => toon());
+  id('wis').addEventListener('click', () => { punt.value = ''; toon(); punt.focus(); });
+  id('wissel').addEventListener('click', () => { [punt.value, twee.value] = [twee.value, punt.value]; toon(); });
+  id('mijn').addEventListener('click', async (e) => {
+    const k = e.currentTarget as HTMLButtonElement;
+    k.textContent = t.zoeken;
+    const p = await toestelPlaats();
+    k.textContent = t.mijn;
+    if (!p) { const s = id('punt-status'); s.classList.add('fout'); s.textContent = t.geenGps; return; }
+    punt.value = decimaal(p);
+    toon(t.gps(fmt(Math.max(1, p.nauwkeurig))));
+  });
+  // De kaart opent op het beeld dat ze zelf het laatst bewaarde: zet dat op dit punt.
+  id('naar-kaart').addEventListener('click', () => { if (een) { bewaar('kaartbeeld', { c: [een.lon, een.lat], z: 15 }); location.href = appPad('/app/kaart/'); } });
+  nietVerzenden();
+  const oud = lees<string[]>('coordinaten', []);
+  punt.value = oud[0] ?? ''; twee.value = oud[1] ?? '';
+  toon();
+</script>

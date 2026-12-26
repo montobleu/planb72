@@ -160,6 +160,16 @@ op 4 bytes uitgelijnd. Het zoekdeel staat apart, zodat de app kan zoeken in alle
 het netwerk uit te pakken. De app leest het formaat in `site/src/lib/routegraaf.ts`; wie de lijst
 met wegtypes of vlaggen wijzigt, past beide bestanden aan en verhoogt `VERSIE`.
 
+## Satellietbeeld en hoogte
+
+```sh
+uv run pipeline/satelliet.py be nl lu   # pipeline/out/raster/<land>-satelliet.pmtiles
+uv run pipeline/hoogte.py be nl lu      # pipeline/out/raster/<land>-hoogte.pmtiles
+```
+
+Deze twee scripts hebben wel Python-pakketten nodig (numpy, rasterio, pillow, shapely, scipy); `uv`
+installeert ze zelf. Bronnen, licenties, groottes en de stappen voor R2: `docs/satelliet.md`.
+
 ## Downloadcatalogus
 
 ```sh

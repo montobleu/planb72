@@ -342,6 +342,8 @@ def schrijf_overzicht(resultaat):
             if d.get("land") is None:
                 item.pop("land", None)
             lijst.append(item)
+    # Satelliet en hoogte komen uit pipeline/satelliet.py en pipeline/hoogte.py: laten staan.
+    lijst.extend(p for p in resultaat.values() if p.get("groep") in ("satelliet", "hoogte"))
     with open(OVERZICHT, "w", encoding="utf-8") as f:
         json.dump({
             "bijgewerkt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

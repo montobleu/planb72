@@ -255,9 +255,9 @@ Diese Hilfetelefone sind für ein Gespräch da, wenn Telefon oder Internet wiede
 | --- | --- | --- |
 | Ihr Hausarzt | | über Ihre Gefühle sprechen |
 | Bereitschaftsarzt | 1733 | außerhalb der Sprechzeiten |
-| Tele-Onthaal | rufen Sie 106 an oder chatten Sie über tele-onthaal.be | alle, die ein Gespräch brauchen |
+| Tele-Onthaal | rufen Sie 106 an oder chatten Sie über tele-onthaal.be; auf Französisch 107, auf Deutsch 108 | alle, die ein Gespräch brauchen |
 | Awel | 102 oder awel.be | Kinder und Jugendliche |
-| Zelfmoordlijn 1813 | 1813 oder zelfmoord1813.be; auch Chat mit Freiwilligen und E-Mail | |
+| Zelfmoordlijn 1813 | 1813 oder zelfmoord1813.be; auch Chat mit Freiwilligen und E-Mail; auf Französisch 0800 32 123 | |
 | Hulplijn geweld | 1712 oder 1712.be | Spannungen in Beziehungen und Gewalt, alle Altersgruppen |
 
 Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Nationales Krisenzentrum: Sprechen Sie darüber](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber) · [Nationales Krisenzentrum: Mein eigener Notfallplan](https://krisenzentrum.be/sites/default/files/documents/files/MeinNotfallplan_PDF.pdf)

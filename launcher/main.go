@@ -21,6 +21,7 @@ import (
 	"path"
 	"path/filepath"
 	"runtime"
+	"sort"
 	"strconv"
 	"strings"
 	"syscall"
@@ -63,7 +64,8 @@ func run(args []string, stdin *os.File, uit, fout *os.File) int {
 	fl.SetOutput(fout)
 	mapFlag := fl.String("map", "", "map met de site (standaard: map 'planb72' of 'site' naast dit programma)")
 	poort := fl.Int("poort", standaardPoort, "poort om op te luisteren; bij een bezette poort de volgende vrije")
-	hotspot := fl.Bool("hotspot", false, "luister op alle netwerkinterfaces zodat anderen in de buurt kunnen meelezen")
+	hotspot := fl.Bool("hotspot", false, "baken: luister op alle netwerkinterfaces zodat anderen in de buurt kunnen meelezen, met groepschat en prikbord")
+	bewaren := fl.String("berichten-bewaren", "", "met --hotspot: bewaar groepschat en prikbord in dit `bestand` (standaard alleen in het geheugen)")
 	geenBrowser := fl.Bool("geen-browser", false, "open de browser niet automatisch")
 	pakketten := fl.String("pakketten", "", "`manifest` (JSON) van planb72.org/download/: haal eerst de gekozen pakketten op naar <site>/data")
 	var bronnen bronLijst
@@ -81,7 +83,7 @@ Gebruik / Usage: planb72-start [opties]
 		fl.PrintDefaults()
 		fmt.Fprint(fout, `
 Voorbeeld / Example:
-  planb72-start --hotspot          (anderen op hetzelfde wifi/hotspot lezen mee)
+  planb72-start --hotspot          (baken: anderen op hetzelfde wifi/hotspot lezen en chatten mee)
   planb72-start --map D:\planb72 --geen-browser
   planb72-start --pakketten planb72-pakketten.json   (eerst ophalen / download first)
 `)
@@ -113,9 +115,18 @@ Voorbeeld / Example:
 		return fataal(stdin, fout, errors.New("--alleen-ophalen werkt alleen samen met --pakketten <manifest>"))
 	}
 
+	var dienst *berichtendienst
 	host := "127.0.0.1"
 	if *hotspot {
 		host = "0.0.0.0"
+		dienst = nieuweDienst(lanAdressen)
+		if *bewaren != "" {
+			if err := dienst.bewaarIn(*bewaren, siteMap); err != nil {
+				return fataal(stdin, fout, err)
+			}
+		}
+	} else if *bewaren != "" {
+		return fataal(stdin, fout, errors.New("--berichten-bewaren werkt alleen samen met --hotspot"))
 	}
 	ln, gekozen, err := luisterVanaf(host, *poort)
 	if err != nil {
@@ -126,7 +137,7 @@ Voorbeeld / Example:
 	}
 
 	srv := &http.Server{
-		Handler:           nieuweHandler(siteMap, !*hotspot),
+		Handler:           metNabij(nieuweHandler(siteMap, !*hotspot), dienst),
 		ReadHeaderTimeout: 10 * time.Second,
 		IdleTimeout:       60 * time.Second,
 		// Bewust geen WriteTimeout: kaartbestanden kunnen groot zijn.
@@ -135,16 +146,16 @@ Voorbeeld / Example:
 	url := fmt.Sprintf("http://127.0.0.1:%d", gekozen)
 	fmt.Fprintf(uit, "PlanB72 draait op %s — sluit dit venster om te stoppen.\n", url)
 	fmt.Fprintf(uit, "Site: %s\n", siteMap)
-	if *hotspot {
-		adressen := lanAdressen()
-		if len(adressen) == 0 {
-			fmt.Fprintln(uit, "Hotspot-modus, maar geen netwerkadres gevonden. Zet eerst wifi of de hotspot aan.")
-		} else {
-			fmt.Fprintln(uit, "Anderen in de buurt kunnen meelezen via:")
-			for _, a := range adressen {
-				fmt.Fprintf(uit, "  http://%s:%d\n", a, gekozen)
+	if dienst != nil {
+		toonBaken(uit, lanAdressen(), gekozen)
+		srv.RegisterOnShutdown(dienst.sluit)
+		go dienst.bewaarLus(func(err error) { fmt.Fprintf(fout, "Kon de berichten niet bewaren: %v\n", err) })
+		defer func() {
+			dienst.sluit()
+			if err := dienst.bewaar(); err != nil {
+				fmt.Fprintf(fout, "Kon de berichten niet bewaren: %v\n", err)
 			}
-		}
+		}()
 	}
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
@@ -266,9 +277,32 @@ func luisterVanaf(host string, start int) (net.Listener, int, error) {
 	return nil, 0, laatste
 }
 
-// lanAdressen geeft de IPv4-adressen van alle actieve LAN-interfaces.
+// toonBaken zet in de console hoe anderen meedoen, met een QR-code.
+func toonBaken(uit *os.File, adressen []string, poort int) {
+	if len(adressen) == 0 {
+		fmt.Fprintln(uit, "Hotspot-modus, maar geen netwerkadres gevonden. Zet eerst wifi of de hotspot aan en start opnieuw.")
+		return
+	}
+	fmt.Fprintln(uit, "\nBaken aan. Anderen op hetzelfde wifi-netwerk of dezelfde hotspot openen in hun browser:")
+	for _, a := range adressen {
+		fmt.Fprintf(uit, "  http://%s:%d\n", a, poort)
+	}
+	if st, err := uit.Stat(); err == nil && st.Mode()&os.ModeCharDevice != 0 {
+		link := fmt.Sprintf("http://%s:%d/app/nabij/", adressen[0], poort)
+		fmt.Fprintf(uit, "\nOf ze scannen deze code (%s):\n\n%s", link, qrConsole(link, runtime.GOOS != "windows"))
+	}
+	fmt.Fprint(uit, "\nGroepschat en prikbord staan op /app/nabij/. Iedereen op het netwerk kan ze lezen.\n\n")
+}
+
+// lanAdressen geeft de IPv4-adressen van alle actieve LAN-interfaces, het
+// waarschijnlijkste adres eerst: eigen hotspots, dan gewone thuisnetwerken,
+// en VPN-verbindingen als laatste.
 func lanAdressen() []string {
-	var uit []string
+	type adres struct {
+		ip   string
+		rang int
+	}
+	var lijst []adres
 	ifs, err := net.Interfaces()
 	if err != nil {
 		return nil
@@ -287,11 +321,30 @@ func lanAdressen() []string {
 				continue
 			}
 			if ip4 := ipn.IP.To4(); ip4 != nil && !ip4.IsLinkLocalUnicast() {
-				uit = append(uit, ip4.String())
+				lijst = append(lijst, adres{ip4.String(), adresRang(ip4, i.Flags&net.FlagPointToPoint != 0)})
 			}
 		}
 	}
+	sort.SliceStable(lijst, func(a, b int) bool { return lijst[a].rang < lijst[b].rang })
+	uit := make([]string, 0, len(lijst))
+	for _, a := range lijst {
+		uit = append(uit, a.ip)
+	}
 	return uit
+}
+
+// adresRang: 0 voor de vaste adressen van een eigen hotspot (Windows, macOS,
+// NetworkManager), 1 voor andere privé-adressen, 2 voor de rest, 3 voor VPN.
+func adresRang(ip net.IP, vpn bool) int {
+	switch s := ip.String(); {
+	case vpn:
+		return 3
+	case s == "192.168.137.1" || s == "192.168.2.1" || s == "10.42.0.1":
+		return 0
+	case ip.IsPrivate():
+		return 1
+	}
+	return 2
 }
 
 func openBrowser(url string) error {
@@ -349,12 +402,20 @@ const pagina404 = `<!doctype html>
 </body></html>
 `
 
+// Zelfde beleid als site/public/_headers, maar zonder de bezoekersstatistiek: het
+// baken heeft vaak geen internet, en een script dat blijft wachten op een server
+// die er niet is, houdt de andere scripts van de pagina op.
+const inhoudBeleid = "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; " +
+	"style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; " +
+	"child-src 'self' blob:; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+
 // nieuweHandler serveert de map. Met alleenLokaal wordt een Host-header die
 // niet naar de eigen machine wijst geweigerd (bescherming tegen DNS-rebinding).
 func nieuweHandler(dir string, alleenLokaal bool) http.Handler {
 	fsys := veiligFS{http.Dir(dir)}
 	files := http.FileServer(fsys)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Security-Policy", inhoudBeleid)
 		if alleenLokaal && !lokaleHost(r.Host) {
 			http.Error(w, "Verboden / Forbidden", http.StatusForbidden)
 			return
@@ -388,10 +449,6 @@ func nieuweHandler(dir string, alleenLokaal bool) http.Handler {
 }
 
 func lokaleHost(hostPoort string) bool {
-	h := hostPoort
-	if hh, _, err := net.SplitHostPort(hostPoort); err == nil {
-		h = hh
-	}
-	h = strings.Trim(strings.ToLower(h), "[]")
+	h := alleenHost(hostPoort)
 	return h == "127.0.0.1" || h == "localhost" || h == "::1"
 }

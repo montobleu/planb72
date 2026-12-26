@@ -17,3 +17,5 @@ Punten met "betrouwbaarheid": "open-bron" komen alleen uit Overture; het veld
 negen soorten plekken in vijf landen, vertaling van de categorieën, weglaten van
 namen die alleen de naam van een persoon zijn, samenvoegen van dubbels en
 koppelen aan OpenStreetMap en officiële registers.
+
+Satellietbeeld en hoogtegegevens: zie satelliet-hoogte.txt.

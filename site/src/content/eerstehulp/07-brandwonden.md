@@ -3,8 +3,10 @@ titel: Brandwonden
 volgorde: 7
 kort: "Koel een brandwonde meteen met stromend leidingwater, minstens 10 en liefst 20 minuten. Chemische en elektrische brandwonden: altijd 112 bellen of hulp laten halen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
+  - naam: "Antigifcentrum: Ovenreiniger en ontvetter"
+    url: https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij brandwonden"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden
   - naam: "Rode Kruis-Vlaanderen: affiche Eerste hulp bij brandwonden (mei 2026)"
@@ -72,13 +74,13 @@ Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap
 
 1. Zorg voor je eigen veiligheid. Raak het product niet aan zonder handschoenen die ertegen bestand zijn. Verlucht als er dampen zijn.
 2. Bel 112 of laat bellen. Werkt de telefoon, bel daarna ook het Antigifcentrum op 070 245 245 voor advies over de eerste hulp. Hou de verpakking bij de hand.
-3. Spoel de huid met stromend water tot de pijn vermindert.
+3. Spoel de huid met veel lauw, stromend water, minstens 30 minuten. Bij een basisch product zoals ovenreiniger of ontstopper kan 2 uur nodig zijn.
 4. Let op dat het verdunde product niet over gezonde huid of het andere oog loopt.
 5. Doe besmette kleding en sieraden uit, tenzij ze vastkleven.
 
 ### Chemisch product in het oog
 
-1. Spoel het oog onmiddellijk met proper water.
+1. Spoel het oog onmiddellijk met proper, lauw water, minstens 30 minuten.
 2. Haal contactlenzen uit tijdens het spoelen.
 3. Hou het hoofd zo dat het spoelwater niet in het andere oog of over gezonde huid loopt.
 4. Breng geen andere producten aan zonder medisch advies.
@@ -91,7 +93,7 @@ Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap
 3. Koel en dek de zichtbare brandwonden af zoals hierboven.
 4. Hou er rekening mee dat er inwendige letsels kunnen zijn.
 
-Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Eerste hulp bij brandwonden](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Bron: [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Eerste hulp bij brandwonden](https://www.rodekruis.be/storage/main/2026-affiche-eh-bij-brandwonden.pdf) · [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Ovenreiniger en ontvetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/)
 
 ## Als hulp lang op zich laat wachten
 

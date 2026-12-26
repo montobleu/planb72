@@ -14,17 +14,24 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | --- | --- |
 | Website (start, download, meehelpen, bronnen, status, doneren, over) | gebouwd |
 | Web-app, installeerbaar en offline (service worker) | gebouwd |
-| Wat nu? — 16 scenariokaarten | concept, wacht op nazicht en toestemming |
+| Wat nu? — 34 scenariokaarten | concept, wacht op nazicht |
+| Gidsen — 79, in 18 rubrieken | concept, wacht op nazicht |
 | Noodnummers en officiële kanalen België | gebouwd, bronnen gelinkt |
 | Landinfo Nederland, Luxemburg, Frankrijk, Duitsland | concept, wacht op nazicht door een landbeheerder |
 | Kaartlagen en kaartpakketten per land (overzicht, standaard, straatniveau per regio) | gebouwd |
 | Kaart: basiskaart België (PMTiles, tot zoom 9) en tien lagen uit OpenStreetMap | gebouwd |
 | Kaartlagen verrijkt met officiële bronnen en eigen, nagekeken aanvullingen; herkomst per punt; melden vanuit de app | gebouwd voor België, zie [docs/kaartdata.md](docs/kaartdata.md) |
 | Routeplanning te voet, fiets en auto, zonder internet (9 regio's) | gebouwd, zie [docs/routeplanning.md](docs/routeplanning.md) |
+| Satellietbeeld (10 m), hoogte, reliëf en hoogtelijnen voor België, Nederland en Luxemburg | gebouwd, zie [docs/satelliet.md](docs/satelliet.md) |
 | Nucleair: sites, zones, afstand en richting | gebouwd; coördinaten te controleren |
 | Schuilen: keuzehulp, checklist eigen huis, mogelijke schuilplekken | gebouwd |
 | Hulpmiddelen: voorraad, checklists, noodplan, SOS-lamp, morse, kompas, notities | gebouwd |
-| Eerste hulp | bewust leeg tot er toestemming en een medisch nalezer is |
+| Hulpmiddelen richting, tijd en weer: sterren, zon en maan, coördinaten, meten, onweer, gevoelstemperatuur, omrekenen, geluidssignaal | gebouwd, zie [docs/hulpmiddelen-richting-en-weer.md](docs/hulpmiddelen-richting-en-weer.md); sensoren nog te proberen op echte telefoons |
+| Hulpmiddelen zorg en voorraad: medische kaart, reanimatieritme, verloop, wachtrooster, water zuiveren, voedsel, energie, taalgids (28 talen) | gebouwd, zie [docs/hulpmiddelen-zorg-en-voorraad.md](docs/hulpmiddelen-zorg-en-voorraad.md); taalgids na te lezen |
+| Bibliotheek: Wikipedia en andere open naslagwerken offline (ZIM) | gebouwd, zie [docs/bibliotheek.md](docs/bibliotheek.md) |
+| Vraag het de gidsen: zoeken in gewone taal, letterlijke passages | gebouwd, zie [docs/vraag.md](docs/vraag.md); samenvatten met een taalmodel staat uit |
+| Nabij: berichten en delen zonder internet, baken via het startprogramma | gebouwd, zie [docs/nabij.md](docs/nabij.md) |
+| Eerste hulp — 31 onderwerpen | concept, wacht op nazicht door een zorgverlener |
 | Keuzehulp bij het downloaden (eigen land, buurlanden, kies of alles; per land een detailniveau) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
 | Startprogramma voor Linux, Mac, Windows | gebouwd, nog niet ondertekend |
 | Bronnenregister en nachtelijke bronnenronde | gebouwd |

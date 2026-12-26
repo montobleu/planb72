@@ -1,0 +1,112 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import '../../../../styles/hulpmiddel.css';
+import { WATERTEKST } from '../../../../i18n/tools/water-zuiveren';
+import { MIDDELEN, SOORTEN, bleekmiddel } from '../../../../lib/waterzuiveren';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = WATERTEKST[taal];
+const druppels = (l: number, p: number) => { const d = bleekmiddel(l, p, false); return typeof d === 'string' ? '' : t.druppels(d.druppels); };
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <form id="keuze">
+    <label for="soort">{t.soort}</label>
+    <select id="soort">{SOORTEN.map((s) => <option value={s}>{t.soorten[s]}</option>)}</select>
+    <fieldset class="keuzes" id="middelen"><legend>{t.middelen}</legend><div>
+      {MIDDELEN.map((m) => <label><input type="checkbox" name="middel" value={m} checked={m === 'vuur'} />{t.middel[m]}</label>)}
+    </div></fieldset>
+  </form>
+  <section id="advies" aria-live="polite"></section>
+
+  <section id="reken" aria-labelledby="reken-kop">
+    <h2 id="reken-kop">{t.reken}</h2>
+    <form id="bleek" class="kaart-blok">
+      <div class="veldenrij">
+        <div><label for="liter">{t.liter}</label><input id="liter" type="number" min="0.1" max="20" step="any" value="5" inputmode="decimal" /></div>
+        <div><label for="procent">{t.sterkte}</label><input id="procent" type="number" min="0" max="100" step="any" inputmode="decimal" /></div>
+      </div>
+      <fieldset class="keuzes"><legend class="sr-only">{t.troebelBlijft}</legend><div><label><input type="checkbox" id="dubbel" />{t.troebelBlijft}</label></div></fieldset>
+      <div id="dosis" role="status"></div>
+    </form>
+    <div class="tabel-wrap"><table>
+      <caption class="sr-only">{t.tabel}</caption>
+      <thead><tr><th scope="col">{t.per}</th><th scope="col">{t.van5}</th><th scope="col">{t.van1}</th></tr></thead>
+      <tbody>{[1, 2, 5, 10, 20].map((l) => <tr><td>{t.literN(l)}</td><td>{druppels(l, 5)}</td><td>{druppels(l, 1)}</td></tr>)}</tbody>
+    </table></div>
+    <p class="klein">{t.tabelNoot}</p>
+  </section>
+
+  <h2>{t.nooit}</h2>
+  <ul>{t.nooitLijst.map((p) => <li>{p}</li>)}</ul>
+  <p>{t.gebruik}</p>
+  <GidsLinks taal={taal} ids={['water', 'noodvoorraad', 'na-de-wolk']} />
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://www.cdc.gov/water-emergency/about/index.html',
+    'https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water',
+    'https://www.ready.gov/water',
+    'https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water',
+    'https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf',
+    'https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html',
+  ]} />
+</App>
+<style is:global>
+  #advies .methode { border-left: 5px solid var(--rand-sterk); padding: 2px 0 2px 16px; margin: 1.25rem 0; }
+  #advies .methode.eerste { border-color: var(--ok); }
+  #advies .methode h3 { margin-top: 0; font-size: 1.25rem; }
+  #advies .methode h3 span { display: block; font-size: 0.875rem; font-weight: 400; color: var(--tekst-2); }
+  #advies ol, #advies ul { padding-left: 1.4rem; }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { locale } from '../../../../i18n/klant';
+  import { $, el, teksten } from '../../../../lib/toolhulp';
+  import { WATERTEKST } from '../../../../i18n/tools/water-zuiveren';
+  import { advies, bleekmiddel, SOORTEN, type Middel, type Soort } from '../../../../lib/waterzuiveren';
+
+  const t = teksten(WATERTEKST);
+  const soort = $<HTMLSelectElement>('soort');
+  const vakjes = [...document.querySelectorAll<HTMLInputElement>('input[name="middel"]')];
+  const bewaard = lees<{ soort?: Soort; middelen?: Middel[] }>('waterzuiveren', {});
+  if (bewaard.soort && SOORTEN.includes(bewaard.soort)) soort.value = bewaard.soort;
+  if (Array.isArray(bewaard.middelen)) vakjes.forEach((v) => (v.checked = bewaard.middelen!.includes(v.value as Middel)));
+
+  function toon() {
+    const s = soort.value as Soort;
+    const middelen = vakjes.filter((v) => v.checked).map((v) => v.value as Middel);
+    bewaar('waterzuiveren', { soort: s, middelen });
+    const a = advies(s, middelen);
+    const goed = a.oordeel === 'behandelen';
+    const delen: (Node | false)[] = [
+      el('div', { class: `melding ${goed ? '' : a.oordeel === 'niet' ? 'gevaar' : 'waarschuwing'}` }, el('strong', {}, `${t.oordeel[a.oordeel]}.`), t.waarom[s] ? ` ${t.waarom[s]}` : ''),
+      a.helderMaken && el('div', { class: 'methode' }, el('h3', {}, t.eerst), el('ol', {}, ...t.helder.map((x) => el('li', {}, x)))),
+      ...a.methodes.map((m, i) => {
+        const x = t.methodes[m];
+        return el('div', { class: `methode ${i ? '' : 'eerste'}` }, el('h3', {}, el('span', {}, i ? t.daarna : t.beste), x.naam), el('p', {}, el('strong', {}, `${t.tijd}: `), x.tijd), el('ol', {}, ...x.stappen.map((y) => el('li', {}, y))), el('p', { class: 'klein' }, x.let));
+      }),
+      (goed || a.oordeel === 'distilleren') && !a.methodes.length && el('p', {}, el('strong', {}, t.geen)),
+    ];
+    $('advies').replaceChildren(...delen.filter((x): x is HTMLElement => x !== false));
+    // De rekenhulp alleen tonen als bleekmiddel hier een methode is.
+    $('reken').hidden = !goed || !middelen.includes('bleek');
+    $<HTMLInputElement>('dubbel').checked = a.dubbel;
+    reken();
+  }
+  const getal = (n: number) => n.toLocaleString(locale(), { maximumFractionDigits: 2 });
+  function reken() {
+    const p = $<HTMLInputElement>('procent');
+    if (p.value === '') return $('dosis').replaceChildren();
+    const d = bleekmiddel($<HTMLInputElement>('liter').valueAsNumber, p.valueAsNumber, $<HTMLInputElement>('dubbel').checked);
+    $('dosis').replaceChildren(...(d === 'sterkte' ? [el('p', { class: 'melding waarschuwing' }, t.geenSterkte)] : d === 'volume' ? [el('p', {}, t.geenVolume)]
+      : [el('p', { class: 'uitkomst-groot' }, t.dosis(getal(d.druppels), getal(d.ml))), el('p', { style: 'margin:.3rem 0 0' }, t.wacht)]));
+  }
+  $('keuze').addEventListener('change', toon);
+  $('bleek').addEventListener('input', reken);
+  $('bleek').addEventListener('submit', (e) => e.preventDefault());
+  $('keuze').addEventListener('submit', (e) => e.preventDefault());
+  toon();
+</script>

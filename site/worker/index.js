@@ -3,8 +3,10 @@
 // als aparte Worker (omgeving "beheer" in wrangler.jsonc) op een eigen hostnaam, zodat scripts op de
 // publieke site niets kunnen doen met de sessie van een nalezer. De publieke Worker stuurt /beheer/
 // door naar BEHEER_URL. Zonder BEHEER_URL (lokaal) serveert deze Worker het beheer zelf.
+// /data/zim/ geeft naslagwerken van Kiwix door, alleen uit een vaste lijst (zie worker/zim.js).
 // Alle andere aanvragen gaan naar de statische bestanden. Geen logging, geen cookies op de publieke site.
 import { beheer, alleenBeheer } from './beheer/index.js';
+import { zimBestand } from './zim.js';
 
 function leesBereik(kop) {
   const m = /^bytes=(\d*)-(\d*)$/.exec(kop || '');
@@ -14,6 +16,9 @@ function leesBereik(kop) {
   return m[2] === '' ? { offset } : { offset, length: Number(m[2]) - offset + 1 };
 }
 
+// Het taalmodel van /app/vraag/ (zie docs/vraag.md) heeft ook code en wasm: die laadt een browser alleen met het juiste type.
+const SOORT = { js: 'text/javascript; charset=utf-8', wasm: 'application/wasm', json: 'application/json' };
+
 async function pakket(request, env, sleutel) {
   const bereik = leesBereik(request.headers.get('range'));
   const obj = request.method === 'HEAD'
@@ -22,7 +27,7 @@ async function pakket(request, env, sleutel) {
   if (!obj) return new Response('Niet gevonden', { status: 404 });
 
   const headers = new Headers({
-    'Content-Type': 'application/octet-stream',
+    'Content-Type': (sleutel.startsWith('model/') && SOORT[sleutel.split('.').pop()]) || 'application/octet-stream',
     'Accept-Ranges': 'bytes',
     'Cache-Control': 'public, max-age=3600',
     'Access-Control-Allow-Origin': '*',
@@ -57,7 +62,12 @@ export default {
       }
       return beheer(request, env, ctx);
     }
-    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r'));
+    // Naslagwerken voor de bibliotheek: uit R2 of doorgegeven van Kiwix (worker/zim.js).
+    if (url.pathname.startsWith('/data/zim/')) {
+      if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
+      return zimBestand(request, env, url.pathname.slice('/data/zim/'.length));
+    }
+    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r')) || url.pathname.startsWith('/data/model/');
     if (url.pathname.startsWith('/data/') && groot && (request.method === 'GET' || request.method === 'HEAD')) {
       return pakket(request, env, url.pathname.slice('/data/'.length));
     }

@@ -1,0 +1,561 @@
+{
+ "id": "gemma-4-e2b-q4f16",
+ "naam": "Gemma 4 E2B",
+ "licentie": "Apache-2.0",
+ "herkomst": "google/gemma-4-E2B-it",
+ "basis": "/data/model/gemma-4-e2b-q4f16/resolve/1/",
+ "bibliotheek": "model/webllm-0.2.89/index.js",
+ "webllm": {
+  "buffer": 201326592,
+  "verzoek": {},
+  "record": {
+   "model_manifest": "mlc-model-manifest.json",
+   "overrides": {
+    "context_window_size": 4096
+   }
+  }
+ },
+ "bytes": 2849266348,
+ "bestanden": [
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/mlc-chat-config.json",
+   "bytes": 6869,
+   "sha256": "7dfac96b8fccab749f888fcecf9540e3a138e6c7e72df2623df280a65a658025",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/mlc-chat-config.json"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/mlc-model-manifest.json",
+   "bytes": 1060,
+   "sha256": "d81d77f9bff4c8271499b10c3dc2ce3a1abbf4df0c42442c289f541fd2abcf7a",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/mlc-model-manifest.json"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/model.wasm",
+   "bytes": 12053022,
+   "sha256": "6e9cdce823ca2872184146c9b650f0dcfcd3fb114d79c2e34afa4c20f73ce4d2",
+   "bron": "https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/146ed9cd4b4062e967b017fd2291f7106b50599f/web-llm-models/v0_2_87/base/gemma-4-E2B-it-q4f16_1_cs512-webgpu.wasm"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_0.bin",
+   "bytes": 33540268,
+   "sha256": "aafb00d2a03c7bf069de0d3c97e4930146007d9dd81bb261187fb44b9f4b4f85",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_0.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_1.bin",
+   "bytes": 33370808,
+   "sha256": "bf63bb7a31bf05febb40787469a95dbb093685533172fb0721a7ba480ff34d05",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_1.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_10.bin",
+   "bytes": 33554432,
+   "sha256": "be1107a9fbb919352af33869218cf69a584931a4b3caa7d8d99a763f5190752a",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_10.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_11.bin",
+   "bytes": 33554432,
+   "sha256": "87def42d5f0bc2f70f392a3a81ef36548290a579f545a2d295ff4e354340839d",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_11.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_12.bin",
+   "bytes": 33554432,
+   "sha256": "1e6a9b9d3a1351c14e688ef19836951c60cfea1f74f33664e798ed94a8e1bb16",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_12.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_13.bin",
+   "bytes": 33554432,
+   "sha256": "85898208de39527d7415b97214e30cf0c95486aa083a406aa100139cfb937269",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_13.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_14.bin",
+   "bytes": 33554432,
+   "sha256": "6f1252fe4f55e9c2f047f4f7bf36c9273507bc9386789dfd2fef21668a719c37",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_14.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_15.bin",
+   "bytes": 29360128,
+   "sha256": "e9876e2dc0c629641d0b02f7433f5e75d24f2a38710db5bfe5befe1dcf1f731d",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_15.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_16.bin",
+   "bytes": 33554432,
+   "sha256": "9162449e22379773f94c971ffedd6c4c95a5de32f56037d2c0a515f32335c44f",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_16.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_17.bin",
+   "bytes": 33554432,
+   "sha256": "3bb6d17ead20658addfb2369610ec5bb71cf53785972b7211671d6594297e1f1",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_17.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_18.bin",
+   "bytes": 33554432,
+   "sha256": "3ea797e8fd775f273a8cbc90f954c35ef038ffb7b29ec7989105b48ff7d9076c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_18.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_19.bin",
+   "bytes": 33554432,
+   "sha256": "8101da54d72e72763b2d21b06de0fc5510a70cb364ff93013bed8e0721f8b139",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_19.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_2.bin",
+   "bytes": 33096656,
+   "sha256": "29533c6ed49975e7508a5df3751ca50be1960796549f4b4aed1ab38539027f6c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_2.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_20.bin",
+   "bytes": 33554432,
+   "sha256": "3e5354eb38846132b60f46b1710fcefacbf9449de8b11514eec48d970be0eb7b",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_20.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_21.bin",
+   "bytes": 33554432,
+   "sha256": "12ac4083fc2cb4b1edc17553bfaeb8a5c02839aa1fe12157e6562179a002f85f",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_21.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_22.bin",
+   "bytes": 33554432,
+   "sha256": "583fffb868f01082c2a7f4d2d86d47251249c5f9908fedeb7bfe098e26d1411b",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_22.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_23.bin",
+   "bytes": 29360128,
+   "sha256": "8b03a4e7a14c82fa39ec57dbf4c6f91b4547abfb8a52b8236de44c297d51290d",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_23.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_24.bin",
+   "bytes": 33554432,
+   "sha256": "f7d80a150a24aaae73bf1ecd35fb27372b2e4c9fb6894a379b4f8a4a3c72858e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_24.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_25.bin",
+   "bytes": 33554432,
+   "sha256": "d82012b8b711032e722f0e76a77bbee3b6ce846111db5267dc3b55b32b78b9da",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_25.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_26.bin",
+   "bytes": 33554432,
+   "sha256": "63fd4d7e3b107e1cc2d9ca259f9156719e3154692fc406e2ce9dd1dff05c5b74",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_26.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_27.bin",
+   "bytes": 33554432,
+   "sha256": "8a26206f9305c0adb767a19cad52fc63f07e5f5d40b72eade814e6c972cdfb29",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_27.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_28.bin",
+   "bytes": 33554432,
+   "sha256": "271ca7c671f901f6cc6e29017cfaec34405b622f2424e4072896be9f8e6a0534",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_28.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_29.bin",
+   "bytes": 33554432,
+   "sha256": "313fc29ce7f3b2ba177c5b64d0bbfb1322f09fcd2300fda64d6ee90a4af59f41",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_29.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_3.bin",
+   "bytes": 33092272,
+   "sha256": "7a1591b3f87ceee8924467bbf622f610349a2944fdb69daa3638079c287b9a6a",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_3.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_30.bin",
+   "bytes": 33554432,
+   "sha256": "2ae69cf6cdebb7a18066315b02ee6ace119ac75fd257417574e791149a5ef6b3",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_30.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_31.bin",
+   "bytes": 29360128,
+   "sha256": "50f782d77b61583e1e51e83edd7b64254d813731599822fbc1ad0fea3cc13bff",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_31.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_32.bin",
+   "bytes": 33554432,
+   "sha256": "cbee75c702ec3eacdee223b72434cd20f26c1fcf1a86853dede160ac61e3f26e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_32.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_33.bin",
+   "bytes": 33554432,
+   "sha256": "0264e9ef0107c180f5c52156b050f5f7b994e5f34416869c26ec8aa9670b865e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_33.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_34.bin",
+   "bytes": 33554432,
+   "sha256": "3f14e9379a657e36864030545cca56986ba42de86c8d4d271a93718af67f1a4e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_34.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_35.bin",
+   "bytes": 33554432,
+   "sha256": "4a67ebe06031eb456245cd30046b704106a6565fff29c6287a1151077ee01872",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_35.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_36.bin",
+   "bytes": 33554432,
+   "sha256": "a89fa776ace0691fadd893892d4e669b904db7438687bac71871906a3256a8cb",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_36.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_37.bin",
+   "bytes": 33554432,
+   "sha256": "382a3e582dbc31ddeb2379f31cd1e4ac872e459354c7f0ae6dc8dd100f637195",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_37.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_38.bin",
+   "bytes": 33554432,
+   "sha256": "b9eb8bcf3fdd5eeeed74b99944b9b8929e6390c1577449b0847adae002da2c59",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_38.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_39.bin",
+   "bytes": 29360128,
+   "sha256": "222ee27866873f591822b86c57d5bda3ed8e75201781ed6bab26e15ff44e00f4",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_39.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_4.bin",
+   "bytes": 33104560,
+   "sha256": "472ea45ca8a4bc5c8d1aef4f4d89aecfc99ec03883eebed24a2ff79df5e9a034",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_4.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_40.bin",
+   "bytes": 33554432,
+   "sha256": "052610629b0db7c1124f9b9c2ce8e886f5bfb9b1f3028b6b5bd12fe7dafe7c5b",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_40.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_41.bin",
+   "bytes": 33554432,
+   "sha256": "5c03f71528c3420048bed4b3fc73c7028eaf1a1264fd0ee43202060b90a92961",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_41.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_42.bin",
+   "bytes": 33554432,
+   "sha256": "d19e9464bca4383027709bf3de2c40771b0ec6d1601c0f8aab916f85cbc59035",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_42.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_43.bin",
+   "bytes": 33554432,
+   "sha256": "1fe5a97bf0493007f22d125c40358c4054c6e0863e681663e468f936bb92732b",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_43.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_44.bin",
+   "bytes": 33554432,
+   "sha256": "481ddc52ecaf8c50006177ca1a1b16f3ec1cfc757ffe755b23fcc39e151f7509",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_44.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_45.bin",
+   "bytes": 33554432,
+   "sha256": "08e8e4284fbba8cd74099e1044ce983ddbd793f17c00830f0cc05087b36aabd7",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_45.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_46.bin",
+   "bytes": 29363202,
+   "sha256": "062e161ef0a7547ead2288b910434ef2f2503aa9e3aaf9c5c34ceaf4f2ca0141",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_46.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_47.bin",
+   "bytes": 26238978,
+   "sha256": "56c4aae7b6628c37f3b1ad88f760c5e5d52e7850797d20e97c7d7738e5a2346c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_47.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_48.bin",
+   "bytes": 32788994,
+   "sha256": "4ca2ca2ecb93065af5cb5487099f9021281c7c34f12f0459aa4c7e59ba04531a",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_48.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_49.bin",
+   "bytes": 30002692,
+   "sha256": "ff77f50691eff2da2c92bd788a778a2bcee7565ef84ef20eb0d6bd3802294386",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_49.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_5.bin",
+   "bytes": 201326592,
+   "sha256": "645eea1cdb0ccefcf7388b1971edf926543537597eb1ad7f2d3bc64b1efd6dba",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_5.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_50.bin",
+   "bytes": 32788994,
+   "sha256": "851575e4254e3cda4bdf0ff7ef1572920f7bd2d7191edb2fcd882c86f423a0c1",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_50.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_51.bin",
+   "bytes": 28676612,
+   "sha256": "211fc27f1bf0a30d199bc8647cdc4627bde29fe2363322bca45264a1df7f07c5",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_51.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_52.bin",
+   "bytes": 32870400,
+   "sha256": "8573574c39e9be593f43530a76b7889a04b21085c6404f23035d70a1466248ad",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_52.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_53.bin",
+   "bytes": 33033730,
+   "sha256": "e6d06ca70f94c251a9233898c1570c44ff51da8774eb4a10403da2411ef329d1",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_53.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_54.bin",
+   "bytes": 18874368,
+   "sha256": "2c9b5a19abb6690778b2d18db54d448d0251e312f1b3f5dedd668861e87876e8",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_54.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_55.bin",
+   "bytes": 24460292,
+   "sha256": "7e9cc6684a2cd2ffb763c132921a08d2cb87aacff5b90d256da4f25f04f093b0",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_55.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_56.bin",
+   "bytes": 32870400,
+   "sha256": "37b0a2b261462e6873e56f2be1304569d61bad858e1eedd963ff36f7dc488e01",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_56.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_57.bin",
+   "bytes": 33033730,
+   "sha256": "a8d02dbdb2c6af0042ec24d683b835dcebba4bd0b285c60aa4267492c957e4ab",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_57.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_58.bin",
+   "bytes": 31391748,
+   "sha256": "5a0d7540a563efe02e7a3c5fb3dca5562d6890571dbb4ef8cb1b5251dc84ef19",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_58.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_59.bin",
+   "bytes": 32870400,
+   "sha256": "70d7405675cc3552ca524b38cbc6a4685d222c0a57424d9503ecb7cebf370c68",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_59.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_6.bin",
+   "bytes": 33554432,
+   "sha256": "08962edb0f2cc87ff655f3412c8b7173e6f00f4a673e369daafd01c2dc9fd7db",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_6.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_60.bin",
+   "bytes": 33033730,
+   "sha256": "b96c21f46ad079a7c94915b3a9ba37b7b428fd6357b40653a3b1fbe658962b7c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_60.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_61.bin",
+   "bytes": 18874368,
+   "sha256": "20bf223c189a441909529a6c79cecb36b93498b419ab09d04ccfc6a7dfb2a40b",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_61.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_62.bin",
+   "bytes": 24460292,
+   "sha256": "2e9b8ee5a1f0810a22e356a8a04dbac478f5ffe425e303941b34108c1521f04e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_62.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_63.bin",
+   "bytes": 32870400,
+   "sha256": "fb8a6194eca392c4995453260a6615c57425ec17ef51593167a83aae569f8934",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_63.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_64.bin",
+   "bytes": 33033730,
+   "sha256": "8907817c666f0332db00fc525fe93b3905e864cb3bfc8aeda900d0ff5a07a4eb",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_64.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_65.bin",
+   "bytes": 18874368,
+   "sha256": "219db1d1c58728b8cf7429d71b54ed8b865623f1478e5c3d2cef137a14b49f9f",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_65.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_66.bin",
+   "bytes": 27999748,
+   "sha256": "f1ef45522ce59bedd15f33a89a3e88ee2853e48949694d1ae014c8e34f3dd122",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_66.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_67.bin",
+   "bytes": 32870400,
+   "sha256": "3b18db7853a03cbbbab8db32707a89df51bd784d9c6aa633a522e2b069cb5f98",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_67.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_68.bin",
+   "bytes": 33033730,
+   "sha256": "a445320d771f64be9125abe59e4dfe02ed5af098a2848d6edaefffcc671e93b9",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_68.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_69.bin",
+   "bytes": 18874368,
+   "sha256": "fbd735f1ab1e6a1dd728b1bad3234a46f44545a280ece63d2171f4f8d8f5a9a1",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_69.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_7.bin",
+   "bytes": 32773996,
+   "sha256": "d29208a48d6dfad53358a9258d8ac7e5e46ae451f3d7a9dcf83ba60210ae526d",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_7.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_70.bin",
+   "bytes": 24460292,
+   "sha256": "9816c805b1d38ae1075916a25b51724baa824fc762d17c27868c6fc6ebe0647c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_70.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_71.bin",
+   "bytes": 32870400,
+   "sha256": "144d73aeba5029c5dbef5d20bc482b82096e1b8ab6afedf4bd52ceabb32cfb73",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_71.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_72.bin",
+   "bytes": 28012548,
+   "sha256": "0954318c399551c30e811df06ed9aec2638fe954602db0742513ff7b315d1493",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_72.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_73.bin",
+   "bytes": 32870400,
+   "sha256": "aeba85e138dc65b0ae94bd11fb0522c41ac67b12a9a5279cd6f4232bb7e9beb4",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_73.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_74.bin",
+   "bytes": 33033730,
+   "sha256": "a380e78ddb9a0609c7a59d6d730aecedf6a1b9cd5905f39e4c0b838b60b6f326",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_74.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_75.bin",
+   "bytes": 18874368,
+   "sha256": "d621de69d9da895be75a8d67c3183a26d7817e5bea14164607a884e53924d3c0",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_75.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_76.bin",
+   "bytes": 24460292,
+   "sha256": "222e710148c273cd58d94f9aff8ee6f24dc255abd3a3c397545578016443a488",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_76.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_77.bin",
+   "bytes": 32870400,
+   "sha256": "95e49e4e0a0f562602c2c55c813853c985e9b9beee314a98781005721b728730",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_77.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_78.bin",
+   "bytes": 33033730,
+   "sha256": "8456eb522be4939605204595488507c666b9d9d80a9f5003c02e128c42179b8c",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_78.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_79.bin",
+   "bytes": 31389698,
+   "sha256": "69d28ef41ff26e302618c15f0976422b3f8b6705cf29aa99c4fc00dd5522e4e7",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_79.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_8.bin",
+   "bytes": 33554432,
+   "sha256": "d9f1211017e8c714326bb4b601f28af03aa6d6c85d5745d7ab37885e8e06167e",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_8.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_80.bin",
+   "bytes": 30223364,
+   "sha256": "98b8b697246a620aa1245fb6283e205719e91add145335eb3794f5d4b84d00ed",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_80.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_81.bin",
+   "bytes": 32788994,
+   "sha256": "924f2cdc2a1441fb23113b0faedd15cb1d0c493aaffa672b5da8b8aff7f6abe1",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_81.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_82.bin",
+   "bytes": 30002692,
+   "sha256": "95f73bdc1bc58f317abb521cbec29eead504934803121dde69f4865f56397152",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_82.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_83.bin",
+   "bytes": 27346432,
+   "sha256": "bce4acd6db3c164dbf512ebfad11a816a3194ee7786f25c51cb2b17cdd335a42",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_83.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/params_shard_9.bin",
+   "bytes": 33554432,
+   "sha256": "e17a043a21f3a86f460355380f9565864c7dd0c24a25d9704ae4d8f27834097a",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/params_shard_9.bin"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/tensor-cache.json",
+   "bytes": 635664,
+   "sha256": "fb8299c6571251760931dc2080a53018dd987e3dbdc47e541a57c26275d018ef",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/tensor-cache.json"
+  },
+  {
+   "sleutel": "model/gemma-4-e2b-q4f16/resolve/1/tokenizer.json",
+   "bytes": 32169626,
+   "sha256": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+   "bron": "https://huggingface.co/mlc-ai/gemma-4-E2B-it-q4f16_1-MLC/resolve/633df598b7a473759367855273c63912c9e2bc9a/tokenizer.json"
+  },
+  {
+   "sleutel": "model/webllm-0.2.89/index.js",
+   "bytes": 6822309,
+   "sha256": "2655840c7eb90cd8b310a3e3394a91fae30d20012fd8274e9291d688e88325b5",
+   "bron": "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/lib/index.js"
+  }
+ ]
+}

@@ -22,14 +22,17 @@ const nl = {
     download: 'Downloadopties',
     functiesTitel: 'Wat de app bevat',
     functies: [
-      ['Handelingsrichtlijnen', 'Eerste stappen bij zestien situaties, waaronder stroomuitval, overstroming en chemische of nucleaire incidenten, op basis van de richtlijnen van het Nationaal Crisiscentrum.'],
+      ['Handelingsrichtlijnen', 'Eerste stappen bij 34 situaties, waaronder stroomuitval, overstroming en chemische of nucleaire incidenten, op basis van officiële richtlijnen.'],
       ['Offline kaart', 'Ziekenhuizen, politie, brandweer, apotheken, AED-toestellen en drinkwaterpunten, met afstand en richting vanaf uw positie.'],
       ['Persoonlijke voorbereiding', 'Gezinsnoodplan, voorraadberekening en checklists. Alle gegevens blijven op het toestel; een account is niet nodig.'],
+      ['Gidsen en eerste hulp', '79 gidsen en 31 onderwerpen eerste hulp, van water en voedsel tot thuisonderwijs, buiten overleven en leven in een conflictgebied.'],
+      ['Hulpmiddelen', 'Onder meer sterrenkaart, kompas, coördinaten, medische kaart, reanimatieritme, water zuiveren en een taalgids met noodzinnen in 28 talen.'],
+      ['Bibliotheek', 'Wikipedia en andere open naslagwerken om op het toestel te bewaren, te doorzoeken en zonder internet te lezen.'],
     ],
     bronnenTitel: 'Bronnen en validatie',
     bronnenTekst: [
       'PlanB72 publiceert geen eigen advies. Elke richtlijn verwijst naar de officiële bron, met datum en licentie.',
-      'Wijzigingen aan medische, nucleaire en chemische inhoud worden door twee deskundigen nagelezen voordat ze worden gepubliceerd.',
+      'De teksten zijn samengevat uit officiële en erkende bronnen. Het nazicht door deskundigen moet nog gebeuren; een nagekeken tekst vermeldt wie hem heeft nagelezen.',
     ],
     bronnenLijst: [
       ['Nationaal Crisiscentrum', 'Richtlijnen en alarmering'],
@@ -179,14 +182,17 @@ const fr: Teksten = {
     download: 'Options de téléchargement',
     functiesTitel: 'Contenu de l\'application',
     functies: [
-      ['Consignes', 'Les premières mesures pour seize situations, dont la panne de courant, l\'inondation et les incidents chimiques ou nucléaires, sur la base des consignes du Centre de crise national.'],
+      ['Consignes', 'Les premières mesures pour 34 situations, dont la panne de courant, l\'inondation et les incidents chimiques ou nucléaires, sur la base de consignes officielles.'],
       ['Carte hors ligne', 'Hôpitaux, police, pompiers, pharmacies, DEA et points d\'eau potable, avec distance et direction depuis votre position.'],
       ['Préparation personnelle', 'Plan d\'urgence familial, calcul des réserves et listes de contrôle. Toutes les données restent sur l\'appareil ; aucun compte n\'est nécessaire.'],
+      ['Guides et premiers secours', '79 guides et 31 sujets de premiers secours, de l\'eau et de la nourriture à l\'école à la maison, la survie en plein air et la vie en zone de conflit.'],
+      ['Outils', 'Notamment carte du ciel, boussole, coordonnées, fiche médicale, rythme de réanimation, purification de l\'eau et un guide de phrases d\'urgence en 28 langues.'],
+      ['Bibliothèque', 'Wikipédia et d\'autres ouvrages libres à conserver sur l\'appareil, à consulter et à lire sans internet.'],
     ],
     bronnenTitel: 'Sources et validation',
     bronnenTekst: [
       'PlanB72 ne publie aucun conseil propre. Chaque consigne renvoie à la source officielle, avec date et licence.',
-      'Les modifications des contenus médicaux, nucléaires et chimiques sont relues par deux experts avant publication.',
+      'Les textes sont des synthèses de sources officielles et reconnues. La relecture par des experts doit encore avoir lieu ; un texte relu indique qui l\'a vérifié.',
     ],
     bronnenLijst: [
       ['Centre de crise national', 'Consignes et alerte'],
@@ -334,14 +340,17 @@ const de: Teksten = {
     download: 'Download-Optionen',
     functiesTitel: 'Inhalt der App',
     functies: [
-      ['Handlungsempfehlungen', 'Erste Schritte in sechzehn Lagen, darunter Stromausfall, Hochwasser sowie chemische oder nukleare Vorfälle, auf Grundlage der Empfehlungen des Nationalen Krisenzentrums.'],
+      ['Handlungsempfehlungen', 'Erste Schritte in 34 Lagen, darunter Stromausfall, Hochwasser sowie chemische oder nukleare Vorfälle, auf Grundlage offizieller Empfehlungen.'],
       ['Offline-Karte', 'Krankenhäuser, Polizei, Feuerwehr, Apotheken, AEDs und Trinkwasserstellen, mit Entfernung und Richtung ab Ihrem Standort.'],
       ['Persönliche Vorsorge', 'Familien-Notfallplan, Vorratsberechnung und Checklisten. Alle Daten bleiben auf dem Gerät; ein Konto ist nicht erforderlich.'],
+      ['Ratgeber und Erste Hilfe', '79 Ratgeber und 31 Themen der Ersten Hilfe, von Wasser und Lebensmitteln bis zu Heimunterricht, Überleben im Freien und Leben im Konfliktgebiet.'],
+      ['Werkzeuge', 'Unter anderem Sternkarte, Kompass, Koordinaten, medizinische Karte, Reanimationstakt, Wasseraufbereitung und ein Sprachführer mit Notfallsätzen in 28 Sprachen.'],
+      ['Bibliothek', 'Wikipedia und andere freie Nachschlagewerke zum Speichern, Durchsuchen und Lesen ohne Internet.'],
     ],
     bronnenTitel: 'Quellen und Prüfung',
     bronnenTekst: [
       'PlanB72 veröffentlicht keine eigenen Empfehlungen. Jede Anweisung verweist auf die offizielle Quelle, mit Datum und Lizenz.',
-      'Änderungen an medizinischen, nuklearen und chemischen Inhalten werden vor der Veröffentlichung von zwei Fachleuten geprüft.',
+      'Die Texte sind Zusammenfassungen offizieller und anerkannter Quellen. Die Prüfung durch Fachleute steht noch aus; ein geprüfter Text nennt, wer ihn geprüft hat.',
     ],
     bronnenLijst: [
       ['Nationales Krisenzentrum', 'Empfehlungen und Warnung'],
@@ -489,14 +498,17 @@ const en: Teksten = {
     download: 'Download options',
     functiesTitel: 'What the app contains',
     functies: [
-      ['Guidance', 'First steps for sixteen situations, including power cuts, floods and chemical or nuclear incidents, based on the guidance of the National Crisis Centre.'],
+      ['Guidance', 'First steps for 34 situations, including power cuts, floods and chemical or nuclear incidents, based on official guidance.'],
       ['Offline map', 'Hospitals, police, fire stations, pharmacies, AEDs and drinking water points, with distance and direction from your location.'],
       ['Personal preparation', 'Family emergency plan, supply calculator and checklists. All data stays on the device; no account is required.'],
+      ['Guides and first aid', '79 guides and 31 first aid topics, from water and food to home schooling, outdoor survival and life in a conflict zone.'],
+      ['Tools', 'Including a star map, compass, coordinates, medical card, CPR rhythm, water purification and a phrasebook with emergency phrases in 28 languages.'],
+      ['Library', 'Wikipedia and other open reference works to keep on the device, search and read without internet.'],
     ],
     bronnenTitel: 'Sources and review',
     bronnenTekst: [
       'PlanB72 publishes no advice of its own. Every instruction refers to the official source, with date and licence.',
-      'Changes to medical, nuclear and chemical content are reviewed by two experts before publication.',
+      'The texts are summaries of official and recognised sources. Review by experts has yet to take place; a reviewed text states who checked it.',
     ],
     bronnenLijst: [
       ['National Crisis Centre', 'Guidance and alerts'],

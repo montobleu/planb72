@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/zoekindex.mjs && node scripts/sw-manifest.mjs",
+    "build": "astro build && node scripts/zoekindex.mjs && node scripts/vraagindex.mjs && node scripts/sw-manifest.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "publiceren": "node scripts/vorige-assets.mjs && wrangler deploy && wrangler deploy --env beheer"
@@ -16,12 +16,16 @@
     "@fontsource/ibm-plex-sans": "^5.3.0",
     "@protomaps/basemaps": "^5.7.2",
     "astro": "^7.4.12",
+    "fzstd": "^0.1.1",
+    "maplibre-contour": "^0.2.0",
     "maplibre-gl": "^6.19.0",
-    "pmtiles": "^4.5.0"
+    "pmtiles": "^4.5.0",
+    "qr": "^0.7.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/geojson": "^7946.0.16",
+    "hast-util-from-html": "^2.1.0",
     "pagefind": "^1.6.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.164.0"

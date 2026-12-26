@@ -253,9 +253,9 @@ Deze hulplijnen zijn er voor een gesprek als de telefoon of het internet weer we
 | --- | --- | --- |
 | Je huisarts | | praten over je gevoelens |
 | Huisarts van wacht | 1733 | buiten de uren |
-| Tele-Onthaal | bel 106 of chat via tele-onthaal.be | iedereen die nood heeft aan een gesprek |
+| Tele-Onthaal | bel 106 of chat via tele-onthaal.be; in het Frans 107, in het Duits 108 | iedereen die nood heeft aan een gesprek |
 | Awel | 102 of awel.be | kinderen en jongeren |
-| Zelfmoordlijn 1813 | 1813 of zelfmoord1813.be; ook chat met vrijwilligers en mail | |
+| Zelfmoordlijn 1813 | 1813 of zelfmoord1813.be; ook chat met vrijwilligers en mail; in het Frans 0800 32 123 | |
 | Hulplijn geweld | 1712 of 1712.be | relationele spanningen en geweld, alle leeftijden |
 
 Bron: [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Nationaal Crisiscentrum: Praat erover](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Nationaal Crisiscentrum: Mijn eigen noodplan](https://crisiscentrum.be/sites/default/files/documents/files/MijnEigenNoodplan_interactievePDF.pdf)

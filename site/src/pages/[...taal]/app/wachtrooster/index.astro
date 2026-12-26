@@ -1,0 +1,240 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import '../../../../styles/hulpmiddel.css';
+import { WACHT } from '../../../../i18n/tools/wachtrooster';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = WACHT[taal];
+const BEURTEN = [30, 60, 90, 120, 180, 240];
+const SNEL = [1, 5, 10, 15, 30, 60];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen niet-afdrukken">{t.uitleg}</p>
+  <form id="vraag" class="kaart-blok niet-afdrukken">
+    <label for="personen">{t.personen}</label>
+    <p class="klein" id="personen-hulp" style="margin:0 0 .3rem">{t.persoonUitleg}</p>
+    <textarea id="personen" rows="4" aria-describedby="personen-hulp" autocomplete="off">{[1, 2, 3].map(t.voorbeeld).join('\n')}</textarea>
+    <div class="veldenrij">
+      <div><label for="start">{t.start}</label><input id="start" type="time" value="22:00" required /></div>
+      <div><label for="einde">{t.einde}</label><input id="einde" type="time" value="07:00" required /></div>
+      <div><label for="beurt">{t.beurt}</label><select id="beurt"><option value="gelijk">{t.gelijk}</option>{BEURTEN.map((b) => <option value={b}>{t.minuten(b)}</option>)}</select></div>
+      <div><label for="samen">{t.samen}</label><select id="samen">{[1, 2, 3, 4].map((n) => <option>{n}</option>)}</select></div>
+      <div><label for="dagen">{t.dagen}</label><input id="dagen" type="number" min="1" max="14" value="1" inputmode="numeric" /></div>
+    </div>
+  </form>
+  <section aria-labelledby="rooster-kop">
+    <h2 id="rooster-kop">{t.rooster}</h2>
+    <p id="nu" class="uitkomst-groot niet-afdrukken"></p>
+    <p id="straks" class="niet-afdrukken"></p>
+    <div id="rooster"></div>
+    <p id="roostermelding" class="klein" role="status"></p>
+    <div class="knoppen niet-afdrukken"><button class="knop hoofd" type="button" id="druk">{t.afdrukken}</button></div>
+    <fieldset class="keuzes niet-afdrukken"><legend class="sr-only">{t.signaalWissel}</legend><div><label><input type="checkbox" id="wisselsignaal" />{t.signaalWissel}</label></div></fieldset>
+  </section>
+  <section class="niet-afdrukken" aria-labelledby="timers-kop">
+    <h2 id="timers-kop">{t.timers}</h2>
+    <p id="alarm" class="melding gevaar" role="alert" hidden></p>
+    <div class="knoppen dicht" role="group" aria-label={t.snel}>{SNEL.map((m) => <button class="knop" type="button" data-snel={m}>{m} min</button>)}</div>
+    <form id="timer" class="kaart-blok">
+      <div class="veldenrij">
+        <div><label for="tnaam">{t.timerNaam}</label><input id="tnaam" type="text" maxlength="60" placeholder={t.timerPlaats} autocomplete="off" /></div>
+        <div><label for="tduur">{t.duur} ({t.min})</label><input id="tduur" type="number" min="1" max="1440" value="30" inputmode="numeric" required /></div>
+      </div>
+      <fieldset class="keuzes"><legend class="sr-only">{t.herhaal}</legend><div><label><input type="checkbox" id="therhaal" />{t.herhaal}</label></div></fieldset>
+      <button class="knop hoofd">{t.startTimer}</button>
+    </form>
+    <h3>{t.loopt}</h3>
+    <ul id="timers" class="regels"></ul>
+    <fieldset class="keuzes"><legend class="sr-only">{t.wakker}</legend><div>
+      <label><input type="checkbox" id="wakker" />{t.wakker}</label>
+      <button class="knop" type="button" id="test">{t.test}</button>
+    </div></fieldset>
+    <p id="schermmelding" class="klein" role="status"></p>
+    <div class="melding waarschuwing">{t.uitlegWeb}</div>
+  </section>
+  <GidsLinks taal={taal} ids={['mentale-veerkracht', 'buiten-overleven', 'gezinsnoodplan']} />
+</App>
+<style is:global>
+  #timers .over { font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; min-inline-size: 5.5rem; }
+  #timers li[data-af] { background: var(--gevaar-bg); }
+  #rooster tr[data-nu] td { font-weight: 700; background: var(--info-bg); }
+  #rooster h3 { margin-top: 1rem; }
+  @media print { #rooster tr { break-inside: avoid; } }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { locale } from '../../../../i18n/klant';
+  import { $, el, id, teksten, uur, duur, uitgesteld, SchermWakker } from '../../../../lib/toolhulp';
+  import { WACHT } from '../../../../i18n/tools/wachtrooster';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+  import { gelijkeBeurt, maakRooster, minuten, klok, tussen, type Beurt } from '../../../../lib/rooster';
+
+  const t = teksten(WACHT);
+  const g = teksten(GEMEEN);
+  const veld = (i: string) => $<HTMLInputElement>(i);
+  const velden = ['personen', 'start', 'einde', 'beurt', 'samen', 'dagen'] as const;
+  type Timer = { id: string; naam: string; duur: number; einde: number; herhaal: boolean; af?: number };
+
+  // ---------- Geluid ----------
+  let ctx: AudioContext | null = null;
+  /** Eerste aanraking: de browser laat geluid pas dan toe. */
+  function maakGeluid() {
+    try { ctx ??= new AudioContext(); void ctx.resume().catch(() => {}); } catch { ctx = null; }
+  }
+  function signaal() {
+    navigator.vibrate?.([300, 150, 300, 150, 300]);
+    if (!ctx || ctx.state !== 'running') { maakGeluid(); if (!ctx || (ctx as AudioContext).state !== 'running') return false; }
+    for (let i = 0; i < 3; i++) for (const [j, hz] of [880, 1175].entries()) {
+      const o = ctx!.createOscillator(); const v = ctx!.createGain();
+      const op = ctx!.currentTime + 0.05 + i * 0.5 + j * 0.18;
+      o.type = 'square'; o.frequency.value = hz;
+      v.gain.setValueAtTime(0.4, op); v.gain.exponentialRampToValueAtTime(0.001, op + 0.17);
+      o.connect(v).connect(ctx!.destination); o.start(op); o.stop(op + 0.18);
+    }
+    return true;
+  }
+  document.addEventListener('pointerdown', maakGeluid, { once: true });
+  document.addEventListener('keydown', maakGeluid, { once: true });
+  $('test').addEventListener('click', () => { maakGeluid(); setTimeout(() => { if (!signaal()) $('schermmelding').textContent = t.geenGeluid; }, 100); });
+
+  // ---------- Rooster ----------
+  const bewaard = lees<Record<string, string>>('wachtrooster', {});
+  for (const k of velden) if (bewaard[k]) veld(k).value = bewaard[k];
+  veld('wisselsignaal').checked = bewaard.signaal === '1';
+  let beurten: Beurt[] = [];
+  let namen: string[] = [];
+  let dag0 = 0;
+  const nacht = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  const moment = (min: number) => { const d = new Date(dag0); d.setMinutes(min); return d.getTime(); };
+  const wie = (b: Beurt) => b.wie.map((w) => namen[w]).join(', ');
+
+  function rooster() {
+    namen = veld('personen').value.split('\n').map((x) => x.trim()).filter(Boolean).slice(0, 40);
+    const start = minuten(veld('start').value);
+    const lengte = tussen(start, minuten(veld('einde').value));
+    const dagen = Math.min(14, Math.max(1, Math.floor(Number(veld('dagen').value)) || 1));
+    const samen = Number(veld('samen').value) || 1;
+    const beurt = Number(veld('beurt').value) || gelijkeBeurt(namen.length || 1, lengte, samen);
+    // Loopt de nacht van gisteren nog (het is 2 uur en we begonnen om 22 uur), dan hoort het rooster bij gisteren.
+    const d = nacht();
+    const minNu = (Date.now() - d.getTime()) / 60000;
+    if (minNu < start && minNu + 1440 < start + lengte) d.setDate(d.getDate() - 1);
+    dag0 = d.getTime();
+    // Elke dag hetzelfde venster; de verdeling telt door over alle dagen.
+    beurten = [];
+    let totalen = namen.map((_, w) => ({ wie: w, minuten: 0, nacht: 0, beurten: 0 }));
+    if (namen.length) {
+      const r = maakRooster({ personen: namen, start, duur: lengte, beurt, samen, dagen });
+      beurten = r.beurten; totalen = r.totalen;
+    }
+    const uren = (m: number) => t.minuten(m);
+    const kop = (...k: string[]) => el('thead', {}, el('tr', {}, ...k.map((x) => el('th', { scope: 'col' }, x))));
+    const perDag = Array.from({ length: dagen }, (_, i) => beurten.filter((b) => b.van >= start + i * 1440 && b.van < start + i * 1440 + lengte));
+    $('rooster').replaceChildren(...(namen.length ? [
+      ...perDag.flatMap((lijst, i) => [
+        dagen > 1 && el('h3', {}, `${t.dag(i + 1)}, ${new Date(moment(start + i * 1440)).toLocaleDateString(locale(), { weekday: 'long', day: 'numeric', month: 'long' })}`),
+        el('table', {}, kop(t.wanneer, t.wie), el('tbody', {}, ...lijst.map((b) => el('tr', { 'data-van': b.van }, el('td', {}, `${klok(b.van)} – ${klok(b.tot)}`), el('td', {}, wie(b)))))),
+      ]).filter((x) => x !== false),
+      el('h3', {}, t.verdeling),
+      el('table', {}, kop(t.wie, t.totaal, t.nacht, t.beurten), el('tbody', {}, ...totalen.map((x) => el('tr', {}, el('td', {}, namen[x.wie]), el('td', {}, uren(x.minuten)), el('td', {}, x.nacht ? uren(x.nacht) : '0'), el('td', {}, String(x.beurten)))))),
+    ] : []));
+    $('roostermelding').textContent = !namen.length ? t.tekort : namen.length < 2 * samen ? t.teWeinig : '';
+    laatsteVan = undefined;
+    wisselTijd();
+  }
+  let laatsteVan: number | null | undefined;
+  function wisselTijd() {
+    const nu = Date.now();
+    const huidig = beurten.find((b) => moment(b.van) <= nu && nu < moment(b.tot));
+    const volgend = beurten.find((b) => moment(b.van) > nu);
+    $('nu').textContent = huidig ? t.nu(wie(huidig)) : '';
+    $('straks').textContent = volgend ? t.straks(wie(volgend), uur(moment(volgend.van))) : '';
+    const van = huidig?.van ?? null;
+    if (van !== laatsteVan) {
+      document.querySelectorAll('#rooster tr[data-nu]').forEach((r) => r.removeAttribute('data-nu'));
+      document.querySelector(`#rooster tr[data-van="${van}"]`)?.setAttribute('data-nu', '');
+      if (laatsteVan !== undefined && huidig && veld('wisselsignaal').checked) { signaal(); meld(t.wissel(wie(huidig))); }
+      laatsteVan = van;
+    }
+  }
+  const slaRoosterOp = () => bewaar('wachtrooster', { ...Object.fromEntries(velden.map((k) => [k, veld(k).value])), signaal: veld('wisselsignaal').checked ? '1' : '' });
+  const straksOpslaan = uitgesteld(slaRoosterOp);
+  $('vraag').addEventListener('input', () => { rooster(); straksOpslaan(); });
+  $('vraag').addEventListener('submit', (e) => e.preventDefault());
+  $('wisselsignaal').addEventListener('change', slaRoosterOp);
+  $('druk').addEventListener('click', () => print());
+
+  // ---------- Timers: het einde is een tijdstip, zodat ze ook na herladen kloppen ----------
+  let timers = lees<Timer[]>('timers', []);
+  if (!Array.isArray(timers)) timers = [];
+  let luidt: ReturnType<typeof setInterval> | undefined;
+  const titel = document.title;
+  function meld(tekst: string) {
+    const a = $('alarm');
+    a.hidden = false;
+    a.replaceChildren(el('strong', {}, tekst), ' ', el('button', { class: 'knop klein-knop', type: 'button', onclick: stil }, t.stil));
+    document.title = `${tekst} · PlanB72`;
+  }
+  function stil() {
+    clearInterval(luidt); luidt = undefined;
+    $('alarm').hidden = true;
+    document.title = titel;
+    navigator.vibrate?.(0);
+    timers = timers.filter((x) => !x.af);
+    bewaar('timers', timers);
+    tekenTimers();
+  }
+  function begin(naam: string, min: number, herhaal: boolean) {
+    maakGeluid();
+    timers.push({ id: id(), naam, duur: min * 60000, einde: Date.now() + min * 60000, herhaal });
+    bewaar('timers', timers);
+    tekenTimers();
+    if (SchermWakker.kan() && !veld('wakker').checked) { veld('wakker').checked = true; void scherm.aan(); }
+  }
+  function tekenTimers() {
+    $('timers').replaceChildren(...(timers.length ? [...timers].sort((a, b) => a.einde - b.einde).map((x) => el('li', { 'data-af': x.af ? '' : null },
+      el('span', { class: 'over', 'data-einde': x.af ? null : x.einde }, x.af ? '0:00' : duur(x.einde - Date.now() + 999)),
+      el('span', { class: 'vul' }, `${x.naam || t.naamloos}${x.herhaal ? `, ${t.elke(t.minuten(x.duur / 60000))}` : ''}`, x.af ? el('span', { class: 'klein' }, `. ${t.afgelopen(uur(x.af))}`) : null),
+      el('button', { class: 'knop klein-knop', type: 'button', 'aria-label': `${t.stop}: ${x.naam || t.naamloos}`, onclick: () => { timers = timers.filter((y) => y.id !== x.id); bewaar('timers', timers); if (!timers.some((y) => y.af)) stil(); tekenTimers(); } }, t.stop))) : [el('li', { class: 'klein' }, t.geen)]));
+  }
+  function tik() {
+    const nu = Date.now();
+    let af = false;
+    for (const x of timers) {
+      if (x.af || x.einde > nu) continue;
+      af = true;
+      meld(`${x.naam || t.naamloos}: ${t.afgelopen(uur(x.einde)).toLowerCase()}`);
+      if (x.herhaal) x.einde += Math.ceil((nu - x.einde + 1) / x.duur) * x.duur;
+      else x.af = x.einde;
+    }
+    if (af) {
+      bewaar('timers', timers);
+      tekenTimers();
+      signaal();
+      clearInterval(luidt);
+      // Blijf luiden tot iemand reageert, hoogstens tien minuten.
+      let n = 0;
+      luidt = setInterval(() => { if (++n > 150) clearInterval(luidt); else signaal(); }, 4000);
+    }
+    document.querySelectorAll<HTMLElement>('[data-einde]').forEach((x) => (x.textContent = duur(Number(x.dataset.einde) - nu + 999)));
+    wisselTijd();
+  }
+  document.querySelectorAll<HTMLElement>('[data-snel]').forEach((k) => k.addEventListener('click', () => begin(veld('tnaam').value.trim(), Number(k.dataset.snel), false)));
+  $('timer').addEventListener('submit', (e) => {
+    e.preventDefault();
+    begin(veld('tnaam').value.trim(), Math.min(1440, Math.max(1, Number(veld('tduur').value) || 1)), veld('therhaal').checked);
+    veld('tnaam').value = '';
+  });
+
+  const scherm = new SchermWakker((aan) => { if (veld('wakker').checked && document.visibilityState === 'visible') $('schermmelding').textContent = aan ? g.schermAan : g.schermNiet; });
+  $('wakker').addEventListener('change', () => { if (veld('wakker').checked) void scherm.aan(); else { scherm.uit(); $('schermmelding').textContent = ''; } });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') tik(); });
+
+  rooster();
+  tekenTimers();
+  if (timers.some((x) => x.af)) meld(timers.filter((x) => x.af).map((x) => `${x.naam || t.naamloos}: ${t.afgelopen(uur(x.af!)).toLowerCase()}`).join('. '));
+  setInterval(tik, 500);
+</script>

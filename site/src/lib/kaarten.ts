@@ -8,8 +8,9 @@ export type Kaartpakket = {
   id: string;
   naam: string;
   omschrijving: string;
-  /** europa: heel Europa; land: overzicht en standaard van een land (soms per regio); regio: straatniveau. */
-  groep: 'europa' | 'land' | 'regio';
+  /** europa: heel Europa; land: overzicht en standaard van een land (soms per regio); regio: straatniveau;
+      satelliet en hoogte: rasterpakketten per land of regio (lib/beeldlagen.ts). */
+  groep: 'europa' | 'land' | 'regio' | 'satelliet' | 'hoogte';
   /** Landcode in kleine letters (be, nl, ...); ontbreekt bij Europa. */
   land?: string;
   bbox: [number, number, number, number];

@@ -4,7 +4,13 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 
 const DIST = path.resolve('dist');
-const BUDGET_KERN_MB = 15; // uit het plan: "Kern (app en hulpmiddelen) minder dan 15 MB"
+// Uit het plan: "Kern (app en hulpmiddelen) minder dan 15 MB". Dat is wat één toestel bewaart: alles wat niet
+// aan een taal hangt plus één taal. Andere talen komen er alleen bij als iemand ze kiest of opent.
+const BUDGET_KERN_MB = 15;
+const taalVan = (rel) => /^(fr|de|en)\/app\//.exec(rel)?.[1]
+  ?? (rel.startsWith('app/') ? 'nl' : null)
+  ?? /^pagefind\/(?:(?:fragment|index)\/|pagefind\.|wasm\.)(nl|fr|de|en)[_.]/.exec(rel)?.[1]
+  ?? 'algemeen';
 
 async function* wandel(map) {
   for (const item of await readdir(map, { withFileTypes: true })) {
@@ -24,6 +30,7 @@ const hoortBijKern = (rel) =>
   (rel.startsWith('pagefind/') && !/^pagefind\/(pagefind-(component-ui|modular-ui|ui|highlight)\.|wasm\.unknown\.)/.test(rel)) ||
   rel.startsWith('kaart/') ||
   rel.startsWith('icons/') ||
+  rel.startsWith('fonts/') ||
   rel === 'favicon.svg' ||
   rel === 'data/kaarten.json' ||
   rel === 'data/routes.json' ||
@@ -34,6 +41,7 @@ const hoortBijKern = (rel) =>
 
 const bestanden = [];
 let totaal = 0;
+const perTaal = {};
 const hash = createHash('sha256');
 
 for await (const p of wandel(DIST)) {
@@ -41,7 +49,9 @@ for await (const p of wandel(DIST)) {
   if (!hoortBijKern(rel)) continue;
   const inhoud = await readFile(p);
   hash.update(rel).update(inhoud);
-  totaal += (await stat(p)).size;
+  const grootte = (await stat(p)).size;
+  totaal += grootte;
+  perTaal[taalVan(rel)] = (perTaal[taalVan(rel)] ?? 0) + grootte;
   // Mappen-URL's in plaats van index.html, zodat links zonder bestandsnaam werken.
   bestanden.push('/' + (rel.endsWith('index.html') ? rel.slice(0, -'index.html'.length) : rel));
 }
@@ -54,9 +64,14 @@ await writeFile(
   sjabloon.replace('__VERSIE__', versie).replace('__KERNBESTANDEN__', JSON.stringify(bestanden, null, 0))
 );
 
-const mb = totaal / 1024 / 1024;
-console.log(`sw.js: ${bestanden.length} kernbestanden, ${mb.toFixed(2)} MB, versie ${versie}`);
+const inMb = (n) => n / 1024 / 1024;
+const { algemeen = 0, ...talen } = perTaal;
+const zwaarste = Math.max(0, ...Object.values(talen));
+const mb = inMb(algemeen + zwaarste);
+console.log(`sw.js: ${bestanden.length} kernbestanden, versie ${versie}`);
+console.log(`  gemeenschappelijk ${inMb(algemeen).toFixed(2)} MB; ${Object.entries(talen).map(([t, n]) => `${t} ${inMb(n).toFixed(2)} MB`).join(', ')}; alle talen ${inMb(totaal).toFixed(2)} MB`);
+console.log(`  per toestel met één taal: hoogstens ${mb.toFixed(2)} MB van ${BUDGET_KERN_MB} MB`);
 if (mb > BUDGET_KERN_MB) {
-  console.error(`Kern overschrijdt het budget van ${BUDGET_KERN_MB} MB.`);
+  console.error(`Kern overschrijdt het budget van ${BUDGET_KERN_MB} MB per taal.`);
   process.exit(1);
 }

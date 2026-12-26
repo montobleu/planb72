@@ -6,7 +6,7 @@
 
 // ---------- Catalogus ----------
 
-export type Soort = 'basiskaart' | 'straat' | 'routes' | 'lagen' | 'inhoud';
+export type Soort = 'basiskaart' | 'straat' | 'routes' | 'lagen' | 'satelliet' | 'hoogte' | 'inhoud';
 export type Niveau = 'europa' | 'overzicht' | 'standaard' | 'straat';
 /** Een bestand van een blok; `id` is het kaartpakket (kaarten.json) of routepakket (routes.json). */
 export type Bestand = { id?: string; pad: string; bytes: number; sha256: string | null };
@@ -48,7 +48,13 @@ export type LandKeuze = {
   detail: Detail;
   lagen: boolean;
   routes: boolean;
+  /** Satellietbeeld (pipeline/satelliet.py) en hoogtegegevens (pipeline/hoogte.py). */
+  satelliet: boolean;
+  hoogte: boolean;
 };
+/** De losse onderdelen van een land, naast het detail van de kaart; zo ook in de link. */
+export const ONDERDELEN = ['lagen', 'routes', 'satelliet', 'hoogte'] as const;
+export type Onderdeel = (typeof ONDERDELEN)[number];
 export type Keuze = {
   /** Eigen land: altijd het vertrekpunt en het eerste in `landen`. */
   eigen: string;
@@ -63,11 +69,12 @@ export const VOORSTELLEN: Voorstel[] = ['eigen', 'buren', 'kies', 'alles'];
 export const DETAILS: Detail[] = ['overzicht', 'standaard', 'straat'];
 
 const landVan = (cat: Catalogus, code: string) => cat.landen.find((l) => l.code === code);
-export const heeftRoutes = (cat: Catalogus, code: string) => cat.blokken.some((b) => b.soort === 'routes' && b.land === code);
+export const heeftOnderdeel = (cat: Catalogus, code: string, soort: Onderdeel) => cat.blokken.some((b) => b.soort === soort && b.land === code);
+export const heeftRoutes = (cat: Catalogus, code: string) => heeftOnderdeel(cat, code, 'routes');
 
-/** Standaard per land: het eigen land wat ruimer, andere landen het overzicht. */
+/** Standaard per land: het eigen land wat ruimer, andere landen het overzicht. Satelliet en hoogte kies je zelf. */
 export function landStandaard(cat: Catalogus, code: string, eigen: boolean): LandKeuze {
-  return { code, detail: eigen ? 'standaard' : 'overzicht', lagen: true, routes: eigen && heeftRoutes(cat, code) };
+  return { code, detail: eigen ? 'standaard' : 'overzicht', lagen: true, routes: eigen && heeftRoutes(cat, code), satelliet: false, hoogte: false };
 }
 
 /**
@@ -119,8 +126,8 @@ export function pasVoorstelToe(cat: Catalogus, k: Keuze, voorstel: Voorstel): Ke
   let europa = k.europa;
   if (voorstel === 'alles') {
     europa = true;
-    // Alles: elk land volledig op straatniveau, met routes en lagen, in alle talen.
-    landen = landen.map((l) => ({ ...l, detail: 'straat', lagen: true, routes: heeftRoutes(cat, l.code) }));
+    // Alles: elk land volledig op straatniveau, met routes, lagen, satellietbeeld en hoogte, in alle talen.
+    landen = landen.map((l) => ({ ...l, detail: 'straat', lagen: true, routes: heeftRoutes(cat, l.code), satelliet: heeftOnderdeel(cat, l.code, 'satelliet'), hoogte: heeftOnderdeel(cat, l.code, 'hoogte') }));
     talen = [...cat.talen];
   }
   return { ...k, voorstel, landen, talen, europa };
@@ -146,7 +153,7 @@ export function zetLand(cat: Catalogus, k: Keuze, code: string, aan: boolean): K
   return { ...k, voorstel: 'kies', landen };
 }
 
-/** Eén land aanpassen (detail, lagen, routes). */
+/** Eén land aanpassen (detail, lagen, routes, satelliet, hoogte). */
 export function wijzigLand(k: Keuze, code: string, wijziging: Partial<Omit<LandKeuze, 'code'>>): Keuze {
   return { ...k, landen: k.landen.map((l) => (l.code === code ? { ...l, ...wijziging } : l)) };
 }
@@ -163,8 +170,7 @@ function blokkenVanLand(cat: Catalogus, l: LandKeuze): Blok[] {
   const eigen = cat.blokken.filter((b) => b.land === l.code);
   const niveaus: Niveau[] = l.detail === 'overzicht' ? ['overzicht'] : l.detail === 'standaard' ? ['overzicht', 'standaard'] : ['overzicht', 'straat'];
   const uit = eigen.filter((b) => (b.soort === 'basiskaart' || b.soort === 'straat') && niveaus.includes(b.niveau));
-  if (l.lagen) uit.push(...eigen.filter((b) => b.soort === 'lagen'));
-  if (l.routes) uit.push(...eigen.filter((b) => b.soort === 'routes'));
+  for (const o of ONDERDELEN) if (l[o]) uit.push(...eigen.filter((b) => b.soort === o));
   return uit;
 }
 
@@ -194,7 +200,7 @@ export function bytesPerLand(cat: Catalogus, k: Keuze): Map<string, number> {
 
 /** Wat een detailniveau voor een land zou kosten (voor de keuzerondjes). */
 export function bytesVoorDetail(cat: Catalogus, l: LandKeuze, detail: Detail): number {
-  return downloadBytes(blokkenVanLand(cat, { ...l, detail, lagen: false, routes: false }));
+  return downloadBytes(blokkenVanLand(cat, { ...l, detail, lagen: false, routes: false, satelliet: false, hoogte: false }));
 }
 
 /** Grote landen (Frankrijk, Duitsland) op een hoog detailniveau: apart waarschuwen. */
@@ -258,7 +264,7 @@ export function naarLink(k: Keuze): string {
   p.set('eigen', k.eigen);
   p.set('voorstel', k.voorstel);
   for (const l of k.landen) {
-    const opties = [l.lagen && 'lagen', l.routes && 'routes'].filter(Boolean).join('.') || '-';
+    const opties = ONDERDELEN.filter((o) => l[o]).join('.') || '-';
     p.append('land', [l.code, l.detail, opties].join('_'));
   }
   p.set('talen', k.talen.join('.'));
@@ -282,6 +288,8 @@ export function uitLink(cat: Catalogus, hash: string): Keuze | null {
       detail: (DETAILS as string[]).includes(detail) ? (detail as Detail) : 'overzicht',
       lagen: o.includes('lagen'),
       routes: o.includes('routes') && heeftRoutes(cat, code),
+      satelliet: o.includes('satelliet') && heeftOnderdeel(cat, code, 'satelliet'),
+      hoogte: o.includes('hoogte') && heeftOnderdeel(cat, code, 'hoogte'),
     });
   }
   if (!landen.some((l) => l.code === eigen)) landen.unshift(landStandaard(cat, eigen, true));

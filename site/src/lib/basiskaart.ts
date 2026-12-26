@@ -7,7 +7,7 @@ import * as maplibregl from 'maplibre-gl';
 // De worker als eigen bestand meeleveren; MapLibre zoekt hem anders naast een bestand dat niet bestaat.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { Protocol, PMTiles, FileSource } from 'pmtiles';
-import { layers, namedFlavor } from '@protomaps/basemaps';
+import { pakketLagen, smaakVan } from './kaartstijl';
 import { overzicht, opToestel, kiesZichtbaar, type Kaartpakket } from './kaarten';
 import { gekozenLanden } from './landkeuze';
 import { getekendSchema, volgWijzigingen } from './kleurschema';
@@ -41,9 +41,8 @@ export async function basiskaart(taal = 'nl'): Promise<Basiskaart> {
 
   const bronnen: Record<string, maplibregl.SourceSpecification> = {};
   const basislagen: maplibregl.LayerSpecification[] = [
-    { id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : '#1b1f24' } },
+    { id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } },
   ];
-  const smaak = namedFlavor(licht ? 'light' : 'dark');
   for (const p of zichtbaar) {
     const bestand = lokaal.get(p.id);
     let url = `pmtiles://${location.origin}${p.pad}`;
@@ -58,10 +57,7 @@ export async function basiskaart(taal = 'nl'): Promise<Basiskaart> {
       bounds: p.bbox,
       attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://protomaps.com">Protomaps</a>',
     };
-    for (const laag of layers(p.id, smaak, { lang: taal })) {
-      if (laag.type === 'background') continue;
-      basislagen.push({ ...laag, id: `${p.id}-${laag.id}` } as maplibregl.LayerSpecification);
-    }
+    basislagen.push(...pakketLagen(p.id, licht, taal));
   }
   const melding =
     zichtbaar.length === 0

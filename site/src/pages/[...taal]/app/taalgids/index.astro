@@ -1,0 +1,246 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import '../../../../styles/hulpmiddel.css';
+import { TAALGIDS } from '../../../../i18n/tools/taalgids';
+import { GEMEEN } from '../../../../i18n/tools/gemeen';
+import { RUBRIEKEN, TALEN_GIDS, ZINNEN, type TaalBestand } from '../../../../i18n/tools/taalgids/overzicht';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = TAALGIDS[taal];
+const bestanden = import.meta.glob<TaalBestand>('../../../../i18n/tools/taalgids/*.json', { eager: true, import: 'default' });
+const eigen = bestanden[`../../../../i18n/tools/taalgids/${taal}.json`].zinnen;
+const namen = new Intl.DisplayNames([taal], { type: 'language' });
+const talen = TALEN_GIDS.map((x) => ({ ...x, naam: namen.of(x.code)! })).sort((a, b) => a.naam.localeCompare(b.naam, taal));
+const standaard = taal === 'en' ? 'fr' : 'en';
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1>{t.titel}</h1>
+  <p class="dempen">{t.uitleg}</p>
+  <div class="veldenrij">
+    {([['mijn', t.mijn, taal], ['ander', t.ander, standaard]] as const).map(([id, label, gekozen]) => (
+      <div><label for={id}>{label}</label><select id={id}>{talen.map((x) => <option value={x.code} selected={x.code === gekozen}>{x.naam} ({x.eigen})</option>)}</select></div>
+    ))}
+  </div>
+  <div class="knoppen dicht"><button class="knop klein-knop" type="button" id="wissel">{t.wissel}</button></div>
+  <p id="stand" class="klein" role="status"></p>
+  <label for="zoek">{t.zoek}</label>
+  <input id="zoek" type="search" autocomplete="off" />
+  <nav class="rubrieken" aria-label={t.titel}>{RUBRIEKEN.map((r) => <a href={`#r-${r}`}>{t.rubriek[r]}</a>)}</nav>
+  <section id="favorieten" hidden><h2>{t.favorieten}</h2><ul class="zinnen" data-lijst="favorieten"></ul></section>
+  {RUBRIEKEN.map((r) => (
+    <section data-rubriek={r}>
+      <h2 id={`r-${r}`}>{t.rubriek[r]}</h2>
+      <ul class="zinnen">{ZINNEN.filter((z) => z.rubriek === r).map((z) => (
+        <li data-zin={z.id}><button type="button" class="zin"><span class="mijn">{eigen[z.id]}</span><span class="ander"></span></button><button type="button" class="ster" aria-pressed="false" aria-label={t.favoriet(eigen[z.id])}><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></svg></button></li>
+      ))}</ul>
+    </section>
+  ))}
+  <p id="geen" hidden>{t.geen}</p>
+  <form id="eigen" class="erbij">
+    <label for="eigentekst">{t.eigen}</label>
+    <div><input id="eigentekst" type="text" maxlength="120" autocomplete="off" required /><button class="knop hoofd">{t.eigenKnop}</button></div>
+  </form>
+  <div class="melding">{t.nalezen}</div>
+  <GidsLinks taal={taal} ids={['communicatie-en-alarmering', 'evacuatie', 'medicatie-en-zorg']} />
+  <dialog id="venster" class="venster toon" aria-labelledby="groot">
+    <div class="venster-kop"><p id="klein"></p><button class="knop klein-knop" type="button" id="dicht">{GEMEEN[taal].sluiten}</button></div>
+    <p id="groot"></p>
+    <div id="antwoord" hidden>
+      <p class="klein">{t.antwoord}</p>
+      <div class="antwoorden">{['ja', 'nee', 'weetniet'].map((a) => <button class="knop" type="button" data-antwoord={a} aria-pressed="false"></button>)}</div>
+      <p id="gekozen" role="status"></p>
+    </div>
+    <div class="knoppen" id="onder">
+      <button class="knop" type="button" id="vorige">{t.vorige}</button><button class="knop" type="button" id="volgende">{t.volgende}</button>
+      <button class="knop hoofd" type="button" id="lees" hidden>{t.lees}</button>
+    </div>
+    <p id="geenstem" class="klein" hidden>{t.geenStem}</p>
+  </dialog>
+</App>
+<style is:global>
+  .rubrieken { display: flex; flex-wrap: wrap; gap: 8px; margin: 1rem 0; }
+  .rubrieken a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--rand-sterk); border-radius: var(--radius); text-decoration: none; }
+  .zinnen { list-style: none; padding: 0; margin: 0; max-width: none; border-top: 1px solid var(--rand); }
+  .zinnen li { display: flex; align-items: stretch; border-bottom: 1px solid var(--rand); }
+  .zin { flex: 1; min-inline-size: 0; min-height: 52px; display: grid; gap: 2px 20px; align-items: center; padding: 8px 0; background: none; border: 0; color: inherit; font: inherit; text-align: start; cursor: pointer; }
+  .zin .ander { font-weight: 600; overflow-wrap: anywhere; }
+  .zin .ander[data-leeg] { font-weight: 400; font-size: 0.875rem; color: var(--tekst-2); }
+  .ster { flex: none; inline-size: 48px; display: grid; place-items: center; background: none; border: 0; color: var(--tekst-2); cursor: pointer; }
+  .ster[aria-pressed="true"] { color: var(--merk); }
+  .ster[aria-pressed="true"] path { fill: currentColor; }
+  @media (min-width: 640px) { .zin { grid-template-columns: 1fr 1fr; } }
+  .zinnen li[hidden], section[hidden] { display: none; }
+  .erbij > div { display: flex; gap: 8px; flex-wrap: wrap; }
+  .erbij input { flex: 1 1 14rem; inline-size: auto; }
+  .toon[open] { display: flex; flex-direction: column; }
+  .toon #klein { margin: 0; }
+  .toon #groot { margin: auto 0; padding: 1rem 0; max-width: none; font-size: clamp(2.2rem, 11vw, 6rem); font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+  .antwoorden { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 10px; }
+  .antwoorden .knop { min-height: 72px; font-size: 1.4rem; }
+  #gekozen { min-height: 1.6em; font-weight: 600; margin: 0.5rem 0 0; }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { $, teksten, toonVenster, SchermWakker } from '../../../../lib/toolhulp';
+  import { paginaTaal } from '../../../../i18n/klant';
+  import { TAALGIDS } from '../../../../i18n/tools/taalgids';
+  import { TALEN_GIDS, ZINNEN, type TaalBestand } from '../../../../i18n/tools/taalgids/overzicht';
+
+  const t = teksten(TAALGIDS);
+  // Elke taal is een eigen bestand, dat pas komt als je ze kiest. De service worker bewaart ze allemaal.
+  const laders = import.meta.glob<TaalBestand>('../../../../i18n/tools/taalgids/*.json', { import: 'default' });
+  const laad = (code: string) => laders[`../../../../i18n/tools/taalgids/${code}.json`]();
+  const mijn = $<HTMLSelectElement>('mijn');
+  const ander = $<HTMLSelectElement>('ander');
+  const zoek = $<HTMLInputElement>('zoek');
+  const venster = $<HTMLDialogElement>('venster');
+  const wakker = new SchermWakker();
+  const kent = (c: unknown): c is string => TALEN_GIDS.some((x) => x.code === c);
+  const info = (c: string) => TALEN_GIDS.find((x) => x.code === c)!;
+
+  const bewaard = lees<{ mijn?: string; ander?: string; favorieten?: string[] }>('taalgids', {});
+  if (kent(bewaard.ander)) ander.value = bewaard.ander;
+  if (kent(bewaard.mijn)) mijn.value = bewaard.mijn;
+  if (mijn.value === ander.value) ander.value = mijn.value === 'en' ? 'fr' : 'en';
+  let favorieten = (Array.isArray(bewaard.favorieten) ? bewaard.favorieten : []).filter((f) => ZINNEN.some((z) => z.id === f));
+  let zinnenMijn: Record<string, string> = {};
+  let zinnenAnder: Record<string, string> = {};
+  const slaOp = () => bewaar('taalgids', { mijn: mijn.value === paginaTaal() ? undefined : mijn.value, ander: ander.value, favorieten });
+
+  function zetTaal(e: HTMLElement, code: string) { e.lang = code; e.dir = info(code).rtl ? 'rtl' : 'ltr'; }
+
+  let beurt = 0;
+  async function wisselTaal() {
+    const nr = ++beurt;
+    $('stand').textContent = t.bezig;
+    try {
+      const [a, b] = await Promise.all([laad(mijn.value), laad(ander.value)]);
+      if (nr !== beurt) return;
+      zinnenMijn = a.zinnen; zinnenAnder = b.zinnen;
+      const weg = b.weggelaten?.length ?? 0;
+      $('stand').textContent = weg ? t.aantalOntbreekt(weg) : '';
+      slaOp();
+      vul();
+    } catch { if (nr === beurt) $('stand').textContent = t.mislukt; }
+  }
+  function vul() {
+    const favLijst = document.querySelector('[data-lijst="favorieten"]')!;
+    favLijst.replaceChildren(...favorieten.map((f) => document.querySelector(`[data-rubriek] [data-zin="${f}"]`)!.cloneNode(true)));
+    document.querySelectorAll<HTMLElement>('[data-zin]').forEach((li) => {
+      const id = li.dataset.zin!;
+      const [m, a] = ['.mijn', '.ander'].map((q) => li.querySelector<HTMLElement>(q)!);
+      m.textContent = zinnenMijn[id] ?? t.ontbreekt;
+      zetTaal(m, zinnenMijn[id] ? mijn.value : paginaTaal());
+      const tekst = zinnenAnder[id];
+      a.textContent = tekst ?? t.ontbreekt;
+      a.toggleAttribute('data-leeg', !tekst);
+      zetTaal(a, tekst ? ander.value : paginaTaal());
+      li.querySelector<HTMLButtonElement>('.zin')!.disabled = !tekst;
+      const ster = li.querySelector('.ster')!;
+      ster.setAttribute('aria-pressed', String(favorieten.includes(id)));
+      ster.setAttribute('aria-label', t.favoriet(zinnenMijn[id] ?? tekst ?? ''));
+    });
+    filter();
+  }
+  const plat = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  function filter() {
+    const woorden = plat(zoek.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    document.querySelectorAll<HTMLElement>('[data-rubriek]').forEach((s) => {
+      let hier = 0;
+      s.querySelectorAll<HTMLElement>('[data-zin]').forEach((li) => {
+        const bron = plat(`${zinnenMijn[li.dataset.zin!] ?? ''} ${zinnenAnder[li.dataset.zin!] ?? ''}`);
+        li.hidden = !woorden.every((w) => bron.includes(w));
+        if (!li.hidden) hier++;
+      });
+      s.hidden = !hier;
+      n += hier;
+    });
+    $('favorieten').hidden = !favorieten.length || woorden.length > 0;
+    document.querySelector<HTMLElement>('.rubrieken')!.hidden = woorden.length > 0;
+    $('geen').hidden = n > 0;
+  }
+
+  // ---------- Groot tonen ----------
+  let huidig = '';
+  let volgorde: string[] = [];
+  function toon(id: string) {
+    huidig = id;
+    const zin = ZINNEN.find((z) => z.id === id);
+    const groot = $('groot');
+    groot.textContent = zinnenAnder[id];
+    zetTaal(groot, ander.value);
+    $('klein').textContent = zinnenMijn[id] ?? '';
+    zetTaal($('klein'), mijn.value);
+    $('antwoord').hidden = !zin?.janee;
+    $('gekozen').textContent = '';
+    document.querySelectorAll<HTMLElement>('[data-antwoord]').forEach((k) => {
+      const tekst = zinnenAnder[k.dataset.antwoord!];
+      k.textContent = tekst ?? ''; k.hidden = !tekst; k.setAttribute('aria-pressed', 'false');
+      zetTaal(k, ander.value);
+    });
+    $('vorige').hidden = $('volgende').hidden = false;
+    stemKnop();
+    if (!venster.open) toonVenster(venster, wakker);
+    venster.scrollTop = 0;
+  }
+  const stap = (d: number) => { if (huidig) toon(volgorde[(volgorde.indexOf(huidig) + d + volgorde.length) % volgorde.length]); };
+  document.addEventListener('click', (e) => {
+    const knop = (e.target as Element).closest<HTMLElement>('.zin, .ster');
+    if (!knop) return;
+    const id = knop.closest<HTMLElement>('[data-zin]')!.dataset.zin!;
+    if (knop.classList.contains('ster')) {
+      favorieten = favorieten.includes(id) ? favorieten.filter((f) => f !== id) : [...favorieten, id];
+      slaOp();
+      const inLijst = !!knop.closest('#favorieten');
+      vul();
+      if (inLijst) document.querySelector<HTMLElement>(`[data-rubriek] [data-zin="${id}"] .ster`)?.focus({ preventScroll: true });
+      return;
+    }
+    volgorde = [...knop.closest('ul')!.querySelectorAll<HTMLElement>('[data-zin]:not([hidden])')].map((li) => li.dataset.zin!).filter((z) => zinnenAnder[z]);
+    toon(id);
+  });
+  document.querySelectorAll<HTMLElement>('[data-antwoord]').forEach((k) => k.addEventListener('click', () => {
+    document.querySelectorAll('[data-antwoord]').forEach((x) => x.setAttribute('aria-pressed', String(x === k)));
+    $('gekozen').textContent = t.gekozen(zinnenMijn[k.dataset.antwoord!] ?? k.textContent!);
+  }));
+  $('eigen').addEventListener('submit', (e) => {
+    e.preventDefault();
+    huidig = '';
+    $('groot').textContent = $<HTMLInputElement>('eigentekst').value.trim();
+    $('groot').lang = ''; $('groot').dir = 'auto';
+    $('klein').textContent = '';
+    $('antwoord').hidden = $('vorige').hidden = $('volgende').hidden = $('lees').hidden = $('geenstem').hidden = true;
+    toonVenster(venster, wakker);
+  });
+  $('vorige').addEventListener('click', () => stap(-1));
+  $('volgende').addEventListener('click', () => stap(1));
+  venster.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') stap(1); if (e.key === 'ArrowLeft') stap(-1); });
+  $('dicht').addEventListener('click', () => venster.close());
+  venster.addEventListener('close', () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); });
+
+  // ---------- Voorlezen: alleen met een stem op het toestel zelf, nooit via internet ----------
+  function stem() {
+    if (!('speechSynthesis' in window)) return;
+    const { code, spraak } = info(ander.value);
+    const past = speechSynthesis.getVoices().filter((v) => v.localService && v.lang.replace('_', '-').toLowerCase().split('-')[0] === code);
+    return past.find((v) => v.lang.replace('_', '-') === spraak) ?? past.find((v) => v.default) ?? past[0];
+  }
+  function stemKnop() { if (!huidig) return; const s = !!stem(); $('lees').hidden = !s; $('geenstem').hidden = s; }
+  if ('speechSynthesis' in window) speechSynthesis.addEventListener?.('voiceschanged', stemKnop);
+  $('lees').addEventListener('click', () => {
+    const s = stem();
+    if (!s) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance($('groot').textContent!);
+    u.voice = s; u.lang = s.lang; u.rate = 0.85;
+    speechSynthesis.speak(u);
+  });
+
+  for (const s of [mijn, ander]) s.addEventListener('change', wisselTaal);
+  $('wissel').addEventListener('click', () => { [mijn.value, ander.value] = [ander.value, mijn.value]; void wisselTaal(); });
+  zoek.addEventListener('input', filter);
+  void wisselTaal();
+</script>

@@ -5,7 +5,7 @@
 // Zonder verbinding gelden alleen de gedownloade regio's.
 
 import type * as maplibregl from 'maplibre-gl';
-import { layers, namedFlavor } from '@protomaps/basemaps';
+import { pakketLagen } from './kaartstijl';
 import type { Kaartpakket } from './kaarten';
 
 const VANAF_ZOOM = 12;
@@ -17,18 +17,21 @@ type Opties = {
   aanwezig: Set<string>;
   licht: boolean;
   taal: string;
+  /** Na het toevoegen of weghalen van een regio (voor de namen over een satellietbeeld). */
+  gewijzigd?: (id: string, erbij: boolean) => void;
 };
 
 const snijdt = (a: [number, number, number, number], b: maplibregl.LngLatBounds) =>
   a[0] <= b.getEast() && a[2] >= b.getWest() && a[1] <= b.getNorth() && a[3] >= b.getSouth();
 
-export function volgStraatniveau(kaart: maplibregl.Map, { pakketten, aanwezig, licht, taal }: Opties) {
+export function volgStraatniveau(kaart: maplibregl.Map, { pakketten, aanwezig, licht, taal, gewijzigd }: Opties) {
   const regios = pakketten.filter((p) => p.groep === 'regio');
   const online: string[] = []; // volgorde van toevoegen, oudste eerst
-  const smaak = namedFlavor(licht ? 'light' : 'dark');
 
   // Nieuwe basislagen komen onder de eigen lagen (punten, zones, route), boven de basiskaart.
+  // Heeft de stijl een anker (lib/beeldlagen.ts), dan komen ze daaronder: ook onder het satellietbeeld.
   const eersteEigenLaag = () => {
+    if (kaart.getLayer('anker-beeld')) return 'anker-beeld';
     const stijl = kaart.getStyle();
     const bronnen = stijl.sources ?? {};
     return stijl.layers?.find((l) => 'source' in l && l.source && (bronnen as Record<string, maplibregl.SourceSpecification>)[l.source as string]?.type !== 'vector')?.id;
@@ -42,12 +45,10 @@ export function volgStraatniveau(kaart: maplibregl.Map, { pakketten, aanwezig, l
       attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://protomaps.com">Protomaps</a>',
     });
     const voor = eersteEigenLaag();
-    for (const laag of layers(p.id, smaak, { lang: taal })) {
-      if (laag.type === 'background') continue;
-      kaart.addLayer({ ...laag, id: `${p.id}-${laag.id}` } as maplibregl.LayerSpecification, voor);
-    }
+    for (const laag of pakketLagen(p.id, licht, taal)) kaart.addLayer(laag, voor);
     online.push(p.id);
     aanwezig.add(p.id);
+    gewijzigd?.(p.id, true);
   }
 
   function verwijder(id: string) {
@@ -55,6 +56,7 @@ export function volgStraatniveau(kaart: maplibregl.Map, { pakketten, aanwezig, l
     if (kaart.getSource(id)) kaart.removeSource(id);
     online.splice(online.indexOf(id), 1);
     aanwezig.delete(id);
+    gewijzigd?.(id, false);
   }
 
   function bijwerken() {
