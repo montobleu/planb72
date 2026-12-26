@@ -49,6 +49,18 @@ function markeer(wortel: Element, termen: Set<string>) {
   }
 }
 
+/** Twee stukken onder dezelfde kop worden één passage, in de volgorde van de gids. */
+function voegSamen(treffers: Treffer[]): Treffer[] {
+  const uit: Treffer[] = [];
+  for (const x of treffers) {
+    const al = uit.find((y) => y.pagina === x.pagina && y.passage.anker === x.passage.anker && y.passage.kop === x.passage.kop);
+    if (!al) { uit.push({ ...x }); continue; }
+    const begin = Math.min(al.passage.begin, x.passage.begin);
+    al.passage = { ...al.passage, begin, aantal: Math.max(al.passage.begin + al.passage.aantal, x.passage.begin + x.passage.aantal) - begin };
+  }
+  return uit;
+}
+
 const adres = (x: Treffer) => pad(taal, `/app/${x.pagina.pad}/`) + (x.passage.anker ? `#${x.passage.anker}` : '');
 
 /** Eén passage: soort, titel met link naar de kop, de tekst en een link naar het vervolg. */
@@ -106,7 +118,7 @@ async function beantwoord(vraag: string) {
     nieuw.append(el('section', { className: 'melding gevaar' },
       el('p', {}, el('strong', {}, t.eerst)), el('p', {}, t.eerstUitleg), el('div', { className: 'knoppen' }, ...links)));
   }
-  const passages = await Promise.all(u.treffers.slice(0, u.sterk ? 5 : 3).map((x) => toonPassage(x, u.termen, acuut.includes(x.pagina.pad))));
+  const passages = await Promise.all(voegSamen(u.treffers.slice(0, u.sterk ? 5 : 3)).map((x) => toonPassage(x, u.termen, acuut.includes(x.pagina.pad))));
   if (deze !== beurt) return; // intussen een nieuwe vraag
   if (u.sterk) {
     nieuw.append(el('h2', {}, t.passages), ...passages);

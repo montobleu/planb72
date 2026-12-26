@@ -49,6 +49,7 @@ export const A = {
   bijzonder: 0.7, acuut: 1.5,
   /** Vraagwoorden als "hoe lang" en "gebruiken". */
   zwak: 0.35,
+  inleiding: 0.7,
 };
 
 export function maakIndex(taal: Taal, paginas: Pagina[], bronnen: Bron[]): Uint8Array {
@@ -227,6 +228,8 @@ const DREMPEL = 0.2;
 /** Zoektermen die de vraag zelf niet noemt maar de lijst met spreektaal wel. */
 const TIKFOUT = 0.7;
 
+/** De kop met de handelingen op elke pagina Eerste hulp. */
+const WAT_DOEN: Record<Taal, string> = { nl: 'Wat doen', fr: 'Que faire', de: 'Was tun', en: 'What to do' };
 const BIJZONDER = new Set(['wat-nu/nucleair', 'wat-nu/chemisch', 'gids/nucleair-schuilen-en-straling', 'gids/kernwapen-en-radiologisch', 'gids/na-de-wolk', 'gids/jodium']);
 
 const zwakken = new Map<Taal, Set<string>>();
@@ -326,6 +329,8 @@ export function zoek(ix: VraagIndex, vraag: string, aantal = 6): Uitslag {
     score[i] *= 1 - A.dek + A.dek * Math.min(1, gedekt[i] / totaal);
     const p = ix.passages[i].pagina;
     if (elders.has(p)) score[i] *= A.bijzonder;
+    // De inleiding van een gids noemt alles en legt niets uit.
+    if (!ix.passages[i].anker && ix.paginas[p].pad.startsWith('gids/')) score[i] *= A.inleiding;
     if (acuut.includes(ix.paginas[p].pad)) score[i] *= A.acuut;
   }
   const som = new Float64Array(ix.paginas.length);
@@ -337,11 +342,14 @@ export function zoek(ix: VraagIndex, vraag: string, aantal = 6): Uitslag {
 
   // Hoe goed de beste passage past, los van de lengte van de vraag: 1 = elk woord staat er zwaar in (titel, kop).
   const kracht = rang.length ? score[rang[0]] / totaal : 0;
-  // Bij een acuut woord staat de beste passage van de juiste pagina altijd eerst, ook als de vraag er weinig woorden mee deelt.
+  // Bij een acuut woord staat eerst wat je moet doen op de juiste pagina, ook als de vraag er weinig woorden mee deelt.
   if (acuut.length) {
     const p = ix.paginas.findIndex((x) => x.pad === acuut[0]);
-    const i = rang.find((r) => ix.passages[r].pagina === p) ?? ix.passages.findIndex((x) => x.pagina === p);
-    if (i >= 0) {
+    const doen = (i: number) => ix.passages[i].pagina === p && (acuut[0].startsWith('wat-nu/') ? !ix.passages[i].anker : ix.passages[i].kop.startsWith(WAT_DOEN[ix.taal]));
+    const alle = ix.passages.map((_, i) => i).filter(doen);
+    // Bij Wat nu de laatste zonder kop: na de inleiding komen de eerste stappen.
+    const i = acuut[0].startsWith('wat-nu/') ? alle.at(-1) : (rang.find(doen) ?? alle[0]);
+    if (i !== undefined) {
       score[i] = Math.max(score[i], (score[rang[0]] ?? 0) + 0.01);
       rang.splice(0, rang.length, i, ...rang.filter((r) => r !== i));
     }
@@ -351,7 +359,7 @@ export function zoek(ix: VraagIndex, vraag: string, aantal = 6): Uitslag {
   for (const i of rang) {
     const passage = ix.passages[i];
     const al = perP.get(passage.pagina) ?? 0;
-    if (al >= 2 || score[i] < score[rang[0]] * 0.35) continue;
+    if (al >= 2 || score[i] < score[rang[0]] * 0.45) continue;
     perP.set(passage.pagina, al + 1);
     treffers.push({ passage, pagina: ix.paginas[passage.pagina], score: score[i] });
     if (treffers.length === aantal) break;
