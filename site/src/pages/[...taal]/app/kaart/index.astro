@@ -203,7 +203,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     attributie: {
       satelliet: '© <a href="/data/licenties/satelliet-hoogte.txt">ESA WorldCover 2021, Copernicus Sentinel</a>',
       // De volledige verplichte vermelding staat in het gelinkte bestand (zit in de app, ook offline).
-      hoogte: '<a href="/data/licenties/satelliet-hoogte.txt">Hoogte: © DLR e.V., © Airbus (Copernicus)</a>, AHN, Digitaal Vlaanderen, ACT',
+      hoogte: '<a href="/data/licenties/satelliet-hoogte.txt">© DLR e.V., © Airbus (Copernicus DEM)</a>, AHN, Digitaal Vlaanderen, ACT',
     },
     bijStand: ({ ontbreekt, laag, hoog, interval }) => {
       const teksten = ontbreekt.map((s) => (s === 'satelliet'
