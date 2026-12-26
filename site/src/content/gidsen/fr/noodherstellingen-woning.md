@@ -198,7 +198,7 @@ Couvrir provisoirement un toit en amiante endommagé est permis en attendant l'e
 
 Source : [OVAM : Hoe uw woning asbestveilig maken](https://ovam.vlaanderen.be/documents/d/nl/20251013_brochure-asbest-algemeen-web) · [OVAM : Voorzorgsmaatregelen bij asbestverwijdering](https://ovam.vlaanderen.be/voorzorgsmaatregelen-bij-asbestverwijdering) · [Vlaanderen.be : Asbest](https://www.vlaanderen.be/natuur-milieu-en-klimaat/afval/asbest)
 
-## Checklist
+## Liste de contrôle
 
 - [ ] Bâche, film solide, ruban adhésif large, lattes, vis, corde.
 - [ ] Marteau, tournevis, scie, pince, clé réglable, colliers de serrage, morceau de caoutchouc.

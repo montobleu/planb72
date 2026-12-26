@@ -34,7 +34,7 @@ bronnen:
     url: "https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/"
 ---
 
-Nach einem Hochwasser ist Eile in zwei Punkten gefährlich: zu schnell hineingehen und den Keller zu schnell leer pumpen. In einem Punkt zählt jede Stunde: beim Trocknen. Beginnen Sie innerhalb von 24 bis 48 Stunden, dann begrenzen Sie den Schimmel. Was Sie kurz vor und während des Hochwassers tun, steht in der Szenariokarte [Hochwasser](/de/app/scenario/overstroming/).
+Nach einem Hochwasser ist Eile in zwei Punkten gefährlich: zu schnell hineingehen und den Keller zu schnell leer pumpen. In einem Punkt zählt jede Stunde: beim Trocknen. Beginnen Sie innerhalb von 24 bis 48 Stunden, dann begrenzen Sie den Schimmel. Was Sie kurz vor und während des Hochwassers tun, steht in der Szenariokarte [Hochwasser](/de/app/wat-nu/overstroming/).
 
 Quelle: [EPA: Text Version of the Flooded Home](https://www.epa.gov/emergencies-iaq/text-version-flooded-home) · [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.gov/press-release/20250602/dont-pump-out-basements-too-early-or-too-fast) · [CDC: Safety Guidelines, Reentering Your Flooded Home](https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html)
 
@@ -109,7 +109,7 @@ Quelle: [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.
 1. Schaufeln Sie Schlamm weg, solange er nass ist. Trockener Schlamm wird hart und staubt.
 2. Spritzen Sie Wände und harte Böden mit sanftem Strahl ab, von oben nach unten, bevor sie trocknen. Spritzen Sie nicht auf Steckdosen.
 3. Schrubben Sie mit warmem Wasser und normalem Reinigungsmittel. Erst reinigen, dann desinfizieren: Auf Schmutz wirkt Desinfizieren nicht.
-4. Desinfizieren Sie Küche, Sanitär und alles, was mit Essen oder Händen in Kontakt kommt. Das Mischungsverhältnis mit Chlorbleiche finden Sie in der Szenariokarte [Hochwasser](/de/app/scenario/overstroming/). Mischen Sie Chlorbleiche nie mit Essig, Entkalker oder einem anderen Mittel und lüften Sie gut.
+4. Desinfizieren Sie Küche, Sanitär und alles, was mit Essen oder Händen in Kontakt kommt. Das Mischungsverhältnis mit Chlorbleiche finden Sie in der Szenariokarte [Hochwasser](/de/app/wat-nu/overstroming/). Mischen Sie Chlorbleiche nie mit Essig, Entkalker oder einem anderen Mittel und lüften Sie gut.
 5. Waschen Sie sich nach jeder Arbeit und vor dem Essen die Hände. Reinigen Sie kleine Wunden sofort und decken Sie sie wasserdicht ab. Fragen Sie bei einer schmutzigen Wunde einen Arzt wegen Tetanus.
 6. Halten Sie Spielzeug, Lebensmittel und Küchengeräte fern, bis sie sauber sind.
 

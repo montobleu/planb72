@@ -34,7 +34,7 @@ bronnen:
     url: "https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/"
 ---
 
-After a flood, haste is dangerous in two ways: going in too soon and emptying the cellar too fast. In one respect every hour counts: drying. Start within 24 to 48 hours and you limit mould. What to do just before and during the flood is in the scenario card [Flooding](/en/app/scenario/overstroming/).
+After a flood, haste is dangerous in two ways: going in too soon and emptying the cellar too fast. In one respect every hour counts: drying. Start within 24 to 48 hours and you limit mould. What to do just before and during the flood is in the scenario card [Flooding](/en/app/wat-nu/overstroming/).
 
 Source: [EPA: Text Version of the Flooded Home](https://www.epa.gov/emergencies-iaq/text-version-flooded-home) · [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.gov/press-release/20250602/dont-pump-out-basements-too-early-or-too-fast) · [CDC: Safety Guidelines, Reentering Your Flooded Home](https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html)
 
@@ -109,7 +109,7 @@ Source: [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.
 1. Shovel mud away while it is wet. Dry mud goes hard and makes dust.
 2. Hose down walls and hard floors with a gentle jet, from top to bottom, before they dry. Do not spray sockets.
 3. Scrub with warm water and ordinary detergent. Clean first, then disinfect: disinfecting does not work on dirt.
-4. Disinfect the kitchen, sanitary facilities and everything that touches food or hands. The bleach ratio is in the scenario card [Flooding](/en/app/scenario/overstroming/). Never mix bleach with vinegar, descaler or any other product, and ventilate well.
+4. Disinfect the kitchen, sanitary facilities and everything that touches food or hands. The bleach ratio is in the scenario card [Flooding](/en/app/wat-nu/overstroming/). Never mix bleach with vinegar, descaler or any other product, and ventilate well.
 5. Wash your hands after every job and before eating. Clean small wounds at once and cover them with a waterproof dressing. Ask a doctor about tetanus if a wound is dirty.
 6. Keep toys, food and kitchen utensils away until they are clean.
 

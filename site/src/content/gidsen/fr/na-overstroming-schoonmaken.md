@@ -34,7 +34,7 @@ bronnen:
     url: "https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/"
 ---
 
-Après une inondation, la hâte est dangereuse sur deux points : entrer trop vite et vider la cave trop vite. Sur un point, chaque heure compte : le séchage. Commencez dans les 24 à 48 heures pour limiter les moisissures. Ce qu'il faut faire juste avant et pendant l'inondation se trouve dans la fiche [Inondation](/fr/app/scenario/overstroming/).
+Après une inondation, la hâte est dangereuse sur deux points : entrer trop vite et vider la cave trop vite. Sur un point, chaque heure compte : le séchage. Commencez dans les 24 à 48 heures pour limiter les moisissures. Ce qu'il faut faire juste avant et pendant l'inondation se trouve dans la fiche [Inondation](/fr/app/wat-nu/overstroming/).
 
 Source : [EPA : Text Version of the Flooded Home](https://www.epa.gov/emergencies-iaq/text-version-flooded-home) · [FEMA : Don't Pump Out Basements Too Early or Too Fast](https://www.fema.gov/press-release/20250602/dont-pump-out-basements-too-early-or-too-fast) · [CDC : Safety Guidelines, Reentering Your Flooded Home](https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html)
 
@@ -109,7 +109,7 @@ Source : [FEMA : Don't Pump Out Basements Too Early or Too Fast](https://www.fem
 1. Pelletez la boue tant qu'elle est humide. La boue sèche durcit et fait de la poussière.
 2. Rincez les murs et les sols durs avec un jet doux, de haut en bas, avant qu'ils ne sèchent. Ne visez pas les prises.
 3. Frottez à l'eau chaude avec un détergent ordinaire. D'abord nettoyer, ensuite seulement désinfecter : la désinfection n'agit pas sur la saleté.
-4. Désinfectez la cuisine, les sanitaires et tout ce qui entre en contact avec la nourriture ou les mains. Le dosage de l'eau de Javel se trouve dans la fiche [Inondation](/fr/app/scenario/overstroming/). Ne mélangez jamais l'eau de Javel avec du vinaigre, un détartrant ou un autre produit, et aérez bien.
+4. Désinfectez la cuisine, les sanitaires et tout ce qui entre en contact avec la nourriture ou les mains. Le dosage de l'eau de Javel se trouve dans la fiche [Inondation](/fr/app/wat-nu/overstroming/). Ne mélangez jamais l'eau de Javel avec du vinaigre, un détartrant ou un autre produit, et aérez bien.
 5. Lavez-vous les mains après chaque tâche et avant de manger. Nettoyez immédiatement les petites plaies et couvrez-les d'un pansement étanche. En cas de plaie sale, demandez conseil à un médecin au sujet du tétanos.
 6. Gardez à l'écart les jouets, la nourriture et les ustensiles de cuisine jusqu'à ce qu'ils soient propres.
 
@@ -184,7 +184,7 @@ Ne dormez pas dans une maison qui sent fortement le mazout, surtout pas avec des
 
 Source : [La DH : Ce qu'il faut savoir en cas de présence de mazout dans les caves (recommandations du SPW)](https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/) · [Contrats de Rivière de Wallonie : Guide d'autodiagnostic de mon habitation face aux inondations](https://www.chaudfontaine.be/wp-content/uploads/2026/03/Guide_inondation_03_2026.pdf) · [NDSU : Cleaning and Repairing Flooded Basements](https://www.ndsu.edu/agriculture/ag-hub/cleaning-and-repairing-flooded-basements)
 
-## Checklist
+## Liste de contrôle
 
 - [ ] Autorisation de rentrer, lumière du jour, deux personnes.
 - [ ] Gaz et électricité coupés et contrôlés avant usage.

@@ -199,7 +199,7 @@ Les panneaux solaires produisent du courant en journée, même si le réseau ou 
 
 Source : [Ergon Energy : Solar PV safety](https://www.qff.org.au/wp-content/uploads/2017/01/EGE1023-solar-pv-safety-during-floods-brochure-r6.pdf) · [U.S. Department of Energy : Preventing and Mitigating Flood Damage to Solar Photovoltaic Systems](https://www.energy.gov/cmei/femp/preventing-and-mitigating-flood-damage-solar-photovoltaic-systems)
 
-## Checklist
+## Liste de contrôle
 
 - [ ] Plan avec tous les robinets sur papier, près du tableau électrique et avec le plan d'urgence.
 - [ ] Robinet principal d'eau testé : il ferme entièrement.

@@ -32,7 +32,7 @@ bronnen:
     url: "https://www.dhnet.be/actu/belgique/2021/07/29/danger-pour-la-sante-et-lenvironnement-ce-quil-faut-savoir-en-cas-de-presence-de-mazout-dans-les-caves-KTFZYDNCSFCUZLPLWY5UIUREWQ/"
 ---
 
-Na een overstroming is haast op twee punten gevaarlijk: te snel naar binnen gaan en te snel de kelder leegpompen. Op één punt telt elk uur: drogen. Zorg dat je binnen 24 tot 48 uur begint, dan beperk je schimmel. Wat je vlak voor en tijdens het water doet, staat in de scenariokaart [Overstroming](/app/scenario/overstroming/).
+Na een overstroming is haast op twee punten gevaarlijk: te snel naar binnen gaan en te snel de kelder leegpompen. Op één punt telt elk uur: drogen. Zorg dat je binnen 24 tot 48 uur begint, dan beperk je schimmel. Wat je vlak voor en tijdens het water doet, staat in de scenariokaart [Overstroming](/app/wat-nu/overstroming/).
 
 Bron: [EPA: Text Version of the Flooded Home](https://www.epa.gov/emergencies-iaq/text-version-flooded-home) · [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.gov/press-release/20250602/dont-pump-out-basements-too-early-or-too-fast) · [CDC: Safety Guidelines, Reentering Your Flooded Home](https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html)
 
@@ -107,7 +107,7 @@ Bron: [FEMA: Don't Pump Out Basements Too Early or Too Fast](https://www.fema.go
 1. Schep modder weg zolang ze nat is. Droge modder wordt hard en stoft.
 2. Spuit muren en harde vloeren af met een zachte straal, van boven naar beneden, voor ze drogen. Spuit niet op stopcontacten.
 3. Schrob met warm water en gewoon schoonmaakmiddel. Eerst schoonmaken, dan pas ontsmetten: op vuil werkt ontsmetten niet.
-4. Ontsmet keuken, sanitair en alles wat met eten of handen in contact komt. De verhouding met bleekwater vind je in de scenariokaart [Overstroming](/app/scenario/overstroming/). Meng bleekwater nooit met azijn, ontkalker of een ander product, en lucht goed.
+4. Ontsmet keuken, sanitair en alles wat met eten of handen in contact komt. De verhouding met bleekwater vind je in de scenariokaart [Overstroming](/app/wat-nu/overstroming/). Meng bleekwater nooit met azijn, ontkalker of een ander product, en lucht goed.
 5. Was je handen na elk werk en voor je eet. Reinig wondjes meteen en dek ze waterdicht af. Vraag een dokter raad over tetanus bij een vuile wond.
 6. Hou speelgoed, voedsel en keukengerei weg tot ze schoon zijn.
 
