@@ -10,6 +10,8 @@ export type Vraag = {
   beurt: number;
   /** Hoeveel personen tegelijk waken. */
   samen: number;
+  /** Aantal dagen met hetzelfde venster; de verdeling telt door. */
+  dagen?: number;
 };
 export type Beurt = { van: number; tot: number; wie: number[] };
 export type Totaal = { wie: number; minuten: number; nacht: number; beurten: number };
@@ -33,8 +35,15 @@ export function maakRooster(v: Vraag): { beurten: Beurt[]; totalen: Totaal[] } {
   if (!n || !(v.duur > 0)) return { beurten: [], totalen };
   const laatst = new Array<number>(n).fill(-Infinity);
   const beurten: Beurt[] = [];
-  for (let van = v.start; van < v.start + v.duur; van += lengte) {
-    const tot = Math.min(van + lengte, v.start + v.duur);
+  const aantalDagen = Math.max(1, Math.floor(v.dagen ?? 1));
+  for (let dag = 0, van = v.start; dag < aantalDagen; van += lengte) {
+    const einde = v.start + dag * DAG + v.duur;
+    if (van >= einde) {
+      dag++;
+      van = v.start + dag * DAG - lengte;
+      continue;
+    }
+    const tot = Math.min(van + lengte, einde);
     const nacht = nachtminuten(van, tot);
     const wie = totalen
       .map((t) => t.wie)

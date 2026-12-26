@@ -1,0 +1,224 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import '../../../../styles/hulpmiddel.css';
+import { VERLOOP, BEWUSTZIJN, HOUDING, GEDAAN, PLAATS } from '../../../../i18n/tools/verloop';
+import { GEMEEN } from '../../../../i18n/tools/gemeen';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+import { hulpmiddelen } from '../../../../i18n/hulpmiddelen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = VERLOOP[taal];
+const g = GEMEEN[taal];
+const verwant = hulpmiddelen(taal).groepen.flatMap(([, , tegels]) => tegels).filter(([href]) => ['/app/metronoom/', '/app/medische-kaart/'].includes(href));
+const tellers = [['adem', t.adem, t.tikAdem], ['hart', t.hart, t.tikHart]];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <div class="niet-afdrukken">
+    <h1>{t.titel}</h1>
+    <p class="dempen">{t.uitleg}</p>
+    <div class="knoppen dicht" id="slachtoffers" role="group" aria-label={t.slachtoffers}></div>
+    <label for="naam">{t.naam}</label>
+    <input id="naam" type="text" maxlength="80" autocomplete="off" />
+    <p id="stand" class="sr-only" role="status"></p>
+
+    <div id="knellen"></div>
+
+    <h2>{t.bewustzijn}</h2>
+    <div class="knoppen dicht vast">{BEWUSTZIJN.map((k) => <button class="knop" type="button" data-soort="bewustzijn" data-keuze={k} aria-pressed="false">{t.keuze[k]}</button>)}</div>
+
+    <div class="tellers">
+      {tellers.map(([k, titel, tik]) => (
+        <section class="kaart-blok" data-teller={k}>
+          <h2>{titel}</h2>
+          <button class="knop tik" type="button">{tik}</button>
+          <p class="uitkomst-groot" data-uit></p>
+          <p class="klein" data-uitleg>{t.langer}</p>
+          <div class="knoppen dicht"><button class="knop klein-knop" type="button" data-vast disabled>{t.vastleggen}</button><button class="knop klein-knop" type="button" data-opnieuw>{t.opnieuw}</button></div>
+        </section>
+      ))}
+    </div>
+
+    <h2>{t.knelverband}</h2>
+    <p class="klein">{t.knelUitleg}</p>
+    <div class="knoppen dicht">{PLAATS.map((k) => <button class="knop" type="button" data-soort="knelverband" data-keuze={k}>{t.keuze[k]}</button>)}</div>
+
+    <h2>{t.houding}</h2>
+    <div class="knoppen dicht vast">{HOUDING.map((k) => <button class="knop" type="button" data-soort="houding" data-keuze={k} aria-pressed="false">{t.keuze[k]}</button>)}</div>
+
+    <h2>{t.gedaan}</h2>
+    <div class="knoppen dicht">{GEDAAN.map((k) => <button class="knop" type="button" data-soort="gedaan" data-keuze={k}>{t.keuze[k]}</button>)}</div>
+
+    <form id="notitievorm">
+      <label for="notitie">{t.notitie}</label>
+      <textarea id="notitie" rows="2" maxlength="500" placeholder={t.notitiePlaats}></textarea>
+      <div class="knoppen dicht"><button class="knop">{t.noteer}</button></div>
+    </form>
+
+    <h2>{t.lijst}</h2>
+    <ol id="lijst" class="regels"></ol>
+    <div class="knoppen">
+      <button class="knop hoofd" type="button" id="tonen">{t.overdracht}</button>
+      <button class="knop" type="button" id="druk">{t.afdruk}</button>
+      <button class="knop gevaar" type="button" id="wissen">{t.wissen}</button>
+    </div>
+    <p class="klein" id="bewaard" role="status"></p>
+    <p class="klein">{t.privacy}</p>
+    <div class="raster">{verwant.map(([href, naam, uitleg]) => <a class="tegel" href={pad(taal, href)}><strong>{naam}</strong><span class="klein">{uitleg}</span></a>)}</div>
+    <GidsLinks taal={taal} ids={['medicatie-en-zorg']} />
+  </div>
+  <section id="afdruk" class="alleen-afdruk"></section>
+  <dialog id="venster" class="venster niet-afdrukken" aria-labelledby="venster-titel">
+    <div class="venster-kop"><h2 id="venster-titel">{t.blad}</h2><button class="knop klein-knop" type="button" id="dicht">{g.sluiten}</button></div>
+    <div id="blad"></div>
+  </dialog>
+</App>
+<style is:global>
+  .tellers { display: grid; gap: 0 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); margin-top: 1.5rem; }
+  .tellers h2 { font-size: 1.1rem; }
+  .tik { inline-size: 100%; min-height: 84px; font-size: 1.15rem; touch-action: manipulation; }
+  .tellers .uitkomst-groot { margin-top: 10px; min-height: 1.3em; }
+  .knel { border: 3px solid var(--gevaar); border-radius: var(--radius); background: var(--gevaar-bg); padding: 12px 16px; margin: 12px 0; }
+  .knel p { margin: 0; }
+  .knel .om { font-size: clamp(3rem, 16vw, 5rem); font-weight: 700; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .knel details { margin-top: 6px; }
+  .knel summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--link); }
+  .knel input { max-inline-size: 14rem; }
+  .regels time { font-weight: 700; font-variant-numeric: tabular-nums; min-inline-size: 3.5rem; }
+  .blad table { font-size: 1.05rem; }
+  .blad .laatst { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; font-size: 1.15rem; margin: 0 0 1rem; }
+  .blad .laatst dt { color: var(--tekst-2); }
+  .blad .laatst dd { margin: 0; font-weight: 600; white-space: pre-line; }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { $, el, id, teksten, toonVenster, uitgesteld, uur, dagUur, duur, SchermWakker } from '../../../../lib/toolhulp';
+  import { VERLOOP } from '../../../../i18n/tools/verloop';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+
+  type Soort = 'bewustzijn' | 'houding' | 'gedaan' | 'knelverband' | 'adem' | 'hart' | 'notitie';
+  type Feit = { id: string; t: number; soort: Soort; keuze?: string; tekst?: string; perMin?: number; n?: number; s?: number };
+  type Slachtoffer = { id: string; nr: number; naam: string; feiten: Feit[] };
+  const t = teksten(VERLOOP);
+  const g = teksten(GEMEEN);
+  const venster = $<HTMLDialogElement>('venster');
+  const wakker = new SchermWakker();
+
+  let alle = lees<Slachtoffer[]>('verloop', []);
+  if (!Array.isArray(alle) || !alle.length) alle = [{ id: id(), nr: 1, naam: '', feiten: [] }];
+  let actief = alle[0].id;
+  const nu = () => alle.find((s) => s.id === actief) ?? alle[0];
+  const naam = (s: Slachtoffer) => s.naam.trim() || t.slachtoffer(s.nr);
+  const opVolgorde = (s: Slachtoffer) => [...s.feiten].sort((a, b) => a.t - b.t);
+
+  const soortnaam: Record<Soort, string> = { bewustzijn: t.bewustzijn, houding: t.houding, gedaan: '', knelverband: t.knelverband, adem: t.ademhaling, hart: t.hartslag, notitie: t.notitie };
+  const inhoud = (f: Feit) => (f.perMin !== undefined ? `${t.perMin(f.perMin)} (${t.meting(f.n ?? 0, f.s ?? 0)})` : f.tekst ?? (f.keuze ? t.keuze[f.keuze] ?? f.keuze : ''));
+  const zin = (f: Feit) => (soortnaam[f.soort] ? `${soortnaam[f.soort]}: ${inhoud(f)}` : inhoud(f));
+  // Loopt het verloop over meer dan één dag, dan staat de dag erbij.
+  const tijdstip = (s: Slachtoffer, ms: number) => (new Set([...s.feiten.map((f) => f.t), Date.now()].map((x) => new Date(x).toDateString())).size > 1 ? dagUur(ms) : uur(ms));
+
+  function slaOp() { $('bewaard').textContent = bewaar('verloop', alle) ? g.bewaard : g.nietBewaard; }
+  function noteer(f: Omit<Feit, 'id' | 't'>) {
+    const feit = { id: id(), t: Date.now(), ...f };
+    nu().feiten.push(feit);
+    slaOp();
+    teken();
+    $('stand').textContent = `${uur(feit.t)} ${zin(feit)}`;
+    navigator.vibrate?.(20);
+  }
+
+  function teken() {
+    const s = nu();
+    $('slachtoffers').replaceChildren(
+      ...alle.map((x) => el('button', { class: 'knop klein-knop', type: 'button', 'aria-pressed': String(x.id === actief), onclick: () => kies(x.id) }, naam(x))),
+      el('button', { class: 'knop klein-knop', type: 'button', onclick: () => { alle.push({ id: id(), nr: Math.max(...alle.map((x) => x.nr)) + 1, naam: '', feiten: [] }); slaOp(); kies(alle.at(-1)!.id); } }, `+ ${t.nieuw}`),
+    );
+    const volgorde = opVolgorde(s);
+    document.querySelectorAll<HTMLElement>('.vast [data-keuze]').forEach((k) => {
+      const laatste = volgorde.filter((f) => f.soort === k.dataset.soort).at(-1);
+      k.setAttribute('aria-pressed', String(laatste?.keuze === k.dataset.keuze));
+    });
+    $('lijst').replaceChildren(...(volgorde.length ? volgorde.reverse().map((f) => el('li', {},
+      el('time', { datetime: new Date(f.t).toISOString() }, tijdstip(s, f.t)), el('span', { class: 'vul' }, zin(f)),
+      el('button', { class: 'knop klein-knop', type: 'button', 'aria-label': g.verwijder(`${uur(f.t)} ${zin(f)}`), onclick: () => { s.feiten = s.feiten.filter((x) => x !== f); slaOp(); teken(); $('stand').textContent = t.gewist; } }, g.verwijderen))) : [el('li', { class: 'klein' }, t.leeg)]));
+    tekenKnel();
+  }
+
+  function tekenKnel() {
+    const s = nu();
+    $('knellen').replaceChildren(...opVolgorde(s).filter((f) => f.soort === 'knelverband').map((f) => {
+      const veld = el('input', { type: 'datetime-local', id: `knel-${f.id}`, value: lokaal(f.t), max: lokaal(Date.now()) });
+      veld.addEventListener('change', () => { const ms = new Date(veld.value).getTime(); if (Number.isFinite(ms) && ms <= Date.now()) { f.t = ms; slaOp(); teken(); } });
+      return el('div', { class: 'knel' }, el('p', {}, `${t.knelverband}: ${t.aangelegdOm(t.keuze[f.keuze ?? ''] ?? '')}`), el('p', { class: 'om' }, uur(f.t)), el('p', { 'data-sinds': f.t }, t.sinds(duur(Date.now() - f.t))),
+        el('details', {}, el('summary', {}, t.tijdWijzigen), el('label', { htmlFor: veld.id, class: 'sr-only' }, t.tijdWijzigen), veld));
+    }));
+  }
+  const lokaal = (ms: number) => { const d = new Date(ms); return new Date(ms - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16); };
+  setInterval(() => document.querySelectorAll<HTMLElement>('[data-sinds]').forEach((p) => (p.textContent = t.sinds(duur(Date.now() - Number(p.dataset.sinds))))), 1000);
+
+  function kies(welk: string) {
+    actief = welk;
+    $<HTMLInputElement>('naam').value = nu().naam;
+    $<HTMLTextAreaElement>('notitie').value = '';
+    tellers.forEach((x) => x.wis());
+    teken();
+  }
+  const straks = uitgesteld(() => { slaOp(); teken(); });
+  $('naam').addEventListener('input', (e) => { nu().naam = (e.target as HTMLInputElement).value; straks(); });
+  document.querySelectorAll<HTMLElement>('[data-soort]').forEach((k) => k.addEventListener('click', () => noteer({ soort: k.dataset.soort as Soort, keuze: k.dataset.keuze })));
+  $('notitievorm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = $<HTMLTextAreaElement>('notitie');
+    if (!v.value.trim()) return;
+    noteer({ soort: 'notitie', tekst: v.value.trim() });
+    v.value = '';
+  });
+
+  // Tellen: het tempo komt uit de tijd tussen de eerste en de laatste tik.
+  const tellers = [...document.querySelectorAll<HTMLElement>('[data-teller]')].map((blok) => {
+    const [tik, uit, uitleg, vast, opnieuw] = ['.tik', '[data-uit]', '[data-uitleg]', '[data-vast]', '[data-opnieuw]'].map((q) => blok.querySelector<HTMLButtonElement>(q)!);
+    let tijden: number[] = [];
+    const meting = () => { const s = (tijden.at(-1)! - tijden[0]) / 1000; return { n: tijden.length - 1, s: Math.round(s), perMin: Math.round(((tijden.length - 1) / s) * 60) }; };
+    const wis = () => { tijden = []; uit.textContent = ''; uitleg.textContent = t.langer; vast.disabled = true; };
+    tik.addEventListener('pointerdown', (e) => { if (e.button === 0) tel(); });
+    tik.addEventListener('keydown', (e) => { if (!e.repeat && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); tel(); } });
+    // Schermlezers sturen alleen een klik.
+    tik.addEventListener('click', (e) => { if (e.detail === 0 && performance.now() - (tijden.at(-1) ?? -1e4) > 150) tel(); });
+    function tel() {
+      tijden.push(performance.now());
+      if (tijden.length < 3) { uit.textContent = String(tijden.length); return; }
+      const m = meting();
+      uit.textContent = t.perMin(m.perMin);
+      uitleg.textContent = m.s < 15 ? `${t.meting(m.n, m.s)}. ${t.langer}` : t.meting(m.n, m.s);
+      vast.disabled = m.s < 15;
+    }
+    vast.addEventListener('click', () => { noteer({ soort: blok.dataset.teller as Soort, ...meting() }); wis(); });
+    opnieuw.addEventListener('click', wis);
+    return { wis };
+  });
+
+  function blad(s: Slachtoffer) {
+    const v = opVolgorde(s);
+    const laatst = (['bewustzijn', 'adem', 'hart', 'houding'] as const).map((k) => v.filter((f) => f.soort === k).at(-1)).filter((f) => !!f);
+    const knel = v.filter((f) => f.soort === 'knelverband');
+    return el('div', { class: 'blad' }, el('h2', {}, naam(s)), el('p', { class: 'klein' }, `${t.blad}. ${t.opgemaakt}: ${dagUur(Date.now())}`),
+      ...knel.map((f) => el('div', { class: 'knel' }, el('p', {}, `${t.knelverband}: ${t.aangelegdOm(t.keuze[f.keuze ?? ''] ?? '')}`), el('p', { class: 'om' }, uur(f.t)), el('p', {}, dagUur(f.t)))),
+      laatst.length > 0 && el('h3', {}, t.laatst),
+      laatst.length > 0 && el('dl', { class: 'laatst' }, ...laatst.flatMap((f) => [el('dt', {}, `${soortnaam[f.soort]} (${tijdstip(s, f.t)})`), el('dd', {}, inhoud(f))])),
+      el('h3', {}, t.alles),
+      v.length ? el('table', {}, el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, t.tijd), el('th', { scope: 'col' }, t.wat))), el('tbody', {}, ...v.map((f) => el('tr', {}, el('td', {}, tijdstip(s, f.t)), el('td', {}, zin(f)))))) : el('p', {}, t.leeg));
+  }
+  $('tonen').addEventListener('click', () => { $('blad').replaceChildren(blad(nu())); toonVenster(venster, wakker); });
+  $('dicht').addEventListener('click', () => venster.close());
+  addEventListener('beforeprint', () => $('afdruk').replaceChildren(blad(nu())));
+  addEventListener('afterprint', () => $('afdruk').replaceChildren());
+  $('druk').addEventListener('click', () => print());
+  $('wissen').addEventListener('click', () => {
+    if (!confirm(t.wisVraag(naam(nu())))) return;
+    alle = alle.filter((s) => s.id !== actief);
+    if (!alle.length) alle = [{ id: id(), nr: 1, naam: '', feiten: [] }];
+    slaOp();
+    kies(alle[0].id);
+  });
+  kies(actief);
+</script>

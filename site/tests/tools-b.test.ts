@@ -54,6 +54,13 @@ test('rooster: twee samen, korte laatste beurt, randgevallen', () => {
   assert.deepEqual(r.beurten.map((b) => b.tot - b.van), [120, 120, 120, 120, 20]);
   assert.ok(r.beurten.every((b) => b.wie.length === 2));
   assert.deepEqual(maakRooster({ personen: [], start: 0, duur: 60, beurt: 60, samen: 1 }).beurten, []);
+  // Drie nachten van 22 tot 7 uur met drie personen: over de nachten heen eerlijk.
+  const drie = maakRooster({ personen: ['a', 'b', 'c'], start: 1320, duur: 540, beurt: 120, samen: 1, dagen: 3 });
+  assert.equal(drie.beurten.length, 15);
+  assert.deepEqual(drie.beurten.filter((b) => b.van % 1440 === 1320).map((b) => b.van), [1320, 2760, 4200]);
+  assert.equal(drie.totalen.reduce((s, x) => s + x.minuten, 0), 3 * 540);
+  const mm = drie.totalen.map((x) => x.minuten);
+  assert.ok(Math.max(...mm) - Math.min(...mm) <= 120, String(mm));
   assert.equal(nachtminuten(1320, 1320 + 600), 360);
   assert.equal(nachtminuten(360, 1440), 0);
   assert.equal(minuten('22:30'), 1350);

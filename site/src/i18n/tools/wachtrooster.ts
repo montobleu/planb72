@@ -1,0 +1,68 @@
+import type { Taal } from '../talen';
+
+const nl = {
+  titel: 'Wachtrooster en timers',
+  uitleg: 'Verdeel de waakbeurten eerlijk: iedereen waakt even lang, de nachturen worden gespreid en wie net gewaakt heeft, komt niet meteen opnieuw aan de beurt.',
+  personen: 'Wie waakt mee', persoonUitleg: 'Eén naam per regel.', voorbeeld: (n: number) => `Persoon ${n}`,
+  start: 'Begin', einde: 'Einde', beurt: 'Lengte van een beurt', samen: 'Hoeveel personen tegelijk', dagen: 'Aantal dagen',
+  minuten: (n: number) => (n < 60 ? `${n} minuten` : n % 60 ? `${Math.floor(n / 60)} uur ${n % 60} minuten` : `${n / 60} uur`),
+  rooster: 'Rooster', dag: (n: number) => `Dag ${n}`, wanneer: 'Wanneer', wie: 'Wie', verdeling: 'Verdeling', totaal: 'Totaal', nacht: 'Tussen 0 en 6 uur', beurten: 'Beurten',
+  tekort: 'Geef minstens één naam op.', teWeinig: 'Met zo weinig personen waakt iedereen de hele tijd of twee keer na elkaar. Neem kortere beurten of vraag iemand extra.',
+  signaalWissel: 'Geef een signaal bij elke wissel', nu: (w: string) => `Nu: ${w}`, straks: (w: string, t: string) => `Om ${t}: ${w}`, wissel: (w: string) => `Wissel. Nu waakt ${w}`,
+  afdrukken: 'Rooster afdrukken',
+  timers: 'Timers', timerNaam: 'Waarvoor', timerPlaats: 'bijvoorbeeld: water kookt', duur: 'Duur', min: 'minuten', herhaal: 'Telkens herhalen', startTimer: 'Start timer', snel: 'Snel starten',
+  loopt: 'Lopende timers', geen: 'Er loopt geen timer.', over: 'nog', afgelopen: (t: string) => `Afgelopen om ${t}`, stil: 'Signaal stoppen', stop: 'Stoppen', elke: (d: string) => `elke ${d}`, naamloos: 'Timer',
+  wakker: 'Scherm aanhouden',
+  uitlegWeb: 'Hou deze pagina open en het scherm aan. Een webpagina valt op veel telefoons stil zodra het scherm vergrendelt of je een andere app opent. Het signaal komt dan pas als je terugkeert. Zet voor iets belangrijks ook de wekker van je telefoon, of een gewone wekker.',
+  test: 'Signaal testen', geenGeluid: 'Geluid lukt niet op dit toestel.',
+};
+export type Wacht = typeof nl;
+const fr: Wacht = {
+  titel: 'Tours de garde et minuteurs',
+  uitleg: "Répartissez les gardes équitablement : chacun veille aussi longtemps, les heures de nuit sont partagées et personne ne reprend juste après son tour.",
+  personen: 'Qui participe', persoonUitleg: 'Un nom par ligne.', voorbeeld: (n) => `Personne ${n}`,
+  start: 'Début', einde: 'Fin', beurt: "Durée d'un tour", samen: 'Nombre de personnes à la fois', dagen: 'Nombre de jours',
+  minuten: (n) => (n < 60 ? `${n} minutes` : n % 60 ? `${Math.floor(n / 60)} h ${n % 60}` : n === 60 ? '1 heure' : `${n / 60} heures`),
+  rooster: 'Tableau de garde', dag: (n) => `Jour ${n}`, wanneer: 'Quand', wie: 'Qui', verdeling: 'Répartition', totaal: 'Total', nacht: 'Entre 0 h et 6 h', beurten: 'Tours',
+  tekort: 'Indiquez au moins un nom.', teWeinig: "Avec si peu de personnes, chacun veille tout le temps ou deux fois de suite. Prenez des tours plus courts ou demandez de l'aide.",
+  signaalWissel: 'Signal sonore à chaque relève', nu: (w) => `Maintenant : ${w}`, straks: (w, t) => `À ${t} : ${w}`, wissel: (w) => `Relève. C'est le tour de ${w}`,
+  afdrukken: 'Imprimer le tableau',
+  timers: 'Minuteurs', timerNaam: 'Pour quoi', timerPlaats: "par exemple : l'eau bout", duur: 'Durée', min: 'minutes', herhaal: 'Répéter sans fin', startTimer: 'Démarrer le minuteur', snel: 'Démarrage rapide',
+  loopt: 'Minuteurs en cours', geen: 'Aucun minuteur en cours.', over: 'reste', afgelopen: (t) => `Terminé à ${t}`, stil: 'Arrêter le signal', stop: 'Arrêter', elke: (d) => `toutes les ${d}`, naamloos: 'Minuteur',
+  wakker: "Garder l'écran allumé",
+  uitlegWeb: "Gardez cette page ouverte et l'écran allumé. Sur beaucoup de téléphones, une page web s'arrête dès que l'écran se verrouille ou que vous ouvrez une autre application. Le signal ne vient alors qu'à votre retour. Pour une chose importante, réglez aussi l'alarme du téléphone ou un réveil ordinaire.",
+  test: 'Tester le signal', geenGeluid: 'Le son ne fonctionne pas sur cet appareil.',
+};
+const de: Wacht = {
+  titel: 'Wachplan und Timer',
+  uitleg: 'Teilen Sie die Wachen gerecht ein: Alle wachen gleich lang, die Nachtstunden werden verteilt, und wer gerade gewacht hat, ist nicht sofort wieder dran.',
+  personen: 'Wer wacht mit', persoonUitleg: 'Ein Name pro Zeile.', voorbeeld: (n) => `Person ${n}`,
+  start: 'Beginn', einde: 'Ende', beurt: 'Länge einer Wache', samen: 'Personen gleichzeitig', dagen: 'Anzahl Tage',
+  minuten: (n) => (n < 60 ? `${n} Minuten` : n % 60 ? `${Math.floor(n / 60)} Std. ${n % 60} Min.` : n === 60 ? '1 Stunde' : `${n / 60} Stunden`),
+  rooster: 'Wachplan', dag: (n) => `Tag ${n}`, wanneer: 'Wann', wie: 'Wer', verdeling: 'Verteilung', totaal: 'Gesamt', nacht: 'Zwischen 0 und 6 Uhr', beurten: 'Wachen',
+  tekort: 'Geben Sie mindestens einen Namen ein.', teWeinig: 'Mit so wenigen Personen wachen alle durchgehend oder zweimal hintereinander. Wählen Sie kürzere Wachen oder bitten Sie jemanden dazu.',
+  signaalWissel: 'Signal bei jedem Wechsel', nu: (w) => `Jetzt: ${w}`, straks: (w, t) => `Um ${t}: ${w}`, wissel: (w) => `Wechsel. Jetzt wacht ${w}`,
+  afdrukken: 'Wachplan drucken',
+  timers: 'Timer', timerNaam: 'Wofür', timerPlaats: 'zum Beispiel: Wasser kocht', duur: 'Dauer', min: 'Minuten', herhaal: 'Immer wiederholen', startTimer: 'Timer starten', snel: 'Schnellstart',
+  loopt: 'Laufende Timer', geen: 'Es läuft kein Timer.', over: 'noch', afgelopen: (t) => `Abgelaufen um ${t}`, stil: 'Signal beenden', stop: 'Beenden', elke: (d) => `alle ${d}`, naamloos: 'Timer',
+  wakker: 'Bildschirm anlassen',
+  uitlegWeb: 'Lassen Sie diese Seite offen und den Bildschirm an. Auf vielen Telefonen bleibt eine Webseite stehen, sobald der Bildschirm sperrt oder Sie eine andere App öffnen. Das Signal kommt dann erst bei Ihrer Rückkehr. Stellen Sie für Wichtiges auch den Wecker des Telefons oder einen gewöhnlichen Wecker.',
+  test: 'Signal testen', geenGeluid: 'Der Ton funktioniert auf diesem Gerät nicht.',
+};
+const en: Wacht = {
+  titel: 'Watch rota and timers',
+  uitleg: 'Share out the watches fairly: everyone is on watch for the same time, the night hours are spread, and nobody starts again straight after a watch.',
+  personen: 'Who takes part', persoonUitleg: 'One name per line.', voorbeeld: (n) => `Person ${n}`,
+  start: 'Start', einde: 'End', beurt: 'Length of a watch', samen: 'People on watch together', dagen: 'Number of days',
+  minuten: (n) => (n < 60 ? `${n} minutes` : n % 60 ? `${Math.floor(n / 60)} h ${n % 60} min` : n === 60 ? '1 hour' : `${n / 60} hours`),
+  rooster: 'Rota', dag: (n) => `Day ${n}`, wanneer: 'When', wie: 'Who', verdeling: 'Distribution', totaal: 'Total', nacht: 'Between midnight and 6:00', beurten: 'Watches',
+  tekort: 'Enter at least one name.', teWeinig: 'With so few people, everyone is on watch all the time or twice in a row. Choose shorter watches or ask someone else to help.',
+  signaalWissel: 'Sound a signal at every change', nu: (w) => `Now: ${w}`, straks: (w, t) => `At ${t}: ${w}`, wissel: (w) => `Change over. Now on watch: ${w}`,
+  afdrukken: 'Print rota',
+  timers: 'Timers', timerNaam: 'What for', timerPlaats: 'for example: water boiling', duur: 'Duration', min: 'minutes', herhaal: 'Keep repeating', startTimer: 'Start timer', snel: 'Quick start',
+  loopt: 'Running timers', geen: 'No timer is running.', over: 'left', afgelopen: (t) => `Finished at ${t}`, stil: 'Stop signal', stop: 'Stop', elke: (d) => `every ${d}`, naamloos: 'Timer',
+  wakker: 'Keep the screen on',
+  uitlegWeb: 'Keep this page open and the screen on. On many phones a web page stops as soon as the screen locks or you open another app. The signal then only sounds when you come back. For anything important, also set the alarm on your phone or an ordinary alarm clock.',
+  test: 'Test signal', geenGeluid: 'Sound does not work on this device.',
+};
+export const WACHT: Record<Taal, Wacht> = { nl, fr, de, en };
