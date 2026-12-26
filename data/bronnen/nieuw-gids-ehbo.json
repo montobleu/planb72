@@ -189,7 +189,7 @@
     "eigenaar": "Antigifcentrum",
     "url": "https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pagina",
@@ -253,7 +253,7 @@
     "eigenaar": "Antigifcentrum",
     "url": "https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pagina",
@@ -269,7 +269,7 @@
     "eigenaar": "Antigifcentrum",
     "url": "https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/",
     "land": "BE",
-    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel. Wij geven feiten in eigen woorden weer."
+    "opmerking": "Gebruikt in eerstehulp: 21-oogletsel, 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
   },
   {
     "soort": "pagina",
@@ -542,5 +542,133 @@
     "url": "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus",
     "land": "BE",
     "opmerking": "Gebruikt in eerstehulp: 25-borst-en-buikletsel. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-gw-bevallen",
+    "naam": "Gezondheid en Wetenschap: Plots bevallen buiten het ziekenhuis",
+    "eigenaar": "Gezondheid en Wetenschap",
+    "url": "https://www.gezondheidenwetenschap.be/richtlijnen/plots-bevallen-buiten-het-ziekenhuis",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. De site vermeldt dat inhoud niet zonder schriftelijke toestemming overgenomen mag worden; wij geven feiten in eigen woorden weer. Toestemming vragen samen met Rode Kruis-Vlaanderen."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-erc25nls",
+    "naam": "European Resuscitation Council Guidelines 2025: Newborn Resuscitation and Support of Transition of Infants at Birth",
+    "eigenaar": "European Resuscitation Council Guidelines 2025",
+    "url": "https://doi.org/10.1016/j.resuscitation.2025.110766",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-who-pcpnc",
+    "naam": "WHO: Pregnancy, Childbirth, Postpartum and Newborn Care",
+    "eigenaar": "WHO",
+    "url": "https://www.afro.who.int/sites/default/files/2019-06/07%2012%2017%20EDITTED%20PCPNC%20GUIDELINES%203RD%20EDITION%202016%20Dec%202017.pdf",
+    "land": "INT",
+    "opmerking": "Gebruikt in eerstehulp: 26-noodbevalling. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pagina",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cdc-riot",
+    "naam": "CDC: Riot control agents",
+    "eigenaar": "CDC",
+    "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/riot-control-agents.html",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-cert",
+    "naam": "FEMA: CERT Basic Training, Participant Manual",
+    "eigenaar": "FEMA",
+    "url": "https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf",
+    "land": "US",
+    "opmerking": "Gebruikt in eerstehulp: 27-chemische-brandwonden-en-ontsmetting, 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-rk-les2",
+    "naam": "Rode Kruis Tervuren: Eerste hulp, les 2",
+    "eigenaar": "Rode Kruis Tervuren",
+    "url": "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf",
+    "land": "BE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-dguv",
+    "naam": "DGUV Information 204-007: Handbuch zur Ersten Hilfe",
+    "eigenaar": "DGUV Information 204-007",
+    "url": "https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf",
+    "land": "DE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
+  },
+  {
+    "soort": "pdf",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "wekelijks",
+    "gebruikt_in": [
+      "gidsen"
+    ],
+    "id": "eh-drk",
+    "naam": "Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen",
+    "eigenaar": "Deutsches Rotes Kreuz",
+    "url": "https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf",
+    "land": "DE",
+    "opmerking": "Gebruikt in eerstehulp: 28-slachtoffer-verplaatsen. Wij geven feiten in eigen woorden weer."
   }
 ]
