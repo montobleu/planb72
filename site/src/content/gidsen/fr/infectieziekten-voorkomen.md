@@ -138,7 +138,7 @@ Le choléra est très rare en Belgique, mais peut apparaître là où les égout
 1. Commencez tout de suite les SRO et continuez, aussi la nuit.
 2. Allez le plus vite possible à l'hôpital : les cas graves ont besoin d'une perfusion.
 3. Signalez le cas à un médecin ou à votre commune, pour que d'autres soient avertis.
-4. Recueillez les selles et les vomissures dans un seau. Versez dessus une solution forte, 2 parts d'eau de Javel pour 3 parts d'eau, et enterrez loin de l'eau.
+4. Recueillez les selles et les vomissures dans un seau. Versez dessus, en plein air, une solution forte, 2 parts d'eau de Javel pour 3 parts d'eau, et enterrez loin de l'eau.
 5. Désinfectez les toilettes, le sol, la cuisine et le linge avec 40 ml d'eau de Javel par litre.
 6. Ne buvez et ne cuisinez qu'avec de l'eau bouillie ou désinfectée. Une personne contaminée peut répandre des microbes jusqu'à 10 jours, même sans symptômes.
 
@@ -170,7 +170,7 @@ Source : [Gezondheid en Wetenschap: Griep](https://www.gezondheidenwetenschap.be
 
 La rougeole est l'une des maladies les plus contagieuses. Le virus reste jusqu'à 2 heures dans l'air, et un seul malade peut contaminer jusqu'à 18 personnes non vaccinées. Les symptômes commencent 7 à 14 jours après le contact : forte fièvre, toux, nez qui coule, yeux rouges, et quelques jours plus tard une éruption qui commence sur le visage et descend.
 
-1. Isolez le malade de 4 jours avant à 4 jours après le début de l'éruption. Prévenez les personnes qui ont eu un contact plus tôt.
+1. Un malade est contagieux de 4 jours avant à 4 jours après le début de l'éruption. Isolez-le dès le premier soupçon et prévenez les personnes qui ont eu un contact les jours précédents.
 2. Éloignez les bébés, les femmes enceintes et les personnes aux défenses affaiblies.
 3. Faites beaucoup boire, baissez la lumière si les yeux font mal, et laissez le malade se reposer.
 4. Cherchez de l'aide en cas de respiration rapide ou difficile, de somnolence, de convulsions, de mal d'oreille ou si l'enfant ne boit pas. La pneumonie et l'encéphalite sont les conséquences les plus dangereuses.

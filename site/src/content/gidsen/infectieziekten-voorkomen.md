@@ -136,7 +136,7 @@ Cholera komt in België bijna niet voor, maar kan opduiken waar riolen en drinkw
 1. Start meteen met ORS en blijf geven, ook 's nachts.
 2. Ga zo snel mogelijk naar een ziekenhuis: ernstige gevallen hebben een infuus nodig.
 3. Meld het aan een arts of je gemeente, zodat anderen gewaarschuwd worden.
-4. Vang stoelgang en braaksel op in een emmer. Giet er een sterke oplossing op, 2 delen bleekwater op 3 delen water, en begraaf ver van water.
+4. Vang stoelgang en braaksel op in een emmer. Giet er in de open lucht een sterke oplossing op, 2 delen bleekwater op 3 delen water, en begraaf ver van water.
 5. Ontsmet toilet, vloer, keuken en linnen met 40 ml bleekwater per liter.
 6. Drink en kook alleen met gekookt of ontsmet water. Een besmette persoon kan tot 10 dagen kiemen verspreiden, ook zonder klachten.
 
@@ -168,7 +168,7 @@ Bron: [Gezondheid en Wetenschap: Griep](https://www.gezondheidenwetenschap.be/ri
 
 Mazelen is een van de besmettelijkste ziekten. Het virus blijft tot 2 uur in de lucht hangen, en één zieke kan tot 18 mensen besmetten die niet gevaccineerd zijn. Klachten beginnen 7 tot 14 dagen na contact: hoge koorts, hoest, loopneus, rode ogen, en enkele dagen later een uitslag die op het gezicht begint en naar beneden trekt.
 
-1. Isoleer de zieke van 4 dagen voor tot 4 dagen na het begin van de uitslag. Verwittig wie eerder contact had.
+1. Een zieke is besmettelijk van 4 dagen voor tot 4 dagen na het begin van de uitslag. Isoleer meteen bij het eerste vermoeden en verwittig wie de dagen ervoor contact had.
 2. Hou baby's, zwangeren en mensen met een zwakke afweer weg.
 3. Laat veel drinken, dim het licht als de ogen pijn doen, en laat rusten.
 4. Zoek hulp bij snel of moeilijk ademen, sufheid, stuipen, oorpijn of als het kind niet drinkt. Longontsteking en hersenontsteking zijn de gevaarlijkste gevolgen.

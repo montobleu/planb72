@@ -138,7 +138,7 @@ Cholera is almost unknown in Belgium, but can appear where sewage and drinking w
 1. Start ORS at once and keep giving it, also at night.
 2. Go to a hospital as fast as possible: severe cases need a drip.
 3. Report it to a doctor or your municipality so that others are warned.
-4. Collect stools and vomit in a bucket. Pour a strong solution over it, 2 parts bleach to 3 parts water, and bury it far from water.
+4. Collect stools and vomit in a bucket. In the open air, pour a strong solution over it, 2 parts bleach to 3 parts water, and bury it far from water.
 5. Disinfect toilet, floor, kitchen and linen with 40 ml of bleach per litre.
 6. Only drink and cook with boiled or disinfected water. An infected person can shed germs for up to 10 days, even without symptoms.
 
@@ -170,7 +170,7 @@ Source: [Gezondheid en Wetenschap: Griep](https://www.gezondheidenwetenschap.be/
 
 Measles is one of the most contagious diseases. The virus stays in the air for up to 2 hours, and one patient can infect up to 18 unvaccinated people. Symptoms start 7 to 14 days after contact: high fever, cough, runny nose, red eyes, and a few days later a rash that begins on the face and moves down.
 
-1. Isolate the patient from 4 days before to 4 days after the start of the rash. Tell anyone who had contact earlier.
+1. A patient is contagious from 4 days before to 4 days after the start of the rash. Isolate at the first suspicion and tell anyone who had contact in the days before.
 2. Keep babies, pregnant women and people with weak immunity away.
 3. Give plenty to drink, dim the light if the eyes hurt, and let the patient rest.
 4. Seek help for fast or difficult breathing, drowsiness, seizures, earache or if the child does not drink. Pneumonia and inflammation of the brain are the most dangerous consequences.

@@ -138,7 +138,7 @@ Cholera kommt in Belgien fast nicht vor, kann aber auftreten, wo sich Abwasser u
 1. Beginnen Sie sofort mit ORS und geben Sie es weiter, auch nachts.
 2. Gehen Sie so schnell wie möglich in ein Krankenhaus: Schwere Fälle brauchen eine Infusion.
 3. Melden Sie es einem Arzt oder Ihrer Gemeinde, damit andere gewarnt werden.
-4. Fangen Sie Stuhl und Erbrochenes in einem Eimer auf. Gießen Sie eine starke Lösung darüber, 2 Teile Chlorbleiche auf 3 Teile Wasser, und vergraben Sie alles weit weg von Wasser.
+4. Fangen Sie Stuhl und Erbrochenes in einem Eimer auf. Gießen Sie im Freien eine starke Lösung darüber, 2 Teile Chlorbleiche auf 3 Teile Wasser, und vergraben Sie alles weit weg von Wasser.
 5. Desinfizieren Sie Toilette, Boden, Küche und Wäsche mit 40 ml Chlorbleiche pro Liter.
 6. Trinken und kochen Sie nur mit abgekochtem oder desinfiziertem Wasser. Eine angesteckte Person kann bis zu 10 Tage Keime ausscheiden, auch ohne Beschwerden.
 
@@ -170,7 +170,7 @@ Quelle: [Gezondheid en Wetenschap: Griep](https://www.gezondheidenwetenschap.be/
 
 Masern gehören zu den ansteckendsten Krankheiten. Das Virus bleibt bis zu 2 Stunden in der Luft, und eine kranke Person kann bis zu 18 ungeimpfte Menschen anstecken. Die Beschwerden beginnen 7 bis 14 Tage nach dem Kontakt: hohes Fieber, Husten, Schnupfen, rote Augen und einige Tage später ein Ausschlag, der im Gesicht beginnt und nach unten wandert.
 
-1. Isolieren Sie die kranke Person von 4 Tagen vor bis 4 Tage nach Beginn des Ausschlags. Informieren Sie, wer vorher Kontakt hatte.
+1. Eine kranke Person ist von 4 Tagen vor bis 4 Tage nach Beginn des Ausschlags ansteckend. Isolieren Sie sie sofort beim ersten Verdacht und informieren Sie, wer in den Tagen davor Kontakt hatte.
 2. Halten Sie Babys, Schwangere und Menschen mit schwacher Abwehr fern.
 3. Lassen Sie viel trinken, dämpfen Sie das Licht, wenn die Augen schmerzen, und lassen Sie die Person ruhen.
 4. Suchen Sie Hilfe bei schnellem oder schwerem Atmen, Benommenheit, Krampfanfällen, Ohrenschmerzen oder wenn das Kind nicht trinkt. Lungenentzündung und Hirnentzündung sind die gefährlichsten Folgen.
