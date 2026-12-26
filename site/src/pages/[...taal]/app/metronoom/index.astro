@@ -1,0 +1,274 @@
+---
+import App from '../../../../layouts/App.astro';
+import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
+import '../../../../styles/hulpmiddel.css';
+import { METRONOOM } from '../../../../i18n/tools/metronoom';
+import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = METRONOOM[taal];
+---
+<App taal={taal} titel={t.titel} tab="meer">
+  <h1 class="ritme-titel">{t.titel}</h1>
+  <button id="start" class="knop ritme-start" type="button">{t.start}</button>
+  <div id="beeld" class="ritme-beeld">
+    <p id="wat" class="ritme-wat">{t.klaar}</p>
+    <p id="teller" class="ritme-teller" aria-hidden="true">0</p>
+    <p id="reeks" class="klein ritme-reeks"></p>
+  </div>
+  <p id="wissel" class="ritme-wissel" role="status"></p>
+  <dl class="ritme-tijden">
+    <div><dt>{t.tijd}</dt><dd id="tijd">0:00</dd></div>
+    <div><dt>{t.tempo}</dt><dd id="tempo">{t.perMinuut(110)}</dd></div>
+  </dl>
+  <div class="knoppen dicht">
+    <button class="knop" type="button" id="trager">{t.trager}</button>
+    <button class="knop" type="button" id="sneller">{t.sneller}</button>
+  </div>
+  <form id="instel">
+    <fieldset class="keuzes"><legend>{t.wie}</legend><div>
+      <label><input type="radio" name="wie" value="volwassene" checked />{t.volwassene}</label>
+      <label><input type="radio" name="wie" value="kind" />{t.kind}</label>
+    </div></fieldset>
+    <fieldset class="keuzes"><legend>{t.ritme}</legend><div>
+      <label><input type="radio" name="stand" value="30:2" checked />{t.standen['30:2']}</label>
+      <label><input type="radio" name="stand" value="alleen" />{t.standen.alleen}</label>
+      <label id="keuze15" hidden><input type="radio" name="stand" value="15:2" /><span>{t.standen['15:2']}<br /><span class="klein">{t.stand15}</span></span></label>
+    </div></fieldset>
+    <fieldset class="keuzes"><legend>{t.signaal}</legend><div>
+      <label><input type="checkbox" name="geluid" checked />{t.geluid}</label>
+      <label><input type="checkbox" name="trilling" checked />{t.trilling}</label>
+    </div></fieldset>
+  </form>
+  <p id="melding" class="klein" role="status"></p>
+  <h2>{t.kern}</h2>
+  <ul class="kern" data-wie="volwassene">{t.punten.volwassene.map((p) => <li>{p}</li>)}</ul>
+  <ul class="kern" data-wie="kind" hidden>{t.punten.kind.map((p) => <li>{p}</li>)}</ul>
+  <p><a href={pad(taal, '/app/eerste-hulp/02-reanimatie-en-aed/')}>{t.stappen}</a></p>
+  <p class="klein">{t.stil}</p>
+  <Bronnenlijst taal={taal} bronnen={[
+    'https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf',
+    'https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr',
+    'https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf',
+    'https://www.resus.org.uk/node/36439',
+  ]} />
+</App>
+<style>
+  .ritme-titel { margin: 0.25rem 0 0.5rem; font-size: 1.4rem; }
+  .ritme-start { inline-size: 100%; min-height: 72px; font-size: 1.6rem; background: var(--gevaar-vlak); color: #fff; border-color: var(--gevaar-vlak); }
+  .ritme-start:hover { background: var(--gevaar-vlak); filter: brightness(1.1); }
+  .ritme-start:global([data-loopt]) { background: transparent; color: var(--tekst); border-color: var(--rand-sterk); min-height: 56px; font-size: 1.2rem; }
+  .ritme-beeld { display: grid; justify-items: center; align-content: center; min-height: 13rem; margin: 12px 0; border: 6px solid var(--rand); border-radius: var(--radius); text-align: center; }
+  .ritme-beeld:global([data-slag="druk"]) { background: var(--gevaar-vlak); border-color: var(--gevaar-vlak); color: #fff; }
+  .ritme-beeld:global([data-soort="adem"]) { border-color: var(--info); background: var(--info-bg); }
+  .ritme-beeld p { margin: 0; }
+  .ritme-wat { font-size: 1.5rem; font-weight: 700; padding-inline: 8px; }
+  .ritme-teller { font-size: clamp(5rem, 24vw, 8rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .ritme-beeld:global([data-slag="druk"]) .ritme-reeks { color: #fff; }
+  .ritme-wissel { min-height: 1.6em; margin: 0 0 8px; font-weight: 600; font-size: 1.1rem; max-width: none; }
+  .ritme-wissel:global([data-nu]) { background: var(--waarschuwing-bg); color: var(--waarschuwing); border: 2px solid var(--waarschuwing); padding: 10px 14px; font-size: 1.4rem; }
+  .ritme-tijden { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 0; }
+  .ritme-tijden dt { font-size: 0.875rem; color: var(--tekst-2); }
+  .ritme-tijden dd { margin: 0; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  @media (prefers-reduced-motion: reduce) {
+    .ritme-beeld:global([data-slag="druk"]) { background: var(--bg); color: var(--tekst); }
+    .ritme-beeld:global([data-slag="druk"]) .ritme-reeks { color: var(--tekst-2); }
+  }
+</style>
+<script>
+  import { lees, bewaar } from '../../../../lib/app';
+  import { $, teksten, duur, SchermWakker } from '../../../../lib/toolhulp';
+  import { METRONOOM } from '../../../../i18n/tools/metronoom';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+  import { slagen, planGeluid, tempoVan, wisselNr, TEMPO, WISSEL, type Instelling, type Slag, type Stand } from '../../../../lib/reanimatie';
+
+  const t = teksten(METRONOOM);
+  const g = teksten(GEMEEN);
+  // Hoever vooruit de slagen op de audioklok klaarstaan. Ruim: een druk toestel of een vertraagde timer mist er dan geen.
+  const VOORUIT = 1.5;
+
+  const form = $<HTMLFormElement>('instel');
+  const startknop = $<HTMLButtonElement>('start');
+  const [beeld, wat, teller, reeks, wissel, tijd, tempo, melding] = ['beeld', 'wat', 'teller', 'reeks', 'wissel', 'tijd', 'tempo', 'melding'].map((i) => $(i));
+  const veld = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+  const radio = (n: string) => (form.elements.namedItem(n) as RadioNodeList).value;
+
+  const bewaard = lees('metronoom', { tempo: TEMPO.standaard as number, geluid: true, trilling: true });
+  let bpm = tempoVan(bewaard.tempo);
+  veld('geluid').checked = bewaard.geluid;
+  veld('trilling').checked = bewaard.trilling;
+  if (!('vibrate' in navigator)) { veld('trilling').checked = false; veld('trilling').disabled = true; melding.textContent = t.geenTrilling; }
+
+  let ctx: AudioContext | null = null;
+  let volume: GainNode | null = null;
+  let loopt = false;
+  let begin = 0; // tijd van de start op de klok
+  let bron: Iterator<Slag> | null = null;
+  let volgende: Slag | null = null;
+  let gepland: { slag: Slag; bron?: AudioScheduledSourceNode }[] = [];
+  let getoond = 0;
+  let laatste: Slag | null = null;
+  let klopt: ReturnType<typeof setInterval> | undefined;
+  let schermTijd = 0;
+  const wakker = new SchermWakker((aan) => { if (loopt && !aan && document.visibilityState === 'visible') melding.textContent = g.schermNiet; });
+
+  // De audioklok loopt gelijk met wat je hoort. Valt het geluid weg (telefoongesprek, vergrendeling), dan loopt de
+  // tijd door op de klok van de browser; `verschil` legt de twee naast elkaar.
+  let verschil = 0;
+  let onderbroken = false;
+  let beurt = 0; // telt de starts, zodat snel stoppen en starten geen dubbele lus geeft
+  const hoorbaar = () => !!ctx && !!volume && ctx.state === 'running';
+  const browserklok = () => performance.now() / 1000 - verschil;
+  const klok = () => (hoorbaar() ? ctx!.currentTime : browserklok());
+
+  function geluidWijzigt() {
+    if (!loopt || !ctx) return;
+    if (ctx.state !== 'running') { onderbroken = true; return void ctx.resume().catch(() => {}); }
+    if (!onderbroken) return;
+    onderbroken = false;
+    // Het geluid is er (weer): schuif het begin mee, zodat de verstreken tijd blijft kloppen.
+    begin -= browserklok() - ctx.currentTime;
+    verschil = performance.now() / 1000 - ctx.currentTime;
+    if (melding.textContent === t.geenGeluid) melding.textContent = '';
+    herplan(volgendeStart(), !laatste, volgendNr());
+  }
+  const inst = (): Instelling => ({ tempo: bpm, stand: radio('stand') as Stand, kind: radio('wie') === 'kind' });
+
+  function plan() {
+    if (!loopt || !bron) return;
+    if (hoorbaar()) verschil = performance.now() / 1000 - ctx!.currentTime;
+    const tot = klok() + VOORUIT;
+    volgende ??= bron.next().value as Slag;
+    while (begin + volgende.t < tot) {
+      const slag = volgende;
+      const op = begin + slag.t;
+      // Een slag die al voorbij is (toestel sliep) niet inhalen.
+      if (op > klok() - 0.05) gepland.push({ slag, bron: hoorbaar() ? planGeluid(ctx!, volume!, slag, op) : undefined });
+      volgende = bron.next().value as Slag;
+    }
+  }
+
+  function teken(deze: number) {
+    if (!loopt || deze !== beurt) return;
+    const sec = klok() - (ctx?.outputLatency || 0) - begin;
+    while (getoond < gepland.length && gepland[getoond].slag.t <= sec) toon(gepland[getoond++].slag);
+    if (getoond > 200) { gepland = gepland.slice(getoond); getoond = 0; }
+    // De flits duurt een tiende seconde, net als de tik.
+    if (laatste?.soort === 'druk' && sec - laatste.t > 0.12) delete beeld.dataset.slag;
+    if (Math.floor(sec) !== schermTijd) { schermTijd = Math.floor(sec); tijden(sec); }
+    requestAnimationFrame(() => teken(deze));
+  }
+
+  function toon(s: Slag) {
+    laatste = s;
+    beeld.dataset.soort = s.soort;
+    if (s.soort === 'druk') beeld.dataset.slag = 'druk'; else delete beeld.dataset.slag;
+    wat.textContent = s.soort === 'druk' ? t.druk : s.van === 5 ? t.eersteAdem : t.adem;
+    teller.textContent = String(s.van ? s.nr : ((s.nr - 1) % 100) + 1);
+    reeks.textContent = s.van ? t.van(s.nr, s.van) : t.doorlopend;
+    if (veld('trilling').checked) navigator.vibrate?.(s.soort === 'druk' ? 40 : 300);
+  }
+
+  function tijden(sec: number) {
+    tijd.textContent = duur(sec * 1000);
+    const nr = wisselNr(sec);
+    const over = WISSEL - (sec % WISSEL);
+    const nu = nr > 0 && sec % WISSEL < 12;
+    const tekst = nu ? t.wisselNu : over <= 15 ? t.wisselBijna : '';
+    if (wissel.dataset.tekst !== tekst) {
+      wissel.dataset.tekst = tekst;
+      wissel.textContent = tekst;
+      if (nu) wisselToon();
+    }
+    wissel.toggleAttribute('data-nu', nu);
+  }
+
+  /** Drie dalende tonen, duidelijk anders dan de tik. */
+  function wisselToon() {
+    if (!hoorbaar()) return;
+    [784, 659, 523].forEach((hz, i) => {
+      const o = ctx!.createOscillator(); const v = ctx!.createGain();
+      const op = ctx!.currentTime + 0.05 + i * 0.2;
+      o.frequency.value = hz; v.gain.setValueAtTime(0.5, op); v.gain.exponentialRampToValueAtTime(0.001, op + 0.19);
+      o.connect(v).connect(volume!); o.start(op); o.stop(op + 0.2);
+    });
+  }
+
+  /** Alles wat nog moet komen weg, en vanaf `vanaf` seconden na de start opnieuw plannen. */
+  function herplan(vanaf: number, metStart: boolean, nr = 1) {
+    for (const p of gepland.slice(getoond)) { try { p.bron?.stop(); p.bron?.disconnect(); } catch {} }
+    gepland = []; getoond = 0; volgende = null;
+    bron = slagen(inst(), vanaf, metStart, nr);
+    plan();
+  }
+
+  async function start() {
+    const deze = ++beurt;
+    loopt = true;
+    onderbroken = false;
+    startknop.textContent = t.stop;
+    startknop.dataset.loopt = '';
+    melding.textContent = '';
+    try {
+      if (!ctx) {
+        ctx = new AudioContext({ latencyHint: 'interactive' });
+        volume = ctx.createGain();
+        volume.connect(ctx.destination);
+        ctx.addEventListener('statechange', geluidWijzigt);
+      }
+      volume!.gain.value = veld('geluid').checked ? 1 : 0;
+      // Hoogstens een halve seconde wachten op het geluid: het beeld start in elk geval.
+      await Promise.race([ctx.resume(), new Promise((ok) => setTimeout(ok, 500))]);
+    } catch { ctx = null; }
+    if (!loopt || deze !== beurt) return;
+    if (hoorbaar()) verschil = performance.now() / 1000 - ctx!.currentTime;
+    else { onderbroken = true; melding.textContent = t.geenGeluid; }
+    begin = klok() + 0.25;
+    schermTijd = -1; laatste = null;
+    herplan(0, true);
+    clearInterval(klopt);
+    klopt = setInterval(plan, 200);
+    requestAnimationFrame(() => teken(deze));
+    void wakker.aan();
+  }
+
+  function stop() {
+    loopt = false;
+    clearInterval(klopt);
+    for (const p of gepland.slice(getoond)) { try { p.bron?.stop(); p.bron?.disconnect(); } catch {} }
+    gepland = []; getoond = 0;
+    navigator.vibrate?.(0);
+    startknop.textContent = t.start;
+    delete startknop.dataset.loopt;
+    delete beeld.dataset.slag; delete beeld.dataset.soort;
+    wat.textContent = t.klaar; reeks.textContent = '';
+    wissel.textContent = ''; wissel.dataset.tekst = ''; wissel.removeAttribute('data-nu');
+    wakker.uit();
+    void ctx?.suspend().catch(() => {});
+  }
+  startknop.addEventListener('click', () => (loopt ? stop() : void start()));
+
+  /** Een ander tempo of een andere stand gaat in na de slag die nu klinkt. */
+  function wijzig() {
+    tempo.textContent = t.perMinuut(bpm);
+    ($('trager') as HTMLButtonElement).disabled = bpm <= TEMPO.min;
+    ($('sneller') as HTMLButtonElement).disabled = bpm >= TEMPO.max;
+    bewaar('metronoom', { tempo: bpm, geluid: veld('geluid').checked, trilling: veld('trilling').checked });
+    const kind = radio('wie') === 'kind';
+    $('keuze15').hidden = !kind;
+    if (!kind && radio('stand') === '15:2') (form.elements.namedItem('stand') as RadioNodeList).value = '30:2';
+    document.querySelectorAll<HTMLElement>('.kern').forEach((u) => (u.hidden = u.dataset.wie !== radio('wie')));
+  }
+  $('trager').addEventListener('click', () => { bpm = tempoVan(bpm - 5); wijzig(); if (loopt) herplan(volgendeStart(), false, volgendNr()); });
+  $('sneller').addEventListener('click', () => { bpm = tempoVan(bpm + 5); wijzig(); if (loopt) herplan(volgendeStart(), false, volgendNr()); });
+  const volgendNr = () => (laatste?.soort === 'druk' && (!laatste.van || laatste.nr < laatste.van) ? laatste.nr + 1 : 1);
+  const volgendeStart = () => Math.max(klok() - begin + 0.1, (laatste?.t ?? 0) + (laatste?.soort === 'adem' ? 2 : 60 / bpm));
+  form.addEventListener('change', (e) => {
+    const naam = (e.target as HTMLInputElement).name;
+    if (naam === 'geluid' && ctx && volume) volume.gain.setTargetAtTime(veld('geluid').checked ? 1 : 0, ctx.currentTime, 0.01);
+    wijzig();
+    if (loopt && (naam === 'wie' || naam === 'stand')) herplan(volgendeStart(), naam === 'wie');
+  });
+  form.addEventListener('submit', (e) => e.preventDefault());
+  wijzig();
+</script>

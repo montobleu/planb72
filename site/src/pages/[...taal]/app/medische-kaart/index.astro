@@ -1,0 +1,199 @@
+---
+import App from '../../../../layouts/App.astro';
+import GidsLinks from '../../../../components/GidsLinks.astro';
+import '../../../../styles/hulpmiddel.css';
+import { MEDISCH, KAARTTITEL, LABELS, VELDEN } from '../../../../i18n/tools/medische-kaart';
+import { GEMEEN } from '../../../../i18n/tools/gemeen';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const t = MEDISCH[taal];
+const g = GEMEEN[taal];
+const GROEPEN = ['O-', 'O+', 'A-', 'A+', 'B-', 'B+', 'AB-', 'AB+'];
+---
+<App taal={taal} titel={KAARTTITEL[taal]} tab="meer">
+  <div class="niet-afdrukken">
+    <h1>{KAARTTITEL[taal]}</h1>
+    <p class="dempen">{t.uitleg}</p>
+    <div class="knoppen dicht" id="personen" role="group" aria-label={t.personen}></div>
+    <div class="knoppen">
+      <button class="knop hoofd" type="button" id="tonen">{t.tonen}</button>
+      <button class="knop" type="button" id="druk">{t.afdrukken}</button>
+      <button class="knop" type="button" id="drukalle" hidden>{t.alleAfdrukken}</button>
+      <button class="knop" type="button" id="qrknop" hidden>{t.qr}</button>
+    </div>
+    <form id="medischform" autocomplete="off">
+      {VELDEN.map((v) => {
+        const hulp = t.hulp[v];
+        const beschrijving = hulp ? `${v}-hulp` : undefined;
+        return (
+          <>
+            <label for={v}>{LABELS[v][taal]}</label>
+            {hulp && <p class="klein veldhulp" id={beschrijving}>{hulp}</p>}
+            {v === 'bloedgroep' ? (
+              <select id={v} name={v}><option value="">{t.onbekend}</option>{GROEPEN.map((b) => <option>{b}</option>)}</select>
+            ) : v === 'geboortejaar' ? (
+              <input id={v} name={v} type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" />
+            ) : v === 'naam' || v === 'talen' ? (
+              <input id={v} name={v} type="text" maxlength="120" aria-describedby={beschrijving} />
+            ) : (
+              <textarea id={v} name={v} rows="2" maxlength="600" aria-describedby={beschrijving}></textarea>
+            )}
+          </>
+        );
+      })}
+    </form>
+    <p class="klein" id="bewaard" role="status"></p>
+    <div class="knoppen"><button class="knop gevaar" type="button" id="wissen">{t.wissen}</button></div>
+    <p class="klein">{t.privacy}</p>
+    <GidsLinks taal={taal} ids={['medicatie-en-zorg', 'gezinsnoodplan', 'noodpakket-en-vluchttas']} />
+  </div>
+  <section id="afdruk" class="alleen-afdruk"></section>
+
+  <dialog id="venster" class="venster niet-afdrukken" aria-labelledby="venster-titel">
+    <div class="venster-kop"><h2 id="venster-titel"></h2><button class="knop klein-knop" type="button" id="dicht">{g.sluiten}</button></div>
+    <div id="inhoud-kaart"></div>
+  </dialog>
+</App>
+<style is:global>
+  .veldhulp { margin: 0 0 0.3rem; }
+  textarea[name] { min-height: 5rem; field-sizing: content; }
+  .toonkaart { margin: 0; }
+  .toonkaart > div { padding: 12px 0; border-bottom: 1px solid var(--rand); }
+  .toonkaart dt { font-size: 0.95rem; color: var(--tekst-2); }
+  .toonkaart dd { margin: 2px 0 0; font-size: clamp(1.4rem, 5vw, 2rem); font-weight: 600; line-height: 1.3; white-space: pre-line; overflow-wrap: anywhere; }
+  .toonkaart .naam dd { font-size: clamp(1.8rem, 7vw, 2.8rem); }
+  .toonkaart .let-op { border-left: 6px solid var(--gevaar); padding-left: 12px; background: var(--gevaar-bg); }
+  .qr-vlak { background: #fff; padding: 16px; max-inline-size: min(100%, 26rem); margin: 16px auto; }
+  .qr-vlak svg { display: block; inline-size: 100%; block-size: auto; }
+  @media print {
+    /* Vier vakken van bankkaartformaat: in twee vouwen op 85,6 x 54 mm. */
+    .pas { inline-size: 171.2mm; display: grid; grid-template-columns: 85.6mm 85.6mm; border: 0.3mm solid #000; break-inside: avoid; margin-bottom: 8mm; font-size: 7.5pt; line-height: 1.25; }
+    .pas > div { min-block-size: 54mm; padding: 3mm; }
+    .pas > div:nth-child(odd) { border-right: 0.2mm dashed #777; }
+    .pas > div:nth-child(-n + 2) { border-bottom: 0.2mm dashed #777; }
+    .pas p { margin: 0 0 1.2mm; white-space: pre-line; overflow-wrap: anywhere; }
+    .pas b { display: block; font-weight: 400; font-size: 5.5pt; }
+    .pas strong { font-size: 10pt; }
+    .afdruk-uitleg { font-size: 9pt; margin: 0 0 4mm; }
+  }
+</style>
+<script>
+  import { lees, bewaar, vraagBlijvendeOpslag } from '../../../../lib/app';
+  import { paginaTaal, locale } from '../../../../i18n/klant';
+  import { $, el, id, teksten, toonVenster, uitgesteld, SchermWakker } from '../../../../lib/toolhulp';
+  import { MEDISCH, KAARTTITEL, LABELS, VELDEN, viertalig, type Veld } from '../../../../i18n/tools/medische-kaart';
+  import { GEMEEN } from '../../../../i18n/tools/gemeen';
+
+  type Persoon = { id: string; bijgewerkt?: number } & Partial<Record<Veld, string>>;
+  const t = teksten(MEDISCH);
+  const g = teksten(GEMEEN);
+  const taal = paginaTaal();
+  const form = $<HTMLFormElement>('medischform');
+  const venster = $<HTMLDialogElement>('venster');
+  const wakker = new SchermWakker();
+
+  // De QR-module komt uit een ander onderdeel van de site. Bestaat ze niet, dan is de lijst leeg en blijft de knop weg.
+  type QrModule = { qrSvg?: (tekst: string, opties?: Record<string, unknown>) => string };
+  const qrLaden = Object.values(import.meta.glob<QrModule>('../../../../lib/qr.ts'))[0];
+
+  let personen = lees<Persoon[]>('medisch', []);
+  if (!Array.isArray(personen) || !personen.length) personen = [{ id: id() }];
+  let actief = personen[0].id;
+  const nu = () => personen.find((p) => p.id === actief) ?? personen[0];
+  const naam = (p: Persoon) => p.naam?.trim() || t.naamloos;
+  const gevuld = (p: Persoon) => VELDEN.filter((v) => p[v]?.trim());
+  const datum = (p: Persoon) => (p.bijgewerkt ? new Date(p.bijgewerkt).toLocaleDateString(locale()) : '');
+
+  function tekenPersonen() {
+    $('personen').replaceChildren(
+      ...personen.map((p) => el('button', { class: 'knop klein-knop', type: 'button', 'aria-pressed': String(p.id === actief), onclick: () => { slaOp(); actief = p.id; vul(); } }, naam(p))),
+      el('button', { class: 'knop klein-knop', type: 'button', onclick: () => { slaOp(); const p = { id: id() }; personen.push(p); actief = p.id; vul(); $('naam').focus(); } }, `+ ${t.nieuw}`),
+    );
+    $('drukalle').hidden = personen.length < 2;
+  }
+  function vul() {
+    const p = nu();
+    for (const v of VELDEN) (form.elements.namedItem(v) as HTMLInputElement).value = p[v] ?? '';
+    $('bewaard').textContent = '';
+    tekenPersonen();
+  }
+  let gewijzigd = false;
+  function slaOp() {
+    if (!gewijzigd) return;
+    gewijzigd = false;
+    const p = nu();
+    for (const v of VELDEN) p[v] = (form.elements.namedItem(v) as HTMLInputElement).value;
+    p.bijgewerkt = Date.now();
+    $('bewaard').textContent = bewaar('medisch', personen) ? g.bewaard : g.nietBewaard;
+    tekenPersonen();
+  }
+  const straks = uitgesteld(slaOp);
+  form.addEventListener('input', () => { gewijzigd = true; straks(); });
+  form.addEventListener('change', () => { slaOp(); void vraagBlijvendeOpslag(); });
+  form.addEventListener('submit', (e) => e.preventDefault());
+
+  $('wissen').addEventListener('click', () => {
+    if (!confirm(t.wisVraag(naam(nu())))) return;
+    gewijzigd = false;
+    personen = personen.filter((p) => p.id !== actief);
+    if (!personen.length) personen = [{ id: id() }];
+    bewaar('medisch', personen.some((p) => gevuld(p).length) ? personen : []);
+    actief = personen[0].id;
+    vul();
+  });
+
+  function open(titel: string, ...inhoud: Node[]) {
+    $('venster-titel').textContent = titel;
+    $('inhoud-kaart').replaceChildren(...inhoud);
+    toonVenster(venster, wakker);
+  }
+  $('dicht').addEventListener('click', () => venster.close());
+
+  $('tonen').addEventListener('click', () => {
+    slaOp();
+    const p = nu();
+    const velden = gevuld(p);
+    if (!velden.length) return open(KAARTTITEL[taal], el('p', {}, t.leeg));
+    open(viertalig(KAARTTITEL, taal), el('dl', { class: 'toonkaart' }, ...velden.map((v) =>
+      el('div', { class: v === 'naam' ? 'naam' : v === 'allergieen' ? 'let-op' : '' }, el('dt', {}, viertalig(LABELS[v], taal)), el('dd', {}, p[v]!.trim())))),
+      el('p', { class: 'klein' }, `${t.opgesteld}: ${datum(p)}`));
+  });
+
+  /** De kaart als gewone tekst voor de QR-code: korte labels in de taal van de pagina en het Engels. */
+  const alsTekst = (p: Persoon) => [KAARTTITEL[taal].toUpperCase(), ...gevuld(p).map((v) => `${[...new Set([LABELS[v][taal], LABELS[v].en])].join('/')}: ${p[v]!.trim().replace(/\s*\n\s*/g, '; ')}`), datum(p)].join('\n');
+  if (qrLaden) {
+    void qrLaden().then((m) => {
+      if (typeof m.qrSvg !== 'function') return;
+      $('qrknop').hidden = false;
+      $('qrknop').addEventListener('click', () => {
+        slaOp();
+        if (!gevuld(nu()).length) return open(t.qr, el('p', {}, t.leeg));
+        try {
+          const vlak = el('div', { class: 'qr-vlak' });
+          vlak.innerHTML = m.qrSvg!(alsTekst(nu()));
+          open(`${t.qr}: ${naam(nu())}`, vlak, el('p', {}, t.qrUitleg));
+        } catch { open(t.qr, el('p', {}, t.qrTeLang)); }
+      });
+    }).catch(() => {});
+  }
+
+  function pas(p: Persoon) {
+    const vak = (...velden: Veld[]) => el('div', {}, ...velden.filter((v) => p[v]?.trim()).map((v) => el('p', {}, el('b', {}, viertalig(LABELS[v], taal)), el(v === 'naam' || v === 'allergieen' ? 'strong' : 'span', {}, p[v]!.trim()))));
+    const eerste = vak('naam', 'geboortejaar', 'bloedgroep', 'allergieen');
+    eerste.prepend(el('p', {}, el('b', {}, viertalig(KAARTTITEL, taal))));
+    const laatste = vak('contacten', 'huisarts');
+    laatste.append(el('p', {}, el('b', {}, `${t.opgesteld}: ${datum(p)}`)));
+    return el('div', { class: 'pas' }, eerste, vak('aandoeningen', 'medicatie'), laatste, vak('implantaten', 'wilsverklaring', 'talen'));
+  }
+  function druk(wie: Persoon[]) {
+    $('afdruk').replaceChildren(el('p', { class: 'afdruk-uitleg' }, t.vouw), ...wie.map(pas));
+    print();
+  }
+  $('druk').addEventListener('click', () => { slaOp(); druk([nu()]); });
+  $('drukalle').addEventListener('click', () => { slaOp(); druk(personen.filter((p) => gevuld(p).length)); });
+  // Afdrukken via het menu van de browser: ook dan staat de kaart klaar.
+  addEventListener('beforeprint', () => { if (!$('afdruk').childElementCount) $('afdruk').replaceChildren(el('p', { class: 'afdruk-uitleg' }, t.vouw), pas(nu())); });
+  addEventListener('afterprint', () => $('afdruk').replaceChildren());
+  vul();
+</script>

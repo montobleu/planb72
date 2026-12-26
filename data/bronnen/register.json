@@ -2925,6 +2925,22 @@
     "opmerking": "Gebruikt in gidsen: na-de-wolk. Alleen als verwijzing naar live metingen; geen gegevens overgenomen."
   },
   {
+    "id": "nasa-power",
+    "naam": "NASA POWER: Prediction Of Worldwide Energy Resources",
+    "eigenaar": "NASA Langley Research Center",
+    "url": "https://power.larc.nasa.gov/",
+    "soort": "api",
+    "land": "INT",
+    "licentie": "vrij te gebruiken met bronvermelding",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Energieplanner: gemiddelde zonne-instraling per maand (site/src/lib/zonuren.json)."
+  },
+  {
     "soort": "pagina",
     "licentie": "auteursrecht overheid, hergebruik niet geregeld",
     "toestemming": "na te zien",
@@ -4637,6 +4653,22 @@
     "opmerking": "Koken 1 minuut, bleekwater per concentratie, tabletten, filters, zonlicht. Kaart drinkwater."
   },
   {
+    "id": "epa-emergency-disinfection",
+    "naam": "EPA: Emergency Disinfection of Drinking Water",
+    "eigenaar": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "soort": "pagina",
+    "land": "US",
+    "licentie": "publiek domein (Amerikaanse federale overheid)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Water zuiveren: controle van de hoeveelheid bleekmiddel en de geurproef."
+  },
+  {
     "soort": "pagina",
     "licentie": "publiek domein (Amerikaanse federale overheid)",
     "toestemming": "vrij",
@@ -6239,6 +6271,38 @@
     "url": "https://www.ernaehrungsvorsorge.de/private-vorsorge/notvorrat/vorratskalkulator",
     "land": "DE",
     "opmerking": "Gebruikt in gidsen: noodvoorraad, water."
+  },
+  {
+    "id": "usda-fooddata-central",
+    "naam": "USDA FoodData Central",
+    "eigenaar": "U.S. Department of Agriculture, Agricultural Research Service",
+    "url": "https://fdc.nal.usda.gov/",
+    "soort": "dataset",
+    "land": "US",
+    "licentie": "CC0 1.0 (publiek domein)",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Voedselplanner: kcal per 100 g uit SR Legacy (2018-04); de id van elk product staat in site/src/lib/voedselplan.ts."
+  },
+  {
+    "id": "efsa-drv-2017",
+    "naam": "EFSA: Dietary Reference Values for nutrients, summary report (2017)",
+    "eigenaar": "European Food Safety Authority",
+    "url": "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf",
+    "soort": "pdf",
+    "land": "EU",
+    "licentie": "Overname toegestaan met bronvermelding",
+    "toestemming": "vrij",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Voedselplanner: gemiddelde energiebehoefte per leeftijd (tabel 1)."
   },
   {
     "soort": "pagina",
@@ -10441,6 +10505,22 @@
     "opmerking": "Officiële PDF op spherestandards.org gaf HTTP 403; bij nazicht vervangen door officiële bron."
   },
   {
+    "id": "sphere-2018-food-security-nutrition",
+    "naam": "Sphere Handbook 2018: Food security and nutrition",
+    "eigenaar": "Sphere Association (kopie gehost door UNHCR)",
+    "url": "https://emergency.unhcr.org/sites/default/files/2024-05/SphereFS%2BN.pdf",
+    "soort": "pdf",
+    "land": "INT",
+    "licentie": "Na te kijken",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Voedselplanner: planningswaarde 2.100 kcal per persoon per dag (appendix 6)."
+  },
+  {
     "soort": "pdf",
     "licentie": "© Rode Kruis-Vlaanderen 2019",
     "toestemming": "na te zien",
@@ -10631,6 +10711,22 @@
     "url": "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf",
     "land": "EU",
     "opmerking": "Slachtoffer alleen laten enkel als absoluut nodig (p. 272)."
+  },
+  {
+    "id": "rcuk-2025-paediatric-bls",
+    "naam": "Resuscitation Council UK: Paediatric basic life support, richtlijnen 2025 (uitwerking van de ERC-richtlijnen 2025)",
+    "eigenaar": "Resuscitation Council UK",
+    "url": "https://www.resus.org.uk/node/36439",
+    "soort": "pagina",
+    "land": "GB",
+    "licentie": "© Resuscitation Council UK; alleen als verwijzing",
+    "toestemming": "na te zien",
+    "route": "nazicht",
+    "frequentie": "maandelijks",
+    "gebruikt_in": [
+      "hulpmiddelen"
+    ],
+    "opmerking": "Reanimatieritme: 5 beademingen eerst, 30:2, en 15:2 voor wie in reanimatie van kinderen is opgeleid; 100 tot 120 per minuut."
   },
   {
     "soort": "pdf",
