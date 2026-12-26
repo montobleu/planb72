@@ -74,7 +74,7 @@ Sit or lie on the floor, close to a load-bearing inner wall. If you have a minut
 ### Outdoors or in the car
 
 - Go into the nearest sturdy building and keep going until you see no more windows.
-- **No building:** underpass, low wall, ditch or hole. Anything below ground level is better than open ground.
+- **No building:** low wall, ditch or hole. Anything below ground level is better than open ground.
 - **A whistling sound or a bang nearby:** flat at once. Hands over your ears, mouth open, bag on your head. Wait until the series is over, then go to a deeper place.
 - **In the car or bus:** stop, get out and move away from the road. Do not shelter beside or under the vehicle.
 
@@ -91,19 +91,19 @@ Sit or lie on the floor, close to a load-bearing inner wall. If you have a minut
 - Turn the radio on low. Do not call to ask for information.
 - Stay seated if it is quiet for a moment. Shelling often comes in series.
 - Leave earlier only if the place itself is damaged, or in case of fire, a smell of gas or rising water.
-- **If you saw a blinding flash,** stay inside for at least 24 hours: [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
+- **If you saw a blinding flash,** stay inside for at least 24 hours, or 2 full days without a message: [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
 - **If you smell something strange or your eyes water,** go upstairs and seal a room: [Chemical cloud](/en/app/wat-nu/chemisch/).
 
 ### After an impact nearby
 
 1. Check yourself first, then those with you. Stop heavy bleeding at once: press hard on the wound. See [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/).
 2. If you smell gas or hear hissing: no flame, no switch, everyone out.
-3. If the building is damaged, take the stairs and move away. Keep a distance of at least half the height of the building.
+3. If the building is damaged, take the stairs and move away. Stay further from the wall than the building is high.
 4. Do not go into a room full of smoke. Close the door of the burning room.
 5. Watch out for hanging cables, loose glass and further collapses.
 6. Call 112 for injured people or people under rubble. If that fails, send someone to a hospital, fire station or police station. See [Emergency numbers](/en/app/noodnummers/).
 
-Do not pull anyone out from under rubble yourself. Talk to the person, keep them warm and still, and mark the place for the rescuers. More in [Crush and blast injuries](/en/app/eerste-hulp/30-beknelling-en-explosieletsel/).
+Do not pull at anyone who is under rubble. Only remove loose, light rubble. If someone has been trapped for less than 30 minutes and it can be done safely, free them at once. If they have been trapped for longer, talk to them, keep them warm and still and mark the place for the rescuers. More in [Crush and blast injuries](/en/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
 ### You are trapped under rubble yourself
 
@@ -116,9 +116,9 @@ Do not pull anyone out from under rubble yourself. Talk to the person, keep them
 
 This may be phosphorus. It burns as long as air can reach it.
 
-1. Move away from the fire, into the wind. Do not try to put it out.
+1. Move away from the fire and smoke, across the wind. Do not try to put it out.
 2. Cut away clothes with burning particles on them. Do not touch them with bare hands.
-3. Keep the spot under water, or rinse gently for at least 15 minutes with cold, clean water.
+3. Keep the spot under water, or rinse gently for at least 30 minutes with cold, clean water.
 4. Put a clean, wet cloth on it and keep it wet until there is medical help.
 5. Do not apply ointment, baking soda or hydrogen peroxide. Do not touch the used rinsing water.
 

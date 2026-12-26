@@ -81,7 +81,7 @@ Source: [Rode Kruis-Vlaanderen: Four steps in first aid](https://www.rodekruis.b
 12. If the casualty is breathing normally but does not respond: place them in the recovery position, unless you suspect a spinal injury. Check every minute that breathing remains normal (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 13. Give further first aid in this order: keep the airway clear, control severe bleeding ([Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)), cool burns ([Burns](/en/app/eerste-hulp/07-brandwonden/)), treat large wounds and cover them, treat injuries to bones, muscles and joints ([Fractures](/en/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)), and then treat the less serious injuries.
 14. Stay with the casualty. Regularly recheck the response and the breathing, because the condition can suddenly get worse. Then start again at step 1 of the four steps.
-15. Do not give a conscious casualty anything to eat or drink. Explain what has happened and what is going to happen.
+15. Do not give a conscious casualty anything to eat or drink, unless the page on the injury says so. Explain what has happened and what is going to happen.
 16. If there are several casualties: call 112 first to report how serious it is and call again as soon as you know more. If you cannot call, count the casualties and give that number to whoever goes to get help. Help those with breathing or circulation problems first.
 17. After giving first aid, wash or disinfect your hands.
 
@@ -154,7 +154,7 @@ Source: [Gezondheid en Wetenschap: Unconsciousness](https://www.gezondheidenwete
 - Do not take the pulse as the only test for cardiac arrest. It is unreliable.
 - Do not tilt the head back if you suspect a spinal injury.
 - Do not check the breathing for longer than 10 seconds.
-- Do not give anything to eat or drink.
+- Do not give anything to eat or drink, unless the page on the injury says so.
 - Do not film the casualty and do not block the way for the emergency services.
 
 Source: [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)

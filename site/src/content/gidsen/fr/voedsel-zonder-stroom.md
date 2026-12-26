@@ -180,7 +180,9 @@ Source : [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/lo
 - N'ouvrez que les boîtes et bocaux que vous finissez en un seul repas. Achetez et gardez donc plutôt des petits formats que des grands.
 - Prenez du lait en poudre au lieu de lait et préparez-le verre par verre avec de l'eau potable. Buvez-le tout de suite.
 - Le fromage dur, le beurre, le pain, les légumes et fruits entiers, la confiture, le beurre de cacahuète, la moutarde, le ketchup et les cornichons n'ont pas besoin de frigo. Gardez-les au frais et dans l'obscurité.
-- Il reste de la viande ou des légumes ? Séchez-les, faites-les fermenter ou mettez-les en conserve tant qu'ils sont encore bons. Voir [Conserver les aliments sans électricité](/fr/app/gids/voedsel-bewaren/).
+- Il reste de la viande ? Cuisez-la et mangez-la le jour même, avec les voisins, ou séchez-la en fines lanières comme expliqué dans [Conserver les aliments sans électricité](/fr/app/gids/voedsel-bewaren/).
+- Il reste des légumes ? Séchez-les ou faites-les fermenter tant qu'ils sont encore bons.
+- Ne mettez ni viande ni légumes en bocaux : un poison mortel peut s'y former.
 
 Source : [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage (impression du Porter County Health Department)](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
@@ -193,7 +195,7 @@ Source : [Purdue University: Preparing Foods During a Power Failure](https://www
 - Gardez la nourriture dans des emballages fermés et gardez les ustensiles de cuisine et les couverts propres.
 - Ne laissez pas les déchets s'accumuler à l'intérieur, pour éviter les incendies et la vermine.
 
-**Boîtes de conserve qui ont été en contact avec l'eau d'inondation.** Vous pouvez quand même les utiliser : lavez et désinfectez soigneusement la boîte avec une solution d'une part d'eau de Javel pour dix parts d'eau, et ouvrez la boîte avant de la réchauffer. Les autres aliments qui ont été en contact avec l'eau d'inondation doivent être jetés.
+**Boîtes de conserve qui ont été en contact avec l'eau d'inondation.** Si la boîte est intacte, enlevez l'étiquette, lavez-la au savon et désinfectez-la avec 13 ml d'eau de Javel par litre d'eau (une grande cuillère à soupe). Laissez-la sécher et ouvrez-la avant de la réchauffer. Les autres aliments qui ont été en contact avec l'eau d'inondation doivent être jetés.
 
 Source : [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 

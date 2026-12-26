@@ -147,7 +147,7 @@ Quelle: [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov
 
 **Seife selbst herstellen** ist eine Notlösung für Menschen mit Zeit und Erfahrung, nicht für die ersten Wochen. Das Prinzip: Wasser sickert durch ein Fass mit Schichten aus Stroh und Holzasche und wird zu Lauge. Sie kochen etwa 0,9 kg geschmolzenes Fett mit 3,8 Litern dieser Lauge, rund 45 Minuten, bis die Masse dick wird. Danach härtet sie bis zu einer Woche aus.
 
-Lauge verätzt Haut und Augen und ist beim Verschlucken lebensgefährlich. Arbeiten Sie im Freien mit Brille, Handschuhen und langen Ärmeln, halten Sie Kinder fern und verwenden Sie keinen Aluminiumtopf. Spritzt Lauge auf die Haut oder in die Augen, spülen Sie sofort mindestens 15 Minuten mit viel Wasser. Die Stärke selbst gemachter Lauge können Sie nicht gut messen: Verwenden Sie solche Seife für Wäsche und Boden, nicht für das Gesicht oder für ein Baby.
+Lauge verätzt Haut und Augen und ist beim Verschlucken lebensgefährlich. Arbeiten Sie im Freien mit Brille, Handschuhen und langen Ärmeln, halten Sie Kinder fern und verwenden Sie keinen Aluminiumtopf. Spritzt Lauge auf die Haut oder in die Augen, spülen Sie sofort mindestens 30 Minuten mit viel Wasser. Die Stärke selbst gemachter Lauge können Sie nicht gut messen: Verwenden Sie solche Seife für Wäsche und Boden, nicht für das Gesicht oder für ein Baby.
 
 **Besser: Legen Sie einen Vorrat an.** Seifenstücke halten Jahre und brauchen wenig Platz. Chlorbleiche verliert mit der Zeit an Kraft: Schreiben Sie das Kaufdatum auf die Flasche und verbrauchen Sie die älteste zuerst.
 

@@ -160,7 +160,7 @@ Source: [WHO: Typhoid](https://www.who.int/news-room/fact-sheets/detail/typhoid)
 
 Flu starts suddenly, 2 to 3 days after infection, with fever, muscle pain, headache and a dry cough. The fever lasts about 3 days, the illness 1 to 2 weeks.
 
-- Rest, drink at least 1.5 litres a day and keep the room cool and aired.
+- Rest, drink at least 2 litres a day and keep the room cool and aired.
 - Do not give aspirin to children and young people under 16 years.
 - See a doctor for shortness of breath, drowsiness, fever that returns after a few good days, or if the patient is under 5 years, pregnant or has a chronic illness.
 

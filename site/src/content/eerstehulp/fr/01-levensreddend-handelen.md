@@ -81,7 +81,7 @@ Source : [Rode Kruis-Vlaanderen : Quatre étapes des premiers secours](https://w
 12. Si la victime respire normalement mais ne réagit pas : placez-la en position latérale de sécurité, sauf si vous soupçonnez une lésion de la colonne vertébrale. Vérifiez chaque minute que la respiration reste normale (voir [Position latérale de sécurité](/fr/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 13. Donnez les autres premiers secours dans cet ordre : maintenez les voies respiratoires libres, arrêtez les hémorragies graves ([Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)), refroidissez les brûlures ([Brûlures](/fr/app/eerste-hulp/07-brandwonden/)), soignez les grandes plaies et couvrez-les, soignez les lésions des os, des muscles et des articulations ([Fractures](/fr/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)), puis soignez les blessures moins graves.
 14. Restez auprès de la victime. Revérifiez régulièrement la conscience et la respiration, car l'état peut se dégrader brusquement. Recommencez alors à l'étape 1 des quatre étapes.
-15. Ne donnez ni à manger ni à boire à une victime consciente. Expliquez ce qui s'est passé et ce qui va encore se passer.
+15. Ne donnez ni à manger ni à boire à une victime consciente, sauf si la page sur la lésion le dit. Expliquez ce qui s'est passé et ce qui va encore se passer.
 16. S'il y a plusieurs victimes : appelez d'abord le 112 pour signaler la gravité et rappelez dès que vous en savez plus. Si vous ne pouvez pas appeler, comptez les victimes et communiquez ce nombre à la personne qui va chercher de l'aide. Aidez d'abord ceux qui ont des problèmes de respiration ou de circulation sanguine.
 17. Après les premiers secours, lavez-vous ou désinfectez-vous les mains.
 
@@ -154,7 +154,7 @@ Source : [Gezondheid en Wetenschap : Perte de connaissance](https://www.gezondhe
 - Ne prenez pas le pouls comme seul test pour un arrêt cardiaque. Ce n'est pas fiable.
 - Ne basculez pas la tête en arrière si vous soupçonnez une lésion de la colonne vertébrale.
 - Ne vérifiez pas la respiration plus de 10 secondes.
-- Ne donnez ni à manger ni à boire.
+- Ne donnez ni à manger ni à boire, sauf si la page sur la lésion le dit.
 - Ne filmez pas la victime et ne bloquez pas le passage des services de secours.
 
 Source : [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Jeugd Rode Kruis : ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)

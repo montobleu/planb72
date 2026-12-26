@@ -189,7 +189,7 @@ Bron: [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/about
 4. Sluit toestellen rechtstreeks aan met een zware verlengkabel voor buiten, helemaal uitgerold en zonder beschadiging.
 5. **Steek nooit een generator in een stopcontact** om het huis te voeden. De stroom gaat dan de straat op en kan buren of iemand die aan het net werkt doden. Een aansluiting op de verdeelkast is werk voor een elektricien, met een schakelaar die het net loskoppelt.
 6. Zet hem uit en laat hem afkoelen voor je bijtankt. Benzine op een hete motor vat vuur.
-7. Bewaar brandstof buiten de leefruimtes, in een goedgekeurde jerrycan, weg van vuur.
+7. Bewaar brandstof in een goedgekeurde jerrycan in een tuinhuis of losstaande garage, nooit in huis of kelder, en weg van vuur.
 
 **Spaar brandstof.** Laat hem niet de hele dag draaien. Doe één of twee beurten per dag en gebruik die voor alles tegelijk: diepvries en koelkast koelen, powerbanks en batterijen laden. Kijk in de handleiding hoeveel liter hij per uur verbruikt en deel je voorraad daardoor. Vraag de buren of zij mee willen aansluiten en brandstof hebben.
 

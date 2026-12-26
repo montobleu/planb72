@@ -70,15 +70,15 @@ Alles wat brandt, kan koolstofmonoxide (CO) geven. Je ziet en ruikt het niet, en
 | Kooktoestel op gas of spiritus dat voor binnen is toegelaten | binnen, met een raam open | alles |
 | Fonduestel met brandpasta | binnen, met verluchting | kleine hoeveelheden aan de kook brengen |
 | Houtkachel of open haard met een schouw in goede staat | binnen | koken en opwarmen |
-| Kampeerbrander met gaspatroon, spiritusbrander voor buiten | alleen buiten | alles |
-| Barbecue op gas of houtskool | alleen buiten | alles |
-| Houtvuur, zelfgebouwde houtbrander | alleen buiten | alles |
+| Kampeerbrander met gaspatroon, spiritusbrander voor buiten | alleen buiten, niet op een balkon | alles |
+| Barbecue op gas of houtskool | alleen buiten, niet op een balkon | alles |
+| Houtvuur, zelfgebouwde houtbrander | alleen buiten, niet op een balkon | alles |
 | Hooikist | binnen | garen zonder vuur, na het koken |
 | Zonnekoker | buiten, bij felle zon | traag garen |
 | Theelichtje | binnen | opwarmen |
 
 - Buiten is echt buiten: minstens 6 meter van ramen, en niet in een garage, onder een carport, in een tuinhuis of in een tent. Een raam, deur of garagepoort openzetten is niet genoeg.
-- Op een balkon stook je geen houtskool en geen hout. Woon je in een appartement, kook dan beneden in de open lucht, liefst met de buren samen.
+- Op een balkon gebruik je geen barbecue, kampeerbrander of vuur, ook niet op gas: de dampen trekken naar binnen bij jou en je buren. Neem een kampeerbrander ook niet mee naar binnen. Kook samen met buren beneden, minstens 6 meter van het gebouw, gebruik binnen een toestel dat daarvoor gemaakt is, of eet koud.
 - Haal een barbecue nooit binnen, ook niet om te verwarmen of te laten uitdoven. Smeulende kolen geven veel CO, nog uren na het koken.
 - Verwarm je huis nooit met een gasfornuis, oven of kampeerbrander.
 - Hang een CO-melder op batterijen waar je binnen iets verbrandt. Laat vuur nooit alleen en ga niet slapen voor het uit is.
@@ -154,7 +154,7 @@ Bron: [Health Canada: Barbecue safety](https://www.canada.ca/en/health-canada/se
 3. Doven doe je met het deksel van de brander.
 4. **Vul nooit bij zolang de brander brandt of warm is.** Wacht tot je hem in je hand kunt houden. De damp kan vlam vatten, tot in de fles. Giet nooit rechtstreeks uit de grote fles in de brander, maar uit een klein flesje.
 
-Kampeertoestellen op spiritus zijn voor buiten gemaakt. Moet het toch binnen, dan alleen in een ruime kamer met een raam open, nooit in een kleine ruimte.
+Kampeertoestellen op spiritus zijn voor buiten gemaakt. Binnen mag alleen als het toestel daar uitdrukkelijk voor is toegelaten, in een ruime kamer met een raam open, nooit in een kleine ruimte.
 
 **Brandpasta.** Een fonduestel met brandpasta mag in de woonkamer. Het volstaat voor babyvoeding, soep, een warme drank, noedels of een kleine pan pasta. Heb je geen fonduestel, zet het blikje pasta dan in een lege kookpan, leg er een ovenrooster over en zet daarop je pannetje. Bakstenen of lege conservenblikken als steun kunnen ook, als het stevig staat. Doof met het deksel en sluit het daarna goed, anders droogt de pasta uit.
 

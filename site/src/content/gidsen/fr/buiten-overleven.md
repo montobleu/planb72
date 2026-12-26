@@ -93,7 +93,7 @@ Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76
 - Rosée : attachez des chiffons ou des touffes d'herbe fine autour de vos chevilles et marchez avant le lever du soleil dans l'herbe couverte de rosée. Essorez l'eau dans un récipient.
 - L'eau s'accumule parfois dans les fourches des arbres ou les fentes des rochers.
 - Les animaux qui broutent (y compris les cerfs) indiquent mieux le chemin vers l'eau que les prédateurs. Les abeilles vont rarement plus loin qu'environ six kilomètres (quatre miles) de leur nid et ont en général de l'eau dans ce rayon.
-- L'eau de pluie recueillie dans des récipients propres est en général sûre. L'eau des lacs, des étangs, des marais, des sources et des ruisseaux doit être purifiée, surtout à proximité d'habitations.
+- L'eau de pluie recueillie directement dans des récipients propres est la meilleure source de secours. Faites-la bouillir avant de la boire. L'eau des lacs, des étangs, des marais, des sources et des ruisseaux doit toujours être purifiée, surtout à proximité d'habitations.
 
 **Ne buvez jamais** : de l'eau de mer, de l'urine ou de l'alcool.
 
@@ -128,7 +128,7 @@ Après la première nuit, ce sont de petites choses qui vous mettent hors jeu : 
 3. **Avant la nuit.** Lavez et séchez vos pieds, cherchez des ampoules et mettez des chaussettes sèches. Remettez chaque soir du matériau sec sur votre lit.
 4. **Chaque jour.** Brossez-vous les dents, au besoin avec un linge propre autour du doigt. Lavez-vous les mains avant de toucher la nourriture ou l'eau potable. Cherchez des tiques sur votre peau.
 
-**Toilettes.** Creusez un petit trou à au moins 60 mètres de l'eau et loin de votre couchage, et recouvrez-le. Prenez l'eau potable en amont de votre campement.
+**Toilettes.** Creusez un petit trou à au moins 30 mètres, de préférence 60 mètres de l'eau et loin de votre couchage, et recouvrez-le. Prenez l'eau potable en amont de votre campement.
 
 Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 

@@ -7,7 +7,7 @@ stappen:
   - "Staat de weg onder water, ga dan naar de hoogste verdieping, nooit naar een zolder zonder uitweg."
   - "Neem mee naar boven: water, eten, geneesmiddelen, warme kleding, dekens, lamp, radio en telefoon."
   - "Zet stroom en gas uit als je er droog bij kunt. Raak niets elektrisch aan dat nat is."
-  - "Vul bad, emmers en flessen zolang het kraanwater zuiver is."
+  - "Vul eerst flessen, dan emmers en bad, zolang het kraanwater zuiver is."
   - "Auto in het water: gordel los, zijruit open, meteen eruit, kleine kinderen eerst."
   - "Hang een felle doek uit en geef 's nachts licht. Bel 112 bij levensgevaar, en blijf tekens geven als dat niet lukt."
 niet:
@@ -82,7 +82,7 @@ Bron: [Nationaal Crisiscentrum: Fluviale overstroming (rivier)](https://crisisce
 
 1. Eerst mensen en dieren. Daarna water, eten, geneesmiddelen, warme en droge kleding, dekens, lamp, radio, telefoon en papieren.
 2. Zet de stroom uit en sluit het gas af, alleen als je er droog bij kunt. Staan stopcontacten of de kast in het water, ga die ruimte dan niet meer in.
-3. Vul boven bad, emmers en flessen zolang het kraanwater nog zuiver loopt.
+3. Vul boven eerst flessen, dan emmers en bad, zolang het kraanwater nog zuiver loopt.
 4. Leg gereedschap klaar om langs een raam of dakraam buiten te raken. Kruip nooit in een zolder zonder uitweg.
 5. Droog iedereen af en hou iedereen warm. Nat zijn leidt snel tot onderkoeling: zie [Onderkoeling en bevriezing](/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 6. Hang een felle doek uit het raam. Gebruik 's nachts een lamp en een fluitje: zie [Signalen en noodcodes](/app/gids/signalen-en-noodcodes/). Bel 112 bij levensgevaar. Lukt dat niet, blijf dan tekens geven.
@@ -126,7 +126,7 @@ Bron: [VNA: gordel, ruit, eruit](https://www.vna-lease.nl/uploads/files/xxheurv3
 
 ## Eerste dagen
 
-- **Drinken.** Drink 3 liter per persoon per dag uit je voorraad. Overstromingswater kan mest, stookolie en chemicaliën bevatten: koken haalt die er niet uit. Drink het niet. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
+- **Drinken.** Reken op 3 liter per persoon per dag uit je voorraad, om te drinken en te koken. Overstromingswater kan mest, stookolie en chemicaliën bevatten: koken haalt die er niet uit. Drink het niet. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
 - **Eten.** Eet eerst wat geen kou nodig heeft. Gooi alles weg wat nat werd, ook karton en bokalen met een schroefdeksel. Een gaaf blik mag je houden: haal het etiket eraf, was het met zeep en ontsmet het of kook het 2 minuten.
 - **Toilet.** Spoel niet door als de riolering terugkomt. Gebruik een emmer met zak: zie [Hygiëne en sanitair zonder kraanwater](/app/gids/hygiene-en-sanitair/).
 - **Handen en wonden.** Was handen met schoon water en zeep. Hou wonden uit het water en dek ze af: zie [Wondverzorging, infectie en tetanus](/app/eerste-hulp/17-wondverzorging-en-infectie/).

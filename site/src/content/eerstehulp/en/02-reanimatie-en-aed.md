@@ -29,6 +29,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,7 +55,7 @@ Source: [Gezondheid en Wetenschap: Resuscitation](https://www.gezondheidenwetens
 1. Make sure the scene is safe. Check for a response: speak loudly and gently shake the shoulders.
 2. Shout for help. Point to someone.
 3. Open the airway: tilt the head back and lift the chin. Look, listen and feel for no more than 10 seconds to see whether the person is breathing normally.
-4. Call 112 or have someone call, with the phone on speaker. If the connection works and nobody has first aid knowledge, the operator will give instructions over the phone. If you cannot get through, send someone for help (see Call 112 if). If you are alone without a working phone and have to leave the casualty to raise the alarm: first go and raise the alarm, come back and then start CPR.
+4. Call 112 or have someone call, with the phone on speaker. If the connection works and nobody has first aid knowledge, the operator will give instructions over the phone. If you cannot get through, send someone for help (see Call 112 if). If you are alone without a working phone and have to leave the casualty to raise the alarm: first go and raise the alarm, come back and then start CPR. After drowning, perform CPR for 1 minute first, for an adult too, starting with 5 rescue breaths.
 5. Have someone fetch an AED if there is one nearby. An AED is kept in a green cabinet or case. If you are alone, do not leave the casualty, unless the AED is close by and visible.
 6. Place your hands in the centre of the chest, on the lower half of the breastbone. Put your strongest hand against the breastbone and the other on top of it. Interlock your fingers.
 7. Give 30 chest compressions. Press down about 5 cm, not more than 6 cm. Press 100 to 120 times per minute. Let the chest recoil fully after each compression and do not lean on it.
@@ -120,10 +122,10 @@ Call with the speaker on and keep performing CPR in the meantime. If the connect
 
 - Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Send someone else to fetch an AED. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - If there are two of you: one performs CPR, the other goes to get help and brings an AED if possible.
-- If you are alone without a phone: for an adult, get help first and then start CPR; for a child, perform CPR for 1 minute first and then go and get help.
+- If you are alone without a phone: for an adult, get help first and then start CPR; for a child, perform CPR for 1 minute first and then go and get help. After drowning, perform CPR for 1 minute first, for an adult too, starting with 5 rescue breaths.
 - If you are alone, do not go to fetch an AED unless it is close by and visible. Start CPR.
 
-Source: [Gezondheid en Wetenschap: Resuscitation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
+Source: [Gezondheid en Wetenschap: Resuscitation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Do not
 

@@ -74,7 +74,7 @@ Source : [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-p
 
 | Groupe | Quoi |
 | --- | --- |
-| Boire et manger | un litre d'eau, une bouteille vide à remplir, des biscuits, des noix ou des barres |
+| Boire et manger | 1,5 litre d'eau, une bouteille vide à remplir, des biscuits, des noix ou des barres |
 | Au chaud et au sec | vêtements de rechange, 2 paires de chaussettes, vêtements de pluie, bonnet, couverture ou sac de couchage |
 | Santé | médicaments pour au moins 3 jours, de préférence une semaine, avec la liste ; bandages, pansements, compresses, ciseaux, pince à épiler, désinfectant |
 | Hygiène | papier toilette, savon, brosse à dents, serviettes hygiéniques, 3 sacs-poubelle |

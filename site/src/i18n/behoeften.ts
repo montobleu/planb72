@@ -52,7 +52,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
     eerst: 'Eerst dit', gidsen: 'Hoe je het doet', hulpmiddelen: 'Hulpmiddelen', eerstehulp: 'Eerste hulp', situaties: 'Situaties',
     items: {
       water: ['Water', 'Vinden, bewaren, zuiveren en verdelen', [
-        'Vul alles wat je hebt zolang er nog water uit de kraan komt: bad, emmers, flessen, kookpotten.',
+        'Vul alles zolang er nog water uit de kraan komt: eerst flessen en kookpotten om te drinken, daarna emmers en bad om te wassen en te spoelen.',
         'Reken 3 liter per persoon per dag om te drinken en te koken. Hou dat apart van waswater.',
         'Drink eerst het water waar je zeker van bent. Ander water maak je helder en laat je minstens 5 minuten koken.',
         'De boiler en de regenput zijn je reserve. Regenwater zuiver je voor je het drinkt.',
@@ -67,7 +67,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Kies één kleine kamer, leef er samen en hou de deur dicht.',
         'Hang dekens voor ramen en kieren en leg iets isolerends op de vloer.',
         'Draag kleding in lagen, met muts en sokken, en blijf droog.',
-        'Stook alleen met een toestel dat naar buiten afvoert en laat verse lucht binnen. Krijgen jullie hoofdpijn of worden jullie misselijk, ga dan meteen naar buiten: dat kan CO zijn.',
+        'Stook het liefst met een kachel die naar buiten afvoert en laat verse lucht binnen. Een verplaatsbare kachel is een noodoplossing: alleen een toestel voor binnen, met een raam op een kier en een CO-melder, hooguit 1 uur aan één stuk, nooit in een slaapkamer of terwijl je slaapt. Krijgen jullie hoofdpijn of worden jullie misselijk, ga dan meteen naar buiten: dat kan CO zijn.',
         'Bij hitte: overdag alles dicht en donker, ’s nachts luchten, veel drinken en je huid nat maken.',
       ]],
       licht: ['Licht en stroom', 'Lampen, opladen, batterijen en zonnepanelen', [
@@ -80,7 +80,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       gezondheid: ['Gezondheid', 'Verzorgen als er geen arts of apotheek is', [
         'Kijk eerst wie in gevaar is: reageert hij niet, ademt hij niet normaal of bloedt hij hevig?',
         'Leg geneesmiddelen, verband en de lijst van wie wat neemt bij elkaar.',
-        'Spoel elke wonde meteen met schoon water, dek ze af en kijk er elke dag naar.',
+        'Druk op een wonde tot het bloeden stopt. Spoel een gewone wonde daarna met schoon water, dek ze af en kijk er elke dag naar.',
         'Laat wie braakt of diarree heeft vaak kleine beetjes drinken.',
         'Zoek nu al op de kaart het dichtstbijzijnde ziekenhuis en de weg ernaartoe.',
       ]],
@@ -138,7 +138,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
     eerst: 'D’abord ceci', gidsen: 'Comment faire', hulpmiddelen: 'Outils', eerstehulp: 'Premiers secours', situaties: 'Situations',
     items: {
       water: ['Eau', 'Trouver, conserver, purifier et répartir', [
-        'Remplissez tout ce que vous avez tant que l’eau coule du robinet : baignoire, seaux, bouteilles, casseroles.',
+        'Remplissez tout tant que l’eau coule du robinet : d’abord bouteilles et casseroles pour boire, ensuite seaux et baignoire pour vous laver et tirer la chasse.',
         'Comptez 3 litres par personne et par jour pour boire et cuisiner. Gardez-les séparés de l’eau de lavage.',
         'Buvez d’abord l’eau dont vous êtes sûr. Clarifiez toute autre eau et faites-la bouillir au moins 5 minutes.',
         'Le chauffe-eau et la citerne d’eau de pluie sont votre réserve. Purifiez l’eau de pluie avant de la boire.',
@@ -153,7 +153,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Choisissez une seule petite pièce, vivez-y ensemble et gardez la porte fermée.',
         'Pendez des couvertures devant les fenêtres et les fentes et posez un isolant sur le sol.',
         'Portez plusieurs couches de vêtements, un bonnet et des chaussettes, et restez au sec.',
-        'Ne chauffez qu’avec un appareil raccordé vers l’extérieur et laissez entrer de l’air frais. En cas de maux de tête ou de nausées, sortez tout de suite : cela peut être du CO.',
+        'Chauffez de préférence avec un poêle raccordé vers l’extérieur et laissez entrer de l’air frais. Un poêle mobile est une solution de secours : uniquement un appareil prévu pour l’intérieur, avec une fenêtre entrouverte et un détecteur de CO, 1 heure d’affilée au maximum, jamais dans une chambre ni pendant que vous dormez. En cas de maux de tête ou de nausées, sortez tout de suite : cela peut être du CO.',
         'Par forte chaleur : tout fermer et assombrir le jour, aérer la nuit, boire beaucoup et mouiller la peau.',
       ]],
       licht: ['Lumière et courant', 'Lampes, recharge, piles et panneaux solaires', [
@@ -166,7 +166,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       gezondheid: ['Santé', 'Soigner sans médecin ni pharmacie', [
         'Regardez d’abord qui est en danger : la personne ne réagit pas, ne respire pas normalement ou saigne abondamment ?',
         'Rassemblez les médicaments, les pansements et la liste de qui prend quoi.',
-        'Rincez chaque plaie tout de suite à l’eau propre, couvrez-la et regardez-la chaque jour.',
+        'Appuyez sur une plaie jusqu’à ce que le saignement s’arrête. Rincez ensuite une plaie ordinaire à l’eau propre, couvrez-la et regardez-la chaque jour.',
         'Faites boire souvent de petites quantités à la personne qui vomit ou a la diarrhée.',
         'Cherchez dès maintenant sur la carte l’hôpital le plus proche et le chemin pour y aller.',
       ]],
@@ -224,7 +224,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
     eerst: 'Zuerst das', gidsen: 'So geht es', hulpmiddelen: 'Werkzeuge', eerstehulp: 'Erste Hilfe', situaties: 'Lagen',
     items: {
       water: ['Wasser', 'Finden, lagern, reinigen und einteilen', [
-        'Füllen Sie alles, was Sie haben, solange noch Wasser aus dem Hahn kommt: Badewanne, Eimer, Flaschen, Töpfe.',
+        'Füllen Sie alles, solange noch Wasser aus dem Hahn kommt: zuerst Flaschen und Töpfe zum Trinken, danach Eimer und Badewanne zum Waschen und Spülen.',
         'Rechnen Sie mit 3 Litern pro Person und Tag zum Trinken und Kochen. Halten Sie sie vom Waschwasser getrennt.',
         'Trinken Sie zuerst das Wasser, bei dem Sie sicher sind. Anderes Wasser klären Sie und lassen es mindestens 5 Minuten kochen.',
         'Boiler und Regenwasserzisterne sind Ihre Reserve. Reinigen Sie Regenwasser, bevor Sie es trinken.',
@@ -239,7 +239,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Wählen Sie einen kleinen Raum, leben Sie dort zusammen und halten Sie die Tür geschlossen.',
         'Hängen Sie Decken vor Fenster und Ritzen und legen Sie etwas Isolierendes auf den Boden.',
         'Tragen Sie Kleidung in Schichten, mit Mütze und Socken, und bleiben Sie trocken.',
-        'Heizen Sie nur mit einem Gerät mit Abzug nach draußen und lassen Sie frische Luft herein. Bei Kopfschmerzen oder Übelkeit sofort ins Freie: Das kann CO sein.',
+        'Heizen Sie am besten mit einem Ofen mit Abzug nach draußen und lassen Sie frische Luft herein. Ein tragbarer Ofen ist eine Notlösung: nur ein Gerät für innen, mit einem Fenster einen Spalt offen und einem CO-Melder, höchstens 1 Stunde am Stück, nie in einem Schlafzimmer oder während Sie schlafen. Bei Kopfschmerzen oder Übelkeit sofort ins Freie: Das kann CO sein.',
         'Bei Hitze: tagsüber alles geschlossen und dunkel, nachts lüften, viel trinken und die Haut befeuchten.',
       ]],
       licht: ['Licht und Strom', 'Lampen, Laden, Batterien und Solarmodule', [
@@ -252,7 +252,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       gezondheid: ['Gesundheit', 'Versorgen ohne Arzt oder Apotheke', [
         'Sehen Sie zuerst, wer in Gefahr ist: Reagiert die Person nicht, atmet sie nicht normal oder blutet sie stark?',
         'Legen Sie Medikamente, Verbandmaterial und die Liste, wer was nimmt, zusammen.',
-        'Spülen Sie jede Wunde sofort mit sauberem Wasser, decken Sie sie ab und sehen Sie täglich nach.',
+        'Drücken Sie auf eine Wunde, bis die Blutung aufhört. Spülen Sie eine gewöhnliche Wunde danach mit sauberem Wasser, decken Sie sie ab und sehen Sie täglich nach.',
         'Lassen Sie Personen mit Erbrechen oder Durchfall oft kleine Mengen trinken.',
         'Suchen Sie schon jetzt auf der Karte das nächste Krankenhaus und den Weg dorthin.',
       ]],
@@ -310,7 +310,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
     eerst: 'Do this first', gidsen: 'How to do it', hulpmiddelen: 'Tools', eerstehulp: 'First aid', situaties: 'Situations',
     items: {
       water: ['Water', 'Finding, storing, purifying and sharing out', [
-        'Fill everything you have while water still comes from the tap: bath, buckets, bottles, cooking pots.',
+        'Fill everything while water still comes from the tap: first bottles and cooking pots for drinking, then buckets and the bath for washing and flushing.',
         'Allow 3 litres per person per day for drinking and cooking. Keep it apart from washing water.',
         'Drink the water you are sure of first. Clear any other water and boil it for at least 5 minutes.',
         'The hot water tank and the rainwater tank are your reserve. Purify rainwater before you drink it.',
@@ -325,7 +325,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
         'Choose one small room, live in it together and keep the door closed.',
         'Hang blankets over windows and gaps and put something insulating on the floor.',
         'Wear clothes in layers, with a hat and socks, and stay dry.',
-        'Only heat with an appliance that vents outdoors, and let fresh air in. If you get a headache or feel sick, go outside at once: it may be CO.',
+        'Preferably heat with a stove that vents outdoors, and let fresh air in. A portable heater is a last resort: only one made for indoor use, with a window slightly open and a CO alarm, for 1 hour at a time at most, never in a bedroom or while you sleep. If you get a headache or feel sick, go outside at once: it may be CO.',
         'In hot weather: keep everything closed and dark by day, air at night, drink plenty and wet your skin.',
       ]],
       licht: ['Light and power', 'Lamps, charging, batteries and solar panels', [
@@ -338,7 +338,7 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
       gezondheid: ['Health', 'Caring for people without a doctor or pharmacy', [
         'First see who is in danger: not responding, not breathing normally or bleeding heavily?',
         'Put medicines, dressings and the list of who takes what together.',
-        'Rinse every wound at once with clean water, cover it and look at it every day.',
+        'Press on a wound until the bleeding stops. Then rinse an ordinary wound with clean water, cover it and look at it every day.',
         'Give someone who is vomiting or has diarrhoea small amounts to drink, often.',
         'Find the nearest hospital and the way there on the map now.',
       ]],

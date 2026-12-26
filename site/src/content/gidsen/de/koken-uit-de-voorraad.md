@@ -46,7 +46,7 @@ Rohe oder halbgare Bohnen, vor allem rote Kidneybohnen, enthalten einen Stoff, d
 
 1. Weichen Sie die Bohnen mindestens 5 Stunden, am besten über Nacht, im 2- bis 3-fachen Volumen Wasser ein.
 2. Schütten Sie das Einweichwasser weg und nehmen Sie frisches Wasser.
-3. Lassen Sie sie mindestens 10 Minuten sprudelnd kochen. Erst danach darf die Flamme kleiner werden oder der Topf in die Kochkiste.
+3. Lassen Sie sie mindestens 10 Minuten sprudelnd kochen und danach sanft weitergaren. Nach 1 Stunde 30 Minuten auf dem Feuer darf der Topf 3 Stunden in die Kochkiste.
 4. Geben Sie Salz und Tomate erst am Schluss dazu, sonst bleiben sie hart.
 
 Wenn es eilt, kochen Sie die Bohnen 2 Minuten, lassen sie 1 Stunde stehen und schütten dieses Wasser weg. Rechnen Sie danach mit etwa 1 Stunde 30 Minuten Kochzeit und mit 3 Stunden für Kichererbsen. Linsen und Schälerbsen müssen nicht eingeweicht werden. Bohnen aus der Dose sind schon gar: Bei wenig Brennstoff sind sie die beste Wahl. Eine Tasse Trockenbohnen ergibt etwa 2 Tassen gekochte.

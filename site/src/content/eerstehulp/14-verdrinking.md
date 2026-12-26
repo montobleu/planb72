@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 ---
 
 ## Herkennen
@@ -54,6 +56,7 @@ Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap
 4. Bewusteloos en geen normale ademhaling:
    - Geef eerst 5 beademingen. Na verdrinking is de afloop beter als het slachtoffer eerst beademd wordt.
    - Start daarna de gewone reanimatie: 30 borstcompressies en 2 beademingen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
+   - Ben je alleen zonder telefoon, reanimeer dan eerst 1 minuut en haal pas daarna hulp.
    - Laat iemand een AED halen. Droog de borstkas af voor je de elektroden kleeft, en volg de aanwijzingen van het toestel.
    - Ga door tot de hulpdiensten het overnemen. Hou rekening met een mogelijk wervelletsel.
 5. Bewusteloos maar normale ademhaling: leg het slachtoffer in stabiele zijligging. Vermoed je een wervelletsel, laat het dan liggen zolang het spontaan ademt. Controleer elke minuut de ademhaling.
@@ -92,9 +95,9 @@ Elk slachtoffer van verdrinking moet onderzocht worden, ook als het niet zo erns
 
 - Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Laat iemand een AED halen als er een in de buurt is.
-- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet). Daar staat wat je doet bij een volwassene en bij een kind.
+- Ben je alleen zonder telefoon, geef dan eerst 5 beademingen en reanimeer 1 minuut. Haal pas daarna hulp, ook bij een volwassene. Zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
+Bron: [Gezondheid en Wetenschap: Verdrinking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Niet doen
 

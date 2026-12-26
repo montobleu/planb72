@@ -141,7 +141,7 @@ Un chauffe-eau à réservoir est une cuve qui garde de l'eau du robinet chaude. 
 | --- | --- |
 | Radiateurs et chaudière du chauffage | rien |
 | Cuvette des toilettes | rien |
-| Piscine et étang avec produits chimiques | toilettes, nettoyage |
+| Piscine et étang avec produits chimiques | se laver, toilettes, nettoyage |
 | Bain à bulles et lit à eau | toilettes |
 | Eau d'inondation | rien, même après traitement |
 | Eau avec des saletés flottantes, une odeur ou une couleur étrange, de l'huile ou du carburant | rien, même après traitement |
@@ -232,7 +232,7 @@ Source : [CDC : How to Make Water Safe in an Emergency](https://www.cdc.gov/wate
 
 ## Ce que vous ne pouvez pas rendre potable
 
-**Le carburant, les métaux lourds, les substances toxiques ou radioactives ne partent pas** avec l'ébullition, le chlore, le soleil ou un filtre. Ne buvez pas une telle eau et ne vous lavez pas avec. Cherchez une autre eau.
+**Le carburant, les métaux lourds, les substances toxiques ou radioactives ne partent pas** avec l'ébullition, le chlore, le soleil ou un filtre. Ne buvez pas une telle eau et ne vous lavez pas avec. Cherchez une autre eau. Une seule exception : si vous n'avez aucune autre source après une explosion nucléaire, de la terre et un filtre enlèvent une grande partie des poussières. Voir [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
 
 La distillation enlève les sels, les métaux lourds et la plupart des substances chimiques. Elle demande beaucoup de combustible pour peu d'eau :
 

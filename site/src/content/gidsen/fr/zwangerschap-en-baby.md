@@ -91,7 +91,7 @@ Source : [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75
 - **Se laver :** lavez chaque jour tout le corps, et rincez les parties intimes à l'eau propre et tiède après chaque passage aux toilettes.
 - **Uriner :** si uriner est impossible ou très douloureux, cherchez de l'aide.
 - **Boire, manger, se reposer.** Donnez-lui de l'eau à portée de main, plus de nourriture et du sommeil. Laissez d'autres personnes cuisiner et porter.
-- **Fièvre à partir de 38 °C, douleurs au ventre ou pertes malodorantes** peuvent indiquer une infection de l'utérus. Cherchez un médecin le jour même.
+- **Fièvre à partir de 38 °C, douleurs au ventre ou pertes malodorantes** peuvent indiquer une infection de l'utérus. Allez immédiatement à l'hôpital, de jour comme de nuit.
 - **Moral bas.** Les crises de larmes des premiers jours sont fréquentes. Si cela dure plus de 2 semaines, ou si elle ne peut plus s'occuper d'elle-même ou du bébé, cherchez de l'aide.
 
 Faites examiner la mère et le bébé par un professionnel de santé, de préférence dans les 48 heures après la naissance, et encore une fois pendant la deuxième semaine.

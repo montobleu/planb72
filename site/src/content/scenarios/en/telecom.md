@@ -69,7 +69,7 @@ Source: [FPS Economy: questions from households about electricity shortages](htt
 
 1. Send a short text to one person outside the area: who is safe, where you are, when you will try again. Let that person inform the others.
 2. If it does not work, try another place. At the edge of the affected area there is often still signal.
-3. After that, try at fixed times, for example at 8:00, 12:00 and 18:00. Leave the phone in flight mode in between.
+3. After that, try at fixed times, for example at 8:00, 13:00 and 19:00. Leave the phone in flight mode in between.
 
 **Getting help when life is in danger**
 

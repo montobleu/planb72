@@ -147,7 +147,7 @@ Source: [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov
 
 **Making your own soap** is a last resort for people with time and experience, not for the first weeks. The principle: water trickles through a barrel with layers of straw and wood ash and becomes lye. You boil about 0.9 kg of melted fat with 3.8 litres of that lye, for some 45 minutes, until the mass thickens. It then hardens for up to a week.
 
-Lye burns skin and eyes and can kill if swallowed. Work outdoors with goggles, gloves and long sleeves, keep children away, and do not use an aluminium pan. If lye splashes on your skin or in your eyes, rinse at once for at least 15 minutes with plenty of water. You cannot measure the strength of homemade lye well: use such soap for laundry and floors, not for your face or for a baby.
+Lye burns skin and eyes and can kill if swallowed. Work outdoors with goggles, gloves and long sleeves, keep children away, and do not use an aluminium pan. If lye splashes on your skin or in your eyes, rinse at once for at least 30 minutes with plenty of water. You cannot measure the strength of homemade lye well: use such soap for laundry and floors, not for your face or for a baby.
 
 **Better: build up a supply.** Bars of soap keep for years and take little space. Bleach loses strength over time: write the date of purchase on the bottle and use the oldest first.
 

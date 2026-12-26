@@ -105,7 +105,7 @@ Bron: [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentr
 
 ## Hoeveelheden per persoon per dag
 
-Reken op ongeveer 2.200 kilocalorieën per persoon per dag. Dat komt neer op deze hoeveelheden per productgroep.
+Reken op minstens 2.100 kcal per persoon per dag. De hoeveelheden hieronder zijn iets ruimer: ongeveer 2.200 kcal.
 
 | Productgroep | Per persoon per dag | 72 uur (3 dagen) | 2 weken (14 dagen) |
 | --- | --- | --- | --- |
@@ -170,7 +170,7 @@ Bron: [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentr
 Grove richtwaarden voor een goede bewaarplek. Kijk ook naar het soort datum op de verpakking:
 
 - **Te gebruiken tot** staat op vers vlees, vis, zuivel en salades. Eet het na die datum niet meer, ook niet als het goed ruikt.
-- **Ten minste houdbaar tot** staat op pasta, rijst, conserven en droge producten. Goed bewaard kan dat na de datum nog veilig zijn, met wat minder smaak. Kijk, ruik en proef eerst. In een lange crisis gooi je het dus niet zomaar weg.
+- **Ten minste houdbaar tot** staat op pasta, rijst, conserven en droge producten. Goed bewaard kan dat na de datum nog veilig zijn, met wat minder smaak. In een lange crisis gooi je het dus niet zomaar weg. Kijk en ruik eerst. Staat een blik bol, lekt het, is het gedeukt of verroest, of ruikt de inhoud vreemd, gooi het dan weg zonder te proeven.
 
 | Product | Bewaren | Houdbaar |
 | --- | --- | --- |

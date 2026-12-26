@@ -191,7 +191,7 @@ Quelle: [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/abo
 4. Schließen Sie Geräte direkt mit einem schweren Verlängerungskabel für draußen an, ganz abgerollt und ohne Beschädigung.
 5. **Stecken Sie einen Generator nie in eine Steckdose**, um das Haus zu versorgen. Der Strom fließt dann auf die Straße und kann Nachbarn oder jemanden, der am Netz arbeitet, töten. Ein Anschluss am Sicherungskasten ist Arbeit für einen Elektriker, mit einem Schalter, der das Netz trennt.
 6. Schalten Sie ihn aus und lassen Sie ihn abkühlen, bevor Sie nachtanken. Benzin auf einem heißen Motor fängt Feuer.
-7. Lagern Sie Kraftstoff außerhalb der Wohnräume, in einem zugelassenen Kanister, weg von Feuer.
+7. Lagern Sie Kraftstoff in einem zugelassenen Kanister in einem Gartenhaus oder einer frei stehenden Garage, nie im Haus oder Keller, und weg von Feuer.
 
 **Sparen Sie Kraftstoff.** Lassen Sie ihn nicht den ganzen Tag laufen. Machen Sie einen oder zwei Durchgänge pro Tag und nutzen Sie diese für alles zugleich: Gefrierschrank und Kühlschrank kühlen, Powerbanks und Batterien laden. Schauen Sie in der Anleitung nach, wie viel Liter er pro Stunde verbraucht, und teilen Sie Ihren Vorrat dadurch. Fragen Sie die Nachbarn, ob sie mit anschließen wollen und Kraftstoff haben.
 

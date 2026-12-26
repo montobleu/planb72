@@ -50,6 +50,8 @@ bronnen:
     url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
   - naam: "UK government: Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Ready.gov: Safety Skills"
+    url: "https://www.ready.gov/safety-skills"
   - naam: "National Crisis Center: an emergency kit at home"
     url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
 ---
@@ -60,8 +62,8 @@ If it lasts longer than half a day, follow the guide [Without power and internet
 
 **Check first: your home or the street?** If the neighbours still have light, the cause is in your own installation.
 
-1. Switch off the main switch, then the residual current device and the fuses.
-2. Switch them back on in the same order.
+1. First switch off the fuses (circuit breakers), then the residual current device and after that the main switch.
+2. Switch everything back on in reverse order: main switch, residual current device, then the fuses one by one.
 3. If something trips again, leave that circuit off and unplug everything on that circuit. That way you can keep using the rest of the house.
 
 **If the whole street is dark,** more than the light has gone:
@@ -73,7 +75,7 @@ If it lasts longer than half a day, follow the guide [Without power and internet
 - **Paying and refuelling.** Tills, cash machines and fuel pumps stand still.
 - **Doors and lifts.** Find the manual release of the garage door while you still have light.
 
-Source: [National Crisis Center: disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Red Cross Flanders: power and communication outage](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [German Bundestag (TAB): consequences of a long, large-scale power cut](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+Source: [National Crisis Center: disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [FPS Economy: questions from households about electricity shortages](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Red Cross Flanders: power and communication outage](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [German Bundestag (TAB): consequences of a long, large-scale power cut](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
 
 ## First hours
 
@@ -98,7 +100,7 @@ Source: [National Crisis Center: OFF/ON brochure on electricity shortages](https
 |---|---|
 | Meat, fish, milk, eggs, cut vegetables and leftovers, 4 hours or longer without cooling | throw away |
 | Frozen food with ice crystals, or at 4 °C or colder | cook or refreeze |
-| Frozen food that got warmer | throw away |
+| Frozen food that got warmer | throw away, except bread, fruit and hard cheese |
 | Strange smell, colour or texture, or doubt | throw away, never taste |
 
 **Generator**
@@ -114,7 +116,7 @@ Source: [National Crisis Center: OFF/ON brochure on electricity shortages](https
 
 ## Longer than three days
 
-- **Share out your power.** First medical devices, then the radio, then 1 lamp per evening, and only then phones. The [energy planner](/en/app/energie/) shows how many hours your batteries will last.
+- **Share out your power.** First medical devices, then one lamp to move around safely, then the radio at fixed times, and only then phones. The [energy planner](/en/app/energie/) shows how many hours your batteries will last.
 - **Find power.** A car, a power bank with a solar panel, a portable battery: see [Light and energy](/en/app/gids/licht-en-energie/). If you have solar panels on the roof, they usually do not work without the grid. Exceptions are in [Solar panels and batteries](/en/app/gids/zonnepanelen-en-batterijen/).
 - **Live with the sun.** Cook, wash up, do repairs and empty the toilet bucket in daylight.
 - **Save fuel.** One warm room and one cooking session a day for several households together.

@@ -147,7 +147,7 @@ Source : [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.go
 
 **Faire du savon soi-même** est une solution de secours pour ceux qui ont du temps et de l'expérience, pas pour les premières semaines. Le principe : l'eau s'écoule à travers un tonneau garni de couches de paille et de cendre de bois et devient une lessive caustique. Vous faites bouillir environ 0,9 kg de graisse fondue avec 3,8 litres de cette lessive, environ 45 minutes, jusqu'à ce que la masse épaississe. Elle durcit ensuite pendant une semaine au maximum.
 
-La lessive caustique brûle la peau et les yeux et peut tuer si on l'avale. Travaillez dehors avec des lunettes, des gants et des manches longues, éloignez les enfants et n'utilisez pas de casserole en aluminium. En cas d'éclaboussure sur la peau ou dans les yeux, rincez aussitôt au moins 15 minutes à grande eau. Vous ne pouvez pas bien mesurer la force d'une lessive maison : réservez ce savon au linge et aux sols, pas au visage ni à un bébé.
+La lessive caustique brûle la peau et les yeux et peut tuer si on l'avale. Travaillez dehors avec des lunettes, des gants et des manches longues, éloignez les enfants et n'utilisez pas de casserole en aluminium. En cas d'éclaboussure sur la peau ou dans les yeux, rincez aussitôt au moins 30 minutes à grande eau. Vous ne pouvez pas bien mesurer la force d'une lessive maison : réservez ce savon au linge et aux sols, pas au visage ni à un bébé.
 
 **Mieux : constituez une réserve.** Les pains de savon se gardent des années et prennent peu de place. L'eau de Javel perd de sa force avec le temps : notez la date d'achat sur le flacon et utilisez d'abord le plus ancien.
 

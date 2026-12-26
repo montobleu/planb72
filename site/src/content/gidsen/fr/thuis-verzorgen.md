@@ -153,7 +153,7 @@ Mesurez toutes les 6 heures, et plus souvent si l'état s'aggrave. Mesurez au re
 | --- | --- | --- | --- |
 | Respiration | comptez pendant 1 minute combien de fois la poitrine se soulève, sans le dire | 12 à 20 par minute | nettement plus de 20 et en hausse ; au-dessus de 30 ou difficulté à parler : tout de suite |
 | Pouls | deux doigts sur le poignet, comptez 1 minute | 60 à 100 par minute | faible et rapide, très lent ou irrégulier |
-| Température | thermomètre, toujours au même endroit | 36,5 à 37,3 °C | voir ci-dessus |
+| Température | thermomètre, toujours au même endroit | 35,8 à 37,5 °C | voir ci-dessus |
 | Conscience | parlez et posez une question simple | éveillé et lucide | confusion nouvelle ou somnolence |
 
 **Chez les enfants, c'est plus rapide.** Trop rapide signifie : 60 ou plus par minute avant 2 mois, 50 ou plus de 2 à 12 mois, 40 ou plus de 1 à 5 ans. Si la peau se creuse entre ou sous les côtes, cherchez tout de suite de l'aide.

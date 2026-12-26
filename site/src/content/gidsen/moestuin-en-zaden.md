@@ -123,7 +123,7 @@ Kies de zonnigste plek, met minstens 6 uur zon voor vruchtgroenten. Blad groeit 
 
 - Elke bak heeft gaten onderaan. Emmers, kratten met een zak erin en stevige boodschappentassen werken ook. Gebruik geen autobanden en geen bakken waar schoonmaakmiddelen, verf of olie in zaten.
 - Vul met potgrond of met de helft compost. Gewone tuingrond wordt in een pot te hard.
-- Voel elke dag met je vinger. Giet onderaan, tot het water uit de gaten loopt. Regenwater is prima.
+- Voel elke dag met je vinger. Giet onderaan, tot het water uit de gaten loopt. Regenwater kan, aan de voet van de plant.
 - Een volle bak is zwaar. Zet zware bakken langs de muur en niet aan de reling.
 
 Bron: [University of Maryland: Growing Vegetables in Containers](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables) · [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502)
@@ -135,7 +135,7 @@ Bron: [University of Maryland: Growing Vegetables in Containers](https://www.ext
 - **Compost** is de beste mest: groenteresten, gras, blad en karton in lagen, vochtig als een uitgeknepen spons.
 - **Verse mest** van kip, konijn, koe of paard werk je in de herfst in. Tussen verse mest en oogst zit minstens 120 dagen voor groenten die de grond raken, en 90 dagen voor andere. Gebruik nooit uitwerpselen van mensen, honden of katten.
 - **Wissel elk jaar van plaats,** zodat ziekten niet blijven hangen. Bedek in de winter de grond met blad of stro.
-- **Water in droge weken:** reken op 25 liter per m² per week, regen meegeteld. Voor 20 m² is dat 500 liter. De grond hoort 15 tot 20 cm diep nat te zijn: graaf met een schepje om het te zien. Water telt het meest tijdens de bloei en als de vruchten groeien. Gebruik regenwater, geen drinkwater dat je zelf nodig hebt. Zie [Regenwater en putten](/app/gids/regenwater-en-putten/).
+- **Water in droge weken:** reken op 25 liter per m² per week, regen meegeteld. Voor 20 m² is dat 500 liter. De grond hoort 15 tot 20 cm diep nat te zijn: graaf met een schepje om het te zien. Water telt het meest tijdens de bloei en als de vruchten groeien. Gebruik regenwater, geen drinkwater dat je zelf nodig hebt. Giet aan de voet en niet op het blad. Was wat je rauw eet met drinkbaar water, of kook het. Zie [Regenwater en putten](/app/gids/regenwater-en-putten/).
 - **Slakken en rupsen:** raap ze 's avonds af, en span een fijn net over kolen.
 - **Na een kernongeval of overstroming** eet je niets uit de tuin tot de overheid zegt dat het mag. Zie [Na de wolk](/app/gids/na-de-wolk/).
 

@@ -60,7 +60,7 @@ Sans électricité ni téléphone, personne ne voit que vous avez besoin d'aide.
 
 1. **À la fenêtre ou à la porte d'entrée :** accrochez une feuille avec, en grandes lettres, **HELP** si vous avez besoin d'aide, ou **OK** si tout va bien. Utilisez un gros marqueur ou du ruban adhésif noir, sur au moins la taille d'une feuille A4.
 2. Ajoutez en petit ce qu'il faut, la date et l'heure : « HELP. Chute dans l'escalier. 2e étage. 26/12, 14 heures. »
-3. **Convenez du signe avec votre rue.** Un tissu rouge à la fenêtre pour demander de l'aide et un blanc pour dire que tout va bien fonctionne aussi, si tout le monde le sait.
+3. **Convenez du signe avec votre rue.** Si vous n'avez pas de papier, convenez de couleurs : rouge à la fenêtre pour besoin d'aide, vert pour tout va bien. Attention : lors d'une évacuation nucléaire, un linge rouge à la porte d'entrée signifie que la maison est vide.
 4. **Un signe par jour pour les personnes qui vivent seules :** rideau ouvert avant 9 heures. S'il est encore fermé, le voisin vient frapper.
 5. **Son :** sifflez trois fois avec un sifflet, frappez trois fois sur un tuyau ou trois fois sur une casserole. Attendez une minute et répétez.
 6. **Lumière dans l'obscurité :** trois signaux courts, trois longs, trois courts avec une lampe de poche à la fenêtre.

@@ -24,6 +24,8 @@ bronnen:
     url: "https://www.fluvius.be/sites/fluvius/files/2024-05/stappenplan-inschakelen-digitale-aardgasmeter-flonidan.pdf"
   - naam: "Energuide: Ma chaudière à gaz ne fonctionne plus après des travaux"
     url: "https://www.energuide.be/fr/chauffage-et-climatisation/chaudieres/ma-chaudiere-a-gaz-ne-fonctionne-plus-apres-des-travaux-sur-le-reseau-de-gaz-que-dois-je-faire"
+  - naam: "Sibelga: Contact"
+    url: "https://www.sibelga.be/nl/contact"
   - naam: "Sibelga: Règlement (coupure et réouverture des installations de gaz)"
     url: "https://www.sibelga.be/asset/file/a23227d4-dfb9-11ee-b74d-005056970ffd"
   - naam: "Ready.gov: Safety Skills"
@@ -82,7 +84,7 @@ Quelle: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fl
 
 ## Gasleck und was Sie danach tun
 
-- **Rufen Sie draußen** den Gasnotdienst unter 0800 65 0 65 (Flandern) oder 0800 87 087 (ORES, Wallonie) an. Bei Brand, Explosion oder Verletzten rufen Sie die 112 an.
+- **Rufen Sie draußen** den Gasnotdienst unter 0800 65 0 65 (Flandern), 0800 19 400 (Brüssel) oder 0800 87 087 (ORES, Wallonie) an. Bei Brand, Explosion oder Verletzten rufen Sie die 112 an.
 - **Gelingt der Anruf nicht**, versuchen Sie ein anderes Gerät oder gehen Sie zur nächsten Feuerwache. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist. Halten Sie inzwischen alle vom Haus fern, auch Passanten.
 - **Bleiben Sie draußen**, bis der Gasnotdienst oder die Feuerwehr sagt, dass das Leck dicht ist. Kommt niemand, lassen Sie Fenster und Türen offen und das Gas zu, und gehen Sie zu Nachbarn oder Familie.
 - **Brennt das Gas?** Lassen Sie es brennen und bleiben Sie weg. Löschen Sie die Flamme, strömt das Gas weiter und kann explodieren.
@@ -92,7 +94,7 @@ Quelle: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fl
 
 **Fällt der Gasdruck weg oder brennt die Flamme viel höher oder niedriger als gewöhnlich?** Schließen Sie den Hahn beim Zähler und schalten Sie alle Gasgeräte aus. Kommt das Gas zurück, kann es sonst aus einem offenen Gerät strömen.
 
-Quelle: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [ORES: kein Strom oder Gas mehr](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
+Quelle: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Sibelga: Contact](https://www.sibelga.be/nl/contact) · [ORES: kein Strom oder Gas mehr](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
 
 ## Gas abstellen und wieder öffnen
 
@@ -138,19 +140,20 @@ Quelle: [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater
 
 ## Leitungen bei Frost
 
-**Gibt es keine Heizung, lassen Sie die Leitungen leerlaufen, bevor es drinnen 0 °C wird.** Das Eis lässt eine Leitung platzen, aber das Leck sehen Sie erst, wenn es taut.
+**Gibt es keine Heizung, lassen Sie die Leitungen leerlaufen, sobald es in einem Raum mit Leitungen auf 5 °C abkühlt.** Das Eis lässt eine Leitung platzen, aber das Leck sehen Sie erst, wenn es taut.
 
 1. Füllen Sie zuerst Flaschen, Eimer und Töpfe: Sie brauchen das Wasser noch.
-2. Schließen Sie den Haupthahn beim Zähler.
-3. Öffnen Sie alle Hähne, auch Warmwasser, Dusche und Außenhahn, von oben nach unten. Öffnen Sie den Entleerungshahn am tiefsten Punkt und stellen Sie einen Eimer darunter.
-4. Spülen Sie die Toilette, damit der Spülkasten leer ist.
-5. Schließen Sie alle Hähne, wenn nichts mehr herauskommt.
-6. Gießen Sie etwas Scheibenwischwasser mit Frostschutz in die Abflüsse, damit das Wasser in den Siphons nicht gefriert.
-7. Verlassen Sie das Haus bei strengem Frost, lassen Sie auch Kessel und Heizkörper über den Entleerungshahn der Heizung leerlaufen. Schalten Sie zuerst den Strom des Kessels aus, sonst startet er leer.
+2. Schalten Sie die Sicherung des Boilers aus, auch wenn es keinen Strom gibt, und entleeren Sie den Boiler wie in [Wasser](/de/app/gids/water/) beschrieben. Kommt der Strom zurück, während der Behälter leer ist, geht der Boiler kaputt.
+3. Schließen Sie den Haupthahn beim Zähler.
+4. Öffnen Sie alle Hähne, auch Warmwasser, Dusche und Außenhahn, von oben nach unten. Öffnen Sie den Entleerungshahn am tiefsten Punkt und stellen Sie einen Eimer darunter.
+5. Spülen Sie die Toilette, damit der Spülkasten leer ist.
+6. Schließen Sie alle Hähne, wenn nichts mehr herauskommt.
+7. Gießen Sie etwas Scheibenwischwasser mit Frostschutz in die Abflüsse, damit das Wasser in den Siphons nicht gefriert.
+8. Verlassen Sie das Haus bei strengem Frost, lassen Sie auch Kessel und Heizkörper über den Entleerungshahn der Heizung leerlaufen. Schalten Sie zuerst den Strom des Kessels aus, sonst startet er leer.
 
 **Gibt es noch etwas Heizung**
 
-- Halten Sie jeden Raum mit Leitungen über 0 °C. Öffnen Sie die Türen von Küchenschränken mit Leitungen.
+- Halten Sie jeden Raum mit Leitungen über 5 °C. Öffnen Sie die Türen von Küchenschränken mit Leitungen.
 - Dichten Sie Ritzen und Kelleröffnungen bei den Leitungen ab, aber nie ein Gitter in einem Raum, in dem etwas brennt.
 - Dämmen Sie Leitungen und Zähler mit Schaum. Stoff, Zeitungspapier und Wolle werden nass und frieren mit.
 - Legen Sie in einen Zählerschacht eine Dämmplatte 30 cm unter den Deckel.

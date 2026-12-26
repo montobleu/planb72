@@ -153,7 +153,7 @@ Messen Sie alle 6 Stunden, und öfter, wenn es schlechter wird. Messen Sie in Ru
 | --- | --- | --- | --- |
 | Atmung | 1 Minute zählen, wie oft sich die Brust hebt, ohne es zu sagen | 12 bis 20 pro Minute | deutlich schneller als 20 und steigend; über 30 oder Mühe beim Sprechen: sofort |
 | Puls | zwei Finger am Handgelenk, 1 Minute zählen | 60 bis 100 pro Minute | schwach und schnell, sehr langsam oder unregelmäßig |
-| Temperatur | Thermometer, immer an derselben Stelle | 36,5 bis 37,3 °C | siehe oben |
+| Temperatur | Thermometer, immer an derselben Stelle | 35,8 bis 37,5 °C | siehe oben |
 | Bewusstsein | sprechen und eine einfache Frage stellen | wach und klar | neu verwirrt oder benommen |
 
 **Bei Kindern geht es schneller.** Zu schnell ist: 60 oder mehr pro Minute unter 2 Monaten, 50 oder mehr von 2 bis 12 Monaten, 40 oder mehr von 1 bis 5 Jahren. Zieht sich die Haut zwischen oder unter den Rippen ein, suchen Sie sofort Hilfe.

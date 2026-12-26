@@ -45,7 +45,7 @@ Quelle: [Government of Ontario: Emergency Preparedness in High-rise Buildings](h
 
 1. Halten Sie Trinkwasser getrennt: 3 Liter pro Person und Tag. Siehe [Trinkwasser](/de/app/gids/water/).
 2. Spülen Sie die Toilette nicht, wenn der Abfluss gluckert oder langsam abläuft oder wenn unten Wasser aus Toilette oder Dusche kommt. Ihr Spülwasser kommt dann bei den Nachbarn unter Ihnen hoch. Fragen Sie sie.
-3. Benutzen Sie dann einen Beutel in der Toilettenschüssel. Siehe [Hygiene ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/). Vereinbaren Sie im Gebäude einen einzigen Platz für die verschlossenen Beutel, draußen und nicht im Müllschacht.
+3. Benutzen Sie dann einen Beutel in der Toilettenschüssel. Siehe [Hygiene ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/). Vereinbaren Sie im Gebäude einen einzigen Platz für die verschlossenen Beutel, draußen oder in einem abgeschlossenen Keller, und nicht im Müllschacht.
 4. Wohnen Sie auf der untersten Etage, verschließen Sie Toilette, Dusche und Abflüsse mit einem nassen Tuch in einer Plastiktüte und stellen Sie etwas Schweres darauf.
 5. Werfen Sie keine Tücher, kein Fett und keine Katzenstreu in die Toilette.
 
@@ -66,8 +66,8 @@ Quelle: [MAX Vandaag: Vast in de lift?](https://www.maxvandaag.nl/sessies/themas
 
 ## Heizen, kochen und lüften
 
-- Benutzen Sie drinnen und auf dem Balkon weder Grill noch Feuerkorb noch Generator. Kohlenmonoxid zieht durch Fenster und Schächte auch zu den Nachbarn.
-- Kochen Sie einmal pro Tag, mehrere Wohnungen zusammen, auf einem Gerät, das drinnen erlaubt ist, oder draußen auf dem Boden. Siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
+- Benutzen Sie drinnen und auf dem Balkon weder Grill noch Campingkocher noch Feuerkorb noch Generator. Kohlenmonoxid zieht durch Fenster und Schächte auch zu den Nachbarn.
+- Kochen Sie einmal pro Tag, mehrere Wohnungen zusammen, auf einem Gerät, das drinnen erlaubt ist, oder draußen auf dem Boden, mindestens 6 Meter vom Gebäude entfernt. Siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
 - Die mechanische Lüftung fällt ohne Strom aus. Öffnen Sie zweimal pro Tag 10 Minuten die Fenster.
 - Wählen Sie einen einzigen Raum zum Leben: auf der Sonnenseite, nicht in einer Gebäudeecke und am besten neben oder über einer Wohnung, in der auch Menschen leben. Eine Wohnung in der Mitte des Gebäudes bleibt am längsten warm. Ziehen Sie in dieser Wohnung zusammen. Siehe [Warm bleiben ohne Heizung](/de/app/gids/warmte-en-koelte/).
 - Bei Hitze sind die obersten Etagen am wärmsten. Schließen Sie tagsüber den Sonnenschutz und suchen Sie einen kühleren Platz weiter unten im Gebäude.

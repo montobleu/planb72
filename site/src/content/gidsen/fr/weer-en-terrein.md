@@ -96,7 +96,7 @@ Source : [US Army TC 3-97.61 Military Mountaineering](https://archive.org/detail
 
 - **Le tonnerre** s'entend rarement au-delà de 10 km.
 - **Un grésillement** indique un danger immédiat de foudre : adoptez immédiatement la position de sécurité.
-- **Règle des 10 secondes** : comptez les secondes entre l'éclair et le tonnerre et divisez par trois pour obtenir la distance en km. Si vous comptez 10 secondes ou moins, l'orage est dangereusement proche : cherchez un abri sûr.
+- **Règle des 10 secondes** : comptez les secondes entre l'éclair et le tonnerre et divisez par trois pour obtenir la distance en km. Si vous entendez le tonnerre, cherchez un abri sûr. À 10 secondes ou moins, vous devez déjà y être.
 
 - Abritez-vous dans un bâtiment solide ou une voiture fermée à toit métallique. Une tente, un carport ou un auvent ne protège pas.
 - **Attendez 30 minutes après le dernier coup de tonnerre** avant de ressortir. Recommencez à zéro à chaque nouveau coup de tonnerre.

@@ -192,7 +192,7 @@ Bron: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia/d
 
 ## Koken zonder brand
 
-- Kook buiten als dat kan, op een vlakke, onbrandbare ondergrond, minstens 3 meter van gevel, schutting en overhangende takken.
+- Kook buiten als dat kan, op een vlakke, onbrandbare ondergrond, minstens 6 meter van ramen en deuren en minstens 3 meter van gevel, schutting en overhangende takken.
 - Kook je binnen op een toestel dat daarvoor gemaakt is, zet het dan stevig op steen of metaal, weg van gordijnen, en verlucht. Zie [koken zonder stroom](/app/gids/koken-zonder-stroom/).
 - Blijf erbij zolang het vuur brandt. Zet stelen naar binnen, rol je mouwen op en bind lang haar vast.
 - Leg vóór je begint een passend deksel naast het vuur en zet een emmer water klaar.

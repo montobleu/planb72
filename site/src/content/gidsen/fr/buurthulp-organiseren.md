@@ -38,7 +38,7 @@ Source : [Centre de crise National : Un plan dans votre quartier ou association]
 
 1. Occupez-vous d'abord de votre propre ménage.
 2. Mettez des chaussures solides et des gants, et prenez une lampe, du papier et un marqueur.
-3. **Demandez à chaque maison d'accrocher un signe,** visible depuis la rue : **OK** si tout va bien, **HELP** s'il faut de l'aide. Si vous n'avez pas de papier, convenez de couleurs : vert pour tout va bien, rouge pour besoin d'aide.
+3. **Demandez à chaque maison d'accrocher un signe,** visible depuis la rue : **OK** si tout va bien, **HELP** s'il faut de l'aide. Si vous n'avez pas de papier, convenez de couleurs : vert pour tout va bien, rouge pour besoin d'aide. Lors d'une évacuation nucléaire, un linge rouge à la porte d'entrée signifie que la maison est vide.
 4. Allez d'abord aux maisons avec HELP. Allez ensuite aux maisons sans signe : quelqu'un peut s'y trouver à terre, incapable d'atteindre la porte. Repassez plus tard aux maisons avec OK.
 5. Demandez à chaque porte : tout le monde va bien, de quoi avez-vous besoin, de quoi pouvez-vous vous passer ?
 6. Si vous sentez du gaz, voyez de la fumée ou si un bâtiment est endommagé, n'entrez pas. Appelez les gens pour qu'ils sortent.

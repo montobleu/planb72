@@ -139,7 +139,7 @@ Source : [Centre de crise National : défaillance de l'approvisionnement en denr
 ## À préparer à l'avance
 
 - Constituez une réserve d'au moins 72 heures, voir [Réserve d'urgence : eau et nourriture pour 72 heures et plus](/fr/app/gids/noodvoorraad/). Étendez-la ensuite à 10 jours si vous avez la place.
-- Comptez environ 2.200 kcal par jour et par adulte.
+- Comptez environ 2.100 kcal par personne et par jour.
 - Achetez chaque fois un produit de plus parmi ceux que vous mangez déjà. Utilisez d'abord le plus ancien.
 - Choisissez aussi des aliments qui se mangent froids, et gardez un ouvre-boîte qui fonctionne sans courant.
 - Gardez un peu d'argent liquide en petites coupures à la maison.

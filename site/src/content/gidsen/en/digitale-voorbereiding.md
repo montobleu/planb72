@@ -35,7 +35,7 @@ Source: [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready) · [Na
 1. Switch on power saving and set the screen to the lowest brightness you can read.
 2. Turn off wifi, bluetooth and location when you are not using them.
 3. Close video and games. They use the most.
-4. Put the device in flight mode and switch it on for 5 minutes every hour to read messages. Where the signal is weak, a phone uses a lot of power searching.
+4. Put the device in flight mode and switch it on for 5 minutes at fixed times, for example at 8:00, 13:00 and 19:00, to read messages. Where the signal is weak, a phone uses a lot of power searching.
 5. Send text messages instead of calling. They get through more easily on a busy network and use less battery.
 6. In a family, use one phone at a time and leave the others off.
 

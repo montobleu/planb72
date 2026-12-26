@@ -112,9 +112,9 @@ Partez maintenant du principe qu'il n'y a pas de téléphone, que le robinet peu
 
 - **Eau.** Si le robinet est à sec, vidangez le boiler et les conduites. N'utilisez jamais l'eau des radiateurs. Rendez d'abord sûre l'eau de pluie ou toute autre eau douteuse : clarifiez-la et faites-la bouillir à gros bouillons au moins 5 minutes. La méthode se trouve dans [Eau](/fr/app/gids/water/) et dans l'outil [Purifier l'eau](/fr/app/water-zuiveren/).
 - **Buvez normalement.** Économisez sur la toilette et la vaisselle, pas sur la boisson.
-- **Videz le congélateur.** Ce qui contient encore des cristaux de glace ou est à 4 °C ou moins peut être cuisiné. Jetez tout le reste. S'il y en a trop pour vous, cuisinez-le et mangez-le avec les voisins.
+- **Videz le congélateur.** Ce qui contient encore des cristaux de glace ou est à 4 °C ou moins peut être cuisiné. Jetez tout le reste, sauf le pain, les fruits et le fromage à pâte dure. S'il y en a trop pour vous, cuisinez-le et mangez-le avec les voisins.
 - **Cuisinez une fois par jour,** pour tout le monde ensemble. Gardez de l'eau chaude dans un thermos. Toutes les façons de faire se trouvent dans [Cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
-- **Toilettes de secours.** Mettez 2 sacs-poubelle dans la cuvette ou un seau, versez-y de la sciure, de la litière pour chat ou du papier journal et fermez-les chaque jour. Lavez-vous toujours les mains ensuite.
+- **Toilettes de secours.** Mettez 2 sacs-poubelle dans la cuvette ou un seau, versez-y de la sciure, de la litière pour chat ou du papier journal et fermez-les quand ils sont à moitié pleins. Lavez-vous toujours les mains ensuite.
 - **Air.** Ouvrez grand les fenêtres 10 minutes chaque jour, même quand il fait froid.
 - **Gel.** S'il gèle et que la maison se refroidit, videz les conduites avant qu'elles n'éclatent. Voir [Couper le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
 - **Besoin d'aide et impossible d'appeler ?** Envoyez quelqu'un au commissariat, à la caserne de pompiers ou à l'hôpital le plus proche. Demandez-y aussi où la commune a ouvert un point d'information. Voir [Numéros d'urgence](/fr/app/noodnummers/), sous Si l'appel ne passe pas.
@@ -158,7 +158,7 @@ Faites de jour le travail lourd et tout ce qui demande de la lumière. Décalez 
 
 | Heure | Quoi |
 |---|---|
-| 7 heures | se lever, aérer 10 minutes, vider les toilettes de secours, se laver les mains |
+| 7 heures | se lever, aérer 10 minutes, contrôler les toilettes de secours, se laver les mains |
 | 8 heures | petit déjeuner, distribuer l'eau et les portions du jour, radio |
 | 9 heures | travail lourd à 2 : chercher de l'eau, bois, lessive, déchets |
 | 10 heures | voir les voisins, rendre visite aux personnes vulnérables |

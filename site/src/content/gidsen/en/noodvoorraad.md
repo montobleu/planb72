@@ -107,7 +107,7 @@ Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.
 
 ## Quantities per person per day
 
-Count on about 2,200 kilocalories per person per day. That comes down to these quantities per food group.
+Count on at least 2,100 kcal per person per day. The quantities below are slightly more generous: about 2,200 kcal.
 
 | Food group | Per person per day | 72 hours (3 days) | 2 weeks (14 days) |
 | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.
 Rough guide values for a good storage place. Also look at the type of date on the packaging:
 
 - **Use by** appears on fresh meat, fish, dairy and salads. Do not eat it after that date, even if it smells fine.
-- **Best before** appears on pasta, rice, tinned and dry products. If stored properly, it may still be safe after the date, with slightly less flavour. Look, smell and taste first. So in a long crisis, do not simply throw it away.
+- **Best before** appears on pasta, rice, tinned and dry products. If stored properly, it may still be safe after the date, with slightly less flavour. So in a long crisis, do not simply throw it away. Look and smell first. If a tin is bulging, leaking, dented or rusty, or if the contents smell strange, throw it away without tasting.
 
 | Product | Storage | Keeps for |
 | --- | --- | --- |

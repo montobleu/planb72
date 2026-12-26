@@ -91,7 +91,7 @@ Source: [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/750
 - **Washing:** wash the whole body every day, and rinse the private parts with clean, lukewarm water after every toilet visit.
 - **Passing urine:** if this is not possible or very painful, get help.
 - **Drinking, eating, rest.** Give her water within reach, extra food and sleep. Let others cook and lift.
-- **Fever from 38 °C, stomach pain or foul-smelling discharge** may be an infection of the womb. Find a doctor the same day.
+- **Fever from 38 °C, stomach pain or foul-smelling discharge** may be an infection of the womb. Go to a hospital immediately, day or night.
 - **Low mood.** Crying in the first days is common. If it lasts longer than 2 weeks, or she can no longer look after herself or the baby, get help.
 
 Have mother and baby checked by a health professional, preferably within 48 hours of the birth, and once more in the second week.

@@ -74,7 +74,7 @@ Asseyez-vous ou couchez-vous au sol, près d'un mur porteur intérieur. S'il vou
 ### Dehors ou en voiture
 
 - Entrez dans le bâtiment solide le plus proche et avancez jusqu'à ne plus voir de fenêtres.
-- **Pas de bâtiment :** passage souterrain, muret, fossé ou trou. Tout ce qui est sous le niveau du sol vaut mieux qu'un terrain découvert.
+- **Pas de bâtiment :** muret, fossé ou trou. Tout ce qui est sous le niveau du sol vaut mieux qu'un terrain découvert.
 - **Sifflement ou détonation proche :** à plat tout de suite. Mains sur les oreilles, bouche ouverte, sac sur la tête. Attendez la fin de la série, puis allez dans un endroit plus profond.
 - **En voiture ou en bus :** arrêtez, descendez et éloignez-vous de la route. Ne vous abritez ni à côté ni sous le véhicule.
 
@@ -91,19 +91,19 @@ Asseyez-vous ou couchez-vous au sol, près d'un mur porteur intérieur. S'il vou
 - Mettez la radio à faible volume. N'appelez pas pour demander des informations.
 - Restez assis si le calme revient un moment. Les tirs viennent souvent par séries.
 - Ne partez plus tôt que si l'endroit lui-même est endommagé, en cas de feu, d'odeur de gaz ou de montée des eaux.
-- **Si vous avez vu un éclair aveuglant,** restez au moins 24 heures à l'intérieur : [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
+- **Si vous avez vu un éclair aveuglant,** restez au moins 24 heures à l'intérieur, et 2 jours entiers sans message : [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
 - **Si vous sentez une odeur étrange ou si vos yeux pleurent,** montez et rendez une pièce étanche : [Nuage chimique](/fr/app/wat-nu/chemisch/).
 
 ### Après un impact proche
 
 1. Regardez d'abord votre état, puis celui des personnes avec vous. Arrêtez tout de suite un saignement abondant : appuyez fort sur la plaie. Voyez [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/).
 2. Odeur de gaz ou sifflement : pas de flamme, pas d'interrupteur, tout le monde dehors.
-3. Si le bâtiment est endommagé, prenez l'escalier et éloignez-vous. Gardez comme distance au moins la moitié de la hauteur du bâtiment.
+3. Si le bâtiment est endommagé, prenez l'escalier et éloignez-vous. Restez plus loin de la façade que la hauteur du bâtiment.
 4. N'entrez pas dans une pièce pleine de fumée. Fermez la porte de la pièce en feu.
 5. Attention aux câbles qui pendent, au verre et à de nouveaux effondrements.
 6. Appelez le 112 pour des blessés ou des personnes sous les décombres. Si cela échoue, envoyez quelqu'un à un hôpital, une caserne de pompiers ou un commissariat. Voyez [Numéros d'urgence](/fr/app/noodnummers/).
 
-Ne tirez personne vous-même des décombres. Parlez à la personne, gardez-la au chaud et immobile, et marquez l'endroit pour les secours. Plus de détails dans [Écrasement et blessures par explosion](/fr/app/eerste-hulp/30-beknelling-en-explosieletsel/).
+Ne tirez pas de force une personne prise sous des décombres. N'enlevez que des débris légers et détachés. Si la personne est coincée depuis moins de 30 minutes et que c'est possible sans danger, dégagez-la tout de suite. Si elle est coincée depuis plus longtemps, parlez-lui, gardez-la au chaud et immobile et marquez l'endroit pour les secours. Plus de détails dans [Écrasement et blessures par explosion](/fr/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
 ### Vous êtes coincé sous des décombres
 
@@ -116,9 +116,9 @@ Ne tirez personne vous-même des décombres. Parlez à la personne, gardez-la au
 
 Il peut s'agir de phosphore. Il brûle tant que l'air l'atteint.
 
-1. Éloignez-vous du feu face au vent. N'essayez pas de l'éteindre.
+1. Éloignez-vous du feu et de la fumée perpendiculairement au vent. N'essayez pas de l'éteindre.
 2. Découpez les vêtements qui portent des particules en feu. Ne les touchez pas à mains nues.
-3. Gardez l'endroit sous l'eau, ou rincez doucement au moins 15 minutes à l'eau froide et propre.
+3. Gardez l'endroit sous l'eau, ou rincez doucement au moins 30 minutes à l'eau froide et propre.
 4. Posez un linge propre et mouillé et gardez-le mouillé jusqu'à l'aide médicale.
 5. N'appliquez ni pommade, ni bicarbonate de soude, ni eau oxygénée. Ne touchez pas l'eau de rinçage usée.
 

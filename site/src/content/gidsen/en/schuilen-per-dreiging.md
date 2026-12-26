@@ -73,7 +73,7 @@ Find your threat in the table and go. You can read the rest inside. One rule is 
 | What is happening | Go to | Never go to | How long |
 |---|---|---|---|
 | Air raid alert, bombs, drones | Basement, underground car park, metro. Otherwise a hallway with two walls to the outside | Windows, top floor, car | Until the end of the alert, otherwise at least 10 minutes after the last impact |
-| Nuclear explosion | Basement or centre of a large stone building, within 10 minutes | Outdoors, car, under the roof | At least 24 hours |
+| Nuclear explosion | Basement or centre of a large stone building, within 10 minutes | Outdoors, car, under the roof | At least 24 hours, 2 full days without a message |
 | Accident at a nuclear power plant | Middle of the ground floor, everything closed | Outdoors, near windows | In principle 24 hours at most |
 | Chemical cloud | Inner room on the ground floor or higher, gaps sealed | Basement, hollows | Usually a few hours |
 | Flood | Up: higher floor, higher ground | Basement, car park, underpass, closed attic | Until the water is gone |
@@ -109,7 +109,7 @@ Source: [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorg
 
 ## Radiation
 
-- **Nuclear weapon.** You have 10 minutes or more before fallout comes down. Choose as much stone, concrete and earth around you as possible and stay at least 24 hours. When you can go outside after that is in [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
+- **Nuclear weapon.** You have 10 minutes or more before fallout comes down. Choose as much stone, concrete and earth around you as possible and stay at least 24 hours, or 2 full days without a message. When you can go outside after that is in [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
 - **Accident at a nuclear power plant.** The ground floor is fine; here the closed windows and the ventilation being off matter most. See [Nuclear accident](/en/app/gids/nucleair-schuilen-en-straling/).
 - **Leave earlier** only for fire, a gas leak, collapse or a serious injury.
 
@@ -134,7 +134,7 @@ Source: [National Crisis Center: Release of chemical substances](https://crisisc
 
 - Do not go into an attic without a roof window: you would be trapped there.
 - Do not walk, swim or drive through flowing water. Even shallow water knocks you over, and manhole covers may be missing.
-- If your car is stuck and the water rises, climb through the window onto the roof.
+- If your car is stuck in flowing water and the water rises, climb through the window onto the roof.
 - Do not touch electrical appliances if you are wet or standing in water.
 
 More in [Flood](/en/app/wat-nu/overstroming/).

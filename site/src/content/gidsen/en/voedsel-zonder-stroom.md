@@ -180,7 +180,9 @@ Source: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/loc
 - Only open tins and jars that you will finish in one meal. So buy and store small ones rather than large ones.
 - Use milk powder instead of milk and mix it by the glass with drinking water. Drink it straight away.
 - Hard cheese, butter, bread, uncut vegetables and fruit, jam, peanut butter, mustard, ketchup and gherkins do not need a fridge. Keep them cool and dark.
-- Meat or vegetables left over? Dry, ferment or preserve them while they are still good. See [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
+- Meat left over? Cook it and eat it the same day, together with the neighbours, or dry it in thin strips as described in [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
+- Vegetables left over? Dry or ferment them while they are still good.
+- Do not put meat or vegetables in jars: a deadly poison can form in them.
 
 Source: [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage (printout Porter County Health Department)](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
@@ -193,7 +195,7 @@ Source: [Purdue University: Preparing Foods During a Power Failure](https://www.
 - Keep food in closed packaging and keep eating and cooking utensils clean.
 - Do not let waste build up indoors, to avoid fire and vermin.
 
-**Tins that have come into contact with floodwater.** You can still use them: wash and disinfect the tin thoroughly with a solution of one part bleach to ten parts water, and open the tin before you heat it. Other food that has come into contact with floodwater must be thrown away.
+**Tins that have come into contact with floodwater.** If the tin is undamaged, remove the label, wash it with soap and disinfect it with 13 ml of bleach per litre of water (a large tablespoon). Let it dry and open it before you heat it. Other food that has come into contact with floodwater must be thrown away.
 
 Source: [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 

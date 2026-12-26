@@ -72,15 +72,15 @@ Alles, was brennt, kann Kohlenmonoxid (CO) abgeben. Man sieht und riecht es nich
 | Gas- oder Spirituskocher, der für innen zugelassen ist | drinnen, bei offenem Fenster | alles |
 | Fondue-Set mit Brennpaste | drinnen, mit Lüftung | kleine Mengen zum Kochen bringen |
 | Holzofen oder offener Kamin mit einem Schornstein in gutem Zustand | drinnen | kochen und aufwärmen |
-| Campingkocher mit Gaskartusche, Spirituskocher für draußen | nur draußen | alles |
-| Gas- oder Holzkohlegrill | nur draußen | alles |
-| Holzfeuer, selbst gebauter Holzkocher | nur draußen | alles |
+| Campingkocher mit Gaskartusche, Spirituskocher für draußen | nur draußen, nicht auf einem Balkon | alles |
+| Gas- oder Holzkohlegrill | nur draußen, nicht auf einem Balkon | alles |
+| Holzfeuer, selbst gebauter Holzkocher | nur draußen, nicht auf einem Balkon | alles |
 | Kochkiste | drinnen | garen ohne Feuer, nach dem Aufkochen |
 | Solarkocher | draußen, bei kräftiger Sonne | langsam garen |
 | Teelicht | drinnen | aufwärmen |
 
 - Draußen heißt wirklich draußen: mindestens 6 Meter von Fenstern entfernt und nicht in einer Garage, unter einem Carport, in einem Gartenhaus oder in einem Zelt. Ein Fenster, eine Tür oder das Garagentor zu öffnen, reicht nicht.
-- Auf einem Balkon verbrennen Sie keine Holzkohle und kein Holz. Wohnen Sie in einer Wohnung, dann kochen Sie unten im Freien, am besten gemeinsam mit den Nachbarn.
+- Auf einem Balkon benutzen Sie keinen Grill, keinen Campingkocher und kein Feuer, auch nicht mit Gas: Die Abgase ziehen in Ihre Wohnung und zu den Nachbarn. Holen Sie einen Campingkocher auch nicht nach drinnen. Kochen Sie gemeinsam mit Nachbarn unten, mindestens 6 Meter vom Gebäude entfernt, benutzen Sie drinnen ein Gerät, das dafür gemacht ist, oder essen Sie kalt.
 - Holen Sie einen Grill nie ins Haus, auch nicht zum Heizen oder zum Ausglühen. Glimmende Kohlen geben viel CO ab, noch Stunden nach dem Kochen.
 - Heizen Sie Ihr Haus nie mit einem Gasherd, Backofen oder Campingkocher.
 - Hängen Sie einen CO-Melder mit Batterien dort auf, wo Sie drinnen etwas verbrennen. Lassen Sie Feuer nie allein und gehen Sie nicht schlafen, bevor es aus ist.
@@ -156,7 +156,7 @@ Quelle: [Health Canada: Barbecue safety](https://www.canada.ca/en/health-canada/
 3. Löschen Sie mit dem Deckel des Brenners.
 4. **Füllen Sie nie nach, solange der Brenner brennt oder warm ist.** Warten Sie, bis Sie ihn in der Hand halten können. Der Dampf kann sich entzünden, bis in die Flasche hinein. Gießen Sie nie direkt aus der großen Flasche in den Brenner, sondern aus einem kleinen Fläschchen.
 
-Campingkocher mit Spiritus sind für draußen gebaut. Muss es trotzdem drinnen sein, dann nur in einem großen Raum bei offenem Fenster, nie in einem kleinen Raum.
+Campingkocher mit Spiritus sind für draußen gebaut. Drinnen sind sie nur erlaubt, wenn das Gerät dafür ausdrücklich zugelassen ist, in einem großen Raum bei offenem Fenster, nie in einem kleinen Raum.
 
 **Brennpaste.** Ein Fondue-Set mit Brennpaste dürfen Sie im Wohnzimmer verwenden. Es reicht für Babynahrung, Suppe, ein warmes Getränk, dünne Nudeln oder einen kleinen Topf Pasta. Haben Sie kein Fondue-Set, dann stellen Sie die Dose mit Paste in einen leeren Kochtopf, legen Sie einen Backofenrost darüber und stellen Sie darauf Ihr Töpfchen. Ziegel oder leere Konservendosen als Stütze gehen auch, wenn alles fest steht. Löschen Sie mit dem Deckel und schließen Sie ihn danach gut, sonst trocknet die Paste aus.
 

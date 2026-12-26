@@ -128,7 +128,7 @@ Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02
 - il y a des symptômes graves, comme une perte de connaissance ou des difficultés respiratoires, ou si l'état se dégrade ;
 - vous avez un doute.
 
-Consultez un médecin en cas de grande brûlure du premier degré, de brûlure du deuxième ou du troisième degré plus grande qu'une pièce de 2 euros, de brûlure au visage, aux mains, aux pieds, aux articulations ou aux organes génitaux, de brûlure par des flammes, ou si la douleur persiste après 15 minutes de refroidissement.
+Consultez un médecin en cas de grande brûlure du premier degré, de brûlure du deuxième ou du troisième degré plus grande qu'une pièce de 2 euros, de brûlure au visage, aux mains, aux pieds, aux articulations ou aux organes génitaux, de brûlure par des flammes, ou si la douleur persiste après 20 minutes de refroidissement.
 
 Si le téléphone fonctionne, en cas de produit chimique, appelez toujours aussi le Centre Antipoisons : 070 245 245.
 

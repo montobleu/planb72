@@ -35,7 +35,7 @@ Source : [Ready.gov : Get Tech Ready](https://www.ready.gov/get-tech-ready) · [
 1. Activez l'économie d'énergie et réglez l'écran sur la luminosité lisible la plus basse.
 2. Coupez wifi, bluetooth et localisation si vous ne les utilisez pas.
 3. Fermez vidéos et jeux. Ce sont eux qui consomment le plus.
-4. Mettez l'appareil en mode avion et rallumez-le 5 minutes par heure pour lire les messages. Là où le signal est faible, un téléphone consomme beaucoup à chercher le réseau.
+4. Mettez l'appareil en mode avion et rallumez-le 5 minutes à heures fixes, par exemple à 8, 13 et 19 heures, pour lire les messages. Là où le signal est faible, un téléphone consomme beaucoup à chercher le réseau.
 5. Envoyez des SMS plutôt que d'appeler. Ils passent plus facilement sur un réseau saturé et coûtent moins de batterie.
 6. En famille, utilisez un téléphone à la fois et laissez les autres éteints.
 

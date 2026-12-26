@@ -125,7 +125,7 @@ Quelle: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.af
 - die Mutter Krämpfe hat, schwer atmet, ohnmächtig wird oder starke Kopfschmerzen hat und verschwommen sieht;
 - zuerst etwas anderes als das Köpfchen kommt.
 
-Holen Sie auch in den Tagen danach sofort medizinische Hilfe, wenn die Mutter Fieber bekommt, wieder stärker blutet oder ihre Wade schmerzt. Tun Sie das auch, wenn das Baby schlecht trinkt, Fieber hat, kalt bleibt oder Krämpfe hat oder wenn der Nabel blutet.
+Holen Sie auch in den Tagen danach sofort medizinische Hilfe, wenn die Mutter Fieber bekommt, wieder stärker blutet oder ihre Wade schmerzt. Ist später eine Binde in 1 Stunde voll, gehen Sie ebenfalls sofort in ein Krankenhaus. Holen Sie auch Hilfe, wenn das Baby schlecht trinkt, Fieber hat, kalt bleibt oder Krämpfe hat oder wenn der Nabel blutet.
 
 **Kommt kein Anruf zustande**
 

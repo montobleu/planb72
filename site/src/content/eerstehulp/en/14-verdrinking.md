@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -56,6 +58,7 @@ Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.
 4. Unconscious and not breathing normally:
    - First give 5 rescue breaths. After drowning, the outcome is better if the casualty is given rescue breaths first.
    - Then start normal CPR: 30 chest compressions and 2 rescue breaths (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
+   - If you are alone without a phone, give CPR for 1 minute first and only then go for help.
    - Have someone fetch an AED. Dry the chest before you attach the pads, and follow the instructions of the device.
    - Continue until the emergency services take over. Bear in mind a possible spinal injury.
 5. Unconscious but breathing normally: place the casualty in the recovery position. If you suspect a spinal injury, leave them lying as long as they are breathing spontaneously. Check the breathing every minute.
@@ -94,9 +97,9 @@ Every drowning casualty must be examined, even if it does not seem so serious.
 
 - Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Have someone fetch an AED if there is one nearby.
-- If you are giving CPR and are alone without a phone, see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/) (If you cannot get through). It describes what to do for an adult and for a child.
+- If you are alone without a phone, first give 5 rescue breaths and perform CPR for 1 minute. Only then go for help, for an adult too. See [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
+Source: [Gezondheid en Wetenschap: Drowning](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Do not
 

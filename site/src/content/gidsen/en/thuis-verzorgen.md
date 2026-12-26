@@ -153,7 +153,7 @@ Measure every 6 hours, and more often if things get worse. Measure at rest.
 | --- | --- | --- | --- |
 | Breathing | count for 1 minute how often the chest rises, without saying so | 12 to 20 per minute | clearly faster than 20 and rising; above 30 or trouble talking: at once |
 | Pulse | two fingers on the wrist, count for 1 minute | 60 to 100 per minute | weak and fast, very slow or irregular |
-| Temperature | thermometer, always in the same place | 36.5 to 37.3 °C | see above |
+| Temperature | thermometer, always in the same place | 35.8 to 37.5 °C | see above |
 | Consciousness | talk and ask a simple question | awake and clear | newly confused or drowsy |
 
 **In children it is faster.** Too fast means: 60 or more per minute under 2 months, 50 or more from 2 to 12 months, 40 or more from 1 to 5 years. If the skin pulls in between or below the ribs, get help immediately.

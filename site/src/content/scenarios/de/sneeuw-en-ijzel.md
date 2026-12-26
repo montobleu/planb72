@@ -63,7 +63,7 @@ Quelle: [Nationales Krisenzentrum: Schnee und Eis](https://krisenzentrum.be/de/r
 1. Bleiben Sie im Auto, außer wenn Sie ganz in der Nähe ein Gebäude sehen. In aufgewirbeltem Schnee verirren Sie sich schnell.
 2. Schalten Sie die Warnblinkanlage ein und binden Sie ein leuchtend farbiges Tuch an Tür oder Antenne.
 3. Machen Sie den Auspuff frei, jedes Mal neu, bevor Sie den Motor starten.
-4. Lassen Sie den Motor 10 Minuten pro Stunde laufen, mit einem Fenster auf der windabgewandten Seite einen Spalt offen.
+4. Lassen Sie den Motor 10 Minuten pro Stunde laufen, mit einem Fenster auf der windabgewandten Seite einen Spalt offen. Lassen Sie eine Person wach bleiben, solange der Motor läuft.
 5. Rücken Sie unter einer Decke dicht zusammen. Bewegen Sie Finger, Zehen, Arme und Beine.
 6. Schmelzen Sie Schnee in einer Flasche oder Dose, bevor Sie davon trinken. Schnee essen kühlt Sie aus.
 7. Lassen Sie nachts das Innenlicht brennen, während der Motor läuft. Öffnen Sie nach dem Schneefall die Motorhaube als Zeichen, dass Sie Hilfe brauchen.
@@ -99,9 +99,9 @@ Quelle: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-0
 
 - **Vereinbaren Sie mit den Nachbarn eine feste Uhrzeit**, um beieinander anzuklopfen. Räumen Sie Wege zwischen den Häusern und halten Sie sie gemeinsam offen.
 - **Ein einziger Gang für die ganze Straße.** Lassen Sie zwei kräftige Personen Wasser, Medikamente und Brennstoff für alle holen.
-- **Legen Sie ein Zeichen fest** für alle, die Hilfe brauchen, etwa ein rotes Tuch am Fenster.
+- **Legen Sie ein Zeichen fest** für alle, die Hilfe brauchen: ein Blatt mit **HELP** am Fenster.
 - **Sparen Sie Wärme.** Ein einziger Raum, zusammen schlafen, zu festen Zeiten heizen: siehe [Warm bleiben ohne Heizung](/de/app/gids/warmte-en-koelte/).
-- **Legen Sie Essen aus dem Gefrierschrank nach draußen** in einer geschlossenen Kiste, nicht in die Sonne und außer Reichweite von Tieren, solange es friert.
+- **Halten Sie den Gefrierschrank mit Eis kalt.** Lassen Sie Flaschen und Dosen mit Wasser draußen gefrieren und legen Sie sie in den Gefrierschrank oder die Kühlbox. Legen Sie das Essen selbst nicht nach draußen: Die Sonne kann es auftauen und es lockt Tiere an.
 
 Quelle: [Nationales Krisenzentrum: Ein Plan in Ihrem Viertel oder Verein](https://krisenzentrum.be/de/was-koennen-sie-tun/erstellen-sie-einen-plan/ein-plan-ihrem-viertel-oder-ihrem-verein) · [Nationales Krisenzentrum: Schnee und Eis](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/schnee) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 

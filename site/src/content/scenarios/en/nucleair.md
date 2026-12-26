@@ -126,7 +126,7 @@ Source: [Nuclear risk: frequently asked questions](https://nuclearrisk.be/en/faq
 ## When it is over
 
 - Only go outside and open the windows once the authorities say it is safe.
-- If you have to leave: shut off water, gas and electricity, take papers, medicines, water and food and hang a red cloth on the front door. That tells the emergency services that nobody is left inside.
+- If you have to leave: shut off water, gas and electricity, take papers, medicines, water and food and hang a red cloth on the front door. That tells the emergency services that nobody is left inside. In any other emergency, do not hang a red cloth on the door: neighbours may read it as a call for help.
 - If the car was outside, open the door with a cloth and do not touch the outside. Windows closed, ventilation off.
 - Only go back when the authorities say so.
 

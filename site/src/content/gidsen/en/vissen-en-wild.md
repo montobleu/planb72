@@ -155,7 +155,7 @@ Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 - **Cook game to above 80 °C at the core.** Without a thermometer: no pink meat, clear juices and meat that comes off the bone. Stewing or boiling is safest, and you drink the broth too.
 - Eat it the same day. Throw away leftovers that have been out of the cold for 2 hours or more.
-- **More than you can eat?** Cook everything at once and share it with the neighbours. In freezing weather you can let meat freeze outdoors in a closed box. That preserves it but does not kill germs.
+- **More than you can eat?** Cook everything at once and share it with the neighbours. In freezing weather, cool the meat with bottles of water that you left to freeze outside. That preserves it but does not kill germs.
 - **Drying, cold smoking or salting raw meat is not safe.** How to dry meat after heating it first is in [Preserving food without electricity](/en/app/gids/voedsel-bewaren/).
 - No way of preserving makes meat from wild boar or sick animals safe.
 - If meat smells sour, feels sticky or has mould on it, throw it away.

@@ -20986,5 +20986,21 @@
     "gebruikt_in": [
       "gidsen"
     ]
+  },
+  {
+    "id": "british-red-cross-drowning",
+    "naam": "British Red Cross: Drowning first aid",
+    "eigenaar": "British Red Cross",
+    "url": "https://www.redcross.org.uk/first-aid/learn-first-aid/drowning",
+    "land": "GB",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "eerstehulp",
+      "gidsen"
+    ]
   }
 ]

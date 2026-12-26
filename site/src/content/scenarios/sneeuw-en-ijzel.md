@@ -61,7 +61,7 @@ Bron: [Nationaal Crisiscentrum: sneeuw en ijzel](https://crisiscentrum.be/nl/ris
 1. Blijf in de auto, tenzij je dichtbij een gebouw ziet. In opwaaiende sneeuw verdwaal je snel.
 2. Zet de knipperlichten aan en bind een felgekleurde doek aan de deur of antenne.
 3. Maak de uitlaat vrij, telkens opnieuw voor je de motor start.
-4. Laat de motor 10 minuten per uur draaien, met een raam aan de kant uit de wind op een kier.
+4. Laat de motor 10 minuten per uur draaien, met een raam aan de kant uit de wind op een kier. Laat één persoon wakker blijven zolang de motor draait.
 5. Kruip dicht bij elkaar onder een deken. Beweeg vingers, tenen, armen en benen.
 6. Smelt sneeuw in een fles of blik voor je ervan drinkt. Sneeuw eten koelt je af.
 7. Laat 's nachts het binnenlicht branden terwijl de motor draait. Zet na de sneeuwval de motorkap open als teken dat je hulp nodig hebt.
@@ -97,9 +97,9 @@ Bron: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-07/
 
 - **Spreek met de buren een vast uur af** om bij elkaar te kloppen. Maak paden tussen de huizen en hou ze samen open.
 - **Eén tocht voor de hele straat.** Laat twee sterke mensen water, medicijnen en brandstof halen voor iedereen.
-- **Leg een signaal vast** voor wie hulp nodig heeft, zoals een rode doek aan het raam.
+- **Leg een signaal vast** voor wie hulp nodig heeft: een blad met **HELP** aan het raam.
 - **Spaar warmte.** Eén kamer, samen slapen, stoken op vaste uren: zie [warm blijven zonder verwarming](/app/gids/warmte-en-koelte/).
-- **Leg eten uit de diepvries buiten** in een gesloten bak, uit de zon en buiten bereik van dieren, zolang het vriest.
+- **Hou de diepvries koud met ijs.** Laat flessen en bakjes water buiten bevriezen en leg ze in de diepvries of koelbox. Leg het eten zelf niet buiten: de zon kan het ontdooien en dieren komen erop af.
 
 Bron: [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: sneeuw en ijzel](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/sneeuw) · [Energimyndigheten: warmte in huis bij een stroomuitval](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 

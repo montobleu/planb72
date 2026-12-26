@@ -63,7 +63,7 @@ Source: [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-
 1. Stay in the car, unless you can see a building close by. In blowing snow you quickly lose your way.
 2. Switch on the hazard lights and tie a brightly coloured cloth to the door or aerial.
 3. Clear the exhaust, every time again before you start the engine.
-4. Run the engine for 10 minutes per hour, with a window on the sheltered side slightly open.
+4. Run the engine for 10 minutes per hour, with a window on the sheltered side slightly open. Have one person stay awake for as long as the engine is running.
 5. Huddle close together under a blanket. Move your fingers, toes, arms and legs.
 6. Melt snow in a bottle or tin before you drink it. Eating snow cools you down.
 7. At night, leave the interior light on while the engine is running. After the snowfall, open the bonnet as a sign that you need help.
@@ -99,9 +99,9 @@ Source: [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-0
 
 - **Agree a fixed time with the neighbours** to knock on each other's doors. Clear paths between the houses and keep them open together.
 - **One trip for the whole street.** Have two strong people fetch water, medicines and fuel for everyone.
-- **Agree on a signal** for anyone who needs help, such as a red cloth at the window.
+- **Agree on a signal** for anyone who needs help: a sheet of paper with **HELP** at the window.
 - **Save heat.** One room, sleeping together, heating at fixed times: see [staying warm without heating](/en/app/gids/warmte-en-koelte/).
-- **Put food from the freezer outside** in a closed container, out of the sun and out of reach of animals, as long as it is freezing.
+- **Keep the freezer cold with ice.** Let bottles and tubs of water freeze outside and put them in the freezer or cool box. Do not put the food itself outside: the sun can thaw it and it attracts animals.
 
 Source: [National Crisis Center: A plan for your neighbourhood or association](https://crisiscenter.be/en/what-can-you-do/make-plan/plan-your-neighbourhood-association-or-club) · [National Crisis Center: snow and ice](https://crisiscenter.be/en/risks-belgium/natural-risks/snow) · [Energimyndigheten: keeping a house warm in a power cut](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 

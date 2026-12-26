@@ -191,7 +191,7 @@ Source : [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/ab
 4. Raccordez les appareils directement avec une rallonge robuste pour l'extérieur, entièrement déroulée et sans dommage.
 5. **Ne branchez jamais un groupe électrogène sur une prise** pour alimenter la maison. Le courant part alors dans la rue et peut tuer des voisins ou quelqu'un qui travaille sur le réseau. Un raccordement au tableau électrique est le travail d'un électricien, avec un inverseur qui isole du réseau.
 6. Éteignez-le et laissez-le refroidir avant de refaire le plein. De l'essence sur un moteur chaud prend feu.
-7. Conservez le carburant hors des pièces de vie, dans un jerrican homologué, loin du feu.
+7. Conservez le carburant dans un jerrican homologué, dans un abri de jardin ou un garage séparé de la maison, jamais dans la maison ou la cave, et loin du feu.
 
 **Économisez le carburant.** Ne le laissez pas tourner toute la journée. Faites une ou deux sessions par jour et utilisez-les pour tout en même temps : refroidir le congélateur et le frigo, charger les batteries externes et les piles. Regardez dans le mode d'emploi combien de litres il consomme par heure et divisez votre réserve par ce chiffre. Demandez aux voisins s'ils veulent se raccorder aussi et s'ils ont du carburant.
 

@@ -62,6 +62,8 @@ bronnen:
     url: "https://112.be/fr/kids"
   - naam: "Jeugd Rode Kruis : affiche Un accident ! Que faire ? (les 4 étapes des premiers secours)"
     url: "https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf"
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -142,13 +144,13 @@ Source : [Rode Kruis-Vlaanderen : module pédagogique appeler le 112 (manuel)](h
 ## Vous êtes seul avec la victime
 
 - **Elle respire normalement, mais son état est grave :** aidez-la d'abord le mieux possible, mettez sur le côté une personne inconsciente qui respire normalement, puis allez chercher de l'aide.
-- **Un adulte ne réagit pas et ne respire pas normalement, et vous n'avez pas de téléphone :** allez d'abord chercher de l'aide et commencez ensuite la réanimation.
+- **Un adulte ne réagit pas et ne respire pas normalement, et vous n'avez pas de téléphone :** allez d'abord chercher de l'aide et commencez ensuite la réanimation. Après une noyade, réanimez d'abord pendant 1 minute, même un adulte, en commençant par 5 insufflations.
 - **Un enfant ne réagit pas et ne respire pas normalement :** réanimez d'abord pendant 1 minute, puis allez chercher de l'aide.
 - Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Laissez un mot : « Je vais chercher de l'aide, de retour à 15 heures. »
 
 Toutes les étapes se trouvent sous [premiers secours](/fr/app/eerste-hulp/). Le [métronome](/fr/app/metronoom/) donne le rythme des compressions.
 
-Source : [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Comment réanimer ?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren)
+Source : [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Comment réanimer ?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Rendez votre maison facile à trouver
 

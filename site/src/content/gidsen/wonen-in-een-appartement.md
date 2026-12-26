@@ -43,7 +43,7 @@ Bron: [Government of Ontario: Emergency Preparedness in High-rise Buildings](htt
 
 1. Hou drinkwater apart: 3 liter per persoon per dag. Zie [water](/app/gids/water/).
 2. Spoel het toilet niet door als de afvoer borrelt of traag loopt, of als beneden water uit toilet of douche komt. Jouw spoelwater komt dan bij de onderburen naar boven. Vraag het hun.
-3. Gebruik dan een zak in de toiletpot. Zie [hygiëne zonder kraanwater](/app/gids/hygiene-en-sanitair/). Spreek met het gebouw één plaats af voor de gesloten zakken, buiten en niet in de vuilniskoker.
+3. Gebruik dan een zak in de toiletpot. Zie [hygiëne zonder kraanwater](/app/gids/hygiene-en-sanitair/). Spreek met het gebouw één plaats af voor de gesloten zakken, buiten of in een afgesloten kelder, en niet in de vuilniskoker.
 4. Woon je op de laagste verdieping, sluit dan je toilet, douche en afvoeren af met een natte doek in een plastic zak en zet er iets zwaars op.
 5. Gooi geen doekjes, vet of kattengrit in het toilet.
 
@@ -64,8 +64,8 @@ Bron: [MAX Vandaag: Vast in de lift?](https://www.maxvandaag.nl/sessies/themas/h
 
 ## Verwarmen, koken en verluchten
 
-- Gebruik binnen en op het balkon geen barbecue, vuurkorf of generator. Koolstofmonoxide trekt via ramen en kokers ook naar de buren.
-- Kook één keer per dag, met een paar flats samen op een toestel dat binnen mag, of buiten op de grond. Zie [koken zonder stroom](/app/gids/koken-zonder-stroom/).
+- Gebruik binnen en op het balkon geen barbecue, kampeerbrander, vuurkorf of generator. Koolstofmonoxide trekt via ramen en kokers ook naar de buren.
+- Kook één keer per dag, met een paar flats samen op een toestel dat binnen mag, of buiten op de grond, minstens 6 meter van het gebouw. Zie [koken zonder stroom](/app/gids/koken-zonder-stroom/).
 - De mechanische ventilatie valt uit zonder stroom. Zet twee keer per dag 10 minuten de ramen open.
 - Kies één kamer om in te leven: aan de zonkant, niet in een hoek van het gebouw en het liefst naast of boven een flat waar ook mensen leven. Een flat in het midden van het gebouw blijft het langst warm. Trek samen in die flat. Zie [warm blijven zonder verwarming](/app/gids/warmte-en-koelte/).
 - Bij hitte zijn de bovenste verdiepingen het warmst. Sluit overdag de zonwering en zoek een koelere plek lager in het gebouw.

@@ -89,7 +89,7 @@ Source : [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://ww
 | Étang, ruisseau, fossé | Ne pas utiliser |
 
 - Faire bouillir ne rend pas sûre une eau radioactive.
-- Laissez s'écouler les premières pluies du toit loin de la citerne et du potager. Ne rebranchez la descente que lorsque les autorités autorisent de nouveau l'eau de pluie. Pour nettoyer le toit et la citerne, voyez [Eau de pluie et puits](/fr/app/gids/regenwater-en-putten/).
+- Laissez s'écouler les premières pluies du toit loin de la citerne et du potager. Ne rebranchez la descente que lorsque les autorités autorisent de nouveau l'eau de pluie. Faites nettoyer le toit, la gouttière et la citerne avant de réutiliser l'eau.
 - S'il ne vous reste aucune autre source, [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/) explique comment purifier l'eau avec de la terre et un filtre.
 
 Source : [Risque nucléaire : Protection de la chaîne alimentaire](https://risquenucleaire.be/fr/que-pouvez-vous-faire/protection-de-lapprovisionnement-alimentaire) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

@@ -68,7 +68,7 @@ Source: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subj
 
 ## Thunderstorms outdoors
 
-**The 10-second rule.** Count the seconds between the flash and the thunder and divide by three: that is roughly the distance in km. **If you count 10 seconds or less, look for a safe shelter at once.**
+**The 10-second rule.** Count the seconds between the flash and the thunder and divide by three: that is roughly the distance in km. **If you hear thunder, look for a safe shelter. At 10 seconds or less you should already be in it.**
 
 **Where to shelter**
 

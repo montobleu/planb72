@@ -124,7 +124,7 @@ Bron: [Nucleair risico: veelgestelde vragen](https://nucleairrisico.be/nl/faq) Â
 ## Als het voorbij is
 
 - Ga pas naar buiten en open de ramen pas als de overheid zegt dat het veilig is.
-- Moet je vertrekken: sluit water, gas en elektriciteit af, neem papieren, geneesmiddelen, water en eten mee en hang een rode doek aan de voordeur. Zo weten de hulpdiensten dat er niemand meer binnen is.
+- Moet je vertrekken: sluit water, gas en elektriciteit af, neem papieren, geneesmiddelen, water en eten mee en hang een rode doek aan de voordeur. Zo weten de hulpdiensten dat er niemand meer binnen is. Hang bij een ander noodgeval geen rode doek aan de deur: buren kunnen dat lezen als een vraag om hulp.
 - Stond de auto buiten, open de deur dan met een doek en raak de buitenkant niet aan. Ramen dicht, ventilatie uit.
 - Ga pas terug als de overheid het zegt.
 

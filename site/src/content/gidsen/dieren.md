@@ -71,7 +71,7 @@ Bron: [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Heat]
 | Hond of kat | ongeveer 50 ml per kilogram lichaamsgewicht |
 | Runderen, paarden, muilezels | 20 tot 30 liter per dier |
 | Geiten, schapen, varkens | 10 tot 20 liter per dier |
-| Kippen | 10 tot 20 liter per 100 dieren |
+| Kippen | tot 250 ml per kip, dus 25 liter per 100 dieren |
 
 Een kat van 4 kg heeft dus 200 ml nodig, een hond van 20 kg 1 liter. Dieren die melk geven en dieren in de hitte hebben meer nodig.
 
@@ -195,7 +195,7 @@ Bron: [Diereninrampen.nl: Red je dier bij een ramp](https://www.diereninrampen.n
 
 **Generator:** altijd buiten en ver van openingen. Koolstofmonoxide doodt mens en dier. Gebruik geen kaarsen in de stal en trek toestellen uit het stopcontact voor de stroom terugkomt.
 
-**Vertrekken.** Beslis vroeg: transport kost uren. Leg een hoofdroute en een reserveroute vast en zorg voor een bestemming met voer en water. Lukt het niet, kies dan tussen de stal en een hoog, omheind stuk land. Zorg dat elk dier een chip, oormerk of merk op de vacht heeft. Voor kippen en konijnen: zie [kippen en kleinvee](/app/gids/kippen-en-kleinvee/).
+**Vertrekken.** Beslis vroeg: transport kost uren. Leg een hoofdroute en een reserveroute vast en zorg voor een bestemming met voer en water. Lukt het niet, kies dan tussen de stal en een hoog, omheind stuk land. Zorg dat elk dier een chip, oormerk of merk op de vacht heeft. Kippen en konijnen vervoer je in een doos of kooi met luchtgaten en stro, met water bij elke stop.
 
 Bron: [Wisconsin DATCP: Power Outages and Livestock](https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out) · [Nationaal Crisiscentrum: Een plan voor dieren](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-voor-dieren) · [Ready.gov: Pets](https://www.ready.gov/pets)
 

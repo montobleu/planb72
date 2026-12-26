@@ -160,7 +160,7 @@ Source : [WHO: Typhoid](https://www.who.int/news-room/fact-sheets/detail/typhoid
 
 La grippe commence brusquement, 2 à 3 jours après la contamination, avec de la fièvre, des douleurs musculaires, des maux de tête et une toux sèche. La fièvre dure environ 3 jours, la maladie 1 à 2 semaines.
 
-- Reposez-vous, buvez au moins 1,5 litre par jour et gardez la chambre fraîche et aérée.
+- Reposez-vous, buvez au moins 2 litres par jour et gardez la chambre fraîche et aérée.
 - Ne donnez pas d'aspirine aux enfants et aux jeunes de moins de 16 ans.
 - Allez chez un médecin en cas de difficulté à respirer, de somnolence, de fièvre qui revient après quelques bons jours, ou si le malade a moins de 5 ans, est enceinte ou a une maladie chronique.
 

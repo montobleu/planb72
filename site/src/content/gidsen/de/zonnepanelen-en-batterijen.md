@@ -80,7 +80,7 @@ Watt × Stunden = Wattstunden (Wh). Volt × Amperestunden (Ah) = ebenfalls Watts
 
 Eine Batterie mit 12 V und 100 Ah enthält 1.200 Wh. Von einer Bleibatterie nutzen Sie am besten nur die Hälfte: 600 Wh. Von einer Lithiumbatterie (LFP) können Sie den größten Teil nutzen.
 
-**Sommer und Winter.** Ein Modul mit 100 W, das an einem Sommertag 400 Wh liefert, schafft an einem dunklen Wintertag manchmal weniger als 50 Wh. Der Dezember liefert etwa 2 % eines Jahres, der Juni etwa 13 %. Rechnen Sie im Winter also mit der Batterie und laden Sie sie vorher voll.
+**Sommer und Winter.** Ein Modul mit 100 W, das an einem Sommertag 400 Wh liefert, schafft an einem dunklen Wintertag manchmal weniger als 50 Wh. Der Dezember liefert etwa 2 % eines Jahres, der Juni etwa 13 %. Das gilt für fest montierte Dachmodule. Ein loses Modul, das Sie im Winter steil nach Süden aufstellen, erreicht im Dezember fast den doppelten Anteil. Rechnen Sie im Winter also mit der Batterie und laden Sie sie vorher voll.
 
 Alles, was heizt (Wasserkocher, Kochplatte, elektrischer Heizer), ist zu schwer für ein kleines Set.
 
@@ -165,7 +165,7 @@ Quelle: [HSE: Using electric storage batteries safely](https://www.hse.gov.uk/PU
 
 - **Zigarettenanzünder:** gut für Handys, ein Radio und kleine Ladegeräte. Der maximale Strom steht in der Anleitung und auf der Sicherung.
 - **Kleiner Wechselrichter von 12 auf 230 V:** bis etwa 150 W über den Zigarettenanzünder. Einen stärkeren schließen Sie direkt an die Batterie an, mit Sicherung.
-- **Lassen Sie die Starterbatterie nicht leerlaufen.** Laden Sie lieber, während Sie ohnehin fahren, oder lassen Sie den Motor jede Stunde eine Zeit lang laufen. Tun Sie das nur im Freien, nie in einer Garage: Abgase töten.
+- **Lassen Sie die Starterbatterie nicht leerlaufen.** Laden Sie lieber, während Sie ohnehin fahren, und hören Sie auf, wenn die Batterie halb leer ist. Lassen Sie den Motor doch kurz laufen, tun Sie das nur im Freien, nie in einer Garage: Abgase töten.
 - **Elektroauto mit Steckdose (V2L):** eine der besten Notquellen, oft ausreichend für einen Kühlschrank, Licht und Ladegeräte über Tage. Verbinden Sie Geräte direkt oder mit einem Verlängerungskabel mit dem Auto. Behalten Sie genug übrig, um wegfahren zu können.
 
 Eine Verbindung zwischen dem Auto und der festen Installation Ihres Hauses ist verboten.

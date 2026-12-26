@@ -60,7 +60,7 @@ Without electricity and telephone, nobody can see that you need help. Make it vi
 
 1. **In the window or on the front door:** put up a sheet with, in large letters, **HELP** if you need help, or **OK** if all is well. Use a thick marker pen or black tape, on a sheet at least as large as A4.
 2. In small letters, add what is needed, the date and the time: "HELP. Fall on the stairs. 2nd floor. 26/12, 14:00."
-3. **Agree on the sign with your street.** A red cloth out of the window for help and a white one for all is well also works, if everyone knows it.
+3. **Agree on the sign with your street.** If you have no paper, agree on colours: red at the window means help is needed, green means all is well. Note: in a nuclear evacuation, a red cloth on the front door means that the house is empty.
 4. **A daily sign for people living alone:** curtain open before 9 o'clock. If it is still closed, the neighbour knocks.
 5. **Sound:** three blasts on a whistle, three knocks on a pipe or three bangs on a pan. Wait a minute and repeat.
 6. **Light in the dark:** three short, three long, three short flashes with a torch at the window.

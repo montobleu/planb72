@@ -112,9 +112,9 @@ Rechnen Sie jetzt damit, dass es kein Telefon gibt, dass der Hahn versiegen kann
 
 - **Wasser.** Ist der Hahn trocken, zapfen Sie den Boiler und die Leitungen ab. Wasser aus Heizkörpern verwenden Sie nie. Machen Sie Regenwasser oder anderes zweifelhaftes Wasser zuerst sicher: klären und mindestens 5 Minuten sprudelnd kochen. Wie das geht, steht in [Wasser](/de/app/gids/water/) und im Hilfsmittel [Wasser aufbereiten](/de/app/water-zuiveren/).
 - **Trinken Sie normal viel.** Sparen Sie beim Waschen und Abwaschen, nicht beim Trinken.
-- **Gefrierschrank leer essen.** Was noch Eiskristalle hat oder 4 °C oder kälter ist, können Sie zubereiten. Alles andere werfen Sie weg. Ist es zu viel für Sie, kochen und essen Sie es mit den Nachbarn.
+- **Gefrierschrank leer essen.** Was noch Eiskristalle hat oder 4 °C oder kälter ist, können Sie zubereiten. Alles andere werfen Sie weg, außer Brot, Obst und Hartkäse. Ist es zu viel für Sie, kochen und essen Sie es mit den Nachbarn.
 - **Kochen Sie einmal am Tag,** für alle zusammen. Halten Sie warmes Wasser in einer Thermosflasche bereit. Alle Möglichkeiten stehen in [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
-- **Nottoilette.** Hängen Sie 2 Müllbeutel in die Schüssel oder einen Eimer, streuen Sie Sägemehl, Katzenstreu oder Zeitungspapier hinein und binden Sie sie jeden Tag zu. Waschen Sie sich danach immer die Hände.
+- **Nottoilette.** Hängen Sie 2 Müllbeutel in die Schüssel oder einen Eimer, streuen Sie Sägemehl, Katzenstreu oder Zeitungspapier hinein und binden Sie sie zu, wenn sie halb voll sind. Waschen Sie sich danach immer die Hände.
 - **Luft.** Öffnen Sie jeden Tag 10 Minuten die Fenster weit, auch wenn es kalt ist.
 - **Frost.** Friert es und wird das Haus kalt, entleeren Sie die Leitungen, bevor sie platzen. Siehe [Gas, Wasser und Strom abstellen](/de/app/gids/huis-afsluiten/).
 - **Hilfe nötig und kein Anruf möglich?** Schicken Sie jemanden zur nächsten Polizeidienststelle, Feuerwache oder ins nächste Krankenhaus. Fragen Sie dort auch, wo die Gemeinde eine Informationsstelle hat. Siehe [Notrufnummern](/de/app/noodnummers/), unter Wenn kein Anruf möglich ist.
@@ -158,7 +158,7 @@ Erledigen Sie schwere Arbeit und alles, was Licht braucht, am Tag. Verschieben S
 
 | Uhrzeit | Was |
 |---|---|
-| 7 Uhr | aufstehen, 10 Minuten lüften, Nottoilette leeren, Hände waschen |
+| 7 Uhr | aufstehen, 10 Minuten lüften, Nottoilette kontrollieren, Hände waschen |
 | 8 Uhr | Frühstück, Wasser und Portionen des Tages verteilen, Radio |
 | 9 Uhr | schwere Arbeit zu 2: Wasser holen, Holz, Wäsche, Abfall |
 | 10 Uhr | Nachbarn treffen, schutzbedürftige Menschen besuchen |

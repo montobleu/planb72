@@ -107,7 +107,7 @@ Quelle: [Nuklearrisiko: Schutz suchen, der beste Schutz](https://nuklearrisiko.b
 
 1. Bleiben Sie mindestens 24 Stunden drinnen.
 2. Versuchen Sie inzwischen jede Stunde das Radio, auch einen ausländischen Sender. Rufen oder schreiben Sie Nachbarn durch das geschlossene Fenster zu.
-3. Bleiben Sie danach weiter drinnen, wenn Sie Wasser und Essen haben. In der Regel dauert das Schutzsuchen nicht länger als zwei Tage.
+3. Bleiben Sie danach weiter drinnen, wenn Sie Wasser und Essen haben. Nach einem Unfall in einem Kraftwerk dauert das Schutzsuchen in der Regel nicht länger als zwei Tage. Nach einer Kernwaffe bleiben Sie länger drinnen: Folgen Sie dann dem Tagesplan in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
 4. Wissen Sie dann noch nichts, lassen Sie 1 erwachsene Person kurz hinausgehen und nachfragen: bei Nachbarn, Feuerwehr, Polizei oder im Rathaus. Kein Kind und keine Schwangere.
 5. Ziehen Sie für diesen Weg Stiefel, eine Jacke mit Kapuze und Handschuhe an. Binden Sie ein Tuch oder eine Maske vor Mund und Nase. Berühren Sie so wenig wie möglich.
 6. Ziehen Sie an der Tür alles aus, stecken Sie es in einen Beutel und waschen Sie sich.
@@ -164,7 +164,7 @@ Gehen Sie nicht auf eigene Initiative: Wer während der Wolke unterwegs ist, bek
 
 1. Stellen Sie Wasser, Gas und Strom ab und schließen Sie die Tür ab.
 2. Nehmen Sie Papiere, Medikamente, Wasser, Essen, warme Kleidung und Sachen für Kinder mit.
-3. Hängen Sie ein rotes Tuch sichtbar an die Haustür. So wissen die Rettungsdienste, dass niemand mehr da ist.
+3. Hängen Sie ein rotes Tuch sichtbar an die Haustür. So wissen die Rettungsdienste, dass niemand mehr da ist. Hängen Sie in einem anderen Notfall kein rotes Tuch an die Tür: Nachbarn können das als Bitte um Hilfe verstehen.
 4. Stand das Auto draußen, öffnen Sie die Tür mit einem Tuch. Lassen Sie Fenster zu und Lüftung aus.
 5. Folgen Sie dem angegebenen Weg. Mehr in [Evakuieren](/de/app/gids/evacuatie/).
 

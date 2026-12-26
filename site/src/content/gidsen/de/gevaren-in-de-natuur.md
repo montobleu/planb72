@@ -68,7 +68,7 @@ Quelle: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subj
 
 ## Gewitter im Freien
 
-**Die 10-Sekunden-Regel.** Zählen Sie die Sekunden zwischen Blitz und Donner und teilen Sie durch drei: Das ist ungefähr die Entfernung in km. **Zählen Sie 10 Sekunden oder weniger, suchen Sie sofort einen sicheren Unterschlupf.**
+**Die 10-Sekunden-Regel.** Zählen Sie die Sekunden zwischen Blitz und Donner und teilen Sie durch drei: Das ist ungefähr die Entfernung in km. **Hören Sie Donner, suchen Sie einen sicheren Unterschlupf. Bei 10 Sekunden oder weniger müssen Sie schon darin sein.**
 
 **Wo Schutz suchen**
 

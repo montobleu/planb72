@@ -36,7 +36,7 @@ Bron: [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://cr
 
 1. Zorg eerst voor je eigen huishouden.
 2. Trek stevige schoenen en handschoenen aan en neem een lamp, papier en stift mee.
-3. **Vraag elk huis een teken te hangen,** zichtbaar vanaf de straat: **OK** als alles goed is, **HELP** als er hulp nodig is. Heb je geen papier, spreek dan kleuren af: groen is in orde, rood is hulp nodig.
+3. **Vraag elk huis een teken te hangen,** zichtbaar vanaf de straat: **OK** als alles goed is, **HELP** als er hulp nodig is. Heb je geen papier, spreek dan kleuren af: groen is in orde, rood is hulp nodig. Bij een nucleaire evacuatie betekent een rode doek aan de voordeur dat het huis leeg is.
 4. Ga eerst naar de huizen met HELP. Ga daarna naar de huizen zonder teken: daar kan iemand liggen die niet meer bij de deur raakt. Kijk later nog eens bij OK.
 5. Vraag aan elke deur: is iedereen in orde, wat heb je nodig, wat kun je missen?
 6. Ruik je gas, zie je rook of is een gebouw beschadigd, ga dan niet binnen. Roep mensen naar buiten.

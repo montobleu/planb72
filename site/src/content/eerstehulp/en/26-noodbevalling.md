@@ -125,7 +125,7 @@ Source: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.af
 - the mother has seizures, has trouble breathing, faints, or has a severe headache and blurred vision;
 - something other than the head comes first.
 
-In the days after as well, seek medical help at once if the mother develops a fever, bleeds more again or has pain in her calf. Do the same if the baby feeds poorly, has a fever, stays cold or has seizures, or if the navel is bleeding.
+In the days after as well, seek medical help at once if the mother develops a fever, bleeds more again or has pain in her calf. If a sanitary pad is later full within 1 hour, also go to a hospital immediately. Seek help too if the baby feeds poorly, has a fever, stays cold or has seizures, or if the navel is bleeding.
 
 **If you cannot get through**
 

@@ -67,7 +67,7 @@ Produkt im Auge: Spülen Sie mindestens 30 Minuten (siehe [Augenverletzung](/de/
 
 ### Unbekannter Stoff oder Unfall mit vielen Menschen
 
-1. Gehen Sie von der Stelle weg, gegen den Wind oder quer zum Wind. Fassen Sie nichts an.
+1. Gehen Sie von der Stelle weg, quer zum Wind. Fassen Sie nichts an.
 2. Ziehen Sie Oberbekleidung, Schuhe und Schmuck aus. Schneiden Sie Kleidung auf, die über den Kopf müsste. So werden Sie den größten Teil des Stoffes los.
 3. Stecken Sie alles in einen Plastikbeutel, knoten Sie ihn zu und lassen Sie ihn draußen, weit weg von Menschen und Tieren.
 4. Waschen Sie zuerst die Hände, danach Gesicht, Haare und den restlichen Körper, auch Achseln und Leisten. Verwenden Sie viel lauwarmes Wasser und Seife. Schrubben Sie nicht.

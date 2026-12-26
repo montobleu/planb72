@@ -6,7 +6,7 @@ stappen:
   - "Bring everyone together in one small room, doors closed, blankets over the windows and rugs on the floor."
   - "Put on dry layers, with a hat, mittens and warm socks. Eat and drink something warm regularly."
   - "Never heat with a gas cooker, oven or barbecue. With any stove or heater, make sure there is fresh air and a CO alarm."
-  - "Fill bottles and buckets with water. Drain the pipes before the temperature indoors reaches 0 °C."
+  - "Fill bottles and buckets with water. Drain the pipes as soon as the temperature in a space with pipes drops to 5 °C."
   - "Sleep close together, with a thick layer under you, and put out every flame."
   - "Check every day on older people, sick people and families with a baby. Bring them to the warmest room in the neighbourhood."
   - "If someone stops shivering or becomes confused, warm that person up at once and call 112. If that does not work, get help nearby (see Emergency numbers, If you cannot call)."

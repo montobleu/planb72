@@ -135,7 +135,7 @@ Suchen Sie nur selbst, wenn die Polizei darum bittet oder keine Hilfe kommen kan
 2. Tragen Sie alle ein: Name, Gruppe, Gebiet, Uhrzeit von Aufbruch und Rückkehr.
 3. Bilden Sie Gruppen von mindestens 2, mit Lampe, Wasser, Pfeife, warmer Kleidung und Verbandskasten.
 4. Teilen Sie die Karte in Abschnitte. Beginnen Sie am zuletzt bekannten Ort und arbeiten Sie nach außen.
-5. Vereinbaren Sie Signale, zum Beispiel 1 Pfiff für Anhalten und Zuhören, 3 Pfiffe für gefunden.
+5. Vereinbaren Sie Signale, zum Beispiel 1 Pfiff für Anhalten und Zuhören, 2 Pfiffe für gefunden. Drei Pfiffe heißen immer: Ich brauche Hilfe.
 
 **Während der Suche**
 

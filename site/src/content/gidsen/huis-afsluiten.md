@@ -24,6 +24,8 @@ bronnen:
     url: "https://www.fluvius.be/sites/fluvius/files/2024-05/stappenplan-inschakelen-digitale-aardgasmeter-flonidan.pdf"
   - naam: "Energuide: Ma chaudière à gaz ne fonctionne plus après des travaux"
     url: "https://www.energuide.be/fr/chauffage-et-climatisation/chaudieres/ma-chaudiere-a-gaz-ne-fonctionne-plus-apres-des-travaux-sur-le-reseau-de-gaz-que-dois-je-faire"
+  - naam: "Sibelga: Contact"
+    url: "https://www.sibelga.be/nl/contact"
   - naam: "Sibelga: Règlement (coupure et réouverture des installations de gaz)"
     url: "https://www.sibelga.be/asset/file/a23227d4-dfb9-11ee-b74d-005056970ffd"
   - naam: "Ready.gov: Safety Skills"
@@ -80,7 +82,7 @@ Bron: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluv
 
 ## Gaslek: wat je daarna doet
 
-- **Bel buiten** de gasdienst op 0800 65 0 65 (Vlaanderen) of 0800 87 087 (ORES, Wallonië). Bij brand, ontploffing of gewonden bel je 112.
+- **Bel buiten** de gasdienst op 0800 65 0 65 (Vlaanderen), 0800 19 400 (Brussel) of 0800 87 087 (ORES, Wallonië). Bij brand, ontploffing of gewonden bel je 112.
 - **Lukt bellen niet**, probeer dan een ander toestel of ga naar de dichtstbijzijnde brandweerkazerne. Zie Noodnummers in de app, Als bellen niet lukt. Hou intussen iedereen weg van het huis, ook voorbijgangers.
 - **Blijf buiten** tot de gasdienst of de brandweer zegt dat het lek dicht is. Komt er niemand, laat dan ramen en deuren openstaan en het gas dicht, en ga naar buren of familie.
 - **Brandt het gas?** Laat het branden en blijf weg. Doof je de vlam, dan stroomt het gas door en kan het ontploffen.
@@ -90,7 +92,7 @@ Bron: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluv
 
 **Valt de gasdruk weg of brandt de vlam veel hoger of lager dan gewoon?** Sluit de kraan bij de meter en zet alle gastoestellen uit. Komt het gas terug, dan kan het anders uit een open toestel stromen.
 
-Bron: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [ORES: geen stroom of gas meer](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
+Bron: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Sibelga: Contact](https://www.sibelga.be/nl/contact) · [ORES: geen stroom of gas meer](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Nationaal Crisiscentrum: Verstoring van aardgas](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-aardgas)
 
 ## Gas afsluiten en weer openen
 
@@ -136,19 +138,20 @@ Bron: [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater/w
 
 ## Leidingen bij vorst
 
-**Is er geen verwarming, laat de leidingen dan leeglopen voor het binnen 0 °C wordt.** Een leiding barst door het ijs, maar je ziet het lek pas als het dooit.
+**Is er geen verwarming, laat de leidingen dan leeglopen zodra het in een ruimte met leidingen naar 5 °C zakt.** Een leiding barst door het ijs, maar je ziet het lek pas als het dooit.
 
 1. Vul eerst flessen, emmers en potten: je hebt het water nog nodig.
-2. Sluit de hoofdkraan bij de meter.
-3. Zet alle kranen open, ook warm water, douche en buitenkraan, van boven naar beneden. Open de aftapkraan op het laagste punt en zet er een emmer onder.
-4. Spoel het toilet door, zodat de spoelbak leeg is.
-5. Sluit alle kranen als er niets meer uitkomt.
-6. Giet wat ruitenwisservloeistof met antivries in de afvoeren, zodat het water in de sifons niet bevriest.
-7. Verlaat je het huis bij strenge vorst, laat dan ook ketel en radiatoren leeglopen via de aftapkraan van de verwarming. Zet eerst de stroom van de ketel uit, anders start hij leeg op.
+2. Schakel de zekering van de boiler uit, ook als er geen stroom is, en tap de boiler af zoals in [water](/app/gids/water/). Komt de stroom terug terwijl het vat leeg is, dan gaat de boiler stuk.
+3. Sluit de hoofdkraan bij de meter.
+4. Zet alle kranen open, ook warm water, douche en buitenkraan, van boven naar beneden. Open de aftapkraan op het laagste punt en zet er een emmer onder.
+5. Spoel het toilet door, zodat de spoelbak leeg is.
+6. Sluit alle kranen als er niets meer uitkomt.
+7. Giet wat ruitenwisservloeistof met antivries in de afvoeren, zodat het water in de sifons niet bevriest.
+8. Verlaat je het huis bij strenge vorst, laat dan ook ketel en radiatoren leeglopen via de aftapkraan van de verwarming. Zet eerst de stroom van de ketel uit, anders start hij leeg op.
 
 **Is er wel wat verwarming**
 
-- Hou elke ruimte met leidingen boven 0 °C. Zet de deuren van keukenkastjes met leidingen open.
+- Hou elke ruimte met leidingen boven 5 °C. Zet de deuren van keukenkastjes met leidingen open.
 - Dicht kieren en keldergaten bij de leidingen, maar nooit een rooster in een kamer waar iets brandt.
 - Isoleer leidingen en meter met schuim. Stof, krantenpapier en wol worden nat en bevriezen mee.
 - Leg in een meterput een isolerende plaat 30 cm onder het deksel.

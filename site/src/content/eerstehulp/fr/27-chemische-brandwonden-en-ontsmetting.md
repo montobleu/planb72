@@ -67,7 +67,7 @@ Produit dans l'œil : rincez au moins 30 minutes (voir [Lésion oculaire](/fr/ap
 
 ### Substance inconnue ou accident avec beaucoup de personnes
 
-1. Éloignez-vous de l'endroit, contre le vent ou perpendiculairement au vent. Ne touchez à rien.
+1. Éloignez-vous de l'endroit, perpendiculairement au vent. Ne touchez à rien.
 2. Retirez vos vêtements de dessus, vos chaussures et vos bijoux. Découpez les vêtements qui doivent passer par la tête. Vous vous débarrassez ainsi de la plus grande partie de la substance.
 3. Mettez tout dans un sac en plastique, nouez-le et laissez-le dehors, loin des personnes et des animaux.
 4. Lavez-vous d'abord les mains, puis le visage, les cheveux et le reste du corps, y compris les aisselles et les aines. Utilisez beaucoup d'eau tiède et du savon. Ne frottez pas fort.

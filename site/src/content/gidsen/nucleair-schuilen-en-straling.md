@@ -105,7 +105,7 @@ Bron: [Nucleair risico: Schuilen, de beste bescherming](https://nucleairrisico.b
 
 1. Blijf minstens 24 uur binnen.
 2. Probeer intussen elk uur de radio, ook een buitenlandse zender. Roep of schrijf door het raam naar buren.
-3. Blijf daarna nog binnen als je water en eten hebt. In de regel duurt schuilen niet langer dan twee dagen.
+3. Blijf daarna nog binnen als je water en eten hebt. Na een ongeval in een centrale duurt schuilen in de regel niet langer dan twee dagen. Na een kernwapen blijf je langer binnen: volg dan het dagschema in [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
 4. Weet je dan nog niets, laat dan 1 volwassene kort naar buiten gaan om het te vragen: aan buren, de brandweer, de politie of het gemeentehuis. Geen kind en geen zwangere vrouw.
 5. Trek voor die tocht laarzen, een jas met kap en handschoenen aan. Bind een doek of mondmasker voor mond en neus. Raak zo weinig mogelijk aan.
 6. Trek alles uit bij de deur, stop het in een zak en was je.
@@ -162,7 +162,7 @@ Vertrek niet op eigen initiatief: wie tijdens de wolk onderweg is, loopt meer op
 
 1. Sluit water, gas en elektriciteit af en doe de deur op slot.
 2. Neem papieren, geneesmiddelen, water, eten, warme kleren en spullen voor kinderen mee.
-3. Hang een rode doek zichtbaar aan de voordeur. Zo weten de hulpdiensten dat er niemand meer is.
+3. Hang een rode doek zichtbaar aan de voordeur. Zo weten de hulpdiensten dat er niemand meer is. Hang bij een ander noodgeval geen rode doek aan de deur: buren kunnen dat lezen als een vraag om hulp.
 4. Stond de auto buiten, open de deur dan met een doek. Laat ramen dicht en ventilatie uit.
 5. Volg de aangegeven weg. Meer in [Evacueren](/app/gids/evacuatie/).
 

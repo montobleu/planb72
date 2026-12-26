@@ -73,7 +73,7 @@ Source: [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Hea
 | Dog or cat | about 50 ml per kilogram of body weight |
 | Cattle, horses, mules | 20 to 30 litres per animal |
 | Goats, sheep, pigs | 10 to 20 litres per animal |
-| Chickens | 10 to 20 litres per 100 animals |
+| Chickens | up to 250 ml per chicken, so 25 litres per 100 animals |
 
 So a cat weighing 4 kg needs 200 ml, a dog weighing 20 kg needs 1 litre. Animals producing milk and animals in the heat need more.
 
@@ -197,7 +197,7 @@ Source: [Diereninrampen.nl: Save your animal in a disaster](https://www.dierenin
 
 **Generator:** always outdoors and far from openings. Carbon monoxide kills people and animals. Do not use candles in the barn, and unplug appliances before the power comes back.
 
-**Leaving.** Decide early: transport takes hours. Settle on a main route and a backup route and arrange a destination with feed and water. If that is not possible, choose between the barn and a high, fenced piece of land. Make sure every animal has a microchip, ear tag or mark on its coat. For chickens and rabbits: see [chickens and small livestock](/en/app/gids/kippen-en-kleinvee/).
+**Leaving.** Decide early: transport takes hours. Settle on a main route and a backup route and arrange a destination with feed and water. If that is not possible, choose between the barn and a high, fenced piece of land. Make sure every animal has a microchip, ear tag or mark on its coat. Transport chickens and rabbits in a box or cage with air holes and straw, and give water at every stop.
 
 Source: [Wisconsin DATCP: Power Outages and Livestock](https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out) · [National Crisis Center: A plan for animals](https://crisiscenter.be/en/what-can-you-do/make-plan/animals) · [Ready.gov: Pets](https://www.ready.gov/pets)
 

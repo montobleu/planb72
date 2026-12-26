@@ -126,7 +126,7 @@ Source : [Risque nucléaire : questions fréquentes](https://risquenucleaire.be/
 ## Quand c'est fini
 
 - Ne sortez et n'ouvrez les fenêtres que lorsque les autorités disent que c'est sûr.
-- Si vous devez partir : coupez l'eau, le gaz et l'électricité, prenez papiers, médicaments, eau et nourriture et accrochez un linge rouge à la porte d'entrée. Les secours savent ainsi qu'il n'y a plus personne.
+- Si vous devez partir : coupez l'eau, le gaz et l'électricité, prenez papiers, médicaments, eau et nourriture et accrochez un linge rouge à la porte d'entrée. Les secours savent ainsi qu'il n'y a plus personne. Dans une autre urgence, n'accrochez pas de linge rouge à la porte : des voisins peuvent y voir un appel à l'aide.
 - Si la voiture était dehors, ouvrez la portière avec un linge et ne touchez pas l'extérieur. Fenêtres fermées, ventilation coupée.
 - Ne rentrez que lorsque les autorités le disent.
 

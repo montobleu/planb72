@@ -133,7 +133,7 @@ Zoek alleen zelf als de politie dat vraagt of als er geen hulp kan komen. Een on
 2. Schrijf iedereen in: naam, ploeg, gebied, uur van vertrek en van terugkeer.
 3. Maak ploegen van minstens 2, met lamp, water, fluitje, warme kleren en EHBO-doos.
 4. Verdeel de kaart in stukken. Begin bij de laatst bekende plaats en werk naar buiten.
-5. Spreek signalen af, bijvoorbeeld 1 keer fluiten is stoppen en luisteren, 3 keer is gevonden.
+5. Spreek signalen af, bijvoorbeeld 1 keer fluiten is stoppen en luisteren, 2 keer is gevonden. Drie keer blijft altijd: ik heb hulp nodig.
 
 **Tijdens het zoeken**
 

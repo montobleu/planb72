@@ -137,7 +137,7 @@ Bron: [Nationaal Crisiscentrum: verstoring van de voedselbevoorrading](https://c
 ## Vooraf klaarleggen
 
 - Leg een voorraad aan van minstens 72 uur, zie [Noodvoorraad: water en voedsel voor 72 uur en langer](/app/gids/noodvoorraad/). Bouw ze daarna uit tot 10 dagen als je er plaats voor hebt.
-- Reken per volwassene op ongeveer 2.200 kcal per dag.
+- Reken op ongeveer 2.100 kcal per persoon per dag.
 - Koop telkens één product extra van wat je toch al eet. Gebruik het oudste eerst.
 - Kies ook eten dat je koud kunt eten, en leg een blikopener klaar die zonder stroom werkt.
 - Hou wat cash in kleine briefjes in huis.

@@ -74,7 +74,7 @@ Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/sub
 
 ## Orage à l'extérieur
 
-**La règle des 10 secondes.** Comptez les secondes entre l'éclair et le tonnerre et divisez par trois : cela donne approximativement la distance en km. **Si vous comptez 10 secondes ou moins, cherchez immédiatement un abri sûr.**
+**La règle des 10 secondes.** Comptez les secondes entre l'éclair et le tonnerre et divisez par trois : cela donne approximativement la distance en km. **Si vous entendez le tonnerre, cherchez un abri sûr. À 10 secondes ou moins, vous devez déjà y être.**
 
 **Où s'abriter**
 

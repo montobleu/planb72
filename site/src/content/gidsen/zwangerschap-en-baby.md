@@ -89,7 +89,7 @@ Bron: [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/75084
 - **Wassen:** was elke dag het hele lichaam, en spoel de intieme delen met proper, lauw water na elk toiletbezoek.
 - **Plassen:** lukt plassen niet, of doet het erg pijn, zoek dan hulp.
 - **Drinken, eten, rust.** Geef haar water binnen handbereik, extra eten en slaap. Laat anderen koken en tillen.
-- **Koorts vanaf 38 °C, buikpijn of slecht ruikend verlies** kan een ontsteking van de baarmoeder zijn. Zoek dezelfde dag een arts.
+- **Koorts vanaf 38 °C, buikpijn of slecht ruikend verlies** kan een ontsteking van de baarmoeder zijn. Ga meteen naar een ziekenhuis, dag of nacht.
 - **Somber.** Huilbuien in de eerste dagen komen veel voor. Duurt het langer dan 2 weken, of kan ze niet meer voor zichzelf of de baby zorgen, zoek dan hulp.
 
 Laat moeder en baby nakijken door een zorgverlener, liefst binnen 48 uur na de geboorte, en nog eens in de tweede week.

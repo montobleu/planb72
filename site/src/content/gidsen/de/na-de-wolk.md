@@ -89,7 +89,7 @@ Quelle: [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www
 | Teich, Bach, Graben | Nicht verwenden |
 
 - Abkochen macht radioaktives Wasser nicht sicher.
-- Lassen Sie die ersten Regenfälle vom Dach ablaufen, weg von Zisterne und Gemüsegarten. Schließen Sie das Fallrohr erst wieder an, wenn die Behörden Regenwasser wieder erlauben. Wie Sie Dach und Zisterne reinigen, steht in [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
+- Lassen Sie die ersten Regenfälle vom Dach ablaufen, weg von Zisterne und Gemüsegarten. Schließen Sie das Fallrohr erst wieder an, wenn die Behörden Regenwasser wieder erlauben. Lassen Sie Dach, Rinne und Zisterne reinigen, bevor Sie das Wasser wieder verwenden.
 - Haben Sie keine andere Quelle mehr, steht in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/), wie Sie Wasser mit Erde und einem Filter reinigen.
 
 Quelle: [Nuklearrisiko: Schutz der Lebensmittelkette](https://nuklearrisiko.be/de/was-koennen-sie-tun/schutz-der-lebensmittelversorgung) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

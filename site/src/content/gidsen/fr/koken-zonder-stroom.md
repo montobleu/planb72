@@ -72,15 +72,15 @@ Tout ce qui brûle peut dégager du monoxyde de carbone (CO). Il ne se voit pas,
 | Réchaud à gaz ou à alcool autorisé pour l'intérieur | à l'intérieur, fenêtre ouverte | tout |
 | Service à fondue avec pâte combustible | à l'intérieur, avec aération | porter de petites quantités à ébullition |
 | Poêle à bois ou feu ouvert avec une cheminée en bon état | à l'intérieur | cuisiner et réchauffer |
-| Réchaud de camping à cartouche de gaz, réchaud à alcool pour l'extérieur | uniquement à l'extérieur | tout |
-| Barbecue au gaz ou au charbon de bois | uniquement à l'extérieur | tout |
-| Feu de bois, réchaud à bois fait maison | uniquement à l'extérieur | tout |
+| Réchaud de camping à cartouche de gaz, réchaud à alcool pour l'extérieur | uniquement à l'extérieur, pas sur un balcon | tout |
+| Barbecue au gaz ou au charbon de bois | uniquement à l'extérieur, pas sur un balcon | tout |
+| Feu de bois, réchaud à bois fait maison | uniquement à l'extérieur, pas sur un balcon | tout |
 | Marmite norvégienne | à l'intérieur | cuire sans feu, après l'ébullition |
 | Cuiseur solaire | à l'extérieur, en plein soleil | cuisson lente |
 | Bougie chauffe-plat | à l'intérieur | réchauffer |
 
 - L'extérieur, c'est vraiment dehors : à au moins 6 mètres des fenêtres, et pas dans un garage, sous un carport, dans un abri de jardin ou dans une tente. Ouvrir une fenêtre, une porte ou la porte du garage ne suffit pas.
-- Sur un balcon, ne brûlez ni charbon de bois ni bois. Si vous habitez un appartement, cuisinez en bas, en plein air, de préférence avec les voisins.
+- Sur un balcon, n'utilisez ni barbecue, ni réchaud de camping, ni feu, même au gaz : les fumées entrent chez vous et chez vos voisins. Ne rentrez pas non plus un réchaud de camping. Cuisinez en bas avec les voisins, à au moins 6 mètres du bâtiment, utilisez à l'intérieur un appareil conçu pour cela, ou mangez froid.
 - Ne rentrez jamais un barbecue, même pour vous chauffer ou pour le laisser s'éteindre. Les braises dégagent beaucoup de CO, encore des heures après la cuisson.
 - Ne chauffez jamais votre maison avec une cuisinière à gaz, un four ou un réchaud de camping.
 - Installez un détecteur de CO à piles là où vous brûlez quelque chose à l'intérieur. Ne laissez jamais un feu sans surveillance et n'allez pas dormir avant qu'il soit éteint.
@@ -156,7 +156,7 @@ Source : [Health Canada: Barbecue safety](https://www.canada.ca/en/health-canada
 3. Éteignez avec le couvercle du brûleur.
 4. **Ne rechargez jamais tant que le brûleur brûle ou est chaud.** Attendez de pouvoir le tenir en main. Les vapeurs peuvent s'enflammer jusque dans la bouteille. Ne versez jamais directement de la grande bouteille dans le brûleur, mais d'un petit flacon.
 
-Les réchauds de camping à alcool sont conçus pour l'extérieur. S'il faut malgré tout les utiliser à l'intérieur, alors uniquement dans une grande pièce avec une fenêtre ouverte, jamais dans un petit espace.
+Les réchauds de camping à alcool sont conçus pour l'extérieur. À l'intérieur, ce n'est permis que si l'appareil est expressément autorisé pour cela, dans une grande pièce avec une fenêtre ouverte, jamais dans un petit espace.
 
 **Pâte combustible.** Un service à fondue avec de la pâte combustible peut s'utiliser dans le séjour. Il suffit pour la nourriture de bébé, une soupe, une boisson chaude, des nouilles ou une petite casserole de pâtes. Si vous n'avez pas de service à fondue, posez la boîte de pâte dans une casserole vide, placez une grille de four dessus et votre petite casserole par-dessus. Des briques ou des boîtes de conserve vides peuvent aussi servir de support, si l'ensemble est stable. Éteignez avec le couvercle et refermez-le bien ensuite, sinon la pâte se dessèche.
 

@@ -74,7 +74,7 @@ Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-k
 
 | Gruppe | Was |
 | --- | --- |
-| Trinken und Essen | ein Liter Wasser, eine leere Flasche zum Nachfüllen, Kekse, Nüsse oder Riegel |
+| Trinken und Essen | 1,5 Liter Wasser, eine leere Flasche zum Nachfüllen, Kekse, Nüsse oder Riegel |
 | Warm und trocken | Ersatzkleidung, 2 Paar Socken, Regenkleidung, Mütze, Decke oder Schlafsack |
 | Gesundheit | Medikamente für mindestens 3 Tage, am besten eine Woche, mit der Liste dabei; Verband, Pflaster, Kompressen, Schere, Pinzette, Desinfektionsmittel |
 | Hygiene | Toilettenpapier, Seife, Zahnbürste, Damenbinden, 3 Müllsäcke |

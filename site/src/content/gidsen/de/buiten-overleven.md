@@ -93,7 +93,7 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 - Tau: Binden Sie Tücher oder Büschel feinen Grases um Ihre Knöchel und gehen Sie vor Sonnenaufgang durch taunasses Gras. Wringen Sie das Wasser in einen Behälter aus.
 - Wasser sammelt sich manchmal in Astgabeln oder Felsspalten.
 - Grasende Tiere (auch Hirsche) weisen besser den Weg zum Wasser als Raubtiere. Bienen fliegen selten weiter als etwa sechs Kilometer (vier Meilen) von ihrem Nest und haben meist Wasser in dieser Entfernung.
-- Regenwasser, das Sie in sauberen Behältern auffangen, ist meist sicher. Wasser aus Seen, Teichen, Sümpfen, Quellen und Bächen müssen Sie aufbereiten, vor allem in der Nähe von Siedlungen.
+- Regenwasser, das Sie direkt in sauberen Behältern auffangen, ist die beste Notquelle. Kochen Sie es ab, bevor Sie es trinken. Wasser aus Seen, Teichen, Sümpfen, Quellen und Bächen müssen Sie immer aufbereiten, vor allem in der Nähe von Siedlungen.
 
 **Trinken Sie nie**: Meerwasser, Urin oder Alkohol.
 
@@ -128,7 +128,7 @@ Nach der ersten Nacht sind es Kleinigkeiten, die Sie außer Gefecht setzen: nass
 3. **Vor der Dunkelheit.** Waschen und trocknen Sie Ihre Füße, suchen Sie sie nach Blasen ab und ziehen Sie trockene Socken an. Legen Sie für jede Nacht neues trockenes Material auf Ihr Bett.
 4. **Jeden Tag.** Putzen Sie die Zähne, notfalls mit einem sauberen Tuch um den Finger. Waschen Sie sich die Hände, bevor Sie Essen oder Trinkwasser anfassen. Suchen Sie Ihre Haut nach Zecken ab.
 
-**Toilette.** Graben Sie ein kleines Loch, mindestens 60 Meter vom Wasser und abseits Ihres Schlafplatzes, und decken Sie es ab. Holen Sie Trinkwasser flussaufwärts von Ihrem Lager.
+**Toilette.** Graben Sie ein kleines Loch, mindestens 30 Meter, am besten 60 Meter vom Wasser und abseits Ihres Schlafplatzes, und decken Sie es ab. Holen Sie Trinkwasser flussaufwärts von Ihrem Lager.
 
 Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 

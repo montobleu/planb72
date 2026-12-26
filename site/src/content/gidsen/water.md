@@ -139,7 +139,7 @@ Een boiler is een vat dat warm kraanwater bewaart. Een geiser of doorstromer hee
 | --- | --- |
 | Radiatoren en verwarmingsketel | niets |
 | Toiletpot | niets |
-| Zwembad en vijver met chemische middelen | toilet, schoonmaken |
+| Zwembad en vijver met chemische middelen | wassen, toilet, schoonmaken |
 | Bubbelbad en waterbed | toilet |
 | Overstromingswater | niets, ook niet na behandelen |
 | Water met drijvend vuil, een vreemde geur of kleur, olie of brandstof | niets, ook niet na behandelen |
@@ -230,7 +230,7 @@ Bron: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-em
 
 ## Wat je niet drinkbaar krijgt
 
-**Brandstof, zware metalen, giftige of radioactieve stoffen gaan niet weg** door koken, chloor, zon of filteren. Drink zulk water niet en was je er niet mee. Zoek ander water.
+**Brandstof, zware metalen, giftige of radioactieve stoffen gaan niet weg** door koken, chloor, zon of filteren. Drink zulk water niet en was je er niet mee. Zoek ander water. Eén uitzondering: heb je na een kernontploffing geen enkele andere bron, dan haalt aarde met een filter een groot deel van het stof weg. Zie [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
 
 Distilleren haalt zouten, zware metalen en de meeste chemische stoffen eruit. Het vraagt veel brandstof voor weinig water:
 

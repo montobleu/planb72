@@ -67,7 +67,7 @@ Bron: [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://e
 
 1. Stuur een korte sms aan één persoon buiten de streek: wie veilig is, waar jullie zijn, wanneer je weer probeert. Laat die persoon de rest verwittigen.
 2. Lukt het niet, probeer dan een andere plek. Aan de rand van het getroffen gebied is er vaak nog bereik.
-3. Probeer daarna op vaste uren, bijvoorbeeld om 8, 12 en 18 uur. Laat de telefoon ertussen in vliegtuigmodus.
+3. Probeer daarna op vaste uren, bijvoorbeeld om 8, 13 en 19 uur. Laat de telefoon ertussen in vliegtuigmodus.
 
 **Hulp halen bij levensgevaar**
 

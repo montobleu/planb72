@@ -73,7 +73,7 @@ Cherchez votre menace dans le tableau et allez-y. Vous lirez le reste à l'inté
 | Ce qui se passe | Allez vers | Jamais vers | Combien de temps |
 |---|---|---|---|
 | Alerte aérienne, bombes, drones | Cave, parking souterrain, métro. Sinon un couloir avec deux murs jusqu'à l'extérieur | Fenêtres, dernier étage, voiture | Jusqu'à la fin de l'alerte, sinon au moins 10 minutes après le dernier impact |
-| Explosion nucléaire | Cave ou centre d'un grand bâtiment en pierre, dans les 10 minutes | Dehors, voiture, sous le toit | Au moins 24 heures |
+| Explosion nucléaire | Cave ou centre d'un grand bâtiment en pierre, dans les 10 minutes | Dehors, voiture, sous le toit | Au moins 24 heures, 2 jours entiers sans message |
 | Accident dans une centrale nucléaire | Centre du rez-de-chaussée, tout fermé | Dehors, près des fenêtres | En principe 24 heures au plus |
 | Nuage chimique | Pièce intérieure au rez-de-chaussée ou plus haut, fentes bouchées | Cave, creux | Le plus souvent quelques heures |
 | Inondation | Vers le haut : étage, terrain plus élevé | Cave, parking, passage souterrain, grenier fermé | Jusqu'au retrait de l'eau |
@@ -109,7 +109,7 @@ Source : [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsor
 
 ## Rayonnement
 
-- **Arme nucléaire.** Vous avez 10 minutes ou plus avant les retombées. Choisissez le plus possible de pierre, de béton et de terre autour de vous et restez au moins 24 heures. Quand vous pouvez ensuite sortir se trouve dans [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
+- **Arme nucléaire.** Vous avez 10 minutes ou plus avant les retombées. Choisissez le plus possible de pierre, de béton et de terre autour de vous et restez au moins 24 heures, 2 jours entiers sans message. Quand vous pouvez ensuite sortir se trouve dans [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
 - **Accident dans une centrale nucléaire.** Le rez-de-chaussée convient ; ici, les fenêtres fermées et la ventilation coupée comptent le plus. Voyez [Accident nucléaire](/fr/app/gids/nucleair-schuilen-en-straling/).
 - **Partir plus tôt** uniquement en cas d'incendie, de fuite de gaz, d'effondrement ou de blessure grave.
 
@@ -134,7 +134,7 @@ Source : [Centre de crise National : Rejet de substances chimiques](https://cent
 
 - N'allez pas dans un grenier sans fenêtre de toit : vous y seriez pris au piège.
 - Ne marchez pas, ne nagez pas et ne roulez pas dans l'eau qui coule. Même peu profonde, elle vous renverse, et des plaques d'égout peuvent manquer.
-- Si votre voiture est bloquée et que l'eau monte, grimpez par la fenêtre sur le toit.
+- Si votre voiture est bloquée dans l'eau qui coule et que l'eau monte, grimpez par la fenêtre sur le toit.
 - Ne touchez pas d'appareils électriques si vous êtes mouillé ou dans l'eau.
 
 Plus de détails dans [Inondation](/fr/app/wat-nu/overstroming/).

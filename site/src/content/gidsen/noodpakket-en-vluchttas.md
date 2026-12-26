@@ -72,7 +72,7 @@ Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-j
 
 | Groep | Wat |
 | --- | --- |
-| Drinken en eten | een liter water, een lege fles om bij te vullen, koeken, noten of repen |
+| Drinken en eten | 1,5 liter water, een lege fles om bij te vullen, koeken, noten of repen |
 | Warm en droog | reservekleding, 2 paar sokken, regenkledij, muts, deken of slaapzak |
 | Gezondheid | geneesmiddelen voor minstens 3 dagen, liefst een week, met de lijst erbij; verband, pleisters, kompressen, schaar, pincet, ontsmettingsmiddel |
 | Hygiëne | toiletpapier, zeep, tandenborstel, maandverband, 3 vuilniszakken |

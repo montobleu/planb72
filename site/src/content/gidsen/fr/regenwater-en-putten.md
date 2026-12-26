@@ -37,7 +37,7 @@ L'eau du ciel, d'un puits ou d'un ruisseau n'est pas potable tant que vous ne l'
 | Eau | Sans traitement, bonne pour | Boire |
 | --- | --- | --- |
 | Pluie, directement dans un bac propre | Se laver, nettoyer, toilettes, jardin | Meilleure source de secours. Faites-la bouillir |
-| Pluie d'un toit, d'un tonneau ou d'une citerne | Nettoyer, toilettes, plantes que vous ne mangez pas | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
+| Pluie d'un toit, d'un tonneau ou d'une citerne | Nettoyer, toilettes, plantes, arrosées au pied | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
 | Eau d'un puits contrôlé | Tout, tant que le contrôle était bon | Oui. Pas après une inondation |
 | Eau d'un puits inconnu ou peu profond | Nettoyer, toilettes | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
 | Source, ruisseau, étang | Nettoyer, toilettes | Filtrer et faire bouillir |
@@ -71,11 +71,11 @@ L'eau d'un toit emporte fientes d'oiseaux, poussière et bactéries, et parfois 
 1. **Videz la gouttière** et placez une crapaudine sur la descente.
 2. **Laissez s'écouler la première eau.** C'est la plus sale, surtout après quelques jours secs. Détournez le tuyau du tonneau ou placez d'abord un seau dessous.
 3. **Recueillez dans un tonneau solide** sur un sol plat et ferme. Un tonneau plein de 200 litres pèse plus de 200 kg et ne doit pas pouvoir basculer.
-4. **Couvrez le tonneau** d'un couvercle ou d'un grillage fin. Cela arrête feuilles, animaux, enfants et moustiques. Si ce n'est pas possible, videz le tonneau au moins tous les 10 jours.
+4. **Couvrez le tonneau** d'un couvercle ou d'un grillage fin. Cela arrête feuilles, animaux, enfants et moustiques. Si ce n'est pas possible, videz le tonneau au moins chaque semaine.
 5. Prélevez par un robinet, quelques centimètres au-dessus du fond. Le dépôt reste ainsi en place.
 6. Videz le tonneau et les tuyaux avant le gel.
 
-Si vous mangez les légumes crus, arrosez-les avec de l'eau potable et non avec l'eau du toit.
+Si vous mangez les légumes crus, arrosez-les de préférence avec de l'eau potable. S'il ne vous en reste pas assez, arrosez avec l'eau du toit au pied et non sur les feuilles. Lavez-les à l'eau potable avant de les manger.
 
 Source : [CDC: Collecting Rainwater and Your Health](https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html) · [VMM : Mon eau de pluie sent mauvais et est colorée](https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen) · [Vlaanderen.be : Raccorder l'eau de pluie en toute sécurité](https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten)
 
@@ -143,7 +143,7 @@ L'eau d'un puits peut être contaminée sans que vous le voyiez, le sentiez ou l
 2. Coupez le courant de la pompe et ne la touchez pas si elle est mouillée.
 3. N'entrez pas dans la chambre du puits : du gaz peut s'y trouver.
 4. Faites vérifier la pompe et désinfecter le puits par un professionnel.
-5. Faites bouillir l'eau jusqu'à ce qu'un contrôle la déclare bonne. Si elle sent le carburant, ne l'utilisez pas.
+5. Ne buvez l'eau que lorsqu'un contrôle la déclare bonne, même après la désinfection. La faire bouillir ne suffit pas : le carburant et les produits chimiques y restent.
 
 **En cas de panne de courant**, une pompe électrique ne marche pas. Gardez donc toujours quelques jours d'eau potable, même si vous avez votre propre puits.
 

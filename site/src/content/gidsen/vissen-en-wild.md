@@ -153,7 +153,7 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 
 - **Gaar wild tot in de kern boven 80 °C.** Zonder thermometer: geen roze vlees, helder vocht en vlees dat van het bot loskomt. Stoven of koken is het zekerst en je drinkt het kookvocht mee.
 - Eet het dezelfde dag. Restjes die 2 uur of langer niet gekoeld waren, gooi je weg.
-- **Meer dan je op krijgt?** Gaar alles meteen en deel met de buren. In vriesweer kan je vlees buiten laten bevriezen in een dichte bak. Dat bewaart, maar doodt geen ziektekiemen.
+- **Meer dan je op krijgt?** Gaar alles meteen en deel met de buren. In vriesweer koel je het met flessen water die je buiten liet bevriezen. Dat bewaart, maar doodt geen ziektekiemen.
 - **Rauw vlees drogen, koud roken of zouten is niet veilig.** Hoe je vlees wel droogt, met eerst verhitten, staat in [Voedsel bewaren zonder stroom](/app/gids/voedsel-bewaren/).
 - Vlees van everzwijn of zieke dieren maak je op geen enkele manier van bewaren veilig.
 - Ruikt vlees zuur, voelt het plakkerig of zit er schimmel op, gooi het dan weg.

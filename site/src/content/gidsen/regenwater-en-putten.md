@@ -35,7 +35,7 @@ Water uit de lucht, een put of een beek is geen drinkwater tot je het behandeld 
 | Water | Zonder behandeling goed voor | Drinken |
 | --- | --- | --- |
 | Regen, rechtstreeks in een schone bak | Wassen, schoonmaken, toilet, tuin | Beste noodbron. Kook het |
-| Regen van een dak, uit ton of regenput | Schoonmaken, toilet, planten die je niet eet | Alleen als er niets anders is: filteren en koken |
+| Regen van een dak, uit ton of regenput | Schoonmaken, toilet, planten, aan de voet gegoten | Alleen als er niets anders is: filteren en koken |
 | Water uit een gecontroleerde put | Alles, zolang de controle in orde was | Ja. Na een overstroming niet |
 | Water uit een onbekende of ondiepe put | Schoonmaken, toilet | Alleen als er niets anders is: filteren en koken |
 | Bron, beek, vijver | Schoonmaken, toilet | Filteren en koken |
@@ -69,11 +69,11 @@ Water van een dak neemt vogelpoep, stof en bacteriën mee, en soms lood, koper o
 1. **Maak de goot leeg** en zet een bladvang op de afvoer.
 2. **Laat het eerste water weglopen.** Dat is het vuilst, zeker na een paar droge dagen. Draai de pijp weg van de ton of zet er eerst een emmer onder.
 3. **Vang op in een stevige ton** op een vlakke, vaste ondergrond. Een volle ton van 200 liter weegt meer dan 200 kg en mag niet kunnen kantelen.
-4. **Dek de ton af** met een deksel of fijn gaas. Dat houdt bladeren, dieren en kinderen eruit en muggen weg. Kan dat niet, maak de ton dan minstens om de 10 dagen leeg.
+4. **Dek de ton af** met een deksel of fijn gaas. Dat houdt bladeren, dieren en kinderen eruit en muggen weg. Kan dat niet, maak de ton dan minstens elke week leeg.
 5. Tap af met een kraantje, een paar centimeter boven de bodem. Zo blijft het bezinksel liggen.
 6. Maak ton en slangen leeg voor het vriest.
 
-Eet je de groenten rauw, geef ze dan drinkbaar water en geen water van het dak.
+Eet je de groenten rauw, geef ze dan liefst drinkbaar water. Heb je dat niet over, giet dan met water van het dak aan de voet en niet op het blad. Was ze voor het eten met drinkbaar water.
 
 Bron: [CDC: Collecting Rainwater and Your Health](https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html) · [VMM: Mijn regenwater stinkt en heeft een kleurtje](https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen) · [Vlaanderen.be: Regenwater veilig aansluiten](https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten)
 
@@ -141,7 +141,7 @@ Putwater kan besmet zijn zonder dat je het ziet, ruikt of proeft.
 2. Schakel de stroom naar de pomp uit en raak ze niet aan als ze nat is.
 3. Ga niet in de putkamer: er kan gas hangen.
 4. Laat een vakman de pomp nakijken en de put ontsmetten.
-5. Kook het water tot een controle zegt dat het goed is. Ruikt het naar brandstof, gebruik het dan niet.
+5. Drink het water pas als een controle zegt dat het goed is, ook na het ontsmetten. Koken volstaat niet: brandstof en chemische stoffen gaan er niet uit.
 
 **Valt de stroom uit**, dan werkt een elektrische pomp niet. Bewaar daarom altijd enkele dagen drinkwater, ook als je een eigen put hebt.
 

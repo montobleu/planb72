@@ -91,7 +91,7 @@ Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-su
 - Dauw: bind doeken of plukjes fijn gras rond je enkels en wandel voor zonsopgang door bedauwd gras. Wring het water uit in een recipiënt.
 - Water verzamelt zich soms in boomvorken of rotsspleten.
 - Grazende dieren (ook herten) wijzen beter de weg naar water dan roofdieren. Bijen gaan zelden verder dan ongeveer zes kilometer (vier mijl) van hun nest en hebben meestal water binnen die afstand.
-- Regenwater dat je in propere recipiënten opvangt, is meestal veilig. Water uit meren, vijvers, moerassen, bronnen en beken moet je zuiveren, zeker in de buurt van bewoning.
+- Regenwater dat je rechtstreeks in propere recipiënten opvangt, is de beste noodbron. Kook het voor je het drinkt. Water uit meren, vijvers, moerassen, bronnen en beken moet je altijd zuiveren, zeker in de buurt van bewoning.
 
 **Drink nooit**: zeewater, urine of alcohol.
 
@@ -126,7 +126,7 @@ Na de eerste nacht zijn het kleine dingen die je uitschakelen: natte voeten, een
 3. **Voor het donker.** Was en droog je voeten, kijk ze na op blaren en trek droge sokken aan. Leg voor elke nacht nieuw droog materiaal op je bed.
 4. **Elke dag.** Poets je tanden, desnoods met een schone doek rond je vinger. Was je handen voor je eten of drinkwater aanraakt. Controleer je huid op teken.
 
-**Toilet.** Graaf een kuiltje, minstens 60 meter van water en weg van je slaapplek, en dek het af. Haal drinkwater stroomopwaarts van je kamp.
+**Toilet.** Graaf een kuiltje, minstens 30 meter, liefst 60 meter van water en weg van je slaapplek, en dek het af. Haal drinkwater stroomopwaarts van je kamp.
 
 Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 

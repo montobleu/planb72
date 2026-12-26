@@ -29,6 +29,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 ---
 
 ## Herkennen
@@ -51,7 +53,7 @@ Bron: [Gezondheid en Wetenschap: Reanimatie](https://www.gezondheidenwetenschap.
 1. Zorg voor veiligheid. Controleer het bewustzijn: spreek luid aan en schud zacht aan de schouders.
 2. Roep om hulp. Duid iemand aan.
 3. Open de luchtweg: kantel het hoofd achterover en til de kin op. Kijk, luister en voel maximaal 10 seconden of de persoon normaal ademt.
-4. Bel 112 of laat bellen, met de telefoon op luidspreker. Werkt de verbinding en heeft niemand eerstehulpkennis, dan geeft de operator telefonische instructies. Lukt bellen niet, stuur dan iemand om hulp (zie Bel 112 als). Ben je alleen zonder werkende telefoon en moet je het slachtoffer verlaten om hulp te alarmeren: ga dan eerst hulp alarmeren, kom terug en begin daarna te reanimeren.
+4. Bel 112 of laat bellen, met de telefoon op luidspreker. Werkt de verbinding en heeft niemand eerstehulpkennis, dan geeft de operator telefonische instructies. Lukt bellen niet, stuur dan iemand om hulp (zie Bel 112 als). Ben je alleen zonder werkende telefoon en moet je het slachtoffer verlaten om hulp te alarmeren: ga dan eerst hulp alarmeren, kom terug en begin daarna te reanimeren. Na verdrinking reanimeer je ook een volwassene eerst 1 minuut, te beginnen met 5 beademingen.
 5. Laat iemand een AED halen als er een in de buurt is. Een AED zit in een groene kast of verpakking. Ben je alleen, verlaat het slachtoffer dan niet, tenzij de AED vlakbij en zichtbaar is.
 6. Leg je handen in het midden van de borstkas, op de onderste helft van het borstbeen. Leg je sterkste hand tegen het borstbeen en de andere erbovenop. Haak de vingers in elkaar.
 7. Geef 30 borstcompressies. Druk ongeveer 5 cm diep, niet meer dan 6 cm. Druk 100 tot 120 keer per minuut. Laat de borstkas na elke compressie volledig terugveren en steun er niet op.
@@ -118,10 +120,10 @@ Bel met de luidspreker aan en blijf intussen reanimeren. Werkt de verbinding, da
 
 - Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Stuur iemand anders om een AED. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Zijn jullie met twee: de ene reanimeert, de andere gaat hulp halen en brengt een AED mee als dat kan.
-- Ben je alleen zonder telefoon: bij een volwassene haal je eerst hulp en begin je dan te reanimeren; bij een kind reanimeer je eerst 1 minuut en ga je dan hulp halen.
+- Ben je alleen zonder telefoon: bij een volwassene haal je eerst hulp en begin je dan te reanimeren; bij een kind reanimeer je eerst 1 minuut en ga je dan hulp halen. Na verdrinking reanimeer je ook een volwassene eerst 1 minuut, te beginnen met 5 beademingen.
 - Ben je alleen, ga dan geen AED halen, tenzij hij vlakbij en zichtbaar is. Begin te reanimeren.
 
-Bron: [Gezondheid en Wetenschap: Reanimatie](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
+Bron: [Gezondheid en Wetenschap: Reanimatie](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Niet doen
 

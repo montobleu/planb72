@@ -72,15 +72,15 @@ Anything that burns can give off carbon monoxide (CO). You cannot see or smell i
 | Gas or spirit stove approved for indoor use | indoors, with a window open | everything |
 | Fondue set with gel fuel | indoors, with ventilation | bringing small amounts to the boil |
 | Wood-burning stove or open fireplace with a chimney in good condition | indoors | cooking and heating up |
-| Camping stove with gas cartridge, spirit stove for outdoor use | outdoors only | everything |
-| Gas or charcoal barbecue | outdoors only | everything |
-| Wood fire, home-made wood stove | outdoors only | everything |
+| Camping stove with gas cartridge, spirit stove for outdoor use | outdoors only, not on a balcony | everything |
+| Gas or charcoal barbecue | outdoors only, not on a balcony | everything |
+| Wood fire, home-made wood stove | outdoors only, not on a balcony | everything |
 | Hay box | indoors | cooking without fire, after boiling |
 | Solar cooker | outdoors, in strong sun | slow cooking |
 | Tealight | indoors | warming up |
 
 - Outdoors really means outdoors: at least 6 metres from windows, and not in a garage, under a carport, in a garden shed or in a tent. Opening a window, door or garage door is not enough.
-- Do not burn charcoal or wood on a balcony. If you live in a flat, cook downstairs in the open air, preferably together with the neighbours.
+- On a balcony, do not use a barbecue, camping stove or fire, not even one on gas: the fumes drift into your home and your neighbours'. Do not bring a camping stove indoors either. Cook downstairs together with neighbours, at least 6 metres from the building, use an appliance made for indoor use inside, or eat cold food.
 - Never bring a barbecue indoors, not even for heating or to let it burn out. Smouldering coals give off a lot of CO, even hours after cooking.
 - Never heat your home with a gas hob, oven or camping stove.
 - Hang a battery-powered CO alarm wherever you burn something indoors. Never leave a fire unattended and do not go to sleep before it is out.
@@ -156,7 +156,7 @@ Source: [Health Canada: Barbecue safety](https://www.canada.ca/en/health-canada/
 3. Put it out with the burner's lid.
 4. **Never refill while the burner is lit or warm.** Wait until you can hold it in your hand. The vapour can catch fire, right into the bottle. Never pour straight from the large bottle into the burner, but from a small bottle.
 
-Camping stoves that run on spirits are made for outdoor use. If you really have to use one indoors, then only in a large room with a window open, never in a small space.
+Camping stoves that run on spirits are made for outdoor use. Indoors is only allowed if the stove is expressly approved for it, in a large room with a window open, never in a small space.
 
 **Gel fuel.** You can use a fondue set with gel fuel in the living room. It is enough for baby food, soup, a hot drink, noodles or a small pan of pasta. If you do not have a fondue set, put the tin of gel in an empty cooking pan, lay an oven rack over it and put your small pan on top. Bricks or empty food tins can also serve as a support, if it is stable. Put it out with the lid and close it properly afterwards, or the gel will dry out.
 

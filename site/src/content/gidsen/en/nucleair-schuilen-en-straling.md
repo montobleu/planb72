@@ -107,7 +107,7 @@ Source: [Nuclear risk: Sheltering, the best protection](https://nuclearrisk.be/e
 
 1. Stay indoors for at least 24 hours.
 2. Meanwhile try the radio every hour, including a foreign station. Shout or write to neighbours through the closed window.
-3. After that, stay in longer if you have water and food. As a rule sheltering lasts no longer than two days.
+3. After that, stay in longer if you have water and food. After an accident at a power plant, sheltering as a rule lasts no longer than two days. After a nuclear weapon you stay indoors longer: then follow the day-by-day schedule in [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
 4. If you still know nothing, let 1 adult go out briefly to ask: neighbours, the fire service, the police or the town hall. Not a child and not a pregnant woman.
 5. For that trip put on boots, a coat with a hood and gloves. Tie a cloth or mask over mouth and nose. Touch as little as possible.
 6. Take everything off at the door, put it in a bag and wash.
@@ -164,7 +164,7 @@ Do not leave on your own initiative: anyone on the road during the cloud is expo
 
 1. Shut off water, gas and electricity and lock the door.
 2. Take papers, medicines, water, food, warm clothes and things for children.
-3. Hang a red cloth where it can be seen on the front door. That tells the emergency services that nobody is left.
+3. Hang a red cloth where it can be seen on the front door. That tells the emergency services that nobody is left. In any other emergency, do not hang a red cloth on the door: neighbours may read it as a call for help.
 4. If the car was outside, open the door with a cloth. Keep windows closed and ventilation off.
 5. Follow the route indicated. More in [Evacuating](/en/app/gids/evacuatie/).
 

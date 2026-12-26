@@ -48,6 +48,8 @@ bronnen:
     url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
   - naam: "Britse overheid: Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Ready.gov: Safety Skills"
+    url: "https://www.ready.gov/safety-skills"
   - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
     url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis"
 ---
@@ -58,8 +60,8 @@ Duurt het langer dan een halve dag, volg dan de gids [Zonder stroom en internet:
 
 **Eerst nagaan: jouw woning of de straat?** Hebben de buren nog licht, dan ligt het aan je eigen installatie.
 
-1. Zet de hoofdschakelaar uit, daarna de verliesstroomschakelaar en de zekeringen.
-2. Zet ze in dezelfde volgorde weer aan.
+1. Zet eerst de zekeringen (automaten) uit, dan de verliesstroomschakelaar en daarna de hoofdschakelaar.
+2. Zet alles in omgekeerde volgorde weer aan: hoofdschakelaar, verliesstroomschakelaar, dan de zekeringen één voor één.
 3. Valt er weer iets uit, laat die kring dan uit en trek alle stekkers op die kring uit. Zo hou je de rest van het huis in gebruik.
 
 **Is de hele straat donker,** dan valt meer weg dan het licht:
@@ -71,7 +73,7 @@ Duurt het langer dan een halve dag, volg dan de gids [Zonder stroom en internet:
 - **Betalen en tanken.** Kassa's, geldautomaten en tankpompen staan stil.
 - **Deuren en liften.** Zoek de handbediening van de garagepoort nu je nog licht hebt.
 
-Bron: [Nationaal Crisiscentrum: verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+Bron: [Nationaal Crisiscentrum: verstoring van elektriciteit](https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: stroom- en communicatie-uitval](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Duitse Bondsdag (TAB): gevolgen van een lange, grootschalige stroomuitval](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
 
 ## Eerste uren
 
@@ -96,7 +98,7 @@ Bron: [Nationaal Crisiscentrum: brochure OFF/ON bij elektriciteitsschaarste](htt
 |---|---|
 | Vlees, vis, melk, eieren, gesneden groenten en restjes, 4 uur of langer zonder koeling | weggooien |
 | Diepvriesvoedsel met ijskristallen, of 4 °C of kouder | klaarmaken of opnieuw invriezen |
-| Diepvriesvoedsel dat warmer werd | weggooien |
+| Diepvriesvoedsel dat warmer werd | weggooien, behalve brood, fruit en harde kaas |
 | Vreemde geur, kleur of structuur, of twijfel | weggooien, nooit proeven |
 
 **Generator**
@@ -112,7 +114,7 @@ Bron: [Nationaal Crisiscentrum: brochure OFF/ON bij elektriciteitsschaarste](htt
 
 ## Langer dan drie dagen
 
-- **Verdeel je stroom.** Eerst medische toestellen, dan radio, dan 1 lamp per avond, dan pas telefoons. Met de [energieplanner](/app/energie/) zie je hoeveel uur je batterijen meegaan.
+- **Verdeel je stroom.** Eerst medische toestellen, dan één lamp om veilig te lopen, dan de radio op vaste uren, dan pas telefoons. Met de [energieplanner](/app/energie/) zie je hoeveel uur je batterijen meegaan.
 - **Vind stroom.** Een auto, een powerbank met zonnepaneel, een draagbare batterij: zie [Licht en energie](/app/gids/licht-en-energie/). Heb je zonnepanelen op het dak, dan werken die meestal niet zonder net. Uitzonderingen staan in [Zonnepanelen en batterijen](/app/gids/zonnepanelen-en-batterijen/).
 - **Leef met de zon.** Koken, afwassen, herstellen en toiletemmer legen doe je bij daglicht.
 - **Spaar brandstof.** Eén warme kamer en één kookbeurt per dag voor meerdere gezinnen samen.

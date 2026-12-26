@@ -7,7 +7,7 @@ stappen:
   - "If the road is under water, go to the top floor, never to an attic with no way out."
   - "Take upstairs: water, food, medicines, warm clothes, blankets, torch, radio and phone."
   - "Turn off power and gas if you can reach them without getting wet. Do not touch anything electrical that is wet."
-  - "Fill the bath, buckets and bottles while the tap water is clear."
+  - "Fill bottles first, then buckets and the bath, while the tap water is clear."
   - "Car in the water: belt off, side window open, out at once, small children first."
   - "Hang out a bright cloth and show a light at night. Call 112 if life is in danger, and keep signalling if that fails."
 niet:
@@ -84,7 +84,7 @@ Source: [National Crisis Center: River flooding](https://crisiscenter.be/en/risk
 
 1. People and animals first. Then water, food, medicines, warm dry clothes, blankets, torch, radio, phone and papers.
 2. Switch off the power and turn off the gas, only if you can reach them without getting wet. If sockets or the fuse box are in the water, do not enter that room any more.
-3. Upstairs, fill the bath, buckets and bottles while the tap water still runs clear.
+3. Upstairs, fill bottles first, then buckets and the bath, while the tap water still runs clear.
 4. Have tools ready to get out through a window or skylight. Never crawl into an attic with no way out.
 5. Dry everyone off and keep them warm. Being wet quickly leads to hypothermia: see [Hypothermia and frostbite](/en/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 6. Hang a bright cloth from the window. At night use a torch and a whistle: see [Signals and emergency codes](/en/app/gids/signalen-en-noodcodes/). Call 112 if life is in danger. If that fails, keep signalling.
@@ -128,7 +128,7 @@ Source: [VNA (Netherlands): vehicle in the water](https://www.vna-lease.nl/uploa
 
 ## First days
 
-- **Drinking.** Drink 3 litres per person per day from your supply. Floodwater can contain manure, heating oil and chemicals: boiling does not remove them. Do not drink it. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
+- **Drinking.** Allow 3 litres per person per day from your supply, for drinking and cooking. Floodwater can contain manure, heating oil and chemicals: boiling does not remove them. Do not drink it. See [Drinking water: storing, finding and purifying](/en/app/gids/water/).
 - **Eating.** First eat what needs no refrigeration. Throw away everything that got wet, including cardboard and jars with screw lids. You can keep an undamaged tin: take off the label, wash it with soap and disinfect it or boil it for 2 minutes.
 - **Toilet.** Do not flush if the sewer is backing up. Use a bucket with a bag: see [Hygiene and sanitation without tap water](/en/app/gids/hygiene-en-sanitair/).
 - **Hands and wounds.** Wash your hands with clean water and soap. Keep wounds out of the water and cover them: see [Wound care, infection and tetanus](/en/app/eerste-hulp/17-wondverzorging-en-infectie/).

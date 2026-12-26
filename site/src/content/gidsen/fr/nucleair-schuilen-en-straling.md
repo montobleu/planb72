@@ -107,7 +107,7 @@ Source : [Risque nucléaire : Se mettre à l'abri, la meilleure protection](http
 
 1. Restez à l'intérieur au moins 24 heures.
 2. Essayez entre-temps la radio toutes les heures, aussi une station étrangère. Criez ou écrivez aux voisins par la fenêtre fermée.
-3. Restez ensuite encore à l'intérieur si vous avez de l'eau et de la nourriture. En règle générale, la mise à l'abri ne dure pas plus de deux jours.
+3. Restez ensuite encore à l'intérieur si vous avez de l'eau et de la nourriture. Après un accident dans une centrale, la mise à l'abri ne dure en règle générale pas plus de deux jours. Après une arme nucléaire, vous restez plus longtemps à l'intérieur : suivez alors le calendrier dans [Arme nucléaire](/fr/app/gids/kernwapen-en-radiologisch/).
 4. Si vous ne savez toujours rien, laissez 1 adulte sortir brièvement pour demander : aux voisins, aux pompiers, à la police ou à la maison communale. Pas un enfant ni une femme enceinte.
 5. Pour cette sortie, mettez des bottes, un manteau à capuche et des gants. Couvrez la bouche et le nez d'un linge ou d'un masque. Touchez le moins possible.
 6. Retirez tout près de la porte, mettez-le dans un sac et lavez-vous.
@@ -164,7 +164,7 @@ Ne partez pas de votre propre initiative : qui est en route pendant le nuage re�
 
 1. Coupez l'eau, le gaz et l'électricité et fermez la porte à clé.
 2. Prenez papiers, médicaments, eau, nourriture, vêtements chauds et affaires des enfants.
-3. Accrochez un linge rouge bien visible à la porte d'entrée. Les secours savent ainsi qu'il n'y a plus personne.
+3. Accrochez un linge rouge bien visible à la porte d'entrée. Les secours savent ainsi qu'il n'y a plus personne. Dans une autre urgence, n'accrochez pas de linge rouge à la porte : des voisins peuvent y voir un appel à l'aide.
 4. Si la voiture était dehors, ouvrez la portière avec un linge. Gardez les fenêtres fermées et la ventilation coupée.
 5. Suivez l'itinéraire indiqué. Plus de détails dans [Évacuer](/fr/app/gids/evacuatie/).
 

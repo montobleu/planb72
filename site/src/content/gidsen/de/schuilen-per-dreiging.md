@@ -73,7 +73,7 @@ Suchen Sie Ihre Gefahr in der Tabelle und gehen Sie. Den Rest lesen Sie drinnen.
 | Was passiert | Gehen Sie | Niemals | Wie lange |
 |---|---|---|---|
 | Luftalarm, Bomben, Drohnen | Keller, Tiefgarage, U-Bahn. Sonst ein Flur mit zwei Wänden bis nach draußen | Fenster, oberstes Stockwerk, Auto | Bis zum Ende des Alarms, sonst mindestens 10 Minuten nach dem letzten Einschlag |
-| Kernexplosion | Keller oder Mitte eines großen Steingebäudes, innerhalb von 10 Minuten | Draußen, Auto, unter dem Dach | Mindestens 24 Stunden |
+| Kernexplosion | Keller oder Mitte eines großen Steingebäudes, innerhalb von 10 Minuten | Draußen, Auto, unter dem Dach | Mindestens 24 Stunden, ohne Meldung 2 volle Tage |
 | Unfall in einem Kernkraftwerk | Mitte des Erdgeschosses, alles geschlossen | Draußen, an Fenstern | Im Prinzip höchstens 24 Stunden |
 | Chemische Wolke | Innenraum im Erdgeschoss oder höher, Ritzen dicht | Keller, Senken | Meist einige Stunden |
 | Überschwemmung | Nach oben: höheres Stockwerk, höheres Gelände | Keller, Tiefgarage, Unterführung, geschlossener Dachboden | Bis das Wasser weg ist |
@@ -109,7 +109,7 @@ Quelle: [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorg
 
 ## Strahlung
 
-- **Kernwaffe.** Sie haben 10 Minuten oder mehr, bis der Fallout fällt. Wählen Sie möglichst viel Stein, Beton und Erde um sich herum und bleiben Sie mindestens 24 Stunden. Wann Sie danach hinauskönnen, steht in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
+- **Kernwaffe.** Sie haben 10 Minuten oder mehr, bis der Fallout fällt. Wählen Sie möglichst viel Stein, Beton und Erde um sich herum und bleiben Sie mindestens 24 Stunden, ohne Meldung 2 volle Tage. Wann Sie danach hinauskönnen, steht in [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
 - **Unfall in einem Kernkraftwerk.** Das Erdgeschoss ist gut, die geschlossenen Fenster und die ausgeschaltete Lüftung sind hier am wichtigsten. Siehe [Nuklearer Unfall](/de/app/gids/nucleair-schuilen-en-straling/).
 - **Früher weg** nur bei Brand, Gasleck, Einsturz oder einer schweren Verletzung.
 
@@ -134,7 +134,7 @@ Quelle: [Nationales Krisenzentrum: Freisetzung chemischer Stoffe](https://krisen
 
 - Gehen Sie nicht auf einen Dachboden ohne Dachfenster: Dort werden Sie eingeschlossen.
 - Gehen, schwimmen oder fahren Sie nicht durch strömendes Wasser. Auch niedriges Wasser reißt Sie um, und Kanaldeckel können fehlen.
-- Sitzt Ihr Auto fest und steigt das Wasser, klettern Sie durch das Fenster auf das Dach.
+- Sitzt Ihr Auto in strömendem Wasser fest und steigt es, klettern Sie durch das Fenster auf das Dach.
 - Berühren Sie keine Elektrogeräte, wenn Sie nass sind oder im Wasser stehen.
 
 Mehr in [Überschwemmung](/de/app/wat-nu/overstroming/).

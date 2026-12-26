@@ -62,6 +62,8 @@ bronnen:
     url: "https://112.be/nl/kids"
   - naam: "Jeugd Rode Kruis: poster Een ongeval! Wat nu? (4 v's van eerste hulp)"
     url: "https://jeugd.rodekruis.be/storage/jrk/2026-034-jrk-poster-didactisch-materiaal-4-stappen-hr.pdf"
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 ---
 
 Bij levensgevaar probeer je altijd eerst te bellen: 112 voor ziekenwagen en brandweer, 101 voor de politie. Lukt dat niet, dan haal je de hulp zelf. Een stroomuitval op zich is geen noodgeval.
@@ -140,13 +142,13 @@ Bron: [Rode Kruis-Vlaanderen: lespakket 112 bellen (handleiding)](https://www.ro
 ## Je bent alleen met het slachtoffer
 
 - **Ademt normaal, maar is er slecht aan toe:** help eerst zo goed mogelijk, leg wie bewusteloos is maar normaal ademt op de zij, en ga dan hulp zoeken.
-- **Een volwassene reageert niet en ademt niet normaal, en je hebt geen telefoon:** haal eerst hulp en begin daarna te reanimeren.
+- **Een volwassene reageert niet en ademt niet normaal, en je hebt geen telefoon:** haal eerst hulp en begin daarna te reanimeren. Na verdrinking reanimeer je ook een volwassene eerst 1 minuut, te beginnen met 5 beademingen.
 - **Een kind reageert niet en ademt niet normaal:** reanimeer eerst 1 minuut en ga dan hulp halen.
 - Laat het slachtoffer alleen als er geen andere mogelijkheid is. Laat een briefje achter: "Ik haal hulp, terug om 15 uur."
 
 Alle stappen staan bij [eerste hulp](/app/eerste-hulp/). Een ritme om op te drukken geeft de [metronoom](/app/metronoom/).
 
-Bron: [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hoe moet je reanimeren?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren)
+Bron: [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [IFRC: International first aid, resuscitation, and education guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Hoe moet je reanimeren?](https://www.gezondheidenwetenschap.be/eerste-hulp/hoe-moet-je-reanimeren) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Maak je huis vindbaar
 

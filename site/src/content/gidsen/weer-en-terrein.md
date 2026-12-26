@@ -94,7 +94,7 @@ Bron: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details/m
 
 - **Donder** hoor je zelden verder dan 10 km.
 - **Een sissend geluid** wijst op onmiddellijk bliksemgevaar: neem meteen de veiligheidshouding aan.
-- **10-secondenregel**: tel de seconden tussen flits en donder en deel door drie voor de afstand in km. Tel je 10 seconden of minder, dan is de bui gevaarlijk dichtbij: zoek een veilige schuilplaats.
+- **10-secondenregel**: tel de seconden tussen flits en donder en deel door drie voor de afstand in km. Hoor je donder, zoek dan een veilige schuilplaats. Bij 10 seconden of minder moet je er al in zitten.
 
 - Schuil in een stevig gebouw of een dichte auto met metalen dak. Een tent, carport of afdak beschermt niet.
 - **Wacht 30 minuten na de laatste donder** voor je weer naar buiten gaat. Tel opnieuw vanaf nul bij elke nieuwe donder.

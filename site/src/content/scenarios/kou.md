@@ -6,7 +6,7 @@ stappen:
   - "Breng iedereen in één kleine kamer samen, deuren dicht, dekens voor de ramen en tapijten op de vloer."
   - "Trek droge lagen aan, met muts, wanten en warme sokken. Eet en drink regelmatig iets warms."
   - "Verwarm nooit met een gasfornuis, oven of barbecue. Zorg bij elke kachel voor verse lucht en een CO-melder."
-  - "Vul water in flessen en emmers. Laat de leidingen leeglopen voor het binnen 0 °C wordt."
+  - "Vul water in flessen en emmers. Laat de leidingen leeglopen zodra het in een ruimte met leidingen naar 5 °C zakt."
   - "Slaap dicht bij elkaar, met een dikke laag onder je, en doof elke vlam."
   - "Ga elke dag kijken bij ouderen, zieken en gezinnen met een baby. Haal ze naar de warmste kamer in de buurt."
   - "Stopt iemand met rillen of raakt die verward, warm die persoon dan meteen op en bel 112. Lukt dat niet, haal hulp in de buurt (zie Noodnummers, Als bellen niet lukt)."

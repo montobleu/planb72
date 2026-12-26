@@ -37,7 +37,7 @@ Water from the sky, a well or a stream is not drinking water until you have trea
 | Water | Untreated, good for | Drinking |
 | --- | --- | --- |
 | Rain, straight into a clean container | Washing, cleaning, toilet, garden | Best emergency source. Boil it |
-| Rain from a roof, from a barrel or tank | Cleaning, toilet, plants you do not eat | Only if there is nothing else: filter and boil |
+| Rain from a roof, from a barrel or tank | Cleaning, toilet, plants, watered at the base | Only if there is nothing else: filter and boil |
 | Water from a tested well | Everything, as long as the test was fine | Yes. Not after a flood |
 | Water from an unknown or shallow well | Cleaning, toilet | Only if there is nothing else: filter and boil |
 | Spring, stream, pond | Cleaning, toilet | Filter and boil |
@@ -71,11 +71,11 @@ Water from a roof carries bird droppings, dust and bacteria, and sometimes lead,
 1. **Empty the gutter** and put a leaf guard on the outlet.
 2. **Let the first water run away.** It is the dirtiest, especially after a few dry days. Turn the pipe away from the barrel or put a bucket under it first.
 3. **Collect in a sturdy barrel** on flat, firm ground. A full barrel of 200 litres weighs more than 200 kg and must not be able to tip over.
-4. **Cover the barrel** with a lid or fine mesh. That keeps out leaves, animals, children and mosquitoes. If you cannot, empty the barrel at least every 10 days.
+4. **Cover the barrel** with a lid or fine mesh. That keeps out leaves, animals, children and mosquitoes. If you cannot, empty the barrel at least every week.
 5. Draw water from a tap a few centimetres above the bottom. That leaves the sediment where it is.
 6. Empty the barrel and hoses before it freezes.
 
-If you eat the vegetables raw, water them with drinkable water and not with water from the roof.
+If you eat the vegetables raw, preferably water them with drinkable water. If you have none to spare, use water from the roof at the base and not on the leaves. Wash them with drinkable water before eating.
 
 Source: [CDC: Collecting Rainwater and Your Health](https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html) · [VMM: My rainwater smells and is discoloured](https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen) · [Vlaanderen.be: Connecting rainwater safely](https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten)
 
@@ -143,7 +143,7 @@ Well water can be contaminated without you seeing, smelling or tasting it.
 2. Switch off the power to the pump and do not touch it if it is wet.
 3. Do not enter the well pit: there may be gas in it.
 4. Have a professional check the pump and disinfect the well.
-5. Boil the water until a test says it is good. If it smells of fuel, do not use it.
+5. Drink the water only once a test says it is good, even after disinfection. Boiling is not enough: fuel and chemicals stay in it.
 
 **If the power fails**, an electric pump does not work. So always keep a few days of drinking water, even if you have your own well.
 

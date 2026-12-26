@@ -93,7 +93,7 @@ Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 - Dew: tie cloths or tufts of fine grass around your ankles and walk through dewy grass before sunrise. Wring the water out into a container.
 - Water sometimes collects in tree forks or rock crevices.
 - Grazing animals (including deer) are a better guide to water than predators. Bees rarely go further than about six kilometres (four miles) from their nest and usually have water within that distance.
-- Rainwater that you collect in clean containers is usually safe. Water from lakes, ponds, marshes, springs and streams must be purified, especially near human settlements.
+- Rainwater that you collect directly in clean containers is the best emergency source. Boil it before you drink it. Water from lakes, ponds, marshes, springs and streams must always be purified, especially near human settlements.
 
 **Never drink**: seawater, urine or alcohol.
 
@@ -128,7 +128,7 @@ After the first night it is small things that put you out of action: wet feet, a
 3. **Before dark.** Wash and dry your feet, check them for blisters and put on dry socks. Add fresh dry material to your bed every night.
 4. **Every day.** Brush your teeth, if necessary with a clean cloth around your finger. Wash your hands before touching food or drinking water. Check your skin for ticks.
 
-**Toilet.** Dig a small hole at least 60 metres from water and away from where you sleep, and cover it. Take drinking water upstream of your camp.
+**Toilet.** Dig a small hole at least 30 metres, preferably 60 metres from water and away from where you sleep, and cover it. Take drinking water upstream of your camp.
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
 

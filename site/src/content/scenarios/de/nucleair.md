@@ -126,7 +126,7 @@ Quelle: [Nuklearrisiko: Häufig gestellte Fragen](https://nuklearrisiko.be/de/fa
 ## Wenn es vorbei ist
 
 - Gehen Sie erst hinaus und öffnen Sie die Fenster erst, wenn die Behörden sagen, dass es sicher ist.
-- Müssen Sie gehen: Stellen Sie Wasser, Gas und Strom ab, nehmen Sie Papiere, Medikamente, Wasser und Essen mit und hängen Sie ein rotes Tuch an die Haustür. So wissen die Rettungsdienste, dass niemand mehr drinnen ist.
+- Müssen Sie gehen: Stellen Sie Wasser, Gas und Strom ab, nehmen Sie Papiere, Medikamente, Wasser und Essen mit und hängen Sie ein rotes Tuch an die Haustür. So wissen die Rettungsdienste, dass niemand mehr drinnen ist. Hängen Sie in einem anderen Notfall kein rotes Tuch an die Tür: Nachbarn können das als Bitte um Hilfe verstehen.
 - Stand das Auto draußen, öffnen Sie die Tür mit einem Tuch und berühren Sie die Außenseite nicht. Fenster zu, Lüftung aus.
 - Kehren Sie erst zurück, wenn die Behörden es sagen.
 

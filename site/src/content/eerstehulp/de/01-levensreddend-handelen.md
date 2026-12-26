@@ -81,7 +81,7 @@ Quelle: [Rode Kruis-Vlaanderen: Vier Schritte der Ersten Hilfe](https://www.rode
 12. Atmet die Person normal, reagiert aber nicht: Bringen Sie sie in die stabile Seitenlage, außer Sie vermuten eine Wirbelsäulenverletzung. Prüfen Sie jede Minute, ob die Atmung normal bleibt (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 13. Leisten Sie weitere Erste Hilfe in dieser Reihenfolge: Halten Sie die Atemwege frei, stillen Sie schwere Blutungen ([Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)), kühlen Sie Brandwunden ([Brandwunden](/de/app/eerste-hulp/07-brandwonden/)), versorgen Sie große Wunden und decken Sie sie ab, versorgen Sie Verletzungen an Knochen, Muskeln und Gelenken ([Knochenbrüche](/de/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)) und versorgen Sie danach die weniger schweren Verletzungen.
 14. Bleiben Sie bei der betroffenen Person. Prüfen Sie regelmäßig erneut Bewusstsein und Atmung, denn der Zustand kann sich plötzlich verschlechtern. Beginnen Sie dann wieder bei Schritt 1 der vier Schritte.
-15. Geben Sie einer Person bei Bewusstsein nichts zu essen oder zu trinken. Erklären Sie, was passiert ist und was noch geschehen wird.
+15. Geben Sie einer Person bei Bewusstsein nichts zu essen oder zu trinken, außer die Seite über die Verletzung sagt es. Erklären Sie, was passiert ist und was noch geschehen wird.
 16. Gibt es mehrere Betroffene: Rufen Sie zuerst 112 an, um das Ausmaß zu melden, und rufen Sie erneut an, sobald Sie mehr wissen. Können Sie nicht anrufen, zählen Sie die Betroffenen und geben Sie diese Zahl der Person mit, die Hilfe holt. Helfen Sie zuerst denen, die Probleme mit der Atmung oder dem Kreislauf haben.
 17. Waschen oder desinfizieren Sie nach der Ersten Hilfe Ihre Hände.
 
@@ -154,7 +154,7 @@ Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwet
 - Fühlen Sie den Puls nicht als einzigen Test auf einen Kreislaufstillstand. Das ist unzuverlässig.
 - Neigen Sie den Kopf nicht nach hinten, wenn Sie eine Wirbelsäulenverletzung vermuten.
 - Prüfen Sie die Atmung nicht länger als 10 Sekunden.
-- Geben Sie nichts zu essen oder zu trinken.
+- Geben Sie nichts zu essen oder zu trinken, außer die Seite über die Verletzung sagt es.
 - Filmen Sie die betroffene Person nicht und versperren Sie den Rettungsdiensten nicht den Weg.
 
 Quelle: [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)

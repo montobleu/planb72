@@ -45,7 +45,7 @@ Source: [Government of Ontario: Emergency Preparedness in High-rise Buildings](h
 
 1. Keep drinking water separate: 3 litres per person per day. See [water](/en/app/gids/water/).
 2. Do not flush the toilet if the drain gurgles or empties slowly, or if water comes out of a toilet or shower lower down. Your flush water then comes up in the flat below. Ask them.
-3. In that case use a bag in the toilet bowl. See [hygiene without tap water](/en/app/gids/hygiene-en-sanitair/). Agree with the building on one place for the sealed bags, outside and not in the rubbish chute.
+3. In that case use a bag in the toilet bowl. See [hygiene without tap water](/en/app/gids/hygiene-en-sanitair/). Agree with the building on one place for the sealed bags, outside or in a locked cellar, and not in the rubbish chute.
 4. If you live on the lowest floor, seal your toilet, shower and drains with a wet cloth in a plastic bag and put something heavy on top.
 5. Do not put wipes, fat or cat litter in the toilet.
 
@@ -66,8 +66,8 @@ Source: [MAX Vandaag: Vast in de lift?](https://www.maxvandaag.nl/sessies/themas
 
 ## Heating, cooking and ventilating
 
-- Do not use a barbecue, fire basket or generator indoors or on the balcony. Carbon monoxide also reaches the neighbours through windows and ducts.
-- Cook once a day, with a few flats together, on an appliance that is allowed indoors, or outside on the ground. See [cooking without electricity](/en/app/gids/koken-zonder-stroom/).
+- Do not use a barbecue, camping stove, fire basket or generator indoors or on the balcony. Carbon monoxide also reaches the neighbours through windows and ducts.
+- Cook once a day, with a few flats together, on an appliance that is allowed indoors, or outside on the ground, at least 6 metres from the building. See [cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 - Mechanical ventilation stops without power. Open the windows twice a day for 10 minutes.
 - Choose one room to live in: on the sunny side, not in a corner of the building and preferably next to or above a flat where people are also living. A flat in the middle of the building stays warm longest. Move into that flat together. See [staying warm without heating](/en/app/gids/warmte-en-koelte/).
 - In hot weather the top floors are the warmest. Close the sun shading by day and look for a cooler place lower in the building.

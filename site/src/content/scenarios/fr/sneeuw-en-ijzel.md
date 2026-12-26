@@ -63,7 +63,7 @@ Source : [Centre de crise National : neige et verglas](https://centredecrise.be/
 1. Restez dans la voiture, sauf si vous voyez un bâtiment tout près. Dans la neige soufflée, on se perd vite.
 2. Allumez les feux de détresse et attachez un tissu de couleur vive à la portière ou à l'antenne.
 3. Dégagez l'échappement, chaque fois avant de démarrer le moteur.
-4. Faites tourner le moteur 10 minutes par heure, avec une vitre entrouverte du côté abrité du vent.
+4. Faites tourner le moteur 10 minutes par heure, avec une vitre entrouverte du côté abrité du vent. Qu'une personne reste éveillée tant que le moteur tourne.
 5. Serrez-vous les uns contre les autres sous une couverture. Bougez doigts, orteils, bras et jambes.
 6. Faites fondre la neige dans une bouteille ou une boîte en métal avant de la boire. Manger de la neige vous refroidit.
 7. La nuit, laissez l'éclairage intérieur allumé pendant que le moteur tourne. Après la chute de neige, ouvrez le capot pour signaler que vous avez besoin d'aide.
@@ -99,9 +99,9 @@ Source : [FEMA: snow load safety](https://www.fema.gov/sites/default/files/2020-
 
 - **Convenez avec les voisins d'une heure fixe** pour frapper les uns chez les autres. Tracez des passages entre les maisons et entretenez-les ensemble.
 - **Un seul trajet pour toute la rue.** Envoyez deux personnes robustes chercher de l'eau, des médicaments et du combustible pour tous.
-- **Fixez un signal** pour ceux qui ont besoin d'aide, comme un tissu rouge à la fenêtre.
+- **Fixez un signal** pour ceux qui ont besoin d'aide : une feuille avec **HELP** à la fenêtre.
 - **Économisez la chaleur.** Une seule pièce, dormir ensemble, chauffer à heures fixes : voir [rester au chaud sans chauffage](/fr/app/gids/warmte-en-koelte/).
-- **Mettez la nourriture du congélateur dehors** dans un bac fermé, à l'abri du soleil et hors de portée des animaux, tant qu'il gèle.
+- **Gardez le congélateur froid avec de la glace.** Laissez geler dehors des bouteilles et des boîtes d'eau et mettez-les dans le congélateur ou la glacière. Ne mettez pas la nourriture elle-même dehors : le soleil peut la dégeler et elle attire les animaux.
 
 Source : [Centre de crise National : un plan dans votre quartier ou association](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-dans-votre-quartier-ou-votre-association) · [Centre de crise National : neige et verglas](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/neige) · [Energimyndigheten : garder la chaleur dans une maison](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049)
 

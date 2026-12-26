@@ -71,7 +71,7 @@ Zoek je dreiging in de tabel en ga. De rest lees je binnen. Eén regel is altijd
 | Wat er gebeurt | Ga naar | Nooit naar | Hoe lang |
 |---|---|---|---|
 | Luchtalarm, bommen, drones | Kelder, ondergrondse parking, metro. Anders een gang met twee muren tot buiten | Ramen, bovenste verdieping, auto | Tot het einde van het alarm, anders minstens 10 minuten na de laatste inslag |
-| Kernontploffing | Kelder of midden van een groot stenen gebouw, binnen 10 minuten | Buiten, auto, onder het dak | Minstens 24 uur |
+| Kernontploffing | Kelder of midden van een groot stenen gebouw, binnen 10 minuten | Buiten, auto, onder het dak | Minstens 24 uur, zonder bericht 2 volle dagen |
 | Ongeval in een kerncentrale | Midden van het gelijkvloers, alles dicht | Buiten, bij ramen | In principe hoogstens 24 uur |
 | Chemische wolk | Binnenkamer op het gelijkvloers of hoger, kieren dicht | Kelder, laagtes | Meestal enkele uren |
 | Overstroming | Omhoog: hogere verdieping, hoger terrein | Kelder, parking, onderdoorgang, gesloten zolder | Tot het water weg is |
@@ -107,7 +107,7 @@ Bron: [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/
 
 ## Straling
 
-- **Kernwapen.** Je hebt 10 minuten of meer voor de neerslag valt. Kies zo veel mogelijk steen, beton en aarde rondom je en blijf minstens 24 uur. Wanneer je daarna naar buiten kunt, staat in [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
+- **Kernwapen.** Je hebt 10 minuten of meer voor de neerslag valt. Kies zo veel mogelijk steen, beton en aarde rondom je en blijf minstens 24 uur, zonder bericht 2 volle dagen. Wanneer je daarna naar buiten kunt, staat in [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
 - **Ongeval in een kerncentrale.** Het gelijkvloers is goed, de dichte ramen en de uitgeschakelde ventilatie zijn hier het belangrijkst. Zie [Nucleair ongeval](/app/gids/nucleair-schuilen-en-straling/).
 - **Vroeger weg** alleen bij brand, een gaslek, instorting of een ernstige verwonding.
 
@@ -132,7 +132,7 @@ Bron: [Nationaal Crisiscentrum: Vrijkomen van chemische stoffen](https://crisisc
 
 - Ga niet naar een zolder zonder dakraam: daar raak je opgesloten.
 - Loop, zwem of rij niet door stromend water. Ook laag water duwt je omver, en putdeksels kunnen weg zijn.
-- Zit je auto vast en stijgt het water, klim dan via het raam op het dak.
+- Zit je auto vast in stromend water en stijgt het, klim dan via het raam op het dak.
 - Raak geen elektrische toestellen aan als je nat bent of in het water staat.
 
 Meer in [Overstroming](/app/wat-nu/overstroming/).

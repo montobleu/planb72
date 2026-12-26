@@ -38,7 +38,7 @@ Source: [National Crisis Center: A plan for your neighbourhood or association](h
 
 1. Look after your own household first.
 2. Put on sturdy shoes and gloves and take a lamp, paper and a marker pen.
-3. **Ask every house to put up a sign** visible from the street: **OK** if all is well, **HELP** if help is needed. If you have no paper, agree on colours: green means all is well, red means help is needed.
+3. **Ask every house to put up a sign** visible from the street: **OK** if all is well, **HELP** if help is needed. If you have no paper, agree on colours: green means all is well, red means help is needed. In a nuclear evacuation, a red cloth on the front door means that the house is empty.
 4. Go to the houses with HELP first. Then go to the houses without a sign: someone may be lying there who can no longer reach the door. Check on the OK houses again later.
 5. Ask at every door: is everyone all right, what do you need, what can you spare?
 6. If you smell gas, see smoke or a building is damaged, do not go in. Call people outside.

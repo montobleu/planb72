@@ -194,7 +194,7 @@ Quelle: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia
 
 ## Kochen ohne Brand
 
-- Kochen Sie wenn möglich draußen, auf einem ebenen, nicht brennbaren Untergrund, mindestens 3 Meter von Fassade, Zaun und überhängenden Ästen entfernt.
+- Kochen Sie wenn möglich draußen, auf einem ebenen, nicht brennbaren Untergrund, mindestens 6 Meter von Fenstern und Türen und mindestens 3 Meter von Fassade, Zaun und überhängenden Ästen entfernt.
 - Kochen Sie drinnen mit einem Gerät, das dafür gemacht ist, stellen Sie es fest auf Stein oder Metall, weg von Vorhängen, und lüften Sie. Siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
 - Bleiben Sie dabei, solange das Feuer brennt. Drehen Sie Stiele nach innen, krempeln Sie die Ärmel hoch und binden Sie lange Haare zusammen.
 - Legen Sie vor dem Beginn einen passenden Deckel neben das Feuer und stellen Sie einen Eimer Wasser bereit.

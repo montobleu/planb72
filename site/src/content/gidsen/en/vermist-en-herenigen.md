@@ -135,7 +135,7 @@ Only search yourselves if the police ask you to or if no help can come. A disorg
 2. Sign everyone in: name, team, area, time of departure and return.
 3. Form teams of at least 2, with a lamp, water, whistle, warm clothes and first aid box.
 4. Divide the map into sections. Start at the last known place and work outwards.
-5. Agree signals, for example 1 whistle for stop and listen, 3 for found.
+5. Agree signals, for example 1 whistle for stop and listen, 2 for found. Three always means: I need help.
 
 **During the search**
 

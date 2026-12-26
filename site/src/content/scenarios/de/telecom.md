@@ -69,7 +69,7 @@ Quelle: [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://econ
 
 1. Senden Sie eine kurze SMS an eine einzige Person außerhalb der Region: wer in Sicherheit ist, wo Sie sind, wann Sie es wieder versuchen. Lassen Sie diese Person die anderen benachrichtigen.
 2. Gelingt es nicht, versuchen Sie es an einem anderen Ort. Am Rand des betroffenen Gebiets gibt es oft noch Empfang.
-3. Versuchen Sie es danach zu festen Zeiten, zum Beispiel um 8, 12 und 18 Uhr. Lassen Sie das Telefon dazwischen im Flugmodus.
+3. Versuchen Sie es danach zu festen Zeiten, zum Beispiel um 8, 13 und 19 Uhr. Lassen Sie das Telefon dazwischen im Flugmodus.
 
 **Hilfe holen bei Lebensgefahr**
 

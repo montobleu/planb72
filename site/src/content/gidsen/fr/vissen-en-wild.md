@@ -155,7 +155,7 @@ Source : [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76
 
 - **Cuisez le gibier à plus de 80 °C à cœur.** Sans thermomètre : plus de viande rose, un jus clair et une chair qui se détache de l'os. Mijoter ou bouillir est le plus sûr, et vous buvez le bouillon avec.
 - Mangez-le le jour même. Jetez les restes qui n'ont pas été réfrigérés pendant 2 heures ou plus.
-- **Plus que vous ne pouvez manger ?** Cuisez tout immédiatement et partagez avec les voisins. Par temps de gel, vous pouvez laisser la viande geler dehors dans un bac fermé. Cela conserve, mais ne tue pas les germes.
+- **Plus que vous ne pouvez manger ?** Cuisez tout immédiatement et partagez avec les voisins. Par temps de gel, refroidissez la viande avec des bouteilles d'eau que vous avez laissées geler dehors. Cela conserve, mais ne tue pas les germes.
 - **Sécher, fumer à froid ou saler de la viande crue n'est pas sûr.** Comment sécher la viande en la chauffant d'abord : voir [Conserver les aliments sans électricité](/fr/app/gids/voedsel-bewaren/).
 - Aucune méthode de conservation ne rend sûre la viande de sanglier ou d'animaux malades.
 - Si la viande sent l'aigre, colle aux doigts ou moisit, jetez-la.

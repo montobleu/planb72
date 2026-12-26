@@ -89,7 +89,7 @@ Source: [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www
 | Pond, stream, ditch | Do not use |
 
 - Boiling does not make radioactive water safe.
-- Let the first rain showers run off the roof, away from the tank and the vegetable garden. Reconnect the downpipe only when the authorities allow rainwater again. How to clean the roof and tank is in [Rainwater and wells](/en/app/gids/regenwater-en-putten/).
+- Let the first rain showers run off the roof, away from the tank and the vegetable garden. Reconnect the downpipe only when the authorities allow rainwater again. Have the roof, gutter and tank cleaned before you use the water again.
 - If you have no other source left at all, [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/) explains how to purify water with earth and a filter.
 
 Source: [Nuclear risk: Protection of the food chain](https://nuclearrisk.be/en/what-can-you-do/protection-food-chain) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [oesterreich.gv.at: Verhalten bei radiologischen Notfällen](https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

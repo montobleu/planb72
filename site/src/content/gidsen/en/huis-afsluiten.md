@@ -24,6 +24,8 @@ bronnen:
     url: "https://www.fluvius.be/sites/fluvius/files/2024-05/stappenplan-inschakelen-digitale-aardgasmeter-flonidan.pdf"
   - naam: "Energuide: Ma chaudière à gaz ne fonctionne plus après des travaux"
     url: "https://www.energuide.be/fr/chauffage-et-climatisation/chaudieres/ma-chaudiere-a-gaz-ne-fonctionne-plus-apres-des-travaux-sur-le-reseau-de-gaz-que-dois-je-faire"
+  - naam: "Sibelga: Contact"
+    url: "https://www.sibelga.be/nl/contact"
   - naam: "Sibelga: Règlement (coupure et réouverture des installations de gaz)"
     url: "https://www.sibelga.be/asset/file/a23227d4-dfb9-11ee-b74d-005056970ffd"
   - naam: "Ready.gov: Safety Skills"
@@ -82,7 +84,7 @@ Source: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fl
 
 ## What to do after a gas leak
 
-- **From outside, call** the gas emergency service on 0800 65 0 65 (Flanders) or 0800 87 087 (ORES, Wallonia). In case of fire, explosion or injuries, call 112.
+- **From outside, call** the gas emergency service on 0800 65 0 65 (Flanders), 0800 19 400 (Brussels) or 0800 87 087 (ORES, Wallonia). In case of fire, explosion or injuries, call 112.
 - **If you cannot get through**, try another phone or go to the nearest fire station. See Emergency numbers in the app, If you cannot call. Meanwhile keep everyone away from the house, including passers-by.
 - **Stay outside** until the gas service or the fire service says the leak has been sealed. If nobody comes, leave windows and doors open and the gas off, and go to neighbours or family.
 - **Is the gas burning?** Let it burn and stay away. If you put out the flame, the gas keeps flowing and can explode.
@@ -92,7 +94,7 @@ Source: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fl
 
 **Is the gas pressure failing, or is the flame much higher or lower than usual?** Close the valve at the meter and switch off all gas appliances. When the gas comes back, it could otherwise flow out of an open appliance.
 
-Source: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [ORES: no electricity or gas](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
+Source: [Fluvius: Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Sibelga: Contact](https://www.sibelga.be/nl/contact) · [ORES: no electricity or gas](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [National Crisis Center: Disruption of natural gas supply](https://crisiscenter.be/en/risks-belgium/maatschappelijke-risicos/failure-natural-gas-supply)
 
 ## Shutting off gas and opening it again
 
@@ -138,19 +140,20 @@ Source: [De Watergroep: Wintertips](https://www.dewatergroep.be/nl-be/drinkwater
 
 ## Pipes in frost
 
-**If there is no heating, drain the pipes before the temperature indoors reaches 0 °C.** Ice makes a pipe burst, but you only see the leak when it thaws.
+**If there is no heating, drain the pipes as soon as the temperature in a space with pipes drops to 5 °C.** Ice makes a pipe burst, but you only see the leak when it thaws.
 
 1. First fill bottles, buckets and pots: you will still need the water.
-2. Close the main stopcock at the meter.
-3. Open all taps, including hot water, shower and outdoor tap, from top to bottom. Open the drain tap at the lowest point and put a bucket under it.
-4. Flush the toilet so that the cistern is empty.
-5. Close all taps when nothing more comes out.
-6. Pour some screenwash with antifreeze into the drains, so that the water in the traps does not freeze.
-7. If you leave the house in severe frost, also drain the boiler and radiators through the drain tap of the heating system. Switch off the electricity to the boiler first, otherwise it will start up empty.
+2. Switch off the fuse of the hot-water tank, even if there is no power, and drain the tank as described in [water](/en/app/gids/water/). If the power comes back while the tank is empty, the tank will be ruined.
+3. Close the main stopcock at the meter.
+4. Open all taps, including hot water, shower and outdoor tap, from top to bottom. Open the drain tap at the lowest point and put a bucket under it.
+5. Flush the toilet so that the cistern is empty.
+6. Close all taps when nothing more comes out.
+7. Pour some screenwash with antifreeze into the drains, so that the water in the traps does not freeze.
+8. If you leave the house in severe frost, also drain the boiler and radiators through the drain tap of the heating system. Switch off the electricity to the boiler first, otherwise it will start up empty.
 
 **If there is some heating**
 
-- Keep every space with pipes above 0 °C. Leave the doors of kitchen cupboards with pipes open.
+- Keep every space with pipes above 5 °C. Leave the doors of kitchen cupboards with pipes open.
 - Seal gaps and cellar openings near the pipes, but never a grille in a room where something is burning.
 - Insulate pipes and meter with foam. Cloth, newspaper and wool get wet and freeze too.
 - In a meter pit, place an insulating board 30 cm below the lid.

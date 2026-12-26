@@ -74,7 +74,7 @@ Setzen oder legen Sie sich auf den Boden, nahe an eine tragende Innenwand. Haben
 ### Draußen oder im Auto
 
 - Gehen Sie in das nächste stabile Gebäude und weiter hinein, bis Sie keine Fenster mehr sehen.
-- **Kein Gebäude:** Unterführung, kleine Mauer, Graben oder Loch. Alles unter Bodenhöhe ist besser als offenes Gelände.
+- **Kein Gebäude:** kleine Mauer, Graben oder Loch. Alles unter Bodenhöhe ist besser als offenes Gelände.
 - **Pfeifendes Geräusch oder ein Knall in der Nähe:** sofort flach hinlegen. Hände auf die Ohren, Mund offen, Tasche auf den Kopf. Warten Sie, bis die Serie vorbei ist, und gehen Sie dann an einen tieferen Ort.
 - **Im Auto oder Bus:** anhalten, aussteigen und weg von der Straße. Suchen Sie keinen Schutz neben oder unter dem Fahrzeug.
 
@@ -91,19 +91,19 @@ Setzen oder legen Sie sich auf den Boden, nahe an eine tragende Innenwand. Haben
 - Stellen Sie das Radio leise ein. Rufen Sie nicht an, um Informationen zu bekommen.
 - Bleiben Sie sitzen, wenn es kurz still ist. Beschuss kommt oft in Serien.
 - Gehen Sie nur früher, wenn der Ort selbst beschädigt ist, bei Brand, Gasgeruch oder steigendem Wasser.
-- **Haben Sie einen blendenden Blitz gesehen,** bleiben Sie mindestens 24 Stunden drinnen: [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
+- **Haben Sie einen blendenden Blitz gesehen,** bleiben Sie mindestens 24 Stunden drinnen, ohne Meldung 2 volle Tage: [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
 - **Riechen Sie etwas Seltsames oder tränen Ihre Augen,** gehen Sie nach oben und dichten Sie einen Raum ab: [Chemische Wolke](/de/app/wat-nu/chemisch/).
 
 ### Nach einem Einschlag in der Nähe
 
 1. Sehen Sie zuerst nach sich selbst, dann nach denen, die bei Ihnen sind. Stoppen Sie starke Blutungen sofort: Drücken Sie fest auf die Wunde. Siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
 2. Riechen Sie Gas oder hören Sie ein Zischen: keine Flamme, kein Schalter, alle hinaus.
-3. Ist das Gebäude beschädigt, nehmen Sie die Treppe und gehen Sie weg. Halten Sie mindestens die Hälfte der Gebäudehöhe Abstand.
+3. Ist das Gebäude beschädigt, nehmen Sie die Treppe und gehen Sie weg. Bleiben Sie weiter von der Fassade entfernt, als das Gebäude hoch ist.
 4. Gehen Sie in keinen Raum voller Rauch. Schließen Sie die Tür des brennenden Raums.
 5. Achten Sie auf hängende Kabel, loses Glas und weitere Einstürze.
 6. Rufen Sie 112 bei Verletzten oder Menschen unter Trümmern. Gelingt das nicht, schicken Sie jemanden zu einem Krankenhaus, einer Feuerwache oder Polizeidienststelle. Siehe [Notrufnummern](/de/app/noodnummers/).
 
-Ziehen Sie niemanden selbst aus den Trümmern. Sprechen Sie mit der Person, halten Sie sie warm und ruhig, und markieren Sie die Stelle für die Retter. Mehr in [Einklemmung und Explosionsverletzungen](/de/app/eerste-hulp/30-beknelling-en-explosieletsel/).
+Ziehen Sie nicht an einer Person, die unter Trümmern liegt. Entfernen Sie nur lose, leichte Trümmer. Ist die Person kürzer als 30 Minuten eingeklemmt und ist es sicher möglich, befreien Sie sie sofort. Sitzt sie länger fest, sprechen Sie mit ihr, halten Sie sie warm und ruhig und markieren Sie die Stelle für die Retter. Mehr in [Einklemmung und Explosionsverletzungen](/de/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
 ### Sie sind selbst unter Trümmern eingeschlossen
 
@@ -116,9 +116,9 @@ Ziehen Sie niemanden selbst aus den Trümmern. Sprechen Sie mit der Person, halt
 
 Das kann Phosphor sein. Er brennt, solange Luft herankommt.
 
-1. Gehen Sie gegen den Wind vom Feuer weg. Versuchen Sie nicht, es zu löschen.
+1. Gehen Sie quer zum Wind von Feuer und Rauch weg. Versuchen Sie nicht, es zu löschen.
 2. Schneiden Sie Kleidung mit brennenden Teilchen weg. Berühren Sie sie nicht mit bloßen Händen.
-3. Halten Sie die Stelle unter Wasser, oder spülen Sie mindestens 15 Minuten sanft mit kaltem, sauberem Wasser.
+3. Halten Sie die Stelle unter Wasser, oder spülen Sie mindestens 30 Minuten sanft mit kaltem, sauberem Wasser.
 4. Legen Sie ein sauberes, nasses Tuch darauf und halten Sie es nass, bis medizinische Hilfe da ist.
 5. Tragen Sie keine Salbe, kein Natron und kein Wasserstoffperoxid auf. Berühren Sie das gebrauchte Spülwasser nicht.
 

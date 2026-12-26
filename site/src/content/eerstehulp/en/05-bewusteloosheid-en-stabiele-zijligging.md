@@ -119,7 +119,7 @@ Source: [Gezondheid en Wetenschap: Unconsciousness](https://www.gezondheidenwete
 - Keep checking the breathing regularly, even after a long time. Keep the airway open.
 - Try to find out the cause, such as diabetes, poisoning or a head injury. Look for open packaging of medicines or products nearby and give it to the emergency services (see [Poisoning and CO](/en/app/eerste-hulp/12-vergiftiging-en-co/)).
 - Write down what you see and when: how long the person has been unconscious, whether they respond to voice or pain, and every change.
-- If you suspect a spinal injury, help is still far away, and there are at least two rescuers: you may then turn the casualty onto their side while one rescuer keeps the head in line with the back. If help is coming soon, only use head tilt or jaw lift.
+- If you suspect a spinal injury, help is still far away, and there are at least two rescuers: you may then turn the casualty onto their side while one rescuer keeps the head in line with the back. If help is coming soon, only keep the airway open by pushing the jaw up, without tilting the head.
 - With a clear injury to the head, neck or trunk, you can leave the casualty on their back if they are clearly breathing and the emergency services will be on the scene soon. If it takes a long time, an open airway through the recovery position takes priority.
 - Keep the casualty warm. Put something between the body and the ground, cover them with dry layers and protect them from the wind.
 - Do not give an unconscious or drowsy person anything to eat or drink.

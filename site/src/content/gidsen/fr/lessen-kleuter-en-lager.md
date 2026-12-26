@@ -137,7 +137,7 @@ Notez chaque jour à la même heure. Après quelques semaines, vous voyez des li
 
 **Problèmes**
 
-1. Une famille de 4 boit 3 litres d'eau par personne et par jour. Combien de litres cela fait-il pour 7 jours ? (84 litres)
+1. Une famille de 4 a besoin de 3 litres d'eau par personne et par jour pour boire et cuisiner. Combien de litres cela fait-il pour 7 jours ? (84 litres)
 2. Combien de bouteilles de 2 litres cela fait-il ? (42)
 3. Vous partez à 13h45 et marchez 50 minutes. À quelle heure arrivez-vous ? (14h35)
 4. Il y a 20 pommes de terre. Un quart est pourri. Combien sont encore bonnes ? (15)

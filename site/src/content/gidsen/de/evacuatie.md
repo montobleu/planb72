@@ -84,7 +84,7 @@ Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-k
 
 ## Bevor Sie die Tür schließen
 
-1. Löschen Sie Ofen, Kerzen und Feuer. Ziehen Sie Stecker, damit nichts anspringt, wenn der Strom zurückkommt.
+1. Löschen Sie Ofen, Kerzen und Feuer. Ziehen Sie Stecker, damit nichts anspringt, wenn der Strom zurückkommt. Sind Sie nur kurz weg, dürfen Kühlschrank und Gefrierschrank eingeschaltet bleiben.
 2. Schließen Sie Gas und Wasser. Bei Frost entleeren Sie auch die Leitungen: siehe [Gas, Wasser und Strom abstellen und wieder in Betrieb nehmen](/de/app/gids/huis-afsluiten/).
 3. Droht Wasser: Schalten Sie den Strom ab, solange es noch trocken ist, und legen Sie Vorräte und Papiere hoch.
 4. Essen oder verteilen Sie, was schnell verdirbt. Bringen Sie den Müll hinaus.

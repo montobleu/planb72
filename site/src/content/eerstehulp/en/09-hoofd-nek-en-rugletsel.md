@@ -109,7 +109,7 @@ Source: [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwete
 ## If help is a long time coming
 
 - Keep the casualty as still as possible and handle them as little as possible. Keep monitoring the breathing and the level of consciousness.
-- An unconscious casualty with a suspected spinal injury who is breathing normally: if help is coming soon, only keep the airway open by lifting the jaw or tilting the head. If help is still far away and there are at least two rescuers, you may place the casualty on their side while one rescuer keeps the head in line with the back.
+- An unconscious casualty with a suspected spinal injury who is breathing normally: if help is coming soon, only keep the airway open by pushing the jaw up, without tilting the head. If help is still far away and there are at least two rescuers, you may place the casualty on their side while one rescuer keeps the head in line with the back.
 - An open airway has priority. You can only leave a clearly injured casualty on their back if they are clearly breathing and the emergency services will be on the scene soon. If you are in doubt about the injury, place them in the recovery position.
 - After a blow to the head without warning signs: have someone stay with the person for at least 24 hours and watch for signs that appear later. They may sleep if they are tired.
 - Rest is usually the best first treatment. Only let the person drive, work with machinery or play contact sport again once all symptoms have gone.

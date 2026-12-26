@@ -84,7 +84,7 @@ Source : [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-p
 
 ## Avant de fermer la porte
 
-1. Éteignez poêle, bougies et feu. Débranchez les appareils, pour que rien ne démarre au retour du courant.
+1. Éteignez poêle, bougies et feu. Débranchez les appareils, pour que rien ne démarre au retour du courant. Pour une absence courte, le réfrigérateur et le congélateur peuvent rester allumés.
 2. Fermez le gaz et l'eau. S'il gèle, videz aussi les conduites : voir [Couper et remettre le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
 3. Si l'eau menace : coupez le courant tant que tout est sec, mettez réserves et papiers en hauteur.
 4. Mangez ou distribuez ce qui se gâte vite. Sortez les poubelles.

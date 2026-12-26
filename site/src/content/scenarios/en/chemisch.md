@@ -93,7 +93,7 @@ Do this at once, before you sit down with the others. Every minute counts.
 2. Take off glasses or contact lenses.
 3. Put everything in a bag, tie it and place it outside the living area.
 4. Wash your hands with soap. Then face, hair, nose and ears, after that the rest. Do not rub hard.
-5. Rinse your eyes for a long time with clean water if they burn.
+5. Rinse burning eyes for at least 30 minutes with clean water.
 6. Put on clean clothes.
 
 If there is no tap, use bottles or buckets and let the water run away from your body. If you help someone else, wear gloves and wash your hands and arms afterwards. More in [Chemical burns and decontamination](/en/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).

@@ -180,7 +180,9 @@ Quelle: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/loc
 - Öffnen Sie nur Dosen und Gläser, die Sie bei einer Mahlzeit leer essen. Kaufen und lagern Sie deshalb lieber kleine als große.
 - Nehmen Sie Milchpulver statt Milch und rühren Sie es glasweise mit Trinkwasser an. Trinken Sie es sofort.
 - Hartkäse, Butter, Brot, ungeschnittenes Gemüse und Obst, Konfitüre, Erdnussbutter, Senf, Ketchup und Essiggurken brauchen keinen Kühlschrank. Lagern Sie sie kühl und dunkel.
-- Fleisch oder Gemüse übrig? Trocknen, fermentieren oder einkochen Sie es, solange es noch gut ist. Siehe [Lebensmittel ohne Strom haltbar machen](/de/app/gids/voedsel-bewaren/).
+- Fleisch übrig? Garen Sie es und essen Sie es am selben Tag auf, zusammen mit den Nachbarn, oder trocknen Sie es in dünnen Streifen, wie in [Lebensmittel ohne Strom haltbar machen](/de/app/gids/voedsel-bewaren/) beschrieben.
+- Gemüse übrig? Trocknen oder fermentieren Sie es, solange es noch gut ist.
+- Kochen Sie Fleisch und Gemüse nicht in Gläsern ein: Darin kann tödliches Gift entstehen.
 
 Quelle: [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage (Ausdruck Porter County Health Department)](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
@@ -193,7 +195,7 @@ Quelle: [Purdue University: Preparing Foods During a Power Failure](https://www.
 - Bewahren Sie Lebensmittel in geschlossenen Verpackungen auf und halten Sie Ess- und Kochgeschirr sauber.
 - Lassen Sie im Haus keinen Abfall anfallen, um Brand und Ungeziefer zu vermeiden.
 
-**Dosen, die mit Hochwasser in Kontakt kamen.** Diese können Sie dennoch verwenden: Waschen und desinfizieren Sie die Dose gründlich mit einer Lösung aus einem Teil Bleichmittel auf zehn Teile Wasser, und öffnen Sie die Dose, bevor Sie sie erwärmen. Andere Lebensmittel, die mit Hochwasser in Kontakt kamen, müssen weggeworfen werden.
+**Dosen, die mit Hochwasser in Kontakt kamen.** Ist die Dose unversehrt, entfernen Sie das Etikett, waschen Sie sie mit Seife und desinfizieren Sie sie mit 13 ml Chlorbleiche pro Liter Wasser (ein großer Esslöffel). Lassen Sie sie trocknen und öffnen Sie sie, bevor Sie sie erwärmen. Andere Lebensmittel, die mit Hochwasser in Kontakt kamen, müssen weggeworfen werden.
 
 Quelle: [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 

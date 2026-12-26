@@ -24,6 +24,8 @@ bronnen:
     url: "https://www.fluvius.be/sites/fluvius/files/2024-05/stappenplan-inschakelen-digitale-aardgasmeter-flonidan.pdf"
   - naam: "Energuide : Ma chaudière à gaz ne fonctionne plus après des travaux"
     url: "https://www.energuide.be/fr/chauffage-et-climatisation/chaudieres/ma-chaudiere-a-gaz-ne-fonctionne-plus-apres-des-travaux-sur-le-reseau-de-gaz-que-dois-je-faire"
+  - naam: "Sibelga : Contact"
+    url: "https://www.sibelga.be/nl/contact"
   - naam: "Sibelga : Règlement (coupure et réouverture des installations de gaz)"
     url: "https://www.sibelga.be/asset/file/a23227d4-dfb9-11ee-b74d-005056970ffd"
   - naam: "Ready.gov : Safety Skills"
@@ -82,7 +84,7 @@ Source : [Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.
 
 ## Que faire ensuite en cas de fuite de gaz
 
-- **Appelez depuis l'extérieur** le service du gaz au 0800 65 0 65 (Flandre) ou au 0800 87 087 (ORES, Wallonie). En cas d'incendie, d'explosion ou de blessés, appelez le 112.
+- **Appelez depuis l'extérieur** le service du gaz au 0800 65 0 65 (Flandre), au 0800 19 400 (Bruxelles) ou au 0800 87 087 (ORES, Wallonie). En cas d'incendie, d'explosion ou de blessés, appelez le 112.
 - **Si l'appel ne passe pas**, essayez un autre appareil ou allez à la caserne de pompiers la plus proche. Voir Numéros d'urgence dans l'app, Si l'appel ne passe pas. Entre-temps, tenez tout le monde éloigné de la maison, y compris les passants.
 - **Restez dehors** jusqu'à ce que le service du gaz ou les pompiers disent que la fuite est colmatée. Si personne ne vient, laissez les fenêtres et les portes ouvertes et le gaz fermé, et allez chez des voisins ou de la famille.
 - **Le gaz brûle ?** Laissez-le brûler et restez à l'écart. Si vous éteignez la flamme, le gaz continue de s'échapper et peut exploser.
@@ -92,7 +94,7 @@ Source : [Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.
 
 **La pression du gaz disparaît ou la flamme est beaucoup plus haute ou plus basse que d'habitude ?** Fermez le robinet près du compteur et éteignez tous les appareils au gaz. Sinon, quand le gaz revient, il peut s'échapper d'un appareil ouvert.
 
-Source : [Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [ORES : plus d'électricité ou de gaz](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Centre de crise National : Perturbation de l'approvisionnement en gaz naturel](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-gaz-naturel)
+Source : [Fluvius : Veiligheidsvoorschriften bij gasgeur of gaslek](https://www.fluvius.be/nl/storingen-en-werken/storing-aardgas/veiligheidsvoorschriften-bij-gasgeur) · [Sibelga : Contact](https://www.sibelga.be/nl/contact) · [ORES : plus d'électricité ou de gaz](https://www.ores.be/faq/plus-delectricite-ou-de-gaz) · [Centre de crise National : Perturbation de l'approvisionnement en gaz naturel](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-gaz-naturel)
 
 ## Fermer et rouvrir le gaz
 
@@ -138,19 +140,20 @@ Source : [De Watergroep : Wintertips](https://www.dewatergroep.be/nl-be/drinkwat
 
 ## Conduites en cas de gel
 
-**S'il n'y a pas de chauffage, videz les conduites avant qu'il ne fasse 0 °C à l'intérieur.** La glace fait éclater une conduite, mais vous ne voyez la fuite qu'au dégel.
+**S'il n'y a pas de chauffage, videz les conduites dès que la température descend vers 5 °C dans une pièce où passent des conduites.** La glace fait éclater une conduite, mais vous ne voyez la fuite qu'au dégel.
 
 1. Remplissez d'abord des bouteilles, des seaux et des casseroles : vous aurez encore besoin de cette eau.
-2. Fermez le robinet principal près du compteur.
-3. Ouvrez tous les robinets, y compris l'eau chaude, la douche et le robinet extérieur, de haut en bas. Ouvrez le robinet de vidange au point le plus bas et placez un seau dessous.
-4. Tirez la chasse des toilettes, pour vider le réservoir.
-5. Refermez tous les robinets quand plus rien ne coule.
-6. Versez un peu de liquide lave-glace avec antigel dans les évacuations, pour que l'eau des siphons ne gèle pas.
-7. Si vous quittez la maison par fort gel, videz aussi la chaudière et les radiateurs par le robinet de vidange du chauffage. Coupez d'abord le courant de la chaudière, sinon elle démarre à vide.
+2. Coupez le fusible du chauffe-eau, même s'il n'y a pas de courant, et videz le chauffe-eau comme expliqué dans [l'eau](/fr/app/gids/water/). Si le courant revient alors que la cuve est vide, le chauffe-eau est détruit.
+3. Fermez le robinet principal près du compteur.
+4. Ouvrez tous les robinets, y compris l'eau chaude, la douche et le robinet extérieur, de haut en bas. Ouvrez le robinet de vidange au point le plus bas et placez un seau dessous.
+5. Tirez la chasse des toilettes, pour vider le réservoir.
+6. Refermez tous les robinets quand plus rien ne coule.
+7. Versez un peu de liquide lave-glace avec antigel dans les évacuations, pour que l'eau des siphons ne gèle pas.
+8. Si vous quittez la maison par fort gel, videz aussi la chaudière et les radiateurs par le robinet de vidange du chauffage. Coupez d'abord le courant de la chaudière, sinon elle démarre à vide.
 
 **S'il y a encore un peu de chauffage**
 
-- Maintenez chaque pièce où passent des conduites au-dessus de 0 °C. Laissez ouvertes les portes des armoires de cuisine qui contiennent des conduites.
+- Maintenez chaque pièce où passent des conduites au-dessus de 5 °C. Laissez ouvertes les portes des armoires de cuisine qui contiennent des conduites.
 - Bouchez les fentes et les soupiraux près des conduites, mais jamais une grille dans une pièce où quelque chose brûle.
 - Isolez les conduites et le compteur avec de la mousse. Le tissu, le papier journal et la laine se mouillent et gèlent aussi.
 - Dans une fosse à compteur, placez une plaque isolante à 30 cm sous le couvercle.

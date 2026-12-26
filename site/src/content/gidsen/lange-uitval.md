@@ -110,9 +110,9 @@ Reken er nu op dat er geen telefoon is, dat de kraan kan stilvallen en dat winke
 
 - **Water.** Is de kraan droog, tap dan de boiler en de leidingen af. Water uit radiatoren gebruik je nooit. Maak regenwater of ander twijfelachtig water eerst veilig: helder maken en minstens 5 minuten laten doorkoken. Hoe je dat doet, staat in [Water](/app/gids/water/) en in het hulpmiddel [Water zuiveren](/app/water-zuiveren/).
 - **Drink gewoon genoeg.** Spaar op wassen en afwassen, niet op drinken.
-- **Diepvries leegeten.** Wat nog ijskristallen heeft of 4 °C of kouder is, kun je klaarmaken. Al de rest gooi je weg. Is het te veel voor jullie, kook en eet het dan met de buren.
+- **Diepvries leegeten.** Wat nog ijskristallen heeft of 4 °C of kouder is, kun je klaarmaken. Al de rest gooi je weg, behalve brood, fruit en harde kaas. Is het te veel voor jullie, kook en eet het dan met de buren.
 - **Kook één keer per dag,** voor iedereen samen. Hou warm water over in een thermosfles. Alle manieren staan in [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
-- **Noodtoilet.** Hang 2 vuilniszakken in de pot of een emmer, strooi er zaagsel, kattenbakvulling of krantenpapier in en bind ze elke dag dicht. Was daarna altijd je handen.
+- **Noodtoilet.** Hang 2 vuilniszakken in de pot of een emmer, strooi er zaagsel, kattenbakvulling of krantenpapier in en bind ze dicht als ze halfvol zijn. Was daarna altijd je handen.
 - **Lucht.** Zet elke dag 10 minuten de ramen wijd open, ook als het koud is.
 - **Vorst.** Vriest het en wordt het huis koud, tap dan de leidingen af voor ze barsten. Zie [Je huis veilig afsluiten](/app/gids/huis-afsluiten/).
 - **Hulp nodig en bellen lukt niet?** Stuur iemand naar het dichtstbijzijnde politiekantoor, de brandweerkazerne of het ziekenhuis. Vraag daar ook waar de gemeente een informatiepunt heeft. Zie [Noodnummers](/app/noodnummers/), onder Als bellen niet lukt.
@@ -156,7 +156,7 @@ Doe zwaar werk en alles wat licht vraagt overdag. Schuif de uren op volgens de z
 
 | Uur | Wat |
 |---|---|
-| 7 uur | opstaan, 10 minuten verluchten, noodtoilet legen, handen wassen |
+| 7 uur | opstaan, 10 minuten verluchten, noodtoilet nakijken, handen wassen |
 | 8 uur | ontbijt, water en porties van de dag uitdelen, radio |
 | 9 uur | zwaar werk met 2: water halen, hout, was, afval |
 | 10 uur | buren zien, kwetsbare mensen bezoeken |

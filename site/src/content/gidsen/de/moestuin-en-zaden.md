@@ -125,7 +125,7 @@ Wählen Sie den sonnigsten Platz, mit mindestens 6 Stunden Sonne für Fruchtgem�
 
 - Jeder Behälter hat unten Löcher. Eimer, mit einem Sack ausgelegte Kisten und stabile Einkaufstaschen gehen auch. Nehmen Sie keine Autoreifen und keine Behälter, in denen Reinigungsmittel, Farbe oder Öl war.
 - Füllen Sie mit Blumenerde oder zur Hälfte mit Kompost. Gewöhnliche Gartenerde wird im Topf zu hart.
-- Prüfen Sie jeden Tag mit dem Finger. Gießen Sie unten, bis Wasser aus den Löchern läuft. Regenwasser ist bestens geeignet.
+- Prüfen Sie jeden Tag mit dem Finger. Gießen Sie unten, bis Wasser aus den Löchern läuft. Regenwasser geht, am Fuß der Pflanze.
 - Ein voller Behälter ist schwer. Stellen Sie schwere Behälter an die Wand und nicht ans Geländer.
 
 Quelle: [University of Maryland: Growing Vegetables in Containers](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables) · [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502)
@@ -137,7 +137,7 @@ Quelle: [University of Maryland: Growing Vegetables in Containers](https://www.e
 - **Kompost** ist der beste Dünger: Gemüsereste, Gras, Laub und Karton in Schichten, feucht wie ein ausgedrückter Schwamm.
 - **Frischen Mist** von Huhn, Kaninchen, Kuh oder Pferd arbeiten Sie im Herbst ein. Zwischen frischem Mist und Ernte liegen mindestens 120 Tage bei Gemüse, das den Boden berührt, und 90 Tage bei anderem. Verwenden Sie nie Kot von Menschen, Hunden oder Katzen.
 - **Wechseln Sie jedes Jahr den Platz,** damit sich Krankheiten nicht festsetzen. Bedecken Sie den Boden im Winter mit Laub oder Stroh.
-- **Wasser in trockenen Wochen:** Rechnen Sie mit 25 Litern pro m² und Woche, Regen eingerechnet. Für 20 m² sind das 500 Liter. Der Boden soll 15 bis 20 cm tief feucht sein: Graben Sie mit einer kleinen Schaufel nach, um es zu prüfen. Am wichtigsten ist Wasser während der Blüte und wenn die Früchte wachsen. Nehmen Sie Regenwasser, kein Trinkwasser, das Sie selbst brauchen. Siehe [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
+- **Wasser in trockenen Wochen:** Rechnen Sie mit 25 Litern pro m² und Woche, Regen eingerechnet. Für 20 m² sind das 500 Liter. Der Boden soll 15 bis 20 cm tief feucht sein: Graben Sie mit einer kleinen Schaufel nach, um es zu prüfen. Am wichtigsten ist Wasser während der Blüte und wenn die Früchte wachsen. Nehmen Sie Regenwasser, kein Trinkwasser, das Sie selbst brauchen. Gießen Sie am Fuß der Pflanze und nicht auf die Blätter. Waschen Sie, was Sie roh essen, mit trinkbarem Wasser oder kochen Sie es. Siehe [Regenwasser und Brunnen](/de/app/gids/regenwater-en-putten/).
 - **Schnecken und Raupen:** Sammeln Sie sie abends ab und spannen Sie ein feines Netz über Kohl.
 - **Nach einem Kernunfall oder einer Überschwemmung** essen Sie nichts aus dem Garten, bis die Behörden es freigeben. Siehe [Nach der Wolke](/de/app/gids/na-de-wolk/).
 

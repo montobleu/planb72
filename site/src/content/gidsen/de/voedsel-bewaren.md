@@ -119,7 +119,7 @@ Trocknen braucht wenig Material, und das Ergebnis wiegt fast nichts. Streben Sie
 
 **In der Sonne trocknen** eignet sich nur für Obst und erfordert mindestens 29 °C und eine Luftfeuchtigkeit unter 60 Prozent. In Belgien kommt das selten mehrere Tage hintereinander vor. Gemüse und Fleisch trocknen Sie nicht in der Sonne. Bohnen, die Sie als Trockenbohnen aufbewahren wollen, dürfen dagegen an der Pflanze trocknen.
 
-**Fleisch trocknen:** Schneiden Sie mageres Fleisch in Streifen von höchstens 6 mm und entfernen Sie das Fett. Kochen Sie die Streifen zuerst 5 Minuten in Marinade oder Salzwasser, bis sie innen 71 °C erreichen. Trocknen Sie sie erst danach bei 60 °C, bis ein Streifen einreißt, aber nicht bricht. Bei Zimmertemperatur halten sie etwa 2 Wochen. Fleisch zu trocknen, ohne es vorher zu erhitzen, tötet keine Krankheitserreger.
+**Fleisch trocknen:** Schneiden Sie mageres Fleisch in Streifen von höchstens 6 mm und entfernen Sie das Fett. Kochen Sie die Streifen zuerst 5 Minuten in Marinade oder Salzwasser, bis sie innen 71 °C erreichen. Bei Geflügel sind es 74 °C, bei Wild über 80 °C. Wildschwein trocknen Sie nicht. Trocknen Sie sie erst danach bei 60 °C, bis ein Streifen einreißt, aber nicht bricht. Bei Zimmertemperatur halten sie etwa 2 Wochen. Fleisch zu trocknen, ohne es vorher zu erhitzen, tötet keine Krankheitserreger.
 
 **Aufbewahren:** Lassen Sie alles abkühlen und füllen Sie es in gut schließende Gläser oder Beutel. Schütteln Sie Trockenobst 7 bis 10 Tage lang jeden Tag. Sehen Sie Feuchtigkeit am Glas, dann trocknen Sie weiter. Lagern Sie kühl, trocken und dunkel. Obst hält bei 16 °C etwa 1 Jahr und bei 27 °C 6 Monate, Gemüse etwa halb so lang. Werfen Sie alles weg, was schimmelt.
 

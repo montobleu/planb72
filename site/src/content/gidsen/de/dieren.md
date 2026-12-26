@@ -73,7 +73,7 @@ Quelle: [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme Hea
 | Hund oder Katze | ungefähr 50 ml pro Kilogramm Körpergewicht |
 | Rinder, Pferde, Maultiere | 20 bis 30 Liter pro Tier |
 | Ziegen, Schafe, Schweine | 10 bis 20 Liter pro Tier |
-| Hühner | 10 bis 20 Liter pro 100 Tiere |
+| Hühner | bis zu 250 ml pro Huhn, also 25 Liter pro 100 Tiere |
 
 Eine Katze von 4 kg braucht also 200 ml, ein Hund von 20 kg 1 Liter. Tiere, die Milch geben, und Tiere in der Hitze brauchen mehr.
 
@@ -197,7 +197,7 @@ Quelle: [Diereninrampen.nl: Retten Sie Ihr Tier bei einer Katastrophe](https://w
 
 **Generator:** immer draußen und weit weg von Öffnungen. Kohlenmonoxid tötet Mensch und Tier. Verwenden Sie keine Kerzen im Stall und ziehen Sie die Stecker der Geräte, bevor der Strom zurückkommt.
 
-**Aufbrechen.** Entscheiden Sie früh: Transport kostet Stunden. Legen Sie eine Hauptroute und eine Ausweichroute fest und sorgen Sie für ein Ziel mit Futter und Wasser. Gelingt es nicht, wählen Sie zwischen dem Stall und einem hoch gelegenen, eingezäunten Stück Land. Sorgen Sie dafür, dass jedes Tier einen Chip, eine Ohrmarke oder eine Markierung auf dem Fell hat. Für Hühner und Kaninchen: siehe [Hühner und Kleinvieh](/de/app/gids/kippen-en-kleinvee/).
+**Aufbrechen.** Entscheiden Sie früh: Transport kostet Stunden. Legen Sie eine Hauptroute und eine Ausweichroute fest und sorgen Sie für ein Ziel mit Futter und Wasser. Gelingt es nicht, wählen Sie zwischen dem Stall und einem hoch gelegenen, eingezäunten Stück Land. Sorgen Sie dafür, dass jedes Tier einen Chip, eine Ohrmarke oder eine Markierung auf dem Fell hat. Hühner und Kaninchen transportieren Sie in einer Kiste oder einem Käfig mit Luftlöchern und Stroh, mit Wasser bei jedem Halt.
 
 Quelle: [Wisconsin DATCP: Power Outages and Livestock](https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out) · [Nationales Krisenzentrum: Ein Plan für Tiere](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-tiere) · [Ready.gov: Pets](https://www.ready.gov/pets)
 

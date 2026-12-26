@@ -160,7 +160,7 @@ Quelle: [WHO: Typhoid](https://www.who.int/news-room/fact-sheets/detail/typhoid)
 
 Grippe beginnt plötzlich, 2 bis 3 Tage nach der Ansteckung, mit Fieber, Muskelschmerzen, Kopfschmerzen und trockenem Husten. Das Fieber dauert etwa 3 Tage, die Krankheit 1 bis 2 Wochen.
 
-- Ruhen Sie sich aus, trinken Sie mindestens 1,5 Liter pro Tag und halten Sie das Zimmer kühl und gelüftet.
+- Ruhen Sie sich aus, trinken Sie mindestens 2 Liter pro Tag und halten Sie das Zimmer kühl und gelüftet.
 - Kindern und Jugendlichen unter 16 Jahren geben Sie kein Aspirin.
 - Gehen Sie zu einem Arzt bei Atemnot, Benommenheit, Fieber, das nach einigen guten Tagen zurückkommt, oder wenn die kranke Person jünger als 5 Jahre oder schwanger ist oder eine chronische Krankheit hat.
 

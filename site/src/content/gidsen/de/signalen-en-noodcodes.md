@@ -60,7 +60,7 @@ Ohne Strom und Telefon sieht niemand, dass Sie Hilfe brauchen. Machen Sie es sic
 
 1. **Am Fenster oder an der Haustür:** Hängen Sie ein Blatt auf, auf dem in großen Buchstaben **HELP** steht, wenn Sie Hilfe brauchen, oder **OK**, wenn alles in Ordnung ist. Verwenden Sie einen dicken Stift oder schwarzes Klebeband, mindestens so groß wie ein Blatt A4.
 2. Schreiben Sie klein dazu, was nötig ist, das Datum und die Uhrzeit: „HELP. Sturz auf der Treppe. 2. Stock. 26/12, 14 Uhr.“
-3. **Vereinbaren Sie das Zeichen mit Ihrer Straße.** Ein rotes Tuch aus dem Fenster für Hilfe und ein weißes für alles in Ordnung funktioniert auch, wenn alle es kennen.
+3. **Vereinbaren Sie das Zeichen mit Ihrer Straße.** Haben Sie kein Papier, vereinbaren Sie Farben: Rot am Fenster heißt Hilfe nötig, Grün heißt alles in Ordnung. Achtung: Bei einer nuklearen Evakuierung bedeutet ein rotes Tuch an der Haustür, dass das Haus leer ist.
 4. **Ein Zeichen pro Tag für alle, die allein wohnen:** Vorhang auf vor 9 Uhr. Ist er dann noch zu, klopft der Nachbar an.
 5. **Geräusche:** drei Mal auf einer Pfeife blasen, drei Mal an ein Rohr klopfen oder drei Mal auf einen Topf schlagen. Warten Sie eine Minute und wiederholen Sie es.
 6. **Licht im Dunkeln:** drei Mal kurz, drei Mal lang, drei Mal kurz mit einer Taschenlampe am Fenster.

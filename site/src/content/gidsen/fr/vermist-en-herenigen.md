@@ -135,7 +135,7 @@ Ne cherchez vous-mêmes que si la police le demande ou si aucune aide ne peut ve
 2. Inscrivez chacun : nom, équipe, zone, heure de départ et de retour.
 3. Formez des équipes de 2 au minimum, avec lampe, eau, sifflet, vêtements chauds et trousse de secours.
 4. Divisez la carte en secteurs. Commencez par le dernier endroit connu et élargissez.
-5. Convenez de signaux, par exemple 1 coup de sifflet pour s'arrêter et écouter, 3 coups pour trouvé.
+5. Convenez de signaux, par exemple 1 coup de sifflet pour s'arrêter et écouter, 2 coups pour trouvé. Trois coups veulent toujours dire : j'ai besoin d'aide.
 
 **Pendant la recherche**
 

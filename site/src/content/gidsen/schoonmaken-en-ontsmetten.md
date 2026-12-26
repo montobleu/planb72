@@ -145,7 +145,7 @@ Bron: [CDC: When and How to Clean and Disinfect Your Home](https://www.cdc.gov/h
 
 **Zelf zeep maken** is een noodoplossing voor wie tijd en ervaring heeft, niet voor de eerste weken. Het principe: water sijpelt door een ton met lagen stro en houtas en wordt loog. Je kookt ongeveer 0,9 kg gesmolten vet met 3,8 liter van die loog, zo'n 45 minuten, tot de massa dik wordt. Daarna hardt ze tot een week uit.
 
-Loog verbrandt huid en ogen en is levensgevaarlijk bij inslikken. Werk buiten met een bril, handschoenen en lange mouwen, hou kinderen weg, en gebruik geen aluminium pan. Spat er loog op je huid of in je ogen, spoel dan meteen minstens 15 minuten met veel water. De sterkte van zelfgemaakte loog kan je niet goed meten: gebruik zulke zeep voor de was en de vloer, niet voor je gezicht of voor een baby.
+Loog verbrandt huid en ogen en is levensgevaarlijk bij inslikken. Werk buiten met een bril, handschoenen en lange mouwen, hou kinderen weg, en gebruik geen aluminium pan. Spat er loog op je huid of in je ogen, spoel dan meteen minstens 30 minuten met veel water. De sterkte van zelfgemaakte loog kan je niet goed meten: gebruik zulke zeep voor de was en de vloer, niet voor je gezicht of voor een baby.
 
 **Beter: leg een voorraad aan.** Blokken zeep blijven jaren goed en nemen weinig plaats in. Bleekwater verliest met de tijd kracht: schrijf de aankoopdatum op de fles en gebruik de oudste eerst.
 

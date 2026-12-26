@@ -125,7 +125,7 @@ Source : [WHO : Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.
 - la mère a des convulsions, respire difficilement, s'évanouit ou a de violents maux de tête et voit trouble ;
 - autre chose que la tête se présente en premier.
 
-Les jours suivants aussi, cherchez immédiatement une aide médicale si la mère a de la fièvre, saigne de nouveau davantage ou a mal au mollet. Faites de même si le bébé tète mal, a de la fièvre, reste froid ou a des convulsions, ou si le nombril saigne.
+Les jours suivants aussi, cherchez immédiatement une aide médicale si la mère a de la fièvre, saigne de nouveau davantage ou a mal au mollet. Si plus tard une serviette hygiénique est pleine en 1 heure, allez aussi immédiatement à l'hôpital. Cherchez aussi de l'aide si le bébé tète mal, a de la fièvre, reste froid ou a des convulsions, ou si le nombril saigne.
 
 **Si l'appel ne passe pas**
 

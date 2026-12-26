@@ -7,7 +7,7 @@ stappen:
   - "Steht die Straße unter Wasser, gehen Sie ins oberste Stockwerk, nie auf einen Dachboden ohne Ausweg."
   - "Nehmen Sie mit nach oben: Wasser, Essen, Medikamente, warme Kleidung, Decken, Lampe, Radio und Telefon."
   - "Schalten Sie Strom und Gas ab, wenn Sie trocken herankommen. Berühren Sie nichts Elektrisches, das nass ist."
-  - "Füllen Sie Badewanne, Eimer und Flaschen, solange das Leitungswasser klar ist."
+  - "Füllen Sie zuerst Flaschen, dann Eimer und Badewanne, solange das Leitungswasser klar ist."
   - "Auto im Wasser: Gurt lösen, Seitenfenster öffnen, sofort raus, kleine Kinder zuerst."
   - "Hängen Sie ein grelles Tuch hinaus und geben Sie nachts Licht. Rufen Sie bei Lebensgefahr 112 an, und geben Sie weiter Zeichen, wenn das nicht geht."
 niet:
@@ -84,7 +84,7 @@ Quelle: [Nationales Krisenzentrum: Flussüberschwemmung](https://krisenzentrum.b
 
 1. Zuerst Menschen und Tiere. Danach Wasser, Essen, Medikamente, warme und trockene Kleidung, Decken, Lampe, Radio, Telefon und Papiere.
 2. Schalten Sie den Strom ab und schließen Sie das Gas, nur wenn Sie trocken herankommen. Stehen Steckdosen oder der Sicherungskasten im Wasser, betreten Sie den Raum nicht mehr.
-3. Füllen Sie oben Badewanne, Eimer und Flaschen, solange das Leitungswasser noch klar läuft.
+3. Füllen Sie oben zuerst Flaschen, dann Eimer und Badewanne, solange das Leitungswasser noch klar läuft.
 4. Legen Sie Werkzeug bereit, um durch ein Fenster oder Dachfenster nach draußen zu kommen. Kriechen Sie nie auf einen Dachboden ohne Ausweg.
 5. Trocknen Sie alle ab und halten Sie alle warm. Nässe führt schnell zu Unterkühlung: siehe [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 6. Hängen Sie ein grelles Tuch aus dem Fenster. Benutzen Sie nachts Lampe und Pfeife: siehe [Signale und Notcodes](/de/app/gids/signalen-en-noodcodes/). Rufen Sie bei Lebensgefahr 112 an. Geht das nicht, geben Sie weiter Zeichen.
@@ -128,7 +128,7 @@ Quelle: [VNA (Niederlande): Fahrzeug im Wasser](https://www.vna-lease.nl/uploads
 
 ## Erste Tage
 
-- **Trinken.** Trinken Sie 3 Liter pro Person und Tag aus Ihrem Vorrat. Hochwasser kann Gülle, Heizöl und Chemikalien enthalten: Abkochen entfernt sie nicht. Trinken Sie es nicht. Siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
+- **Trinken.** Rechnen Sie mit 3 Litern pro Person und Tag aus Ihrem Vorrat, zum Trinken und Kochen. Hochwasser kann Gülle, Heizöl und Chemikalien enthalten: Abkochen entfernt sie nicht. Trinken Sie es nicht. Siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
 - **Essen.** Essen Sie zuerst, was keine Kühlung braucht. Werfen Sie alles weg, was nass wurde, auch Karton und Gläser mit Schraubdeckel. Eine unversehrte Dose dürfen Sie behalten: Entfernen Sie das Etikett, waschen Sie sie mit Seife und desinfizieren Sie sie oder kochen Sie sie 2 Minuten.
 - **Toilette.** Spülen Sie nicht, wenn die Kanalisation zurückläuft. Benutzen Sie einen Eimer mit Beutel: siehe [Hygiene und Sanitär ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/).
 - **Hände und Wunden.** Waschen Sie die Hände mit sauberem Wasser und Seife. Halten Sie Wunden aus dem Wasser und decken Sie sie ab: siehe [Wundversorgung, Infektion und Tetanus](/de/app/eerste-hulp/17-wondverzorging-en-infectie/).

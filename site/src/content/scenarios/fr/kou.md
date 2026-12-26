@@ -6,7 +6,7 @@ stappen:
   - "Réunissez tout le monde dans une seule petite pièce, portes fermées, couvertures devant les fenêtres et tapis sur le sol."
   - "Mettez des couches sèches, avec bonnet, moufles et chaussettes chaudes. Mangez et buvez régulièrement quelque chose de chaud."
   - "Ne vous chauffez jamais avec une cuisinière au gaz, un four ou un barbecue. Prévoyez pour chaque poêle de l'air frais et un détecteur de CO."
-  - "Remplissez d'eau des bouteilles et des seaux. Videz les conduites avant qu'il ne fasse 0 °C à l'intérieur."
+  - "Remplissez d'eau des bouteilles et des seaux. Videz les conduites dès que la température descend vers 5 °C dans une pièce où passent des conduites."
   - "Dormez serrés les uns contre les autres, avec une couche épaisse sous vous, et éteignez toute flamme."
   - "Passez chaque jour voir les personnes âgées, les malades et les familles avec un bébé. Amenez-les dans la pièce la plus chaude du voisinage."
   - "Si quelqu'un cesse de frissonner ou devient confus, réchauffez immédiatement cette personne et appelez le 112. Si l'appel ne passe pas, cherchez de l'aide dans le voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."

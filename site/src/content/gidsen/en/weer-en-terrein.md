@@ -96,7 +96,7 @@ Source: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details
 
 - **Thunder** is rarely heard further away than 10 km.
 - **A hissing sound** indicates immediate lightning danger: adopt the safety position at once.
-- **10-second rule**: count the seconds between the flash and the thunder and divide by three for the distance in km. If you count 10 seconds or less, the storm is dangerously close: look for a safe shelter.
+- **10-second rule**: count the seconds between the flash and the thunder and divide by three for the distance in km. If you hear thunder, look for a safe shelter. At 10 seconds or less you should already be in it.
 
 - Shelter in a solid building or a closed car with a metal roof. A tent, carport or canopy does not protect you.
 - **Wait 30 minutes after the last thunder** before going outside again. Start again from zero with every new clap of thunder.

@@ -135,7 +135,7 @@ Noteer elke dag op hetzelfde uur. Na een paar weken zie je verbanden.
 
 **Vraagstukken**
 
-1. Een gezin van 4 drinkt 3 liter water per persoon per dag. Hoeveel liter is dat voor 7 dagen? (84 liter)
+1. Een gezin van 4 heeft 3 liter water per persoon per dag nodig om te drinken en te koken. Hoeveel liter is dat voor 7 dagen? (84 liter)
 2. Hoeveel flessen van 2 liter zijn dat? (42)
 3. Je vertrekt om 13.45 uur en stapt 50 minuten. Hoe laat kom je aan? (14.35 uur)
 4. Er zijn 20 aardappelen. Een vierde is rot. Hoeveel zijn er nog goed? (15)

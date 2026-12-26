@@ -35,7 +35,7 @@ Regardez surtout à quel point la personne est malade. Cela en dit plus que le c
 
 - très confus, somnolent ou parole indistincte ;
 - très essoufflé ;
-- pas d'urine pendant toute une journée ;
+- pas d'urine pendant 12 heures ;
 - peau, lèvres ou langue pâles, grises, bleues ou marbrées ;
 - petites taches rouge violacé qui ne s'effacent pas à la pression ;
 - forts frissons ou fortes douleurs musculaires ;

@@ -125,7 +125,7 @@ Choisissez l'endroit le plus ensoleillé, avec au moins 6 heures de soleil pour 
 
 - Chaque bac a des trous en dessous. Des seaux, des caisses garnies d'un sac et des sacs de courses solides conviennent aussi. N'utilisez ni pneus ni récipients qui ont contenu des produits de nettoyage, de la peinture ou de l'huile.
 - Remplissez de terreau ou d'un mélange avec la moitié de compost. La terre de jardin ordinaire devient trop dure dans un pot.
-- Contrôlez chaque jour avec le doigt. Arrosez à la base, jusqu'à ce que l'eau sorte des trous. L'eau de pluie convient très bien.
+- Contrôlez chaque jour avec le doigt. Arrosez à la base, jusqu'à ce que l'eau sorte des trous. L'eau de pluie convient, au pied de la plante.
 - Un bac plein est lourd. Placez les bacs lourds contre le mur et non contre la rambarde.
 
 Source : [University of Maryland: Growing Vegetables in Containers](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables) · [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502)
@@ -137,7 +137,7 @@ Source : [University of Maryland: Growing Vegetables in Containers](https://www.
 - **Le compost** est le meilleur engrais : restes de légumes, herbe, feuilles et carton en couches, humides comme une éponge essorée.
 - **Le fumier frais** de poule, de lapin, de vache ou de cheval s'incorpore en automne. Entre le fumier frais et la récolte, il faut au moins 120 jours pour les légumes qui touchent le sol, et 90 jours pour les autres. N'utilisez jamais d'excréments humains, de chien ou de chat.
 - **Changez de place chaque année,** pour que les maladies ne s'installent pas. En hiver, couvrez le sol de feuilles ou de paille.
-- **L'eau pendant les semaines sèches :** comptez 25 litres par m² et par semaine, pluie comprise. Pour 20 m², cela fait 500 litres. La terre doit être humide sur 15 à 20 cm de profondeur : creusez avec une petite pelle pour vérifier. L'eau compte le plus pendant la floraison et la croissance des fruits. Utilisez de l'eau de pluie, pas l'eau potable dont vous avez besoin. Voir [Eau de pluie et puits](/fr/app/gids/regenwater-en-putten/).
+- **L'eau pendant les semaines sèches :** comptez 25 litres par m² et par semaine, pluie comprise. Pour 20 m², cela fait 500 litres. La terre doit être humide sur 15 à 20 cm de profondeur : creusez avec une petite pelle pour vérifier. L'eau compte le plus pendant la floraison et la croissance des fruits. Utilisez de l'eau de pluie, pas l'eau potable dont vous avez besoin. Arrosez au pied et non sur les feuilles. Lavez ce que vous mangez cru avec de l'eau potable, ou cuisez-le. Voir [Eau de pluie et puits](/fr/app/gids/regenwater-en-putten/).
 - **Limaces et chenilles :** ramassez-les le soir, et tendez un filet fin sur les choux.
 - **Après un accident nucléaire ou une inondation,** ne mangez rien du jardin avant que les autorités l'autorisent. Voir [Après le nuage](/fr/app/gids/na-de-wolk/).
 

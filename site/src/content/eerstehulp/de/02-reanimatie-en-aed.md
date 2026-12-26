@@ -29,6 +29,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,7 +55,7 @@ Quelle: [Gezondheid en Wetenschap: Wiederbelebung](https://www.gezondheidenweten
 1. Sorgen Sie für Sicherheit. Prüfen Sie das Bewusstsein: Sprechen Sie die Person laut an und rütteln Sie sanft an den Schultern.
 2. Rufen Sie um Hilfe. Bestimmen Sie jemanden.
 3. Machen Sie die Atemwege frei: Neigen Sie den Kopf nach hinten und heben Sie das Kinn an. Sehen, hören und fühlen Sie höchstens 10 Sekunden lang, ob die Person normal atmet.
-4. Rufen Sie 112 an oder lassen Sie anrufen, mit dem Telefon auf Lautsprecher. Funktioniert die Verbindung und hat niemand Erste-Hilfe-Kenntnisse, gibt die Leitstelle Anweisungen am Telefon. Kommt kein Anruf zustande, schicken Sie jemanden um Hilfe (siehe Rufen Sie 112 an, wenn). Sind Sie allein ohne funktionierendes Telefon und müssen Sie die betroffene Person verlassen, um Hilfe zu alarmieren: Alarmieren Sie zuerst Hilfe, kommen Sie zurück und beginnen Sie danach mit der Wiederbelebung.
+4. Rufen Sie 112 an oder lassen Sie anrufen, mit dem Telefon auf Lautsprecher. Funktioniert die Verbindung und hat niemand Erste-Hilfe-Kenntnisse, gibt die Leitstelle Anweisungen am Telefon. Kommt kein Anruf zustande, schicken Sie jemanden um Hilfe (siehe Rufen Sie 112 an, wenn). Sind Sie allein ohne funktionierendes Telefon und müssen Sie die betroffene Person verlassen, um Hilfe zu alarmieren: Alarmieren Sie zuerst Hilfe, kommen Sie zurück und beginnen Sie danach mit der Wiederbelebung. Nach Ertrinken führen Sie auch bei einem Erwachsenen zuerst 1 Minute lang die Wiederbelebung durch, beginnend mit 5 Beatmungen.
 5. Lassen Sie jemanden einen AED holen, wenn einer in der Nähe ist. Ein AED befindet sich in einem grünen Kasten oder einer grünen Verpackung. Sind Sie allein, verlassen Sie die betroffene Person nicht, außer der AED ist ganz in der Nähe und sichtbar.
 6. Legen Sie Ihre Hände in die Mitte des Brustkorbs, auf die untere Hälfte des Brustbeins. Legen Sie Ihre stärkere Hand auf das Brustbein und die andere darauf. Verschränken Sie die Finger.
 7. Geben Sie 30 Herzdruckmassagen (Thoraxkompressionen). Drücken Sie etwa 5 cm tief, nicht mehr als 6 cm. Drücken Sie 100 bis 120 Mal pro Minute. Lassen Sie den Brustkorb nach jeder Kompression vollständig zurückfedern und stützen Sie sich nicht darauf ab.
@@ -120,10 +122,10 @@ Rufen Sie mit eingeschaltetem Lautsprecher an und führen Sie die Wiederbelebung
 
 - Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Schicken Sie jemand anderen, um einen AED zu holen. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Sind Sie zu zweit: Eine Person führt die Wiederbelebung durch, die andere holt Hilfe und bringt einen AED mit, wenn möglich.
-- Sind Sie allein ohne Telefon: Bei einem Erwachsenen holen Sie zuerst Hilfe und beginnen dann mit der Wiederbelebung; bei einem Kind führen Sie zuerst 1 Minute lang die Wiederbelebung durch und holen dann Hilfe.
+- Sind Sie allein ohne Telefon: Bei einem Erwachsenen holen Sie zuerst Hilfe und beginnen dann mit der Wiederbelebung; bei einem Kind führen Sie zuerst 1 Minute lang die Wiederbelebung durch und holen dann Hilfe. Nach Ertrinken führen Sie auch bei einem Erwachsenen zuerst 1 Minute lang die Wiederbelebung durch, beginnend mit 5 Beatmungen.
 - Sind Sie allein, holen Sie keinen AED, außer er ist ganz in der Nähe und sichtbar. Beginnen Sie mit der Wiederbelebung.
 
-Quelle: [Gezondheid en Wetenschap: Wiederbelebung](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
+Quelle: [Gezondheid en Wetenschap: Wiederbelebung](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021: BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Nicht tun
 

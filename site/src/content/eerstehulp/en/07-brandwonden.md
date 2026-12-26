@@ -128,7 +128,7 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - there are serious symptoms, such as unconsciousness or breathing difficulties, or if the condition gets worse;
 - you are in doubt.
 
-Consult a doctor for a large first-degree burn, a second- or third-degree burn larger than a 2 euro coin, a burn on the face, hands, feet, joints or genitals, a burn caused by flames, or if the pain persists after 15 minutes of cooling.
+Consult a doctor for a large first-degree burn, a second- or third-degree burn larger than a 2 euro coin, a burn on the face, hands, feet, joints or genitals, a burn caused by flames, or if the pain persists after 20 minutes of cooling.
 
 If the phone works, always call the Poison Centre as well with a chemical product: 070 245 245.
 

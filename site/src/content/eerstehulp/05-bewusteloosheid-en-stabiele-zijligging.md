@@ -117,7 +117,7 @@ Bron: [Gezondheid en Wetenschap: Bewusteloosheid](https://www.gezondheidenwetens
 - Blijf de ademhaling regelmatig controleren, ook na lange tijd. Hou de luchtweg open.
 - Probeer de oorzaak te achterhalen, zoals diabetes, vergiftiging of een hoofdletsel. Kijk of er open verpakkingen van geneesmiddelen of producten in de buurt liggen en geef die aan de hulpdiensten (zie [Vergiftiging en CO](/app/eerste-hulp/12-vergiftiging-en-co/)).
 - Noteer wat je ziet en wanneer: hoe lang de persoon bewusteloos is, of hij reageert op stem of pijn, en elke verandering.
-- Vermoed je een wervelletsel en is hulp nog ver weg, en zijn er minstens twee helpers: dan mag je het slachtoffer op de zij draaien terwijl één helper het hoofd in één lijn met de rug houdt. Komt hulp snel, gebruik dan alleen het kantelen van het hoofd of het optillen van de kaak.
+- Vermoed je een wervelletsel en is hulp nog ver weg, en zijn er minstens twee helpers: dan mag je het slachtoffer op de zij draaien terwijl één helper het hoofd in één lijn met de rug houdt. Komt hulp snel, hou dan alleen de luchtweg open door de kaak omhoog te duwen, zonder het hoofd te kantelen.
 - Bij een duidelijk letsel aan hoofd, nek of romp kan je het slachtoffer op de rug laten liggen als het duidelijk ademt en de hulpdiensten snel ter plaatse zijn. Duurt het lang, dan gaat een vrije luchtweg via de zijligging voor.
 - Hou het slachtoffer warm. Leg iets tussen het lichaam en de grond, dek het toe met droge lagen en bescherm het tegen de wind.
 - Geef een bewusteloze of suffe persoon niets te eten of te drinken.

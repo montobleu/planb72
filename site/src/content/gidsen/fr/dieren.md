@@ -73,7 +73,7 @@ Source : [Ready.gov: Pets](https://www.ready.gov/pets) · [Ready.gov: Extreme He
 | Chien ou chat | environ 50 ml par kilogramme de poids corporel |
 | Bovins, chevaux, mulets | 20 à 30 litres par animal |
 | Chèvres, moutons, porcs | 10 à 20 litres par animal |
-| Poules | 10 à 20 litres pour 100 animaux |
+| Poules | jusqu'à 250 ml par poule, donc 25 litres pour 100 animaux |
 
 Un chat de 4 kg a donc besoin de 200 ml, un chien de 20 kg de 1 litre. Les animaux qui allaitent et ceux exposés à la chaleur ont besoin de plus.
 
@@ -197,7 +197,7 @@ Source : [Diereninrampen.nl : Sauvez votre animal en cas de catastrophe](https:/
 
 **Générateur :** toujours dehors et loin des ouvertures. Le monoxyde de carbone tue les personnes et les animaux. N'utilisez pas de bougies dans l'étable et débranchez les appareils avant le retour du courant.
 
-**Partir.** Décidez tôt : le transport prend des heures. Fixez un itinéraire principal et un itinéraire de réserve, et prévoyez une destination avec nourriture et eau. Si ce n'est pas possible, choisissez entre l'étable et un terrain clôturé en hauteur. Veillez à ce que chaque animal ait une puce, une marque auriculaire ou un marquage sur le pelage. Pour les poules et les lapins : voir [poules et petit élevage](/fr/app/gids/kippen-en-kleinvee/).
+**Partir.** Décidez tôt : le transport prend des heures. Fixez un itinéraire principal et un itinéraire de réserve, et prévoyez une destination avec nourriture et eau. Si ce n'est pas possible, choisissez entre l'étable et un terrain clôturé en hauteur. Veillez à ce que chaque animal ait une puce, une marque auriculaire ou un marquage sur le pelage. Transportez les poules et les lapins dans une caisse ou une cage avec des trous d'aération et de la paille, et donnez de l'eau à chaque arrêt.
 
 Source : [Wisconsin DATCP: Power Outages and Livestock](https://datcp.wi.gov/Documents/PowerOutageLivestock.pdf) · [SDSU Extension: Caring for animals when the power goes out](https://extension.sdstate.edu/caring-animals-when-power-goes-out) · [Centre de crise National : Un plan pour les animaux](https://centredecrise.be/fr/que-pouvez-vous-faire/faites-un-plan/un-plan-pour-vos-animaux) · [Ready.gov: Pets](https://www.ready.gov/pets)
 

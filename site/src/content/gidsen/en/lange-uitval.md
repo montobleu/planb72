@@ -112,9 +112,9 @@ Now assume that there is no phone, that the tap may run dry and that shops are c
 
 - **Water.** If the tap is dry, drain the hot water tank and the pipes. Never use water from radiators. Make rainwater or other doubtful water safe first: clear it and keep it at a rolling boil for at least 5 minutes. How to do that is explained in [Water](/en/app/gids/water/) and in the tool [Purifying water](/en/app/water-zuiveren/).
 - **Drink as much as normal.** Save on washing and washing-up, not on drinking.
-- **Empty the freezer.** Anything that still has ice crystals or is at 4 °C or colder can be cooked. Throw all the rest away. If it is too much for you, cook it and eat it with the neighbours.
+- **Empty the freezer.** Anything that still has ice crystals or is at 4 °C or colder can be cooked. Throw all the rest away, except bread, fruit and hard cheese. If it is too much for you, cook it and eat it with the neighbours.
 - **Cook once a day,** for everyone together. Keep hot water in a vacuum flask. All the ways to do it are in [Cooking without electricity](/en/app/gids/koken-zonder-stroom/).
-- **Emergency toilet.** Hang 2 bin bags in the bowl or a bucket, sprinkle in sawdust, cat litter or newspaper and tie them up every day. Always wash your hands afterwards.
+- **Emergency toilet.** Hang 2 bin bags in the bowl or a bucket, sprinkle in sawdust, cat litter or newspaper and tie them up when they are half full. Always wash your hands afterwards.
 - **Air.** Open the windows wide for 10 minutes every day, even when it is cold.
 - **Frost.** If it is freezing and the house is getting cold, drain the pipes before they burst. See [Shutting off gas, water and electricity](/en/app/gids/huis-afsluiten/).
 - **Need help and cannot call?** Send someone to the nearest police station, fire station or hospital. Ask there too where the municipality has an information point. See [Emergency numbers](/en/app/noodnummers/), under If you cannot call.
@@ -158,7 +158,7 @@ Do heavy work and everything that needs light during the day. Shift the times to
 
 | Time | What |
 |---|---|
-| 7:00 | get up, air the rooms for 10 minutes, empty the emergency toilet, wash hands |
+| 7:00 | get up, air the rooms for 10 minutes, check the emergency toilet, wash hands |
 | 8:00 | breakfast, hand out water and portions for the day, radio |
 | 9:00 | heavy work with 2 people: fetching water, wood, laundry, waste |
 | 10:00 | meet the neighbours, visit vulnerable people |

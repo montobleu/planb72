@@ -46,7 +46,7 @@ Raw or undercooked beans, especially red kidney beans, contain a substance that 
 
 1. Soak the beans for at least 5 hours, preferably overnight, in 2 to 3 times their volume of water.
 2. Throw away the soaking water and use fresh water.
-3. Boil vigorously for at least 10 minutes. Only then may you lower the heat or move the pan to the hay box.
+3. Boil vigorously for at least 10 minutes, then let them simmer gently. After 1 hour 30 minutes on the heat, the pan can go into the hay box for 3 hours.
 4. Add salt and tomato only at the end, otherwise the beans stay hard.
 
 If you are in a hurry, boil the beans for 2 minutes, leave them for 1 hour and throw that water away. Then allow about 1 hour 30 minutes of cooking, and 3 hours for chickpeas. Lentils and split peas do not need soaking. Tinned beans are already cooked: when fuel is short they are the best choice. One cup of dried beans gives about 2 cups cooked.

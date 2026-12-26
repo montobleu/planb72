@@ -46,7 +46,7 @@ Les haricots crus ou mal cuits, surtout les haricots rouges, contiennent une sub
 
 1. Faites tremper les haricots au moins 5 heures, de préférence une nuit, dans 2 à 3 fois leur volume d'eau.
 2. Jetez l'eau de trempage et prenez de l'eau fraîche.
-3. Faites bouillir fortement au moins 10 minutes. Ce n'est qu'ensuite que vous pouvez baisser le feu ou mettre la casserole dans la marmite norvégienne.
+3. Faites bouillir fortement au moins 10 minutes, puis laissez cuire à feu doux. Après 1 heure 30 minutes sur le feu, la casserole peut aller 3 heures dans la marmite norvégienne.
 4. N'ajoutez le sel et la tomate qu'à la fin, sinon les haricots restent durs.
 
 Si vous êtes pressé, faites bouillir les haricots 2 minutes, laissez-les reposer 1 heure et jetez cette eau. Comptez ensuite environ 1 heure 30 minutes de cuisson, et 3 heures pour les pois chiches. Les lentilles et les pois cassés n'ont pas besoin de trempage. Les haricots en boîte sont déjà cuits : quand le combustible manque, c'est le meilleur choix. Une tasse de haricots secs donne environ 2 tasses de haricots cuits.

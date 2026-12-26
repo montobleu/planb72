@@ -65,7 +65,7 @@ Product in het oog: spoel minstens 30 minuten (zie [Oogletsel](/app/eerste-hulp/
 
 ### Onbekende stof of ongeval met veel mensen
 
-1. Ga weg van de plek, tegen de wind in of dwars op de wind. Raak niets aan.
+1. Ga weg van de plek, dwars op de wind. Raak niets aan.
 2. Trek je bovenkleding, schoenen en sieraden uit. Knip kleding los die over het hoofd moet. Zo raak je het grootste deel van de stof kwijt.
 3. Stop alles in een plastic zak, knoop die dicht en laat hem buiten, ver van mensen en dieren.
 4. Was eerst je handen, daarna gezicht, haar en de rest van je lichaam, ook oksels en liezen. Gebruik veel lauw water en zeep. Schrob niet.

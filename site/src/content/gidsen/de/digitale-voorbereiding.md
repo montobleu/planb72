@@ -35,7 +35,7 @@ Quelle: [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready) · [Na
 1. Schalten Sie den Energiesparmodus ein und stellen Sie den Bildschirm auf die niedrigste lesbare Helligkeit.
 2. Schalten Sie WLAN, Bluetooth und Standort aus, wenn Sie sie nicht brauchen.
 3. Schließen Sie Videos und Spiele. Sie verbrauchen am meisten.
-4. Stellen Sie das Gerät in den Flugmodus und schalten Sie es jede Stunde 5 Minuten ein, um Nachrichten zu lesen. Bei schwachem Signal verbraucht ein Handy viel für die Netzsuche.
+4. Stellen Sie das Gerät in den Flugmodus und schalten Sie es zu festen Zeiten, zum Beispiel um 8, 13 und 19 Uhr, 5 Minuten ein, um Nachrichten zu lesen. Bei schwachem Signal verbraucht ein Handy viel für die Netzsuche.
 5. Schicken Sie SMS, statt anzurufen. Sie kommen in einem überlasteten Netz leichter durch und kosten weniger Akku.
 6. Nutzen Sie in der Familie ein Handy nach dem anderen und lassen Sie die übrigen aus.
 

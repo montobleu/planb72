@@ -29,6 +29,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -53,7 +55,7 @@ Source : [Gezondheid en Wetenschap : Réanimation](https://www.gezondheidenweten
 1. Assurez la sécurité. Vérifiez la conscience : parlez à voix haute et secouez doucement les épaules.
 2. Appelez à l'aide. Désignez quelqu'un.
 3. Libérez les voies respiratoires : basculez la tête en arrière et soulevez le menton. Regardez, écoutez et sentez pendant 10 secondes maximum si la personne respire normalement.
-4. Appelez le 112 ou faites appeler, avec le téléphone sur haut-parleur. Si la communication passe et que personne ne connaît les premiers secours, l'opérateur donne des instructions par téléphone. Si l'appel ne passe pas, envoyez quelqu'un chercher de l'aide (voir Appelez le 112 si). Si vous êtes seul sans téléphone qui fonctionne et devez quitter la victime pour donner l'alerte : allez d'abord donner l'alerte, revenez et commencez ensuite la réanimation.
+4. Appelez le 112 ou faites appeler, avec le téléphone sur haut-parleur. Si la communication passe et que personne ne connaît les premiers secours, l'opérateur donne des instructions par téléphone. Si l'appel ne passe pas, envoyez quelqu'un chercher de l'aide (voir Appelez le 112 si). Si vous êtes seul sans téléphone qui fonctionne et devez quitter la victime pour donner l'alerte : allez d'abord donner l'alerte, revenez et commencez ensuite la réanimation. Après une noyade, réanimez d'abord pendant 1 minute, même un adulte, en commençant par 5 insufflations.
 5. Faites chercher un DEA s'il y en a un à proximité. Un DEA se trouve dans une armoire ou un boîtier vert. Si vous êtes seul, ne quittez pas la victime, sauf si le DEA est tout proche et visible.
 6. Placez vos mains au milieu de la poitrine, sur la moitié inférieure du sternum. Placez votre main la plus forte contre le sternum et l'autre par-dessus. Entrecroisez les doigts.
 7. Faites 30 compressions thoraciques. Enfoncez d'environ 5 cm, pas plus de 6 cm. Comprimez 100 à 120 fois par minute. Laissez la poitrine revenir complètement après chaque compression et ne vous appuyez pas dessus.
@@ -120,10 +122,10 @@ Appelez avec le haut-parleur activé et continuez entre-temps la réanimation. S
 
 - Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Envoyez une autre personne chercher un DEA. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Si vous êtes deux : l'un réanime, l'autre va chercher de l'aide et rapporte un DEA si possible.
-- Si vous êtes seul sans téléphone : chez un adulte, allez d'abord chercher de l'aide et commencez ensuite la réanimation ; chez un enfant, réanimez d'abord pendant 1 minute et allez ensuite chercher de l'aide.
+- Si vous êtes seul sans téléphone : chez un adulte, allez d'abord chercher de l'aide et commencez ensuite la réanimation ; chez un enfant, réanimez d'abord pendant 1 minute et allez ensuite chercher de l'aide. Après une noyade, réanimez d'abord pendant 1 minute, même un adulte, en commençant par 5 insufflations.
 - Si vous êtes seul, n'allez pas chercher de DEA, sauf s'il est tout proche et visible. Commencez la réanimation.
 
-Source : [Gezondheid en Wetenschap : Réanimation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021 : Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021 : BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021 : Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
+Source : [Gezondheid en Wetenschap : Réanimation](https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021 : Basic Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf) · [ERC 2021 : BLS Step-by-step](https://cprguidelines-old.erc.edu/assets/posters/3.BLS-Algorithms-STEP-BY-STEP.pdf) · [ERC Guidelines 2021 : Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## À ne pas faire
 

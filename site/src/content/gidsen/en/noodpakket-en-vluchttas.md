@@ -74,7 +74,7 @@ Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can
 
 | Group | What |
 | --- | --- |
-| Drink and food | one litre of water, an empty bottle to refill, biscuits, nuts or bars |
+| Drink and food | 1.5 litres of water, an empty bottle to refill, biscuits, nuts or bars |
 | Warm and dry | spare clothing, 2 pairs of socks, rainwear, hat, blanket or sleeping bag |
 | Health | medicines for at least 3 days, preferably a week, with the list; bandage, plasters, gauze pads, scissors, tweezers, disinfectant |
 | Hygiene | toilet paper, soap, toothbrush, sanitary towels, 3 bin bags |

@@ -93,7 +93,7 @@ Tun Sie das sofort, bevor Sie sich zu den anderen setzen. Jede Minute zählt.
 2. Nehmen Sie Brille oder Kontaktlinsen ab.
 3. Stecken Sie alles in einen Beutel, knoten Sie ihn zu und stellen Sie ihn außerhalb des Wohnbereichs ab.
 4. Waschen Sie die Hände mit Seife. Dann Gesicht, Haare, Nase und Ohren, danach den Rest. Nicht fest reiben.
-5. Spülen Sie die Augen lange mit sauberem Wasser, wenn sie brennen.
+5. Spülen Sie brennende Augen mindestens 30 Minuten mit sauberem Wasser.
 6. Ziehen Sie saubere Kleidung an.
 
 Gibt es keinen Wasserhahn, verwenden Sie Flaschen oder Eimer und lassen Sie das Wasser vom Körper weg ablaufen. Helfen Sie jemand anderem, tragen Sie Handschuhe und waschen Sie danach Hände und Arme. Mehr in [Chemische Verbrennungen und Dekontamination](/de/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).

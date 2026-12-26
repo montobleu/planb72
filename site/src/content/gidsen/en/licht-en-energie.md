@@ -191,7 +191,7 @@ Source: [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/abo
 4. Connect devices directly with a heavy-duty outdoor extension cable, fully unrolled and undamaged.
 5. **Never plug a generator into a socket** to power the house. The electricity then flows out into the street and can kill neighbours or someone working on the grid. A connection to the consumer unit is a job for an electrician, with a switch that disconnects the grid.
 6. Switch it off and let it cool before you refuel. Petrol on a hot engine catches fire.
-7. Store fuel outside the living areas, in an approved jerrycan, away from fire.
+7. Store fuel in an approved jerrycan in a garden shed or detached garage, never in the house or basement, and away from fire.
 
 **Save fuel.** Do not run it all day. Do one or two sessions a day and use them for everything at once: cooling the freezer and fridge, charging power banks and batteries. Check in the manual how many litres it uses per hour and divide your supply by that. Ask the neighbours whether they want to connect too and have fuel.
 

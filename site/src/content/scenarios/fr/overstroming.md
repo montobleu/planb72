@@ -7,7 +7,7 @@ stappen:
   - "Si la route est sous l'eau, montez à l'étage le plus haut, jamais dans un grenier sans issue."
   - "Emportez en haut : eau, nourriture, médicaments, vêtements chauds, couvertures, lampe, radio et téléphone."
   - "Coupez courant et gaz si vous pouvez y accéder au sec. Ne touchez rien d'électrique qui soit mouillé."
-  - "Remplissez baignoire, seaux et bouteilles tant que l'eau du robinet est claire."
+  - "Remplissez d'abord les bouteilles, puis les seaux et la baignoire, tant que l'eau du robinet est claire."
   - "Voiture dans l'eau : ceinture détachée, vitre latérale ouverte, sortez tout de suite, petits enfants d'abord."
   - "Accrochez un tissu vif et faites de la lumière la nuit. Appelez le 112 en cas de danger de mort, et continuez à faire des signaux si c'est impossible."
 niet:
@@ -84,7 +84,7 @@ Source : [Centre de crise National : Inondation fluviale (rivière)](https://cen
 
 1. D'abord les personnes et les animaux. Ensuite eau, nourriture, médicaments, vêtements chauds et secs, couvertures, lampe, radio, téléphone et papiers.
 2. Coupez le courant et le gaz, seulement si vous pouvez y accéder au sec. Si des prises ou le tableau sont dans l'eau, n'entrez plus dans cette pièce.
-3. Remplissez en haut baignoire, seaux et bouteilles tant que l'eau du robinet coule encore claire.
+3. Remplissez en haut d'abord les bouteilles, puis les seaux et la baignoire, tant que l'eau du robinet coule encore claire.
 4. Préparez des outils pour sortir par une fenêtre ou une lucarne. Ne vous réfugiez jamais dans un grenier sans issue.
 5. Séchez tout le monde et gardez chacun au chaud. Être mouillé mène vite à l'hypothermie : voir [Hypothermie et gelures](/fr/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 6. Accrochez un tissu vif à la fenêtre. La nuit, utilisez une lampe et un sifflet : voir [Signaux et codes de détresse](/fr/app/gids/signalen-en-noodcodes/). Appelez le 112 en cas de danger de mort. Si c'est impossible, continuez à faire des signaux.
@@ -128,7 +128,7 @@ Source : [VNA (Pays-Bas) : voiture dans l'eau](https://www.vna-lease.nl/uploads/
 
 ## Premiers jours
 
-- **Boire.** Buvez 3 litres par personne et par jour de votre réserve. L'eau d'inondation peut contenir du fumier, du mazout et des produits chimiques : l'ébullition ne les enlève pas. Ne la buvez pas. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
+- **Boire.** Comptez 3 litres par personne et par jour de votre réserve, pour boire et cuisiner. L'eau d'inondation peut contenir du fumier, du mazout et des produits chimiques : l'ébullition ne les enlève pas. Ne la buvez pas. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/).
 - **Manger.** Mangez d'abord ce qui n'a pas besoin de froid. Jetez tout ce qui a été mouillé, aussi le carton et les bocaux à couvercle vissé. Vous pouvez garder une conserve intacte : enlevez l'étiquette, lavez-la au savon et désinfectez-la ou faites-la bouillir 2 minutes.
 - **Toilettes.** Ne tirez pas la chasse si les égouts refoulent. Utilisez un seau avec un sac : voir [Hygiène et sanitaires sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/).
 - **Mains et plaies.** Lavez-vous les mains à l'eau propre et au savon. Gardez les plaies hors de l'eau et couvrez-les : voir [Soins des plaies, infection et tétanos](/fr/app/eerste-hulp/17-wondverzorging-en-infectie/).

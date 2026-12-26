@@ -119,7 +119,7 @@ Quelle: [Gezondheid en Wetenschap: Bewusstlosigkeit](https://www.gezondheidenwet
 - Prüfen Sie die Atmung weiterhin regelmäßig, auch nach langer Zeit. Halten Sie die Atemwege offen.
 - Versuchen Sie, die Ursache herauszufinden, zum Beispiel Diabetes, Vergiftung oder eine Kopfverletzung. Schauen Sie, ob offene Verpackungen von Medikamenten oder Produkten in der Nähe liegen, und geben Sie diese dem Rettungsdienst (siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/)).
 - Notieren Sie, was Sie sehen und wann: wie lange die Person bewusstlos ist, ob sie auf Stimme oder Schmerz reagiert, und jede Veränderung.
-- Vermuten Sie eine Wirbelsäulenverletzung, ist Hilfe noch weit entfernt und gibt es mindestens zwei Helfer: Dann dürfen Sie die Person auf die Seite drehen, während ein Helfer den Kopf in einer Linie mit dem Rücken hält. Kommt Hilfe schnell, verwenden Sie nur das Neigen des Kopfes oder das Anheben des Kiefers.
+- Vermuten Sie eine Wirbelsäulenverletzung, ist Hilfe noch weit entfernt und gibt es mindestens zwei Helfer: Dann dürfen Sie die Person auf die Seite drehen, während ein Helfer den Kopf in einer Linie mit dem Rücken hält. Kommt Hilfe schnell, halten Sie nur die Atemwege offen, indem Sie den Kiefer nach oben schieben, ohne den Kopf zu neigen.
 - Bei einer eindeutigen Verletzung an Kopf, Hals oder Rumpf können Sie die Person auf dem Rücken liegen lassen, wenn sie deutlich atmet und der Rettungsdienst schnell vor Ort ist. Dauert es lange, haben freie Atemwege durch die Seitenlage Vorrang.
 - Halten Sie die Person warm. Legen Sie etwas zwischen den Körper und den Boden, decken Sie sie mit trockenen Schichten zu und schützen Sie sie vor Wind.
 - Geben Sie einer bewusstlosen oder benommenen Person nichts zu essen oder zu trinken.

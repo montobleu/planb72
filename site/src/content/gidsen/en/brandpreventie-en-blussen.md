@@ -194,7 +194,7 @@ Source: [Securex: Blustoestellen en hun gebruik](https://www.securex.be/getmedia
 
 ## Cooking without causing a fire
 
-- Cook outdoors if you can, on a level, non-flammable surface, at least 3 metres from the façade, fences and overhanging branches.
+- Cook outdoors if you can, on a level, non-flammable surface, at least 6 metres from windows and doors and at least 3 metres from the façade, fences and overhanging branches.
 - If you cook indoors on an appliance made for that purpose, stand it firmly on stone or metal, away from curtains, and ventilate. See [cooking without electricity](/en/app/gids/koken-zonder-stroom/).
 - Stay with it as long as the fire is burning. Turn handles inwards, roll up your sleeves and tie back long hair.
 - Before you start, put a fitting lid next to the flame and have a bucket of water ready.

@@ -33,7 +33,7 @@ Kijk vooral hoe ziek iemand is. Dat zegt meer dan het getal op de thermometer.
 
 - heel verward, suf of onduidelijk praten;
 - heel kortademig;
-- een hele dag niet plassen;
+- 12 uur niet plassen;
 - een bleke, grauwe, blauwe of gevlekte huid, lippen of tong;
 - paarsrode vlekjes die je niet kan wegdrukken;
 - hevige rillingen of spierpijn;

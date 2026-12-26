@@ -107,7 +107,7 @@ Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://kris
 
 ## Mengen pro Person und Tag
 
-Rechnen Sie mit etwa 2.200 Kilokalorien pro Person und Tag. Das entspricht diesen Mengen pro Produktgruppe.
+Rechnen Sie mit mindestens 2.100 kcal pro Person und Tag. Die Mengen unten sind etwas großzügiger: etwa 2.200 kcal.
 
 | Produktgruppe | Pro Person und Tag | 72 Stunden (3 Tage) | 2 Wochen (14 Tage) |
 | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://kris
 Grobe Richtwerte für einen guten Lagerort. Achten Sie auch auf die Art des Datums auf der Verpackung:
 
 - **Zu verbrauchen bis** steht auf frischem Fleisch, Fisch, Milchprodukten und Salaten. Essen Sie das nach diesem Datum nicht mehr, auch wenn es gut riecht.
-- **Mindestens haltbar bis** steht auf Nudeln, Reis, Konserven und trockenen Produkten. Gut gelagert kann das nach dem Datum noch sicher sein, mit etwas weniger Geschmack. Schauen, riechen und probieren Sie zuerst. In einer langen Krise werfen Sie es also nicht einfach weg.
+- **Mindestens haltbar bis** steht auf Nudeln, Reis, Konserven und trockenen Produkten. Gut gelagert kann das nach dem Datum noch sicher sein, mit etwas weniger Geschmack. In einer langen Krise werfen Sie es also nicht einfach weg. Schauen und riechen Sie zuerst. Ist eine Dose aufgebläht, undicht, verbeult oder verrostet oder riecht der Inhalt seltsam, werfen Sie sie weg, ohne zu probieren.
 
 | Produkt | Aufbewahrung | Haltbar |
 | --- | --- | --- |

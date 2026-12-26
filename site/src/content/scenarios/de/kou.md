@@ -6,7 +6,7 @@ stappen:
   - "Bringen Sie alle in einem einzigen kleinen Raum zusammen, Türen zu, Decken vor die Fenster und Teppiche auf den Boden."
   - "Ziehen Sie trockene Schichten an, mit Mütze, Fäustlingen und warmen Socken. Essen und trinken Sie regelmäßig etwas Warmes."
   - "Heizen Sie nie mit einem Gasherd, Backofen oder Grill. Sorgen Sie bei jedem Ofen für frische Luft und einen CO-Melder."
-  - "Füllen Sie Wasser in Flaschen und Eimer. Lassen Sie die Leitungen leerlaufen, bevor es drinnen 0 °C wird."
+  - "Füllen Sie Wasser in Flaschen und Eimer. Lassen Sie die Leitungen leerlaufen, sobald es in einem Raum mit Leitungen auf 5 °C abkühlt."
   - "Schlafen Sie dicht beieinander, mit einer dicken Schicht unter sich, und löschen Sie jede Flamme."
   - "Schauen Sie jeden Tag bei älteren Menschen, Kranken und Familien mit einem Baby vorbei. Holen Sie sie in den wärmsten Raum der Nachbarschaft."
   - "Hört jemand auf zu zittern oder wird jemand verwirrt, wärmen Sie die Person sofort auf und rufen Sie die 112 an. Gelingt das nicht, holen Sie Hilfe in der Nachbarschaft (siehe Notrufnummern, Wenn kein Anruf möglich ist)."

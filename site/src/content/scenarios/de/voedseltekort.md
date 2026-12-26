@@ -139,7 +139,7 @@ Quelle: [Nationales Krisenzentrum: Ausfall der Lebensmittelversorgung](https://k
 ## Vorab bereitlegen
 
 - Legen Sie einen Vorrat für mindestens 72 Stunden an, siehe [Notvorrat: Wasser und Lebensmittel für 72 Stunden und länger](/de/app/gids/noodvoorraad/). Bauen Sie ihn danach auf 10 Tage aus, wenn Sie Platz haben.
-- Rechnen Sie pro erwachsene Person mit etwa 2.200 kcal pro Tag.
+- Rechnen Sie mit etwa 2.100 kcal pro Person und Tag.
 - Kaufen Sie jedes Mal ein Produkt mehr von dem, was Sie ohnehin essen. Verbrauchen Sie das älteste zuerst.
 - Wählen Sie auch Essen, das kalt genießbar ist, und legen Sie einen Dosenöffner bereit, der ohne Strom funktioniert.
 - Haben Sie etwas Bargeld in kleinen Scheinen zu Hause.

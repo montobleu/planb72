@@ -158,7 +158,7 @@ Bron: [WHO: Typhoid](https://www.who.int/news-room/fact-sheets/detail/typhoid)
 
 Griep begint plots, 2 tot 3 dagen na besmetting, met koorts, spierpijn, hoofdpijn en droge hoest. De koorts duurt ongeveer 3 dagen, de ziekte 1 tot 2 weken.
 
-- Rust, drink minstens 1,5 liter per dag en hou de kamer koel en verlucht.
+- Rust, drink minstens 2 liter per dag en hou de kamer koel en verlucht.
 - Aan kinderen en jongeren onder 16 jaar geef je geen aspirine.
 - Ga naar een arts bij ademnood, sufheid, koorts die terugkomt na enkele goede dagen, of als de zieke jonger is dan 5 jaar, zwanger is of een chronische ziekte heeft.
 

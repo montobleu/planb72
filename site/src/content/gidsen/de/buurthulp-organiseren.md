@@ -38,7 +38,7 @@ Quelle: [Nationales Krisenzentrum: Ein Plan in Ihrer Nachbarschaft oder Ihrem Ve
 
 1. Kümmern Sie sich zuerst um Ihren eigenen Haushalt.
 2. Ziehen Sie feste Schuhe und Handschuhe an und nehmen Sie eine Lampe, Papier und einen Stift mit.
-3. **Bitten Sie jedes Haus, ein Zeichen aufzuhängen,** von der Straße aus sichtbar: **OK**, wenn alles in Ordnung ist, **HELP**, wenn Hilfe nötig ist. Haben Sie kein Papier, vereinbaren Sie Farben: Grün ist in Ordnung, Rot heißt Hilfe nötig.
+3. **Bitten Sie jedes Haus, ein Zeichen aufzuhängen,** von der Straße aus sichtbar: **OK**, wenn alles in Ordnung ist, **HELP**, wenn Hilfe nötig ist. Haben Sie kein Papier, vereinbaren Sie Farben: Grün ist in Ordnung, Rot heißt Hilfe nötig. Bei einer nuklearen Evakuierung bedeutet ein rotes Tuch an der Haustür, dass das Haus leer ist.
 4. Gehen Sie zuerst zu den Häusern mit HELP. Gehen Sie danach zu den Häusern ohne Zeichen: Dort kann jemand liegen, der nicht mehr bis zur Tür kommt. Schauen Sie später noch einmal bei OK vorbei.
 5. Fragen Sie an jeder Tür: Geht es allen gut, was brauchen Sie, was können Sie entbehren?
 6. Riechen Sie Gas, sehen Sie Rauch oder ist ein Gebäude beschädigt, gehen Sie nicht hinein. Rufen Sie die Menschen nach draußen.

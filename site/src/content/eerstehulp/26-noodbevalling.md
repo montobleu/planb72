@@ -123,7 +123,7 @@ Bron: [WHO: Pregnancy, Childbirth, Postpartum and Newborn Care](https://www.afro
 - de moeder stuipen heeft, moeilijk ademt, flauwvalt of hevige hoofdpijn heeft en wazig ziet;
 - er eerst iets anders dan het hoofdje komt.
 
-Zoek ook de dagen erna meteen medische hulp als de moeder koorts krijgt of opnieuw meer bloedt, of als haar kuit pijn doet. Doe dat ook als de baby slecht drinkt, koorts heeft, koud blijft of stuipen heeft, of als de navel bloedt.
+Zoek ook de dagen erna meteen medische hulp als de moeder koorts krijgt of opnieuw meer bloedt, of als haar kuit pijn doet. Is er later een maandverband vol in 1 uur, ga dan ook meteen naar een ziekenhuis. Zoek ook hulp als de baby slecht drinkt, koorts heeft, koud blijft of stuipen heeft, of als de navel bloedt.
 
 **Lukt bellen niet**
 

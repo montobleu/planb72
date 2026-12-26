@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -56,6 +58,7 @@ Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap
 4. Bewusstlos und keine normale Atmung:
    - Geben Sie zuerst 5 Beatmungen. Nach Ertrinken ist der Verlauf besser, wenn die Person zuerst beatmet wird.
    - Beginnen Sie danach mit der normalen Wiederbelebung: 30 Herzdruckmassagen und 2 Beatmungen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
+   - Sind Sie allein ohne Telefon, führen Sie zuerst 1 Minute lang die Wiederbelebung durch und holen Sie erst danach Hilfe.
    - Lassen Sie jemanden einen AED holen. Trocknen Sie den Brustkorb ab, bevor Sie die Elektroden aufkleben, und folgen Sie den Anweisungen des Geräts.
    - Machen Sie weiter, bis der Rettungsdienst übernimmt. Rechnen Sie mit einer möglichen Wirbelsäulenverletzung.
 5. Bewusstlos, aber normale Atmung: Bringen Sie die Person in die stabile Seitenlage. Vermuten Sie eine Wirbelsäulenverletzung, lassen Sie sie liegen, solange sie spontan atmet. Prüfen Sie jede Minute die Atmung.
@@ -94,9 +97,9 @@ Jede Person nach einem Ertrinkungsunfall muss untersucht werden, auch wenn es ni
 
 - Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie jemanden einen AED holen, wenn einer in der Nähe ist.
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande). Dort steht, was Sie bei einem Erwachsenen und bei einem Kind tun.
+- Sind Sie allein ohne Telefon, geben Sie zuerst 5 Beatmungen und führen Sie 1 Minute lang die Wiederbelebung durch. Holen Sie erst danach Hilfe, auch bei einem Erwachsenen. Siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
+Quelle: [Gezondheid en Wetenschap: Ertrinken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## Nicht tun
 

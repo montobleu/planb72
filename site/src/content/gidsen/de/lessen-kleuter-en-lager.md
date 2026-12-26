@@ -137,7 +137,7 @@ Notieren Sie jeden Tag zur selben Uhrzeit. Nach ein paar Wochen erkennen Sie Zus
 
 **Textaufgaben**
 
-1. Eine Familie mit 4 Personen trinkt 3 Liter Wasser pro Person und Tag. Wie viele Liter sind das für 7 Tage? (84 Liter)
+1. Eine Familie mit 4 Personen braucht 3 Liter Wasser pro Person und Tag zum Trinken und Kochen. Wie viele Liter sind das für 7 Tage? (84 Liter)
 2. Wie viele Flaschen von 2 Litern sind das? (42)
 3. Du gehst um 13.45 Uhr los und läufst 50 Minuten. Wann kommst du an? (14.35 Uhr)
 4. Es gibt 20 Kartoffeln. Ein Viertel ist faul. Wie viele sind noch gut? (15)

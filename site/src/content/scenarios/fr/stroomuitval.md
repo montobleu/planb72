@@ -50,6 +50,8 @@ bronnen:
     url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
   - naam: "Gouvernement britannique : Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Ready.gov : Safety Skills"
+    url: "https://www.ready.gov/safety-skills"
   - naam: "Centre de crise National : un kit d'urgence à la maison"
     url: "https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison"
 ---
@@ -60,8 +62,8 @@ Si la panne dure plus d'une demi-journée, suivez le guide [Sans électricité n
 
 **À vérifier d'abord : votre logement ou la rue ?** Si les voisins ont encore de la lumière, le problème vient de votre propre installation.
 
-1. Coupez l'interrupteur principal, puis l'interrupteur différentiel et les fusibles.
-2. Remettez-les dans le même ordre.
+1. Coupez d'abord les fusibles (disjoncteurs), puis l'interrupteur différentiel et ensuite l'interrupteur principal.
+2. Remettez tout dans l'ordre inverse : interrupteur principal, interrupteur différentiel, puis les fusibles un par un.
 3. Si quelque chose saute de nouveau, laissez ce circuit coupé et débranchez toutes les fiches de ce circuit. Le reste de la maison reste ainsi utilisable.
 
 **Si toute la rue est dans le noir,** il manque plus que la lumière :
@@ -73,7 +75,7 @@ Si la panne dure plus d'une demi-journée, suivez le guide [Sans électricité n
 - **Payer et faire le plein.** Les caisses, les distributeurs de billets et les pompes à carburant sont à l'arrêt.
 - **Portes et ascenseurs.** Cherchez la commande manuelle de la porte de garage tant que vous avez encore de la lumière.
 
-Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Croix-Rouge de Flandre : panne de courant et de communication](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+Source : [Centre de crise National : perturbation de l'électricité](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-de-lapprovisionnement-en-electricite) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Croix-Rouge de Flandre : panne de courant et de communication](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Bundestag allemand (TAB) : conséquences d'une panne de courant longue et étendue](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov : Safety Skills](https://www.ready.gov/safety-skills)
 
 ## Premières heures
 
@@ -98,7 +100,7 @@ Source : [Centre de crise National : brochure OFF/ON en cas de pénurie d'élect
 |---|---|
 | Viande, poisson, lait, œufs, légumes coupés et restes, 4 heures ou plus sans réfrigération | jeter |
 | Aliments du congélateur avec des cristaux de glace, ou à 4 °C ou moins | cuisiner ou recongeler |
-| Aliments du congélateur devenus plus chauds | jeter |
+| Aliments du congélateur devenus plus chauds | jeter, sauf le pain, les fruits et le fromage à pâte dure |
 | Odeur, couleur ou texture étrange, ou doute | jeter, ne jamais goûter |
 
 **Groupe électrogène**
@@ -114,7 +116,7 @@ Source : [Centre de crise National : brochure OFF/ON en cas de pénurie d'élect
 
 ## Au-delà de trois jours
 
-- **Répartissez votre courant.** D'abord les appareils médicaux, puis la radio, puis 1 lampe par soir, et seulement ensuite les téléphones. Le [planificateur d'énergie](/fr/app/energie/) montre combien d'heures vos batteries tiennent.
+- **Répartissez votre courant.** D'abord les appareils médicaux, puis une lampe pour se déplacer en sécurité, puis la radio à heures fixes, et seulement ensuite les téléphones. Le [planificateur d'énergie](/fr/app/energie/) montre combien d'heures vos batteries tiennent.
 - **Trouvez du courant.** Une voiture, une batterie externe avec panneau solaire, une batterie portable : voir [Lumière et énergie](/fr/app/gids/licht-en-energie/). Si vous avez des panneaux solaires sur le toit, ils ne fonctionnent généralement pas sans réseau. Les exceptions se trouvent dans [Panneaux solaires et batteries](/fr/app/gids/zonnepanelen-en-batterijen/).
 - **Vivez avec le soleil.** Cuisinez, faites la vaisselle, réparez et videz le seau des toilettes à la lumière du jour.
 - **Économisez le combustible.** Une seule pièce chauffée et une seule cuisson par jour pour plusieurs ménages ensemble.

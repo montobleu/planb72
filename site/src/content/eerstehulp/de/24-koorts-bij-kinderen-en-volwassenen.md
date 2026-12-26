@@ -35,7 +35,7 @@ Achten Sie vor allem darauf, wie krank jemand ist. Das sagt mehr als die Zahl au
 
 - sehr verwirrt, benommen oder undeutliche Sprache;
 - sehr kurzatmig;
-- einen ganzen Tag kein Urin;
+- 12 Stunden kein Urin;
 - blasse, graue, blaue oder fleckige Haut, Lippen oder Zunge;
 - violettrote Flecken, die sich nicht wegdrücken lassen;
 - starker Schüttelfrost oder starke Muskelschmerzen;

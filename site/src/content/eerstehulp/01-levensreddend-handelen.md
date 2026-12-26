@@ -79,7 +79,7 @@ Bron: [Rode Kruis-Vlaanderen: Vier stappen in eerste hulp](https://www.rodekruis
 12. Ademt het slachtoffer normaal maar reageert het niet: leg het in stabiele zijligging, tenzij je een wervelletsel vermoedt. Controleer elke minuut of de ademhaling normaal blijft (zie [Stabiele zijligging](/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 13. Verleen verdere eerste hulp in deze volgorde: hou de luchtweg vrij, stelp ernstige bloedingen ([Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)), koel brandwonden ([Brandwonden](/app/eerste-hulp/07-brandwonden/)), verzorg grote wonden en dek ze af, verzorg letsels aan botten, spieren en gewrichten ([Breuken](/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)), en verzorg daarna de minder ernstige verwondingen.
 14. Blijf bij het slachtoffer. Controleer regelmatig opnieuw het bewustzijn en de ademhaling, want de toestand kan plots verslechteren. Begin dan opnieuw bij stap 1 van de vier stappen.
-15. Geef een bewust slachtoffer geen eten of drinken. Leg uit wat er gebeurd is en wat er nog zal gebeuren.
+15. Geef een bewust slachtoffer geen eten of drinken, tenzij de pagina over het letsel dat zegt. Leg uit wat er gebeurd is en wat er nog zal gebeuren.
 16. Zijn er meerdere slachtoffers: bel 112 eerst om de ernst te melden en bel opnieuw zodra je meer weet. Kan je niet bellen, tel dan de slachtoffers en geef dat aantal mee aan wie hulp gaat halen. Help eerst wie problemen heeft met de ademhaling of de bloedsomloop.
 17. Was of ontsmet na de eerste hulp je handen.
 
@@ -152,7 +152,7 @@ Bron: [Gezondheid en Wetenschap: Bewusteloosheid](https://www.gezondheidenwetens
 - Neem de pols niet als enige test voor een hartstilstand. Dat is onbetrouwbaar.
 - Kantel het hoofd niet achterover als je een wervelletsel vermoedt.
 - Controleer de ademhaling niet langer dan 10 seconden.
-- Geef geen eten of drinken.
+- Geef geen eten of drinken, tenzij de pagina over het letsel dat zegt.
 - Film het slachtoffer niet en blokkeer de weg niet voor de hulpdiensten.
 
 Bron: [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Jeugd Rode Kruis: ResQ](https://jeugd.rodekruis.be/storage/jrk/jrk-resq-watermerk.pdf)

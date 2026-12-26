@@ -141,7 +141,7 @@ Ein Boiler ist ein Behälter, der warmes Leitungswasser speichert. Ein Durchlauf
 | --- | --- |
 | Heizkörper und Heizkessel | nichts |
 | Toilettenschüssel | nichts |
-| Schwimmbad und Teich mit chemischen Mitteln | Toilette, Putzen |
+| Schwimmbad und Teich mit chemischen Mitteln | Waschen, Toilette, Putzen |
 | Whirlpool und Wasserbett | Toilette |
 | Hochwasser | nichts, auch nicht nach Behandlung |
 | Wasser mit treibendem Schmutz, fremdem Geruch oder fremder Farbe, Öl oder Kraftstoff | nichts, auch nicht nach Behandlung |
@@ -232,7 +232,7 @@ Quelle: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-
 
 ## Was sich nicht trinkbar machen lässt
 
-**Kraftstoff, Schwermetalle, giftige oder radioaktive Stoffe verschwinden nicht** durch Abkochen, Chlor, Sonne oder Filtern. Trinken Sie solches Wasser nicht und waschen Sie sich nicht damit. Suchen Sie anderes Wasser.
+**Kraftstoff, Schwermetalle, giftige oder radioaktive Stoffe verschwinden nicht** durch Abkochen, Chlor, Sonne oder Filtern. Trinken Sie solches Wasser nicht und waschen Sie sich nicht damit. Suchen Sie anderes Wasser. Eine Ausnahme: Haben Sie nach einer Kernexplosion keine andere Quelle, entfernt Erde zusammen mit einem Filter einen großen Teil des Staubs. Siehe [Kernwaffe](/de/app/gids/kernwapen-en-radiologisch/).
 
 Destillieren entfernt Salze, Schwermetalle und die meisten chemischen Stoffe. Es braucht viel Brennstoff für wenig Wasser:
 

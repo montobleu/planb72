@@ -107,7 +107,7 @@ Source : [Centre de crise National : Un kit d'urgence chez vous](https://centred
 
 ## Quantités par personne et par jour
 
-Comptez environ 2 200 kilocalories par personne et par jour. Cela correspond à ces quantités par groupe de produits.
+Comptez au moins 2 100 kcal par personne et par jour. Les quantités ci-dessous sont un peu plus larges : environ 2 200 kcal.
 
 | Groupe de produits | Par personne et par jour | 72 heures (3 jours) | 2 semaines (14 jours) |
 | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Source : [Centre de crise National : Un kit d'urgence chez vous](https://centred
 Valeurs indicatives approximatives pour un bon lieu de stockage. Regardez aussi le type de date sur l'emballage :
 
 - **À consommer jusqu'au** figure sur la viande fraîche, le poisson, les produits laitiers et les salades. Ne les mangez plus après cette date, même s'ils sentent bon.
-- **À consommer de préférence avant le** figure sur les pâtes, le riz, les conserves et les produits secs. Bien conservés, ils peuvent encore être sûrs après la date, avec un peu moins de goût. Regardez, sentez et goûtez d'abord. Lors d'une longue crise, ne les jetez donc pas sans raison.
+- **À consommer de préférence avant le** figure sur les pâtes, le riz, les conserves et les produits secs. Bien conservés, ils peuvent encore être sûrs après la date, avec un peu moins de goût. Lors d'une longue crise, ne les jetez donc pas sans raison. Regardez et sentez d'abord. Si une boîte est bombée, fuit, est cabossée ou rouillée, ou si le contenu a une odeur étrange, jetez-la sans goûter.
 
 | Produit | Conservation | Durée de conservation |
 | --- | --- | --- |

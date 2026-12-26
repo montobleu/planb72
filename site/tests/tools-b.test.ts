@@ -92,9 +92,15 @@ test('water: geen hoeveelheid buiten de bron', () => {
   for (const l of [0, -1, 20.1, NaN]) assert.equal(bleekmiddel(l, 5, false), 'volume');
   assert.equal(druppelsPerLiter(4), null);
 });
+test('water: regenwater is drinkbaar na behandelen', () => {
+  const a = advies('regen', MIDDELEN);
+  assert.deepEqual([a.oordeel, a.helderMaken, a.dubbel, a.methodes[0]], ['behandelen', true, false, 'koken']);
+  assert.deepEqual(advies('regen', ['bleek']).methodes, ['bleek']);
+  assert.deepEqual(advies('regen', []).methodes, []);
+});
 test('water: beslisboom', () => {
   for (const s of ['chemisch', 'straling', 'overstroming']) assert.deepEqual([advies(s, MIDDELEN).oordeel, advies(s, MIDDELEN).methodes], ['niet', []]);
-  for (const s of ['regen', 'zwembad']) assert.equal(advies(s, MIDDELEN).oordeel, 'sanitair');
+  assert.deepEqual([advies('zwembad', MIDDELEN).oordeel, advies('zwembad', MIDDELEN).methodes], ['sanitair', []]);
   assert.deepEqual(advies('zout', ['bleek', 'filter']).methodes, []);
   assert.deepEqual(advies('zout', ['vuur']).methodes, ['distilleren']);
   assert.equal(advies('rivier', MIDDELEN).methodes[0], 'koken');

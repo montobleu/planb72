@@ -137,7 +137,7 @@ Record at the same time every day. After a few weeks you will see patterns.
 
 **Word problems**
 
-1. A family of 4 drinks 3 litres of water per person per day. How many litres is that for 7 days? (84 litres)
+1. A family of 4 needs 3 litres of water per person per day for drinking and cooking. How many litres is that for 7 days? (84 litres)
 2. How many 2 litre bottles is that? (42)
 3. You leave at 13:45 and walk for 50 minutes. What time do you arrive? (14:35)
 4. There are 20 potatoes. A quarter are rotten. How many are still good? (15)

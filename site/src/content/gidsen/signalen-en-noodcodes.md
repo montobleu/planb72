@@ -58,7 +58,7 @@ Zonder stroom en telefoon ziet niemand dat je hulp nodig hebt. Maak het zichtbaa
 
 1. **Aan het raam of de voordeur:** hang een blad met in grote letters **HELP** als je hulp nodig hebt, of **OK** als alles goed is. Gebruik een dikke stift of zwarte tape, minstens zo groot als een vel A4.
 2. Schrijf er in het klein bij wat er nodig is, de datum en het uur: "HELP. Val op de trap. 2e verdieping. 26/12, 14 uur."
-3. **Spreek het teken af met je straat.** Een rode doek uit het raam voor hulp en een witte voor alles goed werkt ook, als iedereen het kent.
+3. **Spreek het teken af met je straat.** Heb je geen papier, spreek dan kleuren af: rood aan het raam is hulp nodig, groen is alles goed. Let op: bij een nucleaire evacuatie betekent een rode doek aan de voordeur dat het huis leeg is.
 4. **Een teken per dag voor wie alleen woont:** gordijn open voor 9 uur. Is het nog dicht, dan klopt de buur aan.
 5. **Geluid:** drie keer blazen op een fluit, drie keer kloppen op een buis of drie keer op een pan slaan. Wacht een minuut en herhaal.
 6. **Licht in het donker:** drie keer kort, drie keer lang, drie keer kort met een zaklamp aan het raam.

@@ -126,7 +126,7 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 - er ernstige symptomen zijn, zoals bewusteloosheid of ademhalingsmoeilijkheden, of als de toestand verslechtert;
 - je twijfelt.
 
-Raadpleeg een arts bij een grote eerstegraadsbrandwonde, een tweede- of derdegraadsbrandwonde groter dan een muntstuk van 2 euro, een brandwonde aan gezicht, handen, voeten, gewrichten of geslachtsdelen, een brandwonde door vlammen, of als de pijn na 15 minuten koelen blijft.
+Raadpleeg een arts bij een grote eerstegraadsbrandwonde, een tweede- of derdegraadsbrandwonde groter dan een muntstuk van 2 euro, een brandwonde aan gezicht, handen, voeten, gewrichten of geslachtsdelen, een brandwonde door vlammen, of als de pijn na 20 minuten koelen blijft.
 
 Werkt de telefoon, bel bij een chemisch product dan altijd ook het Antigifcentrum: 070 245 245.
 

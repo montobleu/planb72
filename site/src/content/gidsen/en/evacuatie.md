@@ -84,7 +84,7 @@ Source: [National Crisis Center: Evacuating](https://crisiscenter.be/en/what-can
 
 ## Before you shut the door
 
-1. Put out stove, candles and fire. Unplug appliances, so that nothing starts up when the power returns.
+1. Put out stove, candles and fire. Unplug appliances, so that nothing starts up when the power returns. If you leave for a short time, the fridge and freezer may stay on.
 2. Turn off gas and water. If it is freezing, also drain the pipes: see [Shutting off gas, water and electricity and turning them back on](/en/app/gids/huis-afsluiten/).
 3. If water threatens: switch off the power while it is still dry, and put supplies and papers up high.
 4. Eat or share out what spoils quickly. Take the rubbish outside.

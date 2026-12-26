@@ -141,7 +141,7 @@ A hot-water tank stores warm tap water. An instant water heater has no tank. The
 | --- | --- |
 | Radiators and central heating boiler | nothing |
 | Toilet bowl | nothing |
-| Swimming pool and pond with chemicals | toilet, cleaning |
+| Swimming pool and pond with chemicals | washing, toilet, cleaning |
 | Hot tub and waterbed | toilet |
 | Floodwater | nothing, not even after treatment |
 | Water with floating dirt, a strange smell or colour, oil or fuel | nothing, not even after treatment |
@@ -232,7 +232,7 @@ Source: [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-
 
 ## What you cannot make drinkable
 
-**Fuel, heavy metals, toxic or radioactive substances are not removed** by boiling, chlorine, sunlight or filtering. Do not drink such water and do not wash with it. Look for other water.
+**Fuel, heavy metals, toxic or radioactive substances are not removed** by boiling, chlorine, sunlight or filtering. Do not drink such water and do not wash with it. Look for other water. One exception: if you have no other source at all after a nuclear explosion, soil and a filter remove a large part of the dust. See [Nuclear weapon](/en/app/gids/kernwapen-en-radiologisch/).
 
 Distilling removes salts, heavy metals and most chemicals. It takes a lot of fuel for little water:
 

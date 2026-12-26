@@ -91,7 +91,7 @@ Quelle: [Kind en Gezin: Zwanger](https://publicaties.vlaanderen.be/view-file/750
 - **Waschen:** Täglich den ganzen Körper waschen und den Intimbereich nach jedem Toilettengang mit sauberem, lauwarmem Wasser abspülen.
 - **Wasserlassen:** Gelingt es nicht oder schmerzt es stark, suchen Sie Hilfe.
 - **Trinken, Essen, Ruhe.** Geben Sie ihr Wasser in Reichweite, zusätzliches Essen und Schlaf. Lassen Sie andere kochen und tragen.
-- **Fieber ab 38 °C, Bauchschmerzen oder übel riechender Ausfluss** können auf eine Entzündung der Gebärmutter hinweisen. Suchen Sie noch am selben Tag einen Arzt auf.
+- **Fieber ab 38 °C, Bauchschmerzen oder übel riechender Ausfluss** können auf eine Entzündung der Gebärmutter hinweisen. Gehen Sie sofort in ein Krankenhaus, Tag oder Nacht.
 - **Niedergeschlagen.** Weinen in den ersten Tagen kommt oft vor. Dauert es länger als 2 Wochen, oder kann sie nicht mehr für sich oder das Baby sorgen, suchen Sie Hilfe.
 
 Lassen Sie Mutter und Baby von einer Fachkraft untersuchen, am besten innerhalb von 48 Stunden nach der Geburt, und noch einmal in der zweiten Woche.

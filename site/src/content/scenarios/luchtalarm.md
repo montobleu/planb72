@@ -72,7 +72,7 @@ Ga op de grond zitten of liggen, dicht bij een dragende binnenmuur. Heb je een m
 ### Buiten of in de auto
 
 - Ga het dichtstbijzijnde stevige gebouw in en loop door tot je geen ramen meer ziet.
-- **Geen gebouw:** onderdoorgang, muurtje, greppel of kuil. Alles onder het maaiveld is beter dan open terrein.
+- **Geen gebouw:** muurtje, greppel of kuil. Alles onder het maaiveld is beter dan open terrein.
 - **Fluitend geluid of een knal dichtbij:** meteen plat. Handen op je oren, mond open, tas op je hoofd. Wacht tot de reeks voorbij is en ga dan naar een diepere plek.
 - **In de auto of bus:** stop, stap uit en ga weg van de weg. Schuil niet naast of onder het voertuig.
 
@@ -89,19 +89,19 @@ Ga op de grond zitten of liggen, dicht bij een dragende binnenmuur. Heb je een m
 - Zet de radio aan op lage sterkte. Bel niet om informatie te vragen.
 - Blijf zitten als het even stil is. Beschietingen komen vaak in reeksen.
 - Vertrek alleen vroeger als de plek zelf beschadigd is, bij brand, gasgeur of stijgend water.
-- **Zag je een verblindende flits,** blijf dan minstens 24 uur binnen: [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
+- **Zag je een verblindende flits,** blijf dan minstens 24 uur binnen, zonder bericht 2 volle dagen: [Kernwapen](/app/gids/kernwapen-en-radiologisch/).
 - **Ruik je iets vreemds of krijg je tranende ogen,** ga dan naar boven en dicht een kamer af: [Chemische wolk](/app/wat-nu/chemisch/).
 
 ### Na een inslag dichtbij
 
 1. Kijk eerst naar jezelf, dan naar wie bij je is. Stop hevig bloeden meteen: druk hard op de wonde. Zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/).
 2. Ruik je gas of hoor je gesis: geen vlam, geen schakelaar, iedereen eruit.
-3. Is het gebouw beschadigd, neem dan de trap en ga weg. Hou minstens de helft van de hoogte van het gebouw als afstand.
+3. Is het gebouw beschadigd, neem dan de trap en ga weg. Blijf verder van de gevel dan het gebouw hoog is.
 4. Ga geen ruimte vol rook in. Sluit de deur van de brandende kamer.
 5. Pas op voor hangende kabels, los glas en nieuwe instortingen.
 6. Bel 112 voor gewonden of mensen onder puin. Lukt dat niet, stuur dan iemand naar een ziekenhuis, brandweerkazerne of politiekantoor. Zie [Noodnummers](/app/noodnummers/).
 
-Trek niemand zelf onder het puin uit. Praat tegen de persoon, hou hem of haar warm en stil, en markeer de plek voor de redders. Meer in [Beknelling en explosieletsel](/app/eerste-hulp/30-beknelling-en-explosieletsel/).
+Trek niet aan iemand die onder puin zit. Neem alleen los, licht puin weg. Zit iemand korter dan 30 minuten bekneld en kan het veilig, bevrijd hem dan meteen. Zit hij langer vast, praat dan met hem, hou hem warm en stil en markeer de plek voor de redders. Meer in [Beknelling en explosieletsel](/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
 ### Je zit zelf vast onder puin
 
@@ -114,9 +114,9 @@ Trek niemand zelf onder het puin uit. Praat tegen de persoon, hou hem of haar wa
 
 Dat kan fosfor zijn. Het brandt zolang er lucht bij kan.
 
-1. Ga tegen de wind in weg van het vuur. Probeer het niet te blussen.
+1. Ga dwars op de wind weg van het vuur en de rook. Probeer het niet te blussen.
 2. Knip kleren met brandende deeltjes weg. Raak ze niet aan met blote handen.
-3. Hou de plek onder water, of spoel minstens 15 minuten zacht met koud, schoon water.
+3. Hou de plek onder water, of spoel minstens 30 minuten zacht met koud, schoon water.
 4. Leg er een schone, natte doek op en hou die nat tot er medische hulp is.
 5. Smeer er geen zalf, zuiveringszout of waterstofperoxide op. Raak het gebruikte spoelwater niet aan.
 

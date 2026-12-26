@@ -19,6 +19,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "British Red Cross: Drowning first aid"
+    url: https://www.redcross.org.uk/first-aid/learn-first-aid/drowning
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -56,6 +58,7 @@ Source : [Gezondheid en Wetenschap : Noyade](https://www.gezondheidenwetenschap.
 4. Inconsciente et ne respire pas normalement :
    - Donnez d'abord 5 insufflations. Après une noyade, l'issue est meilleure si la victime reçoit d'abord des insufflations.
    - Commencez ensuite la réanimation habituelle : 30 compressions thoraciques et 2 insufflations (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
+   - Si vous êtes seul sans téléphone, réanimez d'abord pendant 1 minute et n'allez chercher de l'aide qu'ensuite.
    - Faites chercher un DEA. Séchez la poitrine avant de coller les électrodes, et suivez les instructions de l'appareil.
    - Continuez jusqu'à ce que les services de secours prennent le relais. Tenez compte d'une éventuelle lésion de la colonne vertébrale.
 5. Inconsciente mais respire normalement : placez la victime en position latérale de sécurité. Si vous soupçonnez une lésion de la colonne vertébrale, laissez-la couchée tant qu'elle respire spontanément. Vérifiez la respiration chaque minute.
@@ -94,9 +97,9 @@ Toute victime de noyade doit être examinée, même si cela ne semble pas si gra
 
 - Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Faites chercher un DEA par quelqu'un s'il y en a un à proximité.
-- Si vous réanimez et êtes seul sans téléphone, voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/) (Si l'appel ne passe pas). Vous y trouverez ce qu'il faut faire pour un adulte et pour un enfant.
+- Si vous êtes seul sans téléphone, donnez d'abord 5 insufflations et réanimez pendant 1 minute. N'allez chercher de l'aide qu'ensuite, même pour un adulte. Voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/).
 
-Source : [Gezondheid en Wetenschap : Noyade](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
+Source : [Gezondheid en Wetenschap : Noyade](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verdrinking) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes) · [British Red Cross: Drowning](https://www.redcross.org.uk/first-aid/learn-first-aid/drowning)
 
 ## À ne pas faire
 

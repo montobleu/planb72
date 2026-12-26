@@ -44,7 +44,7 @@ Rauwe of halfgare bonen, vooral rode nierbonen, bevatten een stof waar je binnen
 
 1. Week de bonen minstens 5 uur, liefst een nacht, in 2 tot 3 keer hun volume aan water.
 2. Gooi het weekwater weg en neem vers water.
-3. Laat minstens 10 minuten hevig koken. Pas daarna mag het vuur lager of de pan in de hooikist.
+3. Laat minstens 10 minuten hevig koken en daarna zacht verder garen. Na 1 uur 30 minuten op het vuur mag de pan 3 uur in de hooikist.
 4. Voeg zout en tomaat pas op het einde toe, anders blijven ze hard.
 
 Heb je haast, kook de bonen dan 2 minuten, laat ze 1 uur staan en gooi dat water weg. Reken daarna op ongeveer 1 uur 30 minuten kooktijd, en 3 uur voor kikkererwten. Linzen en spliterwten hoef je niet te weken. Bonen uit blik zijn al gaar: bij weinig brandstof zijn die de beste keuze. Een kopje droge bonen geeft ongeveer 2 kopjes gekookte.

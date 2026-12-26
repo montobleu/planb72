@@ -155,7 +155,7 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 
 - **Garen Sie Wild bis in den Kern auf über 80 °C.** Ohne Thermometer: kein rosa Fleisch, klarer Saft und Fleisch, das sich vom Knochen löst. Schmoren oder Kochen ist am sichersten, und Sie trinken den Sud mit.
 - Essen Sie es am selben Tag. Reste, die 2 Stunden oder länger nicht gekühlt waren, werfen Sie weg.
-- **Mehr, als Sie essen können?** Garen Sie alles sofort und teilen Sie mit den Nachbarn. Bei Frost können Sie Fleisch draußen in einer geschlossenen Kiste einfrieren lassen. Das macht haltbar, tötet aber keine Krankheitserreger.
+- **Mehr, als Sie essen können?** Garen Sie alles sofort und teilen Sie mit den Nachbarn. Bei Frost kühlen Sie das Fleisch mit Wasserflaschen, die Sie draußen gefrieren ließen. Das macht haltbar, tötet aber keine Krankheitserreger.
 - **Rohes Fleisch zu trocknen, kalt zu räuchern oder zu salzen ist nicht sicher.** Wie Sie Fleisch trocknen, nachdem Sie es zuerst erhitzt haben, steht in [Lebensmittel ohne Strom haltbar machen](/de/app/gids/voedsel-bewaren/).
 - Fleisch von Wildschwein oder kranken Tieren wird durch keine Art der Haltbarmachung sicher.
 - Riecht Fleisch sauer, fühlt es sich klebrig an oder schimmelt es, werfen Sie es weg.

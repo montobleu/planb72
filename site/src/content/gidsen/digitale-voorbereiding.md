@@ -33,7 +33,7 @@ Bron: [Ready.gov: Get Tech Ready](https://www.ready.gov/get-tech-ready) · [Nati
 1. Zet de spaarstand aan en het scherm op de laagste leesbare helderheid.
 2. Schakel wifi, bluetooth en locatie uit als je ze niet gebruikt.
 3. Sluit video en spelletjes. Die verbruiken het meest.
-4. Zet het toestel in vliegtuigmodus en zet het elk uur 5 minuten aan om berichten te lezen. In een gebied met zwak signaal verbruikt een telefoon veel aan zoeken.
+4. Zet het toestel in vliegtuigmodus en zet het op vaste uren, bijvoorbeeld om 8, 13 en 19 uur, 5 minuten aan om berichten te lezen. In een gebied met zwak signaal verbruikt een telefoon veel aan zoeken.
 5. Stuur sms-berichten in plaats van te bellen. Die raken makkelijker door bij een druk netwerk en kosten minder batterij.
 6. Gebruik in een gezin één telefoon tegelijk en laat de andere uit.
 

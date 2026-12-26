@@ -35,7 +35,7 @@ Look above all at how ill someone is. That says more than the number on the ther
 
 - very confused, drowsy or slurred speech;
 - very short of breath;
-- no urine for a whole day;
+- no urine for 12 hours;
 - pale, grey, blue or mottled skin, lips or tongue;
 - purple-red spots that do not fade when pressed;
 - severe shivering or muscle pain;

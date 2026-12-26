@@ -67,7 +67,7 @@ Product in the eye: rinse for at least 30 minutes (see [Eye injury](/en/app/eers
 
 ### Unknown substance or incident with many people
 
-1. Move away from the place, into the wind or across the wind. Do not touch anything.
+1. Move away from the place, across the wind. Do not touch anything.
 2. Take off your outer clothing, shoes and jewellery. Cut off clothing that has to go over the head. This gets rid of most of the substance.
 3. Put everything in a plastic bag, tie it shut and leave it outside, far from people and animals.
 4. Wash your hands first, then your face, hair and the rest of your body, including armpits and groin. Use plenty of lukewarm water and soap. Do not scrub.

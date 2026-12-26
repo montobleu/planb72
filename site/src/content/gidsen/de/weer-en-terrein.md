@@ -96,7 +96,7 @@ Quelle: [US Army TC 3-97.61 Military Mountaineering](https://archive.org/details
 
 - **Donner** hören Sie selten weiter als 10 km.
 - **Ein zischendes Geräusch** weist auf unmittelbare Blitzgefahr hin: Nehmen Sie sofort die Sicherheitshaltung ein.
-- **10-Sekunden-Regel**: Zählen Sie die Sekunden zwischen Blitz und Donner und teilen Sie durch drei, um die Entfernung in km zu erhalten. Zählen Sie 10 Sekunden oder weniger, dann ist das Gewitter gefährlich nah: Suchen Sie einen sicheren Unterschlupf.
+- **10-Sekunden-Regel**: Zählen Sie die Sekunden zwischen Blitz und Donner und teilen Sie durch drei, um die Entfernung in km zu erhalten. Hören Sie Donner, suchen Sie einen sicheren Unterschlupf. Bei 10 Sekunden oder weniger müssen Sie schon darin sein.
 
 - Suchen Sie Schutz in einem festen Gebäude oder einem geschlossenen Auto mit Metalldach. Ein Zelt, Carport oder Vordach schützt nicht.
 - **Warten Sie 30 Minuten nach dem letzten Donner**, bevor Sie wieder nach draußen gehen. Zählen Sie bei jedem neuen Donner von vorn.

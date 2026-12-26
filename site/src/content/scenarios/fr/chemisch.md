@@ -93,7 +93,7 @@ Faites-le tout de suite, avant de rejoindre les autres. Chaque minute compte.
 2. Retirez lunettes ou lentilles.
 3. Mettez tout dans un sac, nouez-le et placez-le hors de la pièce de vie.
 4. Lavez-vous les mains au savon. Puis le visage, les cheveux, le nez et les oreilles, ensuite le reste. Ne frottez pas fort.
-5. Rincez longuement les yeux à l'eau propre s'ils brûlent.
+5. Rincez les yeux qui brûlent au moins 30 minutes à l'eau propre.
 6. Mettez des vêtements propres.
 
 S'il n'y a pas de robinet, utilisez des bouteilles ou des seaux et laissez l'eau s'écouler loin de votre corps. Si vous aidez quelqu'un, portez des gants et lavez-vous ensuite les mains et les bras. Plus de détails dans [Brûlures chimiques et décontamination](/fr/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).

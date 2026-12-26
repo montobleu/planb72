@@ -151,7 +151,7 @@ Meet elke 6 uur, en vaker als het slechter gaat. Meet in rust.
 | --- | --- | --- | --- |
 | Ademhaling | tel 1 minuut hoe vaak de borst omhooggaat, zonder het te zeggen | 12 tot 20 per minuut | duidelijk sneller dan 20 en stijgend; boven 30 of moeite met praten: meteen |
 | Hartslag | twee vingers op de pols, tel 1 minuut | 60 tot 100 per minuut | zwak en snel, heel traag of onregelmatig |
-| Temperatuur | thermometer, altijd op dezelfde plek | 36,5 tot 37,3 °C | zie hierboven |
+| Temperatuur | thermometer, altijd op dezelfde plek | 35,8 tot 37,5 °C | zie hierboven |
 | Bewustzijn | praat en stel een eenvoudige vraag | wakker en helder | nieuw verward of suf |
 
 **Bij kinderen gaat het sneller.** Te snel is: 60 of meer per minuut onder 2 maanden, 50 of meer van 2 tot 12 maanden, 40 of meer van 1 tot 5 jaar. Trekt de huid tussen of onder de ribben in, zoek dan meteen hulp.

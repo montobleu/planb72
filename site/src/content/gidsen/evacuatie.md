@@ -82,7 +82,7 @@ Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-j
 
 ## Voor je de deur dichttrekt
 
-1. Doof kachel, kaarsen en vuur. Trek stekkers uit, zodat niets aanspringt als de stroom terugkomt.
+1. Doof kachel, kaarsen en vuur. Trek stekkers uit, zodat niets aanspringt als de stroom terugkomt. Bij een kort vertrek mogen koelkast en diepvries aan blijven.
 2. Sluit gas en water af. Vriest het, laat dan ook de leidingen leeglopen: zie [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
 3. Bij dreigend water: zet de stroom af zolang het nog droog is, leg voorraad en papieren hoog.
 4. Eet of verdeel wat snel bederft. Neem het vuilnis mee naar buiten.

@@ -21,7 +21,7 @@ export type Advies = {
 export function advies(soort: Soort, middelen: readonly Middel[]): Advies {
   const heeft = (m: Middel) => middelen.includes(m);
   const niets = { helderMaken: false, methodes: [], dubbel: false };
-  if (soort === 'regen' || soort === 'zwembad') return { oordeel: 'sanitair', ...niets };
+  if (soort === 'zwembad') return { oordeel: 'sanitair', ...niets };
   if (soort === 'chemisch' || soort === 'straling' || soort === 'overstroming') return { oordeel: 'niet', ...niets };
   if (soort === 'zout') return { oordeel: 'distilleren', ...niets, methodes: heeft('vuur') ? ['distilleren'] : [] };
   const chemie = heeft('bleek') || heeft('dioxide') || heeft('tablet');

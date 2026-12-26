@@ -91,7 +91,7 @@ Doe dit meteen, voor je bij de anderen gaat zitten. Elke minuut telt.
 2. Neem bril of contactlenzen uit.
 3. Stop alles in een zak, knoop dicht en zet de zak buiten de leefruimte.
 4. Was je handen met zeep. Dan gezicht, haar, neus en oren, daarna de rest. Niet hard wrijven.
-5. Spoel je ogen lang met schoon water als ze branden.
+5. Spoel branderige ogen minstens 30 minuten met schoon water.
 6. Trek schone kleren aan.
 
 Is er geen kraan, gebruik dan flessen of emmers en laat het water van je lichaam weg lopen. Help je iemand anders, draag dan handschoenen en was daarna je handen en armen. Meer in [Chemische brandwonden en ontsmetting](/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/).

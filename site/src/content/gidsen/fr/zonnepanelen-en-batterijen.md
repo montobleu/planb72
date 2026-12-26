@@ -80,7 +80,7 @@ Watts × heures = wattheures (Wh). Volts × ampères-heures (Ah) = aussi des wat
 
 Une batterie de 12 V et 100 Ah contient 1.200 Wh. D'une batterie au plomb, n'utilisez de préférence que la moitié : 600 Wh. D'une batterie au lithium (LFP), vous pouvez utiliser la plus grande partie.
 
-**Été et hiver.** Un panneau de 100 W qui donne 400 Wh un jour d'été n'atteint parfois pas 50 Wh un jour d'hiver sombre. Décembre fournit environ 2 % d'une année, juin environ 13 %. En hiver, comptez donc sur la batterie et chargez-la à fond à l'avance.
+**Été et hiver.** Un panneau de 100 W qui donne 400 Wh un jour d'été n'atteint parfois pas 50 Wh un jour d'hiver sombre. Décembre fournit environ 2 % d'une année, juin environ 13 %. Cela vaut pour des panneaux fixes sur le toit. Un panneau mobile que vous dressez en hiver, bien incliné vers le sud, atteint en décembre presque le double de cette part. En hiver, comptez donc sur la batterie et chargez-la à fond à l'avance.
 
 Tout ce qui chauffe (bouilloire, plaque de cuisson, radiateur électrique) est trop lourd pour un petit kit.
 
@@ -165,7 +165,7 @@ Source : [HSE : Using electric storage batteries safely](https://www.hse.gov.uk/
 
 - **Prise allume-cigare :** convient aux téléphones, à une radio et aux petits chargeurs. Le courant maximal figure dans le manuel et sur le fusible.
 - **Petit convertisseur de 12 vers 230 V :** jusqu'à environ 150 W par l'allume-cigare. Un plus puissant se raccorde directement à la batterie, avec un fusible.
-- **Ne videz pas la batterie de démarrage.** Chargez plutôt quand vous roulez de toute façon, ou laissez tourner le moteur un moment chaque heure. Faites-le uniquement dehors, jamais dans un garage : les gaz d'échappement tuent.
+- **Ne videz pas la batterie de démarrage.** Chargez plutôt quand vous roulez de toute façon, et arrêtez quand la batterie est à moitié vide. Si vous laissez quand même tourner le moteur un moment, faites-le uniquement dehors, jamais dans un garage : les gaz d'échappement tuent.
 - **Voiture électrique avec prise (V2L) :** l'une des meilleures sources de secours, souvent suffisante pour un frigo, l'éclairage et des chargeurs pendant des jours. Branchez les appareils à la voiture directement ou avec une rallonge. Gardez assez de réserve pour partir.
 
 Relier la voiture à l'installation fixe de votre maison est interdit.

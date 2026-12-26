@@ -139,7 +139,7 @@ Source: [National Crisis Center: failure of the food supply](https://crisiscente
 ## Prepare in advance
 
 - Build up a stock for at least 72 hours, see [Emergency supply: water and food for 72 hours and longer](/en/app/gids/noodvoorraad/). Then extend it to 10 days if you have the space.
-- Allow about 2,200 kcal per adult per day.
+- Allow about 2,100 kcal per person per day.
 - Each time, buy one extra product of what you already eat. Use the oldest first.
 - Also choose food that can be eaten cold, and keep a tin opener that works without power.
 - Keep some cash in small notes at home.

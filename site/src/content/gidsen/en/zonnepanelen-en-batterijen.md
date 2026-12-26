@@ -80,7 +80,7 @@ Watts × hours = watt-hours (Wh). Volts × ampere-hours (Ah) = also watt-hours.
 
 A battery of 12 V and 100 Ah holds 1,200 Wh. With a lead-acid battery it is best to use only half: 600 Wh. With a lithium battery (LFP) you can use most of it.
 
-**Summer and winter.** A 100 W panel that gives 400 Wh on a summer day sometimes manages less than 50 Wh on a dark winter day. December supplies about 2% of a year, June about 13%. In winter, therefore, rely on the battery and charge it fully beforehand.
+**Summer and winter.** A 100 W panel that gives 400 Wh on a summer day sometimes manages less than 50 Wh on a dark winter day. December supplies about 2% of a year, June about 13%. This applies to fixed roof panels. A loose panel that you set up steeply facing south in winter reaches almost double that share in December. In winter, therefore, rely on the battery and charge it fully beforehand.
 
 Anything that heats (kettle, hotplate, electric heater) is too much for a small set.
 
@@ -165,7 +165,7 @@ Source: [HSE: Using electric storage batteries safely](https://www.hse.gov.uk/PU
 
 - **Cigarette lighter socket:** good for phones, a radio and small chargers. The maximum current is in the manual and on the fuse.
 - **Small inverter from 12 to 230 V:** up to about 150 W through the lighter socket. A more powerful one connects directly to the battery, with a fuse.
-- **Do not drain the starter battery.** It is better to charge while you are driving anyway, or to run the engine for a while every hour. Do this only outdoors, never in a garage: exhaust fumes kill.
+- **Do not drain the starter battery.** It is better to charge while you are driving anyway, and to stop when the battery is half empty. If you do run the engine for a while, do this only outdoors, never in a garage: exhaust fumes kill.
 - **Electric car with a socket (V2L):** one of the best emergency sources, often enough for a fridge, light and chargers for days. Connect appliances to the car directly or with an extension lead. Keep enough in reserve to drive away.
 
 Connecting the car to the fixed installation of your home is forbidden.

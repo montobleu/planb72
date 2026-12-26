@@ -194,7 +194,7 @@ Source : [Securex : Blustoestellen en hun gebruik](https://www.securex.be/getmed
 
 ## Cuisiner sans incendie
 
-- Cuisinez dehors si c'est possible, sur un support plat et incombustible, à au moins 3 mètres d'une façade, d'une clôture et de branches qui surplombent.
+- Cuisinez dehors si c'est possible, sur un support plat et incombustible, à au moins 6 mètres des fenêtres et des portes et à au moins 3 mètres d'une façade, d'une clôture et de branches qui surplombent.
 - Si vous cuisinez à l'intérieur sur un appareil conçu pour cela, posez-le de façon stable sur de la pierre ou du métal, loin des rideaux, et aérez. Voir [cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 - Restez à côté tant que le feu brûle. Tournez les manches vers l'intérieur, retroussez vos manches et attachez les cheveux longs.
 - Avant de commencer, posez un couvercle adapté à côté du feu et préparez un seau d'eau.

@@ -50,6 +50,8 @@ bronnen:
     url: "https://www.berlin.de/ba-steglitz-zehlendorf/politik-und-verwaltung/bezirksamt/protokolle/2026/2026-07-07_stromausfall-jan-2026---nachbereitungsbericht-fuer-bezirksamt_top-01pdf.pdf"
   - naam: "Britische Regierung: Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
+  - naam: "Ready.gov: Safety Skills"
+    url: "https://www.ready.gov/safety-skills"
   - naam: "Nationales Krisenzentrum: ein Notfallpaket für zu Hause"
     url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
 ---
@@ -60,8 +62,8 @@ Dauert es länger als einen halben Tag, folgen Sie dem Leitfaden [Ohne Strom und
 
 **Zuerst prüfen: Ihre Wohnung oder die Straße?** Haben die Nachbarn noch Licht, liegt es an Ihrer eigenen Installation.
 
-1. Schalten Sie den Hauptschalter aus, danach den Fehlerstromschutzschalter und die Sicherungen.
-2. Schalten Sie sie in derselben Reihenfolge wieder ein.
+1. Schalten Sie zuerst die Sicherungen (Automaten) aus, dann den Fehlerstromschutzschalter und danach den Hauptschalter.
+2. Schalten Sie alles in umgekehrter Reihenfolge wieder ein: Hauptschalter, Fehlerstromschutzschalter, dann die Sicherungen eine nach der anderen.
 3. Fällt wieder etwas aus, lassen Sie diesen Stromkreis aus und ziehen Sie alle Stecker dieses Stromkreises. So bleibt der Rest des Hauses nutzbar.
 
 **Ist die ganze Straße dunkel,** fällt mehr weg als das Licht:
@@ -73,7 +75,7 @@ Dauert es länger als einen halben Tag, folgen Sie dem Leitfaden [Ohne Strom und
 - **Bezahlen und Tanken.** Kassen, Geldautomaten und Zapfsäulen stehen still.
 - **Türen und Aufzüge.** Suchen Sie die Handbedienung des Garagentors, solange Sie noch Licht haben.
 
-Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17)
+Quelle: [Nationales Krisenzentrum: Störung der Stromversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-elektrizitaetsversorgung) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door) · [Rode Kruis-Vlaanderen: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [Deutscher Bundestag (TAB): Folgen eines langandauernden und großräumigen Stromausfalls](https://dserver.bundestag.de/btd/17/056/1705672.pdf) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Ready.gov: Safety Skills](https://www.ready.gov/safety-skills)
 
 ## Erste Stunden
 
@@ -98,7 +100,7 @@ Quelle: [Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit](https:/
 |---|---|
 | Fleisch, Fisch, Milch, Eier, geschnittenes Gemüse und Reste, 4 Stunden oder länger ohne Kühlung | wegwerfen |
 | Gefrorenes mit Eiskristallen oder bei 4 °C oder kälter | zubereiten oder wieder einfrieren |
-| Gefrorenes, das wärmer wurde | wegwerfen |
+| Gefrorenes, das wärmer wurde | wegwerfen, außer Brot, Obst und Hartkäse |
 | Seltsamer Geruch, seltsame Farbe oder Beschaffenheit, oder Zweifel | wegwerfen, nie probieren |
 
 **Generator**
@@ -114,7 +116,7 @@ Quelle: [Nationales Krisenzentrum: Broschüre OFF/ON bei Stromknappheit](https:/
 
 ## Länger als drei Tage
 
-- **Teilen Sie Ihren Strom ein.** Zuerst medizinische Geräte, dann das Radio, dann 1 Lampe pro Abend, erst danach Telefone. Der [Energieplaner](/de/app/energie/) zeigt, wie viele Stunden Ihre Batterien reichen.
+- **Teilen Sie Ihren Strom ein.** Zuerst medizinische Geräte, dann eine Lampe, um sich sicher zu bewegen, dann das Radio zu festen Zeiten, erst danach Telefone. Der [Energieplaner](/de/app/energie/) zeigt, wie viele Stunden Ihre Batterien reichen.
 - **Finden Sie Strom.** Ein Auto, eine Powerbank mit Solarmodul, eine tragbare Batterie: siehe [Licht und Energie](/de/app/gids/licht-en-energie/). Haben Sie Solarmodule auf dem Dach, funktionieren diese meist nicht ohne Netz. Ausnahmen stehen in [Solarmodule und Batterien](/de/app/gids/zonnepanelen-en-batterijen/).
 - **Leben Sie mit der Sonne.** Kochen, abwaschen, reparieren und den Toiletteneimer leeren: alles bei Tageslicht.
 - **Sparen Sie Brennstoff.** Ein warmes Zimmer und einmal Kochen am Tag für mehrere Haushalte zusammen.

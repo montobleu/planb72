@@ -178,7 +178,9 @@ Bron: [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/local
 - Open alleen de blikken en potten die je in één maaltijd leeg eet. Koop en bewaar daarom liever kleine dan grote.
 - Neem melkpoeder in plaats van melk en maak het per glas aan met drinkwater. Drink het meteen op.
 - Harde kaas, boter, brood, ongesneden groenten en fruit, confituur, pindakaas, mosterd, ketchup en augurken hebben geen koelkast nodig. Leg ze koel en donker.
-- Vlees of groenten over? Droog, fermenteer of bewaar ze in bokalen zolang ze nog goed zijn. Zie [Voedsel bewaren zonder stroom](/app/gids/voedsel-bewaren/).
+- Vlees over? Gaar het en eet het dezelfde dag op, samen met de buren, of droog het in dunne repen zoals in [Voedsel bewaren zonder stroom](/app/gids/voedsel-bewaren/) staat.
+- Groenten over? Droog of fermenteer ze zolang ze nog goed zijn.
+- Doe vlees en groenten niet in bokalen: daarin kan dodelijk gif ontstaan.
 
 Bron: [Purdue University: Preparing Foods During a Power Failure](https://www.purdue.edu/engineering/ABE/INPREPared/?p=3582) · [FoodSafety.gov: Food Safety During Power Outage](https://www.in.gov/localhealth/portercounty/files/Food-Safety-During-Power-Outage-_-FoodSafety.gov.pdf)
 
@@ -191,7 +193,7 @@ Bron: [Purdue University: Preparing Foods During a Power Failure](https://www.pu
 - Hou voedsel in afgesloten verpakkingen en hou eet- en kookgerei schoon.
 - Laat geen afval binnen ophopen, om brand en ongedierte te vermijden.
 
-**Blikken die met overstromingswater in contact kwamen.** Die kun je toch gebruiken: was en ontsmet het blik grondig met een oplossing van één deel bleekmiddel op tien delen water, en open het blik voor je het opwarmt. Ander voedsel dat met overstromingswater in contact kwam, moet weg.
+**Blikken die met overstromingswater in contact kwamen.** Is het blik gaaf, haal dan het etiket eraf, was het met zeep en ontsmet het met 13 ml bleekwater per liter water (een grote eetlepel). Laat het drogen en open het voor je het opwarmt. Ander voedsel dat met overstromingswater in contact kwam, moet weg.
 
 Bron: [Ready.gov: Food](https://www.ready.gov/food) · [BZL: So pflegen Sie Ihren Lebensmittelvorrat](https://www.ernaehrungsvorsorge.de/private-vorsorge/empfehlungen-tipps/so-pflegen-sie-ihren-lebensmittelvorrat)
 

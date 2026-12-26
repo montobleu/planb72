@@ -45,7 +45,7 @@ Source : [Government of Ontario : Emergency Preparedness in High-rise Buildings]
 
 1. Gardez l'eau potable à part : 3 litres par personne et par jour. Voir [eau](/fr/app/gids/water/).
 2. Ne tirez pas la chasse si l'évacuation gargouille ou s'écoule lentement, ou si plus bas de l'eau sort des toilettes ou de la douche. Votre eau remonte alors chez les voisins du dessous. Demandez-leur.
-3. Utilisez dans ce cas un sac dans la cuvette. Voir [hygiène sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/). Convenez pour l'immeuble d'un seul endroit pour les sacs fermés, dehors et pas dans le vide-ordures.
+3. Utilisez dans ce cas un sac dans la cuvette. Voir [hygiène sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/). Convenez pour l'immeuble d'un seul endroit pour les sacs fermés, dehors ou dans une cave fermée à clé, et pas dans le vide-ordures.
 4. Si vous habitez à l'étage le plus bas, bouchez vos toilettes, votre douche et vos évacuations avec un linge mouillé dans un sac en plastique et posez quelque chose de lourd dessus.
 5. Ne jetez pas de lingettes, de graisse ni de litière pour chat dans les toilettes.
 
@@ -66,8 +66,8 @@ Source : [MAX Vandaag : Vast in de lift?](https://www.maxvandaag.nl/sessies/them
 
 ## Se chauffer, cuisiner et aérer
 
-- N'utilisez ni barbecue, ni brasero, ni groupe électrogène à l'intérieur ou sur le balcon. Le monoxyde de carbone passe aussi chez les voisins par les fenêtres et les gaines.
-- Cuisinez une fois par jour, à plusieurs appartements ensemble, sur un appareil autorisé à l'intérieur, ou dehors au sol. Voir [cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
+- N'utilisez ni barbecue, ni réchaud de camping, ni brasero, ni groupe électrogène à l'intérieur ou sur le balcon. Le monoxyde de carbone passe aussi chez les voisins par les fenêtres et les gaines.
+- Cuisinez une fois par jour, à plusieurs appartements ensemble, sur un appareil autorisé à l'intérieur, ou dehors au sol, à au moins 6 mètres du bâtiment. Voir [cuisiner sans électricité](/fr/app/gids/koken-zonder-stroom/).
 - La ventilation mécanique s'arrête sans courant. Ouvrez les fenêtres deux fois par jour pendant 10 minutes.
 - Choisissez une seule pièce à vivre : côté soleil, pas dans un angle du bâtiment et de préférence à côté ou au-dessus d'un appartement habité. Un appartement au milieu de l'immeuble reste chaud le plus longtemps. Installez-vous ensemble dans cet appartement. Voir [rester au chaud sans chauffage](/fr/app/gids/warmte-en-koelte/).
 - Par forte chaleur, les étages supérieurs sont les plus chauds. Fermez les protections solaires en journée et cherchez un endroit plus frais plus bas dans l'immeuble.

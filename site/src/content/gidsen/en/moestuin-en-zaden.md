@@ -125,7 +125,7 @@ Choose the sunniest spot, with at least 6 hours of sun for fruiting vegetables. 
 
 - Every container has holes at the bottom. Buckets, crates lined with a bag and sturdy shopping bags work too. Do not use car tyres or containers that held cleaning products, paint or oil.
 - Fill with potting compost or a mix with half compost. Ordinary garden soil becomes too hard in a pot.
-- Check every day with your finger. Water at the base until water runs out of the holes. Rainwater is fine.
+- Check every day with your finger. Water at the base until water runs out of the holes. Rainwater will do, at the base of the plant.
 - A full container is heavy. Put heavy ones against the wall and not by the railing.
 
 Source: [University of Maryland: Growing Vegetables in Containers](https://www.extension.umd.edu/resource/growing-vegetables-containers-and-salad-tables) · [Vlaanderen: Gezond uit eigen grond](https://publicaties.vlaanderen.be/view-file/35502)
@@ -137,7 +137,7 @@ Source: [University of Maryland: Growing Vegetables in Containers](https://www.e
 - **Compost** is the best fertiliser: vegetable scraps, grass, leaves and cardboard in layers, as damp as a wrung-out sponge.
 - **Fresh manure** from chickens, rabbits, cows or horses is dug in during autumn. Allow at least 120 days between fresh manure and harvest for vegetables that touch the soil, and 90 days for others. Never use droppings from people, dogs or cats.
 - **Move crops every year,** so that diseases do not settle in. In winter, cover the soil with leaves or straw.
-- **Water in dry weeks:** allow 25 litres per m² per week, rain included. For 20 m² that is 500 litres. The soil should be damp to a depth of 15 to 20 cm: dig with a trowel to check. Water matters most during flowering and while the fruits are growing. Use rainwater, not drinking water you need yourself. See [Rainwater and wells](/en/app/gids/regenwater-en-putten/).
+- **Water in dry weeks:** allow 25 litres per m² per week, rain included. For 20 m² that is 500 litres. The soil should be damp to a depth of 15 to 20 cm: dig with a trowel to check. Water matters most during flowering and while the fruits are growing. Use rainwater, not drinking water you need yourself. Water at the base and not on the leaves. Wash what you eat raw with drinkable water, or cook it. See [Rainwater and wells](/en/app/gids/regenwater-en-putten/).
 - **Slugs and caterpillars:** pick them off in the evening, and stretch a fine net over cabbages.
 - **After a nuclear accident or flood,** eat nothing from the garden until the authorities say you may. See [After the cloud](/en/app/gids/na-de-wolk/).
 

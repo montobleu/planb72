@@ -66,7 +66,7 @@ Bron: [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjec
 
 ## Onweer buiten
 
-**De 10-secondenregel.** Tel de seconden tussen flits en donder en deel door drie: dat is ongeveer de afstand in km. **Tel je 10 seconden of minder, zoek dan meteen een veilige schuilplaats.**
+**De 10-secondenregel.** Tel de seconden tussen flits en donder en deel door drie: dat is ongeveer de afstand in km. **Hoor je donder, zoek dan een veilige schuilplaats. Bij 10 seconden of minder moet je er al in zitten.**
 
 **Waar schuilen**
 

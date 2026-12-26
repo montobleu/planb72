@@ -128,7 +128,7 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - schwere Symptome vorliegen, zum Beispiel Bewusstlosigkeit oder Atembeschwerden, oder wenn sich der Zustand verschlechtert;
 - Sie unsicher sind.
 
-Suchen Sie einen Arzt auf bei einer großen Brandwunde ersten Grades, einer Brandwunde zweiten oder dritten Grades, die größer als eine 2-Euro-Münze ist, einer Brandwunde an Gesicht, Händen, Füßen, Gelenken oder Geschlechtsteilen, einer Brandwunde durch Flammen oder wenn der Schmerz nach 15 Minuten Kühlen anhält.
+Suchen Sie einen Arzt auf bei einer großen Brandwunde ersten Grades, einer Brandwunde zweiten oder dritten Grades, die größer als eine 2-Euro-Münze ist, einer Brandwunde an Gesicht, Händen, Füßen, Gelenken oder Geschlechtsteilen, einer Brandwunde durch Flammen oder wenn der Schmerz nach 20 Minuten Kühlen anhält.
 
 Funktioniert das Telefon, rufen Sie bei einem chemischen Produkt immer auch das Antigiftzentrum an: 070 245 245.
 

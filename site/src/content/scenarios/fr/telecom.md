@@ -69,7 +69,7 @@ Source : [SPF Économie : questions des ménages sur la pénurie d'électricité
 
 1. Envoyez un court SMS à une seule personne hors de la région : qui est en sécurité, où vous êtes, quand vous réessayez. Laissez cette personne prévenir les autres.
 2. Si cela ne marche pas, essayez à un autre endroit. Au bord de la zone touchée, il y a souvent encore du réseau.
-3. Essayez ensuite à heures fixes, par exemple à 8, 12 et 18 heures. Entre-temps, laissez le téléphone en mode avion.
+3. Essayez ensuite à heures fixes, par exemple à 8, 13 et 19 heures. Entre-temps, laissez le téléphone en mode avion.
 
 **Chercher de l'aide en cas de danger de mort**
 
