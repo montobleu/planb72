@@ -140,7 +140,7 @@ Bron: [Nationaal Crisiscentrum: Een plan voor jouw buurt of vereniging](https://
 De syndicus moet bewarende en voorlopige maatregelen nemen, zoals een lek laten dichten. Grotere uitgaven beslist de algemene vergadering. Zet deze punten op de agenda:
 
 - Een noodblad in elke flat en in de hal: nummers, kranen, uitgangen, verzamelplaats.
-- Branddeuren die vanzelf sluiten. Een spie eronder is verboden.
+- Branddeuren die vanzelf sluiten. Zet er nooit een spie onder.
 - Trap en gangen leeg: geen fietsen, kinderwagens of kasten.
 - Rookmelders en blustoestellen ook in kelder en garage, en de keuringen ervan.
 - Sleutels van technische lokalen bij minstens twee bewoners.

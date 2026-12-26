@@ -142,7 +142,7 @@ Source : [Centre de crise National : Een plan voor jouw buurt of vereniging](htt
 Le syndic doit prendre des mesures conservatoires et provisoires, comme faire colmater une fuite. L'assemblée générale décide des dépenses plus importantes. Mettez ces points à l'ordre du jour :
 
 - Une fiche d'urgence dans chaque appartement et dans le hall : numéros, vannes, sorties, point de rassemblement.
-- Des portes coupe-feu qui se ferment seules. Une cale dessous est interdite.
+- Des portes coupe-feu qui se ferment seules. Ne les bloquez jamais avec une cale.
 - Escalier et couloirs vides : pas de vélos, poussettes ni armoires.
 - Des détecteurs de fumée et extincteurs aussi à la cave et au garage, et leurs contrôles.
 - Les clés des locaux techniques chez au moins deux habitants.

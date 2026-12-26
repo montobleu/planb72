@@ -142,7 +142,7 @@ Source: [National Crisis Center: Een plan voor jouw buurt of vereniging](https:/
 The managing agent must take protective and provisional measures, such as having a leak sealed. The general meeting decides on larger expenses. Put these points on the agenda:
 
 - An emergency sheet in every flat and in the hall: numbers, taps, exits, assembly point.
-- Fire doors that close by themselves. Wedging them open is forbidden.
+- Fire doors that close by themselves. Never wedge them open.
 - Stairs and corridors empty: no bicycles, prams or cupboards.
 - Smoke alarms and extinguishers in cellar and garage too, and their inspections.
 - Keys to technical rooms with at least two residents.

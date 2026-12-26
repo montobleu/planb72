@@ -142,7 +142,7 @@ Quelle: [Nationales Krisenzentrum: Een plan voor jouw buurt of vereniging](https
 Der Verwalter muss erhaltende und vorläufige Maßnahmen treffen, etwa ein Leck abdichten lassen. Über größere Ausgaben entscheidet die Generalversammlung. Setzen Sie diese Punkte auf die Tagesordnung:
 
 - Ein Notfallblatt in jeder Wohnung und in der Halle: Nummern, Hähne, Ausgänge, Sammelplatz.
-- Brandschutztüren, die von selbst schließen. Ein Keil darunter ist verboten.
+- Brandschutztüren, die von selbst schließen. Legen Sie nie einen Keil darunter.
 - Treppe und Flure leer: keine Fahrräder, Kinderwagen oder Schränke.
 - Rauchmelder und Feuerlöscher auch in Keller und Garage, und deren Prüfungen.
 - Schlüssel der Technikräume bei mindestens zwei Bewohnern.
