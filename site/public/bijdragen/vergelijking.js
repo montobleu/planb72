@@ -9,6 +9,15 @@ const CONTEXT = 1; // zoveel ongewijzigde alinea's blijven staan rond een wijzig
 
 const kopRegel = (/** @type {string} */ s) => (/^#{1,6} /.test(s) ? ' kop-regel' : '');
 const opgemaakt = (/** @type {string} */ s) => s.replace(/^#{1,6} /, '');
+/**
+ * Leesbare weergave van een ongewijzigde alinea: links als naam, vet als vet. In een gewijzigde alinea
+ * blijft de opmaak letterlijk staan, zodat ook een ander webadres opvalt. Nooit HTML, alleen https-links.
+ */
+const leesbaar = (/** @type {string} */ s) => opgemaakt(s).split(/(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*)/).map((x) => {
+  const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(x);
+  if (link) return link[2].startsWith('https://') ? h('a', { href: link[2], rel: 'noopener noreferrer nofollow', target: '_blank' }, link[1]) : link[1];
+  return /^\*\*[^*]+\*\*$/.test(x) ? h('strong', null, x.slice(2, -2)) : x;
+});
 const regel = (/** @type {string} */ ruw, /** @type {any} */ inhoud) => h('p', { class: 'regel' + kopRegel(ruw) }, inhoud);
 
 const weg = (/** @type {string} */ s) => h('del', null, h('span', { class: 'sr-only' }, `[${t('ver_begin_weg')}] `), s, h('span', { class: 'sr-only' }, ` [${t('ver_einde_weg')}]`));
@@ -18,8 +27,8 @@ const merkje = (/** @type {string} */ soort) => h('span', { class: 'merkje' }, t
 /** @param {any} r @param {string} modus */
 function toonRij(r, modus) {
   const { soort, oud = '', nieuw = '' } = r;
-  if (modus === 'nieuw') return soort === 'weg' ? null : regel(nieuw, opgemaakt(nieuw));
-  if (soort === 'gelijk') return modus === 'naast' ? h('div', { class: 'twee' }, h('div', { 'data-kant': '' }, regel(nieuw, opgemaakt(nieuw))), h('div', null, h('div', { class: 'alleen-breed' }, regel(nieuw, opgemaakt(nieuw))))) : regel(nieuw, opgemaakt(nieuw));
+  if (modus === 'nieuw') return soort === 'weg' ? null : regel(nieuw, leesbaar(nieuw));
+  if (soort === 'gelijk') return modus === 'naast' ? h('div', { class: 'twee' }, h('div', { 'data-kant': '' }, regel(nieuw, leesbaar(nieuw))), h('div', null, h('div', { class: 'alleen-breed' }, regel(nieuw, leesbaar(nieuw))))) : regel(nieuw, leesbaar(nieuw));
   const delen = soort === 'anders' ? samenVerschil(opgemaakt(oud), opgemaakt(nieuw)) : [{ soort, tekst: opgemaakt(soort === 'weg' ? oud : nieuw) }];
   const stuk = (/** @type {any} */ d) => (d.soort === 'weg' ? weg(d.tekst) : d.soort === 'bij' ? bij(d.tekst) : d.tekst);
   if (modus === 'samen') return h('div', { class: 'blok ' + soort }, merkje(soort), regel(oud || nieuw, delen.map(stuk)));

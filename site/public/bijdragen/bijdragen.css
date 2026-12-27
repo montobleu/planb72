@@ -25,9 +25,10 @@
 
 .formulier { max-width: 46rem; }
 .formulier.breed { max-width: none; }
-.bijdragen select { max-width: 100%; min-height: 48px; }
+.bijdragen select { width: 100%; min-height: 48px; }
 .bijdragen .hulptekst { margin: 0 0 0.4rem; max-width: 65ch; }
-.bijdragen textarea { min-height: 3.2rem; field-sizing: content; line-height: 1.55; max-block-size: 70vh; }
+.bijdragen textarea { min-height: 3.2rem; field-sizing: content; line-height: 1.55; }
+.bijdragen .sectie textarea { max-inline-size: none; width: 100%; }
 .foutregel { color: var(--gevaar); font-weight: 600; margin: 0.35rem 0 0; font-size: 0.95rem; }
 .veld-fout { display: none; }
 :is(input, textarea, select):user-invalid { border-color: var(--gevaar); border-width: 2px; }
@@ -63,8 +64,8 @@
 
 /* ---------- Bewerken ---------- */
 
-.secties { display: grid; gap: 8px; margin: 0.5rem 0 1rem; }
-.sectie { background: var(--bg-2); border-radius: var(--radius-groot); }
+.secties { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0.5rem 0 1rem; }
+.bijdragen .sectie { padding: 0; margin: 0; border: 0; background: var(--bg-2); border-radius: var(--radius-groot); }
 .sectie > summary { cursor: pointer; padding: 12px 18px; font-weight: 600; min-height: 48px; display: flex; align-items: center; gap: 12px; list-style-position: inside; }
 .sectie > summary::before { content: ""; width: 8px; height: 8px; border: solid var(--tekst-2); border-width: 0 2px 2px 0; rotate: -45deg; flex: none; }
 .sectie[open] > summary::before { rotate: 45deg; }
@@ -80,12 +81,12 @@
 
 /* ---------- Verschil ---------- */
 
-.modi { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 0.5rem 0; background: var(--bg-3); border-radius: var(--radius); }
+.bijdragen .modi { display: inline-flex; border: 0; max-width: 100%; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 0.5rem 0; background: var(--bg-3); border-radius: var(--radius); }
 .modi legend { float: none; }
-.modi label { margin: 0; font-weight: 600; font-size: 0.95rem; cursor: pointer; }
+.modi label { position: relative; margin: 0; font-weight: 600; font-size: 0.95rem; cursor: pointer; }
 .modi label span { display: flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 7px; }
 .modi input { position: absolute; opacity: 0; pointer-events: none; }
-.modi input:checked + span { background: var(--bg); }
+.modi input:checked + span { background: var(--bg); box-shadow: 0 0 0 1px var(--rand-sterk); }
 .modi input:focus-visible + span { outline: 3px solid var(--merk); outline-offset: 1px; }
 .vergelijking { border: 1px solid var(--rand); border-radius: var(--radius-groot); overflow: clip; margin: 0.75rem 0 1.5rem; }
 .vergelijking h3 { margin: 0; padding: 10px 18px; font-size: 0.95rem; background: var(--bg-2); border-top: 1px solid var(--rand); }
@@ -158,3 +159,7 @@ dialog { inline-size: min(40rem, calc(100vw - 32px)); }
 .feiten dt { font-weight: 600; font-size: 0.92rem; color: var(--tekst-2); }
 .feiten dd { margin: 0 0 0.75rem; max-width: 80ch; }
 .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; overflow-wrap: anywhere; font-size: 0.92rem; background: var(--bg-2); border-radius: var(--radius); padding: 12px 16px; }
+
+.tijdlijn p { margin: 0; }
+.tijdlijn > li { display: grid; gap: 4px; }
+.vergelijking .regel a { overflow-wrap: anywhere; }

@@ -49,7 +49,7 @@ export const W = {
     'You can improve every text. Each change is reviewed by people and accepted by an administrator. Earlier versions always stay visible.',
   ],
   start_verbeter: ['Een tekst verbeteren', 'Améliorer un texte', 'Einen Text verbessern', 'Improve a text'],
-  start_verbeter_uit: ['Kies een tekst, pas ze aan en vermeld je bron. Ook zonder account.', 'Choisissez un texte, modifiez-le et indiquez votre source. Possible sans compte.', 'Wählen Sie einen Text, ändern Sie ihn und nennen Sie Ihre Quelle. Auch ohne Konto.', 'Choose a text, edit it and name your source. No account needed.'],
+  start_verbeter_uit: ['Kies een tekst, pas hem aan en vermeld je bron. Ook zonder account.', 'Choisissez un texte, modifiez-le et indiquez votre source. Possible sans compte.', 'Wählen Sie einen Text, ändern Sie ihn und nennen Sie Ihre Quelle. Auch ohne Konto.', 'Choose a text, edit it and name your source. No account needed.'],
   start_account: ['Aanmelden of account maken', 'Se connecter ou créer un compte', 'Anmelden oder Konto erstellen', 'Sign in or create an account'],
   start_account_uit: ['Met een schuilnaam en een passkey. Geen e-mailadres, geen wachtwoord.', 'Avec un pseudonyme et une clé d’accès. Sans adresse e-mail ni mot de passe.', 'Mit einem Pseudonym und einem Passkey. Ohne E-Mail-Adresse, ohne Passwort.', 'With a pseudonym and a passkey. No email address, no password.'],
   start_nakijken: ['Voorstellen nakijken', 'Relire des propositions', 'Vorschläge prüfen', 'Review proposals'],
@@ -225,6 +225,8 @@ export const W = {
   /* ---------- Voorstel ---------- */
   voorstel_n: ['Voorstel {0}', 'Proposition {0}', 'Vorschlag {0}', 'Proposal {0}'],
   over_tekst: ['Over de tekst: {0}', 'À propos du texte : {0}', 'Zum Text: {0}', 'About the text: {0}'],
+  de_wijziging: ['De wijziging', 'La modification', 'Die Änderung', 'The change'],
+  reageren: ['Reageren', 'Commenter', 'Kommentieren', 'Comment'],
   stand: ['Stand van het nazicht', 'État de la relecture', 'Stand der Prüfung', 'Review status'],
   wijzig: ['Voorstel wijzigen', 'Modifier la proposition', 'Vorschlag ändern', 'Change proposal'],
   intrekken: ['Intrekken', 'Retirer', 'Zurückziehen', 'Withdraw'],

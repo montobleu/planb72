@@ -1,0 +1,281 @@
+// De hele keten in een echte Chrome, met virtuele passkeys: account, voorstel, nazicht door een tweede
+// persoon, aanvaarden, geschiedenis, terugdraaien, aanvraag, rang geven en blokkeren.
+//
+//   npm run build && node tests/bijdragen/keten.e2e.mjs [--beelden <map>] [--gevuld <map met D1>]
+//
+// Start zelf `wrangler dev` op poort 8831 met een lege lokale databank en ruimt alles weer op.
+// Zonder --gevuld komen er drie teksten in de databank; met --gevuld een kopie van een gevulde.
+import { spawn, spawnSync } from 'node:child_process';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright-core';
+import { Databank, q, SITE, voegIn } from '../../scripts/bijdragen/d1.mjs';
+import { maakUitnodiging } from '../../scripts/beheerder-uitnodigen.mjs';
+import { maakVersie } from '../../public/bijdragen/keten.js';
+import { ontleed } from '../../public/bijdragen/tekst.js';
+
+const arg = (n) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : null; };
+const POORT = 8831, BASIS = `http://localhost:${POORT}`, CONFIG = 'tests/bijdragen/wrangler.lokaal.jsonc';
+const beelden = arg('--beelden');
+const d1 = mkdtempSync(join(tmpdir(), 'pb72-e2e-'));
+const stap = (s) => console.log(`- ${s}`);
+let server, browser;
+
+async function bereid() {
+  if (arg('--gevuld')) cpSync(arg('--gevuld'), d1, { recursive: true });
+  const r = spawnSync('npx', ['wrangler', 'd1', 'migrations', 'apply', 'BIJDRAGEN', '--local', '--config', CONFIG, '--persist-to', d1], { cwd: SITE, encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  const db = new Databank({ local: true, config: join(SITE, CONFIG), 'persist-to': d1 });
+  const sql = [];
+  if (!arg('--gevuld')) for (const [id, taal] of [['eerstehulp/03-ernstige-bloeding', 'nl'], ['gidsen/water', 'nl'], ['gidsen/fr/water', 'fr']]) {
+    let inhoud;
+    try { inhoud = readFileSync(join(SITE, 'src/content', `${id}.md`), 'utf8'); } catch { continue; }
+    const v = await maakVersie({ tekst: id, nr: 1, inhoud, herkomst: 'git', git: 'e2e', tijd: new Date().toISOString() });
+    const { titel } = ontleed(inhoud);
+    sql.push(voegIn('versies', v), `INSERT INTO teksten (id, origineel, soort, taal, titel, versie) SELECT ${q(id)}, ${q(id.replace(/\/(fr|de|en)\//, '/'))}, ${q(id.split('/')[0])}, ${q(taal)}, ${q(titel)}, id FROM versies WHERE hash = ${q(v.hash)};`);
+  }
+  const { link, rij } = await maakUitnodiging(BASIS, 'beheerder');
+  await db.schrijf([...sql, voegIn('uitnodigingen', rij)], []);
+  return { db, link };
+}
+
+async function startServer() {
+  server = spawn('npx', ['wrangler', 'dev', '--local', '--config', CONFIG, '--persist-to', d1, '--port', String(POORT), '--show-interactive-dev-session=false'], { cwd: SITE, stdio: ['ignore', 'pipe', 'pipe'], detached: true, env: { ...process.env, WRANGLER_SEND_METRICS: 'false' } });
+  let log = '';
+  server.stdout.on('data', (d) => { log += d; }); server.stderr.on('data', (d) => { log += d; });
+  for (let i = 0; i < 240; i++) {
+    try { if ((await fetch(`${BASIS}/bijdragen/api/status`)).ok) return; } catch { /* nog niet klaar */ }
+    await new Promise((k) => setTimeout(k, 500));
+  }
+  throw new Error(`wrangler dev start niet: ${log.slice(-2000)}`);
+}
+
+/** Een persoon met een eigen browsercontext en een eigen virtuele passkey. */
+async function persoon(naam) {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, permissions: ['clipboard-write'] });
+  const p = await ctx.newPage();
+  const fouten = [];
+  p.on('pageerror', (e) => fouten.push(`${naam}: ${e.message}`));
+  p.on('console', (m) => { if (m.type() === 'error' && !/status of 4\d\d/.test(m.text())) fouten.push(`${naam}: ${m.text()}`); });
+  const cdp = await ctx.newCDPSession(p);
+  await cdp.send('WebAuthn.enable');
+  await cdp.send('WebAuthn.addVirtualAuthenticator', { options: { protocol: 'ctap2', transport: 'internal', hasResidentKey: true, hasUserVerification: true, isUserVerified: true, automaticPresenceSimulation: true } });
+  const u = { p, ctx, naam, fouten };
+  u.ga = async (pad) => { await p.goto(BASIS + pad); await p.waitForSelector('[data-doel]:not([aria-busy])'); };
+  u.klaar = () => p.waitForSelector('[data-doel]:not([aria-busy])');
+  u.maak = async (pad = '/bijdragen/aanmelden/') => {
+    await u.ga(pad);
+    await p.fill('[name=naam]', naam);
+    await p.check('[name=dank]');
+    await p.click('form button[type=submit] >> nth=0');
+    await p.waitForSelector('.codes');
+    assert.equal(await p.locator('.codes li').count(), 8);
+    await p.click('text=Ik heb de codes bewaard');
+    await p.waitForURL(/\/bijdragen\/$/);
+    await u.klaar();
+  };
+  u.api = (pad, body) => p.evaluate(async ([pad, body]) => {
+    const r = await fetch('/bijdragen/api/' + pad, body === null ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-PB72-Bijdragen': '1' }, body: JSON.stringify(body) });
+    return { status: r.status, data: await r.json() };
+  }, [pad, body ?? null]);
+  return u;
+}
+
+const MATEN = [[1440, 900], [390, 844]];
+async function foto(u, naam) {
+  if (!beelden) return;
+  mkdirSync(beelden, { recursive: true });
+  for (const [width, height] of MATEN) for (const thema of ['donker', 'licht']) {
+    await u.p.setViewportSize({ width, height });
+    await u.p.evaluate((t) => { document.querySelector('meta[name=color-scheme]').content = t; }, thema === 'licht' ? 'light' : 'dark');
+    await u.p.screenshot({ path: join(beelden, `${naam}-${width}-${thema}.png`), fullPage: true });
+  }
+  await u.p.evaluate(() => { document.querySelector('meta[name=color-scheme]').content = 'dark'; });
+  // Niets mag opzij uitsteken, ook niet op het smalste scherm.
+  await u.p.setViewportSize({ width: 320, height: 700 });
+  const te = await u.p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  if (te > 0) { await u.p.screenshot({ path: join(beelden, `${naam}-320-te-breed.png`) }); u.fouten.push(`${naam}: ${te}px te breed op 320`); }
+  await u.p.setViewportSize({ width: 1440, height: 900 });
+}
+
+async function verander(u, tekst, zin) {
+  await u.ga(`/bijdragen/bewerken/?tekst=${tekst}`);
+  await foto(u, 'bewerken');
+  const s = u.p.locator('.sectie').nth(1);
+  await s.locator('summary').click();
+  const t = s.locator('textarea');
+  await t.fill((await t.inputValue()) + `\n\n${zin}`);
+  await u.p.fill('input[maxlength="500"]', 'https://www.who.int/');
+  await u.p.fill('textarea[minlength="5"]', 'Deze uitleg ontbrak.');
+}
+
+try {
+  const { db, link } = await bereid();
+  await startServer();
+  browser = await chromium.launch({ channel: 'chrome', headless: true });
+  const TEKST = db.lees("SELECT id FROM teksten WHERE id = 'gidsen/water'")[0].id;
+
+  stap('beheerder maakt account met uitnodigingslink');
+  const baas = await persoon('Eik');
+  await baas.maak(link.slice(BASIS.length));
+  await foto(baas, 'start');
+  assert.equal((await baas.api('status')).data.ik.rang, 'beheerder');
+  const tweede = await persoon('Hulst');
+  await tweede.ga(link.slice(BASIS.length));
+  await tweede.p.fill('[name=naam]', 'Hulst');
+  await foto(tweede, 'aanmelden');
+  await tweede.p.click('form button[type=submit] >> nth=0');
+  await tweede.p.waitForSelector('[data-status].gevaar');
+  stap('  de link werkt geen tweede keer');
+
+  stap('twee bijdragers maken een account');
+  const linde = await persoon('Linde'), berk = await persoon('Berk');
+  await linde.maak(); await berk.maak();
+
+  stap('Linde dient een voorstel in');
+  await linde.ga('/bijdragen/teksten/');
+  await foto(linde, 'teksten');
+  await verander(linde, TEKST, 'Giet het water om als het troebel is <b>vet</b>.');
+  await linde.p.click('text=Controleren en vergelijken');
+  await linde.p.waitForSelector('.melding.gevaar >> text=HTML');
+  stap('  HTML wordt geweigerd');
+  const t = linde.p.locator('.sectie').nth(1).locator('textarea');
+  await t.fill((await t.inputValue()).replace(' <b>vet</b>', ''));
+  await linde.p.click('text=Controleren en vergelijken');
+  await linde.p.waitForSelector('.vergelijking ins');
+  await foto(linde, 'controle');
+  await linde.p.click('button:text-is("Voorstel indienen")');
+  await linde.p.waitForURL(/voorstel\/\?nr=1/);
+  await linde.klaar();
+  await foto(linde, 'voorstel-eigen');
+  assert.equal(await linde.p.locator('[name=oordeel]').count(), 0);
+  assert.equal((await linde.api('voorstel/1/nazicht', { oordeel: 'goed', versie: 1 })).status, 403);
+  assert.equal((await linde.api('voorstel/1/aanvaard', { versie: 1 })).status, 403);
+
+  stap('Berk vraagt de rang nakijker aan, de beheerder kent die toe');
+  await berk.ga('/bijdragen/rangen/');
+  await foto(berk, 'rangen');
+  await berk.p.check('[value=deskundige]');
+  await berk.p.selectOption('[name=gebied]', 'water');
+  await berk.p.fill('[name=motivatie]', 'Ik werk al jaren bij een drinkwaterbedrijf.');
+  await berk.p.click('text=Aanvraag versturen');
+  await berk.p.waitForSelector('text=Mijn aanvragen');
+  await baas.ga('/bijdragen/beheer/?tab=aanvragen');
+  await foto(baas, 'beheer-aanvragen');
+  await baas.p.click('text=Toekennen');
+  await baas.p.fill('#venster [name=reden]', 'Ervaring nagevraagd.');
+  if (beelden) await baas.p.screenshot({ path: join(beelden, 'venster-1440.png') });
+  await baas.p.click('#venster [data-venster-ja]');
+  await baas.p.waitForSelector('text=Geen open aanvragen');
+  assert.equal((await berk.api('status')).data.ik.rang, 'deskundige');
+
+  stap('Berk keurt goed; de tekst is kritiek en vraagt een tweede goedkeuring');
+  await berk.ga('/bijdragen/voorstellen/');
+  await foto(berk, 'voorstellen');
+  await berk.p.click('.lijst a.titel');
+  await berk.klaar();
+  await berk.p.check('[value=goed]');
+  await berk.p.fill('[name=tekst]', 'Klopt met de bron.');
+  await berk.p.click('text=Versturen');
+  await berk.p.waitForSelector('.tijdlijn >> text=keurde goed');
+  await baas.ga('/bijdragen/voorstel/?nr=1');
+  const v1 = (await baas.api('voorstel/1')).data;
+  if (v1.telling.nodig > 1) {
+    assert.equal(v1.mag.aanvaarden, false);
+    assert.equal((await baas.api('voorstel/1/aanvaard', { versie: 1 })).data.fout, 'nazicht_nodig');
+    await baas.p.check('[value=goed]');
+    await baas.p.click('text=Versturen');
+    await baas.p.waitForSelector('.tijdlijn >> text=Eik');
+  }
+
+  stap('de beheerder aanvaardt');
+  await foto(baas, 'voorstel-beheerder');
+  await baas.p.click('button:text-is("Aanvaarden")');
+  await baas.p.click('#venster [data-venster-ja]');
+  await baas.p.waitForSelector('.status-ok >> text=Aanvaard');
+  await linde.ga('/bijdragen/');
+  await foto(linde, 'start-berichten');
+  await linde.p.waitForSelector('text=Voorstel 1 is aanvaard');
+  await linde.ga('/bijdragen/profiel/');
+  await linde.p.waitForSelector('text=Eerste verbetering');
+  await foto(linde, 'profiel');
+
+  stap('geschiedenis, vergelijken en terugdraaien');
+  await linde.ga(`/bijdragen/geschiedenis/?tekst=${TEKST}`);
+  await linde.p.click('.lijst .linkknop >> nth=0');
+  await linde.p.waitForSelector('.vergelijking ins');
+  await foto(linde, 'geschiedenis');
+  await linde.p.click('.modi label:has([value=naast])');
+  await foto(linde, 'geschiedenis-naast');
+  await linde.p.click('.modi label:has([value=samen])');
+  await linde.p.click('text=Terug naar deze versie');
+  assert.equal(await linde.p.locator('[name=direct]').count(), 0);
+  await linde.p.fill('#venster [name=motivatie]', 'De oude tekst was beter.');
+  await linde.p.click('#venster [data-venster-ja]');
+  await linde.p.waitForURL(/nr=2/);
+  await baas.ga(`/bijdragen/geschiedenis/?tekst=${TEKST}`);
+  await baas.p.click('text=Terug naar deze versie');
+  await baas.p.fill('#venster [name=motivatie]', 'Bij nader inzien niet nodig.');
+  await baas.p.check('[name=direct]');
+  await baas.p.click('#venster [data-venster-ja]');
+  await baas.p.waitForSelector('text=De tekst is teruggedraaid');
+  const g = (await baas.api(`geschiedenis?id=${TEKST}`)).data;
+  assert.equal(g.versies[0].herkomst, 'terugdraaien');
+
+  stap('voorstel zonder account, volgen via de link, intrekken');
+  const gast = await persoon('gast');
+  await verander(gast, TEKST, 'Bewaar het water donker en koel.');
+  await gast.p.click('text=Controleren en vergelijken');
+  await gast.p.waitForSelector('button:text-is("Voorstel indienen")');
+  await gast.p.click('button:text-is("Voorstel indienen")');
+  await gast.p.waitForSelector('text=Bewaar deze link');
+  await foto(gast, 'volglink');
+  await gast.p.click('text=Voorstel bekijken');
+  await gast.p.waitForSelector('button:text-is("Intrekken")');
+  const vreemd = await persoon('vreemd');
+  await vreemd.ga('/bijdragen/voorstel/?nr=3');
+  await vreemd.p.waitForSelector('text=Meld je eerst aan');
+  await gast.p.click('button:text-is("Intrekken")');
+  await gast.p.click('#venster [data-venster-ja]');
+  await gast.p.waitForSelector('.status >> text=Ingetrokken');
+
+  stap('moderator benoemen, blokkeren, logboek');
+  const lindeId = (await linde.api('status')).data.ik.id;
+  await baas.ga('/bijdragen/beheer/?tab=gebruikers');
+  await foto(baas, 'beheer-gebruikers');
+  await baas.ga(`/bijdragen/beheer/?tab=gebruikers&id=${lindeId}`);
+  await foto(baas, 'beheer-gebruiker');
+  await baas.p.click('button:text-is("Blokkeren")');
+  await baas.p.fill('#venster [name=reden]', 'Proef van de blokkade.');
+  await baas.p.click('#venster [data-venster-ja]');
+  await baas.p.waitForSelector('text=Blokkade opheffen');
+  assert.equal((await linde.api('voorstel', { tekst: TEKST, basis: g.huidig, velden: {}, motivatie: 'xxxxxx' })).status, 403);
+  await linde.ga('/bijdragen/');
+  await linde.p.waitForSelector('text=Je account is geblokkeerd');
+  for (const tab of ['wachtrij', 'meldingen', 'logboek', 'instellingen', 'cijfers']) { await baas.ga(`/bijdragen/beheer/?tab=${tab}`); await foto(baas, `beheer-${tab}`); }
+  await baas.ga('/bijdragen/dank/');
+  await foto(baas, 'dank');
+
+  stap('afmelden en weer aanmelden met de passkey; de laatste beheerder kan niet weg');
+  assert.equal((await baas.api('account/wis', {})).data.fout, 'laatste_beheerder');
+  await berk.ga('/bijdragen/profiel/');
+  await berk.p.click('text=Afmelden');
+  await berk.p.waitForSelector('text=Aanmelden of account maken');
+  await berk.ga('/bijdragen/aanmelden/');
+  await berk.p.click('text=Aanmelden met passkey');
+  await berk.p.waitForSelector('text=Dag Berk');
+
+  stap('andere talen');
+  for (const x of ['fr', 'de', 'en']) { await berk.ga(`/${x}/bijdragen/`); await foto(berk, `start-${x}`); await berk.ga(`/${x}/bijdragen/rangen/`); await foto(berk, `rangen-${x}`); await berk.ga(`/${x}/bijdragen/voorstel/?nr=1`); await foto(berk, `voorstel-${x}`); }
+
+  const fouten = [baas, tweede, linde, berk, gast, vreemd].flatMap((u) => u.fouten);
+  assert.deepEqual(fouten, []);
+  console.log('Hele keten doorlopen zonder fouten.');
+} finally {
+  await browser?.close();
+  if (server) { try { process.kill(-server.pid, 'SIGTERM'); } catch { /* al weg */ } }
+  await new Promise((k) => setTimeout(k, 1000));
+  rmSync(d1, { recursive: true, force: true, maxRetries: 3 });
+}
