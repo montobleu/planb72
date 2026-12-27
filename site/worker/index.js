@@ -3,9 +3,11 @@
 // als aparte Worker (omgeving "beheer" in wrangler.jsonc) op een eigen hostnaam, zodat scripts op de
 // publieke site niets kunnen doen met de sessie van een nalezer. De publieke Worker stuurt /beheer/
 // door naar BEHEER_URL. Zonder BEHEER_URL (lokaal) serveert deze Worker het beheer zelf.
+// /bijdragen/ (voorstellen, nazicht, geschiedenis; zie docs/bijdragen.md) volgt dezelfde weg.
 // /data/zim/ geeft naslagwerken van Kiwix door, alleen uit een vaste lijst (zie worker/zim.js).
 // Alle andere aanvragen gaan naar de statische bestanden. Geen logging, geen cookies op de publieke site.
 import { beheer, alleenBeheer } from './beheer/index.js';
+import { bijdragen, isBijdragen } from './bijdragen/index.js';
 import { zimBestand } from './zim.js';
 
 function leesBereik(kop) {
@@ -61,6 +63,13 @@ export default {
           : new Response('Niet gevonden', { status: 404 });
       }
       return beheer(request, env, ctx);
+    }
+    // Bijdragen: ook daar horen aangemelde sessies bij, dus ook alleen op de beheer-Worker.
+    if (isBijdragen(url.pathname)) {
+      if (!env.BEHEER_URL) return bijdragen(request, env, ctx);
+      return request.method === 'GET' || request.method === 'HEAD'
+        ? Response.redirect(new URL(url.pathname + url.search, env.BEHEER_URL).toString(), 308)
+        : new Response('Niet gevonden', { status: 404 });
     }
     // Naslagwerken voor de bibliotheek: uit R2 of doorgegeven van Kiwix (worker/zim.js).
     if (url.pathname.startsWith('/data/zim/')) {

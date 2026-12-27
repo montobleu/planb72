@@ -11,7 +11,7 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "force-trailing-slash",
-    "run_worker_first": ["/data/*", "/beheer", "/beheer/*"]
+    "run_worker_first": ["/data/*", "/beheer", "/beheer/*", "/bijdragen", "/bijdragen/*", "/fr/bijdragen/*", "/de/bijdragen/*", "/en/bijdragen/*"]
   },
   // De beheeromgeving draait als aparte Worker (omgeving "beheer" hieronder) op een eigen hostnaam;
   // de publieke site stuurt /beheer/ daarheen door. Zie docs/beheer.md.
@@ -19,6 +19,8 @@
   "r2_buckets": [{ "binding": "PAKKETTEN", "bucket_name": "planb72-pakketten" }],
   "workers_dev": true,
   "observability": { "enabled": false },
+  // De schrijfwijzer en de nazichtregels gaan als tekst mee in de Worker (advies van Claude).
+  "rules": [{ "type": "Text", "globs": ["**/*.md"], "fallthrough": true }],
   "env": {
     // Beheeromgeving voor nalezers: npx wrangler deploy --env beheer
     // Secrets (npx wrangler secret put <NAAM> --env beheer): GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET,
@@ -33,6 +35,19 @@
         "run_worker_first": true
       },
       "vars": { "BEHEER_APART": "1", "BEHEER_REPO": "montobleu/planb72", "BEHEER_SCOPE": "public_repo" },
+      // Bijdragen (docs/bijdragen.md): uitgecommentarieerd tot de databank bestaat, want met een
+      // onbestaand database_id mislukt elke deploy. Tot dan meldt /bijdragen/ "nog niet ingesteld".
+      //   1. npx wrangler d1 create planb72-bijdragen --location weur --env beheer
+      //   2. zet het getoonde database_id hieronder en haal de commentaartekens weg
+      //   3. npx wrangler d1 migrations apply BIJDRAGEN --remote --env beheer
+      // "d1_databases": [{
+      //   "binding": "BIJDRAGEN",
+      //   "database_name": "planb72-bijdragen",
+      //   "database_id": "<HIER HET DATABASE_ID>",
+      //   "migrations_dir": "migraties"
+      // }],
+      // Rem per minuut en per bezoeker op schrijven; bewaart niets in de databank.
+      "ratelimits": [{ "name": "BIJDRAGEN_REM", "namespace_id": "7201", "simple": { "limit": 20, "period": 60 } }],
       "workers_dev": true,
       "observability": { "enabled": false }
     }
