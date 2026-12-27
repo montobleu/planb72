@@ -90,6 +90,7 @@ async function foto(u, naam) {
   for (const [width, height] of MATEN) for (const thema of ['donker', 'licht']) {
     await u.p.setViewportSize({ width, height });
     await u.p.evaluate((t) => { document.querySelector('meta[name=color-scheme]').content = t; }, thema === 'licht' ? 'light' : 'dark');
+    await u.p.waitForTimeout(250); // de kleurovergang van de knoppen
     await u.p.screenshot({ path: join(beelden, `${naam}-${width}-${thema}.png`), fullPage: true });
   }
   await u.p.evaluate(() => { document.querySelector('meta[name=color-scheme]').content = 'dark'; });

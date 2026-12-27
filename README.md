@@ -79,7 +79,7 @@ Dat neemt eerst de stijl- en scriptbestanden van de vorige versies mee (`scripts
 2. **Alleen erkende bronnen**, met bron, datum en licentie op elke pagina.
 3. **Twee paar ogen** op alles wat levens raakt, waarvan één met vakkennis.
 4. **Offline is de norm.** De app laadt niets van andere servers, behalve het statistiekscript van Nvivio (afgedwongen met een Content-Security-Policy).
-5. **Geen account, geen reclame, geen cookies.** Alleen anonieme, cookieloze bezoekersstatistiek via [Nvivio](https://nvivio.com).
+5. **Lezen zonder account, zonder reclame en zonder cookies.** Alleen wie teksten wil verbeteren kan een account maken, op een apart adres (zie [docs/bijdragen.md](docs/bijdragen.md)). Alleen anonieme, cookieloze bezoekersstatistiek via [Nvivio](https://nvivio.com).
 
 ## Licenties
 
