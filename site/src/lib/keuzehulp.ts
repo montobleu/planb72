@@ -9,6 +9,7 @@ import { mb } from './kaarten';
 import { kiesLanden } from './landkeuze';
 import * as S from './selectie';
 import { opSchijf } from './schijf';
+import { schil } from './schil';
 import { klant } from '../i18n/klant';
 import { aanwezigheid, laadCatalogus, verouderd, verwijderBlok, verwijderOud, volledig, Wachtrij, zetTalen, type Aanwezig, type Oud } from './downloaden';
 
@@ -59,16 +60,21 @@ export async function startKeuzehulp(root: HTMLElement) {
   let keuze: S.Keuze = vanLink ?? bewaard ?? S.nieuweKeuze(cat, gok.land, 'eigen', taal);
   // In de app blijft de taal van het scherm altijd op het toestel.
   if (app && !keuze.talen.includes(taal)) keuze = { ...keuze, talen: cat.talen.filter((l) => l === taal || keuze.talen.includes(l)) };
+  // In de iOS- en Android-app zitten altijd alle talen: daar valt niets te kiezen.
+  if (schil()) keuze = { ...keuze, talen: [...cat.talen] };
   $('kh-geraden')!.hidden = !!(vanLink || bewaard) || gok.zeker;
 
   let aanwezig: Aanwezig = new Map();
   let opslag: S.Opslag | null = null;
+  let verbinding: S.Verbinding = {};
   let oud: Oud[] = [];
   const vernieuwToestel = async () => {
     if (!app) return;
     aanwezig = await aanwezigheid(cat);
     oud = await verouderd(cat);
-    opslag = await S.leesOpslag();
+    const ruimte = await schil()?.ruimte();
+    opslag = ruimte ? { quota: ruimte.vrij, usage: 0 } : await S.leesOpslag();
+    verbinding = ruimte ?? S.leesVerbinding();
   };
   await vernieuwToestel();
 
@@ -204,7 +210,7 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   function toonSamen() {
     const r = rekening();
-    const oordeel = S.beoordeel(app ? r.te : r.totaal, app && !schijf ? opslag : { quota: undefined }, app && !schijf ? S.leesVerbinding() : {});
+    const oordeel = S.beoordeel(app ? r.te : r.totaal, app && !schijf ? opslag : { quota: undefined }, app && !schijf ? verbinding : {});
     const regels: string[] = [];
     if (app) {
       regels.push(r.plan.toevoegen.length ? t.teDownloaden(mb(r.te), r.plan.toevoegen.length) : t.niets);
@@ -312,7 +318,7 @@ export async function startKeuzehulp(root: HTMLElement) {
     $('kh-toestel')!.hidden = false;
     toonToestel();
     $('kh-toestel')!.scrollIntoView({ block: 'start' });
-    rij.start();
+    void rij.start();
   }
 
   pauze.addEventListener('click', () => {
@@ -340,7 +346,8 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   function werkMelding() {
     const b = rij?.huidigBlok;
-    if (b) melding.textContent = t.bezig(bloknaam(b, true), rij!.positie + 1, rij!.blokken.length);
+    if (b && schil() && !navigator.onLine) melding.textContent = t.geenVerbinding;
+    else if (b) melding.textContent = t.bezig(bloknaam(b, true), rij!.positie + 1, rij!.blokken.length);
   }
 
   function werkBalk(b: S.Blok) {
@@ -391,7 +398,7 @@ export async function startKeuzehulp(root: HTMLElement) {
       [t.europaGroep, gewenst.filter((b) => b.niveau === 'europa')],
       ...keuze.landen.map((l): [string, S.Blok[]] => [landnaam(l.code), gewenst.filter((b) => b.land === l.code)]),
       [t.wikiTitel, gewenst.filter((b) => b.soort === 'naslag')],
-      [t.talenGroep, gewenst.filter((b) => b.kern)],
+      [t.talenGroep, gewenst.filter((b) => b.kern && !schil())],
     ];
     $('kh-blokken')!.innerHTML = groepen.filter(([, l]) => l.length).map(([titel, lijst]) => {
       const op = lijst.filter((b) => b.kern || volledig(aanwezig).has(b.id));
@@ -441,9 +448,12 @@ export async function startKeuzehulp(root: HTMLElement) {
     });
   }
 
-  addEventListener('online', () => toonSamen());
-  addEventListener('offline', () => toonSamen());
+  const netGewijzigd = async () => { if (schil()) await vernieuwToestel(); toonSamen(); if (rij?.staat === 'bezig') werkMelding(); };
+  addEventListener('online', netGewijzigd);
+  addEventListener('offline', netGewijzigd);
   toonAlles();
+  // In de app lopen downloads door als deze pagina dicht is: dan pikken we de rij hier weer op.
+  if (bewaard && (await schil()?.lopend())?.length) start(rekening().plan.toevoegen);
 
   // ---------- Website: meenemen naar de app, of manifest voor het startprogramma ----------
   function toonResultaat() { resultaat = siteResultaat(root, cat, keuze, taal); }

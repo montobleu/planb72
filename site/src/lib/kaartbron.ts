@@ -10,9 +10,10 @@
 // grovere eronder zichtbaar.
 
 import * as maplibregl from 'maplibre-gl';
-import { PMTiles, FileSource } from 'pmtiles';
+import type { PMTiles } from 'pmtiles';
 import { pakketLagen } from './kaartstijl';
-import type { Kaartpakket } from './kaarten';
+import { openPmtiles } from './pmtiles-bron';
+import type { Kaartpakket, OpToestel } from './kaarten';
 
 type Kader = [number, number, number, number];
 export type Niveau = { id: string; min: number; max: number };
@@ -59,13 +60,12 @@ const LEEG = () => ({ data: new ArrayBuffer(0) });
 class Pakketten {
   private open = new Map<string, PMTiles>();
   private weg = new Map<string, number>();
-  constructor(private lijst: Kaartpakket[], private lokaal: Map<string, File | 'cache'>) {}
+  constructor(private lijst: Kaartpakket[], private lokaal: Map<string, OpToestel>) {}
 
   private pm(p: Kaartpakket) {
     let pm = this.open.get(p.id);
     if (!pm) {
-      const f = this.lokaal.get(p.id);
-      pm = f instanceof File ? new PMTiles(new FileSource(f)) : new PMTiles(`${location.origin}${p.pad}`);
+      pm = openPmtiles(p, this.lokaal.get(p.id));
       this.open.set(p.id, pm);
     }
     return pm;
@@ -102,7 +102,7 @@ export type Kaartbron = {
 let huidig: Pakketten | null = null;
 let geregistreerd = false;
 
-export function maakKaartbron(pakketten: Kaartpakket[], lokaal: Map<string, File | 'cache'>, licht: boolean, taal: string): Kaartbron {
+export function maakKaartbron(pakketten: Kaartpakket[], lokaal: Map<string, OpToestel>, licht: boolean, taal: string): Kaartbron {
   huidig = new Pakketten(pakketten, lokaal);
   if (!geregistreerd) {
     geregistreerd = true;

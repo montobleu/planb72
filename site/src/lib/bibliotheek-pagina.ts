@@ -7,6 +7,7 @@ import {
 import type { Bericht, Foutcode, Opdracht } from './bibliotheek-download.worker';
 import type { Antwoord, Info, Vragen } from './bibliotheek.worker';
 import { Toner } from './bibliotheek-artikel';
+import { schil, type SchilFout } from './schil';
 import { getekendSchema } from './kleurschema';
 import { locale, paginaTaal } from '../i18n/klant';
 import { BIBLIOTHEEK, pakketInhoud, pakketNaam } from '../i18n/tools/bibliotheek';
@@ -110,7 +111,7 @@ let staten: Staat[] = [];
 const rij: Taak[] = [];
 const toestand = new Map<string, Toestand>();
 const fouten = new Map<string, string>();
-let download: Worker | null = null;
+let download: { stop(): void } | null = null;
 let wakker: { release(): Promise<void> } | null = null;
 let hervat: (() => void) | null = null;
 
@@ -183,21 +184,35 @@ async function volgende() {
   void volgende();
 }
 
+function voortgang(taak: Taak, binnen: number) {
+  const s = toestand.get(taak.id);
+  if (!s) return;
+  if (s.binnen > binnen) { s.begin = binnen; s.tijd = performance.now(); }
+  s.binnen = binnen;
+  s.status = s.binnen >= taak.bytes - 64 ? 'nakijken' : 'bezig';
+  tekenStand(taak.id);
+}
+
 function voerUit(taak: Taak): Promise<{ soort: 'klaar' } | { soort: 'gestopt' } | { soort: 'fout'; code: Foutcode; detail: string }> {
+  const app = schil();
+  if (app && taak.opdracht.soort === 'haal') {
+    const { bestand, bytes, sha256 } = taak.opdracht.versie;
+    const ctrl = new AbortController();
+    download = { stop: () => ctrl.abort() };
+    return app.haal({ pad: `zim/${bestand}`, bytes, sha256 }, (n) => voortgang(taak, n), ctrl.signal)
+      .then(() => ({ soort: 'klaar' as const }), (e: SchilFout) => (ctrl.signal.aborted ? { soort: 'gestopt' as const } : { soort: 'fout' as const, code: e.code ?? 'opslag', detail: e.message }))
+      .finally(() => { download = null; });
+  }
   return new Promise((klaar) => {
-    const w = (download = new Worker(new URL('./bibliotheek-download.worker.ts', import.meta.url), { type: 'module' }));
+    const w = new Worker(new URL('./bibliotheek-download.worker.ts', import.meta.url), { type: 'module' });
+    download = { stop: () => w.postMessage({ soort: 'stop' } satisfies Opdracht) };
     const af = (b: Exclude<Bericht, { soort: 'voortgang' }>) => { w.terminate(); download = null; klaar(b); };
     w.onmessage = (e: MessageEvent<Bericht>) => {
       if (e.data.soort !== 'voortgang') {
         if (e.data.soort === 'fout') console.warn('Bibliotheek:', e.data.code, e.data.detail);
         return af(e.data);
       }
-      const s = toestand.get(taak.id);
-      if (!s) return;
-      if (s.binnen > e.data.binnen) { s.begin = e.data.binnen; s.tijd = performance.now(); }
-      s.binnen = e.data.binnen;
-      s.status = s.binnen >= taak.bytes - 64 ? 'nakijken' : 'bezig';
-      tekenStand(taak.id);
+      voortgang(taak, e.data.binnen);
     };
     w.onerror = (e) => af({ soort: 'fout', code: 'opslag', detail: e.message });
     w.postMessage(taak.opdracht);
@@ -207,7 +222,7 @@ function voerUit(taak: Taak): Promise<{ soort: 'klaar' } | { soort: 'gestopt' } 
 function onderbreek(id: string) {
   if (rij[0]?.id === id) {
     toestand.delete(id);
-    download?.postMessage({ soort: 'stop' } satisfies Opdracht);
+    download?.stop();
     hervat?.();
   } else {
     const i = rij.findIndex((x) => x.id === id);
@@ -693,8 +708,11 @@ export async function startBibliotheek() {
   document.addEventListener('pointerdown', (e) => { if (!(e.target as Element).closest('#bib-zoek')) vak.hidden = true; });
   document.addEventListener('pb72-kleurschema', () => { $('bib-artikel').dataset.schema = getekendSchema(); });
 
-  if (typeof (globalThis as any).FileSystemFileHandle === 'undefined' || !(await navigator.storage?.getDirectory?.().catch(() => null))) melding(t.geenOpslag, true);
+  if (!schil() && (typeof (globalThis as any).FileSystemFileHandle === 'undefined' || !(await navigator.storage?.getDirectory?.().catch(() => null)))) melding(t.geenOpslag, true);
   await ververs();
+  // In de app lopen downloads door als deze pagina dicht is.
+  const lopend = new Set(await schil()?.lopend());
+  for (const p of PAKKETTEN) for (const v of [p, p.vorige]) if (v && lopend.has(`zim/${v.bestand}`)) void plan(versieTaak(p, v));
   addEventListener('hashchange', () => void route());
   addEventListener('popstate', () => void route());
   // Een klik op het oorspronkelijke artikel hoort evenmin in de statistiek.

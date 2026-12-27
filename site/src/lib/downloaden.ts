@@ -4,13 +4,14 @@
 // Hergebruikt de opslag van de kaartpakketten (lib/kaarten.ts) en routepakketten
 // (lib/routepakketten.ts): elk bestand onder zijn eigen naam in OPFS, anders in de Cache API,
 // zodat de kaart en de routeplanner ze vinden zoals voorheen. Kaartlagen in de Cache API per
-// land, zoals het vroegere basispakket. Een native schil (Capacitor) vervangt alleen dit
-// bestand; zie docs/downloaden.md.
+// land, zoals het vroegere basispakket. In de apps voor iOS en Android gaat alles naar de opslag van de
+// app (lib/schil.ts), met dezelfde namen als in de catalogus; zie docs/apps.md.
 
 import { bewaarBestand, opfsMap, opToestel, verwijder as kaartVerwijder } from './kaarten';
 import { routesOpToestel, verwijderRoute } from './routepakketten';
 import { opToestel as naslagOpToestel, opslagId, verwijder as naslagVerwijder } from './bibliotheek';
-import { opSchijf } from './schijf';
+import { opSchijf, type SchijfDeel } from './schijf';
+import { inSchil, onderData, schil, type Schil } from './schil';
 import { haalNaslag } from './naslag-download';
 import { isCatalogus, type Bestand, type Blok, type Catalogus } from './selectie';
 
@@ -27,7 +28,9 @@ const isKaart = (b: Blok) => ['basiskaart', 'straat', 'satelliet', 'hoogte'].inc
 
 /** De catalogus: met verbinding vers (en bewaard voor offline), anders de bewaarde. */
 export async function laadCatalogus(): Promise<Catalogus | null> {
-  if (navigator.onLine || (await opSchijf())) {
+  // In de app zit altijd een lijst; met verbinding eerst de nieuwste.
+  await schil()?.vernieuw();
+  if (navigator.onLine || schil() || (await opSchijf())) {
     try {
       const r = await fetch(CATALOGUS, { cache: 'no-store' });
       if (r.ok) {
@@ -58,6 +61,7 @@ export async function aanwezigheid(cat: Catalogus): Promise<Aanwezig> {
   const routes = await routesOpToestel();
   const naslag = new Map((await naslagOpToestel()).filter((s) => s.klaar).map((s) => [s.pakket, s]));
   const schijf = await opSchijf();
+  const inApp = await inSchil();
   for (const b of cat.blokken) {
     if (b.kern) continue;
     let binnen: Bestand[] = [];
@@ -65,6 +69,7 @@ export async function aanwezigheid(cat: Catalogus): Promise<Aanwezig> {
     else if (b.soort === 'routes') binnen = b.bestanden.filter((f) => routes.has(f.id!));
     // Ook een vorige uitgave telt: die blijft leesbaar tot ze in de bibliotheek vernieuwd wordt.
     else if (b.soort === 'naslag') binnen = b.bestanden.filter((f) => naslag.has(f.id!));
+    else if (b.soort === 'lagen' && inApp) binnen = b.bestanden.filter((f) => inApp.has(onderData(f.pad)));
     else if (b.soort === 'lagen') {
       try {
         const cache = await caches.open(lagenCache(b.land!));
@@ -87,6 +92,8 @@ export const volledig = (a: Aanwezig) => new Set([...a].filter(([, x]) => x.dele
  */
 export async function downloadBlok(b: Blok, voortgang: (bytes: number) => void, signaal?: AbortSignal) {
   if (b.kern) return;
+  const app = schil();
+  if (app) return haalInApp(app, b, voortgang, signaal);
   if (b.soort === 'lagen') return downloadLagen(b, voortgang, signaal);
   if (b.soort === 'naslag') {
     for (const f of b.bestanden) await haalNaslag(f, voortgang, signaal);
@@ -103,6 +110,17 @@ export async function downloadBlok(b: Blok, voortgang: (bytes: number) => void, 
   }
 }
 
+const schilBestanden = (b: Blok) => b.bestanden.map((f) => ({ pad: onderData(f.pad), bytes: f.bytes, sha256: f.sha256 }));
+
+/** In de iOS- en Android-app: het systeem haalt de bestanden op en kijkt grootte en controlesom na. */
+async function haalInApp(app: Schil, b: Blok, voortgang: (bytes: number) => void, signaal?: AbortSignal) {
+  const binnen = new Map<string, number>();
+  await Promise.all(schilBestanden(b).map((f) => app.haal(f, (n) => {
+    binnen.set(f.pad, n);
+    voortgang([...binnen.values()].reduce((som, x) => som + x, 0));
+  }, signaal)));
+}
+
 /** Een kaart- of routebestand op dit toestel dat in geen enkel blok van de catalogus meer staat. */
 export type Oud = { soort: 'kaart' | 'route'; id: string; bytes: number };
 
@@ -113,10 +131,11 @@ export type Oud = { soort: 'kaart' | 'route'; id: string; bytes: number };
 export async function verouderd(cat: Catalogus): Promise<Oud[]> {
   const bekend = new Set(cat.blokken.flatMap((b) => b.bestanden.map((f) => f.id)));
   const uit: Oud[] = [];
+  const grootte = (f: Blob | SchijfDeel | 'cache') => (f === 'cache' ? 0 : 'size' in f ? f.size : f.eind - f.begin);
   // Bestanden naast de site beheer je in de map zelf.
   if (await opSchijf()) return uit;
-  for (const [id, f] of await opToestel()) if (!bekend.has(id)) uit.push({ soort: 'kaart', id, bytes: f instanceof File ? f.size : 0 });
-  for (const [id, f] of await routesOpToestel()) if (!bekend.has(id)) uit.push({ soort: 'route', id, bytes: 'size' in f ? f.size : 0 });
+  for (const [id, f] of await opToestel()) if (!bekend.has(id)) uit.push({ soort: 'kaart', id, bytes: grootte(f) });
+  for (const [id, f] of await routesOpToestel()) if (!bekend.has(id)) uit.push({ soort: 'route', id, bytes: grootte(f) });
   return uit;
 }
 
@@ -134,7 +153,9 @@ export async function verwijderBlok(b: Blok) {
   if (b.soort === 'naslag') {
     for (const s of await naslagOpToestel()) if (b.bestanden.some((f) => f.id === s.pakket)) await naslagVerwijder(opslagId(s));
   }
-  if (b.soort === 'lagen') { try { await caches.delete(lagenCache(b.land!)); } catch {} }
+  const app = schil();
+  if (b.soort === 'lagen' && app) for (const f of schilBestanden(b)) await app.weg(f.pad);
+  else if (b.soort === 'lagen') { try { await caches.delete(lagenCache(b.land!)); } catch {} }
 }
 
 async function sha256(data: ArrayBuffer) {
@@ -263,6 +284,8 @@ export class Wachtrij {
     if (this.staat === 'bezig') return;
     this.fouten.clear();
     this.zet('bezig');
+    // De app haalt de hele rij op, ook als het scherm uit gaat of iemand een andere pagina opent.
+    await schil()?.klaarzetten(this.resterend.filter((b) => !b.kern).flatMap(schilBestanden));
     while (this.index < this.blokken.length) {
       const b = this.blokken[this.index];
       const ctrl = (this.huidig = new AbortController());
@@ -284,6 +307,7 @@ export class Wachtrij {
     if (this.staat !== 'bezig') return;
     this.zet('gepauzeerd');
     this.huidig?.abort();
+    void schil()?.pauzeer();
   }
 }
 
@@ -294,6 +318,7 @@ export class Wachtrij {
  * het toestel en vult ontbrekende talen aan (zie scripts/sw-template.js).
  */
 export async function zetTalen(talen: string[]): Promise<boolean> {
+  if (schil()) return true; // in de iOS- en Android-app zitten alle talen
   try {
     await (await caches.open(INSTELLINGEN)).put('/talen.json', new Response(JSON.stringify(talen), { headers: { 'Content-Type': 'application/json' } }));
   } catch {

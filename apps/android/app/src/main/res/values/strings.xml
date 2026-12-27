@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">PlanB72</string>
+    <string name="title_activity_main" translatable="false">PlanB72</string>
+    <string name="package_name" translatable="false">org.planb72.app</string>
+    <string name="custom_url_scheme" translatable="false">org.planb72.app</string>
+    <string name="downloads_kanaal">Downloads</string>
+    <string name="downloads_bezig">Downloading maps and reference works</string>
+    <string name="downloads_stand">%1$d of %2$d MB</string>
+</resources>

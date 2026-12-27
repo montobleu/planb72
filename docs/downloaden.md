@@ -151,36 +151,12 @@ met `url<TAB>pad` voor wie zelf downloadt.
 - **Landen**: bewaren of downloaden zet ook de landkeuze (`pb72-landen`, eigen land eerst), zodat
   noodnummers, kaartlagen en voorraadplanner de gekozen landen volgen.
 
-## Later: apps voor iOS en Android (Capacitor)
+## Apps voor iOS en Android
 
-De apps worden een Capacitor-schil rond dezelfde site (zie het plan). Ze gebruiken
-**dezelfde catalogus en dezelfde `selectie.ts`**; alleen de opslag en de omgeving verschillen.
-
-1. **Catalogus**: de app haalt `https://planb72.org/data/catalogus.json` op (met verbinding) en
-   bewaart een kopie; een kopie zit ook in de app-bundel voor de eerste start zonder verbinding.
-2. **Keuze**: hetzelfde scherm (`Keuzehulp.astro` in modus `eerste` en `app`). `raadEigenLand`
-   krijgt de landinstelling van het toestel (`Device.getLanguageCode()` / regio van het
-   besturingssysteem).
-3. **Ruimte en verbinding**: `beoordeel(bytes, opslag, verbinding)` krijgt de waarden van het
-   toestel in plaats van `leesOpslag()` en `leesVerbinding()`: vrije ruimte via een kleine plug-in
-   (iOS `volumeAvailableCapacityForImportantUsage`, Android `StatFs`), netwerktype via
-   `@capacitor/network` (`connectionType === 'cellular'`).
-4. **Opslag**: een variant van `downloaden.ts` met dezelfde functies (`aanwezigheid`,
-   `downloadBlok`, `verwijderBlok`, `Wachtrij`), maar met het bestandssysteem van het toestel in
-   plaats van OPFS:
-   - bestanden via `@capacitor/filesystem` in `Directory.Data` (iOS: *Application Support*,
-     uitgesloten van iCloud-back-up; Android: interne opslag van de app), onder dezelfde namen
-     (`kaarten/<id>.pmtiles`, `routes/<id>.pb72r`, `lagen/<land>/…`);
-   - grote downloads op de achtergrond met een native downloader (iOS `URLSession` background,
-     Android `DownloadManager` of WorkManager), die zelf hervat;
-   - controle van grootte en `sha256` na elke download, zoals het startprogramma.
-5. **Kaart lezen**: PMTiles vanaf het toestel via een `Source` die bytes leest met
-   `Filesystem.readFile` (bereik) of via een lokale URL (`Capacitor.convertFileSrc`), zodat de
-   kaartcode (`kaartbron.ts`, `basiskaart.ts`) gelijk blijft.
-6. **Talen**: de app-bundel bevat alle talen (klein); de taalkeuze bepaalt alleen de weergave.
-
-Zo blijft er één keuzelogica voor website, PWA, startprogramma en apps; elke vorm levert alleen
-zijn eigen opslag en omgeving.
+De apps gebruiken dezelfde catalogus, dezelfde `selectie.ts` en hetzelfde keuzescherm. Alleen de opslag verschilt:
+bestaat `pb72Schil` (`site/src/lib/schil.ts`), dan bewaren `downloaden.ts`, `kaarten.ts`, `routepakketten.ts` en
+`bibliotheek.ts` in de app in plaats van in de browser. Vrije ruimte en soort verbinding komen dan ook van het toestel.
+Bouwen, testen en indienen: zie [apps.md](apps.md).
 
 ## Open punten
 

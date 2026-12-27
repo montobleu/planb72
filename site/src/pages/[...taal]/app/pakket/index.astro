@@ -20,7 +20,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
 
   <section>
     <h2 id="taal">{t.taalTitel}</h2>
-    <p class="dempen">{t.taalUitleg}</p>
+    <p class="dempen" data-niet-in-app>{t.taalUitleg}</p>
     <ul class="taalkeuze-lijst" aria-labelledby="taal">
       {TALEN.map((l) => (
         <li>
@@ -30,7 +30,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
     </ul>
   </section>
 
-  <section>
+  <section data-niet-in-app>
     <h2>{t.installTitel}</h2>
     <p id="installeer-uitleg" set:html={t.installUitleg} />
     <div class="knoppen"><button class="knop" type="button" id="installeer" hidden>{t.installeren}</button></div>
@@ -63,6 +63,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
 </App>
 <script>
   import { locale, paginaTaal, klant } from '../../../../i18n/klant';
+  import { schil } from '../../../../lib/schil';
   const tk = klant().pakket;
   const mb = (b: number) => `${(b / 1024 / 1024).toLocaleString(locale(), { maximumFractionDigits: 1 })} MB`;
 
@@ -71,9 +72,15 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
     const r = tk.rij;
     rijen.push([r.verbinding, navigator.onLine ? r.online : r.offline]);
     try {
-      const s = await navigator.storage?.estimate?.();
-      if (s?.usage !== undefined) rijen.push([r.opslag, `${mb(s.usage)}${s.quota ? r.ruimte(mb(s.quota)) : ''}`]);
-      const blijvend = await navigator.storage?.persisted?.();
+      const app = schil();
+      if (app) {
+        const gebruikt = [...(await app.lijst()).values()].reduce((som, x) => som + x.binnen, 0);
+        rijen.push([r.opslag, `${mb(gebruikt)}${r.ruimte(mb(gebruikt + (await app.ruimte()).vrij))}`]);
+      } else {
+        const s = await navigator.storage?.estimate?.();
+        if (s?.usage !== undefined) rijen.push([r.opslag, `${mb(s.usage)}${s.quota ? r.ruimte(mb(s.quota)) : ''}`]);
+      }
+      const blijvend = !!app || (await navigator.storage?.persisted?.());
       rijen.push([r.beschermd, blijvend ? r.ja : r.nee]);
     } catch {}
     try {
@@ -81,7 +88,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
       if (bat) rijen.push([r.batterij, `${Math.round(bat.level * 100)}%${bat.charging ? r.laadt : ''}`]);
     } catch {}
     rijen.push([r.gps, 'geolocation' in navigator ? r.gpsJa : r.gpsNee]);
-    rijen.push([r.app, navigator.serviceWorker?.controller ? r.appJa : r.appNee]);
+    rijen.push([r.app, schil() || navigator.serviceWorker?.controller ? r.appJa : r.appNee]);
     document.getElementById('toestel')!.innerHTML = rijen.map(([a, b]) => `<tr><th>${a}</th><td>${b}</td></tr>`).join('');
   }
 

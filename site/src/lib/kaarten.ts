@@ -1,6 +1,7 @@
 // Kaartpakketten voor offline gebruik.
 import { locale, pakketTekst } from '../i18n/klant';
-import { opSchijf } from './schijf';
+import { appDeel, opSchijf, type SchijfDeel } from './schijf';
+import { inSchil, onderData, schil } from './schil';
 // Grote PMTiles-bestanden gaan naar de toestelopslag van de browser (Origin Private
 // File System). Waar die niet beschikbaar is, vallen we terug op de Cache API; de
 // service worker beantwoordt dan de Range-aanvragen uit het bewaarde bestand.
@@ -21,6 +22,9 @@ export type Kaartpakket = {
   pad: string;
   build?: string;
 };
+
+/** Waar een pakket staat: als bestand in de browser, in de opslag van de app, of achter zijn adres. */
+export type OpToestel = File | SchijfDeel | 'cache';
 
 const MAP = 'kaarten';
 const CACHE = 'pb72-pakket-kaarten';
@@ -61,8 +65,16 @@ async function kanOpfsSchrijven(mapnaam = MAP) {
 }
 
 /** Welke pakketten staan op dit toestel, met het bestand als het in OPFS staat. */
-export async function opToestel(): Promise<Map<string, File | 'cache'>> {
-  const uit = new Map<string, File | 'cache'>();
+export async function opToestel(): Promise<Map<string, OpToestel>> {
+  const uit = new Map<string, OpToestel>();
+  const inApp = await inSchil();
+  if (inApp) {
+    for (const [pad, bytes] of inApp) {
+      const id = /^([^/]+)\.pmtiles$/.exec(pad)?.[1];
+      if (id) uit.set(id, appDeel(pad, bytes));
+    }
+    return uit;
+  }
   const map = await opfsMap();
   if (map) {
     for await (const [naam, handle] of (map as any).entries() as AsyncIterable<[string, FileSystemHandle]>) {
@@ -100,6 +112,8 @@ export async function bewaarBestand(
   mapnaam: string, naam: string, url: string, bytes: number, cachenaam: string,
   voortgang: (fractie: number) => void, signaal?: AbortSignal,
 ) {
+  const app = schil();
+  if (app) return app.haal({ pad: onderData(url), bytes, sha256: null }, (n) => voortgang(bytes ? Math.min(1, n / bytes) : 0), signaal);
   const antwoord = await fetch(url, { cache: 'no-store', signal: signaal });
   if (!antwoord.ok || !antwoord.body) throw new Error(`Download mislukt (${antwoord.status})`);
   const totaal = Number(antwoord.headers.get('Content-Length')) || bytes;
@@ -133,6 +147,8 @@ export async function bewaarBestand(
 }
 
 export async function verwijder(id: string) {
+  const app = schil();
+  if (app) return app.weg(`${id}.pmtiles`);
   const map = await opfsMap();
   try { await map?.removeEntry(`${id}.pmtiles`); } catch {}
   try { await map?.removeEntry(`${id}.deel`); } catch {}

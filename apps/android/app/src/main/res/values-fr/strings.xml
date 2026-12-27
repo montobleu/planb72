@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloads_kanaal">Téléchargements</string>
+    <string name="downloads_bezig">Téléchargement des cartes et des ouvrages</string>
+    <string name="downloads_stand">%1$d sur %2$d Mo</string>
+</resources>
