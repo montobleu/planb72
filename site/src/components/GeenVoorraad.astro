@@ -1,0 +1,8 @@
+---
+// Bij een planner of lijst: wat je doet als je het niet in huis hebt.
+import { MENU } from '../i18n/menu';
+import { pad, type Taal } from '../i18n/talen';
+interface Props { taal: Taal }
+const { taal } = Astro.props;
+---
+<p class="niet-afdrukken" set:html={MENU[taal].lijsten.geen(pad(taal, '/app/gids/geen-voorraad/'))} />

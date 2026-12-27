@@ -8,7 +8,7 @@ type Inhoud = { gidsen: string[]; hulpmiddelen: string[]; eerstehulp: string[]; 
 export const BEHOEFTEN = {
   water: { gidsen: ['water', 'regenwater-en-putten'], hulpmiddelen: ['water-zuiveren', 'voorraad'], eerstehulp: ['23-diarree-braken-en-uitdroging'], situaties: ['drinkwater'] },
   eten: {
-    gidsen: ['voedsel-zonder-stroom', 'koken-zonder-stroom', 'koken-uit-de-voorraad', 'noodvoorraad', 'voedsel-bewaren', 'voeding-bij-een-lange-crisis', 'babyvoeding-in-nood', 'moestuin-en-zaden', 'kippen-en-kleinvee', 'vissen-en-wild', 'eetbare-planten', 'giftige-planten-en-paddenstoelen'],
+    gidsen: ['voedsel-zonder-stroom', 'koken-zonder-stroom', 'koken-uit-de-voorraad', 'noodvoorraad', 'geen-voorraad', 'voedsel-bewaren', 'voeding-bij-een-lange-crisis', 'babyvoeding-in-nood', 'moestuin-en-zaden', 'kippen-en-kleinvee', 'vissen-en-wild', 'eetbare-planten', 'giftige-planten-en-paddenstoelen'],
     hulpmiddelen: ['voedsel', 'voorraad', 'omrekenen'], eerstehulp: [], situaties: ['voedseltekort'],
   },
   warmte: { gidsen: ['warmte-en-koelte', 'vuur-maken', 'kleding-en-schoenen'], hulpmiddelen: ['gevoelstemperatuur'], eerstehulp: ['12-vergiftiging-en-co', '10-onderkoeling-en-bevriezing', '11-oververhitting-en-hitteslag'], situaties: ['kou', 'sneeuw-en-ijzel', 'hitte', 'brandstoftekort'] },
@@ -30,25 +30,27 @@ export const BEHOEFTEN = {
     hulpmiddelen: ['kaart', 'route', 'kompas', 'sterren', 'coordinaten', 'meten', 'onweer'], eerstehulp: ['28-slachtoffer-verplaatsen', '08-breuken-verstuikingen-en-ontwrichting'], situaties: ['overstroming', 'storm', 'bosbrand', 'aardbeving'],
   },
   gezin: {
-    gidsen: ['lange-uitval', 'gezinsnoodplan', 'digitale-voorbereiding', 'kinderen-geruststellen', 'thuisonderwijs', 'lessen-kleuter-en-lager', 'lessen-secundair-en-volwassenen', 'spelletjes-en-bezigheid', 'kaart-en-bordspelen', 'dieren'],
+    gidsen: ['72-uur-zonder-iets', 'lange-uitval', 'gezinsnoodplan', 'digitale-voorbereiding', 'kinderen-geruststellen', 'thuisonderwijs', 'lessen-kleuter-en-lager', 'lessen-secundair-en-volwassenen', 'spelletjes-en-bezigheid', 'kaart-en-bordspelen', 'dieren'],
     hulpmiddelen: ['noodplan', 'checklists', 'wachtrooster', 'notities'], eerstehulp: ['31-eerste-hulp-bij-psychische-nood'], situaties: [],
   },
 } as const satisfies Record<string, Inhoud>;
 export type Behoefte = keyof typeof BEHOEFTEN;
 export const BEHOEFTE_IDS = Object.keys(BEHOEFTEN) as Behoefte[];
 
-/** De gids waarmee het startscherm begint. */
-export const BEGIN = 'lange-uitval';
+/** De kern van de app: de gids waarmee het startscherm begint, en het vervolg. */
+export const BEGIN = '72-uur-zonder-iets';
+export const DAARNA = 'lange-uitval';
 
 type Tekst = {
-  kop: string; begin: [titel: string, uitleg: string]; eerst: string; gidsen: string; hulpmiddelen: string; eerstehulp: string; situaties: string;
+  kop: string; begin: [titel: string, uitleg: string]; daarna: [titel: string, uitleg: string]; eerst: string; gidsen: string; hulpmiddelen: string; eerstehulp: string; situaties: string;
   items: Record<Behoefte, [naam: string, uitleg: string, stappen: string[]]>;
 };
 
 export const BEHOEFTE: Record<Taal, Tekst> = {
   nl: {
     kop: 'Wat heb je nodig?',
-    begin: ['Stroom of internet weg? Begin hier', 'Wat je doet in het eerste uur, de eerste dagen en de weken erna'],
+    begin: ['72 uur zonder iets', 'Geen stroom, water, verwarming of internet en niets in huis? Begin hier'],
+    daarna: ['Duurt het langer dan 3 dagen?', 'Hoe je weken doorkomt zonder stroom en internet'],
     eerst: 'Eerst dit', gidsen: 'Hoe je het doet', hulpmiddelen: 'Hulpmiddelen', eerstehulp: 'Eerste hulp', situaties: 'Situaties',
     items: {
       water: ['Water', 'Vinden, bewaren, zuiveren en verdelen', [
@@ -134,7 +136,8 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
   },
   fr: {
     kop: 'De quoi avez-vous besoin ?',
-    begin: ['Plus de courant ou d’internet ? Commencez ici', 'Que faire la première heure, les premiers jours et les semaines suivantes'],
+    begin: ['72 heures sans rien', 'Pas de courant, d’eau, de chauffage ni d’internet, et rien à la maison ? Commencez ici'],
+    daarna: ['Cela dure plus de 3 jours ?', 'Tenir des semaines sans électricité ni internet'],
     eerst: 'D’abord ceci', gidsen: 'Comment faire', hulpmiddelen: 'Outils', eerstehulp: 'Premiers secours', situaties: 'Situations',
     items: {
       water: ['Eau', 'Trouver, conserver, purifier et répartir', [
@@ -220,7 +223,8 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
   },
   de: {
     kop: 'Was brauchen Sie?',
-    begin: ['Strom oder Internet weg? Hier beginnen', 'Was Sie in der ersten Stunde, den ersten Tagen und den Wochen danach tun'],
+    begin: ['72 Stunden ohne alles', 'Kein Strom, kein Wasser, keine Heizung, kein Internet und nichts im Haus? Hier beginnen'],
+    daarna: ['Dauert es länger als 3 Tage?', 'Wochen ohne Strom und Internet überstehen'],
     eerst: 'Zuerst das', gidsen: 'So geht es', hulpmiddelen: 'Werkzeuge', eerstehulp: 'Erste Hilfe', situaties: 'Lagen',
     items: {
       water: ['Wasser', 'Finden, lagern, reinigen und einteilen', [
@@ -306,7 +310,8 @@ export const BEHOEFTE: Record<Taal, Tekst> = {
   },
   en: {
     kop: 'What do you need?',
-    begin: ['Power or internet gone? Start here', 'What to do in the first hour, the first days and the weeks after'],
+    begin: ['72 hours with nothing', 'No power, water, heating or internet, and nothing at home? Start here'],
+    daarna: ['Lasting longer than 3 days?', 'Getting through weeks without power and internet'],
     eerst: 'Do this first', gidsen: 'How to do it', hulpmiddelen: 'Tools', eerstehulp: 'First aid', situaties: 'Situations',
     items: {
       water: ['Water', 'Finding, storing, purifying and sharing out', [

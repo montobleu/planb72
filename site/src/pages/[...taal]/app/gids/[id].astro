@@ -2,7 +2,8 @@
 import App from '../../../../layouts/App.astro';
 import InhoudPagina from '../../../../components/InhoudPagina.astro';
 import { APP } from '../../../../i18n/app';
-import { BEGIN, BEHOEFTE } from '../../../../i18n/behoeften';
+import { BEGIN, BEHOEFTE, DAARNA } from '../../../../i18n/behoeften';
+import { BIJ_GIDS, tegels } from '../../../../i18n/menu';
 import { behoefteVan } from '../../../../lib/behoeften';
 import { TALEN, BRONTAAL, type Taal } from '../../../../i18n/talen';
 import { inhoud, type Item } from '../../../../lib/inhoud';
@@ -18,9 +19,9 @@ export async function getStaticPaths() {
 }
 const { taal, item } = Astro.props as { taal: Taal; item: Item };
 const b = behoefteVan(item.id);
-// De hoofdgids hangt aan het startscherm, elke andere gids aan zijn behoefte.
-const [terug, terugTekst] = item.id === BEGIN ? ['/app/', APP[taal].start.titel] : [`/app/nodig/${b}/`, BEHOEFTE[taal].items[b][0]];
+// De kerngids en het vervolg hangen aan het startscherm, elke andere gids aan zijn behoefte.
+const [terug, terugTekst] = item.id === BEGIN || item.id === DAARNA ? ['/app/', APP[taal].start.titel] : [`/app/nodig/${b}/`, BEHOEFTE[taal].items[b][0]];
 ---
 <App taal={taal} titel={item.titel} tab="gidsen">
-  <InhoudPagina taal={taal} item={item} terug={terug} terugTekst={terugTekst} />
+  <InhoudPagina taal={taal} item={item} terug={terug} terugTekst={terugTekst} hulpmiddelen={tegels(taal, BIJ_GIDS[item.id] ?? [])} />
 </App>

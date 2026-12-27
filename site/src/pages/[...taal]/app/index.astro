@@ -27,12 +27,12 @@ const m = MENU[taal].start;
   <Tegels taal={taal} items={tegels(taal, START.opzoeken)} vier />
 
   <div id="pakket-melding" class="melding" hidden>
-    <strong>{t.pakketTitel}</strong> {landen.map((l) => <span data-land={l.code}>{t.pakketTekst(l.naam)} </span>)}
+    <strong>{t.pakketTitel}</strong> {landen.map((l) => <span data-eigen={l.code}>{t.pakketTekst(l.naam)} </span>)}
     <div class="knoppen"><a class="knop hoofd" href={pad(taal, '/app/pakket/')}>{t.pakketKnop}</a></div>
   </div>
 
   <p class="klein" style="margin-top:2rem">
-    {landen.map((l) => <span data-land={l.code}>{t.voet(l.naam, l.bijgewerkt)} · </span>)}
+    {landen.map((l) => <span data-eigen={l.code}>{t.voet(l.naam, l.bijgewerkt)} · </span>)}
     <a href={pad(taal, '/app/pakket/#landen')}>{tl.anderLand}</a>
   </p>
   <nav class="klein taalregel" aria-label={t.andereTaal}>

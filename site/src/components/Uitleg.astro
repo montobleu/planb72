@@ -1,0 +1,10 @@
+---
+// Bovenaan een planner of lijst: terug naar de gids met de uitleg.
+import { BIJ_GIDS, MENU, tegels } from '../i18n/menu';
+import { pad, type Taal } from '../i18n/talen';
+interface Props { taal: Taal; hulpmiddel: string }
+const { taal, hulpmiddel } = Astro.props;
+const gidsen = Object.keys(BIJ_GIDS).filter((g) => g !== 'geen-voorraad' && BIJ_GIDS[g].includes(hulpmiddel) && MENU[taal].uitleg.some(([id]) => id === g));
+const lijst = gidsen.length ? tegels(taal, gidsen.map((g) => `gids/${g}`)) : [];
+---
+{lijst.length > 0 && <p class="uitlegregel niet-afdrukken">{MENU[taal].lijsten.eerst} {lijst.map(([href, naam], i) => <>{i > 0 && ' · '}<a href={pad(taal, href)}>{naam}</a></>)}</p>}

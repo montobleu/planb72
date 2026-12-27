@@ -1,5 +1,7 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
+import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { landenVoor } from '../../../../lib/data';
@@ -11,6 +13,7 @@ const t = APP[taal].voorraad;
 const landen = landenVoor(taal);
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="voorraad" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <form id="planner" class="kaart-blok">
@@ -20,6 +23,7 @@ const landen = landenVoor(taal);
     <select id="dagen">{t.opties.map(([w, tekst]) => <option value={w} selected={w === '3'}>{tekst}</option>)}</select>
   </form>
   <div id="uitkomst" class="kaart-blok" aria-live="polite"></div>
+  <GeenVoorraad taal={taal} />
   <p>{t.basis}</p>
   <p class="klein">{t.dierenNoot}</p>
   <p set:html={t.meer(pad(taal, '/app/checklists/'))} />

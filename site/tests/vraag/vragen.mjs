@@ -17,6 +17,9 @@ const of = (...x) => x.join('|');
 export const VRAGEN = {
   nl: {
     afstellen: [
+      ['ik heb geen eten in huis', of('gids/geen-voorraad', 'gids/voedsel-zonder-stroom')],
+      ['72 uur zonder stroom water en verwarming', 'gids/72-uur-zonder-iets'],
+      ['alles valt uit wat nu', of('gids/72-uur-zonder-iets', 'gids/lange-uitval')],
       ['mijn man bloedt hard uit zijn been', EH.bloed],
       ['bloedneus stopt niet', of(EH.bloed, EH.buik)],
       ['stroom weg wat nu', of('wat-nu/stroomuitval', 'gids/licht-en-energie')],

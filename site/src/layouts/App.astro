@@ -67,7 +67,7 @@ const tabs = [
   <a class="naar-inhoud" href="#inhoud">{t.naarInhoud}</a>
   <header class="kop app-kop">
     <div class="wrap">
-      <a class="logo" href={pad(taal, '/app/')}><Logo /><span>PlanB72</span></a>
+      <a class="logo" href={pad(taal, '/')}><Logo /><span>PlanB72</span></a>
       <nav class="onderbalk" aria-label={t.hoofdmenu}>
         {tabs.map(([id, href, tekst, vorm]) => (
           <a href={pad(taal, href)} aria-current={tab === id ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={vorm} /></svg>{tekst}</a>

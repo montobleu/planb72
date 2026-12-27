@@ -48,7 +48,7 @@ const nl = {
     pakketTitel: 'Nog niet offline beschikbaar.',
     pakketTekst: (land: string) => `Zet het pakket ${land} op dit toestel zolang je verbinding hebt.`,
     pakketKnop: 'Pakket downloaden',
-    voet: (land: string, datum: string) => `${land} · landinfo van ${datum}`,
+    voet: (land: string, datum: string) => `Land: ${land} · gegevens van ${datum}`,
     andereTaal: 'Andere taal',
   },
   watnu: {
@@ -448,7 +448,7 @@ const fr: Teksten = {
     pakketTitel: 'Pas encore disponible hors ligne.',
     pakketTekst: (land: string) => `Installez le paquet ${land} sur cet appareil tant que vous avez une connexion.`,
     pakketKnop: 'Télécharger le paquet',
-    voet: (land: string, datum: string) => `${land} · informations pays du ${datum}`,
+    voet: (land: string, datum: string) => `Pays : ${land} · données du ${datum}`,
     andereTaal: 'Autre langue',
   },
   watnu: {
@@ -845,7 +845,7 @@ const de: Teksten = {
     pakketTitel: 'Noch nicht offline verfügbar.',
     pakketTekst: (land: string) => `Laden Sie das Paket ${land} auf dieses Gerät, solange Sie eine Verbindung haben.`,
     pakketKnop: 'Paket herunterladen',
-    voet: (land: string, datum: string) => `${land} · Landesinformationen vom ${datum}`,
+    voet: (land: string, datum: string) => `Land: ${land} · Daten vom ${datum}`,
     andereTaal: 'Andere Sprache',
   },
   watnu: {
@@ -1245,7 +1245,7 @@ const en: Teksten = {
     pakketTitel: 'Not yet available offline.',
     pakketTekst: (land: string) => `Put the ${land} package on this device while you have a connection.`,
     pakketKnop: 'Download package',
-    voet: (land: string, datum: string) => `${land} · country information of ${datum}`,
+    voet: (land: string, datum: string) => `Country: ${land} · data from ${datum}`,
     andereTaal: 'Other language',
   },
   watnu: {

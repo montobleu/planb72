@@ -10,18 +10,21 @@ const PADEN = [
   ['medische-kaart', 'metronoom', 'verloop', 'wachtrooster'],
   ['signalen', 'fluit', 'nabij', 'taalgids', 'notities'],
   ['kompas', 'sterren', 'zon-en-maan', 'coordinaten', 'meten', 'onweer', 'gevoelstemperatuur'],
-  ['voorraad', 'water-zuiveren', 'voedsel', 'energie', 'omrekenen', 'checklists', 'noodplan'],
+  ['water-zuiveren', 'omrekenen'],
   ['bibliotheek', 'vraag', 'zoeken', 'gidsen'],
 ] as const;
 
-type Sleutel = (typeof PADEN)[number][number];
+// Planners en lijsten staan niet los in het overzicht: eerst de uitleg, daar kies je de planner of lijst (BIJ_GIDS in menu.ts).
+export const BIJ_UITLEG = ['voorraad', 'voedsel', 'energie', 'checklists', 'noodplan'] as const;
+
+type Sleutel = (typeof PADEN)[number][number] | (typeof BIJ_UITLEG)[number];
 type Vertaling = { titel: string; lead: string; groepen: [string, string, string, string, string]; tegels: Record<Sleutel, [string, string]> };
 
 const T: Record<Taal, Vertaling> = {
   nl: {
     titel: 'Hulpmiddelen',
     lead: 'Alle hulpmiddelen werken zonder internet. Wat je invult, blijft op dit toestel.',
-    groepen: ['Zorg en toezicht', 'Contact en signalen', 'Richting, tijd en weer', 'Water, voedsel en energie', 'Opzoeken'],
+    groepen: ['Zorg en toezicht', 'Contact en signalen', 'Richting, tijd en weer', 'Water en maten', 'Opzoeken'],
     tegels: {
       'medische-kaart': ['Medische kaart', 'Allergieën, aandoeningen en contactpersonen per persoon'],
       metronoom: ['Reanimatieritme', 'Tempo voor borstcompressies en beademingen'],
@@ -55,7 +58,7 @@ const T: Record<Taal, Vertaling> = {
   fr: {
     titel: 'Outils',
     lead: 'Tous les outils fonctionnent sans internet. Ce que vous saisissez reste sur cet appareil.',
-    groepen: ['Soins et surveillance', 'Contact et signaux', 'Direction, heure et météo', 'Eau, nourriture et énergie', 'Rechercher'],
+    groepen: ['Soins et surveillance', 'Contact et signaux', 'Direction, heure et météo', 'Eau et mesures', 'Rechercher'],
     tegels: {
       'medische-kaart': ['Fiche médicale', 'Allergies, affections et contacts par personne'],
       metronoom: ['Rythme de réanimation', 'Cadence des compressions et des insufflations'],
@@ -89,7 +92,7 @@ const T: Record<Taal, Vertaling> = {
   de: {
     titel: 'Werkzeuge',
     lead: 'Alle Werkzeuge funktionieren ohne Internet. Ihre Eingaben bleiben auf diesem Gerät.',
-    groepen: ['Versorgung und Überwachung', 'Kontakt und Signale', 'Richtung, Zeit und Wetter', 'Wasser, Lebensmittel und Energie', 'Nachschlagen'],
+    groepen: ['Versorgung und Überwachung', 'Kontakt und Signale', 'Richtung, Zeit und Wetter', 'Wasser und Maße', 'Nachschlagen'],
     tegels: {
       'medische-kaart': ['Medizinische Karte', 'Allergien, Erkrankungen und Kontakte je Person'],
       metronoom: ['Reanimationstakt', 'Tempo für Herzdruckmassage und Beatmung'],
@@ -123,7 +126,7 @@ const T: Record<Taal, Vertaling> = {
   en: {
     titel: 'Tools',
     lead: 'All tools work without internet. What you enter stays on this device.',
-    groepen: ['Care and monitoring', 'Contact and signals', 'Direction, time and weather', 'Water, food and energy', 'Look up'],
+    groepen: ['Care and monitoring', 'Contact and signals', 'Direction, time and weather', 'Water and units', 'Look up'],
     tegels: {
       'medische-kaart': ['Medical card', 'Allergies, conditions and contacts per person'],
       metronoom: ['CPR rhythm', 'Pace for chest compressions and rescue breaths'],

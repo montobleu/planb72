@@ -1,5 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
@@ -12,6 +13,7 @@ const t = WATERTEKST[taal];
 const druppels = (l: number, p: number) => { const d = bleekmiddel(l, p, false); return typeof d === 'string' ? '' : t.druppels(d.druppels); };
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="water-zuiveren" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <form id="keuze">

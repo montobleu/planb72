@@ -42,19 +42,6 @@ const scherm = { licht: '/beelden/app-start-licht.jpg', donker: '/beelden/app-st
 </section>
 
 <section class="sectie band">
-  <div class="wrap twee">
-    <div>
-      <h2 class="eerste">{h.bronnenTitel}</h2>
-      {h.bronnenTekst.map((p) => <p>{p}</p>)}
-      <p><a href={pad(taal, '/bronnen/')}>{h.bronnenLink}</a> · <a href={pad(taal, '/nazicht/')}>{h.nazichtLink}</a></p>
-    </div>
-    <ul class="bronnenlijst">
-      {h.bronnenLijst.map(([naam, rol]) => <li>{naam}<span>{rol}</span></li>)}
-    </ul>
-  </div>
-</section>
-
-<section class="sectie">
   <div class="wrap">
     <h2 class="eerste">{h.stappenTitel}</h2>
     <ol class="genummerd">
@@ -63,7 +50,7 @@ const scherm = { licht: '/beelden/app-start-licht.jpg', donker: '/beelden/app-st
   </div>
 </section>
 
-<section class="sectie band">
+<section class="sectie">
   <div class="wrap">
     <h2 class="eerste">{h.achtergrondTitel}</h2>
     <p class="lead">{h.achtergrond}</p>
