@@ -10,8 +10,8 @@ b="$werk/PlanB72"
 mkdir -p "$b/programma" "$b/planb72"
 cp bundel/* "$b/"
 cp dist/planb72-start-* "$b/programma/"
-# De beheeromgeving hoort alleen online.
-rsync -a --exclude beheer --exclude '*.map' ../site/dist/ "$b/planb72/"
+# De beheeromgeving en de bijdragen horen alleen online.
+rsync -a --exclude beheer --exclude bijdragen --exclude '*.map' ../site/dist/ "$b/planb72/"
 rm -f dist/planb72-computer.zip
 (cd "$werk" && zip -qr -X planb72-computer.zip PlanB72)
 mv "$werk/planb72-computer.zip" dist/

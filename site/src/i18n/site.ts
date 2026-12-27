@@ -262,7 +262,7 @@ const fr: Teksten = {
       ['Économe en batterie', 'Pas d\'animations, pas de vidéo, le texte d\'abord.'],
       ['Uniquement des sources reconnues', 'Chaque page indique la source, la date et la licence. Les textes médicaux et nucléaires ne sont jamais réécrits.'],
       ['Honnête sur la fiabilité', 'Chaque point de la carte porte une étiquette : officiel, OpenStreetMap ou non confirmé.'],
-      ['Neutre', 'Pas de publicité, pas de liens d\'affiliation, pas de compte. Uniquement des statistiques de visite anonymes, sans cookies.'],
+      ['Neutre', 'Pas de publicité, pas de liens d\'affiliation, pas de compte nécessaire pour lire. Uniquement des statistiques de visite anonymes, sans cookies.'],
       ['Ouvert', 'Code source ouvert, builds reproductibles, contenu sous la licence de sa source.'],
     ],
     stappenTitel: 'Feuille de route',

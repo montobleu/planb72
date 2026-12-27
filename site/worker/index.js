@@ -59,7 +59,7 @@ export default {
       if (env.BEHEER_URL) {
         const doel = new URL(url.pathname + url.search, env.BEHEER_URL);
         return request.method === 'GET' || request.method === 'HEAD'
-          ? Response.redirect(doel.toString(), 308)
+          ? Response.redirect(doel.toString(), 307)
           : new Response('Niet gevonden', { status: 404 });
       }
       return beheer(request, env, ctx);
@@ -68,7 +68,7 @@ export default {
     if (isBijdragen(url.pathname)) {
       if (!env.BEHEER_URL) return bijdragen(request, env, ctx);
       return request.method === 'GET' || request.method === 'HEAD'
-        ? Response.redirect(new URL(url.pathname + url.search, env.BEHEER_URL).toString(), 308)
+        ? Response.redirect(new URL(url.pathname + url.search, env.BEHEER_URL).toString(), 307)
         : new Response('Niet gevonden', { status: 404 });
     }
     // Naslagwerken voor de bibliotheek: uit R2 of doorgegeven van Kiwix (worker/zim.js).
