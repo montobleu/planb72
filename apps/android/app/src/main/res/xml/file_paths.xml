@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<paths xmlns:android="http://schemas.android.com/apk/res/android">
-    <external-path name="my_images" path="." />
-    <cache-path name="my_cache_images" path="." />
+<paths>
+    <!-- Alleen wat iemand zelf deelt, en een foto die de WebView vraagt. -->
+    <cache-path name="delen" path="delen/" />
+    <external-files-path name="fotos" path="Pictures/" />
 </paths>

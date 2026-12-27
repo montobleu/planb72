@@ -11,6 +11,8 @@ declare const WEB: string;
 type Gebeurtenis = { pad: string; soort: 'voortgang' | 'klaar' | 'gestopt' | 'fout'; binnen: number; code?: SchilFout['code']; detail?: string };
 type Plaats = { lat: number; lon: number; nauwkeurig: number; hoogte: number | null; hoogteNauwkeurig: number | null; richting: number | null; snelheid: number | null; tijd: number };
 
+type Recht = 'locatie' | 'camera' | 'netwerk';
+
 interface PlanB72Plugin {
   lijst(): Promise<{ bestanden: Record<string, { bytes: number; binnen: number }> }>;
   haal(o: { bestanden: SchilBestand[] }): Promise<void>;
@@ -21,7 +23,11 @@ interface PlanB72Plugin {
   vernieuw(): Promise<void>;
   positie(o: { nauwkeurig: boolean; maxLeeftijd: number; wachttijd: number }): Promise<Plaats>;
   /** Alleen Android: moet het systeem nog toestemming vragen? */
-  moetVragen(o: { wat: 'locatie' | 'camera' }): Promise<{ vragen: boolean }>;
+  moetVragen(o: { wat: Recht }): Promise<{ vragen: boolean }>;
+  /** Alleen Android 17 en later: toegang vragen tot toestellen op hetzelfde netwerk. */
+  netwerk(): Promise<void>;
+  /** Alleen Android: een bestand bewaren op een plaats die iemand zelf kiest. */
+  bewaar(o: { naam: string; mime: string; base64: string }): Promise<{ bewaard: boolean }>;
   deel(o: { titel?: string; tekst?: string; url?: string; bestanden?: { naam: string; mime: string; base64: string }[] }): Promise<{ gedeeld: boolean }>;
   drukaf(o: { naam: string }): Promise<void>;
   wakker(o: { aan: boolean }): Promise<void>;
@@ -86,7 +92,7 @@ const schil: Schil = {
 const taal = (): Taal => { const l = document.documentElement.lang; return l in TEKSTEN ? (l as Taal) : 'nl'; };
 
 /** Eén knop: na de uitleg volgt altijd de vraag van het systeem zelf, waar iemand vrij kiest. */
-async function legUit(wat: 'locatie' | 'camera') {
+async function legUit(wat: Recht) {
   if (ios || !(await app.moetVragen({ wat }).catch(() => ({ vragen: false }))).vragen) return;
   const t = TEKSTEN[taal()];
   await new Promise<void>((verder) => {
@@ -158,6 +164,22 @@ if (media?.getUserMedia && !ios) {
   media.getUserMedia = async (o) => { await legUit('camera'); return echt(o); };
 }
 
+// ---------- Lokaal netwerk (Nabij) ----------
+
+// iOS vraagt dit zelf bij de eerste verbinding. Android 17 vraagt niets, maar blokkeert tot de app het vraagt.
+if (!ios && 'RTCPeerConnection' in globalThis) {
+  const Echt = RTCPeerConnection;
+  let gevraagd = false;
+  globalThis.RTCPeerConnection = class extends Echt {
+    constructor(c?: RTCConfiguration) {
+      super(c);
+      if (gevraagd) return;
+      gevraagd = true;
+      void legUit('netwerk').then(() => app.netwerk()).catch(() => {});
+    }
+  };
+}
+
 // ---------- Afdrukken, delen en bestanden bewaren ----------
 
 window.print = () => { void app.drukaf({ naam: document.title }); };
@@ -180,14 +202,16 @@ Object.defineProperty(navigator, 'share', {
 });
 Object.defineProperty(navigator, 'canShare', { configurable: true, value: () => true });
 
-// Een WebView slaat <a download> niet op: het deelvenster van het toestel biedt "Bewaar" en al de rest.
+// Een WebView slaat <a download> niet op. Op iOS biedt het deelvenster "Bewaar in Bestanden"; Android vraagt waar.
 addEventListener('click', (e) => {
   const a = (e.composedPath() as Element[]).find((x) => x instanceof HTMLAnchorElement) as HTMLAnchorElement | undefined;
   if (!a || !/^(blob|data):/.test(a.href)) return;
   e.preventDefault();
   void (async () => {
     const b = await (await fetch(a.href)).blob();
-    await app.deel({ bestanden: [await alsBestand(a.download || `planb72.${b.type.split('/')[1] ?? 'bin'}`, b)] });
+    const bestand = await alsBestand(a.download || `planb72.${b.type.split('/')[1] ?? 'bin'}`, b);
+    if (ios) await app.deel({ bestanden: [bestand] });
+    else await app.bewaar(bestand);
   })();
 }, true);
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="downloads_kanaal">Downloads</string>
+    <string name="downloads_bezig">Kaarten en naslagwerken downloaden</string>
+    <string name="downloads_stand">%1$d van %2$d MB</string>
+</resources>
