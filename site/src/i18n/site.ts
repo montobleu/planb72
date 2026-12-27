@@ -31,7 +31,7 @@ const nl = {
     stappenTitel: 'Installatie',
     stappen: [
       ['App openen', 'Open planb72.org/app op uw telefoon en kies ‘Toevoegen aan beginscherm’.'],
-      ['Gegevens downloaden', 'Download het pakket voor België via wifi, ongeveer 20 MB.'],
+      ['Gegevens downloaden', 'Kies uw land en download via wifi. België met kaart, routes en korte Wikipedia is ongeveer 340 MB.'],
       ['Plan opstellen', 'Vul het gezinsnoodplan in en bewaar een afgedrukt exemplaar bij uw noodvoorraad.'],
     ],
     achtergrondTitel: 'Achtergrond',
@@ -180,7 +180,7 @@ const fr: Teksten = {
     stappenTitel: 'Installation',
     stappen: [
       ['Ouvrir l\'application', 'Ouvrez planb72.org/app sur votre téléphone et choisissez « Ajouter à l\'écran d\'accueil ».'],
-      ['Télécharger les données', 'Téléchargez le pack pour la Belgique via wifi, environ 20 Mo.'],
+      ['Télécharger les données', 'Choisissez votre pays et téléchargez en wifi. La Belgique avec carte, itinéraires et Wikipédia abrégé pèse environ 340 Mo.'],
       ['Établir un plan', 'Complétez le plan d\'urgence familial et conservez-en une copie imprimée avec votre réserve d\'urgence.'],
     ],
     achtergrondTitel: 'Contexte',
@@ -327,7 +327,7 @@ const de: Teksten = {
     stappenTitel: 'Installation',
     stappen: [
       ['App öffnen', 'Öffnen Sie planb72.org/app auf Ihrem Telefon und wählen Sie „Zum Startbildschirm hinzufügen“.'],
-      ['Daten herunterladen', 'Laden Sie das Paket für Belgien über WLAN herunter, etwa 20 MB.'],
+      ['Daten herunterladen', 'Wählen Sie Ihr Land und laden Sie über WLAN herunter. Belgien mit Karte, Routen und kurzer Wikipedia umfasst etwa 340 MB.'],
       ['Plan erstellen', 'Füllen Sie den Familien-Notfallplan aus und bewahren Sie einen Ausdruck bei Ihrem Notvorrat auf.'],
     ],
     achtergrondTitel: 'Hintergrund',
@@ -474,7 +474,7 @@ const en: Teksten = {
     stappenTitel: 'Installation',
     stappen: [
       ['Open the app', 'Open planb72.org/app on your phone and choose ‘Add to Home Screen’.'],
-      ['Download the data', 'Download the Belgium package over wifi, about 20 MB.'],
+      ['Download the data', 'Choose your country and download over wifi. Belgium with map, routes and short Wikipedia is about 340 MB.'],
       ['Draw up a plan', 'Complete the family emergency plan and keep a printed copy with your emergency supplies.'],
     ],
     achtergrondTitel: 'Background',

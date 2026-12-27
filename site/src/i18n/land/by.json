@@ -1,0 +1,140 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "101": "Pompiers et secours",
+      "102": "Police",
+      "103": "Ambulance",
+      "8-801-100-1611": "Ligne d’aide aux enfants, gratuite, jour et nuit",
+      "170": "Aide psychologique par téléphone à Gomel et Grodno"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Après le signal « Attention à tous ! », la radio diffuse ce qui se passe et ce qu’il faut faire.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de la radio nationale chez vous."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirènes : « Внимание всем! »",
+        "soort": "signal",
+        "wat": "Les sirènes signifient « Attention à tous ! » : allumez la radio, écoutez tout le message et suivez-le. Dans la région de Gomel, elles sont testées chaque mois ; les tests sont annoncés.",
+        "voorbereiden": "Retenez : sirène = allumer la radio."
+      },
+      "Waarschuwing rond de kerncentrale Astravets": {
+        "naam": "Alerte autour de la centrale d’Astravets",
+        "soort": "alerte sur le téléphone",
+        "wat": "Dans un rayon de 5 km : haut-parleurs avec son et voix, plus SMS.",
+        "voorbereiden": "Si vous habitez à proximité : sachez où se trouve votre point de distribution d’iode."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Abritez-vous à l’intérieur, protégez vos voies respiratoires et écoutez les messages. Ne prenez de l’iode que si les autorités l’annoncent ; retirez alors vos comprimés à votre point de distribution. N’avalez pas de teinture d’iode en remplacement.",
+      "opmerking": "Zones autour d’Astravets : 3 km pour les mesures avant ou juste après un rejet, 15 km pour les mesures urgentes (comprimés distribués à l’avance) ; mesures jusqu’à 100 km, restrictions sur les aliments et l’eau locaux jusqu’à 300 km. Des pays voisins ont aussi des centrales près de la frontière.",
+      "coordinaten_status": "d’après Wikipedia et OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Kerncentrale (stilgelegd)": "Centrale nucléaire (à l’arrêt)"
+      }
+    },
+    "schuilen": {
+      "advies": "Au signal, suivez la radio. En cas de danger radiologique, la mise à l’abri à l’intérieur est la première protection, avec la protection du nez et de la bouche. Aucune liste publique d’abris n’a été trouvée ; sachez à l’avance quelle cave ou pièce intérieure utiliser."
+    },
+    "voorraad": {
+      "water_bron": "Aucune norme officielle trouvée",
+      "water_status": "non mentionné par les autorités"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "101": "Feuerwehr und Rettung",
+      "102": "Polizei",
+      "103": "Rettungsdienst",
+      "8-801-100-1611": "Kindertelefon, kostenlos, Tag und Nacht",
+      "170": "Psychologische Telefonhilfe in Gomel und Grodno"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Nach dem Signal „Achtung an alle!“ kommt über das Radio, was geschieht und was zu tun ist.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz des staatlichen Radios an Ihrem Ort."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirenen: „Внимание всем!“",
+        "soort": "Signal",
+        "wat": "Die Sirenen bedeuten „Achtung an alle!“: Radio einschalten, die ganze Meldung hören und befolgen. Im Gebiet Gomel werden sie monatlich getestet; Tests werden angekündigt.",
+        "voorbereiden": "Merken: Sirene heißt Radio an."
+      },
+      "Waarschuwing rond de kerncentrale Astravets": {
+        "naam": "Warnung rund um das Kernkraftwerk Astravets",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Im Umkreis von 5 km: Lautsprecher mit Ton und Sprache, dazu SMS.",
+        "voorbereiden": "Wohnen Sie in der Nähe: kennen Sie Ihre Ausgabestelle für Jodtabletten."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Drinnen Schutz suchen, Atemwege schützen und auf Meldungen hören. Jod nur nehmen, wenn die Behörden es ansagen; dann die Tabletten an Ihrer Ausgabestelle holen. Keine Jodtinktur als Ersatz einnehmen.",
+      "opmerking": "Zonen um Astravets: 3 km für Maßnahmen vor oder kurz nach einer Freisetzung, 15 km für dringende Maßnahmen (Tabletten vorab verteilt); Messungen bis 100 km, Einschränkungen für lokale Lebensmittel und Wasser bis 300 km. Auch Nachbarländer haben Kraftwerke nahe der Grenze.",
+      "coordinaten_status": "aus Wikipedia und OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Kerncentrale (stilgelegd)": "Kernkraftwerk (stillgelegt)"
+      }
+    },
+    "schuilen": {
+      "advies": "Beim Signal Radio hören. Bei Strahlengefahr ist Schutz in Gebäuden die erste Maßnahme, dazu Mund und Nase schützen. Eine öffentliche Liste von Schutzräumen wurde nicht gefunden; legen Sie vorher Keller oder Innenraum fest."
+    },
+    "voorraad": {
+      "water_bron": "Keine offizielle Vorgabe gefunden",
+      "water_status": "von den Behörden nicht genannt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "101": "Fire and rescue",
+      "102": "Police",
+      "103": "Ambulance",
+      "8-801-100-1611": "Child helpline, free, day and night",
+      "170": "Psychological helpline in Gomel and Grodno"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio and TV",
+        "soort": "radio and TV",
+        "wat": "After the “Attention all!” signal, the radio tells what is happening and what to do.",
+        "voorbereiden": "Keep a battery radio and note the state radio frequency where you live."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirens: “Внимание всем!”",
+        "soort": "signal",
+        "wat": "The sirens mean “Attention all!”: switch on the radio, hear the whole message and follow it. In the Gomel region they are tested monthly; tests are announced.",
+        "voorbereiden": "Remember: siren means radio on."
+      },
+      "Waarschuwing rond de kerncentrale Astravets": {
+        "naam": "Warning around the Astravets nuclear plant",
+        "soort": "alerts on your phone",
+        "wat": "Within 5 km of the plant: loudspeakers with tones and speech, plus text messages.",
+        "voorbereiden": "If you live nearby: know where your iodine distribution point is."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Shelter indoors, protect your breathing and listen for messages. Take iodine only when the authorities announce it; then collect your tablets at your distribution point. Do not swallow iodine tincture as a substitute.",
+      "opmerking": "Zones around Astravets: 3 km for measures before or soon after a release, 15 km for urgent measures (tablets handed out in advance); monitoring up to 100 km, limits on local food and water up to 300 km. Neighbouring countries also have plants near the border.",
+      "coordinaten_status": "from Wikipedia and OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Kerncentrale (stilgelegd)": "Nuclear power plant (shut down)"
+      }
+    },
+    "schuilen": {
+      "advies": "On the signal, follow the radio. With a radiation danger, sheltering indoors is the first protection, together with covering nose and mouth. No public list of shelters was found; decide beforehand which cellar or inner room you will use."
+    },
+    "voorraad": {
+      "water_bron": "No official figure found",
+      "water_status": "not stated by the authorities"
+    }
+  }
+}

@@ -26522,5 +26522,320 @@
     "gebruikt_in": [
       "landinfo"
     ]
+  },
+  {
+    "id": "by-gov",
+    "naam": "GOV.UK: Belarus, getting help",
+    "eigenaar": "UK government",
+    "url": "https://www.gov.uk/foreign-travel-advice/belarus/getting-help",
+    "land": "BY",
+    "soort": "pagina",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "by-tel",
+    "naam": "Телефоны доверия (Речицкая ЦРБ)",
+    "eigenaar": "Речицкая центральная районная больница",
+    "url": "https://med.rechitsa.gov.by/index.php/informatsiya/profilaktika-suitsidov",
+    "land": "BY",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "by-sig",
+    "naam": "БелТА: проверка системы оповещения (МЧС)",
+    "eigenaar": "БелТА",
+    "url": "https://belta.by/regions/view/kompleksnuju-proverku-sistemy-opoveschenija-grazhdanskoj-oborony-provedut-v-gomelskoj-oblasti-805463-2026/",
+    "land": "BY",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "by-test",
+    "naam": "БелТА: ежемесячная проверка электросирен",
+    "eigenaar": "БелТА",
+    "url": "https://belta.by/regions/view/rabotu-sistemy-opoveschenija-s-zapuskom-elektrosiren-proverjat-v-gomelskoj-oblasti-24-sentjabrja-802034-2026/",
+    "land": "BY",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "by-aes",
+    "naam": "Ответы на вопросы граждан о Белорусской АЭС",
+    "eigenaar": "Госатомнадзор МЧС Беларуси",
+    "url": "https://gosatomnadzor.mchs.gov.by/upload/iblock/a31/g4q1qb2i0ql5csznuh3u50lqowm8t71k/07092023_Otvety-na-voprosy-grazhdan-_dlya-publikatsii.pdf",
+    "land": "BY",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "by-jod",
+    "naam": "Что такое проведение йодной профилактики?",
+    "eigenaar": "МЧС Беларуси",
+    "url": "https://rbic.mchs.gov.by/upload/iblock/072/chto-takoe-provedenie-yodnoy-profilaktiki.pdf",
+    "land": "BY",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-n100",
+    "naam": "Noodnummer 100",
+    "eigenaar": "gov.gr (via web.archive.org)",
+    "url": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/100",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-n166",
+    "naam": "Noodnummer 166",
+    "eigenaar": "gov.gr (via web.archive.org)",
+    "url": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/166",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-n199",
+    "naam": "Noodnummer 199",
+    "eigenaar": "gov.gr (via web.archive.org)",
+    "url": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/199",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-n108",
+    "naam": "Noodnummer 108",
+    "eigenaar": "gov.gr (via web.archive.org)",
+    "url": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/108",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-cp112",
+    "naam": "112",
+    "eigenaar": "Algemeen secretariaat civiele bescherming",
+    "url": "https://web.archive.org/web/20260115000635/https://civilprotection.gov.gr/en/112",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-cpa",
+    "naam": "112, waarschuwingen",
+    "eigenaar": "Algemeen secretariaat civiele bescherming",
+    "url": "https://web.archive.org/web/20260115000635/https://civilprotection.gov.gr/en/112/pote-pos-me-eidopoiei",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-cpg",
+    "naam": "Algemene richtlijnen",
+    "eigenaar": "Algemeen secretariaat civiele bescherming",
+    "url": "https://web.archive.org/web/20260120204207/https://civilprotection.gov.gr/en/odigies-prostasias/genikes-odigies",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-eeae",
+    "naam": "Advies bij radiologisch ongeval",
+    "eigenaar": "Grieks atoomenergiecomité (EEAE)",
+    "url": "https://eeae.gr/symvoules-odigies-se-periptosi-atyximatos/",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-kastoria",
+    "naam": "Beschermingsrichtlijnen",
+    "eigenaar": "Regionale eenheid Kastoria",
+    "url": "https://kastoria.pdm.gov.gr/wp-content/uploads/2015/10/odigies_prostasias.pdf",
+    "land": "GR",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-grevena",
+    "naam": "Beschermingsrichtlijnen",
+    "eigenaar": "Regionale eenheid Grevena",
+    "url": "https://grevena.pdm.gov.gr/wp-content/uploads/2018/08/odigies_prostasias.pdf",
+    "land": "GR",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-sirene",
+    "naam": "Sirenesignalen",
+    "eigenaar": "Regio Peloponnesos",
+    "url": "https://php.gov.gr/dokimastiki-ixisi-seirinon-tin-triti-9-oktovriou-ora-11-oo-m/",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-ert",
+    "naam": "ERTnews",
+    "eigenaar": "ERT",
+    "url": "https://www.ertnews.gr/",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-hamogelo",
+    "naam": "Lijn 1056",
+    "eigenaar": "To Chamogelo tou Paidiou",
+    "url": "https://www.hamogelo.gr/",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-fh",
+    "naam": "1018",
+    "eigenaar": "Find a Helpline",
+    "url": "https://findahelpline.com/organizations/1018-24",
+    "land": "GR",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "gr-iaea",
+    "naam": "ARTEMIS-rapport Griekenland",
+    "eigenaar": "IAEA",
+    "url": "https://www.iaea.org/sites/default/files/documents/review-missions/final_report_artemis_greece.pdf",
+    "land": "GR",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
   }
 ]

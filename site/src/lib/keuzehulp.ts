@@ -469,7 +469,7 @@ export function siteResultaat(root: HTMLElement, cat: S.Catalogus, keuze: S.Keuz
   const link = S.naarLink(keuze);
   const appUrl = `${root.dataset.kiezen}#${link}`;
   $('kh-open-app').setAttribute('href', appUrl);
-  const m = S.maakManifest(cat, keuze, location.origin.startsWith('http://localhost') ? location.origin : cat.bron);
+  const m = S.maakManifest(cat, keuze, import.meta.env.DEV ? location.origin : cat.bron);
   $('kh-links-titel').textContent = `${t.site.links(m.bestanden.length)} (${mb(m.bytes)})`;
   $('kh-links').innerHTML = m.bestanden.map((f) => `<li><a href="${esc(f.url)}" download>${esc(f.pad)}</a> <span class="kh-mb">${mb(f.bytes)}</span></li>`).join('');
   $('kh-resultaat').hidden = false;

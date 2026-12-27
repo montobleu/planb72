@@ -142,8 +142,8 @@ export async function verwijder(id: string) {
 export function mb(bytes: number) {
   if (bytes === 0) return '0 MB';
   return bytes >= 1e9
-    ? `${(bytes / 1073741824).toLocaleString(locale(), { maximumFractionDigits: 1 })} GB`
-    : `${Math.max(1, Math.round(bytes / 1048576)).toLocaleString(locale())} MB`;
+    ? `${(bytes / 1e9).toLocaleString(locale(), { maximumFractionDigits: 1 })} GB`
+    : `${Math.max(1, Math.round(bytes / 1e6)).toLocaleString(locale())} MB`;
 }
 
 /** Wat er van de basiskaart op het toestel staat, kort: de gekozen landen, anders Europa. */
