@@ -1,4 +1,4 @@
-{"bijgewerkt":"2026-12-27T12:07:21+00:00","bron":"© OpenStreetMap-bijdragers (ODbL), basiskaart Protomaps","pakketten":[
+{"bijgewerkt":"2026-12-27T13:13:18+00:00","bron":"© OpenStreetMap-bijdragers (ODbL), basiskaart Protomaps","pakketten":[
 {"id":"eu-z6","naam":"Europa, overzicht","omschrijving":"Landen, grote steden en snelwegen","groep":"europa","bbox":[-25,34,45,72],"maxzoom":6,"zak":true,"bytes":10483155,"pad":"/data/eu-z6.pmtiles","r2":"eu-z6.pmtiles","build":"20261117"},
 {"id":"eu-z7","naam":"Europa, uitgebreid overzicht","omschrijving":"Ook middelgrote steden en hoofdwegen","groep":"europa","bbox":[-25,34,45,72],"maxzoom":7,"zak":false,"bytes":57243783,"pad":"/data/eu-z7.pmtiles","r2":"eu-z7.pmtiles","build":"20261117"},
 {"id":"be-z9","naam":"België, overzicht","omschrijving":"Gemeenten, hoofdwegen, rivieren","groep":"land","bbox":[2.54,49.49,6.41,51.51],"maxzoom":9,"zak":true,"bytes":10538252,"pad":"/data/be-z9.pmtiles","r2":"be-z9.pmtiles","build":"20261117","land":"be"},
