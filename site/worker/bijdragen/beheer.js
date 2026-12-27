@@ -332,7 +332,7 @@ export async function logboek(env, ik, q) {
 }
 
 /** Alleen de tabellen die nooit wijzigen, zonder namen: gebruikers staan er met hun willekeurige sleutel in. */
-export const UITVOER = [['logboek', 500], ['versies', 40], ['voorstel_versies', 40], ['nazichten', 200], ['publicaties', 500]];
+export const UITVOER = [['logboek', 2000], ['versies', 200], ['voorstel_versies', 200], ['nazichten', 1000], ['publicaties', 2000]];
 
 /** Het hele logboek, alle versies en alle voorstellen als JSON Lines, voor een kopie buiten Cloudflare. */
 export async function uitvoer(env, ik, ctx) {

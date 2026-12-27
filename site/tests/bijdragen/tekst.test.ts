@@ -166,3 +166,28 @@ test('telefoonnummers herkennen', () => {
   assert.deepEqual(telefoonnummersUit('Bel 112 of 070 245 245, +32 2 264 96 36 of 116 000.').sort(), ['+3222649636', '070245245', '112', '116000']);
   assert.deepEqual(telefoonnummersUit('Na 100 km en 115 liter. Zie https://a.be/112.'), []);
 });
+
+test('na een wijziging is een nagekeken vertaling weer na te lezen', async () => {
+  const { naWijziging } = await import('../../public/bijdragen/tekst.js');
+  const uit = naWijziging('---\ntitel: "Eau"\nkort: "x"\nstatus: concept\ndatum: "2026-01-01"\nvertaling: nagekeken\nvertaling_nagekeken_door: "A"\norigineel_datum: "2026-01-01"\n---\nTekst\n', { datum: '2026-02-01', origineelDatum: '2026-01-15' });
+  assert.match(uit, /vertaling: "?na te lezen"?\n/);
+  assert.doesNotMatch(uit, /nagekeken_door/);
+  assert.match(uit, /origineel_datum: "2026-01-15"/);
+});
+
+test('losse http- en www-adressen en onzichtbare tekens worden geweigerd; bestaande teksten blijven toegelaten', async () => {
+  const { controleer, onveiligeLinks, ontleed, samenstel, verbergTekeningen } = await import('../../public/bijdragen/tekst.js');
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const map = new URL('../../src/content/', import.meta.url);
+  const oud = readFileSync(new URL('scenarios/aardbeving.md', map), 'utf8');
+  const o = ontleed(oud);
+  const codes = (extra: string) => controleer({ oud, nieuw: samenstel(oud, { ...o, tekst: `${o.tekst}\n\n${extra}\n` }), taal: 'nl', soort: 'inhoud', bron: 'x' }).fouten.map((f: any) => f.code);
+  assert.deepEqual(codes('Kijk op http://kwaad.example nu.'), ['link']);
+  assert.deepEqual(codes('Kijk op www.kwaad.example nu.'), ['link']);
+  assert.deepEqual(codes('Kijk op https://www.goed.example nu.'), []);
+  for (const t of ['\u0085', '\u2028', '\u202e', '\u2060', '\ufeff']) assert.deepEqual(codes(`a${t}b`), ['verborgen_tekens']);
+  for (const f of readdirSync(map, { recursive: true }) as string[]) {
+    if (!f.endsWith('.md')) continue;
+    assert.deepEqual(onveiligeLinks(verbergTekeningen(ontleed(readFileSync(new URL(f, map), 'utf8')).tekst).tekst), [], f);
+  }
+});

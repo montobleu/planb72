@@ -306,6 +306,8 @@ export function naWijziging(/** @type {string} */ bestand, /** @type {{ datum: s
   let uit = zetVeld(bestand, 'datum', datum);
   if (origineelDatum) uit = zetVeld(uit, 'origineel_datum', origineelDatum);
   if (leesVeld(uit, 'status') !== 'concept') uit = zonderVeld(zetVeld(uit, 'status', 'concept'), 'nagekeken_door');
+  // Een nagekeken vertaling die wijzigt, is niet meer door die persoon nagekeken.
+  if (leesVeld(uit, 'vertaling') === 'nagekeken') uit = zonderVeld(zetVeld(uit, 'vertaling', 'na te lezen'), 'vertaling_nagekeken_door');
   return uit;
 }
 
@@ -329,6 +331,8 @@ export function onveiligeLinks(/** @type {string} */ tekst) {
   // Beelden van elders en verwijzingen onderaan ([1]: doel) komen in de teksten niet voor.
   for (const m of tekst.matchAll(/!\[[^\]]*\]/g)) uit.push(m[0].slice(0, 120));
   for (const m of tekst.matchAll(/^[ >\t*+-]*\[[^\]]+\]:.*$/gm)) uit.push(m[0].slice(0, 120));
+  // Een los adres wordt vanzelf een link (GFM): alleen https.
+  for (const m of tekst.matchAll(/(?<![\w/(.])(?:http:\/\/|www\.)[^\s)]*/gi)) uit.push(m[0].slice(0, 120));
   return uit;
 }
 
@@ -362,7 +366,7 @@ export function controleer({ oud, nieuw, taal, soort, bron, domeinen }) {
   if (!n.titel.trim() || !n.kort.trim() || !n.tekst.trim()) fouten.push({ code: 'leeg' });
   if (/[\n\r]/.test(n.titel + n.kort + (n.stappen ?? []).join('') + (n.niet ?? []).join(''))) fouten.push({ code: 'regeleinde' });
   // eslint-disable-next-line no-control-regex
-  if (/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u200b\u202a-\u202e\u2066-\u2069]/.test(lopend)) fouten.push({ code: 'verborgen_tekens' });
+  if (/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b\u200e\u200f\u2028-\u202e\u2060-\u2069\ufeff]/.test(lopend)) fouten.push({ code: 'verborgen_tekens' });
   if (n.titel.length > GRENZEN.titel || n.kort.length > GRENZEN.kort || [...(n.stappen ?? []), ...(n.niet ?? [])].some((s) => s.length > GRENZEN.stap) || nieuw.length > GRENZEN.tekst) fouten.push({ code: 'te_lang' });
   if (n.stappen && (n.stappen.length < GRENZEN.stappen[0] || n.stappen.length > GRENZEN.stappen[1])) fouten.push({ code: 'stappen_aantal' });
 

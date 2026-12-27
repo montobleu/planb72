@@ -163,3 +163,4 @@ dialog { inline-size: min(40rem, calc(100vw - 32px)); }
 .tijdlijn p { margin: 0; }
 .tijdlijn > li { display: grid; gap: 4px; }
 .vergelijking .regel a { overflow-wrap: anywhere; }
+.bijdragen input[type="date"] { width: 100%; min-height: 48px; padding: 10px 14px; background: var(--bg); color: var(--tekst); border: 1px solid var(--rand-sterk); border-radius: var(--radius); font: inherit; }

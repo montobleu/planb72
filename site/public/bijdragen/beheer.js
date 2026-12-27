@@ -142,8 +142,8 @@ const HANDELING = /** @type {Record<string, string>} */ ({
   account_gemaakt: 'maakte een account', account_gewist: 'wiste het account', herstelcode_gebruikt: 'gebruikte een herstelcode', herstelcodes_nieuw: 'maakte nieuwe herstelcodes', passkey_bij: 'voegde een passkey toe', passkey_weg: 'verwijderde een passkey',
   rang: 'wijzigde de rang', ingediend: 'diende een voorstel in', gewijzigd: 'wijzigde een voorstel', bijgewerkt: 'zette een voorstel op de nieuwste tekst', ingetrokken: 'trok een voorstel in', nagekeken: 'keek een voorstel na', advies: 'vroeg advies aan Claude',
   aanvaard: 'aanvaardde een voorstel', geweigerd: 'weigerde een voorstel', verborgen: 'verborg een voorstel', getoond: 'toonde een voorstel weer', teruggedraaid: 'draaide een tekst terug', gepubliceerd: 'publiceerde een versie', ingelezen: 'las de geschiedenis in uit Git',
-  onderscheiding: 'onderscheiding toegekend', onderscheiding_ingetrokken: 'onderscheiding ingetrokken', aanvraag: 'vroeg een rang aan', aanvraag_ingetrokken: 'trok een aanvraag in', aanvraag_beslist: 'besliste over een aanvraag',
-  gemeld: 'meldde misbruik', melding_behandeld: 'handelde een melding af', geblokkeerd: 'blokkeerde een gebruiker', gedeblokkeerd: 'hief een blokkade op', gewaarschuwd: 'waarschuwde een gebruiker', instelling: 'wijzigde een instelling', uitgevoerd: 'haalde een kopie van het logboek op', uitgenodigd: 'uitnodigingslink gemaakt',
+  onderscheiding: 'kende een onderscheiding toe', onderscheiding_ingetrokken: 'trok een onderscheiding in', aanvraag: 'vroeg een rang aan', aanvraag_ingetrokken: 'trok een aanvraag in', aanvraag_beslist: 'besliste over een aanvraag',
+  gemeld: 'meldde misbruik', melding_behandeld: 'handelde een melding af', geblokkeerd: 'blokkeerde een gebruiker', gedeblokkeerd: 'hief een blokkade op', gewaarschuwd: 'waarschuwde een gebruiker', instelling: 'wijzigde een instelling', uitgevoerd: 'haalde een kopie van het logboek op', uitgenodigd: 'maakte een uitnodigingslink',
 });
 const VELD = /** @type {Record<string, string>} */ ({ reden: 'reden', gevolg: 'gevolg', motivatie: 'motivatie', van: 'van', naar: 'naar', rang: 'rang', gebied: 'vakgebied', code: 'onderscheiding', oordeel: 'oordeel', versie: 'versie', tot: 'tot', toegekend: 'toegekend' });
 const waarde = (/** @type {string} */ k, /** @type {any} */ v) => (typeof v === 'boolean' ? (v ? 'ja' : 'nee')
@@ -156,7 +156,7 @@ function logLijst(/** @type {any[]} */ regels) {
     const doel = r.soort === 'voorstel' ? h('a', { href: `${pad('voorstel/')}?nr=${r.doel}` }, `voorstel ${r.doel}`) : r.soort === 'tekst' ? h('a', { href: `${pad('geschiedenis/')}?tekst=${r.doel}` }, r.doel)
       : r.soort === 'gebruiker' && r.doel !== r.wie?.id ? wieBeheer(r.over) : r.soort === 'instelling' ? NAMEN[r.doel]?.[0] ?? r.doel : null;
     const details = Object.entries(VELD).filter(([k]) => g[k] !== undefined && g[k] !== null && g[k] !== '').map(([k, n]) => `${n}: ${waarde(k, g[k])}`);
-    return h('li', null, h('p', null, r.wie ? wieBeheer(r.wie) : 'Zonder account of systeem', ' ', HANDELING[r.handeling] ?? r.handeling, doel && [': ', doel]),
+    return h('li', null, h('p', null, r.wie ? wieBeheer(r.wie) : r.soort === 'voorstel' ? 'Iemand zonder account' : 'Het systeem', ' ', HANDELING[r.handeling] ?? r.handeling, doel && [': ', doel]),
       details.length > 0 && h('p', { class: 'meta citaat' }, details.join(' · ')), h('p', { class: 'meta' }, `nr. ${r.id} · `, tijd(r.tijd)));
   }));
 }
@@ -221,13 +221,13 @@ async function kopie(/** @type {HTMLElement} */ stand) {
 const NAMEN = /** @type {Record<string, [string, string]>} */ ({
   nodig_kritiek: ['Goedkeuringen voor kritieke teksten', 'Eerste hulp, noodscenario’s, nucleair, water, gezondheid (docs/nazicht.md).'],
   nodig_gewoon: ['Goedkeuringen voor andere teksten', ''],
-  deskundige_vereist: ['Deskundige verplicht', '1 = ja, 0 = nee. Zet dit pas uit als er geen deskundigen zijn, en vermeld waarom.'],
+  deskundige_vereist: ['Deskundige verplicht', 'Zet dit pas uit als er geen deskundigen zijn, en vermeld waarom.'],
   ervaren_aantal: ['Ervaren bijdrager: aanvaarde voorstellen', ''],
   ervaren_dagen: ['Ervaren bijdrager: dagen lid', ''],
   open_per_bijdrager: ['Open voorstellen per bijdrager', ''],
   open_per_ervaren: ['Open voorstellen per ervaren bijdrager', ''],
-  registratie_open: ['Nieuwe accounts toelaten', '1 = ja, 0 = nee. Uitnodigingen werken altijd.'],
-  naamloos_aan: ['Voorstellen zonder account toelaten', '1 = ja, 0 = nee.'],
+  registratie_open: ['Nieuwe accounts toelaten', 'Uitnodigingen werken altijd.'],
+  naamloos_aan: ['Voorstellen zonder account toelaten', ''],
   naamloos_per_persoon: ['Voorstellen zonder account, per persoon per dag', ''],
   naamloos_per_dag: ['Voorstellen zonder account, samen per dag', ''],
   claude_per_dag: ['Adviezen van Claude per dag', '0 = uit.'],
@@ -241,8 +241,9 @@ async function instellingen(/** @type {HTMLElement} */ vlak) {
     const waarden = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, Number(v)]));
     if (await venster({ titel: 'Instellingen wijzigen', knop: 'Wijzigen', inhoud: redenVeld('Reden (komt in het logboek)'), actie: (d) => api('instellingen', { waarden, reden: d.get('reden') }) })) herlaad();
   } },
-    s.instellingen.map((/** @type {any} */ x) => veld(NAMEN[x.sleutel]?.[0] ?? x.sleutel, h('input', { type: 'number', name: x.sleutel, value: x.waarde, min: x.min, max: x.max, required: true, inputmode: 'numeric', disabled: !s.wijzigen }),
-      { hulp: [NAMEN[x.sleutel]?.[1], `Standaard ${x.standaard}, van ${x.min} tot ${x.max}.`].filter(Boolean).join(' ') })),
+    s.instellingen.map((/** @type {any} */ x) => veld(NAMEN[x.sleutel]?.[0] ?? x.sleutel, x.min === 0 && x.max === 1 ? select({ name: x.sleutel, disabled: !s.wijzigen }, [['1', 'Ja'], ['0', 'Nee']], String(x.waarde))
+      : h('input', { type: 'number', name: x.sleutel, value: x.waarde, min: x.min, max: x.max, required: true, inputmode: 'numeric', disabled: !s.wijzigen }),
+      { hulp: [NAMEN[x.sleutel]?.[1], x.max === 1 ? `Standaard ${x.standaard ? 'ja' : 'nee'}.` : `Standaard ${x.standaard}, van ${x.min} tot ${x.max}.`].filter(Boolean).join(' ') })),
     s.wijzigen && h('div', { class: 'knoppen' }, knop)));
   vervang(vlak, !s.claude && h('div', { class: 'melding' }, h('p', null, 'Advies van Claude staat uit: het secret ANTHROPIC_API_KEY is niet ingesteld.')), form);
 }

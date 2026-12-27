@@ -171,17 +171,19 @@ async function laad(env, nr, ik, volg) {
   return { v, eigen };
 }
 
-const nazichtRijen = async (env, nr) => (await alle(env, `SELECT n.*, g.naam, g.rang AS rang_nu, g.geblokkeerd_tot, g.verwijderd,
+/** Oordelen en reacties van een of meer voorstellen, in één query (Workers Free laat er 50 per aanvraag toe). */
+const nazichtRijen = async (env, nrs) => (await alle(env, `SELECT n.*, g.naam, g.rang AS rang_nu, g.geblokkeerd_tot, g.verwijderd,
     (SELECT json_group_array(gebied) FROM vakgebieden WHERE gebruiker = n.gebruiker) AS vakgebieden
-  FROM nazichten n LEFT JOIN gebruikers g ON g.id = n.gebruiker WHERE n.voorstel = ? ORDER BY n.id`, nr))
+  FROM nazichten n LEFT JOIN gebruikers g ON g.id = n.gebruiker WHERE n.voorstel IN (SELECT value FROM json_each(?)) ORDER BY n.id`, JSON.stringify(nrs)))
   .map((n) => ({ ...n, vakgebieden: JSON.parse(n.vakgebieden || '[]') }));
 
 /** Stand van het nazicht van de huidige versie van een voorstel. */
-async function stand(env, v, basisInhoud, inst) {
+function tel(v, basisInhoud, inst, rijen) {
   const eisen = vereisten(v.tekst, leesVeld(basisInhoud, 'module'), inst);
-  const rijen = await nazichtRijen(env, v.nr);
   return { rijen, eisen, telling: telNazicht(rijen, { versie: v.versie, auteur: v.auteur, ...eisen }) };
 }
+
+const stand = async (env, v, basisInhoud, inst) => tel(v, basisInhoud, inst, await nazichtRijen(env, [v.nr]));
 
 export async function voorstel(env, nr, ik, volg) {
   const { v, eigen } = await laad(env, nr, ik, volg);
@@ -236,9 +238,10 @@ export async function lijst(env, ik, filter) {
     WHERE ${waar.join(' AND ')} ORDER BY v.gewijzigd ${status === 'open' ? 'ASC' : 'DESC'} LIMIT 100`, ...args);
   const inst = await instellingen(env);
   const wie = await namen(env, rijen.map((r) => r.auteur));
+  const oordelen = Map.groupBy(status === 'open' ? await nazichtRijen(env, rijen.map((r) => r.nr)) : [], (n) => n.voorstel);
   const uit = [];
   for (const r of rijen) {
-    const s = status === 'open' ? await stand(env, r, r.basis_inhoud, inst) : null;
+    const s = status === 'open' ? tel(r, r.basis_inhoud, inst, oordelen.get(r.nr) ?? []) : null;
     uit.push({
       nr: r.nr, tekst: r.tekst, titel: r.titel, taal: r.taal, status: r.status, verborgen: Boolean(r.verborgen), gemaakt: r.gemaakt, gewijzigd: r.gewijzigd,
       auteur: wie(r.auteur), naamloos: !r.auteur, eigen: r.auteur === ik.id, motivatie: r.motivatie.slice(0, 200), soort: r.soort,
