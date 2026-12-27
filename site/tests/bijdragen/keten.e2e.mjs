@@ -1,7 +1,7 @@
 // De hele keten in een echte Chrome, met virtuele passkeys: account, voorstel, nazicht door een tweede
 // persoon, aanvaarden, geschiedenis, terugdraaien, aanvraag, rang geven en blokkeren.
 //
-//   npm run build && node tests/bijdragen/keten.e2e.mjs [--beelden <map>] [--gevuld <map met D1>]
+//   npm run build && node tests/bijdragen/keten.e2e.mjs [--beelden <map>] [--gevuld <map met D1>] [--bewaar <map>]
 //
 // Start zelf `wrangler dev` op poort 8831 met een lege lokale databank en ruimt alles weer op.
 // Zonder --gevuld komen er drie teksten in de databank; met --gevuld een kopie van een gevulde.
@@ -277,5 +277,7 @@ try {
   await browser?.close();
   if (server) { try { process.kill(-server.pid, 'SIGTERM'); } catch { /* al weg */ } }
   await new Promise((k) => setTimeout(k, 1000));
+  // Voor een proef van de publicatie met deze databank (scripts/bijdragen-ophalen.mjs).
+  if (arg('--bewaar')) cpSync(d1, arg('--bewaar'), { recursive: true });
   rmSync(d1, { recursive: true, force: true, maxRetries: 3 });
 }

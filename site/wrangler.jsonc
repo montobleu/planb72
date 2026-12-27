@@ -37,7 +37,7 @@
       "vars": { "BEHEER_APART": "1", "BEHEER_REPO": "montobleu/planb72", "BEHEER_SCOPE": "public_repo", "SITE_URL": "https://planb72.bram-664.workers.dev" },
       // Bijdragen (docs/bijdragen.md): uitgecommentarieerd tot de databank bestaat, want met een
       // onbestaand database_id mislukt elke deploy. Tot dan meldt /bijdragen/ "nog niet ingesteld".
-      //   1. npx wrangler d1 create planb72-bijdragen --location weur --env beheer
+      //   1. npx wrangler d1 create planb72-bijdragen --jurisdiction eu --env beheer
       //   2. zet het getoonde database_id hieronder en haal de commentaartekens weg
       //   3. npx wrangler d1 migrations apply BIJDRAGEN --remote --env beheer
       // "d1_databases": [{

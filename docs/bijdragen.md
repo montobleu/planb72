@@ -47,7 +47,7 @@ De tabellen verwijzen naar mensen met een willekeurige sleutel. Alleen `gebruike
 
 De tabel in code is `RECHTEN` in `rechten.js`; de Worker gaat elk recht bij elke aanvraag na. Er blijft altijd minstens één beheerder over. Niemand verhoogt de eigen rang of beoordeelt een eigen voorstel.
 
-Een beheerder mag een voorstel zelf goedkeuren en daarna aanvaarden. Bij kritieke teksten is er dan nog altijd een tweede persoon nodig. Zolang er te weinig nakijkers of deskundigen zijn, blijven zulke voorstellen wachten. De drempels staan in het beheer onder Instellingen; verlaag ze alleen bewust, de reden komt in het logboek.
+Een beheerder mag een voorstel van iemand anders zelf goedkeuren en daarna aanvaarden. Een eigen voorstel kan een beheerder pas aanvaarden als anderen het goedgekeurd hebben. Rechtstreeks terugdraaien naar een oudere versie kan zonder nazicht; dat staat altijd in het logboek. Bij kritieke teksten is er dan nog altijd een tweede persoon nodig. Zolang er te weinig nakijkers of deskundigen zijn, blijven zulke voorstellen wachten. De drempels staan in het beheer onder Instellingen; verlaag ze alleen bewust, de reden komt in het logboek.
 
 Onderscheidingen worden vanzelf toegekend volgens vaste regels (`site/worker/bijdragen/onderscheidingen.js`). Alleen aanvaard werk telt.
 
