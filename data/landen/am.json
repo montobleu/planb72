@@ -1,0 +1,117 @@
+{
+  "code": "AM",
+  "naam": {
+    "nl": "Armenië",
+    "fr": "Arménie",
+    "de": "Armenien",
+    "en": "Armenia"
+  },
+  "talen": [
+    "hy"
+  ],
+  "bbox": [
+    43.44,
+    38.84,
+    46.63,
+    41.3
+  ],
+  "centrum": [
+    45.0,
+    40.07
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "911",
+      "wat": "Algemeen noodnummer. Gratis, dag en nacht, ook zonder simkaart of beltegoed.",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/armenia/getting-help"
+    },
+    {
+      "nummer": "101",
+      "wat": "Brandweer (moet later opgaan in 112)",
+      "dringend": true,
+      "bron": "https://zartonkmedia.com/2025/12/11/armenia-to-launch-new-unified-emergency-telephone-number-112-replacing-911-102-and-101/"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Luchtalarm: golvende, onderbroken sirenetoon van 2 tot 3 minuten, ga meteen schuilen. Het signaal „Aandacht allen” meldt een noodsituatie, een gewapende aanval of het einde van het luchtalarm. Sirenes staan in de meeste plaatsen en rond de kerncentrale.",
+      "voorbereiden": "Leer het signaal en kies nu een schuilplek.",
+      "url": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1",
+      "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+    },
+    {
+      "naam": "Sms bij luchtalarm",
+      "soort": "alarmering op de telefoon",
+      "wat": "Bij luchtalarm krijgt je gsm een kort bericht om in een beschermde plek te schuilen.",
+      "voorbereiden": "Hou je gsm opgeladen en zorg voor een reservelader.",
+      "url": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1",
+      "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+    },
+    {
+      "naam": "Radio en televisie",
+      "soort": "radio en tv",
+      "wat": "De overheid geeft bij ernstige incidenten informatie via radio en televisie, ook via de publieke omroep.",
+      "voorbereiden": "Hou een radio op batterijen, zonnecel of slinger klaar.",
+      "url": "https://1lurer.am/",
+      "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+    },
+    {
+      "naam": "Reddingsdienst",
+      "soort": "officiële website",
+      "wat": "Officiële site met nieuws over ongevallen, aardbevingen, weer en wegen.",
+      "voorbereiden": "Bewaar rescue.mia.gov.am als bladwijzer en download de burgergids.",
+      "url": "https://rescue.mia.gov.am/en",
+      "bron": "https://rescue.mia.gov.am/en"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Hoor je „ga naar binnen, sluit ramen, deuren en ventilatie en luister naar de informatie”, doe dat dan meteen. Volg de overheid via radio en tv.",
+    "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1",
+    "uitbreidingszone_km": null,
+    "opmerking": "De kerncentrale Metsamor ligt in Armenië zelf, met sirenes in de omgeving. We vonden geen officiële zones in km en geen jodiumadvies.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "metsamor",
+        "naam": "Metsamor",
+        "soort": "Kerncentrale",
+        "land": "AM",
+        "lat": 40.1803,
+        "lon": 44.1475,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Ga bij luchtalarm meteen naar een schuilplaats, bijvoorbeeld een schuilkelder of de kelder van het gebouw waar je bent. Noteer nu op papier waar de dichtstbijzijnde plek is.",
+    "bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Burgergids van de Reddingsdienst: minstens 3 liter drinkwater per volwassene per dag.",
+    "water_status": "Officiële waarde.",
+    "advies_uren": null,
+    "advies_bron": "https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1"
+  }
+}

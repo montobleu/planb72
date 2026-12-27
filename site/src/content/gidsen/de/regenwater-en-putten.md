@@ -2,7 +2,7 @@
 titel: "Regenwasser und Brunnen"
 module: vaardigheden
 volgorde: 13
-kort: "Regenwasser auffangen, die Zisterne des Hauses ohne Strom nutzen, einen Filter bauen, Brunnen und Quellen beurteilen, Wasser tragen und aufbewahren."
+kort: "Regenwasser auffangen, die Zisterne des Hauses ohne Strom nutzen, einen Filter bauen, Brunnen und Quellen beurteilen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -26,8 +26,6 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
   - naam: "Ondernemersplein (Niederlande): Arbeiten in engen Räumen"
     url: "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/"
-  - naam: "CDC: How to Create an Emergency Water Supply"
-    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -39,13 +37,13 @@ Wasser vom Himmel, aus einem Brunnen oder Bach ist kein Trinkwasser, bis Sie es 
 | Wasser | Unbehandelt gut für | Trinken |
 | --- | --- | --- |
 | Regen, direkt in einen sauberen Behälter | Waschen, Putzen, Toilette, Garten | Beste Notquelle. Abkochen |
-| Regen vom Dach, aus Tonne oder Zisterne | Putzen, Toilette, Pflanzen, die Sie nicht essen | Nur wenn es nichts anderes gibt: filtern und abkochen |
+| Regen vom Dach, aus Tonne oder Zisterne | Putzen, Toilette, Pflanzen, am Fuß gegossen | Nur wenn es nichts anderes gibt: filtern und abkochen |
 | Wasser aus einem geprüften Brunnen | Alles, solange die Prüfung in Ordnung war | Ja. Nach einer Überschwemmung nicht |
 | Wasser aus einem unbekannten oder flachen Brunnen | Putzen, Toilette | Nur wenn es nichts anderes gibt: filtern und abkochen |
 | Quelle, Bach, Teich | Putzen, Toilette | Filtern und abkochen |
 | Wasser, das nach Kraftstoff oder Chemikalien riecht oder eine fremde Farbe hat | Nichts | Nie |
 
-**Mindestens 5 Minuten abkochen tötet Krankheitserreger, entfernt aber keinen Kraftstoff, keine Pestizide, kein Nitrat und keine Schwermetalle.** Alle Wege, Wasser aufzubereiten, stehen in [Wasser](/de/app/gids/water/).
+**Mindestens 5 Minuten abkochen tötet Krankheitserreger, entfernt aber keinen Kraftstoff, keine Pestizide, kein Nitrat und keine Schwermetalle.** Alle Wege, Wasser aufzubereiten, stehen in [Wasser](/de/app/gids/water/). Dort steht auch, wie Sie Wasser tragen und aufbewahren.
 
 Geben Sie Wasser, dem Sie nicht trauen, nie Babys, Schwangeren und Kranken, solange es noch Flaschenwasser gibt. Sie werden davon am schnellsten krank.
 
@@ -73,10 +71,11 @@ Wasser von einem Dach nimmt Vogelkot, Staub und Bakterien mit, und manchmal Blei
 1. **Leeren Sie die Rinne** und setzen Sie einen Laubfang auf den Ablauf.
 2. **Lassen Sie das erste Wasser weglaufen.** Es ist das schmutzigste, vor allem nach ein paar trockenen Tagen. Drehen Sie das Rohr von der Tonne weg oder stellen Sie zuerst einen Eimer darunter.
 3. **Fangen Sie in einer stabilen Tonne auf**, auf ebenem, festem Boden. Eine volle Tonne mit 200 Litern wiegt mehr als 200 kg und darf nicht kippen können.
-4. **Decken Sie die Tonne ab** mit einem Deckel oder feinem Gitter. Das hält Laub, Tiere, Kinder und Mücken fern. Geht das nicht, leeren Sie die Tonne mindestens alle 10 Tage.
+4. **Decken Sie die Tonne ab** mit einem Deckel oder feinem Gitter. Das hält Laub, Tiere, Kinder und Mücken fern. Geht das nicht, leeren Sie die Tonne mindestens jede Woche.
 5. Zapfen Sie mit einem Hahn, ein paar Zentimeter über dem Boden. So bleibt der Bodensatz liegen.
+6. Leeren Sie Tonne und Schläuche, bevor es friert.
 
-Essen Sie das Gemüse roh, gießen Sie es mit trinkbarem Wasser und nicht mit Wasser vom Dach.
+Essen Sie das Gemüse roh, gießen Sie es am besten mit trinkbarem Wasser. Haben Sie davon nichts übrig, gießen Sie mit Wasser vom Dach am Fuß der Pflanze und nicht auf die Blätter. Waschen Sie es vor dem Essen mit trinkbarem Wasser.
 
 Quelle: [CDC: Collecting Rainwater and Your Health](https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html) · [VMM: Mein Regenwasser riecht und ist verfärbt](https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen) · [Vlaanderen.be: Regenwasser sicher anschließen](https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten)
 
@@ -109,7 +108,7 @@ Quelle: [Vlaanderen.be: Regenwasser sicher anschließen](https://www.vlaanderen.
 
 Ein selbst gebauter Filter macht Wasser klar und nimmt Geruch weg. **Er macht es nicht sicher.** Kochen Sie das Wasser danach immer ab.
 
-**Lassen Sie trübes Wasser zuerst absetzen**, einige Stunden bis 12 Stunden, und gießen Sie den klaren Teil vorsichtig ab. Oft reicht das schon.
+**Lassen Sie trübes Wasser zuerst absetzen**, einige Stunden bis 12 Stunden, und gießen Sie den klaren Teil vorsichtig ab. Oft ist es dann schon klar genug zum Abkochen.
 
 **Was Sie brauchen:** eine Plastikflasche von 1,5 oder 2 Litern oder einen Eimer mit kleinen Löchern, ein sauberes Tuch, Sand, Kies und Holzkohle aus Ihrem eigenen Holzfeuer. Verwenden Sie keine Briketts und keine Asche.
 
@@ -136,7 +135,7 @@ Brunnenwasser kann verunreinigt sein, ohne dass Sie es sehen, riechen oder schme
 - er unter Wasser gestanden hat;
 - das Wasser nach Regen trüb wird.
 
-**Trinken Sie in normalen Zeiten daraus**, lassen Sie das Wasser vor dem ersten Gebrauch prüfen, danach mindestens alle zehn Jahre und am besten jedes Jahr. Tun Sie es auch nach einer Überschwemmung. Einen neuen Brunnen darf in Flandern nur ein anerkannter Bohrbetrieb bohren.
+**Trinken Sie in normalen Zeiten daraus**, lassen Sie das Wasser jedes Jahr prüfen, und auch nach einer Überschwemmung. So wissen Sie in einer Krise, woran Sie sind.
 
 **Nach einer Überschwemmung**
 
@@ -144,7 +143,7 @@ Brunnenwasser kann verunreinigt sein, ohne dass Sie es sehen, riechen oder schme
 2. Schalten Sie den Strom zur Pumpe ab und fassen Sie sie nicht an, wenn sie nass ist.
 3. Gehen Sie nicht in den Brunnenschacht: Es kann Gas darin stehen.
 4. Lassen Sie die Pumpe von einer Fachkraft prüfen und den Brunnen desinfizieren.
-5. Kochen Sie das Wasser ab, bis eine Prüfung sagt, dass es gut ist. Riecht es nach Kraftstoff, verwenden Sie es nicht.
+5. Trinken Sie das Wasser erst, wenn eine Prüfung sagt, dass es gut ist, auch nach dem Desinfizieren. Abkochen reicht nicht: Kraftstoff und Chemikalien bleiben darin.
 
 **Fällt der Strom aus**, läuft eine elektrische Pumpe nicht. Bewahren Sie deshalb immer Trinkwasser für einige Tage auf, auch wenn Sie einen eigenen Brunnen haben.
 
@@ -161,33 +160,3 @@ Quelle: [VMM: Lassen Sie Ihr Brunnenwasser prüfen](https://publicaties.vlaander
 **Grube am Ufer.** Ist das Wasser schlammig, graben Sie etwa einen Meter vom Rand eine Grube, bis Wasser hineinsickert. Der Boden hält den groben Schmutz zurück. Schöpfen Sie die Grube einige Male leer, bis das Wasser klar wird, und kochen Sie es dann ab. Graben Sie keine tiefe Grube in Sand: Die Wände stürzen ein.
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Wasser tragen
-
-Ein Liter wiegt ein Kilo. Verteilen Sie das Gewicht und gehen Sie lieber zweimal.
-
-| Art | Wann |
-| --- | --- |
-| Schubkarre, Bollerwagen oder Fahrrad mit Taschen | Beste Wahl für mehr als 20 Liter |
-| Zwei Kanister mit 10 Litern, einer in jeder Hand | Kurze Strecke, Treppen |
-| Rucksack mit Flaschen oder einem Wassersack, dicht am Rücken | Längere Strecke |
-| Eimer mit einem sauberen Beutel darin, zugeknotet | Notlösung, verschüttet weniger |
-
-- Verwenden Sie nur Behälter, in denen nie Chemikalien, Kraftstoff oder Reinigungsmittel waren.
-- **Kennzeichnen Sie sie:** „trinken“ und „nicht trinken“. Verwechseln Sie sie nicht.
-- Verschließen Sie jeden Behälter beim Tragen und lassen Sie keine Hände oder Becher ins Wasser.
-- Stellen Sie schwere Behälter nach unten und machen Sie sie fest.
-
-Quelle: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
-
-## Aufbewahren
-
-1. Waschen Sie den Behälter mit Spülmittel, spülen und desinfizieren Sie ihn wie in [Wasser](/de/app/gids/water/) beschrieben.
-2. Wählen Sie einen Behälter mit engem Hals und gutem Verschluss, damit Sie gießen können statt schöpfen.
-3. Schreiben Sie das Datum darauf und stellen Sie ihn kühl und dunkel, weg von Kraftstoff und Farbe.
-4. Trinken Sie selbst aufgefangenes und abgekochtes Wasser so schnell wie möglich, am besten innerhalb eines Tages. Sonst kochen Sie es erneut ab.
-5. Ersetzen Sie gelagertes Leitungswasser alle sechs Monate.
-
-**Bei Frost:** Füllen Sie Behälter nicht bis zum Rand. Stellen Sie einen Kanister draußen auf den Kopf, den Verschluss gut zugedreht. Wasser gefriert von oben nach unten, also bleibt die Öffnung am längsten frei. Leeren Sie Tonnen und Schläuche vor dem Winter.
-
-Quelle: [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

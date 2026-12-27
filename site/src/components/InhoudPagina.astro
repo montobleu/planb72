@@ -5,16 +5,23 @@
 import { render } from 'astro:content';
 import Inhoudstafel from './Inhoudstafel.astro';
 import Brondoos from './Brondoos.astro';
+import MetBijlage from './MetBijlage.astro';
+import Tegels from './Tegels.astro';
+import { MENU, type Tegel } from '../i18n/menu';
 import { APP } from '../i18n/app';
 import { pad, type Taal } from '../i18n/talen';
 import type { Item } from '../lib/inhoud';
-interface Props { taal: Taal; item: Item; terug: string; terugTekst: string }
-const { taal, item, terug, terugTekst } = Astro.props;
+interface Props { taal: Taal; item: Item; terug: string; terugTekst: string; /** Planners en lijsten, na de tekst en voor de bronnen. */ hulpmiddelen?: Tegel[] }
+const { taal, item, terug, terugTekst, hulpmiddelen = [] } = Astro.props;
+const bijGids = MENU[taal].lijsten.bijGids;
 const A = APP[taal];
 const t = A.inhoud;
 const o = item.origineel;
 const v = taal === 'nl' ? undefined : item.vertaling;
 const pad_ = { scenarios: 'wat-nu', gidsen: 'gids', eerstehulp: 'eerste-hulp' }[item.soort];
+// Bijdragen (docs/bijdragen.md): zonder vertaling gaat het over de Nederlandse tekst.
+const tekstId = `${item.soort}/${v ? taal + '/' : ''}${item.id}`;
+const bijdragen = { nl: ['Verbeter deze tekst', 'Geschiedenis'], fr: ['Améliorer ce texte', 'Historique'], de: ['Diesen Text verbessern', 'Verlauf'], en: ['Improve this text', 'History'] }[taal];
 const origineelUrl = `/app/${pad_}/${item.id}/?origineel`;
 
 const R = await render(o);
@@ -33,7 +40,7 @@ const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
   ? A.eerstehulp.officieel.filter((b) => !dV!.bronnen.some((x) => x.url === b.url))
   : [];
 ---
-<p class="klein niet-afdrukken"><a href={pad(taal, terug)}>{terugTekst}</a></p>
+<p class="terug niet-afdrukken"><a href={pad(taal, terug)}>{terugTekst}</a></p>
 <h1 lang={langAttr(dV ? taal : 'nl')}>{dV?.titel ?? dO.titel}</h1>
 
 {vorm === 'ontbreekt' && <div class="vertaalstatus" role="note">{t.ontbreekt}</div>}
@@ -54,8 +61,14 @@ const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
       {eerst.d.niet && (<><h2>{A.watnu.vermijden}</h2><ul>{eerst.d.niet.map((n) => <li>{n}</li>)}</ul></>)}
     </section>
   )}
-  <Inhoudstafel taal={taal} koppen={eerst.R.headings} />
-  <article class="inhoud"><eerst.R.Content /></article>
+  {hulpmiddelen.length > 0 && <p class="niet-afdrukken"><a href="#hulpmiddelen">{bijGids}</a></p>}
+  <Inhoudstafel taal={taal} koppen={eerst.R.headings} extra={hulpmiddelen.length > 0 ? ['hulpmiddelen', bijGids] : undefined} />
+  <article class="inhoud">
+    <MetBijlage>
+      <eerst.R.Content />
+      {hulpmiddelen.length > 0 && <section slot="bijlage" class="niet-afdrukken"><h2 id="hulpmiddelen">{bijGids}</h2><Tegels taal={taal} items={hulpmiddelen} /></section>}
+    </MetBijlage>
+  </article>
   <Brondoos taal={taal} bronnen={eerst.d.bronnen} tekst={(vorm === 'vertaald' ? v : o)?.body ?? ''} datum={eerst.d.datum} status={eerst.d.status} nagekeken_door={eerst.d.nagekeken_door}>
     {officieel.length > 0 && <p>{t.officieelInTaal} {officieel.map((b, i) => <>{i > 0 && ' · '}<a href={b.url} hreflang={taal}>{b.naam}</a></>)}</p>}
     {vorm === 'vertaald' && (
@@ -66,8 +79,20 @@ const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
 )}
 
 <div class="knoppen niet-afdrukken"><button class="knop" type="button" onclick="print()">{A.algemeen.afdrukken}</button></div>
+{/* Verbeteren kan alleen op de website, met verbinding; elders (offline, USB-stick) blijft dit verborgen. */}
+<p class="klein niet-afdrukken" data-bijdragen hidden>
+  <a href={`${pad(taal, '/bijdragen/bewerken/')}?tekst=${tekstId}`} rel="nofollow">{bijdragen[0]}</a> · <a href={`${pad(taal, '/bijdragen/geschiedenis/')}?tekst=${tekstId}`} rel="nofollow">{bijdragen[1]}</a>
+</p>
 
 <script>
+  const links = document.querySelector<HTMLElement>('[data-bijdragen]');
+  if (links && location.protocol === 'https:') {
+    const zet = () => { links.hidden = !navigator.onLine; };
+    zet();
+    addEventListener('online', zet);
+    addEventListener('offline', zet);
+  }
+
   // Haal de Nederlandse tekst op uit de Nederlandse pagina (offline uit de cache van de service worker).
   const doel = document.querySelector<HTMLElement>('[data-nl-bron]');
   if (doel) {

@@ -1,0 +1,239 @@
+{
+  "code": "RU",
+  "naam": {
+    "nl": "Rusland (Europees deel)",
+    "fr": "Russie (partie européenne)",
+    "de": "Russland (europäischer Teil)",
+    "en": "Russia (European part)"
+  },
+  "talen": [
+    "ru"
+  ],
+  "bbox": [
+    19.6,
+    41.2,
+    60.0,
+    69.9
+  ],
+  "centrum": [
+    40.0,
+    55.5
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Alle hulpdiensten",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/russia/getting-help"
+    },
+    {
+      "nummer": "101",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/vyzov-ekstrennyh-sluzhb"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/vyzov-ekstrennyh-sluzhb"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/vyzov-ekstrennyh-sluzhb"
+    },
+    {
+      "nummer": "104",
+      "wat": "Noodnummer gas (gaslek)",
+      "dringend": true,
+      "bron": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/vyzov-ekstrennyh-sluzhb"
+    },
+    {
+      "nummer": "8-800-2000-122",
+      "wat": "Kindertelefoon, gratis, dag en nacht (mobiel ook 124)",
+      "dringend": false,
+      "bron": "https://deti.gov.ru/Press-Centr/region-news/22348"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio en tv",
+      "soort": "radio en tv",
+      "wat": "Na het signaal “Aandacht allen!” volgt via radio en tv wat er aan de hand is en wat je moet doen. Het bericht wordt herhaald.",
+      "voorbereiden": "Hou een radio op batterijen klaar.",
+      "url": "https://71.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/vnimanie-vsem-deystviya-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-o-chs/pamyatka-o-deystviyah-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-ob-ugroze-vozniknoveniya-ili-vozniknovenii-chrezvychaynyh-situaciy",
+      "bron": "https://71.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/vnimanie-vsem-deystviya-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-o-chs/pamyatka-o-deystviyah-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-ob-ugroze-vozniknoveniya-ili-vozniknovenii-chrezvychaynyh-situaciy"
+    },
+    {
+      "naam": "Sirenes: «Внимание всем!»",
+      "soort": "signaal",
+      "wat": "Sirenes, hoorns of wagens met luidsprekers betekenen “Aandacht allen!”: zet meteen radio of tv aan. Lokale systemen worden maandelijks en per kwartaal gecontroleerd.",
+      "voorbereiden": "Onthoud: sirene betekent radio of tv aan.",
+      "url": "https://60.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/signal-vnimanie-vsem",
+      "bron": "https://60.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/signal-vnimanie-vsem"
+    },
+    {
+      "naam": "App van МЧС России",
+      "soort": "app",
+      "wat": "Officiële mobiele app van het ministerie voor noodsituaties, voor iPhone en Android.",
+      "voorbereiden": "Installeer ze vooraf, via de links op mchs.gov.ru.",
+      "url": "https://mchs.gov.ru/",
+      "bron": "https://mchs.gov.ru/"
+    },
+    {
+      "naam": "mchs.gov.ru",
+      "soort": "officiële website",
+      "wat": "Website van het ministerie voor noodsituaties, met regionale pagina’s.",
+      "voorbereiden": "Zoek de pagina van jouw regio en bewaar de tips offline.",
+      "url": "https://mchs.gov.ru/",
+      "bron": "https://mchs.gov.ru/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen en bescherm neus en mond; doe bovenkleding en schoenen uit en neem een douche. Sluit ramen en deuren, dicht ventilatie en kieren. Neem jodium alleen volgens de instructies in de media. Evacueer als de overheid het zegt.",
+    "bron": "https://41.mchs.gov.ru/deyatelnost/poleznaya-informaciya/dopolnitelnye-stranicy/staticheskie-stranicy/kompleksnaya-sistema-ekstrennogo-opoveshcheniya-naseleniya/prakticheskie-meropriyatiya/pamyatki-po-deystviyam-naseleniya/pamyatka-po-deystviyam-naseleniya-pri-poluchenii-signala-ekstrennogo-opoveshcheniya-o-radiacionnoy-opasnosti",
+    "uitbreidingszone_km": null,
+    "opmerking": "Alleen kerncentrales en onderzoeksreactoren in het Europese deel (plus Belojarsk in de Oeral) en de Finse centrale Loviisa. Zones per centrale zijn niet opgenomen.",
+    "coordinaten_status": "uit Wikipedia (27-12-2026)",
+    "sites": [
+      {
+        "id": "sosnovyjbor",
+        "naam": "Leningrad (Sosnovy Bor)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 59.8525,
+        "lon": 29.0486,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "poljarnyjezori",
+        "naam": "Kola (Poljarnye Zori)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 67.4667,
+        "lon": 32.4667,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "oedomlja",
+        "naam": "Kalinin (Oedomlja)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 57.9056,
+        "lon": 35.0603,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "desnogorsk",
+        "naam": "Smolensk (Desnogorsk)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 54.1661,
+        "lon": 33.2392,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "koertsjatov",
+        "naam": "Koersk (Koertsjatov)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 51.6764,
+        "lon": 35.6064,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "novovoronezj",
+        "naam": "Novovoronezj",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 51.275,
+        "lon": 39.2,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "volgodonsk",
+        "naam": "Rostov (Volgodonsk)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 47.5993,
+        "lon": 42.3719,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "balakovo",
+        "naam": "Balakovo",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 52.0911,
+        "lon": 47.9553,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "dimitrovgrad",
+        "naam": "Dimitrovgrad (NIIAR)",
+        "soort": "Onderzoeksreactoren",
+        "land": "RU",
+        "lat": 54.1864,
+        "lon": 49.4753,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "zaretsjny",
+        "naam": "Belojarsk (Zaretsjny)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 56.8417,
+        "lon": 61.3225,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "loviisa",
+        "naam": "Loviisa",
+        "soort": "Kerncentrale",
+        "land": "FI",
+        "lat": 60.3722,
+        "lon": 26.3472,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://41.mchs.gov.ru/deyatelnost/poleznaya-informaciya/dopolnitelnye-stranicy/staticheskie-stranicy/kompleksnaya-sistema-ekstrennogo-opoveshcheniya-naseleniya/prakticheskie-meropriyatiya/pamyatki-po-deystviyam-naseleniya/pamyatka-po-deystviyam-naseleniya-pri-poluchenii-signala-ekstrennogo-opoveshcheniya-o-radiacionnoy-opasnosti"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Volg bij het signaal radio of tv. Bij gevaar van buiten: blijf binnen, sluit ramen, deuren en ventilatie en dicht kieren. Neem bij evacuatie documenten, geld, eten en drinkwater mee. Vraag vooraf bij de lokale civiele bescherming hoe je gewaarschuwd wordt en waar je kunt schuilen.",
+    "bron": "https://71.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/vnimanie-vsem-deystviya-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-o-chs/pamyatka-o-deystviyah-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-ob-ugroze-vozniknoveniya-ili-vozniknovenii-chrezvychaynyh-situaciy"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Neem bij evacuatie zo mogelijk eten en drinkwater voor 24 uur mee; een hoeveelheid in liters is niet genoemd",
+    "water_status": "advies van het ministerie voor de vluchttas",
+    "advies_uren": 24,
+    "advies_bron": "https://71.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/vnimanie-vsem-deystviya-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-o-chs/pamyatka-o-deystviyah-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-ob-ugroze-vozniknoveniya-ili-vozniknovenii-chrezvychaynyh-situaciy"
+  }
+}

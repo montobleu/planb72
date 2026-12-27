@@ -1,5 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import { APP } from '../../../../i18n/app';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
@@ -8,11 +9,16 @@ const taal = taalVan(Astro.params);
 const t = APP[taal].noodplan;
 const velden: [string, 'text' | 'tel' | 'textarea'][] = [
   ['gezin', 'textarea'], ['adres', 'text'], ['ontmoeting-buurt', 'text'], ['ontmoeting-buiten', 'text'],
-  ['contact-buiten', 'text'], ['contact-tel', 'tel'], ['school', 'textarea'], ['medisch', 'textarea'],
-  ['huisdieren', 'textarea'], ['afsluiten', 'textarea'], ['kwetsbaar', 'textarea'], ['radio', 'text'],
+  ['uren', 'text'], ['contact-buiten', 'text'], ['contact-tel', 'tel'], ['ophalen', 'textarea'], ['school', 'textarea'],
+  ['medisch', 'textarea'], ['huisdieren', 'textarea'], ['afsluiten', 'textarea'], ['voorraad', 'textarea'],
+  ['sleutel', 'text'], ['kwetsbaar', 'textarea'], ['radio', 'text'],
 ];
+// Bouwt niet als een veld alleen een tekst heeft, of alleen hier staat.
+const verschil = [...velden.map((v) => v[0]).filter((v) => !t.velden[v]), ...Object.keys(t.velden).filter((v) => !velden.some((x) => x[0] === v))];
+if (verschil.length) throw new Error(`Noodplan: veld en tekst komen niet overeen: ${verschil.join(', ')}`);
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="noodplan" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <form id="plan">

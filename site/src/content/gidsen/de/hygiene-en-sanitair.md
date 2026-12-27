@@ -2,249 +2,218 @@
 titel: "Hygiene und Sanitär ohne Leitungswasser"
 module: hygiene
 volgorde: 1
-kort: "Alle Varianten einer Nottoilette, was Sie mit Abfall und Ausscheidungen tun, Händewaschen mit wenig oder ohne Wasser, Menstruation und Windeln und wie Sie Durchfall vorbeugen."
+kort: "Die Toilette, wenn die Kanalisation nicht mehr abläuft, eine Nottoilette mit zwei Eimern, wo Sie Ausscheidungen wochenlang lassen, Händewaschen mit einem halben Liter und den Körper waschen mit einem Liter."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
-  - naam: "Nationales Krisenzentrum: Störung der Abwasserentsorgung"
-    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-von-abwasser-behandlungssystemen"
-  - naam: "Denk vooruit: Stellen Sie Ihr Notpaket zusammen"
-    url: "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen"
-  - naam: "Denk vooruit: Informationsheft Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor"
-    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Hygiene in Notsituationen"
-    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Public Health Seattle and King County: How to create an emergency toilet"
-    url: "https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets"
-  - naam: "Seattle Public Utilities: Emergency Sanitation"
-    url: "https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf"
   - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
     url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
+  - naam: "Oregon State University: Survival Basics, Sanitation and Waste Management"
+    url: "https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management"
+  - naam: "Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor"
+    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
+  - naam: "National Park Service: Bucket Flush"
+    url: "https://www.nps.gov/grca/getinvolved/upload/Grand-Canyon-Community-At-Home-Conservation-Guide-Bucket-Flush.pdf"
+  - naam: "Public Health Seattle and King County: How to create an emergency toilet"
+    url: "https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets"
+  - naam: "Washington State Department of Health: Dangers of Mixing Bleach with Cleaners"
+    url: "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"
+  - naam: "MCF (Schweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Seattle Public Utilities: Emergency Sanitation"
+    url: "https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf"
+  - naam: "WHO: Water, sanitation, hygiene and waste management"
+    url: "https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4"
   - naam: "CDC: About Handwashing"
     url: "https://www.cdc.gov/clean-hands/about/index.html"
-  - naam: "CDC: How to Make Water Safe in an Emergency"
-    url: "https://www.cdc.gov/water-emergency/about/index.html"
-  - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
-  - naam: "Ready.gov: Food"
-    url: "https://www.ready.gov/food"
-  - naam: "Ready.gov: Pets"
-    url: "https://www.ready.gov/pets"
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
-  - naam: "Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen"
+  - naam: "Open University: Hand-washing facilities"
+    url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=207&section=1.8"
+  - naam: "WHO: Handwashing alternatives"
+    url: "https://www.who.int/docs/default-source/wpro---documents/emergency/covid19/covid-ipc/handwashing-alternatives-20200608.pdf"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
+  - naam: "US Army TC 4-02.3: Field Hygiene and Sanitation"
+    url: "https://www.armywriter.com/board/references/TC4-02x3.pdf"
+  - naam: "CDC: Managing Your Period During a Disaster"
+    url: "https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf"
+  - naam: "IFRC: Tips for your monthly period, reusable pads"
+    url: "https://wash.ifrc.org/wp-content/uploads/2025/06/ifrc-mhm-iec-flyer-reusable-pads-english_pr.pdf"
+  - naam: "CDC: Safe Diapering in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/media/pdfs/328543-C_FS_SafeDiapering_EMERGENCY-508.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
+  - naam: "Open University: Water, sanitation and hygiene in emergencies"
+    url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Ohne Wasser können Sie nicht mehr duschen, sich nicht die Hände waschen und die Toilette nicht spülen. Nach einer Katastrophe sind zu wenig Wasser und verunreinigtes Wasser meist die ersten und wichtigsten Ursachen von Krankheit. Hygiene ist also kein Luxus. Dieser Leitfaden gibt die Möglichkeiten nach Thema an, von der besten Wahl bis zur Notlösung.
+Ohne Wasser und Kanalisation werden Sie vor allem durch Ausscheidungen krank, die über Hände, Fliegen oder Wasser in Ihren Mund kommen. Zwei Dinge zählen also am meisten: Ausscheidungen einschließen und Hände waschen.
 
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+## Regeln Sie das am ersten Tag
 
-## Was Sie sich im Voraus ins Haus holen
+1. **Prüfen Sie, ob die Kanalisation noch abläuft** (siehe unten), und entscheiden Sie: mit einem Eimer spülen oder eine Nottoilette.
+2. **Richten Sie einen Handwaschplatz neben der Toilette ein** und einen zweiten beim Essen: eine Flasche Wasser, Seife, eine Auffangschale und ein Tuch.
+3. **Verschließen Sie die tiefsten Abflüsse,** wenn die Kanalisation voll wird.
+4. **Legen Sie bereit, was Sie brauchen:** Müllsäcke, einen Eimer mit Deckel, Streu, Toilettenpapier, Handschuhe und Seife.
+5. **Sagen Sie es allen im Haus,** auch Kindern und Besuch. Hängen Sie einen Zettel an die Toilette.
 
-- Toilettenpapier.
-- Feuchttücher und Desinfektionsgel.
-- Taschentücher.
-- Damenbinden und Tampons.
-- Windeln und Babytücher.
-- Seife, Zahnpasta und Zahnbürsten.
-- Müllsäcke, auch große und reißfeste, um sie in die Toilette zu hängen.
-- Katzenstreu, Sägemehl, Kompoststreu oder zerkleinertes Papier.
-- Einen Eimer mit Deckel.
-- Eine Campingtoilette mit Ersatzbeuteln oder Ersatzflüssigkeit.
-- Unparfümiertes Haushaltsbleichmittel.
-- Gummi- oder Vinylhandschuhe, Haushaltshandschuhe.
-- Küchenpapier, Desinfektionsmittel und Waschmittel.
-- Einwegbesteck und Einweggeschirr.
-- Trockenshampoo und Handwaschpaste.
+Quelle: [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf)
 
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Stellen Sie Ihr Notpaket zusammen](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+## Läuft die Kanalisation noch ab
 
-## Zuerst: Funktioniert die Kanalisation noch
+Gießen Sie einen Eimer Wasser in die Toilette und sehen Sie zu.
 
-Es gibt zwei verschiedene Situationen.
-
-**1. Aus dem Hahn kommt kein Wasser, aber die Kanalisation funktioniert.** Legen Sie dann auch Wasser zum Spülen der Toilette beiseite. Gießen Sie einen Eimer Wasser in die Schüssel, rechnen Sie mit 3 bis 5 Litern pro Person und Tag; eine gewöhnliche Spülung verbraucht viel mehr. Wasser, das nicht trinkbar ist, wie Wasser aus dem Spülkasten, einem Schwimmbecken oder einem Wasserbett, kann für die Toilette dienen (siehe den Leitfaden zum Wasser).
-
-**2. Die Kanalisation läuft nicht mehr ab.** Bei einem langen Stromausfall pumpen die Abwasserpumpwerke weniger. Die Toilette spült dann manchmal nicht richtig, und eine übervolle Kanalisation kann Abwasser über Toilette, Bodenablauf oder Spüle in Ihr Haus drücken. Dann gilt:
-
-- Spülen Sie so wenig Wasser wie möglich durch Spüle und Bodenabläufe weg.
-- Spülen Sie die Toilette so wenig wie möglich, oder verwenden Sie eine Chemietoilette oder einen Eimer mit einem Müllsack.
-- Um zurückfließendes Abwasser aufzuhalten: Spannen Sie ein Handtuch über die Toilettenschüssel, schließen Sie Brille und Deckel und stellen Sie etwas Schweres wie einen Sandsack auf den Deckel. Oder verwenden Sie einen aufblasbaren Rohrstopfen. Stecken Sie ein festes Tuch in Bodenabläufe und legen Sie etwas Schweres darauf. Das gilt für die tiefsten Stellen des Hauses.
-
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf)
-
-## Nottoilette: die Varianten
-
-| Variante | Wann |
+| Was Sie sehen | Was es bedeutet |
 | --- | --- |
-| Campingtoilette oder Chemietoilette mit Ersatzbeuteln oder Ersatzflüssigkeit | beste Wahl, wenn Sie eine haben |
-| Beutel in der vorhandenen Toilettenschüssel | die Toilette ist benutzbar, spült aber nicht oder darf nicht gespült werden |
-| Eimer mit Müllsack und Deckel | keine benutzbare Toilette |
-| Urin und Kot getrennt | um Geruch zu begrenzen |
-| Latrine im Boden | nur außerhalb geschlossener Ortschaften, nicht in der Stadt |
+| Das Wasser läuft zügig ab | Sie können mit einem Eimer spülen |
+| Das Wasser steigt und sinkt langsam, oder es gluckert | nicht mehr spülen |
+| Unten kommt Wasser oder Gestank aus Toilette, Dusche oder Bodenablauf | die Kanalisation läuft zurück: verschließen und nirgends im Haus mehr spülen |
 
-Quelle: [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+Bei einem langen Stromausfall fallen die Pumpen der Kanalisation aus. Sie kann also am ersten Tag noch funktionieren und später nicht mehr. Testen Sie es jeden Tag. Nach einem Erdbeben oder einer Überschwemmung können die Rohre kaputt sein: Benutzen Sie dann eine Nottoilette, bis Sie wissen, dass die Kanalisation funktioniert.
 
-## Die Eimermethode, Schritt für Schritt
+**Mit einem Eimer spülen**
 
-1. **Kleiden Sie die Toilettenschüssel oder den Eimer aus.** Verwenden Sie einen Eimer mit gut schließendem Deckel und kleiden Sie ihn, oder die Toilettenschüssel, mit zwei reißfesten Müllsäcken aus. Ist die Toilettenschüssel benutzbar, aber sind die Abwasserleitungen kaputt, dann ziehen Sie den Sack über die Schüssel.
-2. **Legen Sie saugfähiges Material auf den Boden.** Katzenstreu, Sägemehl, Asche aus dem offenen Kamin oder zerkleinertes Zeitungspapier.
-3. **Decken Sie Kot nach jeder Benutzung** mit Kompoststreu oder Sägemehl ab.
-4. **Desinfizieren Sie nach jeder Benutzung.** Gießen Sie eine Lösung aus zehn Teilen Wasser und einem Teil Bleichmittel über den Inhalt, um Geruch zu begrenzen.
-5. **Schließen Sie den Deckel**, wenn die Toilette nicht benutzt wird, gegen Insekten und Tiere und um Unfälle zu vermeiden.
-6. **Urinieren Sie getrennt, wenn es geht.** Sie dürfen in die Toilette urinieren, auch wenn Sie nicht spülen können. Um Geruch zu begrenzen, mischen Sie Urin und Kot am besten nicht.
-7. **Toilettenpapier** werfen Sie in einen Abfalleimer oder einen Eimer mit Deckel.
-8. **Verschließen Sie den Sack.** Binden Sie den Sack am Ende jedes Tages mit einem Kabelbinder fest zu, stecken Sie ihn in einen zweiten Sack und verschließen Sie erneut. Säcke mit Griffen sind ohne zusätzlichen Verschluss nicht feuchtigkeitsdicht.
-9. **Bewahren Sie die Säcke** an einem geschützten Ort auf, wie Garage, Keller oder Nebengebäude, wo Menschen nicht herankommen und der vor Ratten und Ungeziefer geschützt ist. Ein Abfallbehälter für Restmüll oder Grünabfall schützt vor Ratten.
-10. **Waschen Sie sich die Hände** nach dem Toilettengang und nach dem Umgang mit den Säcken. Sorgen Sie für einen Platz neben der Nottoilette, an dem Sie sich die Hände waschen können.
+1. Nehmen Sie 4 bis 8 Liter Wasser, das nicht trinkbar sein muss: Regenwasser, Badewasser oder Spülwasser ohne Fett oder Essensreste.
+2. Gießen Sie es direkt in die Schüssel, erst ruhig, dann schnell. Die Taste brauchen Sie nicht.
+3. Hören Sie auf, wenn das Wasser steigt und nicht sinkt.
+4. Spülen Sie nur nach dem Stuhlgang, nicht nach jedem Wasserlassen. So kommen Sie mit 3 bis 5 Litern pro Person und Tag aus.
+5. Werfen Sie Papier in einen Müllsack. Feuchttücher, Binden und Katzenstreu gehören nie in die Schüssel.
 
-**Standort.** Stellen Sie die Nottoilette weit entfernt von dem Ort auf, an dem Sie essen oder Essen zubereiten. Beaufsichtigen Sie kleine Kinder, die sie benutzen.
+**Die Kanalisation läuft zurück**
 
-**Wohin damit.** Die Gemeinde teilt mit, wo Sie den Abfall loswerden können. In einer Notsituation können die Behörden bekanntgeben, dass die Säcke mit dem gewöhnlichen Müll mitgegeben werden dürfen. Warten Sie also auf diese Bekanntgabe. Verfolgen Sie sie über das Radio; die Behörden können auch mit Lautsprecherwagen der Polizei, Informationstafeln, Faltblättern oder von Tür zu Tür informieren.
+1. Spannen Sie ein Handtuch über die Schüssel, schließen Sie Brille und Deckel und stellen Sie etwas Schweres darauf, etwa einen Sack Sand.
+2. Stopfen Sie ein festes Tuch in jeden Abfluss und legen Sie etwas Schweres darauf. Das gilt für das unterste Stockwerk und den Keller.
+3. Gießen Sie kein Wasser mehr in Spüle, Dusche oder Toilette, auf keinem Stockwerk. Gießen Sie Waschwasser draußen weg.
 
-Quelle: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)
+**Eine Klärgrube** funktioniert meist weiter, wenn keine Pumpe daran hängt. Hören Sie auf, sobald etwas ausläuft oder zurückläuft.
 
-## Draußen: Latrinen
+Quelle: [National Park Service: Bucket Flush](https://www.nps.gov/grca/getinvolved/upload/Grand-Canyon-Community-At-Home-Conservation-Guide-Bucket-Flush.pdf) · [Waterschap Zuiderzeeland: Faltblatt Bereiten Sie sich auf eine Notsituation vor](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
 
-Diese Optionen sind für alle, die sich außerhalb geschlossener Ortschaften aufhalten, oder für größere Gruppen. In der Stadt sind Latrinen im Boden, Verbrennen oder Vergraben nicht zu empfehlen: Das Risiko von Ungeziefer und Kontakt mit den Ausscheidungen ist zu groß.
+## Eine Nottoilette mit zwei Eimern
 
-**Wo**
+Urin und Kot zu trennen ist die beste Lösung, wenn es Wochen dauert. Es riecht weniger, es gibt weniger Fliegen und die Säcke bleiben leicht.
 
-- Mindestens 30 Meter von Oberflächenwasser wie Seen, Flüssen und Bächen entfernt.
-- Mindestens 30 Meter tiefer gelegen als eine Trinkwasserquelle, eine Wohnung oder ein Lagerplatz, oder von diesen entfernt.
+**Was Sie brauchen:** zwei stabile Eimer mit Deckel von 10 bis 20 Litern, feste Müllsäcke und **Streu**: Sägemehl, zerrissenes Papier oder Karton, trockenes Laub, Katzenstreu oder kalte Asche.
 
-**Eine einfache Latrine**
+1. **Beschriften Sie die Eimer** mit „Urin“ und „Kot“. Stellen Sie sie an einen Ort mit Tür oder Vorhang, weit weg von dort, wo Sie kochen und essen.
+2. **Hängen Sie zwei Müllsäcke in den Koteimer,** einen in den anderen. Geben Sie eine Schicht Streu auf den Boden. In den Urineimer kommt kein Sack.
+3. **Machen Sie einen Sitz.** Legen Sie die Toilettenbrille auf den Eimer, oder klemmen Sie ein aufgeschnittenes Stück Rohrisolierung auf den Rand. Sie können den Sack auch in die gewöhnliche Toilettenschüssel hängen und die Brille darüberklappen. Schöpfen Sie dann zuerst das Wasser aus der Schüssel.
+4. **Streuen Sie nach jedem Stuhlgang** eine Handvoll (etwa 120 ml), bis nichts mehr zu sehen ist. Toilettenpapier darf dazu. Eine vierköpfige Familie braucht so etwa 7 Liter Streu für zwei Wochen.
+5. **Legen Sie den Deckel darauf,** gegen Fliegen und Gestank.
+6. **Leeren Sie den Urineimer jeden Tag,** bevor er zu schwer wird. Verdünnen Sie mit Wasser, wenn Sie welches haben, und gießen Sie ihn auf Gras oder Erde aus, jedes Mal an einer anderen Stelle und mindestens 30 m von einem Brunnen oder Bach entfernt. Läuft Ihre gewöhnliche Toilette noch ab, dürfen Sie dort weiter Wasser lassen.
+7. **Füllen Sie den Sack höchstens halb.** Ziehen Sie Handschuhe an, knoten Sie den inneren Sack zu und danach den äußeren.
+8. **Waschen Sie sich die Hände** mit Seife, jedes Mal.
 
-1. Graben Sie ein Loch von mindestens 90 Zentimeter Tiefe. Der Boden des Lochs muss mindestens 30 Zentimeter über dem Grundwasser oder einer harten Schicht liegen. Gelingt das nicht, dann ist die Stelle ungeeignet.
-2. Werfen Sie nach jeder Benutzung Erde, Kalk, Mulch oder Asche in die Latrine, gegen Geruch und gegen Fliegen, Mücken und Nagetiere.
-3. Decken Sie die Latrine zwischen den Benutzungen ab, zum Beispiel mit einem Brett.
+**Gießen Sie nie Bleichmittel in einen Eimer mit Urin.** Dabei entsteht giftiges Gas. Streu genügt.
 
-**Für Gruppen**
+**Fehlt Ihnen etwas?**
 
-Für die ersten Tage einer Katastrophe mit vielen Vertriebenen gibt es diese Optionen:
-
-- **Flache Grabenlatrine.** Gräben von ungefähr 0,2 bis 0,3 Meter Breite, 1,5 Meter Tiefe und 4 Meter Länge, mit einem Sichtschutz darum. Die Benutzer hocken über dem Graben und decken ihre Ausscheidungen mit Erde ab. Machen Sie manche Gräben schmaler für Kinder und ältere Menschen. Decken Sie alles mindestens einmal am Tag ab und schließen Sie den Graben, wenn der Inhalt 0,3 Meter unter die Oberfläche reicht.
-- **Familienlatrine.** Ein einfaches Loch mit Fußstützen, einem Sichtschutz und einem Platz zum Händewaschen.
-- **Defäkationsfeld.** Nur als vorübergehende Notlösung, in Streifen, die Sie jeweils einen Tag lang benutzen, beginnend an der entferntesten Seite. Nie am Ufer von Wasser, das als Trinkwasser dienen kann, und nicht auf Feldern mit Kulturpflanzen.
-
-Quelle: [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
-
-## Händewaschen
-
-**Wann**
-
-Waschen Sie sich in diesen vier Momenten immer die Hände mit Seife und Wasser:
-
-1. Nach dem Toilettengang.
-2. Bevor Sie Essen zubereiten.
-3. Bevor Sie essen, stillen oder Kinder füttern.
-4. Nach dem Säubern des Pos eines Kindes.
-
-Waschen Sie sie auch vor und nach der Pflege einer Person, die sich erbricht oder Durchfall hat; vor und nach der Versorgung einer Wunde; nach dem Wechseln von Windeln; nach dem Naseputzen, Husten oder Niesen; nach dem Berühren von Tieren, Tierfutter oder Tierkot; nach dem Berühren von Abfall.
-
-**Wie**
-
-1. Machen Sie Ihre Hände mit sauberem fließendem Wasser nass, drehen Sie den Hahn zu und nehmen Sie Seife.
-2. Reiben Sie gut ein, auch auf dem Handrücken, zwischen den Fingern und unter den Nägeln.
-3. Schrubben Sie mindestens 20 Sekunden.
-4. Spülen Sie gut unter sauberem fließendem Wasser ab.
-5. Trocknen Sie mit einem sauberen Handtuch ab oder lassen Sie die Hände an der Luft trocknen.
-
-**Ohne fließendes Wasser**
-
-| Option | Wann |
+| Was fehlt | Verwenden Sie |
 | --- | --- |
-| Seife und Wasser aus einem Behälter mit Zapfhahn | wenn es Wasser gibt, aber keine Leitung |
-| Handgel mit mindestens 60 Prozent Alkohol | wenn es keine Seife und kein Wasser gibt |
-| Feuchttücher und Desinfektionstücher | um Wasser zu sparen |
-| Handwaschpaste | um Wasser zu sparen |
+| zweiter Eimer | hängen Sie einen Sack für den Kot in die Toilettenschüssel, und lassen Sie Wasser in einen Eimer oder eine Kanne |
+| Streu | zerreißen Sie Zeitungen und Karton, oder nehmen Sie trockene Erde |
+| feste Säcke | stecken Sie mehr dünne Säcke ineinander und füllen Sie sie weniger |
+| wer nicht hocken oder aufstehen kann | stellen Sie den Eimer in einen Stuhl ohne Sitzfläche, oder benutzen Sie einen Nachttopf |
 
-Seife und Wasser bleiben in den meisten Situationen die beste Wahl. Ohne Seife geht auch Asche. Verwenden Sie zum Händewaschen nur Wasser, das sicher ist; unsicheres Wasser macht Ihre Hände nicht sauber.
+Eine Campingtoilette ist genauso gut, solange Sie Beutel oder Flüssigkeit haben. Verwenden Sie danach Säcke und Streu. Bleiben Sie bei kleinen Kindern, wenn sie auf dem Eimer sitzen.
 
-Quelle: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html)
+Quelle: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Washington State Department of Health: Dangers of Mixing Bleach with Cleaners](https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-## Waschen und Reinigen mit wenig Wasser
+## Wo Sie Ausscheidungen wochenlang lassen
 
-- Duschen Sie seltener. Verwenden Sie für Ihre Körperpflege ein wenig Wasser und einen Waschlappen.
-- Verwenden Sie Wasser so oft wie möglich wieder.
-- Verwenden Sie bei längerer Wasserknappheit Einweggeschirr und Einwegbesteck, damit Sie nicht abwaschen müssen.
-- Verwenden Sie Mittel, die wenig oder kein Wasser brauchen, wie Trockenshampoo und Handwaschpaste.
-- Verwenden Sie Feucht- und Desinfektionstücher, um Ihre Hände zu reinigen, und Küchenpapier oder feuchte Putztücher zum Saubermachen.
-- Tragen Sie Haushaltshandschuhe.
-- Reinigen Sie Oberflächen regelmäßig mit einem Desinfektionsmittel, zum Beispiel einer Lösung aus einem Teil flüssigem Bleichmittel auf zehn Teile Wasser.
-- Rechnen Sie für die Grundhygiene mit 2 bis 6 Litern pro Person und Tag.
+**Beste Wahl: aufbewahren.** Legen Sie die zugeknoteten doppelten Säcke in eine eigene Mülltonne mit Deckel. Stellen Sie sie nach draußen oder in eine Garage oder einen Schuppen, aus der Sonne, weit weg von Essen und Wasser, und wo Kinder, Haustiere, Ratten und Fliegen nicht herankommen. Schreiben Sie darauf, was darin ist. Stellen Sie die Säcke erst zum gewöhnlichen Müll, wenn die Behörden sagen, dass das erlaubt ist. Hören Sie dafür Radio.
 
-Quelle: [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+**In einem Mehrfamilienhaus** vereinbaren Sie mit den Nachbarn einen abgeschlossenen Ort, draußen oder im Keller, mit Tonnen mit Deckel und jemandem, der jeden Tag nachsieht. Werfen Sie Säcke nie in den Müllschacht.
 
-## Zähneputzen
+**Gute Wahl außerhalb der Stadt: eine Grube.** Tun Sie das nur, wenn Sie genug Grund haben.
 
-- Halten Sie Zahnpasta und eine Zahnbürste in Ihrem Notpaket und Ihrer Fluchttasche bereit.
-- Putzen Sie nur mit sicherem Wasser. Gilt eine Abkochempfehlung, verwenden Sie auch zum Zähneputzen abgekochtes Wasser (siehe den Leitfaden zum Wasser).
+1. Wählen Sie eine Stelle, die mindestens 30 m von einem Brunnen, Bach, Teich oder Haus entfernt ist und tiefer liegt als Ihre Wasserquelle. Haben Sie diesen Abstand nicht, bewahren Sie in Säcken auf.
+2. Graben Sie mindestens 90 cm tief. Der Boden der Grube muss mindestens 30 cm über dem Grundwasser bleiben. Kommt Wasser in die Grube, suchen Sie eine andere Stelle.
+3. Legen Sie zwei feste Bretter darüber, um darauf zu stehen, und stellen Sie einen Sichtschutz auf.
+4. Werfen Sie nach jeder Benutzung Erde oder Asche auf den Kot und legen Sie ein Brett über das Loch.
+5. Ist die Grube bis 30 cm unter den Rand voll, füllen Sie sie mit Erde und machen Sie eine neue.
 
-Quelle: [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Denk vooruit: Stellen Sie Ihr Notpaket zusammen](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
+Vergraben Sie nie Plastiksäcke, Windeln oder Binden.
 
-## Menstruation
+**In der Stadt: nicht vergraben und nicht verbrennen.** Der Boden ist zu nah an Menschen, und die Säcke ziehen Ratten an.
 
-- Halten Sie Damenbinden und Tampons in Ihrem Notvorrat und in Ihrer Fluchttasche bereit.
-- Halten Sie Feuchttücher und Desinfektionsgel bereit.
-- Frauen brauchen während der Menstruation Wasser, um sich zu waschen, und manchmal auch, um Binden zu waschen. Berücksichtigen Sie das, wenn Sie Wasser verteilen.
+**Funktioniert die Kanalisation wieder,** gießen Sie den Urineimer in die Toilette. Bewahren Sie die geschlossenen Säcke getrennt auf, bis Sie hören, wohin sie dürfen.
 
-Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+Quelle: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)
 
-## Windeln und Babys
+## Hände waschen mit einem halben Liter
 
-- Wegwerfwindeln, Babytücher und Salbe gegen Windelausschlag auf Vorrat.
-- Waschen Sie sich die Hände nach dem Wechseln von Windeln und nach dem Säubern des Pos eines Kindes.
+Mit 0,5 Liter waschen Sie Ihre Hände gut. Mit der Technik unten gelingt es sogar mit 0,2 Liter, einem Glas.
 
-Quelle: [Nationales Krisenzentrum: Ein Plan für Menschen, die zusätzliche Hilfe brauchen](https://krisenzentrum.be/de/was-koennen-sie-tun/bereiten-sie-sich-vor/ein-plan-fuer-personen-die-zusaetzliche-hilfe-benoetigen) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets)
+1. Gießen Sie einen kleinen Schuss über Ihre Hände. Stoppen Sie das Wasser.
+2. Nehmen Sie Seife und reiben Sie 20 Sekunden: Handflächen, Handrücken, zwischen den Fingern, Daumen und Nägel.
+3. Spülen Sie mit dem Rest, in einem dünnen Strahl. Lassen Sie das Wasser in einen Eimer laufen.
+4. Trocknen Sie sich mit Ihrem eigenen sauberen Tuch ab.
 
-## Abfall
+Waschen Sie sich nie zu mehreren in derselben Schüssel: So geben Sie Keime weiter. Verwenden Sie das aufgefangene Wasser für die Toilette.
 
-Abfall wird schnell zu einem Gesundheitsproblem: Fliegen, Ratten und andere Aasfresser werden davon angezogen, Wasserpfützen beim Abfall lassen Mücken brüten, Abfallhaufen können Feuer fangen, der Rauch von brennendem Kunststoff oder chemischem Abfall ist schädlich, scharfe Gegenstände sind gefährlich, und Regen spült Abfall in Wasserquellen.
+**Machen Sie aus einer Flasche einen kleinen Hahn.** Stechen Sie mit einem heißen Nagel ein kleines Loch in eine Plastikflasche, etwa 2 cm über dem Boden. Füllen Sie die Flasche und drehen Sie den Verschluss zu: Es läuft nichts heraus. Lösen Sie den Verschluss etwas, und es kommt ein dünner Strahl. Hängen Sie ein Stück Seife in einer Socke an die Flasche.
 
-Was Sie tun:
+**Immer waschen:** nach der Toilette und nach einer Windel, vor dem Kochen, vor dem Essen oder dem Füttern eines Kindes, vor und nach der Versorgung eines Kranken oder einer Wunde, und nach dem Leeren der Eimer.
 
-- Lassen Sie drinnen keinen Abfall anhäufen, wegen Brandgefahr und Hygiene.
-- Bewahren Sie Säcke mit Ausscheidungen getrennt und gut verschlossen auf, an einem Ort, an den Menschen nicht herankommen und der vor Ratten und Ungeziefer geschützt ist.
-- Warten Sie auf die Bekanntgabe der Gemeinde, wo und wie Sie Abfall loswerden können. Ohne Netz kommt sie über das Radio und die anderen Kanäle der Behörden.
-- Verbrennen oder vergraben Sie Ausscheidungen in der Stadt nicht.
+**Ist Trinkwasser knapp,** waschen Sie sich mit klarem Regenwasser oder Wasser aus einem Bach, mit Seife. Nehmen Sie kein Hochwasser und kein Wasser, in das Abwasser gelaufen ist. Für Wunden und für Babynahrung verwenden Sie sicheres Wasser.
 
-Quelle: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Nationales Krisenzentrum: Störung der Abwasserentsorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-von-abwasser-behandlungssystemen) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen)
+**Keine Seife:** Verwenden Sie Asche oder sauberen Sand, siehe [Reinigen und desinfizieren](/de/app/gids/schoonmaken-en-ontsmetten/). Handgel mit mindestens 60 Prozent Alkohol hilft, wenn Ihre Hände nicht sichtbar schmutzig sind, wirkt aber schlecht gegen das Norovirus. Waschen Sie sich bei Durchfall im Haus also mit Wasser und Seife.
 
-## Durchfall vorbeugen
+Quelle: [WHO: Water, sanitation, hygiene and waste management](https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [Open University: Hand-washing facilities](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=207&section=1.8) · [WHO: Handwashing alternatives](https://www.who.int/docs/default-source/wpro---documents/emergency/covid19/covid-ipc/handwashing-alternatives-20200608.pdf) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
-Die Maßnahmen stehen in diesem und in anderen Leitfäden. Zusammengefasst:
+## Den Körper waschen mit einem Liter
 
-1. **Händewaschen** in den vier festen Momenten und nach der Pflege einer Person mit Durchfall.
-2. **Sicheres Wasser.** Trinken und kochen Sie nur mit Wasser, das sicher ist oder aufbereitet wurde. Siehe den Leitfaden zum Wasser.
-3. **Wasser nach der Aufbereitung sauber halten.** Bewahren Sie es in sauberen, abgedeckten Behältern an einem kühlen, dunklen Ort auf, am besten mit einem Zapfhahn, damit Hände und Becher das Wasser nicht berühren.
-4. **Sichere Lebensmittel.** Werfen Sie weg, was zu lange ungekühlt stand, was mit Hochwasser in Kontakt gekommen ist und was ungewöhnlich riecht oder aussieht. Siehe den Leitfaden zu Lebensmitteln ohne Strom.
-5. **Ausscheidungen weg von Wasser und Lebensmitteln.** Die Nottoilette weit weg von Essen und Trinken, eine Latrine weit weg von Wasserquellen.
-6. **Haustiere.** Beseitigen Sie ihren Kot mit Beuteln, Zeitungen und Küchenpapier und verwenden Sie Bleichmittel für ihre Hygiene.
+Tun Sie das jeden Tag mit einem Waschlappen, Seife und etwa 1 Liter Wasser, am besten lauwarm. So beugen Sie Hautinfektionen und Parasiten vor.
 
-Wer Durchfall bekommt: Siehe die Seiten zur Ersten Hilfe. Ist es schwer oder dauert es lange, suchen Sie einen Arzt auf. Funktioniert das Netz nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
+1. Gießen Sie die Hälfte des Wassers in eine Schüssel für die Seife und die Hälfte in eine zweite zum Nachspülen.
+2. Waschen Sie in dieser Reihenfolge: Gesicht, Hals, Achseln, unter den Brüsten, Füße und zwischen den Zehen.
+3. Waschen Sie zuletzt Leisten, Geschlechtsteile und Gesäß, von vorn nach hinten, mit einem anderen Waschlappen.
+4. Trocknen Sie sich gut ab, vor allem in den Falten und zwischen den Zehen. Dort beginnen Pilzinfektionen.
+5. Ziehen Sie saubere Unterwäsche und trockene Socken an.
 
-Quelle: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Food](https://www.ready.gov/food) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Ready.gov: Pets](https://www.ready.gov/pets)
+Gibt es noch weniger Wasser, waschen Sie nur Achseln, Leisten, Gesäß und Füße. Ziehen Sie mindestens einmal pro Woche ganz saubere Kleidung an, gegen [Kleiderläuse](/de/app/gids/ongedierte/). Bürsten Sie Ihr Haar und waschen Sie es selten. Zähneputzen gelingt mit einem halben Becher, siehe [Mund und Zähne](/de/app/gids/mond-en-tanden/). Wie Sie jemanden im Bett waschen, steht in [Kranke oder Verletzte zu Hause pflegen](/de/app/gids/thuis-verzorgen/).
 
-## Je nach Person und Ort
+Quelle: [US Army TC 4-02.3: Field Hygiene and Sanitation](https://www.armywriter.com/board/references/TC4-02x3.pdf)
 
-- **Wohnung.** Hoch oben in einem Gebäude kann bei einem Stromausfall das Wasser ausfallen und die Toilette spült nicht mehr. Die Eimer- oder Beutelmethode funktioniert auch in einer kleinen Wohnung. Bewahren Sie die Säcke in einem Keller oder Gemeinschaftsraum auf, wenn Sie keine Garage haben.
-- **Unterstes Stockwerk und Keller.** Dort kann Abwasser zurückfließen; verschließen Sie Toilette und Bodenabläufe wie oben beschrieben.
-- **Kinder.** Beaufsichtigen Sie sie, wenn sie die Nottoilette benutzen. Machen Sie bei Grabenlatrinen schmalere Gräben für Kinder.
-- **Ältere Menschen und Menschen, die schlecht zu Fuß sind.** Machen Sie bei Grabenlatrinen schmalere Gräben für ältere Menschen.
-- **Kranke.** Waschen Sie sich die Hände vor und nach der Pflege einer Person, die sich erbricht oder Durchfall hat.
+## Menstruation und Windeln
 
-Quelle: [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Waterschap Zuiderzeeland: Faltblatt](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html)
+**Keine Binden mehr?**
+
+1. Nehmen Sie ein weiches, sauberes Baumwolltuch, etwa ein T-Shirt oder Handtuch. Falten Sie es zu einem Streifen, der in Ihre Unterwäsche passt.
+2. Halten Sie ihn fest, indem Sie ein zweites Tuch oder Toilettenpapier darumwickeln.
+3. Wechseln Sie ihn alle paar Stunden, oder sobald er schmutzig ist.
+4. Weichen Sie ihn 15 Minuten in kaltem Wasser ein, waschen Sie ihn mit Seife und Wasser in Trinkwasserqualität und trocknen Sie ihn vollständig, am besten in der Sonne.
+
+Waschen Sie sich vor und nach dem Wechseln die Hände. Waschen Sie jeden Tag Ihre Vulva mit Wasser. Tragen Sie einen Tampon nie länger als 8 Stunden. Denken Sie beim Verteilen des Wassers an alle, die menstruieren. Wegwerfbinden kommen in einen geschlossenen Sack, nie in die Toilette.
+
+**Windeln** herstellen und waschen steht in [Schwangerschaft und Neugeborenes](/de/app/gids/zwangerschap-en-baby/). Wischen Sie immer von vorn nach hinten und waschen Sie auch die Hände des Kindes.
+
+Quelle: [CDC: Managing Your Period During a Disaster](https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf) · [IFRC: Tips for your monthly period, reusable pads](https://wash.ifrc.org/wp-content/uploads/2025/06/ifrc-mhm-iec-flyer-reusable-pads-english_pr.pdf) · [CDC: Safe Diapering in an Emergency](https://www.cdc.gov/water-emergency/media/pdfs/328543-C_FS_SafeDiapering_EMERGENCY-508.pdf)
+
+## Wochenlang durchhalten
+
+| Wann | Was |
+| --- | --- |
+| Jeden Tag | Urineimer leeren, Handwaschflaschen füllen, Brille und Klinke putzen, Kanalisation testen |
+| Wenn der Sack halb voll ist | zuknoten, doppelt verpacken, in die Tonne, neue Säcke und Streu |
+| Jede Woche | Eimer mit Seife auswaschen, Handtücher und Waschlappen auskochen, Vorrat an Säcken, Seife und Streu zählen |
+
+- **Teilen Sie die Arbeit auf.** Lassen Sie nicht immer dieselbe Person die Eimer machen. Wer es tut, kocht an diesem Tag am besten nicht.
+- **Sammeln Sie sofort Streu:** Papier, Karton, Laub und Sägemehl, trocken in einem Sack aufbewahrt.
+- **Ein Kranker mit Durchfall** bekommt einen eigenen Eimer. Siehe [Infektionskrankheiten vorbeugen](/de/app/gids/infectieziekten-voorkomen/).
+- **Gewöhnlichen Müll** halten Sie von Ausscheidungen fern. Wie Sie ihn ohne Abholung aufbewahren, steht in [Ungeziefer](/de/app/gids/ongedierte/).
+
+Quelle: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [WHO: Water, sanitation, hygiene and waste management](https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4)
+
+## Vorher ins Haus holen
+
+- Zwei Eimer mit Deckel, 2 feste Müllsäcke pro halb vollem Eimer und einen Sack Streu.
+- Toilettenpapier und Handschuhe.
+- Seife: 250 g pro Person und Monat für den Körper und 200 g für die Wäsche.
+- Handgel mit mindestens 60 Prozent Alkohol, Feuchttücher und Bleichmittel ohne Duftstoffe.
+- Binden oder waschbare Binden, und Windeln.
+- Ein altes Handtuch und einen schweren Sack, um die tiefsten Abflüsse zu verschließen.
+
+Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Open University: Water, sanitation and hygiene in emergencies](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1) · [CDC: Managing Your Period During a Disaster](https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)

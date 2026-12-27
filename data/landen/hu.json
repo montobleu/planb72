@@ -1,0 +1,182 @@
+{
+  "code": "HU",
+  "naam": {
+    "nl": "Hongarije",
+    "fr": "Hongrie",
+    "de": "Ungarn",
+    "en": "Hungary"
+  },
+  "talen": [
+    "hu"
+  ],
+  "bbox": [
+    16.11,
+    45.74,
+    22.9,
+    48.59
+  ],
+  "centrum": [
+    19.5,
+    47.16
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer, dag en nacht in het Hongaars, Engels en Duits. Sms kan ook.",
+      "dringend": true,
+      "bron": "https://www.katasztrofavedelem.hu/32889/tudnivalok-a-112-es-segelyhivoszamrol"
+    },
+    {
+      "nummer": "104",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://njt.jog.gov.hu/jogszabaly/2013-361-20-22"
+    },
+    {
+      "nummer": "105",
+      "wat": "Brandweer en rampenbestrijding",
+      "dringend": true,
+      "bron": "https://njt.jog.gov.hu/jogszabaly/2013-361-20-22"
+    },
+    {
+      "nummer": "107",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://njt.jog.gov.hu/jogszabaly/2013-361-20-22"
+    },
+    {
+      "nummer": "06 80 201 199",
+      "wat": "Antigifdienst, gratis, dag en nacht",
+      "dringend": false,
+      "bron": "https://nngyk.gov.hu/hu/egeszsegugyi-toxikologiai-tajekoztato-szolgalat/ettsz-informacioszolgaltatas.html"
+    },
+    {
+      "nummer": "116-123",
+      "wat": "Telefonische eerste hulp bij psychische nood",
+      "dringend": false,
+      "bron": "https://sos116-123.hu/"
+    },
+    {
+      "nummer": "116-111",
+      "wat": "Kék Vonal: hulplijn voor kinderen en jongeren tot 24 jaar",
+      "dringend": false,
+      "bron": "https://kek-vonal.hu"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Ramp: 120 seconden golvende toon. Luchtalarm: 3 keer 30 seconden golvende toon met 30 seconden pauze. Einde alarm: 2 keer 30 seconden aanhoudende toon met 30 seconden pauze. Proef op de eerste maandag van de maand (als dat een werkdag is), vaak alleen een kort signaal.",
+      "voorbereiden": "Bij een golvende toon: zoek bescherming thuis of in een gebouw en zet de radio aan. Niet elke plaats heeft sirenes.",
+      "url": "https://fovaros.katasztrofavedelem.hu/26145/szirenakkal-molari-val-kapcsolatos-informaciok",
+      "bron": "https://fovaros.katasztrofavedelem.hu/26145/szirenakkal-molari-val-kapcsolatos-informaciok"
+    },
+    {
+      "naam": "Kossuth Rádió",
+      "soort": "radio en tv",
+      "wat": "De publieke zender waarop je hoort wanneer beschermende maatregelen ingaan en worden opgeheven; bij evacuatie ook via tv-zender M1.",
+      "voorbereiden": "Houd een radio op batterijen met reservebatterijen klaar.",
+      "url": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely",
+      "bron": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely"
+    },
+    {
+      "naam": "Katasztrófavédelem (rampendienst)",
+      "soort": "officiële website",
+      "wat": "Website van de nationale rampendienst met gedragsregels per soort ramp, in het Hongaars.",
+      "voorbereiden": "Lees vooraf de pagina over nucleair gevaar en bewaar haar.",
+      "url": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely",
+      "bron": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Blijf binnen met ramen en deuren dicht, liefst in een binnenkamer of kelder; dat kan 1 tot 2 dagen duren. Douche zo nodig en trek schone kleren aan. Luister naar Kossuth Rádió. Neem jodiumtabletten alleen als de overheid dat vraagt. Ga niet op eigen houtje weg; wacht op de opdracht tot evacuatie.",
+    "bron": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely",
+    "uitbreidingszone_km": null,
+    "opmerking": "In gemeenten binnen 30 km van Paks liggen jodiumtabletten klaar in apotheken of bij het gemeentehuis; daar is ook een waarschuwingssysteem met gesproken berichten. De onderzoeksreactoren staan in Boedapest. Mochovce, Bohunice (Slowakije) en Krško (Slovenië, ongeveer 100 km) liggen over de grens.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein of gebouw; Mochovce en Bohunice uit Wikipedia en OpenStreetMap",
+    "sites": [
+      {
+        "id": "paks",
+        "naam": "Paks",
+        "soort": "Kerncentrale",
+        "land": "HU",
+        "lat": 46.5776,
+        "lon": 18.8487,
+        "schuilen_km": null,
+        "jodium_km": 30,
+        "evacuatie_km": null
+      },
+      {
+        "id": "budapest",
+        "naam": "Budapest (Csillebérc)",
+        "soort": "Onderzoeksreactor",
+        "land": "HU",
+        "lat": 47.4885,
+        "lon": 18.9534,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "budapest bme",
+        "naam": "Budapest (BME)",
+        "soort": "Onderzoeksreactor",
+        "land": "HU",
+        "lat": 47.479,
+        "lon": 19.059,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "mochovce",
+        "naam": "Mochovce",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.2639,
+        "lon": 18.4569,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "bohunice",
+        "naam": "Bohunice",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.4932,
+        "lon": 17.6758,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "krško",
+        "naam": "Krško",
+        "soort": "Kerncentrale",
+        "land": "SI",
+        "lat": 45.9382,
+        "lon": 15.5159,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen actueel landelijk overzicht van schuilplaatsen: het register werd in 2016 afgeschaft en in 2026 liet het ministerie van Binnenlandse Zaken weten de gegevens opnieuw per gemeente te verzamelen. Vraag vooraf bij je gemeente. Bij alarm: binnen blijven, in een binnenkamer of kelder.",
+    "bron": "https://www.economx.hu/belfold/haboru-belugyminiszterium-ovohely-mi-hazank-parlament/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Rampendienst (advies bij nucleair gevaar): tijdens het binnen schuilen 3 tot 4 liter drinkwater per persoon per dag",
+    "water_status": "bevestigd door de Hongaarse overheid, voor schuilen bij nucleair gevaar",
+    "advies_uren": null,
+    "advies_bron": "https://katasztrofavedelem.hu/300/katasztrofatipusok-nuklearis-veszely"
+  }
+}

@@ -1,7 +1,7 @@
 ---
 titel: Augenverletzung
 volgorde: 21
-kort: "Ist ein chemisches Produkt ins Auge gelangt, spülen Sie sofort und mindestens 30 Minuten mit Wasser und holen Sie erst danach Hilfe. Steckt ein Gegenstand im Auge, lassen Sie ihn stecken und decken Sie beide Augen ab, ohne zu drücken. Reiben Sie nie an einem verletzten Auge."
+kort: "Chemisches Produkt: sofort mindestens 30 Minuten mit Wasser spülen. Gegenstand im Auge: stecken lassen, beide Augen ohne Druck abdecken. Nie reiben."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -38,7 +38,6 @@ origineel_datum: "2026-12-26"
 - **Verblitzte Augen oder Schneeblindheit.** Nach Schweißen, greller Sonne auf Schnee oder Wasser oder einer Höhensonne: Brennen, ein Gefühl von Schmutz in den Augen, Tränen, verschwommenes Sehen, Kopfschmerzen und Schmerzen bei Licht.
 
 Quelle: [Gezondheid en Wetenschap: Schmutz im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Gezondheid en Wetenschap: Augenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Fremdkörper im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Blaues Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Was tun
 
@@ -88,35 +87,31 @@ Zuerst Wasser, dann erst alles andere. Jede Sekunde zählt.
 
 Quelle: [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [Antigifcentrum: Ammoniak und Ammoniaklösungen](https://www.antigifcentrum.be/Toxinfos/ammoniak-en-ammoniakoplossingen/) · [Antigifcentrum: Backofenreiniger und Entfetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [Gezondheid en Wetenschap: Schmutz im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog) · [Gezondheid en Wetenschap: Fremdkörper im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Augenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Blaues Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Zu wenig sauberes Wasser, um nach einem chemischen Spritzer 30 Minuten zu spülen: Beginnen Sie sofort mit dem Wasser, das Sie haben, und lassen Sie inzwischen mehr Wasser suchen. Verwenden Sie Spülwasser nicht noch einmal.
 - Halten Sie nach einem ätzenden Produkt oder einem Gegenstand beide Augen locker abgedeckt, bis ein Arzt da ist. Führen Sie die betroffene Person bei jedem Schritt.
 - Verblitzte Augen heilen meist von selbst. Ist es nach 24 Stunden nicht besser oder wird es schlimmer, holen Sie medizinische Hilfe.
 - Ein Auge, das nach Schmutz schmerzhaft, rot oder lichtempfindlich bleibt, muss ein Arzt ansehen.
-- Tragen Sie eine Schutzbrille beim Schleifen, Sägen, Trümmerräumen und beim Umgang mit chemischen Produkten.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Augenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Antigifcentrum: Backofenreiniger und Entfetter](https://www.antigifcentrum.be/Toxinfos/ovenreiniger-ontvetter/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Schmutz im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vuiltje-in-het-oog)
-
 
 ## Rufen Sie 112 an, wenn
 
 - ein Gegenstand im Auge steckt oder Blut oder Flüssigkeit aus dem Auge austritt;
 - ein ätzendes oder unbekanntes Produkt ins Auge gelangt ist;
 - die betroffene Person plötzlich schlecht oder nichts sieht;
-- nach einem Schlag ein Bluterguss um beide Augen entsteht, wie eine Brille, oder wenn die betroffene Person das Bewusstsein verliert (siehe Thema 9).
+- nach einem Schlag ein Bluterguss um beide Augen entsteht, wie eine Brille, oder wenn die betroffene Person das Bewusstsein verliert (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 Gehen Sie bei jeder anderen Augenverletzung, die nicht schnell besser wird, zu einem Arzt. Die betroffene Person darf nicht selbst fahren.
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Bei einem chemischen Produkt: Spülen Sie weiter und schicken Sie jemand anderen um Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Fremdkörper im Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-vreemd-voorwerp-in-het-oog) · [Gezondheid en Wetenschap: Augenverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-oogletsels) · [Gezondheid en Wetenschap: Blaues Auge](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-blauw-oog) · [Antigifcentrum: Ätzende (korrosive) Produkte](https://www.antigifcentrum.be/Toxinfos/bijtende-corrosieve-producten/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

@@ -122,8 +122,6 @@ Pilze liefern wenig Kalorien, und der Fehler ist nicht gutzumachen. **Es gibt ke
 - Ein Buch oder ein Foto ist kein sicherer Weg zum Bestimmen.
 - Ein einziger falscher Pilz im Korb macht die ganze Mahlzeit gefährlich.
 
-In Flandern und Brüssel ist das Sammeln in öffentlichen Wäldern und Parks verboten. In der Wallonie muss der Eigentümer es erlauben.
-
 Quelle: [Giftnotrufzentrale: Tipps für Pilzsammler](https://www.antigifcentrum.be/Toxinfos/tips-voor-paddenstoelenplukkers/) · [Giftnotrufzentrale: Broschüre Pilze](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-paddenstoelen-NL-1.pdf)
 
 ## Die gefährlichsten Pilze

@@ -154,7 +154,7 @@ Bron: [BMJ: Refeeding syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC2440847
 
 ## Als de voorraad bijna op is
 
-1. Meld je bij je gemeente en bij je buren. Vraag waar maaltijden of pakketten verdeeld worden, en wie vervoer heeft.
+1. Vraag rond voor je voorraad op is: bij buren, een school, een kerk of een sportzaal. Waar worden maaltijden of pakketten verdeeld, en wie heeft vervoer?
 2. Ga op tijd, niet pas als je te zwak bent om te stappen.
 3. Zeg bij een verdeelpunt meteen wie een baby, een zwangerschap, een ziekte of een dieet heeft.
 4. Ruil en deel: wie zout, gist of brandstof heeft, kan een ander helpen die graan heeft.

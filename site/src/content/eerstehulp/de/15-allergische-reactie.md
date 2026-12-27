@@ -1,9 +1,9 @@
 ---
 titel: Allergische Reaktion und Anaphylaxie
 volgorde: 15
-kort: "Bei einer schweren allergischen Reaktion: Rufen Sie 112 an oder lassen Sie Hilfe holen, helfen Sie der Person, ihren eigenen Adrenalin-Autoinjektor zu verwenden, und legen Sie sie hin, oder lassen Sie sie bei Atemnot sitzen."
+kort: "Helfen Sie der Person sofort, ihren eigenen Adrenalin-Autoinjektor zu benutzen. Hinlegen, bei Atemnot sitzen lassen. 3 Tage beobachten."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei anaphylaktischem Schock"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock
@@ -16,12 +16,12 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
 
-Eine allergische Reaktion entsteht nach dem Kontakt mit etwas, gegen das jemand allergisch ist. Die häufigsten Ursachen einer schweren Reaktion sind Lebensmittel, Insektengift (zum Beispiel ein Bienen- oder Wespenstich), Medikamente und Latex. Auch Pflanzen, ein Impfstoff oder Anstrengung in Verbindung mit Weizen können eine Reaktion auslösen. Wer schon früher eine Reaktion hatte, weiß oft, wogegen er allergisch ist, und hat manchmal Medikamente dabei. Fragen Sie danach.
+Die häufigsten Ursachen einer schweren Reaktion sind Lebensmittel, Insektengift (etwa ein Bienen- oder Wespenstich), Medikamente und Latex. Fragen Sie, wogegen die Person allergisch ist und ob sie Medikamente bei sich hat.
 
 Leichte allergische Reaktion:
 
@@ -57,7 +57,7 @@ Quelle: [Gezondheid en Wetenschap: Anaphylaktischer Schock](https://www.gezondhe
    - Atmet die Person im Liegen schwerer: Helfen Sie ihr, in einer bequemen Haltung zu sitzen oder halb zu sitzen.
 8. Prüfen Sie regelmäßig Bewusstsein und Atmung, bis der Rettungsdienst da ist.
 9. Sagen Sie dem Rettungsdienst, ob ein Autoinjektor verwendet wurde und wann.
-10. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung (siehe Thema 2).
+10. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 11. Befolgen Sie nach der Verwendung die üblichen Regeln für die Entsorgung gebrauchter Medikamente und Medizinprodukte.
 
 Nach der Verwendung eines Autoinjektors muss die betroffene Person immer ins Krankenhaus.
@@ -97,7 +97,7 @@ Quelle: [Gezondheid en Wetenschap: Anaphylaktischer Schock](https://www.gezondhe
 - Prüfen Sie weiterhin regelmäßig Bewusstsein und Atmung. Wird die Person bewusstlos und atmet nicht normal, beginnen Sie mit der Wiederbelebung.
 - Lassen Sie die betroffene Person liegen, wenn sie Zeichen eines Schocks hat, oder sitzen, wenn sie schwer atmet. Halten Sie sie warm.
 - Vermeiden Sie jeden erneuten Kontakt mit dem, was die Reaktion verursacht hat.
-- Wer eine Allergie hat, trägt am besten immer einen Allergiepass und die verschriebenen Medikamente bei sich und sorgt dafür, dass die Menschen in der Umgebung wissen, wo sie sich befinden. Wer mit einer bekannten Allergie an einen abgelegenen Ort reist, bereitet sich darauf besonders vor. Überlegen Sie im Voraus, wie Sie sich selbst helfen, wenn Sie allein sind, wenn eine Reaktion beginnt.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Anaphylaktischer Schock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock)
 
@@ -115,10 +115,9 @@ Suchen Sie nach einem Stich einen Arzt auf, wenn der Stachel nicht entfernt werd
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Eine leichte Reaktion kann innerhalb weniger Minuten lebensbedrohlich werden. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Versuchen Sie auch, einen Hausarzt in der Nähe zu erreichen (siehe Was tun).
-- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe Thema 2 (Kommt kein Anruf zustande).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Führen Sie eine Wiederbelebung durch und sind Sie allein ohne Telefon, siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/) (Kommt kein Anruf zustande).
 
 Quelle: [Gezondheid en Wetenschap: Anaphylaktischer Schock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock) · [Gezondheid en Wetenschap: Bienenstich](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bijensteek) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

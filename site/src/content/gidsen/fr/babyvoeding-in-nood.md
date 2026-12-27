@@ -65,7 +65,7 @@ Source : [IFE Core Group: Supporting infants dependent on artificial feeding](ht
 - **Du miel** avant 1 an.
 - **Un biberon ou une tasse préparés depuis déjà deux heures.**
 
-S'il n'y a plus de lait, cherchez de l'aide le jour même : auprès d'autres parents, d'une pharmacie, de la maternité d'un hôpital, d'une sage-femme, de l'ONE ou de la commune.
+S'il n'y a plus de lait, cherchez de l'aide le jour même : auprès d'autres parents, d'une pharmacie, de la maternité d'un hôpital ou d'une sage-femme.
 
 Source : [FDA: Do not make or feed homemade infant formula](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-parents-and-caregivers-not-make-or-feed-homemade-infant-formula-infants) · [Kind en Gezin: Flesvoeding](https://publicaties.vlaanderen.be/view-file/56440) · [IFE Core Group: Supporting infants dependent on artificial feeding](https://ennonline.net/sites/default/files/Supporting-Infants-Dependent-on-Artificial-Feeding-during-emergencies-%28ENGLISH%29.pdf) · [CDC: Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
 
@@ -95,7 +95,7 @@ C'est possible même des semaines après l'arrêt, et parfois plus tard encore. 
 4. Donnez entre-temps la quantité habituelle de lait infantile, de préférence à la tasse. Un petit tuyau fin le long du mamelon permet au bébé de boire du lait pendant qu'il tète.
 5. Ne diminuez le lait infantile que s'il y a chaque jour assez de langes mouillés et que le poids augmente. Faites peser le bébé au moins chaque semaine.
 
-Une sage-femme ou une consultante en lactation augmente beaucoup les chances de réussite. Demandez dans votre quartier, à l'ONE ou dans un hôpital.
+Une sage-femme ou une consultante en lactation augmente beaucoup les chances de réussite. Demandez dans votre quartier ou dans un hôpital.
 
 Source : [CDC: Relactation](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/relactation/index.html) · [HSE: Relactation](https://www.hse.ie/babies-children/breastfeeding/common-challenges/relactation/)
 
@@ -113,7 +113,7 @@ La poudre n'est pas stérile. L'eau très chaude tue les microbes qui peuvent s'
 
 L'eau à 70 °C est surtout importante pour les bébés de moins de 2 mois, les prématurés et les bébés dont les défenses sont faibles.
 
-**Pas de feu ni d'électricité ?** Dans cet ordre : lait liquide prêt à l'emploi, puis poudre avec de l'eau en bouteille, puis poudre avec de l'eau que vous avez fait bouillir 1 minute. L'eau que vous n'avez pu désinfecter qu'au chlore est le dernier choix. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/). Faites bouillir l'eau une fois par jour et gardez-la chaude dans une bouteille thermos propre. Emportez la poudre et l'eau séparément et mélangez au dernier moment.
+**Pas de feu ni d'électricité ?** Dans cet ordre : lait liquide prêt à l'emploi, puis poudre avec de l'eau en bouteille, puis poudre avec de l'eau que vous avez fait bouillir au moins 5 minutes. L'eau que vous n'avez pu désinfecter qu'au chlore est le dernier choix. Voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/). Faites bouillir l'eau une fois par jour et gardez-la chaude dans une bouteille thermos propre. Emportez la poudre et l'eau séparément et mélangez au dernier moment.
 
 **Quantité indicative par jour :**
 

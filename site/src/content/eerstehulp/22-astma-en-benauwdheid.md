@@ -1,7 +1,7 @@
 ---
 titel: Astma, benauwdheid en hyperventilatie
 volgorde: 22
-kort: "Laat wie moeilijk ademt rechtop zitten, maak kleding los en laat de eigen puffer gebruiken. Duurt het meerdere minuten, helpt de puffer niet na 10 minuten of worden de lippen blauw - bel 112 of laat hulp halen. Behandel benauwdheid alleen als paniek als je dat zeker weet."
+kort: "Laat rechtop zitten, maak kleding los en laat de eigen puffer gebruiken. Blauwe lippen, uitgeput of na 10 minuten niet beter: zoek meteen hulp."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ Wordt de ademhaling trager en stiller terwijl de persoon uitgeput of suf raakt, 
 
 **Valse kroep** bij een jong kind: een blafhoest, een hese stem en een gierend geluid bij het inademen, vaak 's nachts.
 
-Benauwdheid kan ook komen door een verslikking (onderwerp 4), een allergische reactie (onderwerp 15), een hartprobleem (onderwerp 10), rook of CO, of een borstletsel (onderwerp 25).
+Benauwdheid kan ook komen door een verslikking ([Verslikking](/app/eerste-hulp/04-verslikking/)), een allergische reactie ([Allergische reactie](/app/eerste-hulp/15-allergische-reactie/)), een hartprobleem ([Beroerte en hartinfarct](/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), rook of CO, of een borstletsel ([Borst- en buikletsel](/app/eerste-hulp/25-borst-en-buikletsel/)).
 
 Bron: [Gezondheid en Wetenschap: Astma en COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Kortademigheid](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Valse kroep](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Wat doen
 
@@ -60,7 +59,7 @@ Bron: [Gezondheid en Wetenschap: Astma en COPD](https://www.gezondheidenwetensch
 5. Vraag of hij een puffer heeft en of hij die al gebruikte. Laat hem zijn eigen puffer gebruiken zoals voorgeschreven, liefst met een voorzetkamer. Help hem als hij dat vraagt.
 6. Verbetert het niet snel of is de aanval ernstig: Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als.
 7. Blijf bij hem tot hij weer normaal ademt.
-8. Wordt hij bewusteloos, open dan de luchtweg en controleer de ademhaling. Ademt hij niet normaal, reanimeer dan (zie onderwerp 2).
+8. Wordt hij bewusteloos, open dan de luchtweg en controleer de ademhaling. Ademt hij niet normaal, reanimeer dan (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Hyperventilatie
 
@@ -81,7 +80,7 @@ Na een schok kan iemand beven, huilen, verstijven of doelloos rondlopen. Dat is 
 2. Laat hem zitten. Geef hem een deken of iets te drinken als hij dat wil.
 3. Luister zonder te oordelen en dring niet aan om te vertellen.
 4. Let op benauwdheid, pijn op de borst en verwondingen. Schrijf die niet te snel aan stress toe.
-5. Meer hierover staat in onderwerp 31.
+5. Meer hierover staat in [Psychische nood](/app/eerste-hulp/31-eerste-hulp-bij-psychische-nood/).
 
 ### Valse kroep bij een kind
 
@@ -93,18 +92,17 @@ Na een schok kan iemand beven, huilen, verstijven of doelloos rondlopen. Dat is 
 
 Bron: [Gezondheid en Wetenschap: Astma en COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Kortademigheid](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Valse kroep](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [Gezondheid en Wetenschap: Stress](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Als hulp lang op zich laat wachten
 
 - Laat de persoon zijn puffer opnieuw gebruiken volgens zijn voorschrift of behandelplan. Noteer wanneer.
 - Laat hem rechtop zitten, ook om te rusten. Steun rug en armen met kussens.
 - Geen puffer bij de hand: rust, een steunende houding, losse kleding en een plaats bij een open raam helpen het ademen.
-- Zonder stroom werken een vernevelaar en een zuurstofapparaat niet. Hoe je dat vooraf regelt, lees je in de gids Medicatie en zorg.
+- Zonder stroom werken een vernevelaar en een zuurstofapparaat niet. Hoe je dat vooraf regelt, lees je in [Medicatie en zorg in een noodsituatie](/app/gids/medicatie-en-zorg/).
 - Hou rook, sigaretten, stof en sterke geuren weg.
 - Kijk om de paar minuten of hij nog zinnen kan zeggen, welke kleur zijn lippen hebben en of hij helder blijft. Gaat dat achteruit, vervoer hem dan zittend naar medische hulp.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [Gezondheid en Wetenschap: Astma en COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Bel 112 als
 
@@ -119,12 +117,10 @@ Ga naar een arts bij een eerste aanval van benauwdheid, bij klachten die snel op
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Laat iemand bij de persoon blijven en blijf hem geruststellen.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Astma en COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Kortademigheid](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Valse kroep](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

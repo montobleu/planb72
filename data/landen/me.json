@@ -1,0 +1,120 @@
+{
+  "code": "ME",
+  "naam": {
+    "nl": "Montenegro",
+    "fr": "Monténégro",
+    "de": "Montenegro",
+    "en": "Montenegro"
+  },
+  "talen": [
+    "sr",
+    "bs",
+    "sq",
+    "hr"
+  ],
+  "bbox": [
+    18.43,
+    41.85,
+    20.36,
+    43.56
+  ],
+  "centrum": [
+    19.25,
+    42.75
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: alle hulpdiensten, ook bergredding",
+      "dringend": true,
+      "bron": "https://ekip.me/media/documents/1676028022_Saopstenje_dan_112_feb_2023_(003).PDF"
+    },
+    {
+      "nummer": "122",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://ekip.me/media/documents/1676028022_Saopstenje_dan_112_feb_2023_(003).PDF"
+    },
+    {
+      "nummer": "123",
+      "wat": "Brandweer en redding",
+      "dringend": true,
+      "bron": "https://ekip.me/media/documents/1676028022_Saopstenje_dan_112_feb_2023_(003).PDF"
+    },
+    {
+      "nummer": "124",
+      "wat": "Ambulance (medische spoedhulp)",
+      "dringend": true,
+      "bron": "https://ekip.me/media/documents/1676028022_Saopstenje_dan_112_feb_2023_(003).PDF"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen",
+      "dringend": false,
+      "bron": "https://www.unicef.org/montenegro/en/stories/sos-helplines-parents-and-children-essential-services-preventing-suicides"
+    },
+    {
+      "nummer": "080 888 888",
+      "wat": "Hulplijn voor ouders",
+      "dringend": false,
+      "bron": "https://www.unicef.org/montenegro/en/stories/sos-helplines-parents-and-children-essential-services-preventing-suicides"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio Crne Gore",
+      "soort": "radio en tv",
+      "wat": "Publieke radio (eerste programma). FM onder meer: Podgorica 95,5, Lovćen 94,9, Bjelasica 92,1, Durmitor 96,1, Nikšić 88,0, Bar 99,8. Bij een sirene volgt hier de uitleg over het gevaar.",
+      "voorbereiden": "Noteer de frequentie voor jouw streek en hou een radio op batterijen klaar.",
+      "url": "https://aemcg.org/wp-content/uploads/2018/05/02-2079-Izmjena-odobrenja-Radio-CG-Prvi-program-22.11.2023.pdf",
+      "bron": "https://aemcg.org/wp-content/uploads/2018/05/02-2079-Izmjena-odobrenja-Radio-CG-Prvi-program-22.11.2023.pdf"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Onmiddellijk gevaar: golvende toon van 60 seconden. Gevaar voorbij: gelijkmatige toon van 60 seconden. Test: elke eerste woensdag van de maand om 12.00 uur met de gelijkmatige toon.",
+      "voorbereiden": "Leer de twee tonen. Bij de golvende toon: zet tv of radio aan.",
+      "url": "http://faolex.fao.org/docs/pdf/mne202516.pdf",
+      "bron": "http://faolex.fao.org/docs/pdf/mne202516.pdf"
+    },
+    {
+      "naam": "Sms en mobiele waarschuwingen",
+      "soort": "alarmering op de telefoon",
+      "wat": "Een modern waarschuwingssysteem via cell broadcast is in 2026 onderzocht maar nog niet in gebruik. Reken niet op een alarm op je telefoon.",
+      "voorbereiden": "Vertrouw op sirenes, radio en tv en spreek met buren af dat jullie elkaar waarschuwen.",
+      "url": "https://ekip.me/media/documents/1770112967_Saop%C5%A1tenje%20PWS%20270126%20Ver3%20(3).pdf",
+      "bron": "https://ekip.me/media/documents/1770112967_Saop%C5%A1tenje%20PWS%20270126%20Ver3%20(3).pdf"
+    },
+    {
+      "naam": "Weerdienst (ZHMS)",
+      "soort": "officiële website",
+      "wat": "Officiële weerberichten en waarschuwingen.",
+      "voorbereiden": "Bewaar meteo.co.me als bladwijzer en kijk bij dreigend noodweer.",
+      "url": "https://www.meteo.co.me",
+      "bron": "https://www.meteo.co.me"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Bij het sirenesignaal voor onmiddellijk gevaar: zet tv of radio aan, luister naar de melding over het soort gevaar en volg de maatregelen.",
+    "bron": "http://faolex.fao.org/docs/pdf/mne202516.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Montenegro heeft geen kerncentrale en er ligt er geen binnen 100 km van de grens. Publiek advies speciaal voor een kernongeval is niet gevonden.",
+    "coordinaten_status": "geen locaties opgenomen",
+    "sites": [],
+    "zones_bron": "http://faolex.fao.org/docs/pdf/mne202516.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over een netwerk van openbare schuilplaatsen is geen officiële informatie gevonden. Bij bosbrand vlak bij huis: blijf alleen binnen als je niet zeker veilig weg kunt. Haal iedereen en de huisdieren binnen, sluit ramen en deuren en stop openingen dicht met natte doeken.",
+    "bron": "https://www.osce.org/files/f/documents/6/0/282436.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://www.osce.org/files/f/documents/6/0/282436.pdf"
+  }
+}

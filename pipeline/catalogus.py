@@ -37,13 +37,25 @@ UIT = os.path.join(DATA, "catalogus.json")
 TALEN = ["nl", "fr", "de", "en"]
 
 # Landgrenzen (over land of een korte brug). Alleen landen die PlanB72 heeft, tellen mee.
-BUREN = {
-    "be": ["nl", "lu", "fr", "de"],
-    "nl": ["be", "de"],
-    "lu": ["be", "fr", "de"],
-    "fr": ["be", "lu", "de", "ch", "it", "es", "ad", "mc"],
-    "de": ["nl", "be", "lu", "fr", "dk", "pl", "cz", "at", "ch"],
-}
+BUREN = {k: v.split() for k, v in {
+    "be": "nl lu fr de", "nl": "be de", "lu": "be fr de", "fr": "be lu de ch it es ad mc", "de": "nl be lu fr dk pl cz at ch",
+    "gb": "ie fr", "ie": "gb", "is": "", "fo": "", "no": "se fi ru", "se": "no fi dk", "fi": "se no ru", "dk": "de se",
+    "es": "pt fr ad gi ma", "pt": "es", "it": "fr ch at si sm va", "mt": "", "ad": "fr es", "mc": "fr", "sm": "it", "va": "it", "gi": "es",
+    "ch": "fr de at li it", "at": "de cz sk hu si it ch li", "li": "ch at", "cz": "de pl sk at", "sk": "cz pl ua hu at",
+    "hu": "sk ua ro rs hr si at", "si": "it at hu hr", "pl": "de cz sk ua by lt ru", "lt": "lv by pl ru", "lv": "ee ru by lt", "ee": "lv ru",
+    "ua": "pl sk hu ro md ru by", "by": "lv lt pl ua ru", "md": "ro ua", "ru": "no fi ee lv by ua ge az kz lt pl",
+    "hr": "si hu rs ba me", "ba": "hr rs me", "rs": "hu ro bg mk xk me ba hr", "me": "hr ba rs xk al", "xk": "rs mk al me", "mk": "xk rs bg gr al",
+    "al": "me xk mk gr", "gr": "al mk bg tr", "bg": "ro rs mk gr tr", "ro": "ua md bg rs hu", "cy": "", "tr": "gr bg ge am az",
+    "ge": "ru tr am az", "am": "ge az tr", "az": "ru ge am tr", "kz": "ru", "ma": "es dz", "dz": "ma tn", "tn": "dz",
+}.items()}
+# Landen die aan Europa grenzen (Cyprus is lid van de EU en telt als Europa).
+RAND = {"tr", "ge", "am", "az", "kz", "ma", "dz", "tn"}
+# Wikipedia uit data/bibliotheek.json: omvang in de keuzehulp -> (omvang, beeld) van het naslagwerk.
+WIKI = {"kort": ("top", "mini"), "uitgebreid": ("top", "nopic"), "volledig": ("alles", "nopic")}
+
+
+# Waar de bestanden nu staan. Wordt https://planb72.org zodra dat domein gekoppeld is.
+BRON = "https://planb72.bram-664.workers.dev"
 
 
 def lees(pad):
@@ -180,6 +192,8 @@ def lagenblok(code):
             "bytes": os.path.getsize(pad),
             "sha256": sha256(pad),
         })
+    # Landen buiten de repository: de lagen staan in R2, de lijst staat in meta.json (lagen_europa.py).
+    bestanden += [b for b in meta.get("bestanden", []) if b["pad"] not in {x["pad"] for x in bestanden}]
     return {
         "id": f"lagen-{code}",
         "soort": "lagen",
@@ -193,6 +207,26 @@ def lagenblok(code):
         "bestanden": bestanden,
         "vereist": [],
     }
+
+
+def naslagblokken():
+    blokken = []
+    pakketten = lees(os.path.join(ROOT, "data", "bibliotheek.json"))
+    for taal in TALEN:
+        for omvang, (welke, beeld) in WIKI.items():
+            p = next((p for p in pakketten["pakketten"] if p["soort"] == "wikipedia" and p["taal"] == taal
+                      and p["omvang"] == welke and p["beeld"] == beeld), None)
+            if not p:
+                continue
+            bestand = {"id": p["id"], "pad": f"/data/zim/{p['bestand']}", "bytes": p["bytes"], "sha256": p["sha256"]}
+            if p.get("extern"):
+                bestand["url"] = f"{pakketten['bron']}{p['map']}/{p['bestand']}"
+            blokken.append({
+                "id": f"wikipedia-{taal}-{omvang}", "soort": "naslag", "niveau": "overzicht", "taal": taal, "omvang": omvang,
+                "naam": "Wikipedia", "omschrijving": p["naam"], "bytes": p["bytes"], "versie": p["datum"], "zak": False,
+                **({"extern": True} if p.get("extern") else {}), "bestanden": [bestand], "vereist": [],
+            })
+    return blokken
 
 
 def taalgrootte(taal, vorige):
@@ -214,12 +248,15 @@ def maak(vorige_blokken):
     codes = [l["code"] for l in landen]
     for l in landen:
         l["buren"] = [b for b in BUREN.get(l["code"], []) if b in codes]
+        if l["code"] in RAND:
+            l["rand"] = True
 
     landnamen = {l["code"]: l["naam"]["nl"] for l in landen}
     blokken = kaartblokken(kaarten, landnamen)
     blokken += routeblokken(routes, landnamen, {b["id"] for b in blokken})
     blokken += rasterblokken(kaarten, landnamen, {b["id"] for b in blokken})
     blokken += [lagenblok(c) for c in codes if os.path.exists(os.path.join(DATA, c, "meta.json"))]
+    blokken += naslagblokken()
     # De inhoud per taal zit in de app zelf (offline kern); hier alleen ter informatie en
     # om talen die je niet nodig hebt van het toestel te kunnen halen.
     for taal in TALEN:
@@ -246,7 +283,7 @@ def maak(vorige_blokken):
     return {
         "formaat": "planb72-catalogus",
         "versie": 1,
-        "bron": "https://planb72.org",
+        "bron": BRON,
         "bronnen": {"kaarten": kaarten.get("bijgewerkt"), "routes": routes.get("bijgewerkt")},
         "landen": landen,
         "talen": TALEN,

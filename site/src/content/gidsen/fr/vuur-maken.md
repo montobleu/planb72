@@ -22,7 +22,6 @@ origineel_datum: "2026-12-26"
 
 Un feu demande du temps, du bois et de l'attention, et il peut devenir un incendie. N'en faites un que s'il résout un problème : vous réchauffer, faire bouillir de l'eau, sécher des vêtements ou être vu. Des vêtements secs, une protection contre le vent et la pluie et une isolation du sol aident souvent plus vite. Voyez [Survivre dans la nature](/fr/app/gids/buiten-overleven/).
 
-- **Règles.** En Flandre, le feu est interdit dans les forêts et les réserves naturelles, et des distances s'appliquent aussi à proximité. Il vous faut l'accord du propriétaire. Les distances et les codes de danger d'incendie figurent dans [Survivre dans la nature](/fr/app/gids/buiten-overleven/). Ailleurs, renseignez-vous toujours d'abord sur ce qui s'applique.
 - **Sécheresse et vent.** Par longue sécheresse ou vent fort, ne faites pas de feu ouvert, même là où c'est normalement permis.
 - **Jamais à l'intérieur.** Ne faites pas de feu ouvert et n'utilisez ni barbecue ni charbon de bois dans une maison, un garage, une tente, une voiture ou une hutte fermée. Le monoxyde de carbone ne se voit pas et ne se sent pas, et il peut vous faire perdre connaissance sans avertissement. Mal de tête, somnolence ou nausée près d'un feu : sortez immédiatement. Voyez [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
 

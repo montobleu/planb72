@@ -1,0 +1,129 @@
+{
+  "code": "NO",
+  "naam": {
+    "nl": "Noorwegen",
+    "fr": "Norvège",
+    "de": "Norwegen",
+    "en": "Norway"
+  },
+  "talen": [
+    "no"
+  ],
+  "bbox": [
+    4.5,
+    57.9,
+    31.2,
+    71.2
+  ],
+  "centrum": [
+    10.5,
+    61.5
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "113",
+      "wat": "Ambulance: acuut en levensgevaar",
+      "dringend": true,
+      "bron": "https://www.oslo.kommune.no/english/self-preparedness/alerts-information-and-evacuation/"
+    },
+    {
+      "nummer": "110",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.oslo.kommune.no/english/self-preparedness/alerts-information-and-evacuation/"
+    },
+    {
+      "nummer": "112",
+      "wat": "Politie, bij spoed",
+      "dringend": true,
+      "bron": "https://www.oslo.kommune.no/english/self-preparedness/alerts-information-and-evacuation/"
+    },
+    {
+      "nummer": "116117",
+      "wat": "Dokterswacht (legevakt), dag en nacht, als de huisarts niet bereikbaar is",
+      "dringend": false,
+      "bron": "https://www.helsenorge.no/hjelpetilbud-i-kommunene/legevakt"
+    },
+    {
+      "nummer": "22 59 13 00",
+      "wat": "Antigifcentrum, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.helsenorge.no/en/poison-information/"
+    },
+    {
+      "nummer": "02800",
+      "wat": "Politie, niet dringend",
+      "dringend": false,
+      "bron": "https://www.oslo.kommune.no/english/welcome-to-oslo/daily-life-in-oslo/emergency-services/"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Mental Helse: praten bij psychische nood of zelfmoordgedachten, dag en nacht",
+      "dringend": false,
+      "bron": "https://mentalhelse.no/fa-hjelp/hjelpetelefonen/"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Alarmtelefoon voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.116111.no/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes (tyfonen)",
+      "soort": "signaal",
+      "wat": "Drie reeksen met 1 minuut ertussen: belangrijk bericht, zoek informatie (radio). Korte stoten ongeveer 1 minuut: gevaar voor aanval, zoek dekking. Aanhoudend een halve minuut: gevaar voorbij.",
+      "voorbereiden": "Leer de signalen. Test op de tweede woensdag van januari en juni om 12 uur.",
+      "url": "https://www.dsb.no/sikkerhverdag/egenberedskap/dette-betyr-flyalarmen/",
+      "bron": "https://www.dsb.no/sikkerhverdag/egenberedskap/dette-betyr-flyalarmen/"
+    },
+    {
+      "naam": "NRK P1",
+      "soort": "radio en tv",
+      "wat": "De noodzender: blijft berichten geven, ook als andere media en websites uitvallen. Noorwegen zendt digitaal (DAB).",
+      "voorbereiden": "Houd een DAB-radio op batterijen klaar; de autoradio in nieuwere auto's kan ook.",
+      "url": "https://www.dsb.no/sikkerhverdag/egenberedskap/varsling-i-kriser/",
+      "bron": "https://www.dsb.no/sikkerhverdag/egenberedskap/varsling-i-kriser/"
+    },
+    {
+      "naam": "Nødvarsel",
+      "soort": "alarmering op de telefoon",
+      "wat": "Noodbericht naar alle telefoons in een gebied; de meeste nieuwere mobieltjes ontvangen het.",
+      "voorbereiden": "Niets te installeren. Houd je telefoon opgeladen.",
+      "url": "https://www.nodvarsel.no/en/",
+      "bron": "https://www.nodvarsel.no/en/"
+    },
+    {
+      "naam": "DSB Sikkerhverdag",
+      "soort": "officiële website",
+      "wat": "Advies van de civiele bescherming: voorraad, water, warmte, schuilen.",
+      "voorbereiden": "Lees de pagina en bewaar wat je nodig hebt op papier.",
+      "url": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
+      "bron": "https://www.dsb.no/sikkerhverdag/egenberedskap/verdt-a-vite-om-tilfluktsrom/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen als de overheid dat zegt, meestal kort en niet langer dan 48 uur. Volg radio, tv en internet. Neem jodiumtabletten alleen op advies van de overheid.",
+    "bron": "https://www.dsa.no/en/preparedness/what-can-i-do",
+    "uitbreidingszone_km": null,
+    "opmerking": "Noorwegen heeft geen kerncentrales. De onderzoeksreactoren in Halden en Kjeller zijn gesloten en worden voorbereid op ontmanteling. Er zijn geen vaste zones in km bekend.",
+    "coordinaten_status": "geen locaties",
+    "sites": [],
+    "zones_bron": "https://www.dsa.no/en/nuclear-safety-and-nuclear-power"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Noorwegen heeft ongeveer 20.000 schuilkelders voor ongeveer 2,5 miljoen mensen, vooral in steden; niet elke gemeente heeft er. Openbare zijn buiten aangeduid met een bord, vaak bij sporthallen, openbare gebouwen of parkeergarages. Gebruik ze als de overheid het zegt. Is er geen in de buurt: kelder of binnenruimte zonder ramen.",
+    "bron": "https://www.dsb.no/sikkerhverdag/egenberedskap/verdt-a-vite-om-tilfluktsrom/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Ongeveer 20 liter drinkwater per persoon voor een week",
+    "water_status": "Officieel advies van DSB: genoeg voor een week",
+    "advies_uren": 168,
+    "advies_bron": "https://www.dsb.no/en/Safe-everyday-life/Self-preparedness/emergency-water/"
+  }
+}

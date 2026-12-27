@@ -1,9 +1,9 @@
 ---
 titel: Elektrocutie en elektriciteitsongevallen
 volgorde: 13
-kort: "Raak niemand aan die nog contact heeft met de stroom. Schakel eerst de stroom uit. Bij hoogspanning: blijf minstens 10 meter weg en bel 112 of laat hulp halen."
+kort: "Raak niemand aan die nog contact heeft met de stroom. Schakel eerst de stroom uit. Hoogspanning of kabel op de grond: blijf minstens 10 meter weg."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij een ongeval met elektriciteit"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval
@@ -21,12 +21,7 @@ bronnen:
 
 ## Herkennen
 
-Begrippen:
-
-- Elektrisering: contact met een schadelijke elektrische stroom.
-- Elektrocutie: een elektrisering die tot een hartstilstand leidt.
-- Laagspanning: wisselspanning onder 1000 volt, zoals de huishoudelijke installatie van 230 volt. De stroom gaat door het lichaam.
-- Hoogspanning: bijvoorbeeld een hoogspanningsmast of de bovenleiding van de trein. De stroom gaat vooral over het lichaam. Het slachtoffer kan weggeslingerd worden en heeft altijd ernstige letsels.
+Hoogspanning is een hoogspanningsmast of de bovenleiding van de trein. Laagspanning is de installatie in huis, 230 volt.
 
 Bij laagspanning kan het slachtoffer:
 
@@ -81,9 +76,9 @@ Hoogspanning:
 
 ### Stap 4: verleen verdere eerste hulp
 
-1. Ademt het slachtoffer niet normaal: start reanimatie met 30 borstcompressies (5 tot 6 cm diep, 100 tot 120 per minuut) en 2 beademingen. Laat iemand een AED halen en volg de instructies van de AED (zie onderwerp 2).
-2. Ademt het normaal maar reageert het niet: leg het in stabiele zijligging en blijf bewustzijn en ademhaling controleren (zie onderwerp 5).
-3. Verleen eerste hulp volgens de letsels. Koel brandwonden met stromend water, minstens 10 en liefst 20 minuten, en dek ze af (zie onderwerp 7).
+1. Ademt het slachtoffer niet normaal: start reanimatie met 30 borstcompressies (5 tot 6 cm diep, 100 tot 120 per minuut) en 2 beademingen. Laat iemand een AED halen en volg de instructies van de AED (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
+2. Ademt het normaal maar reageert het niet: leg het in stabiele zijligging en blijf bewustzijn en ademhaling controleren (zie [Stabiele zijligging](/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+3. Verleen eerste hulp volgens de letsels. Koel brandwonden met stromend water, minstens 10 en liefst 20 minuten, en dek ze af (zie [Brandwonden](/app/eerste-hulp/07-brandwonden/)).
 4. Werd het slachtoffer door hoogspanning weggeslingerd, ga dan uit van ernstige letsels.
 
 Bron: [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Rode Kruis-Vlaanderen: Eerste hulp bij elektriciteitsongevallen](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
@@ -94,8 +89,9 @@ Bron: [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheiden
 - Reanimatie alleen brengt het hart zelden opnieuw op gang. Laat iemand een AED zoeken en ga intussen door met reanimeren. Wissel met andere helpers om de 1 tot 2 minuten.
 - Elektriciteit kan inwendige letsels geven die je niet ziet, en klachten kunnen later optreden. Volg bewustzijn en ademhaling daarom ook op als het slachtoffer zich goed voelt.
 - Let de volgende dagen op tekens van bloedklonters in de benen: zwelling, pijn, een verkleurde huid en opgezette aders. Zoek dan medische hulp.
-- Verzorg brandwonden zoals in onderwerp 7. Heb je weinig water, giet het dan over de wonde in een kom en hergebruik het. Let op tekens van infectie: warmte of pijn rond de brandwonde of koorts.
+- Verzorg brandwonden zoals in [Brandwonden](/app/eerste-hulp/07-brandwonden/). Heb je weinig water, giet het dan over de wonde in een kom en hergebruik het. Let op tekens van infectie: warmte of pijn rond de brandwonde of koorts.
 - Voelde het slachtoffer zich na een ongeval met laagspanning even "raar", laat het dan door een arts onderzoeken zodra dat kan, ook als het niet ernstig lijkt.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
@@ -112,10 +108,9 @@ Raadpleeg een arts na een ongeval met laagspanning als het slachtoffer zegt dat 
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Vraag andere omstanders om het gevaar te bewaken: bij hoogspanning houden ze iedereen op minstens 10 meter.
-- Laat iemand een AED halen. Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Laat iemand een AED halen. Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet).
 
 Bron: [Gezondheid en Wetenschap: Elektriciteitsongeval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-elektriciteitsongeval) · [Gezondheid en Wetenschap: Brandwonden](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-brandwonden) · [Rode Kruis-Vlaanderen: Eerste hulp bij elektriciteitsongevallen](https://www.rodekruis.be/storage/main/2026-affiche-elektriciteitsongevallen.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

@@ -1,0 +1,146 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "192": "Police",
+      "193": "Pompiers et secours",
+      "194": "Ambulance",
+      "112": "Numéro d'urgence européen, renvoyé vers un centre d'appel. Le système 112 est encore en construction : appelez de préférence directement le 192, 193 ou 194.",
+      "1985": "Centre d'information et d'alerte",
+      "011 3608 440": "Toxicologie de l'Académie de médecine militaire (à partir de 14 ans)",
+      "0800 309 309": "Ligne de prévention du suicide (choix 1), jour et nuit",
+      "116 111": "Ligne pour les enfants (NADEL)"
+    },
+    "kanalen": {
+      "Sms-waarschuwing (MUP)": {
+        "naam": "Alerte SMS (ministère de l’Intérieur)",
+        "soort": "alerte sur le téléphone",
+        "wat": "Depuis 2024, le service des situations d'urgence envoie des SMS en cas de danger imminent aux personnes présentes dans le district ou la commune menacée.",
+        "voorbereiden": "Lisez ces SMS tout de suite et prévenez les voisins sans téléphone."
+      },
+      "Radio Beograd 1 (RTS)": {
+        "soort": "radio et télévision",
+        "wat": "Service public. En cas d'urgence, les consignes passent par la radio et la télévision. FM depuis l'Avala près de Belgrade : 95,3.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre région."
+      },
+      "Sector voor noodsituaties (MUP)": {
+        "naam": "Secteur des situations d’urgence",
+        "soort": "site officiel",
+        "wat": "Conseils par type de catastrophe et guide familial du ministère de l'Intérieur.",
+        "voorbereiden": "Téléchargez le guide familial et gardez-le sur papier."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez immédiatement. Laissez les vêtements de dessus dehors si vous êtes resté longtemps à l'extérieur. Fermez portes et fenêtres, coupez la ventilation, bouchez les fentes et restez à l'intérieur jusqu'à nouvel avis, comptez 24 heures. Écoutez la radio ou la télévision.",
+      "opmerking": "La Serbie n'a pas de centrale nucléaire. À Vinča, près de Belgrade, se trouvent un réacteur de recherche arrêté et un stockage de déchets radioactifs. Paks (Hongrie) et Kozloduy (Bulgarie) sont à environ 100 km ou moins de la frontière.",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche",
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "La Serbie dispose d'abris publics et d'immeubles : la société publique des abris en gère 1442 dans 48 communes. Repérez le plus proche. Si vous ne pouvez pas y aller, abritez-vous chez vous."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "192": "Polizei",
+      "193": "Feuerwehr und Rettung",
+      "194": "Rettungsdienst",
+      "112": "Europäischer Notruf, wird an eine Leitstelle weitergeleitet. Das 112-System ist noch im Aufbau: Wählen Sie lieber direkt 192, 193 oder 194.",
+      "1985": "Melde- und Alarmzentrale",
+      "011 3608 440": "Toxikologie der Militärmedizinischen Akademie (ab 14 Jahren)",
+      "0800 309 309": "Telefon zur Suizidprävention (Wahl 1), Tag und Nacht",
+      "116 111": "Kindertelefon (NADEL)"
+    },
+    "kanalen": {
+      "Sms-waarschuwing (MUP)": {
+        "naam": "SMS-Warnung (Innenministerium)",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Seit 2024 verschickt der Katastrophenschutz bei unmittelbarer Gefahr SMS an alle im bedrohten Bezirk oder in der Gemeinde.",
+        "voorbereiden": "Lesen Sie solche SMS sofort und warnen Sie Nachbarn ohne Telefon."
+      },
+      "Radio Beograd 1 (RTS)": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentlich-rechtlicher Sender. Im Notfall kommen Anweisungen über Radio und Fernsehen. UKW vom Avala bei Belgrad: 95,3.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz Ihrer Region."
+      },
+      "Sector voor noodsituaties (MUP)": {
+        "naam": "Abteilung für Notsituationen",
+        "soort": "offizielle Website",
+        "wat": "Ratschläge je Katastrophenart und das Familienhandbuch des Innenministeriums.",
+        "voorbereiden": "Laden Sie das Familienhandbuch herunter und bewahren Sie es auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort ins Haus. Lassen Sie die Oberbekleidung draußen, wenn Sie lange draußen waren. Schließen Sie Fenster und Türen, schalten Sie die Lüftung aus, dichten Sie Ritzen ab und bleiben Sie bis auf Weiteres drinnen, rechnen Sie mit 24 Stunden. Hören Sie Radio oder sehen Sie fern.",
+      "opmerking": "Serbien hat kein Kernkraftwerk. In Vinča bei Belgrad stehen ein stillgelegter Forschungsreaktor und ein Lager für radioaktiven Abfall. Paks (Ungarn) und Kozloduy (Bulgarien) liegen etwa 100 km oder weniger von der Grenze entfernt.",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor",
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Serbien hat öffentliche Schutzräume und Schutzräume in Wohnblocks: Die staatliche Schutzraumgesellschaft verwaltet 1442 davon in 48 Gemeinden. Finden Sie den nächsten heraus. Können Sie nicht hin, suchen Sie zu Hause Schutz."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "192": "Police",
+      "193": "Fire and rescue service",
+      "194": "Ambulance",
+      "112": "European emergency number, routed to a call centre. The 112 system is still being built: preferably call 192, 193 or 194 directly.",
+      "1985": "Information and alerting centre",
+      "011 3608 440": "Toxicology at the Military Medical Academy (age 14 and over)",
+      "0800 309 309": "Suicide prevention line (option 1), day and night",
+      "116 111": "Child helpline (NADEL)"
+    },
+    "kanalen": {
+      "Sms-waarschuwing (MUP)": {
+        "naam": "SMS alert (Interior Ministry)",
+        "soort": "alerts on your phone",
+        "wat": "Since 2024 the emergency service sends text messages in immediate danger to people in the threatened district or municipality.",
+        "voorbereiden": "Read such messages at once and warn neighbours without a phone."
+      },
+      "Radio Beograd 1 (RTS)": {
+        "soort": "radio and TV",
+        "wat": "Public broadcaster. In an emergency, instructions come through radio and TV. FM from Avala near Belgrade: 95.3.",
+        "voorbereiden": "Keep a battery radio ready and write down the frequency for your area."
+      },
+      "Sector voor noodsituaties (MUP)": {
+        "naam": "Emergency Situations Sector",
+        "soort": "official website",
+        "wat": "Advice per type of disaster and the Interior Ministry's family manual.",
+        "voorbereiden": "Download the family manual and keep it on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get indoors immediately. Leave outer clothing outside if you were out for long. Close windows and doors, switch off ventilation, seal gaps and stay inside until told otherwise, expect 24 hours. Listen to the radio or TV.",
+      "opmerking": "Serbia has no nuclear power plant. At Vinča near Belgrade there is a shut-down research reactor and a radioactive waste store. Paks (Hungary) and Kozloduy (Bulgaria) are about 100 km or less from the border.",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor",
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "Serbia has public and apartment-block shelters: the state shelter company manages 1442 of them in 48 municipalities. Find out where the nearest one is. If you cannot get there, shelter at home."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

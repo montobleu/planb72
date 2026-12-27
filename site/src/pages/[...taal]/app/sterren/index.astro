@@ -75,7 +75,7 @@ const t = STERREN_T[taal], uur = { nl: 'u', fr: 'h', de: 'Std.', en: 'h' }[taal]
   /* Nachtscherm: alles in zwart en rood. De laag laat alleen het rode licht door; de tekst wordt eerst wit gemaakt zodat ze leesbaar blijft. */
   html.nacht {
     color-scheme: only dark;
-    --bg: #000; --bg-2: #000; --bg-3: #1a1a1a; --kopband: #000; --tekst: #fff; --tekst-2: #e6e6e6; --link: #fff; --merk: #fff; --merk-tekst: #000;
+    --bg: #000; --bg-2: #000; --bg-3: #1a1a1a; --tekst: #fff; --tekst-2: #e6e6e6; --link: #fff; --merk: #fff; --merk-tekst: #000;
     --rand: #555; --rand-sterk: #bbb; --gevaar: #fff; --waarschuwing: #fff; --info: #fff; --ok: #fff; --waarschuwing-bg: #000; --info-bg: #000; --gevaar-bg: #000;
     --r-nood: #fff; --r-kaart: #fff; --r-voorbereiden: #fff; --r-hulp: #fff; --r-naslag: #fff;
     background: #000;
@@ -100,7 +100,7 @@ const t = STERREN_T[taal], uur = { nl: 'u', fr: 'h', de: 'Std.', en: 'h' }[taal]
   const streek = (az: number) => t.streken[Math.round(rond(az) / 45) % 8];
 
   function tekst(s: string, x: number, y: number, kleur: string, vakken: number[][], verplicht = false, px = 12) {
-    c.font = `600 ${px}px Plex, system-ui, sans-serif`;
+    c.font = `600 ${px}px system-ui, sans-serif`;
     const b = c.measureText(s).width / 2 + 3;
     // Binnen de cirkel houden: de naam schuift naar het midden als ze over de rand zou vallen.
     const m = canvas.clientWidth / 2, koorde = Math.sqrt(Math.max(0, (m - 26) ** 2 - (Math.abs(y - m) + px / 2) ** 2));
@@ -185,7 +185,7 @@ const t = STERREN_T[taal], uur = { nl: 'u', fr: 'h', de: 'Std.', en: 'h' }[taal]
     c.strokeStyle = '#8b9bb0'; c.lineWidth = 2; c.beginPath(); c.arc(m, m, R, 0, 7); c.stroke();
     letters.forEach((l, i) => {
       const [x, y] = xy(opRand(i * 45, kijk, 1 + 12 / R));
-      c.font = `700 ${i % 2 ? 11 : 16}px Plex, system-ui, sans-serif`;
+      c.font = `700 ${i % 2 ? 11 : 16}px system-ui, sans-serif`;
       c.fillStyle = i === 0 ? '#ffd257' : '#e8edf2';
       c.fillText(l, x, y);
     });

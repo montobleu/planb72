@@ -1,0 +1,174 @@
+{
+  "_uitleg": "Vertalingen van de teksten in data/landen/lu.json. Sleutels: noodnummers op nummer, kanalen op naam, nucleaire sites op soort. Getallen en nummers blijven gelijk aan het origineel (pipeline/controleer_inhoud.py). Status: automatisch vertaald, nog niet nagelezen.",
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Pompiers et ambulance (CGDIS). Gratuit, jour et nuit.",
+      "113": "Police (Police grand-ducale). Numéro d'urgence gratuit en cas de détresse, de danger ou de menace.",
+      "8002 5500": "Centre antipoisons. Le Centre antipoisons de Bruxelles traite les intoxications au Luxembourg.",
+      "8002 7788": "Numéro vert gratuit des autorités. Peut être activé en cas de crise.",
+      "454 545": "SOS Détresse : soutien psychologique par téléphone",
+      "116 111": "Kanner-Jugendtelefon : aide pour les enfants et les jeunes",
+      "116 000": "Enfants disparus"
+    },
+    "kanalen": {
+      "LU-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Système d'alerte national des autorités. Envoie des messages par diffusion cellulaire (cell broadcast) et par SMS à tous les téléphones portables de la zone touchée, sans inscription. Tous les messages figurent aussi dans l'application et sur lu-alert.lu. Les autorités ne demandent jamais de données personnelles et un message ne contient normalement pas de liens.",
+        "voorbereiden": "Installez l'application gratuite LU-Alert. En cas de doute sur un message, vérifiez sur lu-alert.lu si l'alerte est active."
+      },
+      "infocrise.lu": {
+        "soort": "site officiel",
+        "wat": "Site officiel du gouvernement pour la communication de crise. En cas d'accident nucléaire, les autorités y annoncent, ainsi que par les médias, les mesures telles que la mise à l'abri et la prise de comprimés d'iode.",
+        "voorbereiden": "Enregistrez infocrise.lu et lu-alert.lu dans vos favoris. Lisez et conservez la brochure sur la conduite à tenir en cas d'alerte nucléaire."
+      },
+      "Radio: RTL en 100,7": {
+        "naam": "Radio : RTL et 100,7",
+        "soort": "radio et télévision",
+        "wat": "Selon les autorités, la radio est un moyen qui résiste bien aux pannes de courant et aux perturbations du réseau téléphonique. Pour l'information officielle, elles renvoient vers RTL et la radio 100,7.",
+        "voorbereiden": "Gardez à portée de main une radio à piles ou à manivelle (FM ou DAB+). L'autoradio convient aussi."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Les sirènes avertissent d'un danger grave ou imminent. Elles sont testées le premier lundi du mois à 12 heures. Le signal national d'alerte est un son montant et descendant : entrez le plus vite possible dans un bâtiment solide et fermé.",
+        "voorbereiden": "Apprenez la différence entre le test mensuel et le signal d'alerte."
+      },
+      "Groen nummer 8002 7788": {
+        "naam": "Numéro vert 8002 7788",
+        "soort": "téléphone",
+        "wat": "Numéro d'information gratuit que les autorités peuvent activer en cas de crise.",
+        "voorbereiden": "Enregistrez le 8002 7788 dans votre téléphone."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Le Luxembourg n'a pas d'installation nucléaire. Le plan d'urgence en cas d'accident nucléaire (PIU, 2014) vise Cattenom en France. La zone de planification primaire s'étend à moins de 15 km de Cattenom pour l'évacuation et à moins de 25 km pour la mise à l'abri et l'iode. Elle est divisée en trois secteurs d'alerte : Est, Centre et Ouest. La zone secondaire couvre le reste du pays. Là aussi, les autorités peuvent ordonner la mise à l'abri et l'iode, et c'est là que se trouvent les centres d'accueil en cas d'évacuation. C'est pourquoi il n'y a pas de zone d'extension en km : la zone secondaire est le pays entier. Des comprimés d'iode ont été distribués à titre préventif dans tout le pays. Si vous les avez perdus, demandez-en à la commune. Du côté français, un plan (PPI) de 20 km s'applique autour de Cattenom.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-11-17), centre du terrain",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Suivez LU-Alert et les médias. Mettez-vous à l'abri si les autorités le recommandent. Fermez les portes, les fenêtres et les volets et coupez la ventilation et la climatisation. Préparez vos comprimés d'iode et ne les prenez que sur instruction des autorités."
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n'a été trouvée sur les sites officiels. Le conseil officiel en cas d'accident nucléaire est la mise à l'abri : entrez temporairement dans la maison ou le bâtiment le plus proche. Fermez les portes, les fenêtres et les volets et, si possible, coupez le chauffage, la ventilation et la climatisation. Restez de préférence au rez-de-chaussée ou à la cave, dans une pièce sans fenêtres ou avec de petites fenêtres. La mise à l'abri ne dure en règle générale pas plus de 48 heures. Une voiture ou un bus ne protège pas suffisamment."
+    },
+    "voorraad": {
+      "water_bron": "Mon guide 72h d'autonomie (Ministère d'État / HCPN, octobre 2026) : au moins 3 litres par personne et par jour",
+      "water_status": "confirmé dans le guide officiel luxembourgeois"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Feuerwehr und Rettungsdienst (CGDIS). Kostenlos, Tag und Nacht.",
+      "113": "Polizei (Police grand-ducale). Kostenlose Notrufnummer bei Not, Gefahr oder Bedrohung.",
+      "8002 5500": "Giftnotruf. Das Antigiftzentrum in Brüssel betreut die Vergiftungsfälle in Luxemburg.",
+      "8002 7788": "Kostenlose grüne Nummer der Regierung. Kann in einer Krise aktiviert werden.",
+      "454 545": "SOS Détresse: psychologische Hilfe am Telefon",
+      "116 111": "Kanner-Jugendtelefon: Hilfe für Kinder und Jugendliche",
+      "116 000": "Vermisste Kinder"
+    },
+    "kanalen": {
+      "LU-Alert": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Nationales Warnsystem der Regierung. Sendet Meldungen per Cell Broadcast und SMS an jedes Mobiltelefon im betroffenen Gebiet, ohne Anmeldung. Alle Meldungen stehen auch in der App und auf lu-alert.lu. Die Behörden fragen nie nach persönlichen Daten, und eine Meldung enthält normalerweise keine Links.",
+        "voorbereiden": "Installieren Sie die kostenlose App LU-Alert. Wenn Sie an einer Meldung zweifeln, prüfen Sie auf lu-alert.lu, ob die Warnung aktiv ist."
+      },
+      "infocrise.lu": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Seite der Regierung für die Krisenkommunikation. Bei einem Atomunfall geben die Behörden hier und über die Medien die Maßnahmen bekannt, etwa Schutz suchen und die Einnahme von Jodtabletten.",
+        "voorbereiden": "Speichern Sie infocrise.lu und lu-alert.lu als Lesezeichen. Lesen und bewahren Sie die Broschüre zum Verhalten bei einem Atomalarm auf."
+      },
+      "Radio: RTL en 100,7": {
+        "naam": "Radio: RTL und 100,7",
+        "soort": "Radio und Fernsehen",
+        "wat": "Laut Behörden ist das Radio ein Kanal, der Stromausfällen und Störungen im Telefonnetz gut standhält. Für offizielle Informationen verweisen sie auf RTL und Radio 100,7.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterien oder Kurbel bereit (UKW oder DAB+). Das Autoradio geht auch."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Sirenen warnen bei großer oder drohender Gefahr. Sie werden am ersten Montag im Monat um 12 Uhr getestet. Das nationale Alarmsignal ist ein auf- und abschwellender Ton: Gehen Sie so schnell wie möglich in ein festes, geschlossenes Gebäude.",
+        "voorbereiden": "Lernen Sie den Unterschied zwischen dem monatlichen Test und dem Alarmsignal."
+      },
+      "Groen nummer 8002 7788": {
+        "naam": "Grüne Nummer 8002 7788",
+        "soort": "Telefon",
+        "wat": "Kostenlose Informationsnummer, die die Behörden in einer Krise aktivieren können.",
+        "voorbereiden": "Speichern Sie die 8002 7788 in Ihrem Telefon."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Luxemburg hat keine kerntechnische Anlage. Der Notfallplan für einen Atomunfall (PIU, 2014) ist auf Cattenom in Frankreich ausgerichtet. Die primäre Planungszone liegt innerhalb von 15 km um Cattenom für die Evakuierung und innerhalb von 25 km für Schutzsuche und Jod. Sie ist in drei Alarmsektoren eingeteilt: Ost, Zentrum und West. Die sekundäre Zone umfasst den Rest des Landes. Auch dort können die Behörden Schutzsuche und Jod anordnen, und dort liegen die Aufnahmezentren bei einer Evakuierung. Deshalb gibt es keine Erweiterungszone in km: Die sekundäre Zone ist das ganze Land. Jodtabletten wurden vorsorglich im ganzen Land verteilt. Wer sie verloren hat, erhält neue bei der Gemeinde. Auf französischer Seite gilt rund um Cattenom ein Plan (PPI) von 20 km.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-11-17), Mittelpunkt des Geländes",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Verfolgen Sie LU-Alert und die Medien. Suchen Sie Schutz, wenn die Behörden dazu raten. Schließen Sie Türen, Fenster und Rollläden und schalten Sie Lüftung und Klimaanlage aus. Legen Sie Ihre Jodtabletten bereit und nehmen Sie sie nur auf Anweisung der Behörden ein."
+    },
+    "schuilen": {
+      "advies": "Auf den offiziellen Seiten wurden keine Informationen über öffentliche Schutzräume gefunden. Der offizielle Rat bei einem Atomunfall ist, Schutz zu suchen: Gehen Sie vorübergehend in das nächstgelegene Haus oder Gebäude. Schließen Sie Türen, Fenster und Rollläden und schalten Sie Heizung, Lüftung und Klimaanlage möglichst aus. Bleiben Sie vorzugsweise im Erdgeschoss oder im Keller, in einem Raum ohne Fenster oder mit kleinen Fenstern. Die Schutzsuche dauert in der Regel nicht länger als 48 Stunden. Ein Auto oder Bus schützt nicht ausreichend."
+    },
+    "voorraad": {
+      "water_bron": "Mon guide 72h d'autonomie (Staatsministerium / HCPN, Oktober 2026): mindestens 3 Liter pro Person und Tag",
+      "water_status": "im offiziellen luxemburgischen Leitfaden bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Fire brigade and ambulance (CGDIS). Free, day and night.",
+      "113": "Police (Police grand-ducale). Free emergency number in case of distress, danger or threat.",
+      "8002 5500": "Poison centre. The Belgian Poison Centre in Brussels handles poisonings in Luxembourg.",
+      "8002 7788": "Free government hotline. Can be activated in a crisis.",
+      "454 545": "SOS Détresse: psychological support by telephone",
+      "116 111": "Kanner-Jugendtelefon: help for children and young people",
+      "116 000": "Missing children"
+    },
+    "kanalen": {
+      "LU-Alert": {
+        "soort": "phone alert",
+        "wat": "The government's national alert system. Sends messages by cell broadcast and text message to every mobile phone in the affected area, with no sign-up. All messages also appear in the app and on lu-alert.lu. The authorities never ask for personal data and a message normally contains no links.",
+        "voorbereiden": "Install the free LU-Alert app. If you doubt a message, check on lu-alert.lu whether the alert is active."
+      },
+      "infocrise.lu": {
+        "soort": "official website",
+        "wat": "The government's official crisis communication site. In a nuclear accident the authorities announce measures here and through the media, such as sheltering and taking iodine tablets.",
+        "voorbereiden": "Bookmark infocrise.lu and lu-alert.lu. Read and keep the brochure on what to do in a nuclear alert."
+      },
+      "Radio: RTL en 100,7": {
+        "naam": "Radio: RTL and 100.7",
+        "soort": "radio and television",
+        "wat": "According to the authorities, radio copes well with power cuts and telephone network disruption. For official information they refer to RTL and radio 100.7.",
+        "voorbereiden": "Keep a battery or wind-up radio ready (FM or DAB+). A car radio also works."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Sirens warn of major or imminent danger. They are tested at 12 noon on the first Monday of the month. The national alarm signal is a rising and falling tone: get into a solid, closed building as quickly as possible.",
+        "voorbereiden": "Learn the difference between the monthly test and the alarm signal."
+      },
+      "Groen nummer 8002 7788": {
+        "naam": "Hotline 8002 7788",
+        "soort": "telephone",
+        "wat": "Free information number that the authorities can activate in a crisis.",
+        "voorbereiden": "Save 8002 7788 in your phone."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Luxembourg has no nuclear installation. The emergency plan for a nuclear accident (PIU, 2014) is aimed at Cattenom in France. The primary planning zone lies within 15 km of Cattenom for evacuation and within 25 km for sheltering and iodine. It is divided into three alert sectors: East, Centre and West. The secondary zone covers the rest of the country. There too the authorities can order sheltering and iodine, and that is where the reception centres are in an evacuation. That is why there is no extension zone in km: the secondary zone is the whole country. Iodine tablets have been distributed as a precaution throughout the country. If you have lost them, ask your commune for more. On the French side, a 20 km plan (PPI) applies around Cattenom.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-11-17), centre of the site",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Follow LU-Alert and the media. Take shelter if the authorities advise it. Close doors, windows and shutters and switch off ventilation and air conditioning. Have your iodine tablets ready and only take them when the authorities tell you to."
+    },
+    "schuilen": {
+      "advies": "No information about public shelters was found on the official sites. The official advice in a nuclear accident is to shelter: go temporarily into the nearest house or building. Close doors, windows and shutters and, if possible, switch off heating, ventilation and air conditioning. Stay preferably on the ground floor or in the cellar, in a room with no windows or small ones. Sheltering generally lasts no longer than 48 hours. A car or bus does not protect well enough."
+    },
+    "voorraad": {
+      "water_bron": "Mon guide 72h d'autonomie (Ministry of State / HCPN, October 2026): at least 3 litres per person per day",
+      "water_status": "confirmed in the official Luxembourg guide"
+    }
+  }
+}

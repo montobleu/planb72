@@ -1,9 +1,9 @@
 ---
 titel: Verslikking
 volgorde: 4
-kort: "Kan iemand niet meer hoesten, praten of ademen: geef 5 rugslagen, dan 5 buikstoten (bij een baby 5 borststoten), en wissel af."
+kort: "Hoesten lukt nog: laat hoesten. Lukt het niet meer: 5 slagen tussen de schouderbladen, dan 5 buikstoten (baby en zwangere: borststoten). Herhaal."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij verslikking"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking
@@ -40,8 +40,6 @@ Ernstige verslikking: de luchtweg is (bijna) volledig geblokkeerd.
 - Hij grijpt met één of twee handen naar de keel en raakt in paniek.
 - Het hoofd kan rood of blauw verkleuren. Lippen, oren, vingers en tenen worden blauwachtig.
 - Het bewustzijn kan geleidelijk verdwijnen.
-
-Meer risico lopen: jonge kinderen, ouderen, mensen met een verminderd bewustzijn of met een aandoening die het slikken en hoesten verstoort (zoals na een beroerte, bij Parkinson, hersenverlamming of dementie), mensen onder invloed van alcohol of drugs en mensen met slechte tanden.
 
 Bron: [Gezondheid en Wetenschap: Verslikking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [VRT NWS: Rode Kruis over verstikking](https://www.vrt.be/vrtnws/nl/2026/09/23/rode-kruis-eerste-hulp-bij-iemand-die-stikt-heimlich/)
 
@@ -90,8 +88,8 @@ Bij een baby geef je borststoten, geen buikstoten.
 ### Als het slachtoffer bewusteloos wordt
 
 1. Leg het slachtoffer voorzichtig op de grond.
-2. Bel 112 of laat bellen als dat nog niet gebeurd is. Laat iemand een AED halen als er een in de buurt is. Lukt bellen niet, zie Bel 112 als en onderwerp 2.
-3. Start meteen met reanimeren, met borstcompressies en beademingen (zie onderwerp 2). De compressies verhogen de druk in de luchtweg en kunnen het voorwerp losmaken. Ga door, ook als het voorwerp niet loskomt, tot de hulpdiensten er zijn.
+2. Bel 112 of laat bellen als dat nog niet gebeurd is. Laat iemand een AED halen als er een in de buurt is. Lukt bellen niet, zie Bel 112 als en [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/).
+3. Start meteen met reanimeren, met borstcompressies en beademingen (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)). De compressies verhogen de druk in de luchtweg en kunnen het voorwerp losmaken. Ga door, ook als het voorwerp niet loskomt, tot de hulpdiensten er zijn.
 4. Bij een baby: geef beademingen en borstcompressies zoals bij reanimatie van een baby.
 5. Zie je het voorwerp in de mond, haal het er dan voorzichtig uit.
 
@@ -104,6 +102,7 @@ Bron: [Gezondheid en Wetenschap: Verslikking](https://www.gezondheidenwetenschap
 - Is het voorwerp los en ademt de persoon weer normaal, blijf dan bij hem en volg zijn ademhaling op. Na buikstoten kunnen er inwendige letsels zijn, en een stukje van het voorwerp kan in de longen zitten en later klachten geven.
 - Laat de persoon zo snel als het kan door een arts onderzoeken, ook als het probleem opgelost lijkt. Zo ga je na of het voorwerp of de handgrepen geen letsel veroorzaakten.
 - Let de volgende uren en dagen op aanhoudend hoesten, moeilijk slikken of het gevoel dat er nog iets in de keel zit. Dat zijn redenen om alsnog een arts te zien.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [Gezondheid en Wetenschap: Verslikking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking)
 
@@ -117,9 +116,8 @@ Ga ook naar een arts als het slachtoffer blijft hoesten, moeilijk kan slikken, h
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Verslikt een kind zich ernstig, blijf dan bij het kind en ga niet zelf weg om hulp te halen.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Verslikking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

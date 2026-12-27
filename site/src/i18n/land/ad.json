@@ -1,0 +1,155 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général et secours en montagne",
+      "110": "Police",
+      "116": "Service médical d’urgence (SUM)",
+      "118": "Pompiers"
+    },
+    "kanalen": {
+      "AD-ALERT": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Le système officiel d’alerte du gouvernement par cell broadcast sur tous les mobiles compatibles d’une zone, visiteurs compris. Ni application, ni inscription, ni internet.",
+        "voorbereiden": "Mettez votre téléphone à jour (Android 12 ou plus, iOS 27 ou plus) et vérifiez que les alertes sont activées. Lisez tout le message et suivez-le.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert"
+      },
+      "Radio en tv (RTVA)": {
+        "naam": "Radio et télévision (RTVA)",
+        "soort": "radio et télévision",
+        "wat": "Le service public d’Andorre. Le gouvernement demande de s’informer en cas d’urgence par les canaux officiels, la télévision et la radio.",
+        "voorbereiden": "Gardez une radio à piles. Pendant une urgence, n’appelez qu’en cas de nécessité pour ne pas saturer les lignes.",
+        "url": "https://www.andorradifusio.ad",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      },
+      "Protecció Civil (govern.ad)": {
+        "naam": "Protection civile (govern.ad)",
+        "soort": "site officiel",
+        "wat": "Pages officielles sur les risques et l’autoprotection à la maison, à l’école et en voiture.",
+        "voorbereiden": "Préparez un sac d’urgence pour toute la famille à la maison et un dans la voiture.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Aucun conseil officiel propre aux accidents nucléaires n’a été trouvé. Restez calme, suivez les autorités et informez-vous par les canaux officiels, la télévision et la radio.",
+      "opmerking": "Aucune centrale nucléaire en Andorre ni à moins de 100 km. Il n’y a donc pas de zones.",
+      "coordinaten_status": "sans objet : aucun site",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. Suivez les consignes de l’alerte, de la radio et de la télévision. Si le téléphone ne marche pas, allez si possible à la police ou chez les pompiers.",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité d’eau ni durée officielle andorrane trouvée",
+      "water_status": "non confirmé",
+      "advies_bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf und Bergrettung",
+      "110": "Polizei",
+      "116": "Medizinischer Notdienst (SUM)",
+      "118": "Feuerwehr"
+    },
+    "kanalen": {
+      "AD-ALERT": {
+        "soort": "Warnung aufs Telefon",
+        "wat": "Das amtliche Warnsystem der Regierung per Cell Broadcast auf alle geeigneten Handys eines Gebiets, auch von Besuchern. Ohne App, Anmeldung oder Internet.",
+        "voorbereiden": "Aktualisieren Sie das Handy (Android 12 oder neuer, iOS 27 oder neuer) und prüfen Sie, ob Warnungen aktiviert sind. Lesen Sie die ganze Meldung und befolgen Sie sie.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert"
+      },
+      "Radio en tv (RTVA)": {
+        "naam": "Radio und Fernsehen (RTVA)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Sender Andorras. Die Regierung bittet, sich im Notfall über amtliche Kanäle, Fernsehen und Radio zu informieren.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit. Telefonieren Sie im Notfall nur für Notrufe, damit die Leitungen frei bleiben.",
+        "url": "https://www.andorradifusio.ad",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      },
+      "Protecció Civil (govern.ad)": {
+        "naam": "Zivilschutz (govern.ad)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Seiten zu Risiken und Selbstschutz zu Hause, in der Schule und im Auto.",
+        "voorbereiden": "Packen Sie einen Notfallrucksack für die Familie zu Hause und einen ins Auto.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Ein eigener amtlicher Rat für Nuklearunfälle wurde nicht gefunden. Bleiben Sie ruhig, folgen Sie den Behörden und informieren Sie sich über amtliche Kanäle, Fernsehen und Radio.",
+      "opmerking": "Kein Kernkraftwerk in Andorra oder innerhalb von 100 km. Daher gibt es keine Zonen.",
+      "coordinaten_status": "entfällt: keine Standorte",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Folgen Sie den Anweisungen der Warnung sowie in Radio und Fernsehen. Geht das Telefon nicht, gehen Sie wenn möglich zur Polizei oder Feuerwehr.",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    },
+    "voorraad": {
+      "water_bron": "Keine andorranische Wassermenge oder Dauer gefunden",
+      "water_status": "nicht bestätigt",
+      "advies_bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number and mountain rescue",
+      "110": "Police",
+      "116": "Emergency medical service (SUM)",
+      "118": "Fire brigade"
+    },
+    "kanalen": {
+      "AD-ALERT": {
+        "soort": "phone alert",
+        "wat": "The government’s official alert system, by cell broadcast to all compatible phones in an area, visitors included. No app, sign-up or internet needed.",
+        "voorbereiden": "Update your phone (Android 12 or later, iOS 27 or later) and check that alerts are on. Read the whole message and follow it.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert"
+      },
+      "Radio en tv (RTVA)": {
+        "naam": "Radio and TV (RTVA)",
+        "soort": "radio and TV",
+        "wat": "Andorra’s public broadcaster. The government asks people to follow official channels, TV and radio in an emergency.",
+        "voorbereiden": "Keep a battery radio. During an emergency use the phone only for emergency calls so lines stay free.",
+        "url": "https://www.andorradifusio.ad",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      },
+      "Protecció Civil (govern.ad)": {
+        "naam": "Civil Protection (govern.ad)",
+        "soort": "official website",
+        "wat": "Official pages on risks and self-protection at home, at school and in the car.",
+        "voorbereiden": "Prepare an emergency bag for the family at home and another in the car.",
+        "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells",
+        "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "No specific official advice for a nuclear accident was found. Stay calm, follow the authorities and get information from official channels, TV and radio.",
+      "opmerking": "No nuclear power plant in Andorra or within 100 km. So there are no zones.",
+      "coordinaten_status": "not applicable: no sites",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. Follow the instructions in the alert and on radio and TV. If calls fail, go to the police or fire brigade if you can.",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    },
+    "voorraad": {
+      "water_bron": "No Andorran water amount or duration found",
+      "water_status": "not confirmed",
+      "advies_bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    }
+  }
+}

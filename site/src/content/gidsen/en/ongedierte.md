@@ -67,7 +67,7 @@ Source: [Vlaanderen.be: Overlast door ongewenste dieren](https://www.vlaanderen.
 4. Set several at once, a few metres apart. Keep them away from children and pets.
 5. Check every day.
 
-We advise against glue traps and traps that catch the animal alive: the animals urinate from fear and so spread germs. Rat poison is dangerous for children and pets. Leave that to your municipality or a professional. Report rats to your municipality as soon as you can.
+We advise against glue traps and traps that catch the animal alive: the animals urinate from fear and so spread germs. Rat poison is dangerous for children and pets. Do not put it down yourself. Agree with the neighbours that everyone sets traps and closes up rubbish at the same time, otherwise they come back.
 
 **Cleaning up**
 

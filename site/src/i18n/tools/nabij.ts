@@ -117,7 +117,7 @@ const nl = {
       ['Een telefoon als baken', 'Nee', 'Een browser kan geen server zijn. Ook daarvoor is een aparte app nodig, en die bestaat nog niet.'],
       ['QR-code met tekst', 'Ja', 'Heeft geen netwerk nodig, alleen een scherm of papier en een camera.'],
     ],
-    verder: 'Voor grotere afstanden zijn er walkietalkies, CB en Meshtastic. Zie de gids Communicatie en alarmering hieronder.',
+    verder: 'Voor grotere afstanden zijn er walkietalkies, CB en Meshtastic. Zie de gids Radio in de praktijk hieronder.',
   },
 };
 
@@ -239,7 +239,7 @@ const fr: Teksten = {
       ['Un téléphone comme balise', 'Non', "Un navigateur ne peut pas être un serveur. Là aussi, il faut une application distincte, qui n'existe pas encore."],
       ['Code QR avec du texte', 'Oui', "Ne demande aucun réseau, seulement un écran ou du papier et un appareil photo."],
     ],
-    verder: 'Pour de plus grandes distances, il existe les talkies-walkies, la CB et Meshtastic. Voir le guide Communication et alerte ci-dessous.',
+    verder: 'Pour de plus grandes distances, il existe les talkies-walkies, la CB et Meshtastic. Voir le guide La radio en pratique ci-dessous.',
   },
 };
 
@@ -359,7 +359,7 @@ const de: Teksten = {
       ['Ein Telefon als Bake', 'Nein', 'Ein Browser kann kein Server sein. Auch dafür braucht es eine eigene App, und die gibt es noch nicht.'],
       ['QR-Code mit Text', 'Ja', 'Braucht kein Netz, nur einen Bildschirm oder Papier und eine Kamera.'],
     ],
-    verder: 'Für größere Entfernungen gibt es Handfunkgeräte, CB-Funk und Meshtastic. Siehe den Ratgeber Kommunikation und Alarmierung unten.',
+    verder: 'Für größere Entfernungen gibt es Handfunkgeräte, CB-Funk und Meshtastic. Siehe den Ratgeber Funk und Radio in der Praxis unten.',
   },
 };
 
@@ -479,7 +479,7 @@ const en: Teksten = {
       ['A phone as a beacon', 'No', 'A browser cannot be a server. That too needs a separate app, which does not exist yet.'],
       ['QR code with text', 'Yes', 'Needs no network, only a screen or paper and a camera.'],
     ],
-    verder: 'For greater distances there are walkie-talkies, CB radio and Meshtastic. See the guide Communication and alerting below.',
+    verder: 'For greater distances there are walkie-talkies, CB radio and Meshtastic. See the guide Radio in practice below.',
   },
 };
 

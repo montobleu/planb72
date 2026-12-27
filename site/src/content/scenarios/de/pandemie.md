@@ -1,196 +1,141 @@
 ---
 titel: Ansteckende Krankheit
 volgorde: 15
-kort: "Ausbruch einer ansteckenden Krankheit, wie Grippe oder ein neues Virus, in Ihrer Umgebung oder im ganzen Land."
+kort: "Eine schwere Grippe oder ein neues Virus macht viele Menschen gleichzeitig krank. Ärzte und Krankenhäuser sind überlastet, und Sie pflegen Kranke wochenlang zu Hause."
 stappen:
-  - "Befolgen Sie die Maßnahmen der Gesundheitsdienste und der Behörden."
-  - "Waschen Sie sich oft die Hände mit Wasser und Seife, mindestens 20 Sekunden."
-  - "Husten und niesen Sie in ein Papiertaschentuch oder in Ihre Armbeuge. Werfen Sie das Taschentuch in einen geschlossenen Mülleimer."
-  - "Sind Sie krank: Bleiben Sie zu Hause, weg von Schule, Arbeit und öffentlichen Orten. Tragen Sie eine Mund-Nasen-Maske, wenn Sie bei anderen sein müssen."
-  - "Rufen Sie Ihren Hausarzt an, wenn Sie krank sind oder sich nicht wohlfühlen. Gehen Sie nicht unangemeldet hin, außer im Notfall."
-  - "Lüften Sie Ihre Wohnung regelmäßig."
-  - "Rufen Sie bei Atemnot oder Schmerzen in der Brust die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
+  - "Geben Sie dem Kranken ein eigenes Zimmer, einen eigenen Becher, ein eigenes Handtuch und einen eigenen Eimer. Halten Sie die Tür zu und das Fenster offen."
+  - "Wählen Sie eine gesunde Pflegeperson. Kranker und Pflegeperson tragen eine Maske, wenn sie zusammen im Zimmer sind."
+  - "Waschen Sie sich die Hände mit Seife, mindestens 20 Sekunden, jedes Mal, wenn Sie das Zimmer verlassen, und vor dem Essen."
+  - "Öffnen Sie jeden Tag in allen Zimmern Fenster, auf zwei Seiten, wenn es geht."
+  - "Lassen Sie den Kranken ruhen und oft trinken. Achten Sie mindestens zweimal am Tag auf die Alarmzeichen."
+  - "Bei schwerem Atmen, Schmerzen in der Brust, Verwirrtheit oder blauen Lippen: Rufen Sie 112. Kommt der Anruf nicht durch, bringen Sie den Kranken in ein Krankenhaus oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist)."
 niet:
-  - "Berühren Sie keine toten oder kranken Wildvögel."
-  - "Teilen Sie keine Gläser oder Teller mit einem Kranken."
-  - "Verbreiten Sie keine unbestätigten Informationen."
+  - "Lassen Sie ein krankes Kind nicht allein in einem geschlossenen Zimmer: Bleiben Sie mit einer Maske bei ihm."
+  - "Geben Sie keine Maske einem Kind unter 2 Jahren oder jemandem, der schwer atmet."
+  - "Gehen Sie nicht krank zur Arbeit, Schule, Kinderbetreuung oder zu Nachbarn."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: ansteckende Krankheiten"
-    url: https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten
-  - naam: "Nationales Krisenzentrum: Notfallpaket für zu Hause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause
-  - naam: "Departement Zorg: Infektionskrankheiten und Impfungen"
-    url: https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties
-  - naam: "Stadt Gent: Bereitschaftsdienste"
-    url: https://stad.gent/nl/samenleven-welzijn-gezondheid/gezondheid/wachtdiensten
-  - naam: "Agentschap Natuur en Bos: Schreiben zur Wachsamkeit bei Vogelgrippe (November 2025)"
-    url: https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf
   - naam: "Ready.gov: Pandemic"
-    url: https://www.ready.gov/pandemic
+    url: "https://www.ready.gov/pandemic"
+  - naam: "Nationales Krisenzentrum: Ansteckende Krankheiten"
+    url: "https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten"
+  - naam: "WHO: Home care for families and caregivers"
+    url: "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers"
   - naam: "CDC: Preventing Spread of Respiratory Viruses When You're Sick"
-    url: https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html
-  - naam: "CDC: About Handwashing"
-    url: https://www.cdc.gov/clean-hands/about/index.html
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen
-  - naam: "Nationales Krisenzentrum: ein Plan für Ihr Zuhause"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
-  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+    url: "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html"
+  - naam: "WHO: Measles"
+    url: "https://www.who.int/news-room/fact-sheets/detail/measles"
+  - naam: "Gezondheid en Wetenschap: Grippe"
+    url: "https://www.gezondheidenwetenschap.be/richtlijnen/griep"
+  - naam: "Agentschap Natuur en Bos: Schreiben zur Wachsamkeit bei Vogelgrippe (November 2025)"
+    url: "https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf"
+  - naam: "Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Erkennen
+## Was wegfällt
 
-Viren verbreiten sich von Mensch zu Mensch, über Gegenstände und auch über Menschen, die infiziert sind, aber keine Beschwerden haben.
+- **Versorgung.** Hausärzte, Notaufnahmen und Apotheken können Tage im Rückstand sein. Sie beurteilen und pflegen länger selbst.
+- **Menschen.** Personal ist krank. Geschäfte, Transport und Schulen arbeiten weniger oder schließen.
+- **Hilfe von anderen.** Gerade wer sonst hilft, bleibt weg, um niemanden anzustecken.
 
-**Beschwerden einer Atemwegsinfektion** sind unter anderem: Fieber, Schüttelfrost, Müdigkeit, Husten, laufende Nase und Kopfschmerzen. Ebenfalls möglich: Beschwerden in der Brust, weniger Appetit, Durchfall, Muskel- oder Gliederschmerzen, plötzlicher Verlust von Geschmack oder Geruch, Niesen, Halsschmerzen, Erbrechen, Schwäche und pfeifende Atmung.
+Ein Virus wird über die Luft, über Tröpfchen und über die Hände übertragen. Auch wer noch keine Beschwerden hat, kann es weitergeben.
 
-**Alarmzeichen.** Suchen Sie bei Atemproblemen oder Schmerzen in der Brust sofort dringende medizinische Hilfe. Rufen Sie die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist).
+Quelle: [Ready.gov: Pandemic](https://www.ready.gov/pandemic) · [Nationales Krisenzentrum: Ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten)
 
-**Wie Sie von einem Ausbruch erfahren.** Verfolgen Sie die offiziellen Kanäle: die Behörden, die Gesundheitsdienste und Ihren Hausarzt. Die Behörden informieren über Radio und Fernsehen, und wenn das Netz funktioniert, auch über BE-Alert, Websites und soziale Medien. In Flandern veröffentlicht das Departement Zorg auf seiner Website die epidemiologische Lage und den Farbcode des Respi-Radars.
+## Erste Stunden
 
-Quelle: [Ready.gov](https://www.ready.gov/pandemic) · [CDC: wenn Sie krank sind](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Departement Zorg](https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties) · [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+**Wird jemand im Haus krank**
 
-## Vorbereiten
+1. **Bringen Sie den Kranken getrennt unter,** in einem Zimmer mit Fenster. Tür zu, Fenster offen, so oft es geht. Gibt es nur ein Zimmer, legen Sie den Kranken ans Fenster, so weit wie möglich von den anderen, mit einem Laken als Abschirmung.
+2. **Geben Sie ihm eigene Sachen:** Becher, Teller, Handtuch, Müllsack und einen Eimer.
+3. **Wählen Sie eine Pflegeperson,** die gesund ist und kein hohes Risiko hat.
+4. **Stellen Sie an die Tür** Masken, Seife und Wasser oder Handgel.
+5. **Schreiben Sie auf,** wann es begann, die Temperatur, wie schnell der Kranke atmet und wie viel er trinkt.
+6. **Sagen Sie es allen, die in den letzten Tagen Kontakt hatten.** Sie achten auf Beschwerden und halten sich von gefährdeten Menschen fern.
 
-**Gewohnheiten, die immer helfen.**
+Funktioniert das Telefon, rufen Sie Ihren Hausarzt an, bevor Sie hingehen.
 
-- Waschen Sie regelmäßig Ihre Hände. So vermeiden Sie Kontakt mit Krankheitserregern.
-- Lüften Sie gemeinsam genutzte Räume regelmäßig oder sorgen Sie für eine gute Belüftung.
-- Vermeiden Sie engen Kontakt mit kranken Menschen.
-- Lassen Sie sich nach Rat Ihres Hausarztes gegen die relevanten Krankheiten impfen.
-- Informieren Sie sich über Gesundheitsrisiken, vor allem bevor Sie verreisen. Sehen Sie sich die Reisehinweise des FÖD Auswärtige Angelegenheiten an, wenn es an Ihrem Reiseziel einen Ausbruch gibt.
+Wie Sie mit wenig Platz isolieren und welche Maske wirkt, steht in [Infektionskrankheiten vorbeugen](/de/app/gids/infectieziekten-voorkomen/).
 
-**Ein Vorrat.**
+**Alarmzeichen**
 
-- Legen Sie nach und nach einen Vorrat an Reinigungsmitteln, haltbaren Lebensmitteln, Wasser und Ihren verschriebenen Medikamenten für einige Tage bis Wochen an. Kaufen Sie in Ruhe ein, damit alle bekommen, was sie brauchen.
-- Sorgen Sie dafür, dass Sie mindestens 3 Tage selbst zurechtkommen. Denken Sie an Trinkwasser (3 Liter pro Person und Tag), haltbare Lebensmittel, Papiertaschentücher, Feuchttücher, Toilettenpapier, Binden, desinfizierendes Handgel und einen Erste-Hilfe-Kasten.
-- Halten Sie in Ihrer Notfalltasche eine Reserve Ihrer notwendigen Medikamente für mindestens 72 Stunden bereit.
+| Erwachsene | Kinder |
+| --- | --- |
+| schweres Atmen, Atemnot in Ruhe | schnelles oder schweres Atmen |
+| Schmerzen oder Druck auf der Brust | trinkt nicht mehr, Baby kann nicht saugen |
+| verwirrt, kann nicht mehr sprechen oder sich bewegen | benommen, reagiert nicht, wenn es wach ist |
+| blaue Lippen oder blaues Gesicht | blaue Lippen oder blaues Gesicht |
 
-**Ein Plan.**
+Sehen Sie eines dieser Zeichen, ist es ein Notfall. Rufen Sie 112. Kommt der Anruf nicht durch, bringen Sie den Kranken in ein Krankenhaus, mit offenen Autofenstern. Wer mitfährt, trägt eine Maske.
 
-- Bereiten Sie sich auf die Schließung von Schulen, Arbeitsstätten und Treffpunkten vor. Regeln Sie, wie Sie von zu Hause arbeiten können und wie Kinder am Unterricht teilnehmen können.
-- Erstellen Sie einen Familienplan: Was tun Sie, was brauchen Sie, wer kümmert sich um wen, wenn jemand krank wird.
-- Schreiben Sie die Nummer Ihres Hausarztes und des hausärztlichen Bereitschaftsdienstes auf eine Papierliste mit Kontaktpersonen.
-- Prüfen Sie, was Ihre Krankenversicherung abdeckt, auch Fernkonsultationen.
-- Bewahren Sie eine gesicherte digitale Kopie Ihrer wichtigen Dokumente auf. Achten Sie auf Betrug und Täuschung.
+Quelle: [WHO: Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Ready.gov: Pandemic](https://www.ready.gov/pandemic)
 
-Quelle: [Nationales Krisenzentrum: ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [Ready.gov](https://www.ready.gov/pandemic) · [Nationales Krisenzentrum: Plan für Ihr Zuhause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause)
+## Erste Tage
 
-## Während
+**Jeden Tag, in diesem Rhythmus**
 
-### Zu Hause
+1. Lüften Sie das ganze Haus morgens, mittags und abends. In einem Zimmer mit mehreren Menschen öffnen Sie jede Stunde 5 bis 10 Minuten die Fenster.
+2. Putzen Sie, was alle anfassen: Klinken, Hähne, Toilette, Tisch, Telefone. Machen Sie das Krankenzimmer zuletzt. Siehe [Reinigen und desinfizieren](/de/app/gids/schoonmaken-en-ontsmetten/).
+3. Stellen Sie dem Kranken Getränke in Reichweite und lassen Sie ihn oft kleine Schlucke nehmen.
+4. Achten Sie morgens und abends auf die Alarmzeichen und füllen Sie das Blatt aus.
+5. Sprechen Sie durch die Tür oder das Fenster, damit der Kranke nicht allein ist.
 
-**Hände waschen, in fünf Schritten.**
+Fieber, Trinken, Waschen und Umlagern im Bett stehen in [Kranke oder Verletzte zu Hause pflegen](/de/app/gids/thuis-verzorgen/). Erreichen Sie keinen Arzt, nutzen Sie [Krank ohne Arzt](/de/app/gids/ziek-zonder-arts/).
 
-1. Machen Sie Ihre Hände mit sauberem fließendem Wasser nass, drehen Sie den Hahn zu und nehmen Sie Seife.
-2. Schäumen Sie ein, auch auf dem Handrücken, zwischen den Fingern und unter den Nägeln.
-3. Reiben Sie mindestens 20 Sekunden. Summen Sie zweimal ein Lied als Zeitmesser.
-4. Spülen Sie gut unter sauberem fließendem Wasser ab.
-5. Trocknen Sie sich mit einem sauberen Handtuch oder einem Händetrockner ab.
+**Wie lange getrennt?** Bis die Beschwerden seit mindestens 24 Stunden besser werden, ohne Fieber und ohne fiebersenkendes Mittel. Tragen Sie danach noch 5 Tage bei anderen eine Maske und halten Sie Abstand. Kommt das Fieber zurück, beginnen Sie von vorn. Sagen die Behörden für diese Krankheit etwas anderes, folgen Sie dem.
 
-Gibt es kein Wasser und keine Seife, verwenden Sie Handgel mit mindestens 60 Prozent Alkohol. Wasser und Seife bleiben in den meisten Fällen die beste Wahl.
+Quelle: [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [WHO: Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [WHO: Measles](https://www.who.int/news-room/fact-sheets/detail/measles)
 
-**Wann.** Waschen Sie Ihre Hände vor, während und nach der Zubereitung von Essen, vor und nach dem Essen, vor und nach der Pflege eines Kranken mit Erbrechen oder Durchfall, vor und nach der Versorgung einer Wunde, nach dem Toilettengang oder dem Wechseln einer Windel, nach dem Naseputzen, Husten oder Niesen und nach Kontakt mit Tieren, Tierfutter oder Abfall.
+## Länger als drei Tage
 
-**Sind Sie selbst krank.**
+- **Beschränken Sie Kontakte.** Lassen Sie eine gesunde Person hinausgehen für Essen, Wasser und Medikamente. Waschen Sie sich die Hände, wenn Sie nach Hause kommen.
+- **Vereinbaren Sie mit den Nachbarn** ein System: Einkäufe vor die Tür, und jeden Tag ein Zeichen, etwa ein Vorhang, der aufgeht. Bleibt er zu, sieht jemand nach.
+- **Sorgen Sie für eine zweite Pflegeperson,** die einspringt. Die Pflegeperson schläft getrennt und ruht sich jeden Tag aus.
+- **Sparsam mit Masken:** Verwenden Sie sie zuerst im Krankenzimmer. Wechseln Sie eine Maske, wenn sie nass oder schmutzig ist.
+- **Essen und Brennstoff:** Kaufen oder tauschen Sie in Ruhe nach, bevor alles aufgebraucht ist. Siehe [Lebensmittelknappheit und leere Geschäfte](/de/app/wat-nu/voedseltekort/).
+- **Stirbt jemand zu Hause** und kommt keine Hilfe, lesen Sie [Todesfall in einer Krise](/de/app/gids/overlijden-in-een-crisis/).
 
-- Wenden Sie sich an Ihren Hausarzt, wenn Sie Grippebeschwerden haben oder sich nicht wohlfühlen. Rufen Sie zuerst an.
-- Außerhalb der Sprechzeiten Ihres Hausarztes können Sie sich an den hausärztlichen Bereitschaftsdienst wenden. In Gent rufen Sie dafür die 1733 an.
-- Kommt kein Anruf zustande und ist es dringend, siehe Notrufnummern, Wenn kein Anruf möglich ist.
-- Bleiben Sie Schule, Arbeit und öffentlichen Orten fern, solange Sie krank sind.
-- Halten Sie sich auch zu Hause möglichst von Mitbewohnern fern, die nicht krank sind.
-- Tragen Sie eine Mund-Nasen-Maske, wenn Sie bei anderen sind oder das Haus verlassen müssen.
-- Husten oder niesen Sie in ein Papiertaschentuch oder in Ihren Arm. Werfen Sie das Taschentuch in einen geschlossenen Mülleimer. Waschen Sie danach Ihre Hände.
-- Trinken Sie ausreichend: 1,5 Liter pro Tag.
-- Lüften Sie Ihre Wohnung regelmäßig.
+Quelle: [Ready.gov: Pandemic](https://www.ready.gov/pandemic) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Nationales Krisenzentrum: Ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten)
 
-**Wann Sie wieder nach draußen dürfen.** Befolgen Sie die Regeln der Gesundheitsdienste für die betreffende Krankheit. Als allgemeine Regel für Atemwegsinfektionen gilt: Nehmen Sie Ihre Aktivitäten wieder auf, wenn Ihre Beschwerden sich seit mindestens 24 Stunden bessern und Sie in diesen 24 Stunden kein Fieber hatten, ohne fiebersenkende Mittel. Treffen Sie danach noch 5 Tage zusätzliche Vorsichtsmaßnahmen bei anderen: frische Luft, Hygiene, eine gut sitzende Mund-Nasen-Maske, Abstand. Sie können das Virus dann noch weitergeben. Bekommen Sie wieder Fieber oder fühlen Sie sich schlechter, bleiben Sie wieder zu Hause.
+## Wer zusätzliche Hilfe braucht
 
-**Ist ein Mitbewohner oder Freund krank.**
+- **Ältere Menschen, Schwangere, chronisch Kranke und Menschen mit schwacher Abwehr** werden schneller sehr krank. Lassen Sie sie in einem anderen Zimmer als den Kranken schlafen, und lassen Sie sie nicht pflegen.
+- **Kinder** isolieren Sie nicht allein. Ein Elternteil bleibt mit einer Maske beim Kind.
+- **Wer allein lebt:** Lassen Sie zweimal am Tag jemanden anklopfen oder rufen.
+- **Dauermedikamente:** Holen Sie rechtzeitig Nachschub und warten Sie nicht, bis sie aufgebraucht sind. Siehe [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
 
-- Waschen Sie regelmäßig Ihre Hände mit Wasser und Seife.
-- Teilen Sie keine Gläser oder Teller mit dem Kranken.
-- Vermeiden Sie engen Kontakt.
-- Erwägen Sie, eine Mund-Nasen-Maske zu tragen.
-- Lüften Sie gemeinsam genutzte Räume regelmäßig.
-- Desinfizieren Sie häufig berührte Flächen, wie Türklinken und Wasserhähne.
-- Waschen Sie die Wäsche des Kranken bei 60 °C oder mehr.
+Quelle: [WHO: Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
 
-### Draußen oder unterwegs
+## Wenn es vorbei ist
 
-- Halten Sie Abstand zu Menschen außerhalb Ihres Haushalts, wie die Gesundheitsdienste empfehlen.
-- Tragen Sie an öffentlichen Orten eine Mund-Nasen-Maske, wenn die Behörden dazu auffordern.
-- Berühren Sie Augen, Nase und Mund nicht mit ungewaschenen Händen.
-- Nehmen Sie Handgel mit, für den Fall, dass es kein Wasser und keine Seife gibt.
-- Verreisen Sie, sehen Sie sich vorher die Reisehinweise an.
+- Waschen Sie Bettwäsche und Handtücher des Kranken bei 60 °C, oder kochen Sie sie aus. Lüften Sie das Zimmer gut.
+- Husten und Müdigkeit können länger dauern als die Krankheit selbst. Steigern Sie sich langsam.
+- Füllen Sie Masken, Seife und Medikamente sofort auf. Es kann eine neue Welle kommen.
 
-### Im Auto
-
-- Müssen Sie zu einem Arzt, rufen Sie vorher an.
-- Bei einem medizinischen Notfall rufen Sie die 112 an. Gelingt das nicht, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist). Bleiben Sie, wo Sie sind, mit einer Mund-Nasen-Maske, wenn möglich, bis die Hilfe da ist.
-
-### Bei der Arbeit oder in der Schule
-
-- Bleiben Sie zu Hause, wenn Sie krank sind. Gehen Sie nicht zur Arbeit oder zur Schule.
-- Arbeitgeber können Telearbeit und flexiblen Kranken- und Pflegeurlaub vorsehen, damit alle, die krank sind oder ein krankes Familienmitglied pflegen, zu Hause bleiben können.
-- Kranke Kinder bleiben Schule und Betreuung fern.
-
-### Kinder
-
-- Auch für Kinder gelten die Regeln: Hände gut waschen, in die Armbeuge husten, bei Krankheit zu Hause bleiben.
-- Nehmen Sie für kleine Kinder Windeln, Babynahrung und Ersatzkleidung in Ihren Vorrat auf.
-
-### Schutzbedürftige Personen
-
-- Manche Menschen haben ein höheres Risiko für eine schwere Erkrankung. Treffen Sie zusätzliche Vorsichtsmaßnahmen, wenn Sie bei ihnen sind, vor allem in den 5 Tagen, nachdem Sie selbst krank waren.
-- Menschen mit einer geschwächten Abwehr können ein Virus lange weitergeben.
-- Sorgen Sie dafür, dass sie einen ausreichenden Vorrat ihrer Dauermedikamente haben.
-
-### Haustiere und Tiere
-
-- Waschen Sie Ihre Hände nach Kontakt mit Tieren, Tierfutter und Ausscheidungen.
-- Vogelgrippe kann andere Tierarten infizieren, auch den Menschen, auch wenn das selten vorkommt. Auch wilde Säugetiere wie Füchse wurden schon infiziert, weil sie kranke und tote Vögel gefressen haben.
-- Berühren Sie keine toten oder kranken Wildvögel.
-- Funktioniert das Telefon, melden Sie tote Vögel und tote Füchse der kostenlosen Influenza-Hotline der FASNK: 0800 99 777. Diese Nummer ist nur an Werktagen vormittags erreichbar. Sie können sich auch an das von der Provinz bestimmte Vogelauffangzentrum (VOC) wenden, erreichbar von 8 bis 22 Uhr, auch am Wochenende und an Feiertagen.
-- Halten Sie Haustiere von toten und kranken Vögeln fern.
-
-Quelle: [Nationales Krisenzentrum: ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [CDC: Hände waschen](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: wenn Sie krank sind](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [Ready.gov](https://www.ready.gov/pandemic) · [Stadt Gent](https://stad.gent/nl/samenleven-welzijn-gezondheid/gezondheid/wachtdiensten) · [Agentschap Natuur en Bos](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf) · [Nationales Krisenzentrum: Notfallpaket](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Danach
-
-- Behalten Sie die guten Gewohnheiten bei: Bleiben Sie zu Hause, wenn Sie krank sind, befolgen Sie den Rat Ihres Arztes, husten Sie in die Armbeuge und waschen Sie Ihre Hände.
-- Überprüfen und verbessern Sie Ihren Familienplan. Was lief gut, was hätten Sie gebraucht?
-- Füllen Sie Ihren Vorrat auf.
-- Sorgen Sie für Ihre psychische Gesundheit. Es ist normal, dass Sie sich Sorgen machen. Halten Sie Kontakt mit anderen, auch aus der Ferne, und sprechen Sie mit jemandem, wenn Sie aufgewühlt sind.
-
-Quelle: [Nationales Krisenzentrum: ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Ready.gov](https://www.ready.gov/pandemic)
+Quelle: [Nationales Krisenzentrum: Ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Gezondheid en Wetenschap: Grippe](https://www.gezondheidenwetenschap.be/richtlijnen/griep) · [Ready.gov: Pandemic](https://www.ready.gov/pandemic)
 
 ## Nicht tun
 
-- Gehen Sie nicht krank zur Arbeit, zur Schule oder an öffentliche Orte.
-- Gehen Sie nicht unangemeldet zum Hausarzt. Rufen Sie zuerst an, es sei denn, es ist ein Notfall.
-- Teilen Sie keine Gläser oder Teller mit einem Kranken.
-- Benutzen Sie kein Stofftaschentuch. Werfen Sie Papiertaschentücher sofort weg.
-- Hamstern Sie nicht. Kaufen Sie nach und nach, damit alle genug haben.
-- Berühren Sie keine toten oder kranken Wildvögel.
-- Verbreiten Sie keine falschen Informationen. Sie können Schaden und Stigmatisierung verursachen.
+- Halten Sie ein Krankenzimmer nicht geschlossen und warm: Frische Luft verringert die Ansteckung.
+- Schütteln Sie Wäsche eines Kranken nicht aus.
+- Teilen Sie keine Becher, kein Besteck und keine Handtücher.
+- Nehmen Sie keine Antibiotika gegen ein Virus. Sie wirken nicht.
+- Berühren Sie keine toten oder kranken Wildvögel: Sie können Vogelgrippe tragen.
+- Geben Sie keine unbestätigten Nachrichten weiter.
 
-Quelle: [Nationales Krisenzentrum: ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Ready.gov](https://www.ready.gov/pandemic) · [Agentschap Natuur en Bos](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf)
+Quelle: [CDC: Preventing Spread of Respiratory Viruses When You're Sick](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html) · [WHO: Home care for families and caregivers](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-home-care-for-families-and-caregivers) · [Nationales Krisenzentrum: Ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Gezondheid en Wetenschap: Grippe](https://www.gezondheidenwetenschap.be/richtlijnen/griep) · [Agentschap Natuur en Bos: Schreiben zur Wachsamkeit bei Vogelgrippe (November 2025)](https://natuurenbos.be/sites/default/files/2025-11/briefvogelgriepaanpakvoorgemeenten20251125.pdf)
 
-## Mehr Informationen
+## Vorab bereitlegen
 
-Vorab zu lesen, oder wenn das Internet funktioniert:
+- Masken, Seife, Handgel mit mindestens 60 Prozent Alkohol, Bleichmittel, Handschuhe und Papiertaschentücher.
+- Ein Thermometer, das ohne Batterie funktioniert.
+- Beutel mit ORS, und Ihre Dauermedikamente für einige Wochen.
+- Haltbares Essen und Trinkwasser für mindestens zwei Wochen, damit Sie zu Hause bleiben können.
+- Einen Plan: Welches Zimmer wird das Krankenzimmer, wer pflegt, wer betreut die Kinder.
+- Impfungen, die in Ordnung sind, für die ganze Familie.
 
-- Risiko und Tipps: [Nationales Krisenzentrum: ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten)
-- Infektionskrankheiten und der Respi-Radar in Flandern: [Departement Zorg](https://www.departementzorg.be/nl/infectieziekten-en-vaccinaties)
-- Reisehinweise: [FÖD Auswärtige Angelegenheiten](https://diplomatie.belgium.be/de)
-- Vogelgrippe bei Wildtieren: [natuurenbos.be/vogelgriep](https://www.natuurenbos.be/vogelgriep)
-
-Quelle: [Nationales Krisenzentrum](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten)
+Quelle: [Nationales Krisenzentrum: Ansteckende Krankheiten](https://krisenzentrum.be/de/risiken-belgien/gesundheitsgefahren/infektionskrankheiten) · [Ready.gov: Pandemic](https://www.ready.gov/pandemic) · [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)

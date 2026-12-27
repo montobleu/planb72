@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Danger de mort : ambulance, pompiers, police, secours en mer et en montagne",
+      "113 13": "Information en cas d'accidents majeurs et de crises",
+      "1177": "Conseil médical par un personnel infirmier",
+      "114 14": "Police, non urgent",
+      "010-456 67 00": "Centre antipoison hors urgence ; en cas d'urgence 112",
+      "90101": "Ligne d'aide suicide (Självmordslinjen), jour et nuit",
+      "116 111": "BRIS : ligne pour les enfants, jour et nuit"
+    },
+    "kanalen": {
+      "VMA-sirene (buitenalarm)": {
+        "naam": "Sirène VMA (alerte extérieure)",
+        "soort": "signal",
+        "wat": "7 secondes de son, 14 secondes de silence, pendant 2 minutes : rentrez, fermez fenêtres, portes et ventilation, écoutez P4. Coups brefs pendant 2 minutes : alerte aérienne, abritez-vous immédiatement. 30 secondes en continu : fin d'alerte.",
+        "voorbereiden": "Apprenez les signaux. Essai : le premier lundi (hors jour férié) de mars, juin, septembre et décembre à 15:00."
+      },
+      "Sveriges Radio P4": {
+        "soort": "radio et télévision",
+        "wat": "La station d'urgence : elle continue d'émettre en crise et en guerre, avec des messages sur votre région, les points d'eau et les évacuations.",
+        "voorbereiden": "Gardez une radio à piles, solaire ou à manivelle, ou utilisez l'autoradio. Notez la fréquence de P4 chez vous."
+      },
+      "SE-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Message sur votre téléphone avec signal sonore aigu et vibration si vous êtes dans la zone de danger. Au début, en suédois seulement.",
+        "voorbereiden": "Mettez à jour le logiciel de votre téléphone. Aucune inscription nécessaire."
+      },
+      "Krisinformation.se": {
+        "soort": "site officiel",
+        "wat": "Informations officielles des autorités suédoises en cas de crise, aussi en anglais.",
+        "voorbereiden": "Ajoutez le site aux favoris ; il existe aussi une application."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez, fermez fenêtres, portes et ventilation et écoutez Radio P4. Ne prenez des comprimés d'iode que sur instruction de l'administration départementale.",
+      "opmerking": "Autour de Forsmark, Oskarshamn et Ringhals se trouvent une zone intérieure d'environ 5 km et une zone extérieure d'environ 25 km : évacuation, mise à l'abri et iode y sont préparés. Jusqu'à environ 100 km (zone de planification) sont prévus la mise à l'abri, l'évacuation selon les mesures de rayonnement et une distribution supplémentaire limitée d'iode.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) : terrain de la centrale",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "La Suède compte environ 64.000 abris pour environ sept millions de personnes, signalés par un panneau spécial. Repérez le plus proche de chez vous, du travail et de l'école ; aucun ne vous est attribué. En cas d'alerte aérienne : allez immédiatement dans un abri, une cave, un garage ou une station de métro. Emportez nourriture et articles d'hygiène."
+    },
+    "voorraad": {
+      "water_bron": "3 à 5 litres d'eau par adulte et par jour, pour boire, cuisiner et l'hygiène",
+      "water_status": "Conseil officiel du MCF : des réserves pour au moins une semaine"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Lebensgefahr: Rettungsdienst, Feuerwehr, Polizei, See- und Bergrettung",
+      "113 13": "Auskunft bei großen Unfällen und Krisen",
+      "1177": "Medizinischer Rat durch Pflegefachpersonal",
+      "114 14": "Polizei, nicht dringend",
+      "010-456 67 00": "Giftzentrale, wenn es nicht dringend ist; im Notfall 112",
+      "90101": "Suizid-Hilfetelefon (Självmordslinjen), Tag und Nacht",
+      "116 111": "BRIS: Hilfetelefon für Kinder, Tag und Nacht"
+    },
+    "kanalen": {
+      "VMA-sirene (buitenalarm)": {
+        "naam": "VMA-Sirene (Außenwarnung)",
+        "soort": "Signal",
+        "wat": "7 Sekunden Ton, 14 Sekunden Pause, 2 Minuten lang: ins Haus gehen, Fenster, Türen und Lüftung schließen, P4 einschalten. Kurze Stöße 2 Minuten lang: Luftalarm, sofort Schutz suchen. 30 Sekunden Dauerton: Entwarnung.",
+        "voorbereiden": "Lernen Sie die Signale. Probe: am ersten Montag (kein Feiertag) im März, Juni, September und Dezember um 15:00."
+      },
+      "Sveriges Radio P4": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der Notfallsender: sendet auch in Krise und Krieg weiter, mit Meldungen zu Ihrer Region, Wasserstellen und Evakuierungen.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterien, Solar oder Kurbel bereit, oder nutzen Sie das Autoradio. Notieren Sie die P4-Frequenz bei Ihnen."
+      },
+      "SE-Alert": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Meldung aufs Handy mit schrillem Ton und Vibration, wenn Sie im Gefahrengebiet sind. Anfangs nur auf Schwedisch.",
+        "voorbereiden": "Halten Sie die Software Ihres Handys aktuell. Keine Anmeldung nötig."
+      },
+      "Krisinformation.se": {
+        "soort": "offizielle Website",
+        "wat": "Amtliche Informationen der schwedischen Behörden bei Krisen, auch auf Englisch.",
+        "voorbereiden": "Speichern Sie die Seite als Lesezeichen; es gibt auch eine App."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie ins Haus, schließen Sie Fenster, Türen und Lüftung und hören Sie Radio P4. Nehmen Sie Jodtabletten nur auf Anweisung der Provinzverwaltung.",
+      "opmerking": "Um Forsmark, Oskarshamn und Ringhals liegen eine innere Zone von etwa 5 km und eine äußere Zone von etwa 25 km: Dort sind Evakuierung, Schutzsuchen und Jod vorbereitet. Bis etwa 100 km (Planungszone) sind Schutzsuchen, Evakuierung nach Strahlungsmessungen und eine begrenzte zusätzliche Jodausgabe vorgesehen.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026): Gelände des Kraftwerks",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Schweden hat etwa 64.000 Schutzräume für etwa sieben Millionen Menschen, erkennbar an einem besonderen Schild. Kennen Sie den nächsten bei Wohnung, Arbeit und Schule; keiner wird Ihnen zugewiesen. Bei Luftalarm: sofort in einen Schutzraum, Keller, eine Garage oder U-Bahn-Station. Nehmen Sie Essen und Hygieneartikel mit."
+    },
+    "voorraad": {
+      "water_bron": "3 bis 5 Liter Wasser pro Erwachsenem und Tag, zum Trinken, Kochen und für die Hygiene",
+      "water_status": "Amtlicher Rat des MCF: Vorräte für mindestens eine Woche"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Danger to life: ambulance, fire, police, sea and mountain rescue",
+      "113 13": "Information about major accidents and crises",
+      "1177": "Healthcare advice from a nurse",
+      "114 14": "Police, non-urgent",
+      "010-456 67 00": "Poisons Information Centre when not urgent; in an emergency 112",
+      "90101": "Suicide Line (Självmordslinjen), day and night",
+      "116 111": "BRIS: helpline for children, day and night"
+    },
+    "kanalen": {
+      "VMA-sirene (buitenalarm)": {
+        "naam": "VMA siren (outdoor warning)",
+        "soort": "signal",
+        "wat": "7 seconds of sound, 14 seconds of silence, for 2 minutes: go indoors, close windows, doors and ventilation, listen to P4. Short bursts for 2 minutes: air raid, take cover at once. 30 seconds continuous: all clear.",
+        "voorbereiden": "Learn the signals. Test: the first non-holiday Monday of March, June, September and December at 15:00."
+      },
+      "Sveriges Radio P4": {
+        "soort": "radio and TV",
+        "wat": "The emergency channel: keeps broadcasting in crisis and war, with news for your area, where to get water and whether there is an evacuation.",
+        "voorbereiden": "Keep a battery, solar or wind-up radio, or use the car radio. Note your local P4 frequency."
+      },
+      "SE-Alert": {
+        "soort": "phone alert",
+        "wat": "Message on your phone with a sharp signal and vibration if you are in the danger area. At first in Swedish only.",
+        "voorbereiden": "Update your phone software. No registration needed."
+      },
+      "Krisinformation.se": {
+        "soort": "official website",
+        "wat": "Official information from Swedish authorities in crises, also in English.",
+        "voorbereiden": "Bookmark the site; there is also an app."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Go indoors, close windows, doors and ventilation and listen to Radio P4. Take iodine tablets only when the County Administrative Board tells you to.",
+      "opmerking": "Around Forsmark, Oskarshamn and Ringhals there is an inner zone of about 5 km and an outer zone of about 25 km: evacuation, sheltering and iodine are prepared there. Up to about 100 km (planning zone) sheltering, evacuation based on radiation measurements and limited extra iodine distribution are planned.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026): plant site",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "Sweden has around 64,000 civil defence shelters for around seven million people, marked with a special sign. Know the nearest to home, work and school; none is assigned to you. On an air raid alarm: go at once to a shelter, cellar, garage or metro station. Bring food and hygiene items."
+    },
+    "voorraad": {
+      "water_bron": "3 to 5 litres of water per adult per day, for drinking, cooking and hygiene",
+      "water_status": "Official MCF advice: supplies for at least a week"
+    }
+  }
+}

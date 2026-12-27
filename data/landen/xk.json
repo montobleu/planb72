@@ -1,0 +1,110 @@
+{
+  "code": "XK",
+  "naam": {
+    "nl": "Kosovo",
+    "fr": "Kosovo",
+    "de": "Kosovo",
+    "en": "Kosovo"
+  },
+  "talen": [
+    "sq",
+    "sr"
+  ],
+  "bbox": [
+    20.01,
+    41.85,
+    21.79,
+    43.27
+  ],
+  "centrum": [
+    20.9,
+    42.6
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer (noodcentrale), gratis",
+      "dringend": true,
+      "bron": "https://ame.rks-gov.net/post/en-us/76/Appeal%20to%20the%20citizens%20of%20Kosovo%20for%20vigilance%20against%20arson"
+    },
+    {
+      "nummer": "192",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://ame.rks-gov.net/post/en-us/76/Appeal%20to%20the%20citizens%20of%20Kosovo%20for%20vigilance%20against%20arson"
+    },
+    {
+      "nummer": "193",
+      "wat": "Brandweer en redding",
+      "dringend": true,
+      "bron": "https://ame.rks-gov.net/post/en-us/76/Appeal%20to%20the%20citizens%20of%20Kosovo%20for%20vigilance%20against%20arson"
+    },
+    {
+      "nummer": "194",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://ame.rks-gov.net/post/en-us/76/Appeal%20to%20the%20citizens%20of%20Kosovo%20for%20vigilance%20against%20arson"
+    },
+    {
+      "nummer": "0800 11 112",
+      "wat": "Hulplijn bij huiselijk geweld, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.osce.org/files/f/documents/2/3/484391.pdf"
+    },
+    {
+      "nummer": "0800 12345",
+      "wat": "Zelfmoordpreventie (Linja e Jetës), niet de hele dag bereikbaar",
+      "dringend": false,
+      "bron": "https://findahelpline.com/countries/xk"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Agentschap voor noodbeheer (AME)",
+      "soort": "officiële website",
+      "wat": "Oproepen en waarschuwingen van de dienst die ook 112 beheert, in het Albanees, Servisch en Engels.",
+      "voorbereiden": "Bewaar ame.rks-gov.net als bladwijzer en zet 112 in je telefoon.",
+      "url": "https://ame.rks-gov.net/",
+      "bron": "https://ame.rks-gov.net/post/en-us/76/Appeal%20to%20the%20citizens%20of%20Kosovo%20for%20vigilance%20against%20arson"
+    },
+    {
+      "naam": "Radio en tv (RTK)",
+      "soort": "radio en tv",
+      "wat": "Publieke waarschuwingen gaan via televisie en radio. RTK is de openbare omroep, met Radio Kosova 1.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van Radio Kosova 1 bij jou.",
+      "url": "https://www.rtklive.com/",
+      "bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf"
+    },
+    {
+      "naam": "Telefoonwaarschuwing",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingen via cell broadcast of groepsberichten worden in 2026 nog aanbevolen, niet ingevoerd. Reken er niet op.",
+      "voorbereiden": "Spreek met buren af dat jullie elkaar waarschuwen.",
+      "url": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf",
+      "bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de berichten op radio en tv en de aanwijzingen van de overheid.",
+    "bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Kosovo heeft geen kerncentrale en er ligt er geen binnen 100 km van de grens. Publiek advies speciaal voor een kernongeval is niet gevonden.",
+    "coordinaten_status": "geen locaties opgenomen",
+    "sites": [],
+    "zones_bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over openbare schuilplaatsen is geen officiële informatie gevonden. Volg bij gevaar de aanwijzingen op radio en tv en bel bij nood 112.",
+    "bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://civil-protection-knowledge-network.europa.eu/system/files/2026-04/peer-review-kosovo_final-report-2026.pdf"
+  }
+}

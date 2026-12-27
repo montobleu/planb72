@@ -1,211 +1,137 @@
 ---
 titel: Tremblement de terre
 volgorde: 12
-kort: "Le sol tremble. En Belgique, les tremblements de terre importants sont rares, mais ils peuvent causer des dégâts."
+kort: "Le sol tremble, ou un bâtiment s'est effondré : s'abriter, gaz et répliques, être coincé sous les décombres, et continuer quand la maison n'est plus sûre."
 stappen:
-  - "À l'intérieur : abritez-vous sous une table, un bureau ou un lit solide et tenez-vous-y jusqu'à ce que les secousses s'arrêtent. S'il n'y a pas de meuble solide, asseyez-vous par terre contre un mur intérieur et protégez votre tête et votre nuque avec vos bras."
-  - "Restez à l'écart des fenêtres, des miroirs, des armoires et des objets qui peuvent tomber."
-  - "À l'extérieur : allez dans un endroit dégagé, loin des bâtiments, des arbres, des poteaux, des câbles et des ponts."
-  - "En voiture : arrêtez-vous à un endroit sûr sans bloquer la route et restez dans le véhicule."
-  - "Après les secousses : attendez-vous à des répliques. Prenez l'escalier, jamais l'ascenseur. N'allumez pas de feu. Écoutez la radio pour connaître les consignes."
-  - "Si vous sentez une odeur de gaz : coupez l'arrivée, ouvrez les fenêtres et les portes, sortez et prévenez les services de secours."
-  - "Aidez les blessés si vous le pouvez. Appelez le 112. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas)."
+  - "Glissez-vous sous une table solide et tenez-vous jusqu'à la fin des secousses. Pas de table : asseyez-vous contre un mur intérieur et protégez tête et nuque."
+  - "Dehors : allez dans un endroit dégagé, loin des façades, arbres, câbles et ponts."
+  - "Mettez des chaussures, regardez qui est blessé et n'allumez rien."
+  - "Si vous sentez le gaz ou si le bâtiment est endommagé, sortez par l'escalier et restez à distance."
+  - "Attendez-vous à des répliques et abritez-vous alors à nouveau."
+  - "Coincé sous les décombres : bougez peu, couvrez votre bouche et frappez sur un tuyau ou un mur."
+  - "Aidez les blessés et appelez le 112. Si c'est impossible, envoyez quelqu'un à pied chercher de l'aide."
 niet:
-  - "N'utilisez pas l'ascenseur pour quitter un bâtiment."
-  - "N'allez pas chercher les enfants à l'école."
-  - "Ne retournez pas dans un bâtiment endommagé."
+  - "Ne pas courir dehors pendant les secousses."
+  - "Ne pas utiliser l'ascenseur."
+  - "N'allumer ni feu ni flamme."
+  - "Ne pas rentrer dans un bâtiment endommagé."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Centre de crise National : tremblement de terre"
     url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre
   - naam: "Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre"
     url: https://seismologie.be/fr/foire-aux-questions
-  - naam: "Observatoire royal de Belgique : séismologie"
-    url: https://seismologie.be/fr
+  - naam: "Ready.gov: Earthquakes"
+    url: https://www.ready.gov/earthquakes
+  - naam: "Ready.gov : Explosions"
+    url: https://www.ready.gov/explosions
+  - naam: "Centre de crise National : Explosion de substances explosives"
+    url: https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/decharge-de-substances-explosives
   - naam: "Centre de crise National : évacuer"
     url: https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer
   - naam: "Centre de crise National : kit d'urgence à la maison"
     url: https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison
-  - naam: "Ready.gov: Earthquakes"
-    url: https://www.ready.gov/earthquakes
-  - naam: "Centre de crise National : perturbation de l'infrastructure numérique"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales
-  - naam: "Centre de crise National : informations pendant une situation d'urgence"
-    url: https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence
-  - naam: "112.be : questions fréquentes"
-    url: https://112.be/fr/questions-frequentes
-  - naam: "SPF Économie : questions des ménages sur la pénurie d'électricité"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Reconnaître
+## Ce qui ne fonctionne plus
 
-Lors d'un tremblement de terre, le sol tremble ou vibre. Des répliques peuvent suivre la première secousse, parfois beaucoup plus tard.
+- **Votre maison.** Murs, cheminée et escalier peuvent être affaiblis. Les répliques peuvent achever le travail, parfois des jours plus tard.
+- **Gaz, eau et courant.** Des conduites se rompent. Le gaz fuit et peut exploser.
+- **Les secours.** Tout le monde a besoin d'aide en même temps. Les premières heures, vous vous débrouillez avec vos voisins.
 
-**Les tremblements de terre en Belgique.** La Belgique se trouve dans une zone dite stable. Pourtant, des tremblements de terre importants y ont déjà causé des dégâts par le passé. Exemples : les séismes de 1382 et 1449 en mer du Nord, de 1580 dans la Manche, de 1692 à Verviers, de 1756 à Düren (Allemagne), de 1938 à Zulzeke-Nukerke et de 1992 à Roermond (Pays-Bas). En moyenne, la Belgique connaît environ une fois tous les 40 ans un séisme de magnitude 5 ou plus, et environ une fois tous les 315 ans un séisme de magnitude 6 ou plus.
+Source : [Centre de crise National : Tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre](https://seismologie.be/fr/foire-aux-questions) · [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes)
 
-**Le plus grand danger** est l'endommagement ou l'effondrement des bâtiments. Les chutes d'objets, le verre, les fuites de gaz, les installations électriques endommagées et les incendies représentent aussi un risque. L'analyse des risques belge considère un tremblement de terre important comme peu probable.
+## Premières heures
 
-L'Observatoire royal suit l'activité sismique en permanence et prévient les services compétents lorsqu'un séisme est ressenti. La commune, la province ou le Centre de crise National travaillent alors avec leurs plans d'urgence généraux.
+**Pendant les secousses**
 
-Source : [Observatoire royal : FAQ](https://seismologie.be/fr/foire-aux-questions) · [Observatoire royal de Belgique](https://seismologie.be/fr) · [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre)
+1. Mettez-vous à quatre pattes et glissez-vous sous une table solide ou un bureau. Tenez-vous et suivez le mouvement.
+2. Pas de table ? Asseyez-vous contre un mur intérieur, loin des fenêtres et des armoires, et protégez tête et nuque avec les deux bras.
+3. Au lit : tournez-vous sur le ventre et mettez l'oreiller sur la tête et la nuque.
+4. Ne vous mettez pas dans l'embrasure d'une porte. Ne sortez que si la sortie est toute proche et sûre : façades et tuiles tombent.
+5. Dehors : allez dans un endroit dégagé, loin des bâtiments, arbres et câbles, et baissez-vous.
+6. En voiture : arrêtez-vous loin des ponts et des bâtiments, serrez le frein à main et restez assis.
 
-## Se préparer
+**Les secousses s'arrêtent**
 
-**À la maison.**
+1. Mettez des chaussures avant de faire un pas : il y a du verre. Vérifiez si vous et les autres êtes blessés.
+2. N'allumez rien et ne touchez aucun interrupteur tant que vous n'êtes pas sûr qu'il n'y a pas de fuite de gaz.
+3. Si vous sentez le gaz : fermez le robinet principal s'il est tout proche, ouvrez les portes et sortez. Voir [Couper et remettre le gaz, l'eau et l'électricité](/fr/app/gids/huis-afsluiten/).
+4. Si le bâtiment est endommagé, prenez manteau, eau, médicaments et téléphone et sortez par l'escalier. Testez chaque marche et restez du côté du mur. Ne prenez jamais l'ascenseur.
+5. Restez dehors dans un endroit dégagé, plus loin de la façade que la hauteur du bâtiment. Ne rentrez pas.
+6. Si vous sentez une réplique, abritez-vous à nouveau tout de suite.
+7. Si vous êtes à la mer, gagnez tout de suite un terrain plus élevé et restez-y.
 
-- Fixez les meubles lourds au mur pour qu'ils ne puissent pas basculer : bibliothèques, armoires, réfrigérateur, chauffe-eau, télévision.
-- Accrochez solidement les miroirs et les cadres.
-- N'accrochez pas d'objets lourds au-dessus de votre lit.
-- Placez les objets lourds et fragiles sur des étagères basses.
-- Sachez où couper le gaz, l'eau et l'électricité.
-- Vérifiez si votre logement se trouve dans une zone à risque. Pour une nouvelle construction : appliquez l'Eurocode 8, adapté à votre région. Cette norme européenne est en vigueur depuis 2011 et fixe la manière dont les bâtiments doivent résister aux tremblements de terre.
+Source : [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre](https://seismologie.be/fr/foire-aux-questions) · [Centre de crise National : Tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre)
 
-**Avec votre famille.**
+**Coincé sous les décombres**
 
-- Convenez de la manière de vous protéger, de l'endroit où vous retrouver et de la façon de vous rejoindre, même si vous ne pouvez pas vous joindre.
-- Entraînez-vous ensemble à vous mettre à l'abri. Participez à des exercices ou suivez-les.
-- Connaissez les informations officielles sur les risques et les consignes de sécurité.
+1. Bougez le moins possible et ne soulevez pas de poussière. Couvrez nez et bouche avec un vêtement.
+2. Frappez sur un tuyau ou un mur, ou sifflez. Frappez quelques coups, puis écoutez, et recommencez si vous entendez des voix.
+3. Ne criez qu'en dernier recours : vous inhalez alors beaucoup de poussière.
+4. Éclairez avec une lampe si vous percevez de la lumière ou des voix. N'utilisez ni allumette ni briquet : il peut y avoir du gaz.
+5. Envoyez un court message avec votre position et essayez le 112. Éteignez ensuite le téléphone et rallumez-le brièvement plus tard.
+6. Gardez la chaleur : tirez autour de vous vêtements et tissus dégagés.
 
-**Kit d'urgence.** Gardez prêt un kit avec une radio à piles, une lampe de poche, de l'eau potable, vos documents personnels, les médicaments indispensables, des couvertures, des vêtements de rechange, des conserves, une trousse de premiers secours et un sifflet pour appeler à l'aide. Faites en sorte d'être autonome pendant au moins 3 jours.
+**Quelqu'un d'autre est coincé**
 
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal : FAQ](https://seismologie.be/fr/foire-aux-questions) · [Centre de crise National : kit d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison) · [Ready.gov](https://www.ready.gov/earthquakes) · [Centre de crise National : infrastructure numérique](https://centredecrise.be/fr/risques-en-belgique/risques-societaux/defaillance-des-infrastructures-digitales)
+1. Appelez, faites silence et écoutez. Retenez l'endroit et placez-y un repère.
+2. Envoyez quelqu'un chercher de l'aide : le 112, ou à pied chez les pompiers.
+3. N'enlevez que des débris légers et détachés que vous soulevez sans effort. Ne tirez jamais sur une poutre ou une dalle qui soutient quelque chose : tout peut glisser.
+4. Ne rampez pas dans une cavité. Une réplique la referme.
+5. Continuez à parler à la personne coincée. Si un bras ou une jambe est écrasé, lisez d'abord [Écrasement et lésions dues à une explosion](/fr/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
-## Pendant
+Source : [Ready.gov : Explosions](https://www.ready.gov/explosions) · [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Centre de crise National : Explosion de substances explosives](https://centredecrise.be/fr/risques-en-belgique/risques-economiques-et-technologiques/decharge-de-substances-explosives)
 
-Protégez-vous immédiatement.
+## Premiers jours
 
-### À la maison
+- **Ne dormez pas dans une maison endommagée.** Fissures traversant le mur, façade penchée, portes coincées ou cheminée descellée : restez dehors. Voir [Réparations d'urgence à la maison](/fr/app/gids/noodherstellingen-woning/) et [Construire un abri](/fr/app/gids/beschutting-bouwen/).
+- **Gaz et courant** restent coupés jusqu'à ce que conduites et appareils soient contrôlés.
+- **N'utilisez pas** un poêle dont la cheminée est abîmée : du monoxyde de carbone peut entrer dans la maison.
+- **Eau.** Utilisez votre réserve. S'il sort encore de l'eau du robinet, remplissez tout et faites-la bouillir au moins 5 minutes : des conduites rompues peuvent aspirer de l'eau sale.
+- **Déblayer.** Portez chaussures épaisses, gants et masque. Soulevez les gros débris à plusieurs. Les enfants n'aident pas.
+- **Passez chez les voisins** et dressez ensemble la liste des présents et des absents : [Disparus et retrouvailles](/fr/app/gids/vermist-en-herenigen/).
 
-**Meilleur choix : s'abriter sous un meuble solide.**
+Source : [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Centre de crise National : Tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre](https://seismologie.be/fr/foire-aux-questions)
 
-1. Mettez-vous à genoux et en appui sur les mains.
-2. Glissez-vous sous une table, un bureau ou un lit solide.
-3. Protégez votre tête et votre nuque avec un bras et une main.
-4. Tenez-vous au meuble avec l'autre main. S'il bouge, bougez avec lui.
-5. Restez ainsi jusqu'à ce que les secousses s'arrêtent.
+## Plus de trois jours
 
-**Pas de meuble solide à proximité.** Asseyez-vous ou accroupissez-vous contre un mur intérieur, loin des fenêtres. Penchez-vous en avant pour protéger votre buste et tenez votre tête et votre nuque avec les deux bras. Un mur porteur ou une colonne est aussi un endroit où s'abriter.
+- Cherchez un logement intact : famille, voisins ou lieu d'accueil. Voir [Évacuer](/fr/app/gids/evacuatie/) et [En fuite et en centre d'accueil](/fr/app/gids/op-de-vlucht-en-in-de-opvang/).
+- Ne récupérez des affaires qu'après qu'une personne compétente en construction a examiné la maison. Allez-y à deux, de jour, brièvement, et faites attendre quelqu'un dehors.
+- Gardez votre lit loin des armoires et des fenêtres tant qu'il y a des répliques.
+- Pas de courant, d'eau ou de toilettes : voir [Panne de courant](/fr/app/wat-nu/stroomuitval/), [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/) et [Hygiène et sanitaires sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/).
 
-**Si vous êtes au lit.** Mettez-vous sur le ventre et couvrez votre tête et votre nuque avec un oreiller.
+Source : [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Centre de crise National : Tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre](https://seismologie.be/fr/foire-aux-questions)
 
-**Si vous êtes près d'une sortie.** Si la sortie est toute proche et que le chemin vers l'extérieur est sûr, allez vers un endroit dégagé, loin des bâtiments. En cas de doute, restez où vous êtes et abritez-vous.
-
-**Toujours.**
-
-- Restez à l'écart des fenêtres, des miroirs et du verre.
-- Ne vous placez pas dans l'encadrement d'une porte.
-- N'allumez pas de feu.
-- Écoutez ensuite la radio pour connaître les consignes.
-
-### À l'extérieur ou en déplacement
-
-- Restez dehors. Allez dans un endroit dégagé.
-- Restez à l'écart des bâtiments, des arbres, des lampadaires, des câbles électriques et de tout ce qui peut s'effondrer, comme les ponts, les corniches et les toits.
-- Si vous êtes dans un lieu public, abritez-vous à un endroit où vous ne serez pas pris dans une foule.
-- Baissez-vous, protégez votre tête et restez ainsi jusqu'à ce que les secousses s'arrêtent.
-- Si vous êtes à la côte, éloignez-vous le plus possible de la mer vers un terrain plus élevé. Restez aussi à l'écart de la côte longtemps après le séisme. La plupart des tsunamis sont causés par des séismes sous le fond marin.
-
-### En voiture
-
-- Arrêtez-vous à un endroit sûr sans bloquer la route. Laissez de la place aux services de secours.
-- Serrez le frein à main.
-- Restez dans le véhicule jusqu'à ce que les secousses s'arrêtent.
-- Écoutez la radio.
-- Si des câbles électriques sont tombés sur le véhicule, restez à l'intérieur et attendez les services de secours.
-
-### Au travail ou à l'école
-
-- Abritez-vous de la même manière qu'à la maison : sous un bureau ou une table solide, ou contre un mur intérieur.
-- Tenez informées les personnes dont vous êtes responsable.
-- N'utilisez jamais l'ascenseur pour quitter le bâtiment. Prenez l'escalier.
-- Entraînez-vous à l'avance avec vos collègues à vous protéger.
-
-### Enfants
-
-- N'allez pas chercher les enfants à l'école. L'école s'occupe d'eux.
-- Apprenez à l'avance aux enfants à se protéger sous une table et à s'y tenir.
-- Les enfants n'aident pas au nettoyage après le séisme.
-
-### Personnes vulnérables
+## Qui a besoin d'une aide supplémentaire
 
 - **Avec une canne :** baissez-vous et abritez-vous, ou asseyez-vous sur une chaise ou un lit et couvrez votre tête et votre nuque avec les deux mains. Gardez la canne près de vous.
 - **Avec un déambulateur :** bloquez les roues si possible, asseyez-vous prudemment le plus bas possible, couvrez votre tête et votre nuque et tenez-vous.
 - **En fauteuil roulant :** bloquez les roues, couvrez votre tête et votre nuque et tenez-vous.
 - Après le séisme, aidez vos voisins, surtout les personnes âgées et les personnes en situation de handicap, si vous pouvez le faire en sécurité.
-- Les personnes souffrant d'asthme, de maladies pulmonaires ou d'une immunité affaiblie évitent de préférence les bâtiments avec des fuites ou des moisissures visibles.
 
-### Animaux domestiques et autres animaux
+- **Les animaux** se cachent et peuvent mordre. Protégez-vous d'abord et laissez-les ensuite venir à vous calmement. Emmenez-les si vous partez.
 
-- Protégez-vous d'abord. Votre propre sécurité passe en premier.
-- Si vous devez quitter votre logement après le séisme, emmenez votre animal si possible. Dans un centre d'accueil, les petits animaux domestiques sont parfois admis. Suivez les consignes officielles.
-- Si votre animal doit rester sur place, laissez-lui de l'eau et de la nourriture pour au moins 24 heures et dites aux services de secours combien d'animaux il y a et où ils se cachent.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal : FAQ](https://seismologie.be/fr/foire-aux-questions) · [Ready.gov](https://www.ready.gov/earthquakes) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
-
-## Après
-
-**Les premières minutes.**
-
-- Attendez-vous à des répliques. Si vous en ressentez une, abritez-vous à nouveau et tenez-vous.
-- Vérifiez si vous êtes blessé. Aidez les autres si vous le pouvez.
-- Appelez le 112 en cas de blessés. Si l'appel ne passe pas, faites appeler quelqu'un d'autre ou demandez de l'aide dans votre voisinage (voir Numéros d'urgence, Si l'appel ne passe pas). Voir aussi les fiches de premiers secours.
-- N'allumez pas de feu, ne fumez pas et évitez les étincelles.
-- Si le bâtiment est endommagé, sortez et éloignez-vous du bâtiment. N'y retournez pas.
-- Prenez toujours l'escalier, jamais l'ascenseur.
-
-**Si vous êtes coincé sous des décombres.**
-
-- Tapez sur un tuyau ou un mur pour que les secouristes vous trouvent. Si le réseau fonctionne, envoyez aussi un SMS.
-- Couvrez votre bouche avec vos vêtements pour vous protéger de la poussière.
-- Utilisez un sifflet plutôt que de crier.
-
-**Gaz, eau et électricité.**
-
-- Les conduites peuvent être endommagées. Contrôlez le gaz, l'eau et l'électricité.
-- Si vous sentez une fuite : coupez l'arrivée, ouvrez les portes et les fenêtres, quittez le bâtiment et prévenez les autorités.
-- Si vous pouvez rentrer chez vous, coupez le gaz et l'électricité pour éviter les fuites.
-- Faites contrôler la cheminée. Une cheminée endommagée peut laisser entrer du monoxyde de carbone (CO) dans la maison.
-
-**Votre logement.**
-
-- Vérifiez si la structure de votre logement est endommagée. S'il semble dangereux, n'entrez pas et demandez l'avis d'un expert, comme les pompiers ou un ingénieur civil.
-- Prenez des photos des dégâts pour votre assurance.
-- Pour le nettoyage, portez des vêtements de protection et des chaussures solides. Ne déplacez pas seul des décombres lourds. Portez un masque en cas de moisissures.
-
-**Communication.**
-
-- Écoutez la radio et suivez les consignes des autorités. En cas de panne de courant, utilisez une radio à piles ou l'autoradio. Soyez aussi attentif aux véhicules de la police équipés de haut-parleurs.
-- N'appelez qu'en cas de réelle urgence. Si le réseau fonctionne, envoyez plutôt un SMS : cela fonctionne souvent mieux et économise votre batterie.
-- Signalez les situations dangereuses aux autorités.
-- Proposez votre aide aux services de secours.
-- Si vous ne pouvez pas rentrer chez vous : lors de situations d'urgence importantes, la commune ou la province ouvre un centre d'accueil, par exemple une salle de sport ou une salle des fêtes. Une personne de contact sur place y donne des informations.
-- Si vous avez ressenti le séisme, remplissez l'enquête sur seismologie.be dès qu'Internet fonctionne. Cela aide les services de secours.
-
-Source : [Centre de crise National](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Observatoire royal : FAQ](https://seismologie.be/fr/foire-aux-questions) · [Ready.gov](https://www.ready.gov/earthquakes) · [Centre de crise National : évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer) · [Centre de crise National : informations pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [112.be : questions fréquentes](https://112.be/fr/questions-frequentes) · [SPF Économie : questions des ménages sur la pénurie d'électricité](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
+Source : [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Centre de crise National : Évacuer](https://centredecrise.be/fr/que-pouvez-vous-faire/le-bon-reflexe/evacuer)
 
 ## À ne pas faire
 
-- Ne courez pas dehors en panique pendant les secousses si le chemin n'est pas sûr.
-- Ne vous placez pas dans l'encadrement d'une porte.
-- N'utilisez pas l'ascenseur.
-- N'allumez pas de feu, de bougie ou de cigarette après le séisme.
-- Ne retournez pas dans un bâtiment endommagé.
-- N'allez pas chercher les enfants à l'école.
-- N'appelez pas sans nécessité.
-- N'allez pas à la côte après un séisme important.
+- Ne pas courir dehors pendant les secousses.
+- Ne pas utiliser l'ascenseur.
+- N'allumer ni feu, ni bougie, ni cigarette.
+- Ne pas rentrer dans un bâtiment endommagé, même pour des affaires ou des animaux.
+- Ne pas tirer de lourds débris.
 
-Source : [Observatoire royal : FAQ](https://seismologie.be/fr/foire-aux-questions) · [Ready.gov](https://www.ready.gov/earthquakes)
+Source : [Observatoire royal de Belgique : questions fréquentes sur les tremblements de terre](https://seismologie.be/fr/foire-aux-questions) · [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Ready.gov : Explosions](https://www.ready.gov/explosions)
 
-## Plus d'informations
+## À préparer
 
-À lire à l'avance, ou quand Internet fonctionne :
+- Vissez armoires, chauffe-eau et télévision au mur. N'accrochez rien de lourd au-dessus du lit et placez les objets lourds en bas.
+- Placez chaussures, lampe et sifflet à côté du lit.
+- Sachez où couper gaz, eau et courant et accrochez-y la clé.
+- Convenez d'un endroit dégagé où vous retrouver dehors.
 
-- Séismes récents et enquête « Avez-vous senti un tremblement de terre ? » : [seismologie.be](https://seismologie.be/fr)
-- Risque et recommandations : [Centre de crise National : tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre)
-- Voir aussi les fiches **Fuite de gaz** et **Incendie**, ainsi que les fiches de premiers secours.
-
-Source : [Observatoire royal de Belgique](https://seismologie.be/fr)
+Source : [Centre de crise National : Tremblement de terre](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/tremblement-de-terre) · [Ready.gov : Earthquakes](https://www.ready.gov/earthquakes) · [Centre de crise National : Un kit d'urgence à la maison](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)

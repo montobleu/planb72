@@ -1,9 +1,9 @@
 ---
 titel: Réaction allergique et anaphylaxie
 volgorde: 15
-kort: "En cas de réaction allergique grave : appelez le 112 ou faites chercher de l'aide, aidez la personne à utiliser son propre auto-injecteur d'adrénaline et allongez-la, ou faites-la asseoir en cas de détresse respiratoire."
+kort: "Aidez aussitôt la personne à utiliser son propre auto-injecteur d'adrénaline. Allongée, ou assise si elle respire mal. Surveillez-la pendant 3 jours."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas de choc anaphylactique"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock
@@ -16,12 +16,12 @@ bronnen:
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
 
-Une réaction allergique survient après un contact avec quelque chose auquel une personne est allergique. Les causes les plus fréquentes d'une réaction grave sont les aliments, le venin d'insecte (comme une piqûre d'abeille ou de guêpe), les médicaments et le latex. Des plantes, un vaccin, ou un effort combiné à la consommation de blé peuvent aussi déclencher une réaction. Une personne qui a déjà eu une réaction sait souvent à quoi elle est allergique et a parfois des médicaments sur elle. Demandez-le.
+Les causes les plus fréquentes d'une réaction grave sont les aliments, le venin d'insecte (comme une piqûre d'abeille ou de guêpe), les médicaments et le latex. Demandez à quoi la personne est allergique et si elle a ses médicaments sur elle.
 
 Réaction allergique légère :
 
@@ -57,7 +57,7 @@ Source : [Gezondheid en Wetenschap : Choc anaphylactique](https://www.gezondheid
    - Si la victime respire plus difficilement couchée : aidez-la à s'asseoir ou à se mettre en position semi-assise, de façon confortable.
 8. Vérifiez régulièrement la conscience et la respiration jusqu'à l'arrivée des services de secours.
 9. Dites aux services de secours si un auto-injecteur a été utilisé et quand.
-10. Si la victime perd connaissance et ne respire pas normalement, commencez la réanimation (voir le sujet 2).
+10. Si la victime perd connaissance et ne respire pas normalement, commencez la réanimation (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
 11. Après utilisation, suivez les règles habituelles d'élimination des médicaments et du matériel médical usagés.
 
 Après l'utilisation d'un auto-injecteur, la victime doit toujours aller à l'hôpital.
@@ -97,7 +97,7 @@ Source : [Gezondheid en Wetenschap : Choc anaphylactique](https://www.gezondheid
 - Continuez à vérifier régulièrement la conscience et la respiration. Si la victime perd connaissance et ne respire pas normalement, réanimez-la.
 - Gardez la victime couchée si elle présente des signes de choc, ou assise si elle respire difficilement. Gardez-la au chaud.
 - Évitez tout nouveau contact avec ce qui a causé la réaction.
-- Une personne allergique a intérêt à toujours porter sur elle une carte d'allergie et ses médicaments prescrits, et à veiller à ce que son entourage sache où ils se trouvent. Une personne ayant une allergie connue qui part dans un endroit isolé s'y prépare tout particulièrement. Réfléchissez à l'avance à la manière de vous aider vous-même si vous êtes seul au début d'une réaction.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Choc anaphylactique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock)
 
@@ -115,10 +115,9 @@ Consultez un médecin après une piqûre si le dard ne peut pas être retiré, e
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Une réaction légère peut mettre la vie en danger en quelques minutes. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Essayez aussi de joindre un médecin généraliste à proximité (voir Que faire).
-- Si vous réanimez et êtes seul sans téléphone, voir le sujet 2 (Si l'appel ne passe pas).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Si vous réanimez et êtes seul sans téléphone, voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/) (Si l'appel ne passe pas).
 
 Source : [Gezondheid en Wetenschap : Choc anaphylactique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock) · [Gezondheid en Wetenschap : Piqûre d'abeille](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bijensteek) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

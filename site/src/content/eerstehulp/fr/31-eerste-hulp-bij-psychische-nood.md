@@ -1,7 +1,7 @@
 ---
 titel: Premiers secours en cas de détresse psychique
 volgorde: 31
-kort: "Restez calme, restez auprès de la personne et écoutez. Écartez d'abord une cause physique. En cas de désespoir, demandez directement si la personne pense au suicide. Ne laissez pas seule une personne en danger et appelez le 112 ou allez chercher de l'aide."
+kort: "Restez calme, restez avec la personne, écoutez. Écartez d'abord une cause physique. Demandez si elle pense au suicide. En danger, ne la laissez pas seule."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -41,10 +41,9 @@ origineel_datum: "2026-12-26"
 - **Pensées suicidaires.** Parler de mourir ou d'être un poids, ne voir aucune issue, faire ses adieux, donner ou régler ses affaires, rassembler des moyens, boire davantage, se replier sur soi.
 - **Agressivité menaçante.** Crier, fixer du regard, posture tendue, mouvements agités, lancer des objets.
 
-**Pensez d'abord au corps.** Une confusion soudaine ou un comportement étrange peut venir d'un taux de sucre trop bas (voir le sujet 20), d'un AVC (voir le sujet 10), d'un traumatisme crânien (voir le sujet 9), de la chaleur (voir le sujet 11), d'une infection grave (voir le sujet 24) ou d'une intoxication au CO. Une douleur dans la poitrine peut être un infarctus (voir le sujet 10).
+**Pensez d'abord au corps.** Une confusion soudaine ou un comportement étrange peut venir d'un taux de sucre trop bas (voir [Diabète](/fr/app/eerste-hulp/20-diabetes-te-lage-of-te-hoge-suiker/)), d'un AVC (voir [AVC et infarctus](/fr/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), d'un traumatisme crânien (voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)), de la chaleur (voir [Surchauffe et coup de chaleur](/fr/app/eerste-hulp/11-oververhitting-en-hitteslag/)), d'une infection grave (voir [Fièvre](/fr/app/eerste-hulp/24-koorts-bij-kinderen-en-volwassenen/)) ou d'une intoxication au CO. Une douleur dans la poitrine peut être un infarctus (voir [AVC et infarctus](/fr/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 
 Source : [Gezondheid en Wetenschap : Événement bouleversant](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [Gezondheid en Wetenschap : Crise de panique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap : Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Que faire
 
@@ -56,14 +55,14 @@ Source : [Gezondheid en Wetenschap : Événement bouleversant](https://www.gezon
 4. Demandez ce dont la personne a besoin maintenant : de l'eau, de la chaleur, un endroit calme, des nouvelles de sa famille.
 5. Amenez-la auprès de quelqu'un en qui elle a confiance.
 
-Vous en trouverez plus dans le guide Résilience mentale et premiers secours psychologiques.
+Vous en trouverez plus dans [Résilience mentale et premiers secours psychologiques](/fr/app/gids/mentale-veerkracht/).
 
 ### Attaque de panique
 
 1. Restez auprès de la personne et restez vous-même calme.
 2. Demandez si elle reconnaît cela et sait que cela peut être une attaque de panique. Si elle ne connaît pas cela ou si vous doutez, traitez-le comme un problème physique et cherchez une aide médicale.
 3. Dites que cela diminuera en quelques minutes.
-4. Respirez ensemble : inspirez calmement par le nez et expirez lentement. Laissez-la suivre votre rythme (voir le sujet 22).
+4. Respirez ensemble : inspirez calmement par le nez et expirez lentement. Laissez-la suivre votre rythme (voir [Asthme et essoufflement](/fr/app/eerste-hulp/22-astma-en-benauwdheid/)).
 5. Demandez ce qui aide et qui vous pouvez prévenir.
 
 ### Confusion ou psychose
@@ -83,7 +82,7 @@ Vous en trouverez plus dans le guide Résilience mentale et premiers secours psy
 4. S'il y a un plan concret, ne la laissez pas seule un instant. Retirez ce qu'elle pourrait utiliser, autant que possible en accord avec elle.
 5. Dites que vous ne pouvez pas porter cela seul et demandez qui vous pouvez faire venir.
 6. Si le danger est immédiat : Appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, voir Appelez le 112 si.
-7. Si elle s'est déjà fait du mal, soignez d'abord cette lésion. En cas de prise d'un produit ou de médicaments : voir le sujet 12.
+7. Si elle s'est déjà fait du mal, soignez d'abord cette lésion. En cas de prise d'un produit ou de médicaments : voir [Intoxication et CO](/fr/app/eerste-hulp/12-vergiftiging-en-co/).
 
 ### Agressivité menaçante
 
@@ -94,12 +93,11 @@ Vous en trouverez plus dans le guide Résilience mentale et premiers secours psy
 
 Source : [Gezondheid en Wetenschap : Événement bouleversant](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schokkende-gebeurtenis) · [WHO : Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap : Crise de panique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [Gezondheid en Wetenschap : Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Si les secours tardent à arriver
 
 - Relayez-vous pour qu'il y ait toujours quelqu'un auprès de la personne et que vous puissiez vous reposer.
 - Veillez à un rythme fixe : manger, boire, dormir et une petite tâche.
-- Laissez-la continuer à prendre ses propres médicaments comme prescrit (voir le guide Médicaments et soins).
+- Laissez-la continuer à prendre ses propres médicaments comme prescrit (voir [Médicaments et soins en situation d'urgence](/fr/app/gids/medicatie-en-zorg/)).
 - Gardez l'alcool et les drogues à distance.
 - En cas de risque de suicide : mettez sous clé les médicaments, les armes, les cordes et les objets tranchants.
 - Cherchez un médecin, un infirmier ou un autre professionnel de santé dans les environs si une personne ne peut plus s'occuper d'elle-même ou de ses enfants, ne dort pas depuis une semaine et est confuse, ou ne dit plus ce qu'elle compte faire.
@@ -113,7 +111,6 @@ Source : [Gezondheid en Wetenschap : Événement bouleversant](https://www.gezon
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [WHO : Psychological first aid, guide for field workers](https://www.who.int/publications/i/item/9789241548205) · [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Centre de crise National : Parlez-en (nl)](https://crisiscentrum.be/nl/wat-kan-jij-doen/zorg-voor-jezelf/praat-erover) · [Centre de crise National : Parlez-en (fr)](https://centredecrise.be/fr/que-pouvez-vous-faire/prenez-soin-de-vous/parlez-en) · [Centre de crise National : Parlez-en (de)](https://krisenzentrum.be/de/was-koennen-sie-tun/zorg-voor-jezelf/sprechen-sie-darueber)
 
-
 ## Appelez le 112 si
 
 - une personne est sur le point de se faire du mal ou d'en faire à autrui ;
@@ -124,12 +121,10 @@ Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Ne laissez pas seule une personne qui a un plan concret. Restez vous-même et envoyez quelqu'un d'autre chercher de l'aide.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Pensées suicidaires](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-zelfmoordgedachten) · [Gezondheid en Wetenschap : Psychose](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-psychose) · [Gezondheid en Wetenschap : Comportement agressif](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-agressief-gedrag) · [Gezondheid en Wetenschap : Crise de panique](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-paniekaanval) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

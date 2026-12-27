@@ -1,0 +1,188 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général : ambulance, pompiers et police",
+      "1247": "Ligne d’information de l’État, aussi pour les questions en cas de crise",
+      "16662": "Ligne antipoison",
+      "1220": "Ligne de conseil du médecin généraliste",
+      "6 558 088": "Soutien psychologique, en estonien ; en russe : 6 555 688 (19.00-07.00)",
+      "116 111": "Ligne d’aide aux enfants"
+    },
+    "kanalen": {
+      "EE-ALARM": {
+        "soort": "alerte sur le téléphone",
+        "wat": "SMS des autorités à toutes les personnes dans la zone touchée, en cas de danger de mort immédiat. Le message commence par le nom du service. Avec une carte SIM étrangère, il vient du +372 5950 0000.",
+        "voorbereiden": "Aucune inscription nécessaire. Choisissez votre langue auprès de votre opérateur."
+      },
+      "Apps Eesti en Ole valmis!": {
+        "naam": "Applications Eesti et Ole valmis!",
+        "soort": "application",
+        "wat": "Les applications officielles d’alerte. Ole valmis! contient aussi des consignes, des numéros d’urgence et les premiers secours.",
+        "voorbereiden": "Installez-les, activez les notifications et, dans Eesti, les alertes critiques."
+      },
+      "Kriis.ee": {
+        "soort": "site officiel",
+        "wat": "Site officiel de crise ; préparation sur olevalmis.ee.",
+        "voorbereiden": "Enregistrez kriis.ee et olevalmis.ee dans vos favoris."
+      },
+      "ERR en Vikerraadio": {
+        "naam": "ERR et Vikerraadio",
+        "soort": "radio et télévision",
+        "wat": "L’audiovisuel public : les autorités diffusent leurs informations sur les chaînes ERR et Vikerraadio.",
+        "voorbereiden": "Gardez une radio à piles ou à manivelle (ou l’autoradio) et notez la fréquence de Vikerraadio chez vous."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Un son montant et descendant pendant 1 minute, répété au moins 3 fois avec 30 secondes de pause : mettez-vous tout de suite à l’abri, loin des fenêtres. Les sirènes se trouvent dans les villes et ne s’entendent pas toujours à l’intérieur.",
+        "voorbereiden": "Écoutez le son à l’avance sur olevalmis.ee. Les tests sont annoncés."
+      },
+      "Informatielijn 1247": {
+        "naam": "Ligne d’information 1247",
+        "soort": "téléphone",
+        "wat": "Informations de l’État si vous n’avez pas internet. Depuis l’étranger : +372 600 1247.",
+        "voorbereiden": "Enregistrez le 1247 dans votre téléphone."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Entrez vite dans le local le plus proche et fermez portes, fenêtres, ventilation et cheminée. Restez à l’intérieur jusqu’à la fin du danger et suivez les messages officiels. Ne prenez des comprimés d’iode que si les autorités estoniennes le demandent.",
+      "opmerking": "L’Estonie n’a pas de centrale nucléaire. Leningrad (Russie) et Loviisa (Finlande) sont à moins d’environ 100 km. Les autorités ne donnent pas de zones en km.",
+      "coordinaten_status": "d’après Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "En cas de sirène ou d’alerte : allez tout de suite dans le local intérieur le plus proche, le plus bas possible, avec au moins deux murs entre vous et l’extérieur, loin des fenêtres. Il existe des abris publics, signalés par un triangle bleu sur fond orange ; beaucoup n’ouvrent qu’en cas de menace militaire accrue. Repérez dès maintenant sur la carte (olevalmis.ee ou application Ole valmis!) ceux près de chez vous et du travail."
+    },
+    "voorraad": {
+      "water_bron": "Päästeamet : 3 litres d’eau potable par personne et par jour, au moins pour un jour à la maison ; des réserves pour au moins une semaine",
+      "water_status": "valeur officielle"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: Rettungsdienst, Feuerwehr und Polizei",
+      "1247": "Informationstelefon des Staates, auch für Fragen in einer Krise",
+      "16662": "Giftnotruf",
+      "1220": "Hausärztliche Beratung am Telefon",
+      "6 558 088": "Seelische Unterstützung auf Estnisch; auf Russisch: 6 555 688 (19.00-07.00 Uhr)",
+      "116 111": "Kindertelefon"
+    },
+    "kanalen": {
+      "EE-ALARM": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "SMS der Behörden an alle im betroffenen Gebiet bei unmittelbarer Lebensgefahr. Die Nachricht beginnt mit dem Namen der Behörde. Bei ausländischer SIM-Karte kommt sie von +372 5950 0000.",
+        "voorbereiden": "Keine Anmeldung nötig. Stellen Sie die Sprache bei Ihrem Mobilfunkanbieter ein."
+      },
+      "Apps Eesti en Ole valmis!": {
+        "naam": "Apps Eesti und Ole valmis!",
+        "soort": "App",
+        "wat": "Die offiziellen Warn-Apps. Ole valmis! enthält auch Verhaltensregeln, Notrufnummern und Erste Hilfe.",
+        "voorbereiden": "Installieren Sie sie, erlauben Sie Mitteilungen und aktivieren Sie in Eesti die kritischen Warnungen."
+      },
+      "Kriis.ee": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Krisen-Website; Vorsorge auf olevalmis.ee.",
+        "voorbereiden": "Speichern Sie kriis.ee und olevalmis.ee als Lesezeichen."
+      },
+      "ERR en Vikerraadio": {
+        "naam": "ERR und Vikerraadio",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk: Die Behörden informieren über die ERR-Sender und Vikerraadio.",
+        "voorbereiden": "Halten Sie ein Batterie- oder Kurbelradio (oder das Autoradio) bereit und notieren Sie die Frequenz von Vikerraadio an Ihrem Ort."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Ein 1 Minute lang auf- und abschwellender Ton, mindestens 3 Mal mit 30 Sekunden Pause: sofort Schutz suchen, weg von Fenstern. Sirenen stehen in Städten und sind drinnen nicht immer zu hören.",
+        "voorbereiden": "Hören Sie sich den Ton vorab auf olevalmis.ee an. Tests werden angekündigt."
+      },
+      "Informatielijn 1247": {
+        "naam": "Informationstelefon 1247",
+        "soort": "Telefon",
+        "wat": "Auskunft des Staates ohne Internet. Aus dem Ausland: +372 600 1247.",
+        "voorbereiden": "Speichern Sie die 1247 in Ihrem Telefon."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie schnell in den nächsten Innenraum und schließen Sie Türen, Fenster, Lüftung und Kamin. Bleiben Sie drinnen, bis die Gefahr vorbei ist, und folgen Sie den amtlichen Meldungen. Nehmen Sie Jodtabletten nur, wenn die estnischen Behörden es sagen.",
+      "opmerking": "Estland hat kein Kernkraftwerk. Leningrad (Russland) und Loviisa (Finnland) liegen weniger als etwa 100 km entfernt. Die Behörden nennen keine Zonen in km.",
+      "coordinaten_status": "aus Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei Sirene oder Warnung: sofort in den nächsten Innenraum, so tief wie möglich, mit mindestens zwei Wänden zwischen Ihnen und draußen, weg von Fenstern. Es gibt öffentliche Schutzräume, erkennbar am blauen Dreieck auf orangem Grund; viele öffnen erst bei erhöhter militärischer Bedrohung. Suchen Sie jetzt auf der Karte (olevalmis.ee oder App Ole valmis!) die Orte bei Wohnung und Arbeit."
+    },
+    "voorraad": {
+      "water_bron": "Päästeamet: 3 Liter Trinkwasser pro Person und Tag, mindestens für einen Tag im Haus; Vorräte für mindestens eine Woche",
+      "water_status": "offizieller Wert"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: ambulance, fire and police",
+      "1247": "State helpline, also for questions during a crisis",
+      "16662": "Poisoning helpline",
+      "1220": "GP advice line",
+      "6 558 088": "Emotional support, in Estonian; in Russian: 6 555 688 (19:00-07:00)",
+      "116 111": "Child helpline"
+    },
+    "kanalen": {
+      "EE-ALARM": {
+        "soort": "alerts on your phone",
+        "wat": "Text message from the authorities to everyone in the affected area when lives are in immediate danger. It starts with the name of the authority. With a foreign SIM card it comes from +372 5950 0000.",
+        "voorbereiden": "No registration needed. Set your language preference with your mobile operator."
+      },
+      "Apps Eesti en Ole valmis!": {
+        "naam": "Eesti and Ole valmis! apps",
+        "soort": "app",
+        "wat": "The official warning apps. Ole valmis! also has instructions, emergency numbers and first aid.",
+        "voorbereiden": "Install them, allow notifications and turn on critical alerts in Eesti."
+      },
+      "Kriis.ee": {
+        "soort": "official website",
+        "wat": "Official crisis website; preparedness on olevalmis.ee.",
+        "voorbereiden": "Bookmark kriis.ee and olevalmis.ee."
+      },
+      "ERR en Vikerraadio": {
+        "naam": "ERR and Vikerraadio",
+        "soort": "radio and TV",
+        "wat": "The public broadcaster: the government shares updates on ERR channels and Vikerraadio.",
+        "voorbereiden": "Keep a battery or wind-up radio (or your car radio) ready and note the Vikerraadio frequency where you live."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "A rising and falling tone for 1 minute, repeated at least 3 times with 30-second pauses: take shelter at once, away from windows. Sirens are in towns and may not be heard indoors.",
+        "voorbereiden": "Listen to the sound in advance on olevalmis.ee. Tests are announced beforehand."
+      },
+      "Informatielijn 1247": {
+        "naam": "State helpline 1247",
+        "soort": "telephone",
+        "wat": "Information from the state when you have no internet. From abroad: +372 600 1247.",
+        "voorbereiden": "Save 1247 in your phone."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get into the nearest indoor space quickly and close doors, windows, ventilation and chimney openings. Stay inside until the danger has passed and follow official news. Take iodine tablets only if the Estonian authorities tell you to.",
+      "opmerking": "Estonia has no nuclear power plant. Leningrad (Russia) and Loviisa (Finland) are less than about 100 km away. The authorities give no zones in km.",
+      "coordinaten_status": "from Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "When you hear a siren or get an alert: go at once to the nearest indoor space, as low as possible, with at least two walls between you and outside, away from windows. There are public shelters, marked with a blue triangle on an orange background; many open only when the military threat rises. Find the ones near home and work on the map now (olevalmis.ee or the Ole valmis! app)."
+    },
+    "voorraad": {
+      "water_bron": "Rescue Board: 3 litres of drinking water per person per day, at least one day’s supply at home; supplies for at least a week",
+      "water_status": "official value"
+    }
+  }
+}

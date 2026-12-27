@@ -1,20 +1,15 @@
 ---
 // Bronnen van een app-pagina, samen onderaan, zoals bij de gidsen (rehype-bron.mjs).
-// Geen bronlinks in de lopende tekst. Een bron die bij één land hoort, krijgt data-land,
-// zodat ze alleen zichtbaar is als dat land gekozen is.
+// Geen bronlinks in de lopende tekst. Een bron die bij één land hoort, is alleen
+// zichtbaar als de pagina dat land toont; bronnen van andere landen voegt lib/landinfo.ts toe.
 import type { Taal } from '../i18n/talen';
-import { register } from '../lib/register';
+import { bronTitel as naam } from '../lib/register';
 
 type Bron = string | null | undefined | { url: string | null | undefined; land?: string };
 interface Props { taal: Taal; bronnen: Bron[] }
 const { taal, bronnen } = Astro.props;
 const TITEL: Record<Taal, string> = { nl: 'Bronnen', fr: 'Sources', de: 'Quellen', en: 'Sources' };
 
-const naam = (url: string) => {
-  const r = register.find((b) => b.url === url);
-  if (r) return r.naam;
-  try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; }
-};
 
 // Per url één regel; een bron die in meerdere landen gebruikt wordt, toont bij elk van die landen.
 const perUrl = new Map<string, Set<string> | null>();
@@ -40,19 +35,19 @@ const lijst = [...perUrl].map(([url, landen]) => ({ url, naam: naam(url), landen
 )}
 <style is:global>
   /* Bron van een land dat niet gekozen is: verbergen (zelfde regel als data-land in Landkeuze). */
-  html[data-landen] .bronvermelding li[data-landen] { display: none; }
+  html[data-toon-land] .bronvermelding li[data-landen] { display: none; }
 </style>
 <script is:inline>
   (function () {
-    var gekozen = (document.documentElement.dataset.landen || '').split(' ');
+    var gekozen = (document.documentElement.dataset.toonLand || '').split(' ');
     function toon() {
-      gekozen = (document.documentElement.dataset.landen || '').split(' ');
+      gekozen = (document.documentElement.dataset.toonLand || '').split(' ');
       document.querySelectorAll('.bronvermelding li[data-landen]').forEach(function (li) {
         var zien = li.dataset.landen.split(' ').some(function (c) { return gekozen.indexOf(c) >= 0; });
         li.style.display = zien ? 'list-item' : 'none';
       });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', toon); else toon();
-    document.addEventListener('pb72-landen', toon);
+    document.addEventListener('pb72-landinfo', toon);
   })();
 </script>

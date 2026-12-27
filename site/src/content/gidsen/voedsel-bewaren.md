@@ -117,7 +117,7 @@ Drogen vraagt weinig materiaal en het resultaat weegt bijna niets. Streef naar 6
 
 **In de zon drogen** werkt alleen voor fruit, en vraagt minstens 29 °C en een luchtvochtigheid onder 60 procent. Dat haal je in België zelden meerdere dagen na elkaar. Groenten en vlees droog je niet in de zon. Bonen die je als droge boon wil bewaren, laat je wel aan de plant drogen.
 
-**Vlees drogen:** snij mager vlees in repen van hoogstens 6 mm en verwijder het vet. Kook de repen eerst 5 minuten in marinade of zout water, tot ze binnenin 71 °C halen. Droog ze pas daarna bij 60 °C, tot een reep barst maar niet breekt. Op kamertemperatuur blijven ze ongeveer 2 weken goed. Vlees drogen zonder eerst te verhitten doodt ziektekiemen niet.
+**Vlees drogen:** snij mager vlees in repen van hoogstens 6 mm en verwijder het vet. Kook de repen eerst 5 minuten in marinade of zout water, tot ze binnenin 71 °C halen. Voor gevogelte is dat 74 °C, voor wild boven 80 °C. Everzwijn droog je niet. Droog ze pas daarna bij 60 °C, tot een reep barst maar niet breekt. Op kamertemperatuur blijven ze ongeveer 2 weken goed. Vlees drogen zonder eerst te verhitten doodt ziektekiemen niet.
 
 **Bewaren:** laat afkoelen en doe in goed sluitende potten of zakken. Schud gedroogd fruit 7 tot 10 dagen lang elke dag. Zie je vocht op het glas, droog dan verder. Bewaar koel, droog en donker. Fruit blijft bij 16 °C ongeveer 1 jaar goed en bij 27 °C 6 maanden, groenten ongeveer half zo lang. Weg met alles waar schimmel op staat.
 

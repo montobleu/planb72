@@ -15,7 +15,7 @@ const nl = {
   },
   waarom: {
     zout: 'Koken, chloor, tabletten, gewone filters en zon halen geen zout uit water. Zout water drinken droogt je uit.',
-    regen: 'Opgevangen regenwater is niet schoon genoeg om te drinken. Gebruik het om te wassen, schoon te maken en het toilet door te spoelen. Zo spaar je drinkwater.',
+    regen: 'Regen die rechtstreeks in een schone bak viel, is de beste noodbron. Water van een dak drink je alleen als er niets anders is. Behandel het altijd. Gebruik geen water van een asbestdak en geen regen na een chemisch of nucleair ongeval.',
     zwembad: 'Drink dit water niet. Gebruik het om te wassen, schoon te maken en het toilet door te spoelen.',
     overstroming: 'Overstromingswater is onveilig, ook na behandelen. Raak het zo weinig mogelijk aan.',
     chemisch: 'Geen enkele gewone methode maakt dit water veilig: niet koken, niet ontsmetten, niet filteren. Zoek ander water.',
@@ -62,7 +62,7 @@ const fr: WaterTekst = {
   oordeel: { behandelen: 'Potable après traitement', distilleren: 'Seule la distillation enlève le sel', sanitair: 'À ne pas boire', niet: 'À ne pas utiliser, même après traitement' },
   waarom: {
     zout: "Faire bouillir, le chlore, les comprimés, les filtres ordinaires et le soleil n'enlèvent pas le sel. Boire de l'eau salée déshydrate.",
-    regen: "L'eau de pluie recueillie n'est pas assez propre pour être bue. Utilisez-la pour vous laver, nettoyer et tirer la chasse. Vous économisez ainsi l'eau potable.",
+    regen: "La pluie tombée directement dans un récipient propre est la meilleure source de secours. Ne buvez l'eau d'un toit que s'il n'y a rien d'autre. Traitez-la toujours. N'utilisez pas l'eau d'un toit en amiante, ni la pluie après un accident chimique ou nucléaire.",
     zwembad: 'Ne buvez pas cette eau. Utilisez-la pour vous laver, nettoyer et tirer la chasse.',
     overstroming: "L'eau d'inondation est dangereuse, même après traitement. Évitez autant que possible de la toucher.",
     chemisch: "Aucune méthode ordinaire ne rend cette eau sûre : ni l'ébullition, ni la désinfection, ni la filtration. Cherchez une autre eau.",
@@ -108,7 +108,7 @@ const de: WaterTekst = {
   oordeel: { behandelen: 'Nach Behandlung trinkbar', distilleren: 'Nur Destillieren entfernt das Salz', sanitair: 'Nicht zum Trinken', niet: 'Nicht verwenden, auch nicht nach Behandlung' },
   waarom: {
     zout: 'Abkochen, Chlor, Tabletten, gewöhnliche Filter und Sonne entfernen kein Salz. Salzwasser zu trinken trocknet den Körper aus.',
-    regen: 'Aufgefangenes Regenwasser ist nicht sauber genug zum Trinken. Verwenden Sie es zum Waschen, Putzen und für die Toilettenspülung. So sparen Sie Trinkwasser.',
+    regen: 'Regen, der direkt in ein sauberes Gefäß fiel, ist die beste Notquelle. Wasser von einem Dach trinken Sie nur, wenn es nichts anderes gibt. Behandeln Sie es immer. Verwenden Sie kein Wasser von einem Asbestdach und keinen Regen nach einem Chemie- oder Atomunfall.',
     zwembad: 'Trinken Sie dieses Wasser nicht. Verwenden Sie es zum Waschen, Putzen und für die Toilettenspülung.',
     overstroming: 'Hochwasser ist unsicher, auch nach Behandlung. Berühren Sie es so wenig wie möglich.',
     chemisch: 'Keine gewöhnliche Methode macht dieses Wasser sicher: weder Abkochen noch Desinfizieren noch Filtern. Suchen Sie anderes Wasser.',
@@ -154,7 +154,7 @@ const en: WaterTekst = {
   oordeel: { behandelen: 'Drinkable after treatment', distilleren: 'Only distilling removes the salt', sanitair: 'Not for drinking', niet: 'Do not use, even after treatment' },
   waarom: {
     zout: 'Boiling, chlorine, tablets, ordinary filters and sunlight do not remove salt. Drinking salt water dehydrates you.',
-    regen: 'Collected rainwater is not clean enough to drink. Use it for washing, cleaning and flushing the toilet. That saves drinking water.',
+    regen: 'Rain that fell straight into a clean container is the best emergency source. Drink water from a roof only if there is nothing else. Always treat it. Do not use water from an asbestos roof, or rain after a chemical or nuclear accident.',
     zwembad: 'Do not drink this water. Use it for washing, cleaning and flushing the toilet.',
     overstroming: 'Flood water is unsafe, even after treatment. Touch it as little as possible.',
     chemisch: 'No ordinary method makes this water safe: not boiling, not disinfecting, not filtering. Look for other water.',

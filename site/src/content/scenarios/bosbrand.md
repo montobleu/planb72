@@ -1,190 +1,148 @@
 ---
 titel: Natuurbrand
 volgorde: 13
-kort: "Brand in bos, heide, duinen of veld in de buurt, of de overheid waarschuwt voor hoog brandgevaar."
+kort: "Vuur in bos, heide of veld komt dichterbij, of er hangt dichte rook: welke kant je op gaat, wanneer je zelf beslist te vertrekken, wat je doet als je ingesloten raakt en hoe je de rook buiten houdt."
 stappen:
-  - "In de natuur: volg de paden weg van het vuur en de rook, bij voorkeur dwars op de windrichting. Loop nooit voor het vuur uit."
-  - "Ga naar een openbare weg, een grote verharde plek of de bebouwde kom. Help anderen mee en spreek mensen aan die je tegenkomt."
-  - "Bel zo snel mogelijk 112 en geef je plaats door met herkenningspunten: paden, vijvers, uitkijktorens, parkings. Geen bereik: vertrek en verwittig de mensen die je onderweg tegenkomt. Zie ook Noodnummers, Als bellen niet lukt."
-  - "Thuis bij de natuur: sluit ramen en deuren en wacht op de instructies van de overheid."
-  - "Vertrek als de overheid het vraagt. Sluit dan elektriciteit en gas af. Evacueer niet op eigen initiatief."
-  - "Hou wegen en boswegen vrij voor de hulpdiensten. Blijf weg van het brandgebied."
+  - "Buiten: ga dwars op de wind weg van vuur en rook, naar een weg, een kale plek of de bebouwde kom."
+  - "Waarschuw wie je tegenkomt. Bel 112 met een herkenningspunt. Lukt dat niet, ga dan door en waarschuw het eerste huis."
+  - "Thuis: zie je vlammen of vallen er vonken en is de weg vrij, vertrek dan nu. Volg wat hulpdiensten zeggen als je hen hoort."
+  - "Is het vuur ver: sluit ramen, deuren en roosters, zet ventilatie uit en ga in de kamer die het verst van de rook ligt."
+  - "Doof kachels en kaarsen in een afgesloten kamer. Word je suf of krijg je hoofdpijn, ga dan weg of verlucht."
+  - "Ingesloten: blijf in een stevig huis of in de auto op een kale plek, laag en bedekt, tot het vuur voorbij is."
 niet:
-  - "Rook niet en maak geen vuur of barbecue in bos of natuur."
-  - "Gooi geen peuken weg, ook niet uit het autoraam."
-  - "Parkeer niet in hoog of droog gras."
+  - "Niet voor het vuur uit lopen."
+  - "Niet door dichte rook rijden."
+  - "Geen vuur, peuk of barbecue in droge natuur."
+  - "As en roet niet droog vegen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: natuurbrand"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand
-  - naam: "Agentschap Natuur en Bos: waarschuwingen"
-    url: https://natuurenbos.be/waarschuwingen
-  - naam: "Service public de Wallonie: feux de nature et de forêt"
-    url: https://environnement.wallonie.be/feux
-  - naam: "Nationaal Crisiscentrum: evacueren"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
-  - naam: "Nationaal Crisiscentrum: schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
+  - naam: "Brandweer Nederland: blijf uit de rook"
+    url: https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/
+  - naam: "Suomi.fi: Wildfires and major building fires"
+    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires
   - naam: "Brandweer Nederland: natuurbrand"
     url: https://www.brandweer.nl/onderwerpen/natuurbrand/
   - naam: "Brandweer Nederland: natuurbrand in de buurt"
     url: https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/
-  - naam: "Brandweer Nederland: tips op en aan je (vakantie)woning"
-    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/
-  - naam: "Brandweer Nederland: tips tijdens je dagje uit"
-    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/
+  - naam: "NFCC: overleven bij een natuurbrand"
+    url: https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/
   - naam: "Ready.gov: Wildfires"
     url: https://www.ready.gov/wildfires
-  - naam: "Nationaal Crisiscentrum: informatie tijdens een noodsituatie"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "GGD Leefomgeving: rook- en roetoverlast bij brand"
+    url: https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/
+  - naam: "University of California: ingesloten door een natuurbrand"
+    url: https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire
+  - naam: "USGS: protecting against volcanic ash"
+    url: https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html
+  - naam: "Better Health Channel: regenwater na een natuurbrand"
+    url: https://www.betterhealth.vic.gov.au/health/HealthyLiving/bushfires-and-water-tanks
+  - naam: "Brandweer Nederland: tips tijdens je dagje uit"
+    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/
+  - naam: "Brandweer Nederland: tips op en aan je (vakantie)woning"
+    url: https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/
 ---
 
-## Herkennen
+## Wat valt weg
 
-Een natuurbrand is een brand in bos, heide, duinen, grasland of veld. Hitte, droogte en wind kunnen van een kleine vonk een grote brand maken. De grootste gevaren zijn dat het vuur je verrast en insluit, en de rook.
+- **Schone lucht.** Rook trekt kilometers ver en blijft soms dagen hangen.
+- **Wegen.** Vuur, rook en verkeer sluiten de weg af. Vertrek dus vroeg of niet.
+- **Hulp en berichten.** De brandweer is met het vuur bezig. Zonder netwerk krijg je misschien geen waarschuwing.
 
-**Brandgevaar in Vlaanderen.** Het Agentschap Natuur en Bos (ANB) geeft per provincie een kleurcode voor het brandgevaar in natuurgebieden: groen, geel, oranje of rood. Groen betekent weinig gevaar: er is geen bijzonder risico, en bij een brand rukt de brandweer met normale sterkte uit. Hoe hoger de code, hoe groter het gevaar. Bij brand- of stormgevaar kunnen natuurgebieden ontoegankelijk worden. Bekijk de code op natuurenbos.be voor je vertrekt. Ook eigenaars van andere openbare en private bossen lopen hetzelfde risico.
+Bron: [Nationaal Crisiscentrum: Natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Brandweer Nederland: blijf uit de rook](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/) · [Suomi.fi: Wildfires and major building fires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires)
 
-**Brandgevaar in Wallonië.** Bij droogte kunnen de burgemeester of de gouverneur een plaatselijk verbod opleggen. Op gevoelige plaatsen staan informatieborden. Het verbod staat ook op de website van de gemeente.
+## Eerste uren
 
-**Informatie.** Volg bij een brand in de buurt de officiële kanalen van gemeente en overheid: radio, tv en omroepwagens van de politie, en als het netwerk werkt ook BE-Alert, websites en sociale media. Vertrouw niet op geruchten of berichten van onbekende accounts op sociale media.
+**Je bent buiten**
 
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Agentschap Natuur en Bos](https://natuurenbos.be/waarschuwingen) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie)
+1. Kijk waar de rook heen trekt: daar gaat het vuur ook heen. Ga er dwars op weg. Trekt de rook naar het noorden, ga dan naar het oosten of het westen.
+2. Volg bestaande paden naar een weg, een groot verhard plein, een kale akker of de bebouwde kom. Loop niet voor het vuur uit.
+3. Loop rustig: hoe harder je ademt, hoe meer rook je binnenkrijgt. Hou een doek voor neus en mond.
+4. Neem iedereen mee die je tegenkomt. Bel 112 met een herkenningspunt. Geen bereik? Ga door en waarschuw het eerste huis.
 
-## Voorbereiden
+**Je bent thuis**
 
-### Een brand voorkomen
+Vraagt de overheid of de brandweer om te vertrekken of te blijven, doe dat dan meteen. Hoor je niets, dan beslis je zelf:
 
-- Rook niet in bos of natuur. Maak er geen vuur, ook geen barbecue of kampvuur. In Wallonië is vuur maken in het bos uitdrukkelijk verboden.
-- Gooi nooit peuken weg in de natuur, ook niet uit het autoraam.
-- Parkeer niet in hoog of droog gras. De uitlaat of katalysator wordt heet genoeg om het gras te doen ontbranden.
-- Parkeer alleen op officiële parkings. Blokkeer geen slagboom, pad of bosweg: daar moeten brandweer en ambulance door.
-- Wees voorzichtig met gereedschap dat vonken of hitte maakt, zoals een slijpschijf of een heteluchtpistool.
-- Verbrand in Wallonië geen groenafval binnen 25 meter van een bos. Hou water bij de hand en volg de gemeentelijke regels.
-- Zet een barbecue op een stabiele, onbrandbare ondergrond zoals stenen, grind of tegels, ver van brandbare planten. Hou een emmer water of zand bij de hand.
-- Houtskool en briketten kunnen na gebruik blijven smeulen. Gooi ze voorzichtig weg.
-- Neem glas en afval mee naar huis.
-- Neem altijd een gsm mee als je de natuur in gaat. Installeer vooraf de 112-app.
+| Situatie | Wat je doet |
+|---|---|
+| Je ziet vlammen of er vallen vonken, en de weg weg van het vuur is vrij | Vertrek nu, dwars op de wind. Te voet of met de fiets als de weg vol staat. |
+| Je ziet of ruikt rook, het vuur is ver en trekt niet naar jou | Blijf binnen, hou de rook buiten en kijk elk halfuur waar de rook heen gaat |
+| De weg is afgesloten door vuur of dichte rook | Blijf in een stevig huis: zie Ingesloten |
 
-### Je woning aan de rand van bos of heide
+Wie traag is, kinderen en zieken vertrekken als eersten. Sluit ramen en deuren, gas en stroom, en neem je vluchttas: zie [Evacueren](/app/gids/evacuatie/).
 
-Woon je dicht bij de natuur:
+Bron: [Nationaal Crisiscentrum: Natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Brandweer Nederland: natuurbrand](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland: natuurbrand in de buurt](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [NFCC: overleven bij een natuurbrand](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [GGD Leefomgeving: rook- en roetoverlast bij brand](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [Suomi.fi: Wildfires and major building fires](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/wildfires-and-major-building-fires)
 
-- Maak dak en dakgoten minstens twee keer per jaar schoon, in de lente en de herfst. Doe het vaker in droge periodes.
-- Laat het rookkanaal vegen en plaats een vonkenvanger.
-- Stapel geen brandhout tegen de woning.
-- Hou 3 tot 5 meter afstand tussen beplanting en gebouwen. Hou brandbare beplanting minstens 5 meter van een propaantank.
-- Naaldbomen en coniferen branden snel. Plant ze minstens 10 meter van gebouwen. Berk, beuk, eik, esdoorn, kastanje, populier en walnoot branden minder snel.
-- Ruim dode bladeren, takken en snoeiafval op. Maai het gras kort in droge periodes.
-- Leg grind of stenen als brandgang. Hou paden en opritten vrij van planten.
-- Zorg dat je huisnummer goed zichtbaar is en dat de brandweer tot bij je woning kan. Een brandweerwagen is tot 3,5 meter breed en 4,2 meter hoog.
-- Hou een tuinslang klaar die alle delen van je terrein bereikt. Een vijver met een pomp kan ook helpen om een kleine brand nat te houden.
+**Ingesloten**
 
-### Met je gezin
+- **In huis.** Vul bad, gootsteen en emmers met water. Sluit alles en leg natte handdoeken tegen kieren. Zet meubels weg van de ramen. Ga naar de kant die het verst van het vuur ligt, bij een uitgang, en blijf laag. Doof vonken die binnenkomen. Het wordt luid en heet, maar het vuurfront trekt voorbij. Brandt het huis zelf, ga dan naar buiten, naar grond die al verbrand is.
+- **In de auto.** Zet hem naast de weg op een kale plek, liefst achter een muur, met de lichten aan. Sluit ramen en luchtinlaat. Ga onder de rand van de ramen liggen met een wollen of katoenen deken over je heen. Stap pas uit als het vuur voorbij is.
+- **Buiten.** Zoek een muur, rotsblok, greppel of kale plek zonder begroeiing. Bedek je huid met wol of katoen, ga op je buik liggen en bedek je met vochtige aarde. Ga daarna naar grond die al verbrand is.
 
-- Hou de tank van de auto minstens half vol, of de batterij opgeladen, zodat je snel kunt vertrekken.
-- Spreek af waar je samenkomt, hoe je elkaar bereikt en wat je meeneemt.
-- Leg identiteitskaarten, medicatie, water, spullen voor huisdieren en telefoons samen op een vaste plek.
-- Ken je vluchtroute, ook als het druk is op de weg. Te voet of met de fiets kan sneller en veiliger zijn dan met de auto.
-- Spreek vooraf af met familie of vrienden waar je naartoe kunt.
-- Leg een noodpakket klaar, met ook een N95-mondmasker tegen rook.
+Bron: [University of California: ingesloten door een natuurbrand](https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire) · [NFCC: overleven bij een natuurbrand](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires)
 
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland: woning](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/) · [Brandweer Nederland: dagje uit](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/) · [Brandweer Nederland: in de buurt](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov](https://www.ready.gov/wildfires)
+**De rook buiten houden**
 
-## Tijdens
+1. Sluit ramen, deuren, roosters en de klep van de open haard. Zet ventilatie, dampkap en airco met buitenlucht uit.
+2. Kies één kamer die het verst van de rook ligt. Leg natte handdoeken tegen de deur en plak kieren af met tape.
+3. Doof kachel, geiser en elk toestel met open vlam. Steek geen kaarsen aan.
+4. Doe kleren die naar rook ruiken uit bij de deur.
+5. Blijf rustig zitten en drink water. Een goed sluitend FFP2-masker houdt stof tegen, geen gassen. Zet er geen op bij een baby of wie het zelf niet kan afzetten.
+6. Afdichten is voor korte tijd. Word je suf, krijg je hoofdpijn of wordt het te warm, ga dan weg of verlucht zodra de rook dunner is.
 
-### Thuis
+Benauwd of verward door rook: zie [Vergiftiging en CO](/app/eerste-hulp/12-vergiftiging-en-co/) en [Astma, benauwdheid en hyperventilatie](/app/eerste-hulp/22-astma-en-benauwdheid/). Ruikt de rook naar chemische stoffen, volg dan [Chemische wolk](/app/wat-nu/chemisch/).
 
-- Bel 112 als je een brand ziet of als iemand in gevaar is. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt).
-- Sluit ramen en deuren.
-- Evacueer niet op eigen initiatief. Wacht op de aanbevelingen van de overheid via de radio en omroepwagens, en als het netwerk werkt via BE-Alert.
-- Kijk of buren, ouderen en mensen met een beperking hulp nodig hebben.
-- Moet je vertrekken: sluit elektriciteit en gas af, neem je noodpakket en vertrek meteen.
-- Kun je niet weg en is er geen bevel om te vertrekken: blijf binnen met ramen en deuren dicht. Bij rook: blijf in een kamer die je van de buitenlucht kunt afsluiten, en zet de ventilatie op recirculatie of sluit de luchtinlaat.
-- Zit je echt vast: doe de lichten aan, zodat hulpverleners je vinden. Bel 112 en geef je plaats door. Reken op vertraging.
+Bron: [Brandweer Nederland: blijf uit de rook](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/) · [GGD Leefomgeving: rook- en roetoverlast bij brand](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires)
 
-### Buiten of onderweg
+## Eerste dagen
 
-**Beste keuze: weg van het vuur, dwars op de wind.**
+- **Verlucht als de lucht opklaart,** vaak 's nachts of na regen of als de wind draait. Sluit weer als je rook ruikt.
+- **Hou wacht.** Spreek met buren af wie 's nachts naar vuur en wind kijkt en hoe je iedereen wekt.
+- **Doof vonken rond het huis** met emmers water, een schop en natte doeken, alleen als je veilig weg kunt. Klim niet op het dak.
+- **Doe geen zwaar werk buiten** en laat kinderen binnen spelen. Zij ademen sneller.
+- **Hou je tas klaar bij de deur** en de auto met de neus naar de weg.
 
-1. Volg de bestaande paden weg van het vuur en de rookkolom.
-2. Loop dwars op de richting waarin de brand zich verplaatst. Loop niet voor het vuur uit en niet naar het vuur toe. Komt de brand uit het zuiden, ga dan naar het oosten of westen, niet naar het noorden.
-3. Ga naar een openbare weg, een grote verharde plek of de bebouwde kom.
-4. Help andere mensen naar een veilige plek.
-5. Bel zo snel mogelijk 112 of gebruik de 112-app. Geef je plaats met herkenningspunten: paden, vijvers, uitkijktorens, parkings.
+Bron: [GGD Leefomgeving: rook- en roetoverlast bij brand](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [NFCC: overleven bij een natuurbrand](https://nfcc.org.uk/control-measure/protect-people-at-risk-fire-survival-guidance-wildfire-fcg/) · [Brandweer Nederland: natuurbrand in de buurt](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Nationaal Crisiscentrum: Natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand)
 
-**Geen bereik of lukt bellen niet?** Vertrek zo snel mogelijk en verwittig de mensen die je onderweg tegenkomt (zie Noodnummers, Als bellen niet lukt).
+## Wie extra hulp nodig heeft
 
-Neem geen risico's en volg de instructies van brandweer en boswachters.
+- **Wie long- of hartziek is,** gaat bij de eerste rook weg uit het gebied of in de schone kamer, met zijn geneesmiddelen.
+- **Wie zuurstof gebruikt,** blijft ver van elke vlam.
+- **Buren die slecht te been zijn:** ga kijken, sluit hun ramen en spreek af wie hen meeneemt.
+- **Huisdieren** haal je binnen. **Vee** zet je uit de rook, op een kale weide of een plek zonder droog gras. Dek drinkwater en voer af.
 
-### In de auto
+Bron: [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [GGD Leefomgeving: rook- en roetoverlast bij brand](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [Brandweer Nederland: natuurbrand in de buurt](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/)
 
-- Blokkeer geen paden, boswegen of toegangen. Laat de weg vrij voor brandweer en ambulance.
-- Volg de instructies van politie en brandweer. Moet je vertrekken, neem dan de route die de overheid opgeeft.
-- Is de weg druk of afgesloten, overweeg dan te voet of met de fiets te vertrekken.
+## Als het voorbij is
 
-### Op het werk of op school
+1. Ga pas terug als het vuur weg is. Ga overdag, met dikke schoenen, lange kleren, werkhandschoenen en een masker.
+2. Loop rond het huis en doof wat nog gloeit: onder het dak, in goten, houtstapels en struiken. Kijk de eerste dag elk uur opnieuw.
+3. Blijf weg van verkoolde bomen, kabels op de grond en warme as: onder de as kan de grond nog gloeien.
+4. Zet ramen open. Maak roet en as nat en veeg of schep ze dan op. Veeg nooit droog.
+5. Eet geen groenten met roet erop, tenzij je ze kunt schillen. Laat dieren niet grazen op gras met as.
+6. Koppel de regenpijp los van je regenton of put voor het gaat regenen. Drink het water niet als het vreemd ruikt, smaakt of eruitziet.
 
-- Volg de instructies van de overheid. Wordt er gevraagd om binnen te blijven, dan blijven ook kinderen op school binnen.
-- Ga je kinderen niet halen als de overheid vraagt om te schuilen. De school laat weten wanneer en hoe je ze kunt ophalen.
-- Wees voorzichtig met gereedschap dat vonken of hitte maakt in de buurt van natuur.
-
-### Kinderen
-
-- Spreek vooraf met je kinderen af wat ze doen en waar je elkaar terugvindt.
-- Steek in de noodtas voor kinderen het gezondheidsboekje, luiers, reservekleding en wat speelgoed.
-
-### Kwetsbare personen
-
-- Mensen met astma, COPD of een andere longziekte zijn extra gevoelig voor rook. Beperk hun blootstelling met een N95-masker of een afgesloten kamer met luchtreiniger.
-- Ben je ziek, neem dan contact op met je arts.
-- Zorg in je noodplan voor helpers in de buurt van mensen die minder mobiel zijn. Bied hen een lift aan bij een evacuatie.
-
-### Huisdieren en dieren
-
-- Spreek vooraf af hoe je je huisdieren in veiligheid brengt.
-- Neem een transportbox of kooi, voer en medicatie mee.
-- Kleine huisdieren zijn in een opvangcentrum soms toegelaten. Volg de officiële instructies.
-- Moet een dier achterblijven: vertel de hulpdiensten hoeveel dieren er zijn en waar ze zich verstoppen. Laat minstens 24 uur water en voer achter.
-
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Service public de Wallonie](https://environnement.wallonie.be/feux) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland: in de buurt](https://www.brandweer.nl/onderwerpen/natuurbrand-in-de-buurt/) · [Nationaal Crisiscentrum: schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Ready.gov](https://www.ready.gov/wildfires) · [Nationaal Crisiscentrum: informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Daarna
-
-- Ga het gebied niet in zonder toestemming van de hulpdiensten.
-- Ga pas terug naar huis als de overheid zegt dat het veilig is.
-- Blijf weg van hete as, verkoolde bomen, smeulend afval en gloeiende resten. Hitte in de grond kan brandwonden of een nieuwe brand veroorzaken.
-- Draag bij het opruimen lange mouwen, een lange broek, werkhandschoenen en stevige schoenen met dikke zolen. Draag een mondmasker en maak het puin nat om stof te beperken.
-- Neem foto's van de schade en contacteer je verzekeraar.
-- Bel alleen in noodgevallen. Werkt het netwerk, stuur dan liever berichten, zodat het net vrij blijft.
-
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Ready.gov](https://www.ready.gov/wildfires)
+Bron: [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [University of California: ingesloten door een natuurbrand](https://ucanr.edu/program/uc-anr-fire-network/what-do-when-trapped-wildfire) · [GGD Leefomgeving: rook- en roetoverlast bij brand](https://ggdleefomgeving.nl/overlast/rook-en-roetoverlast-bij-brand/) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html) · [Better Health Channel: regenwater na een natuurbrand](https://www.betterhealth.vic.gov.au/health/HealthyLiving/bushfires-and-water-tanks)
 
 ## Niet doen
 
-- Rook niet in bos of natuur.
-- Maak geen vuur, kampvuur of barbecue in bos of natuur.
-- Gooi geen peuken weg, ook niet uit het autoraam.
-- Parkeer niet in hoog of droog gras en blokkeer geen paden of boswegen.
-- Loop niet voor het vuur uit en niet naar het vuur toe.
-- Ga niet kijken. Blijf weg van het natuurgebied.
-- Evacueer niet op eigen initiatief, maar vertrek meteen als de overheid het vraagt.
+- Niet voor het vuur uit lopen en niet door dichte rook rijden.
+- Niet wachten met vertrekken tot je de vlammen bij het huis ziet.
+- Niet gaan kijken en geen boswegen blokkeren.
+- Geen vuur, sigaret of barbecue in de natuur, en niet parkeren in droog gras: de hete uitlaat kan het aansteken.
+- Geen groenafval verbranden bij droogte of wind.
 
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Brandweer Nederland](https://www.brandweer.nl/onderwerpen/natuurbrand/)
+Bron: [Nationaal Crisiscentrum: Natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Brandweer Nederland: natuurbrand](https://www.brandweer.nl/onderwerpen/natuurbrand/) · [Brandweer Nederland: tips tijdens je dagje uit](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-dagje-uit/) · [Brandweer Nederland: blijf uit de rook](https://www.brandweer.nl/onderwerpen/blijf-uit-de-rook/)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-Vooraf te lezen, of als het internet werkt:
+- Maak dak en goten in lente en herfst schoon. Stapel brandhout niet tegen het huis.
+- Hou 3 tot 5 meter vrij tussen struiken en gebouwen, en 10 meter bij naaldbomen. Maai het gras kort.
+- Zet emmers, een schop en een vat water buiten klaar: zonder stroom kan de tuinslang droog vallen.
+- Ken twee wegen naar buiten, waarvan één te voet, en hou de tank halfvol.
+- Leg tape, handdoeken en FFP2-maskers in de kamer die je rookvrij kunt houden.
 
-- Brandgevaar in Vlaamse natuurgebieden: [natuurenbos.be/waarschuwingen](https://natuurenbos.be/waarschuwingen)
-- Brandgevaar en verboden in Wallonië: [environnement.wallonie.be/feux](https://environnement.wallonie.be/feux)
-- Risico en aanbevelingen: [Nationaal Crisiscentrum: natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand)
-- De 112-app, vooraf te installeren: [112.be](https://112.be/nl/mobiele-applicatie)
-- Zie ook de kaarten **Brand** en **Hitte**.
-
-Bron: [Nationaal Crisiscentrum](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand)
+Bron: [Brandweer Nederland: tips op en aan je (vakantie)woning](https://www.brandweer.nl/onderwerpen/natuurbrand-voorkomen-tips-vakantieverblijf/) · [Nationaal Crisiscentrum: Natuurbrand](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/natuurbrand) · [Ready.gov: Wildfires](https://www.ready.gov/wildfires) · [USGS: protecting against volcanic ash](https://volcanoes.usgs.gov/volcanic_ash/protecting_against_ash.html)

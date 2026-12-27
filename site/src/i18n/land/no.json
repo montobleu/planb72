@@ -1,0 +1,149 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "113": "Ambulance : urgence vitale",
+      "110": "Pompiers",
+      "112": "Police, en urgence",
+      "116117": "Médecin de garde (legevakt), jour et nuit, quand le médecin traitant est indisponible",
+      "22 59 13 00": "Centre antipoison, jour et nuit",
+      "02800": "Police, non urgent",
+      "116 123": "Mental Helse : écoute en cas de détresse ou d'idées suicidaires, jour et nuit",
+      "116 111": "Ligne d'alerte pour les enfants et les jeunes"
+    },
+    "kanalen": {
+      "Sirenes (tyfonen)": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Trois séries séparées par 1 minute : message important, informez-vous (radio). Coups brefs pendant environ 1 minute : risque d'attaque, abritez-vous. Son continu d'une demi-minute : fin du danger.",
+        "voorbereiden": "Apprenez les signaux. Essai le deuxième mercredi de janvier et de juin à 12 h."
+      },
+      "NRK P1": {
+        "soort": "radio et télévision",
+        "wat": "La station d'urgence : elle continue d'informer même si les autres médias et sites tombent. La Norvège émet en numérique (DAB).",
+        "voorbereiden": "Gardez une radio DAB à piles ; l'autoradio des voitures récentes convient aussi."
+      },
+      "Nødvarsel": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte envoyée à tous les téléphones d'une zone ; la plupart des mobiles récents la reçoivent.",
+        "voorbereiden": "Rien à installer. Gardez votre téléphone chargé."
+      },
+      "DSB Sikkerhverdag": {
+        "soort": "site officiel",
+        "wat": "Conseils de la protection civile : réserves, eau, chaleur, abris.",
+        "voorbereiden": "Lisez la page et gardez sur papier ce qu'il vous faut."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez si les autorités le demandent, généralement pour peu de temps et pas plus de 48 heures. Suivez la radio, la télévision et internet. Ne prenez des comprimés d'iode que sur avis des autorités.",
+      "opmerking": "La Norvège n'a pas de centrale nucléaire. Les réacteurs de recherche de Halden et Kjeller sont arrêtés et en préparation de démantèlement. Aucune zone fixe en km n'est connue.",
+      "coordinaten_status": "aucun site",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "La Norvège compte environ 20.000 abris pour environ 2,5 millions de personnes, surtout en ville ; toutes les communes n'en ont pas. Les abris publics sont signalés à l'extérieur, souvent près de salles de sport, bâtiments publics ou parkings. Utilisez-les quand les autorités le disent. S'il n'y en a pas près de vous : cave ou pièce intérieure sans fenêtre."
+    },
+    "voorraad": {
+      "water_bron": "Environ 20 litres d'eau potable par personne pour une semaine",
+      "water_status": "Conseil officiel de la DSB : de quoi tenir une semaine"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "113": "Rettungsdienst: akute Lebensgefahr",
+      "110": "Feuerwehr",
+      "112": "Polizei, im Notfall",
+      "116117": "Ärztlicher Notdienst (legevakt), Tag und Nacht, wenn der Hausarzt nicht erreichbar ist",
+      "22 59 13 00": "Giftinformation, Tag und Nacht",
+      "02800": "Polizei, nicht dringend",
+      "116 123": "Mental Helse: Zuhören bei seelischer Not oder Suizidgedanken, Tag und Nacht",
+      "116 111": "Notruftelefon für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "Sirenes (tyfonen)": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Drei Folgen mit 1 Minute Abstand: wichtige Meldung, informieren Sie sich (Radio). Kurze Stöße etwa 1 Minute lang: Angriffsgefahr, Deckung suchen. Eine halbe Minute Dauerton: Gefahr vorbei.",
+        "voorbereiden": "Lernen Sie die Signale. Probe am zweiten Mittwoch im Januar und Juni um 12 Uhr."
+      },
+      "NRK P1": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der Notfallsender: informiert auch, wenn andere Medien und Websites ausfallen. Norwegen sendet digital (DAB).",
+        "voorbereiden": "Halten Sie ein DAB-Radio mit Batterien bereit; das Autoradio neuerer Autos geht auch."
+      },
+      "Nødvarsel": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Notfallmeldung an alle Telefone in einem Gebiet; die meisten neueren Handys empfangen sie.",
+        "voorbereiden": "Nichts zu installieren. Halten Sie Ihr Handy geladen."
+      },
+      "DSB Sikkerhverdag": {
+        "soort": "offizielle Website",
+        "wat": "Rat des Zivilschutzes: Vorräte, Wasser, Wärme, Schutz.",
+        "voorbereiden": "Lesen Sie die Seite und bewahren Sie das Wichtige auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie ins Haus, wenn die Behörden es sagen, meist kurz und nicht länger als 48 Stunden. Verfolgen Sie Radio, Fernsehen und Internet. Nehmen Sie Jodtabletten nur auf Rat der Behörden.",
+      "opmerking": "Norwegen hat keine Kernkraftwerke. Die Forschungsreaktoren in Halden und Kjeller sind abgeschaltet und werden auf den Rückbau vorbereitet. Feste Zonen in km sind nicht bekannt.",
+      "coordinaten_status": "keine Standorte",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Norwegen hat etwa 20.000 Schutzräume für etwa 2,5 Millionen Menschen, vor allem in Städten; nicht jede Gemeinde hat welche. Öffentliche sind außen beschildert, oft bei Sporthallen, öffentlichen Gebäuden oder Parkhäusern. Nutzen Sie sie, wenn die Behörden es sagen. Ist keiner in der Nähe: Keller oder Innenraum ohne Fenster."
+    },
+    "voorraad": {
+      "water_bron": "Etwa 20 Liter Trinkwasser pro Person für eine Woche",
+      "water_status": "Amtlicher Rat der DSB: genug für eine Woche"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "113": "Ambulance: life-threatening emergency",
+      "110": "Fire brigade",
+      "112": "Police, urgent",
+      "116117": "Out-of-hours doctor (legevakt), day and night, when your GP is unavailable",
+      "22 59 13 00": "Poison Information Centre, day and night",
+      "02800": "Police, non-urgent",
+      "116 123": "Mental Helse: someone to talk to in distress or with suicidal thoughts, day and night",
+      "116 111": "Emergency helpline for children and young people"
+    },
+    "kanalen": {
+      "Sirenes (tyfonen)": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Three series with 1 minute between them: important message, seek information (radio). Short tones for about 1 minute: danger of attack, take cover. Continuous for half a minute: danger over.",
+        "voorbereiden": "Learn the signals. Test on the second Wednesday of January and June at 12."
+      },
+      "NRK P1": {
+        "soort": "radio and TV",
+        "wat": "The emergency channel: keeps informing even if other media and websites fail. Norway broadcasts digitally (DAB).",
+        "voorbereiden": "Keep a battery DAB radio; the car radio in newer cars also works."
+      },
+      "Nødvarsel": {
+        "soort": "phone alert",
+        "wat": "Emergency alert to all phones in an area; most newer mobiles receive it.",
+        "voorbereiden": "Nothing to install. Keep your phone charged."
+      },
+      "DSB Sikkerhverdag": {
+        "soort": "official website",
+        "wat": "Civil protection advice: supplies, water, warmth, shelter.",
+        "voorbereiden": "Read the page and keep what you need on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Go indoors if the authorities tell you to, usually briefly and no more than 48 hours. Follow radio, TV and internet. Take iodine tablets only on official advice.",
+      "opmerking": "Norway has no nuclear power plants. The research reactors at Halden and Kjeller are closed and being prepared for decommissioning. No fixed zones in km are known.",
+      "coordinaten_status": "no sites",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Norway has about 20,000 shelters for about 2.5 million people, mostly in towns; not every municipality has them. Public ones have a sign outside, often at sports halls, public buildings or car parks. Use them when the authorities say so. If none is near: a cellar or inner room without windows."
+    },
+    "voorraad": {
+      "water_bron": "About 20 litres of drinking water per person for one week",
+      "water_status": "Official DSB advice: enough for one week"
+    }
+  }
+}

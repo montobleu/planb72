@@ -2,7 +2,7 @@
 titel: "Eau de pluie et puits"
 module: vaardigheden
 volgorde: 13
-kort: "Recueillir l'eau de pluie, utiliser la citerne de la maison sans électricité, construire un filtre, juger puits et sources, porter et conserver l'eau."
+kort: "Recueillir l'eau de pluie, utiliser la citerne de la maison sans électricité, construire un filtre, juger puits et sources."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -26,8 +26,6 @@ bronnen:
     url: "https://www.cdc.gov/water-emergency/about/cistern-safety-and-disasters-before-during-and-after.html"
   - naam: "Ondernemersplein (Pays-Bas) : Travailler dans des espaces confinés"
     url: "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-in-besloten-ruimten/"
-  - naam: "CDC: How to Create an Emergency Water Supply"
-    url: "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -39,13 +37,13 @@ L'eau du ciel, d'un puits ou d'un ruisseau n'est pas potable tant que vous ne l'
 | Eau | Sans traitement, bonne pour | Boire |
 | --- | --- | --- |
 | Pluie, directement dans un bac propre | Se laver, nettoyer, toilettes, jardin | Meilleure source de secours. Faites-la bouillir |
-| Pluie d'un toit, d'un tonneau ou d'une citerne | Nettoyer, toilettes, plantes que vous ne mangez pas | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
+| Pluie d'un toit, d'un tonneau ou d'une citerne | Nettoyer, toilettes, plantes, arrosées au pied | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
 | Eau d'un puits contrôlé | Tout, tant que le contrôle était bon | Oui. Pas après une inondation |
 | Eau d'un puits inconnu ou peu profond | Nettoyer, toilettes | Seulement s'il n'y a rien d'autre : filtrer et faire bouillir |
 | Source, ruisseau, étang | Nettoyer, toilettes | Filtrer et faire bouillir |
 | Eau qui sent le carburant ou les produits chimiques, ou de couleur étrange | Rien | Jamais |
 
-**Faire bouillir au moins 5 minutes tue les germes, mais n'enlève ni carburant, ni pesticides, ni nitrates, ni métaux lourds.** Toutes les façons de purifier l'eau se trouvent dans [Eau](/fr/app/gids/water/).
+**Faire bouillir au moins 5 minutes tue les germes, mais n'enlève ni carburant, ni pesticides, ni nitrates, ni métaux lourds.** Toutes les façons de purifier l'eau se trouvent dans [Eau](/fr/app/gids/water/). Vous y trouvez aussi comment porter et conserver l'eau.
 
 Ne donnez jamais une eau douteuse à des bébés, des femmes enceintes ou des malades s'il reste de l'eau en bouteille. Ce sont eux qui tombent malades le plus vite.
 
@@ -73,10 +71,11 @@ L'eau d'un toit emporte fientes d'oiseaux, poussière et bactéries, et parfois 
 1. **Videz la gouttière** et placez une crapaudine sur la descente.
 2. **Laissez s'écouler la première eau.** C'est la plus sale, surtout après quelques jours secs. Détournez le tuyau du tonneau ou placez d'abord un seau dessous.
 3. **Recueillez dans un tonneau solide** sur un sol plat et ferme. Un tonneau plein de 200 litres pèse plus de 200 kg et ne doit pas pouvoir basculer.
-4. **Couvrez le tonneau** d'un couvercle ou d'un grillage fin. Cela arrête feuilles, animaux, enfants et moustiques. Si ce n'est pas possible, videz le tonneau au moins tous les 10 jours.
+4. **Couvrez le tonneau** d'un couvercle ou d'un grillage fin. Cela arrête feuilles, animaux, enfants et moustiques. Si ce n'est pas possible, videz le tonneau au moins chaque semaine.
 5. Prélevez par un robinet, quelques centimètres au-dessus du fond. Le dépôt reste ainsi en place.
+6. Videz le tonneau et les tuyaux avant le gel.
 
-Si vous mangez les légumes crus, arrosez-les avec de l'eau potable et non avec l'eau du toit.
+Si vous mangez les légumes crus, arrosez-les de préférence avec de l'eau potable. S'il ne vous en reste pas assez, arrosez avec l'eau du toit au pied et non sur les feuilles. Lavez-les à l'eau potable avant de les manger.
 
 Source : [CDC: Collecting Rainwater and Your Health](https://www.cdc.gov/healthywater/drinking/private/rainwater-collection.html) · [VMM : Mon eau de pluie sent mauvais et est colorée](https://vmm.vlaanderen.be/waterloket/campagnemateriaal/gezond-water-ook-jouw-zorg/artikel-mijn-regenwater-stinkt-en-heeft-een-kleurtje-wat-moet-ik-doen) · [Vlaanderen.be : Raccorder l'eau de pluie en toute sécurité](https://www.vlaanderen.be/bouwen-wonen-en-energie/water/regenwater/regenwater-veilig-aansluiten)
 
@@ -109,7 +108,7 @@ Source : [Vlaanderen.be : Raccorder l'eau de pluie en toute sécurité](https://
 
 Un filtre fait maison rend l'eau claire et enlève les odeurs. **Il ne la rend pas sûre.** Faites toujours bouillir l'eau ensuite.
 
-**Laissez d'abord reposer l'eau trouble**, de quelques heures à 12 heures, et versez doucement la partie claire. Souvent cela suffit déjà.
+**Laissez d'abord reposer l'eau trouble**, de quelques heures à 12 heures, et versez doucement la partie claire. Souvent elle est alors déjà assez claire pour être bouillie.
 
 **Ce qu'il vous faut :** une bouteille en plastique de 1,5 ou 2 litres ou un seau percé de petits trous, un linge propre, du sable, du gravier et du charbon de bois de votre propre feu. N'utilisez ni briquettes ni cendres.
 
@@ -136,7 +135,7 @@ L'eau d'un puits peut être contaminée sans que vous le voyiez, le sentiez ou l
 - il a été sous l'eau ;
 - l'eau devient trouble après la pluie.
 
-**Si vous en buvez en temps normal**, faites contrôler l'eau avant le premier usage, ensuite au moins tous les dix ans et de préférence chaque année. Faites-le aussi après une inondation. En Flandre, seule une entreprise de forage agréée peut forer un nouveau puits.
+**Si vous en buvez en temps normal**, faites contrôler l'eau chaque année, et aussi après une inondation. Vous savez ainsi à quoi vous en tenir en cas de crise.
 
 **Après une inondation**
 
@@ -144,7 +143,7 @@ L'eau d'un puits peut être contaminée sans que vous le voyiez, le sentiez ou l
 2. Coupez le courant de la pompe et ne la touchez pas si elle est mouillée.
 3. N'entrez pas dans la chambre du puits : du gaz peut s'y trouver.
 4. Faites vérifier la pompe et désinfecter le puits par un professionnel.
-5. Faites bouillir l'eau jusqu'à ce qu'un contrôle la déclare bonne. Si elle sent le carburant, ne l'utilisez pas.
+5. Ne buvez l'eau que lorsqu'un contrôle la déclare bonne, même après la désinfection. La faire bouillir ne suffit pas : le carburant et les produits chimiques y restent.
 
 **En cas de panne de courant**, une pompe électrique ne marche pas. Gardez donc toujours quelques jours d'eau potable, même si vous avez votre propre puits.
 
@@ -161,33 +160,3 @@ Source : [VMM : Faites contrôler l'eau de votre puits](https://publicaties.vlaa
 **Un trou dans la berge.** Si l'eau est boueuse, creusez à environ un mètre du bord un trou jusqu'à ce que l'eau y suinte. Le sol retient les grosses saletés. Videz le trou quelques fois jusqu'à ce que l'eau soit claire, puis faites-la bouillir. Ne creusez pas de trou profond dans le sable : les parois s'effondrent.
 
 Source : [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Porter l'eau
-
-Un litre pèse un kilo. Répartissez le poids et marchez plutôt deux fois.
-
-| Manière | Quand |
-| --- | --- |
-| Brouette, chariot ou vélo avec sacoches | Meilleur choix pour plus de 20 litres |
-| Deux jerricans de 10 litres, un dans chaque main | Courte distance, escaliers |
-| Sac à dos avec des bouteilles ou une poche à eau, près du dos | Plus longue distance |
-| Seau avec un sac propre à l'intérieur, noué | Solution de secours, déborde moins |
-
-- N'utilisez que des bacs qui n'ont jamais contenu de produits chimiques, de carburant ou de produit d'entretien.
-- **Marquez-les :** « boire » et « ne pas boire ». Ne les mélangez pas.
-- Fermez chaque bac pendant le transport et ne laissez ni mains ni gobelets dans l'eau.
-- Placez les bacs lourds en bas et attachez-les.
-
-Source : [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html)
-
-## Conserver
-
-1. Lavez le bac au produit vaisselle, rincez-le et désinfectez-le comme décrit dans [Eau](/fr/app/gids/water/).
-2. Choisissez un bac à goulot étroit avec un bon bouchon, pour verser au lieu de puiser.
-3. Notez la date et gardez-le au frais et dans le noir, loin des carburants et des peintures.
-4. Buvez l'eau que vous avez recueillie et bouillie le plus vite possible, de préférence en un jour. Sinon, faites-la bouillir à nouveau.
-5. Remplacez l'eau du robinet stockée tous les six mois.
-
-**En cas de gel :** ne remplissez pas les bacs jusqu'au bord. Dehors, posez un jerrican à l'envers, le bouchon bien serré. L'eau gèle de haut en bas, l'ouverture reste donc libre le plus longtemps. Videz tonneaux et tuyaux avant l'hiver.
-
-Source : [CDC: How to Create an Emergency Water Supply](https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)

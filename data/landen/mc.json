@@ -1,0 +1,97 @@
+{
+  "code": "MC",
+  "naam": {
+    "nl": "Monaco",
+    "fr": "Monaco",
+    "de": "Monaco",
+    "en": "Monaco"
+  },
+  "talen": [
+    "fr"
+  ],
+  "bbox": [
+    7.4,
+    43.72,
+    7.44,
+    43.76
+  ],
+  "centrum": [
+    7.42,
+    43.737
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Brandweer en ambulance (ook 18)",
+      "dringend": true,
+      "bron": "https://monservicepublic.gouv.mc/en/themes/social-health-and-families/social-action/victims-of-violence/help-for-victims-of-violence"
+    },
+    {
+      "nummer": "18",
+      "wat": "Brandweer en ambulance",
+      "dringend": true,
+      "bron": "https://monservicepublic.gouv.mc/en/themes/social-health-and-families/social-action/victims-of-violence/help-for-victims-of-violence"
+    },
+    {
+      "nummer": "17",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://monservicepublic.gouv.mc/en/themes/social-health-and-families/social-action/victims-of-violence/help-for-victims-of-violence"
+    },
+    {
+      "nummer": "97 98 97 69",
+      "wat": "Spoedgevallen van het ziekenhuis Princesse Grace",
+      "dringend": false,
+      "bron": "https://monservicepublic.gouv.mc/en/themes/social-health-and-families/social-action/victims-of-violence/help-for-victims-of-violence"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes (nationaal alarmsignaal)",
+      "soort": "signaal",
+      "wat": "Stijgende en dalende toon, drie keer 1 minuut met telkens 5 seconden pauze: ga direct binnen. Einde alarm: een aanhoudende toon van 30 seconden. Test elke eerste woensdag van de maand om 12.00 uur, met een korter signaal.",
+      "voorbereiden": "Leer het signaal. Bij alarm: naar binnen, deuren en ramen dicht, ventilatie uit, radio of tv aan. Haal kinderen niet van school.",
+      "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    },
+    {
+      "naam": "Radio en tv",
+      "soort": "radio en tv",
+      "wat": "Na het alarmsignaal geven radio en tv de aard van het gevaar, het verloop en de veiligheidsinstructies. Ook de Franse zenders uit de buurt zijn te ontvangen.",
+      "voorbereiden": "Hou een radio op batterijen klaar.",
+      "url": null,
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    },
+    {
+      "naam": "Sms en e-mail van de regering",
+      "soort": "alarmering op de telefoon",
+      "wat": "De regering waarschuwt per sms en e-mail bij grote risico’s zoals storm en overstroming, met de maatregelen. Je moet je vooraf inschrijven.",
+      "voorbereiden": "Schrijf je nu in via monservicepublic.gouv.mc.",
+      "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Hoor je de sirene: schuil meteen in het dichtstbijzijnde gebouw. Sluit deuren en ramen, zet ventilatie uit en dicht af, zet radio of tv aan. Ga niet met de auto weg. Haal je kinderen niet van school. Bel niet, hou de lijnen vrij.",
+    "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+    "uitbreidingszone_km": null,
+    "opmerking": "Geen kerncentrale in Monaco en geen binnen 100 km. Daarom zijn er geen zones. Het alarmsignaal wordt ook bij een kernongeval gebruikt.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie over openbare schuilkelders gevonden. De overheid zegt: schuil in het dichtstbijzijnde gebouw, ook als je in de auto zit (motor uit). Zijn ramen gebroken, ga dan naar een kamer zonder ramen of met hele ramen.",
+    "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen Monegaskische hoeveelheid water of aantal dagen gevonden",
+    "water_status": "niet bevestigd",
+    "advies_uren": null,
+    "advies_bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+  }
+}

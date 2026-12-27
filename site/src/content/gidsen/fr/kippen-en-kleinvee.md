@@ -2,7 +2,7 @@
 titel: "Poules et petit élevage"
 module: voedsel
 volgorde: 7
-kort: "Élever des poules, des lapins et des chèvres pour les œufs, la viande et le lait : espace, alimentation, conservation des œufs, chauffage du lait, maladies, enregistrement et ce que vous pouvez abattre ou non chez vous."
+kort: "Élever des poules, des lapins et des chèvres pour les œufs, la viande et le lait : espace, alimentation, conservation des œufs, chauffage du lait, reconnaître les maladies et abattre un animal sans le faire souffrir."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -30,14 +30,14 @@ bronnen:
     url: "https://www.cdc.gov/food-safety/foods/raw-milk.html"
   - naam: "Kind en Gezin: Flesvoeding"
     url: "https://publicaties.vlaanderen.be/view-file/56440"
-  - naam: "Vlaanderen.be: Dieren houden"
-    url: "https://www.vlaanderen.be/dieren-houden"
-  - naam: "FAVV: Types slachtingen pluimvee"
-    url: "https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf"
-  - naam: "Vlaanderen.be: Slachtaangifte voor thuisslachting"
-    url: "https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting"
   - naam: "CDC: Preventing Food Poisoning"
     url: "https://www.cdc.gov/food-safety/prevention/index.html"
+  - naam: "GOV.UK: Slaughtering poultry, rabbits and hares"
+    url: "https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers"
+  - naam: "Regulation 1099/2009, Annex I: stunning methods"
+    url: "https://www.legislation.gov.uk/eur/2009/1099/annex/I"
+  - naam: "Virginia Tech: small-scale poultry slaughter"
+    url: "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -50,11 +50,11 @@ Les animaux donnent de la nourriture, mais demandent chaque jour des aliments, d
 | --- | --- | --- | --- |
 | Poule | des œufs, plus tard une poule au pot | peu de place, chaque jour du grain et de l'eau | débutants, jardin de quelques dizaines de m² |
 | Lapin | de la viande, du fumier | un clapier, beaucoup de foin et de verdure | ceux qui osent abattre eux-mêmes |
-| Chèvre | du lait, après une mise bas | prairie, étable, au moins deux animaux, enregistrement | ceux qui ont de l'expérience et du terrain |
+| Chèvre | du lait, après une mise bas | prairie, étable, au moins deux animaux | ceux qui ont de l'expérience et du terrain |
 
 **Meilleur choix pour la plupart des familles :** 3 à 6 jeunes poules pondeuses. Ne prenez pas plus d'animaux que vous ne pouvez en nourrir pendant 1 mois sans magasin. Stockez ce mois d'aliments au sec et à l'abri des souris.
 
-Demandez d'abord à votre commune si vous pouvez détenir des animaux et où le poulailler peut se trouver. Vous n'avez pas besoin d'un coq pour avoir des œufs, et il provoque vite des querelles de voisinage.
+Vous n'avez pas besoin d'un coq pour avoir des œufs, et il provoque vite des querelles de voisinage.
 
 Source : [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer konijn](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/konijn) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
@@ -133,30 +133,25 @@ Source : [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdier
 **Soyez attentif** à un animal qui ne mange pas, s'isole, halète, a la diarrhée, pond soudain moins ou a la tête gonflée. Isolez-le et soignez-le en dernier.
 
 - **Poules :** la nuit, cherchez dans les fentes de l'abri les poux rouges, de petits acariens rouges qui sucent le sang. Videz l'abri, frottez-le et laissez sécher. La gale des pattes, les vers et la coccidiose demandent un produit du vétérinaire.
-- **Une mortalité soudaine chez les poules** peut être la grippe aviaire. Ne touchez pas les animaux morts à mains nues, ne laissez entrer personne dans le parcours et prévenez un vétérinaire ou l'Agence alimentaire. Gardez les poules à l'intérieur ou sous un filet si on vous le demande.
+- **Une mortalité soudaine chez les poules** peut être la grippe aviaire. Ne touchez pas les animaux morts à mains nues, ne laissez entrer personne dans le parcours. Gardez les autres poules à l'intérieur ou sous un filet, et prévenez un vétérinaire si c'est possible.
 - **Vous protéger :** lavez-vous les mains après chaque contact. Ne laissez pas les enfants de moins de 5 ans toucher des poules ou des poussins. Pas d'animaux dans la cuisine.
 
 Ne mangez jamais un animal qui était malade ou qui est mort de lui-même.
 
 Source : [CDC: Backyard Poultry](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) · [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
-## Enregistrement et abattage : les règles
+## Abattre
 
-**Enregistrement en Flandre**
+N'abattez qu'un animal qui était en bonne santé. Laissez une chèvre à quelqu'un qui a appris à le faire. Une poule ou un lapin, vous pouvez le faire vous-même, calmement et dans cet ordre :
 
-- Poules : pas pour un particulier, tant que vous en avez moins de 200 et que vous ne vendez rien sur un marché ou à la chaîne alimentaire.
-- Chèvres : toujours, dès le premier animal. Il vous faut un numéro de troupeau et chaque animal porte des marques auriculaires.
-- Lapins : seulement s'ils sont destinés à la chaîne alimentaire.
+1. **Étourdissez d'abord.** Tenez fermement l'animal la tête en bas et donnez un seul coup fort sur la tête avec un morceau de bois lourd. Pour un lapin, visez la base du crâne.
+2. **Contrôlez.** S'il respire encore régulièrement, frappez aussitôt à nouveau.
+3. **Laissez saigner.** Coupez immédiatement après, avec un couteau bien aiguisé, les deux artères du cou, avant que l'animal reprenne conscience. Laissez-le se vider pendant au moins 90 secondes, la tête en bas.
+4. **Attendez qu'il soit mort avec certitude** avant de le plonger dans l'eau chaude, de le plumer ou de le dépouiller.
+5. Nettoyez-le comme expliqué dans [Pêche et gibier](/fr/app/gids/vissen-en-wild/).
 
-**Abattage à domicile en Flandre**
+Ne brisez la nuque sans étourdissement que s'il n'y a vraiment pas d'autre moyen, et à la main seulement pour un animal de moins de 3 kg.
 
-- Vous pouvez abattre chez vous des volailles et des lapins pour votre propre ménage, sans déclaration. Vous devez savoir le faire, et l'animal est toujours étourdi au préalable.
-- Depuis le 1 janvier 2025, vous ne pouvez plus abattre chez vous des moutons, des chèvres et des porcs. Une exception existe pour les agriculteurs actifs et les personnes qui ont un certificat, avec déclaration à la commune.
-- Les bovins et les chevaux ne peuvent jamais être abattus à domicile.
-- La viande est réservée à votre propre ménage. Vous ne la vendez pas.
+**Apprenez-le à l'avance** auprès d'une personne expérimentée. Un abattage mal exécuté fait souffrir l'animal. Tenez les intestins et la bile loin de la viande, et refroidissez la carcasse le plus vite possible, en dessous de 4 °C. Si vous ne pouvez pas refroidir, n'abattez que ce que vous cuisez et mangez le jour même. La viande de poule doit atteindre au moins 74 °C à cœur.
 
-La Wallonie et Bruxelles ont leurs propres règles. Demandez-les à votre commune avant d'acheter des animaux.
-
-**Si vous ne l'avez jamais fait,** apprenez-le à l'avance auprès d'une personne expérimentée. Un abattage mal exécuté fait souffrir l'animal. Travaillez proprement, tenez les intestins et la bile loin de la viande, et refroidissez la carcasse le plus vite possible, en dessous de 4 °C. Si vous ne pouvez pas refroidir, n'abattez que ce que vous cuisez et mangez le jour même. La viande de poule doit atteindre au moins 74 °C à cœur.
-
-Source : [Vlaanderen.be: Dieren houden](https://www.vlaanderen.be/dieren-houden) · [FAVV: Types slachtingen pluimvee](https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf) · [Vlaanderen.be: Slachtaangifte voor thuisslachting](https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)
+Source : [GOV.UK: Slaughtering poultry, rabbits and hares](https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers) · [Regulation 1099/2009, Annex I: stunning methods](https://www.legislation.gov.uk/eur/2009/1099/annex/I) · [Virginia Tech: small-scale poultry slaughter](https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)

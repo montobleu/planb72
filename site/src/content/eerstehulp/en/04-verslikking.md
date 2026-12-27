@@ -1,9 +1,9 @@
 ---
 titel: Choking
 volgorde: 4
-kort: "If someone can no longer cough, speak or breathe: give 5 back blows, then 5 abdominal thrusts (5 chest thrusts for a baby), and alternate."
+kort: "Still coughing: let them cough. If not: 5 blows between the shoulder blades, then 5 abdominal thrusts (baby or pregnant: chest thrusts). Repeat."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for choking"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking
@@ -22,7 +22,7 @@ bronnen:
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -42,8 +42,6 @@ Severe choking: the airway is (almost) completely blocked.
 - They clutch at their throat with one or two hands and panic.
 - The face may turn red or blue. The lips, ears, fingers and toes turn bluish.
 - Consciousness may gradually be lost.
-
-At greater risk are: young children, older people, people with a reduced level of consciousness or with a condition that disturbs swallowing and coughing (such as after a stroke, or with Parkinson's disease, cerebral palsy or dementia), people under the influence of alcohol or drugs and people with poor teeth.
 
 Source: [Gezondheid en Wetenschap: Choking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [VRT NWS: Red Cross on choking](https://www.vrt.be/vrtnws/nl/2026/09/23/rode-kruis-eerste-hulp-bij-iemand-die-stikt-heimlich/)
 
@@ -92,8 +90,8 @@ With a baby, give chest thrusts, not abdominal thrusts.
 ### If the casualty becomes unconscious
 
 1. Carefully lower the casualty to the ground.
-2. Call 112 or have someone call if this has not yet been done. Have someone fetch an AED if there is one nearby. If you cannot get through, see Call 112 if and topic 2.
-3. Start CPR immediately, with chest compressions and rescue breaths (see topic 2). The compressions increase the pressure in the airway and can dislodge the object. Continue, even if the object does not come loose, until the emergency services arrive.
+2. Call 112 or have someone call if this has not yet been done. Have someone fetch an AED if there is one nearby. If you cannot get through, see Call 112 if and [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/).
+3. Start CPR immediately, with chest compressions and rescue breaths (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)). The compressions increase the pressure in the airway and can dislodge the object. Continue, even if the object does not come loose, until the emergency services arrive.
 4. With a baby: give rescue breaths and chest compressions as in CPR for a baby.
 5. If you see the object in the mouth, carefully remove it.
 
@@ -106,6 +104,7 @@ Source: [Gezondheid en Wetenschap: Choking](https://www.gezondheidenwetenschap.b
 - If the object is dislodged and the person is breathing normally again, stay with them and monitor their breathing. After abdominal thrusts there may be internal injuries, and a small piece of the object may be in the lungs and cause symptoms later.
 - Have the person examined by a doctor as soon as possible, even if the problem seems solved. This checks that the object or the manoeuvres did not cause any injury.
 - Over the following hours and days, watch for persistent coughing, difficulty swallowing or the feeling that something is still in the throat. These are reasons to see a doctor after all.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Croix-Rouge de Belgique: 2024 update](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [Gezondheid en Wetenschap: Choking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking)
 
@@ -119,9 +118,8 @@ Also see a doctor if the casualty keeps coughing, has difficulty swallowing, has
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - If a child is choking severely, stay with the child and do not leave to get help yourself.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Choking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [Croix-Rouge de Belgique: 2024 update](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

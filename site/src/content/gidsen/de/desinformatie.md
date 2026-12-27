@@ -2,7 +2,7 @@
 titel: "Desinformation"
 module: samenleven
 volgorde: 3
-kort: "Gerüchte ohne Internet prüfen, falsche Nachrichten und KI-Bilder erkennen, offizielle Quellen von Fälschungen unterscheiden, nichts weiterverbreiten und mit jemandem sprechen, der daran glaubt."
+kort: "Ein Gerücht ohne Internet prüfen, eine Nachrichtentafel in der Straße, was Sie bei einer Katastrophe fast immer hören, Fälschungen erkennen und mit jemandem sprechen, der es glaubt."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -10,8 +10,6 @@ bronnen:
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie"
   - naam: "Nationales Krisenzentrum: Wie Desinformation funktioniert"
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie"
-  - naam: "VRT NWS: Desinformation durch KI"
-    url: "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/"
   - naam: "MCF (Schweden): In case of crisis or war"
     url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Nationales Krisenzentrum: Faktencheck"
@@ -20,49 +18,34 @@ bronnen:
     url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "Britische Regierung: Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
-  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
-  - naam: "Full Fact: KI-Bilder erkennen"
-    url: "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/"
-  - naam: "The Debunking Handbook 2020"
-    url: "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf"
   - naam: "WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters"
     url: "https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf"
   - naam: "WHO: Fragen zu Verstorbenen nach Katastrophen"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "Nationales Krisenzentrum: Informationen während einer Notsituation"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen"
+  - naam: "The Debunking Handbook 2020"
+    url: "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf"
+  - naam: "Full Fact: KI-Bilder erkennen"
+    url: "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/"
+  - naam: "VRT NWS: Desinformation durch KI"
+    url: "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/"
   - naam: "Nationales Krisenzentrum: Desinformation, was Eltern und Lehrkräfte tun können"
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-In einer Notlage ist der Bedarf an Nachrichten groß und die Gewissheit gering. In diese Lücke stoßen Gerüchte und falsche Nachrichten. Sie können gefährlich sein: Menschen trinken falsches Wasser, fahren an einen Ort, an dem nichts ist, oder wenden sich gegen eine Gruppe. Dieser Ratgeber hilft Ihnen zu entscheiden: **glauben, prüfen oder liegen lassen**. Die sechs schnellen Fragen zu einer Nachricht stehen in [Kommunikation und Alarmierung](/de/app/gids/communicatie-en-alarmering/).
+In einer Notsituation ist der Bedarf an Nachrichten groß und die Gewissheit gering. In dieser Lücke tauchen Gerüchte und falsche Meldungen auf. Sie können gefährlich sein: Menschen trinken falsches Wasser, fahren an einen Ort, an dem nichts ist, oder wenden sich gegen eine Gruppe. Dieser Leitfaden hilft Ihnen zu entscheiden: **glauben, prüfen oder liegen lassen**.
 
-## Drei Arten falscher Informationen
-
-| Art | Was es ist | Beispiel |
-|---|---|---|
-| Gerücht | niemand weiß, ob es stimmt | „Es heißt, dass morgen das Wasser abgestellt wird.“ |
-| Fehlinformation | falsch, aber ohne böse Absicht weitergegeben | ein altes Foto einer Überschwemmung, das jemand für neu hält |
-| Desinformation | bewusst erstellt, um zu täuschen, zu spalten oder Geld zu verdienen | eine gefälschte Behördenmeldung, die Menschen an einen falschen Ort schickt |
-
-Der Unterschied liegt in der Absicht, und die sieht man der Nachricht nicht an. Oft steckt ein Stück Wahrheit darin, das den Rest glaubwürdig macht.
-
-**Warum jeder darauf hereinfallen kann**
-
-- Wir glauben schneller, was zu dem passt, was wir schon dachten.
-- Was wir oft hören, klingt irgendwann wahr.
-- Angst und Wut verleiten zum Weiterleiten, bevor man nachdenkt.
-- Wir vertrauen der Nachricht, weil wir der Person vertrauen, die sie weitergeleitet hat.
-
-Quelle: [Nationales Krisenzentrum: Was sind Fehlinformation und Desinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie) · [Nationales Krisenzentrum: Wie Desinformation funktioniert](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [VRT NWS: Desinformation durch KI](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/)
+Quelle: [Nationales Krisenzentrum: Was sind Fehlinformation und Desinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie) · [Nationales Krisenzentrum: Wie Desinformation funktioniert](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie)
 
 ## Ein Gerücht ohne Internet prüfen
 
 1. **Innehalten.** Spüren Sie Schreck oder Wut, warten Sie 10 Minuten, bevor Sie etwas tun. Warnt die Nachricht vor unmittelbarer Gefahr wie Feuer oder Wasser, bringen Sie sich zuerst in Sicherheit und prüfen Sie danach.
 2. **Fragen Sie nach.** „Haben Sie es selbst gesehen? Von wem haben Sie es? Wann war das?“ Kommt kein Name oder Ort, ist es ein Gerücht.
 3. **Suchen Sie eine zweite Quelle, die nicht von der ersten stammt.** 5 Nachbarn, die dieselbe Nachricht bekamen, sind zusammen 1 Quelle.
-4. **Hören Sie Radio** zu einer festen Zeit, etwa die Nachrichten zu jeder vollen Stunde. Die Frequenzen stehen im Ratgeber über Kommunikation.
+4. **Hören Sie Radio** zu einer festen Zeit, zum Beispiel die Nachrichten zu jeder vollen Stunde. Die Frequenzen stehen in [Kommunikation und Alarmierung](/de/app/gids/communicatie-en-alarmering/).
 5. **Fragen Sie jemanden, der es wissen kann:** Polizei, Feuerwehr, Gemeindehaus, eine Notfallanlaufstelle oder eine offizielle Anschlagtafel.
 6. **Schauen Sie nach**, wenn es sicher und nah ist.
 7. **Ordnen Sie es in eines von drei Fächern ein:** bestätigt, nicht bestätigt, falsch. Schreiben Sie Uhrzeit und Quelle dazu.
@@ -72,6 +55,18 @@ Quelle: [Nationales Krisenzentrum: Was sind Fehlinformation und Desinformation](
 **Eine Nachrichtentafel in der Straße.** Hängen Sie an 1 festen Stelle ein Blatt mit 4 Spalten auf: Uhrzeit, was, Quelle, bestätigt oder nicht. Lassen Sie es von 2 Personen führen. Streichen Sie Falsches sichtbar durch, statt es zu entfernen, damit alle sehen, dass es berichtigt ist.
 
 Quelle: [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: Faktencheck](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [Britische Regierung: Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
+
+## Häufig wiederkehrende Gerüchte bei Katastrophen
+
+| Was Sie hören | Was bekannt ist |
+|---|---|
+| „Überall wird geplündert.“ | Die Kriminalität nimmt nach Katastrophen meist nicht zu. Viele Meldungen über Gewalt in Notunterkünften nach dem Hurrikan Katrina erwiesen sich als falsch. |
+| „Es gibt Tote, also kommt eine Epidemie.“ | Leichen von Menschen, die durch eine Katastrophe starben, verursachen meist keine Epidemie. Siehe [Todesfall in einer Krise](/de/app/gids/overlijden-in-een-crisis/). |
+| „Alle fliehen und geraten in Panik.“ | Die meisten Menschen bleiben vernünftig und helfen einander. |
+| „Die Behörden verschweigen die wahre Zahl.“ | In den ersten Stunden kennt niemand die richtige Zahl. Zahlen, die sich ändern, sind normal. |
+| „Diese Gruppe steckt dahinter.“ | Einen Schuldigen zu benennen, bevor ermittelt wurde, ist ein typisches Merkmal von Desinformation. |
+
+Quelle: [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [WHO: Fragen zu Verstorbenen nach Katastrophen](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [Nationales Krisenzentrum: Was sind Fehlinformation und Desinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie)
 
 ## Offizielle Quellen erkennen
 
@@ -93,59 +88,15 @@ Quelle: [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/
 
 Quelle: [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Wie Desinformation funktioniert](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Nationales Krisenzentrum: Faktencheck](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking)
 
-## Fotos, Videos und Stimmen
+## Nicht weitererzählen
 
-Bilder können echt sein, aber alt, von einem anderen Ort, zugeschnitten oder vollständig am Computer erzeugt.
+- **Zweifeln Sie, geben Sie es nicht weiter.** Fragen Sie es als Frage: „Weiß jemand, ob das stimmt?“
+- Nennen Sie keine Namen oder Adressen von Verdächtigen. Dadurch sind schon Unschuldige zu Opfern geworden.
+- Haben Sie etwas Falsches erzählt, gehen Sie zu denselben Menschen zurück und stellen Sie es richtig: „Was ich um 14 Uhr gesagt habe, stimmt nicht. Das hier sagt die Gemeinde.“
+- **Funktioniert das Netz noch:** Leiten Sie keine Fotos oder Videos weiter, bei denen Sie nicht wissen, wer sie wo und wann gemacht hat. Bilder können echt, aber alt sein oder vollständig von einem Computer erzeugt.
+- **Ein Familienmitglied ruft in Panik an und will Geld?** Eine Stimme kann nachgeahmt sein. Legen Sie auf und rufen Sie die Nummer zurück, die Sie kennen, oder fragen Sie nach einem vereinbarten Familienwort.
 
-**Zuerst der Zusammenhang**
-
-- Wer hat es gemacht, wo und wann? Keine Antwort bedeutet: nicht weiterleiten.
-- Passt es zu Wetter, Jahreszeit, Sprache auf Schildern, Kennzeichen und Gebäuden?
-- Hat jemand anderes dasselbe Ereignis von einer anderen Seite gefilmt?
-- Funktioniert das Internet, prüfen Sie mit einer umgekehrten Bildersuche, ob das Foto älter ist.
-
-**Dann die Details, die auf KI hindeuten können**
-
-- Hände, Zähne, Ohren oder Brillen, die nicht stimmen.
-- Sinnlose Buchstaben auf Schildern oder Kleidung.
-- Schatten in verschiedene Richtungen, ineinander übergehende Gegenstände, eine unmögliche Perspektive.
-- Haut oder Hintergrund zu glatt oder verschwommen.
-- Im Video: Lippen, die nicht zum Ton passen.
-
-**Die Grenzen davon**
-
-- KI wird besser: Keine Fehler zu sehen bedeutet nicht, dass es echt ist.
-- Ein fehlendes Wasserzeichen beweist nichts, denn es kann entfernt worden sein.
-- Programme, die KI aufspüren, liegen regelmäßig falsch.
-- Eine nachgeahmte Stimme ist sehr schwer zu erkennen. Ruft ein Angehöriger in Panik wegen Geld an, legen Sie auf und rufen Sie unter der Nummer zurück, die Sie kennen, oder fragen Sie nach einem vereinbarten Familienwort.
-
-Oft ist die ehrlichste Antwort: „wahrscheinlich falsch“ oder „ich weiß es nicht“.
-
-Quelle: [Full Fact: KI-Bilder erkennen](https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/) · [VRT NWS: Desinformation durch KI](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/) · [Nationales Krisenzentrum: Wie Desinformation funktioniert](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [Nationales Krisenzentrum: Faktencheck](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking)
-
-## Nicht weiterverbreiten
-
-- **Im Zweifel nicht weiterleiten.** Auch nicht mit „Weiß jemand, ob das stimmt?“ beim Bild. Fragen Sie in Worten, ohne die Nachricht zu kopieren.
-- Stellen Sie keine Namen, Adressen oder Fotos von Verdächtigen in eine Gruppe. Unschuldige sind dadurch schon zu Opfern geworden.
-- Halten Sie das Netz frei: Weitergeleitete Videos belegen Platz, den Notrufe brauchen.
-- Haben Sie etwas Falsches weitergeleitet, berichtigen Sie es in derselben Gruppe: „Was ich um 14 Uhr geschickt habe, stimmt nicht. Das sagt die Gemeinde.“ Löschen Sie die alte Nachricht.
-- Melden Sie falsche Nachrichten bei der Stelle, deren Name missbraucht wird.
-
-**In einer Gruppe oder einem Nachbarschaftschat:** Vereinbaren Sie, dass jede Nachricht eine Uhrzeit und eine Quelle bekommt und dass 1 oder 2 Verwalter ungeprüfte Nachrichten entfernen.
-
-Quelle: [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Faktencheck](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf)
-
-## Häufig wiederkehrende Gerüchte bei Katastrophen
-
-| Was Sie hören | Was bekannt ist |
-|---|---|
-| „Überall wird geplündert.“ | Die Kriminalität nimmt nach Katastrophen meist nicht zu. Viele Meldungen über Gewalt in Notunterkünften nach dem Hurrikan Katrina erwiesen sich als falsch. |
-| „Es gibt Tote, also kommt eine Epidemie.“ | Leichen von Menschen, die durch eine Katastrophe starben, verursachen meist keine Epidemie. Siehe [Todesfall in einer Krise](/de/app/gids/overlijden-in-een-crisis/). |
-| „Alle fliehen und geraten in Panik.“ | Die meisten Menschen bleiben vernünftig und helfen einander. |
-| „Die Behörden verschweigen die wahre Zahl.“ | In den ersten Stunden kennt niemand die richtige Zahl. Zahlen, die sich ändern, sind normal. |
-| „Diese Gruppe steckt dahinter.“ | Einen Schuldigen zu benennen, bevor ermittelt wurde, ist ein typisches Merkmal von Desinformation. |
-
-Quelle: [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [WHO: Fragen zu Verstorbenen nach Katastrophen](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [Nationales Krisenzentrum: Was sind Fehlinformation und Desinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie)
+Quelle: [Nationales Krisenzentrum: Informationen während einer Notsituation](https://krisenzentrum.be/de/was-koennen-sie-tun/informieren-sie-sich/information-notsituationen) · [Nationales Krisenzentrum: Faktencheck](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf) · [Full Fact: KI-Bilder erkennen](https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/) · [VRT NWS: Desinformation durch KI](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/)
 
 ## Mit jemandem sprechen, der daran glaubt
 
@@ -172,12 +123,3 @@ Quelle: [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.edu
 - Vereinbaren Sie, dass sie schockierende Bilder nicht weiterleiten und sie Ihnen zeigen.
 
 Quelle: [Nationales Krisenzentrum: Desinformation, was Eltern und Lehrkräfte tun können](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen)
-
-## Checkliste
-
-- [ ] Ich kenne die Frequenz des öffentlich-rechtlichen Rundfunks und habe ein Batterieradio.
-- [ ] Ich warte 10 Minuten, bevor ich eine Nachricht weiterleite, die mich wütend macht oder ängstigt.
-- [ ] Ich frage immer: von wem, wo und wann.
-- [ ] Wir haben ein Familienwort, um einen echten Anruf zu erkennen.
-- [ ] In der Straße gibt es 1 Stelle für bestätigte Nachrichten.
-- [ ] Ich berichtige, was ich selbst falsch weitergegeben habe.

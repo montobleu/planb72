@@ -1,9 +1,9 @@
 ---
 titel: Vergiftiging en CO
 volgorde: 12
-kort: "Bij CO: eerst je eigen veiligheid. Werkt het netwerk, bel dan het Antigifcentrum (070 245 245) en volg het advies strikt. Bij bewusteloosheid, ademnood of stuipen: 112 of laat hulp halen."
+kort: "Niet laten braken. CO: open ramen van buitenaf, haal iedereen naar buiten, leg wie bewusteloos is op de zij. Breng jezelf niet in gevaar."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij vergiftiging"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging
@@ -23,6 +23,12 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "NHS: Carbon monoxide poisoning"
+    url: https://www.nhs.uk/conditions/carbon-monoxide-poisoning/
+  - naam: "Antigifcentrum: Knoopbatterijen"
+    url: https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/
+  - naam: "CDC: What to Do to Protect Yourself During a Power Outage"
+    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
 ---
 
 ## Herkennen
@@ -45,9 +51,13 @@ Een vergiftiging kan lijken op andere aandoeningen, zoals een aanval, een beroer
 
 ### Koolstofmonoxide (CO)
 
-CO is kleurloos, reukloos en smaakloos. Je merkt het niet. De klachten worden vaak aangezien voor griep, voedselvergiftiging of een gewoon onwel gevoel: hoofdpijn, misselijkheid en duizeligheid. In ernstige gevallen leidt CO tot bewusteloosheid of overlijden. Vind je iemand bewusteloos in een gesloten ruimte, denk dan meteen aan CO. Ongeveer de helft van de gevallen gebeurt in de badkamer, vaak door slechte verluchting. Het risico stijgt in de koude maanden, als ramen vaker dicht blijven.
+CO is kleurloos, reukloos en smaakloos. Je merkt het niet. De klachten lijken op griep of voedselvergiftiging: hoofdpijn, misselijkheid en duizeligheid. In ernstige gevallen volgt bewusteloosheid of overlijden. Denk aan CO als:
 
-Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+- de klachten erger worden in huis en beteren in de buitenlucht;
+- er binnen gestookt of gekookt wordt met vuur, of een generator in de buurt draait;
+- je iemand bewusteloos vindt in een gesloten ruimte.
+
+Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/)
 
 ## Wat doen
 
@@ -63,7 +73,7 @@ Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenscha
 8. Bewusteloos maar normale ademhaling: stabiele zijligging, liefst op de linkerzij. Bel 112 of laat iemand bellen. Lukt bellen niet, zie Bel 112 als.
 9. Bewusteloos en geen normale ademhaling: bel 112 of laat iemand bellen, en reanimeer. Zit er een schadelijk product in of rond de mond, geef dan alleen borstcompressies, zonder mond-op-mondbeademing.
 10. Verzamel flessen, verpakkingen en etiketten en geef ze aan de hulpdiensten.
-11. Een ingeslikte knoopcelbatterij behandel je als een vergiftiging.
+11. Knoopcelbatterij ingeslikt: ga meteen naar een ziekenhuis, ook zonder klachten. Wacht niet op hulp. Geef niets te eten of te drinken, behalve honing als de persoon ouder is dan 12 maanden, normaal slikt en de batterij minder dan 12 uur geleden inslikte: 2 koffielepels (10 ml) om de 10 minuten tijdens de rit, hoogstens 6 keer.
 12. Trek daarna je handschoenen uit en was of ontsmet je handen.
 
 ### Ingeademd gas of dampen
@@ -90,9 +100,9 @@ Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenscha
 
 ### Product op de huid of in de ogen
 
-Spoel met proper stromend water. Werkt het netwerk, bel dan het Antigifcentrum (zie onderwerp 7).
+Spoel met proper stromend water. Werkt het netwerk, bel dan het Antigifcentrum (zie [Chemische brandwonden](/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/) en [Oogletsel](/app/eerste-hulp/21-oogletsel/)).
 
-Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Knoopbatterijen](https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/)
 
 ## Als hulp lang op zich laat wachten
 
@@ -100,10 +110,11 @@ Bron: [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenscha
 - Leg het slachtoffer op de linkerzij en volg ademhaling en bewustzijn voortdurend op. Klachten kunnen pas later optreden.
 - Noteer wat er gebeurd is: welk product, hoeveel, langs welke weg en hoe laat. Bewaar verpakkingen en etiketten. Die informatie helpt de hulpverleners om de juiste zorg te geven.
 - Laat niet braken. Geef geen melk, water of actieve kool, tenzij het Antigifcentrum dat uitdrukkelijk zegt.
-- Werkt het netwerk, dan kan je ook de dokter van wacht bellen: 1733.
-- Voorkom nieuwe gevallen: laat nooit een motor draaien in een gesloten ruimte zoals een garage. Dat geldt voor alle verbrandingsmotoren. Hou ventilatieroosters vrij en verlucht regelmatig. Een CO-melder waarschuwt bij verhoogde concentraties, maar voorkomt CO niet.
+- Na CO: breng iedereen die klachten had naar een ziekenhuis, ook als het beter gaat. Alleen daar kan het gemeten en met zuurstof behandeld worden. Rij niet zelf als je klachten had. Ga niet terug in de ruimte zolang de bron er nog is.
+- Zoek zelf vervoer naar een ziekenhuis bij bewusteloosheid, stuipen, ademnood, een bijtend product, of een onbekend product of geneesmiddel. Neem de verpakking mee.
+- Voorkom nieuwe gevallen. Gebruik nooit een barbecue, campingvuurtje, generator of draaiende motor in huis, tent of garage, ook niet met open ramen. Verwarm niet met een gasoven. Zet een generator buiten, minstens 6 meter van ramen, deuren en verluchtingsroosters. Hou roosters vrij en gebruik een CO-melder op batterijen.
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/)
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [NHS: Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/) · [CDC: What to Do to Protect Yourself During a Power Outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
 ## Bel 112 als
 
@@ -120,11 +131,10 @@ Werkt het netwerk, bel dan het Antigifcentrum (070 245 245) bij elke mogelijke v
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn. Zeg daarbij welk product het is, hoe de persoon eraan blootgesteld werd en wanneer.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Zeg ook welk product het is, hoe de persoon eraan blootgesteld werd en wanneer. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Blijf bij het slachtoffer, op een veilige plek en in frisse lucht. Volg ademhaling en bewustzijn op.
 - Verzamel flessen, verpakkingen en etiketten, als dat veilig kan, en geef ze aan de hulpverleners.
-- Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet).
 
 Bron: [Antigifcentrum: Wanneer bellen?](https://www.antigifcentrum.be/wanneer-bellen/) · [Antigifcentrum: CO-campagne](https://www.antigifcentrum.be/co-campagne/) · [Gezondheid en Wetenschap: Vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap: Vergiftiging door inademen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap: CO-vergiftiging](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

@@ -7,15 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "NIOSH: Heat Stress Recommendations"
-    url: "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html"
+    url: https://www.cdc.gov/niosh/heat-stress/recommendations/index.html
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
-  - naam: "US National Weather Service: Dust Storms"
-    url: "https://www.weather.gov/safety/wind-dust-storm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -30,9 +28,23 @@ In great heat, water determines how long you last, and your behaviour determines
 4. **Decide:** stay or go. If someone knows where you are, stay with your vehicle or camp. It is found sooner than a person on foot, and it gives shade.
 5. **Make yourself visible** with a large, contrasting sign. See [Signals and emergency codes](/en/app/gids/signalen-en-noodcodes/).
 
-For heat indoors, see [Warmth and cooling](/en/app/gids/warmte-en-koelte/).
+For heat indoors, see [Staying warm without heating, staying cool without power](/en/app/gids/warmte-en-koelte/).
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+
+## Heat illness: spotting it in time
+
+Watch each other. The person affected is often the last to notice. Agree to check on each other every hour.
+
+| Sign | What it is | What to do |
+| --- | --- | --- |
+| Cramp in legs, arms or stomach | Heat cramp | Stop, shade, drink, eat salt, stretch the muscle gently |
+| Headache, dizzy, pale, clammy, nauseous | Heat exhaustion | Stop, shade, loosen clothes, wet and fan, small sips |
+| **Confused, staggering, strange behaviour, seizures, unconscious** | **Heat stroke: life in danger** | **Cool at once** and call 112 |
+
+With heat stroke every minute counts. Lay the person in the shade, wet them with whatever you have, even dirty or brackish water, and fan them. Give nothing to drink to anyone who is confused or unconscious. If the call does not go through, send someone for help and keep cooling. The full steps are in [Overheating and heatstroke](/en/app/eerste-hulp/11-oververhitting-en-hitteslag/).
+
+Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)
 
 ## Water: drink, do not save
 
@@ -128,51 +140,15 @@ Dig when it is cool. If the sand becomes damp, wait until water seeps into the h
 
 **Solar still.** A hole 1 m wide and 60 cm deep with a cup at the bottom and a clear sheet over it, with a stone in the middle. It yields little: you need three or more for one person, and digging often costs more water than you gain. Do this only if you are staying for a long time.
 
-Always purify water from the ground: see [Water](/en/app/gids/water/). If you have nothing to purify it with and no other water, dehydration is the greater danger.
+Always purify water from the ground: see [Drinking water: storing, finding and purifying](/en/app/gids/water/). If you have nothing to purify it with and no other water, dehydration is the greater danger.
 
 Source: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Sandstorm and dust storm
-
-You often see it coming as a brown wall. The greatest danger is getting lost or being hit by a vehicle.
-
-**On foot**
-
-1. Get behind a rock, wall or vehicle, on the side away from the wind. Not in a dry riverbed.
-2. Protect your eyes with glasses and your mouth and nose with a cloth, preferably damp.
-3. **Mark your direction of travel** with an arrow of stones or a stick, before you can no longer see anything.
-4. Lie down with your back to the wind and wait. Stay together, with a rope or hand in hand.
-5. Walk on only when you can see far again.
-
-**In the car**
-
-1. Do not drive into the dust cloud. If you can still get away, turn round.
-2. Drive as far as possible **off the road** and stop.
-3. Switch **all lights off**, put the handbrake on and take your foot off the brake. Otherwise others drive towards your lights.
-4. Close windows and vents. Stay seated until it has passed.
-
-Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Dust Storms](https://www.weather.gov/safety/wind-dust-storm)
 
 ## Animals and other dangers
 
 - Never put your hand or foot where you cannot look. Shake out shoes, clothes and sleeping bag before you put them on.
 - Never walk barefoot and use a torch at night.
-- Avoid ruins, caves and woodpiles as sleeping places: snakes, spiders and scorpions live there.
-- For a bite or sting: see [Dangers in nature](/en/app/gids/gevaren-in-de-natuur/).
+- For a bite or sting: see [Hazards in nature](/en/app/gids/gevaren-in-de-natuur/).
 - In a drought one spark is enough. Do not make an open fire in dry grass and do not park on tall, dry grass.
 
 Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Heat illness: spotting it in time
-
-Watch each other. The person affected is often the last to notice. Agree to check on each other every hour.
-
-| Sign | What it is | What to do |
-| --- | --- | --- |
-| Cramp in legs, arms or stomach | Heat cramp | Stop, shade, drink, eat salt, stretch the muscle gently |
-| Headache, dizzy, pale, clammy, nauseous | Heat exhaustion | Stop, shade, loosen clothes, wet and fan, small sips |
-| **Confused, staggering, strange behaviour, seizures, unconscious** | **Heat stroke: life in danger** | **Cool at once** and call 112 |
-
-With heat stroke every minute counts. Lay the person in the shade, wet them with whatever you have, even dirty or brackish water, and fan them. Give nothing to drink to anyone who is confused or unconscious. If the call does not go through, send someone for help and keep cooling. The full steps are in [Overheating and heat stroke](/en/app/eerste-hulp/11-oververhitting-en-hitteslag/).
-
-Source: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)

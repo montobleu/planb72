@@ -49,7 +49,7 @@ Quelle: [dovidka.info: Umgang mit Minengefahr](https://dovidka.info/en/a-guide-t
 
 ## Alte Munition in Belgien
 
-Der Kampfmittelräumdienst der belgischen Streitkräfte, DOVO, erhält im Schnitt etwa 10 Anrufe pro Tag und holt jedes Jahr mehr als 200 Tonnen Munition ab. Die meisten Stücke stammen aus den beiden Weltkriegen. Man findet sie vor allem im Westhoek, aber sie tauchen überall auf, wo gegraben, gepflügt oder gebaggert wird.
+Die meisten Stücke stammen aus den beiden Weltkriegen. Man findet sie vor allem im Westhoek, aber sie tauchen überall auf, wo gegraben, gepflügt oder gebaggert wird.
 
 **Wie es aussieht.** Ein rostiger Zylinder oder Kegel, eine Kugel, ein Klumpen aus Erde und Rost, manchmal nicht von einem alten Rohr oder Stein zu unterscheiden. Im Zweifel behandeln Sie es als Munition.
 
@@ -72,6 +72,8 @@ Der Kampfmittelräumdienst der belgischen Streitkräfte, DOVO, erhält im Schnit
 6. Lassen Sie jemanden in sicherem Abstand Passanten aufhalten, bis die Polizei da ist.
 
 **Gelingt der Anruf nicht:** Gehen Sie zur Polizeidienststelle oder Feuerwache und nennen Sie die Stelle. Siehe Notrufnummern in der App.
+
+**Kommt tagelang niemand:** Lassen Sie es liegen, bleiben Sie weg und halten Sie Kinder und Tiere drinnen oder weit entfernt. Schreiben Sie die Stelle auf Papier und sagen Sie es allen Nachbarn.
 
 **Haben Sie es doch berührt und es war undicht:** Gehen Sie weg, ziehen Sie die äußere Kleidung aus, ohne sie über das Gesicht zu ziehen, spülen Sie Haut und Augen lange mit viel Wasser und suchen Sie medizinische Hilfe, auch ohne Beschwerden. Sagen Sie sofort, dass es um Munition geht. Mehr über gefährliche Stoffe steht auf der Karte [Chemische Wolke](/de/app/wat-nu/chemisch/).
 
@@ -180,11 +182,3 @@ Kinder sind neugierig und halten einen glänzenden Gegenstand für Spielzeug. Ü
 - Vereinbaren Sie, wo gespielt werden darf und wo nicht. In einem Gebiet, in dem gekämpft wurde, gehören verlassene Gebäude, Wälder und Felder nicht dazu.
 
 Quelle: [UNICEF: Kinder und Minensicherheit](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [dovidka.info: Umgang mit Minengefahr](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checkliste
-
-- [ ] Alle im Haus kennen die Regeln: nicht nähern, nicht berühren, melden.
-- [ ] Die Kinder haben es geübt.
-- [ ] Ich weiß, dass die Polizei DOVO ruft.
-- [ ] Bei Grabungen in einem alten Kriegsgebiet wissen alle Arbeiter, was bei einem Fund zu tun ist.
-- [ ] In einem Gebiet, in dem gekämpft wurde, bleibe ich auf benutzten, befestigten Straßen.

@@ -1,0 +1,121 @@
+{
+  "code": "AZ",
+  "naam": {
+    "nl": "Azerbeidzjan",
+    "fr": "Azerbaïdjan",
+    "de": "Aserbaidschan",
+    "en": "Azerbaijan"
+  },
+  "talen": [
+    "az"
+  ],
+  "bbox": [
+    44.76,
+    38.39,
+    50.64,
+    41.92
+  ],
+  "centrum": [
+    47.79,
+    40.39
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Ministerie van Noodsituaties: brand, ramp, ongeval met gevaarlijke stoffen, of als 102 of 103 niet lukt. Gratis, dag en nacht.",
+      "dringend": true,
+      "bron": "https://fhn.gov.az/en/contacts/telephone-service-112"
+    },
+    {
+      "nummer": "101",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/azerbaijan/getting-help"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/azerbaijan/getting-help"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/azerbaijan/getting-help"
+    },
+    {
+      "nummer": "104",
+      "wat": "Gasbedrijf, bij gaslek",
+      "dringend": false,
+      "bron": "https://azercell.com/en/personal/help/emergency-services.html"
+    },
+    {
+      "nummer": "116111",
+      "wat": "Kinderhulplijn, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.azercell.com/en/about-us/press-releases/news/children-helpline-starts-cooperation-with-the-ministry-of-emergency-situations.html"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes en luidsprekers",
+      "soort": "signaal",
+      "wat": "Het signaal „stralingsgevaar” klinkt 2 tot 3 minuten via sirenes, luidsprekers, radio en tv. Volg dan meteen de instructies.",
+      "voorbereiden": "Hoor je een lange sirene, zet de radio of tv aan.",
+      "url": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/radiasiya-tehlukesi",
+      "bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/radiasiya-tehlukesi"
+    },
+    {
+      "naam": "AzTV en publieke radio",
+      "soort": "radio en tv",
+      "wat": "Alarmsignalen en officiële informatie komen via radio en tv.",
+      "voorbereiden": "Hou een radio op batterijen en reservebatterijen klaar.",
+      "url": "https://www.aztv.az/",
+      "bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/radiasiya-tehlukesi"
+    },
+    {
+      "naam": "Ministerie van Noodsituaties",
+      "soort": "officiële website",
+      "wat": "Officiële meldingen over branden, rampen en weer, en gedragsregels.",
+      "voorbereiden": "Bewaar fhn.gov.az als bladwijzer.",
+      "url": "https://fhn.gov.az/az",
+      "bron": "https://fhn.gov.az/az"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Sluit deuren, ramen en ventilatie goed en blijf binnen of in een ondergrondse schuilplaats. Volg de officiële informatie. Ga alleen weg of terug als de overheid dat zegt.",
+    "bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/radiasiya-tehlukesi",
+    "uitbreidingszone_km": null,
+    "opmerking": "Azerbeidzjan heeft geen kerncentrale. De Armeense centrale Metsamor ligt minder dan 100 km van Nachitsjevan. We vonden geen officiële zones in km en geen jodiumadvies.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "metsamor",
+        "naam": "Metsamor",
+        "soort": "Kerncentrale",
+        "land": "AM",
+        "lat": 40.1803,
+        "lon": 44.1475,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/radiasiya-tehlukesi"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Bij straling of een kernexplosie: zoek zo snel mogelijk een gesloten ruimte of een ondergrondse schuilplaats. We vonden geen openbare lijst van schuilplaatsen.",
+    "bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/nuve-partlayisi"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "Het ministerie vraagt een noodtas met droog eten en water voor minstens 3 dagen, zonder aantal liter.",
+    "advies_uren": 72,
+    "advies_bron": "https://fhn.gov.az/az/maariflendirme/fovqelade-hallarla-bagli-davranis-qaydalari-t/fovqelade-hallara-hazirliq-cantasi-ehtiyat-cantasi"
+  }
+}

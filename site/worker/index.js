@@ -3,9 +3,11 @@
 // als aparte Worker (omgeving "beheer" in wrangler.jsonc) op een eigen hostnaam, zodat scripts op de
 // publieke site niets kunnen doen met de sessie van een nalezer. De publieke Worker stuurt /beheer/
 // door naar BEHEER_URL. Zonder BEHEER_URL (lokaal) serveert deze Worker het beheer zelf.
+// /bijdragen/ (voorstellen, nazicht, geschiedenis; zie docs/bijdragen.md) volgt dezelfde weg.
 // /data/zim/ geeft naslagwerken van Kiwix door, alleen uit een vaste lijst (zie worker/zim.js).
 // Alle andere aanvragen gaan naar de statische bestanden. Geen logging, geen cookies op de publieke site.
 import { beheer, alleenBeheer } from './beheer/index.js';
+import { bijdragen, isBijdragen } from './bijdragen/index.js';
 import { zimBestand } from './zim.js';
 
 function leesBereik(kop) {
@@ -57,20 +59,35 @@ export default {
       if (env.BEHEER_URL) {
         const doel = new URL(url.pathname + url.search, env.BEHEER_URL);
         return request.method === 'GET' || request.method === 'HEAD'
-          ? Response.redirect(doel.toString(), 308)
+          ? Response.redirect(doel.toString(), 307)
           : new Response('Niet gevonden', { status: 404 });
       }
       return beheer(request, env, ctx);
+    }
+    // Bijdragen: ook daar horen aangemelde sessies bij, dus ook alleen op de beheer-Worker.
+    if (isBijdragen(url.pathname)) {
+      if (!env.BEHEER_URL) return bijdragen(request, env, ctx);
+      return request.method === 'GET' || request.method === 'HEAD'
+        ? Response.redirect(new URL(url.pathname + url.search, env.BEHEER_URL).toString(), 307)
+        : new Response('Niet gevonden', { status: 404 });
     }
     // Naslagwerken voor de bibliotheek: uit R2 of doorgegeven van Kiwix (worker/zim.js).
     if (url.pathname.startsWith('/data/zim/')) {
       if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
       return zimBestand(request, env, url.pathname.slice('/data/zim/'.length));
     }
-    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r')) || url.pathname.startsWith('/data/model/');
+    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r')) || url.pathname.startsWith('/data/model/')
+      || url.pathname === '/data/programma/planb72-computer.zip'; // het pakket voor computers, zie launcher/bundel.sh
     if (url.pathname.startsWith('/data/') && groot && (request.method === 'GET' || request.method === 'HEAD')) {
       return pakket(request, env, url.pathname.slice('/data/'.length));
     }
-    return env.ASSETS.fetch(request);
+    const antwoord = await env.ASSETS.fetch(request);
+    // Kaartlagen van landen buiten de repository staan in R2 (pipeline/lagen_europa.py).
+    const laag = antwoord.status === 404 && request.method === 'GET' && /^\/data\/([a-z]{2}\/[a-z]+\.geojson)$/.exec(url.pathname);
+    if (laag) {
+      const obj = await env.PAKKETTEN.get(`lagen/${laag[1]}`);
+      if (obj) return new Response(obj.body, { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=3600', ETag: obj.httpEtag } });
+    }
+    return antwoord;
   },
 };

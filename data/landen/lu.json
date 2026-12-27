@@ -62,7 +62,7 @@
     "bron": "https://letzprepare.public.lu/dam-assets/images/guide-letzeprepare/hcpn-campagne26-guide-accessible-fr-002.pdf",
     "uitbreidingszone_km": null,
     "opmerking": "Luxemburg heeft geen kerninstallatie. Het noodplan voor een kernongeval (PIU, 2014) is gericht op Cattenom in Frankrijk. De primaire planningszone ligt binnen 15 km van Cattenom voor evacuatie en binnen 25 km voor schuilen en jodium. Ze is verdeeld in drie alarmsectoren: Oost, Centrum en West. De secundaire zone dekt de rest van het land. Ook daar kan de overheid schuilen en jodium bevelen, en daar liggen de opvangcentra bij een evacuatie. Daarom is er geen uitbreidingszone in km: de secundaire zone is het hele land. Jodiumtabletten zijn preventief in het hele land verdeeld. Wie ze kwijt is, vraagt ze aan bij de gemeente. Aan Franse kant geldt rond Cattenom een plan (PPI) van 20 km.",
-    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-11-17), middelpunt van het terrein: Cattenom way 24041917, Chooz relatie 20011646, Tihange way 8591150",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-11-17), middelpunt van het terrein",
     "sites": [
       { "id": "cattenom", "naam": "Cattenom", "soort": "Kerncentrale", "land": "FR", "lat": 49.4171, "lon": 6.2194, "schuilen_km": 25, "jodium_km": 25, "evacuatie_km": 15 },
       { "id": "chooz", "naam": "Chooz", "soort": "Kerncentrale", "land": "FR", "lat": 50.0909, "lon": 4.7911, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },

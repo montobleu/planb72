@@ -1,7 +1,7 @@
 ---
 titel: Meerdere slachtoffers
 volgorde: 29
-kort: "Meld eerst wat er gebeurd is en hoeveel gewonden er zijn. Laat wie kan stappen bij elkaar gaan zitten. Ga dan naar de stille slachtoffers, stop ernstige bloedingen en maak luchtwegen vrij, en ga pas daarna terug voor uitgebreide zorg."
+kort: "Laat wie kan stappen bij elkaar zitten. Ga eerst naar wie stil is: maak de luchtweg vrij en stop hevig bloeden. Tel de gewonden en stuur iemand om hulp."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -31,7 +31,6 @@ De stappen hieronder zijn bedacht voor helpers met een basisopleiding eerste hul
 
 Bron: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf)
 
-
 ## Wat doen
 
 ### De eerste minuten
@@ -55,10 +54,10 @@ Bekijk een kind jonger dan 2 jaar altijd bij de eersten. Aan zo'n jong kind zie 
 
 Blijf kort. Stop alleen wat iemand nu het leven kost en ga dan verder.
 
-1. **Bloedt het ernstig?** Druk op de wonde. Laat een omstander of het slachtoffer zelf blijven drukken. Heb je een tourniquet, dan mag je het hier als eerste snelle maatregel gebruiken bij een levensbedreigende bloeding aan een arm of been (zie onderwerp 3). **Eerst.**
+1. **Bloedt het ernstig?** Druk op de wonde. Laat een omstander of het slachtoffer zelf blijven drukken. Heb je een tourniquet, dan mag je het hier als eerste snelle maatregel gebruiken bij een levensbedreigende bloeding aan een arm of been (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)). **Eerst.**
 2. **Praat het normaal?** Zoek naar een wonde door een scherp of rondvliegend voorwerp in hals, borst, rug, oksels, buik, liezen of billen. Is die er: **eerst.** Is die er niet: **daarna.**
 3. **Praat het niet of verward?** Open de luchtweg en kijk hoogstens 10 seconden naar de ademhaling. Ademt het, leg het dan in stabiele zijligging. **Eerst.**
-4. **Ademt het niet?** Open de luchtweg. Begin alleen te reanimeren als er genoeg helpers zijn en niemand anders daardoor doodbloedt of stikt (zie onderwerp 2). Zijn er te weinig helpers, leg het slachtoffer dan op de zij en ga verder.
+4. **Ademt het niet?** Open de luchtweg. Begin alleen te reanimeren als er genoeg helpers zijn en niemand anders daardoor doodbloedt of stikt (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)). Zijn er te weinig helpers, leg het slachtoffer dan op de zij en ga verder.
 
 ### Daarna
 
@@ -69,10 +68,9 @@ Blijf kort. Stop alleen wat iemand nu het leven kost en ga dan verder.
 
 Bron: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Als hulp lang op zich laat wachten
 
-- Breng slachtoffers bij elkaar op één beschutte plek als dat veilig kan (zie onderwerp 28). Leg wie eerst moet het dichtst bij de toegangsweg.
+- Breng slachtoffers bij elkaar op één beschutte plek als dat veilig kan (zie [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/)). Leg wie eerst moet het dichtst bij de toegangsweg.
 - Hou voor elk slachtoffer een kaartje bij: naam, letsel, wat er gedaan is en het uur. Speld het vast.
 - Hou iedereen warm met dekens, jassen of karton onder en over het lichaam.
 - Laat gewonden die goed bij bewustzijn zijn op elkaar letten.
@@ -94,7 +92,6 @@ Volg daarna de aanwijzingen van de hulpdiensten.
 
 Bron: [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Bel 112 als
 
 - er meer dan één gewonde is, ook als de letsels licht lijken;
@@ -103,12 +100,10 @@ Bron: [NHS England: Ten Second Triage, non-clinical responders](https://www.engl
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Stuur twee mensen met een briefje: plaats, wat er gebeurd is, aantal gewonden, aantal in de groep **eerst**.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

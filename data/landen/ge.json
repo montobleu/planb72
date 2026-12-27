@@ -1,0 +1,109 @@
+{
+  "code": "GE",
+  "naam": {
+    "nl": "Georgië",
+    "fr": "Géorgie",
+    "de": "Georgien",
+    "en": "Georgia"
+  },
+  "talen": [
+    "ka"
+  ],
+  "bbox": [
+    39.9,
+    41.05,
+    46.75,
+    43.6
+  ],
+  "centrum": [
+    43.5,
+    42.17
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Politie, brandweer, redding en ambulance. Dag en nacht.",
+      "dringend": true,
+      "bron": "https://112.gov.ge/?page_id=1715&lang=en"
+    },
+    {
+      "nummer": "111",
+      "wat": "Kinderhulplijn: meld misbruik, verwaarlozing of geweld tegen een kind",
+      "dringend": false,
+      "bron": "https://georgia.unfpa.org/sites/default/files/pub-pdf/2-info_for_ukr_citizens.pdf"
+    },
+    {
+      "nummer": "116 006",
+      "wat": "Geweld tegen vrouwen, huiselijk en seksueel geweld. Gratis, dag en nacht.",
+      "dringend": false,
+      "bron": "https://georgia.unfpa.org/sites/default/files/pub-pdf/2-info_for_ukr_citizens.pdf"
+    },
+    {
+      "nummer": "1505",
+      "wat": "Infolijn over medische diensten van de staat",
+      "dringend": false,
+      "bron": "https://georgia.unfpa.org/sites/default/files/pub-pdf/2-info_for_ukr_citizens.pdf"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Waarschuwing via je gsm",
+      "soort": "alarmering op de telefoon",
+      "wat": "Volgens de wet sturen mobiele operatoren bij gevaar op vraag van de dienst voor noodbeheer waarschuwingen en gedragsregels door.",
+      "voorbereiden": "Hou je gsm opgeladen en laat meldingen aanstaan.",
+      "url": "https://matsne.gov.ge/en/document/view/4243170",
+      "bron": "https://matsne.gov.ge/en/document/view/4243170"
+    },
+    {
+      "naam": "Publieke omroep",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep moet bij gevaar waarschuwingen uitzenden op vraag van de dienst voor noodbeheer.",
+      "voorbereiden": "Hou een radio op batterijen klaar en zoek nu de frequentie van de publieke radio bij jou op.",
+      "url": "https://matsne.gov.ge/en/document/view/4243170",
+      "bron": "https://matsne.gov.ge/en/document/view/4243170"
+    },
+    {
+      "naam": "Dienst voor noodbeheer",
+      "soort": "officiële website",
+      "wat": "Officiële dienst voor brandweer, redding en bescherming van de bevolking, onder het ministerie van Binnenlandse Zaken.",
+      "voorbereiden": "Bewaar es.gov.ge als bladwijzer.",
+      "url": "https://es.gov.ge/",
+      "bron": "https://matsne.gov.ge/en/document/view/4243170"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de waarschuwingen en gedragsregels van de overheid via de publieke omroep en je gsm.",
+    "bron": "https://matsne.gov.ge/en/document/view/4243170",
+    "uitbreidingszone_km": null,
+    "opmerking": "Georgië heeft geen kerncentrale. De Armeense centrale Metsamor ligt ongeveer 100 km van de zuidgrens. We vonden geen apart overheidsadvies voor een kernongeval en geen zones.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "metsamor",
+        "naam": "Metsamor",
+        "soort": "Kerncentrale",
+        "land": "AM",
+        "lat": 40.1803,
+        "lon": 44.1475,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.openstreetmap.org/search?query=Metsamor+nuclear+power+plant"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "De wet voorziet schuilplaatsen: metrostations, tunnels, bunkers, grotten en geschikte kelders van gebouwen. We vonden geen openbare lijst. Kies nu zelf een kelder of metrostation in de buurt.",
+    "bron": "https://matsne.gov.ge/en/document/view/4243170"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "We vonden geen officieel voorraadadvies.",
+    "advies_uren": null,
+    "advies_bron": "https://matsne.gov.ge/en/document/view/4243170"
+  }
+}

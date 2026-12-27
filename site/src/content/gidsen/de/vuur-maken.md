@@ -22,7 +22,6 @@ origineel_datum: "2026-12-26"
 
 Ein Feuer kostet Zeit, Holz und Aufmerksamkeit, und es kann zum Brand werden. Machen Sie es nur, wenn es ein Problem löst: aufwärmen, Wasser kochen, nasse Kleidung trocknen oder gesehen werden. Trockene Kleidung, ein Unterstand und Isolierung vom Boden helfen oft schneller. Siehe [Überleben in der Natur](/de/app/gids/buiten-overleven/).
 
-- **Regeln.** In Flandern ist Feuer in Wäldern und Naturschutzgebieten verboten, und auch in ihrer Nähe gelten Abstandsregeln. Sie brauchen die Erlaubnis des Eigentümers. Die Abstände und die Waldbrand-Warnstufen stehen in [Überleben in der Natur](/de/app/gids/buiten-overleven/). Erkundigen Sie sich anderswo immer zuerst, was gilt.
 - **Trockenheit und Wind.** Bei langer Trockenheit oder starkem Wind machen Sie kein offenes Feuer, auch nicht dort, wo es sonst erlaubt ist.
 - **Nie in geschlossenen Räumen.** Machen Sie kein offenes Feuer und benutzen Sie weder Grill noch Holzkohle in Haus, Garage, Zelt, Auto oder geschlossenem Unterstand. Kohlenmonoxid sieht und riecht man nicht, und es kann Sie ohne Vorwarnung bewusstlos machen. Kopfschmerzen, Benommenheit oder Übelkeit an einem Feuer: sofort ins Freie. Siehe [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/).
 

@@ -1,9 +1,9 @@
 ---
 titel: Allergische reactie en anafylaxie
 volgorde: 15
-kort: "Bij een zware allergische reactie: bel 112 of laat hulp halen, help de persoon zijn eigen adrenaline-auto-injector te gebruiken en leg hem neer, of laat hem zitten bij ademnood."
+kort: "Help de persoon meteen zijn eigen adrenaline-auto-injector te gebruiken. Laat liggen, of zitten bij ademnood. Hou hem 3 dagen in het oog."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij anafylactische shock"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock
@@ -19,7 +19,7 @@ bronnen:
 
 ## Herkennen
 
-Een allergische reactie ontstaat na contact met iets waarvoor iemand allergisch is. De meest voorkomende oorzaken van een zware reactie zijn voedsel, insectengif (zoals een bijen- of wespensteek), geneesmiddelen en latex. Ook planten, een vaccin, of inspanning in combinatie met tarwe kunnen een reactie uitlokken. Wie al eerder een reactie had, weet vaak waarvoor hij allergisch is en heeft soms medicatie bij zich. Vraag het.
+De meest voorkomende oorzaken van een zware reactie zijn voedsel, insectengif (zoals een bijen- of wespensteek), geneesmiddelen en latex. Vraag waarvoor de persoon allergisch is en of hij medicatie bij zich heeft.
 
 Lichte allergische reactie:
 
@@ -55,7 +55,7 @@ Bron: [Gezondheid en Wetenschap: Anafylactische shock](https://www.gezondheidenw
    - Ademt het slachtoffer moeilijker als het ligt: help het zitten of halfzitten in een comfortabele houding.
 8. Controleer regelmatig het bewustzijn en de ademhaling tot de hulpdiensten er zijn.
 9. Zeg aan de hulpdiensten of er een auto-injector gebruikt is en wanneer.
-10. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start dan reanimatie (zie onderwerp 2).
+10. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start dan reanimatie (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 11. Volg na gebruik de gewone regels voor het wegwerpen van gebruikte geneesmiddelen en medische hulpmiddelen.
 
 Na het gebruik van een auto-injector moet het slachtoffer altijd naar het ziekenhuis.
@@ -95,7 +95,7 @@ Bron: [Gezondheid en Wetenschap: Anafylactische shock](https://www.gezondheidenw
 - Blijf bewustzijn en ademhaling regelmatig controleren. Wordt het slachtoffer bewusteloos en ademt het niet normaal, reanimeer dan.
 - Hou het slachtoffer liggend als het tekens van shock heeft, of zittend als het moeilijk ademt. Hou het warm.
 - Vermijd elk nieuw contact met wat de reactie veroorzaakte.
-- Wie een allergie heeft, draagt best altijd een allergiekaart en zijn voorgeschreven medicatie bij zich, en zorgt dat de mensen rond hem weten waar die zit. Wie met een gekende allergie naar een afgelegen plek reist, bereidt zich daar extra op voor. Denk vooraf na hoe je jezelf helpt als je alleen bent wanneer een reactie begint.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Anafylactische shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock)
 
@@ -113,10 +113,9 @@ Raadpleeg een arts na een steek als de angel niet weg kan, bij uitgebreide roodh
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Een lichte reactie kan op enkele minuten levensbedreigend worden. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Probeer ook een huisarts in de buurt te bereiken (zie Wat doen).
-- Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet).
 
 Bron: [Gezondheid en Wetenschap: Anafylactische shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-anafylactische-shock) · [Gezondheid en Wetenschap: Bijensteek](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bijensteek) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

@@ -1,7 +1,7 @@
 ---
 titel: Bites and stings
 volgorde: 18
-kort: "Rinse every bite wound with water at once and for a long time, and have a doctor look at it. Remove a tick as soon as possible. After an adder bite, keep the body part still. Trouble breathing or swallowing: call 112 or send for help."
+kort: "Bite: rinse at once and for a long time, do not tape shut. Tick: remove it quickly. Adder: keep the limb still. Trouble breathing or swallowing: get help."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ origineel_datum: "2026-12-26"
 - **Wasp, bee, hornet.** Pain, redness, itching and swelling around the sting.
 - **Adder.** The adder usually has a dark zigzag pattern on its back and vertical pupils. Within half an hour to a few hours there may be pain and swelling, nausea, vomiting, diarrhoea and a rapid heartbeat. Sometimes the snake injects no venom and symptoms stay limited.
 - **Jellyfish.** Red patches and bumps, itching, a burning pain.
-- **Severe allergic reaction.** Itching and redness over the whole body, trouble breathing or swallowing, hoarseness, stomach cramps, loss of consciousness (see topic 15).
+- **Severe allergic reaction.** Itching and redness over the whole body, trouble breathing or swallowing, hoarseness, stomach cramps, loss of consciousness (see [Allergic reaction](/en/app/eerste-hulp/15-allergische-reactie/)).
 
 Source: [Gezondheid en Wetenschap: Dog bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Removing a tick](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Insect bites and stings](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Adder bites](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Jellyfish sting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet)
-
 
 ## What to do
 
@@ -55,7 +54,7 @@ Source: [Gezondheid en Wetenschap: Dog bite](https://www.gezondheidenwetenschap.
 
 1. Make sure you are not bitten yourself. Have the animal taken away by its owner or a vet.
 2. Wash your hands and put on disposable gloves.
-3. If the wound is bleeding, press on it first until the bleeding stops (see topic 3).
+3. If the wound is bleeding, press on it first until the bleeding stops (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 4. Rinse the wound thoroughly with water as soon as possible. If you have little or no water, disinfect it.
 5. Pat the skin around the wound dry and cover the wound with a sterile dressing.
 6. If the skin is not broken, cool the spot for no more than 20 minutes with ice cubes in a bag of water. Put a thin cloth in between.
@@ -104,25 +103,24 @@ Belgium is free of rabies, but in other countries the disease occurs in wild ani
 
 Source: [Gezondheid en Wetenschap: Dog bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Human bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [Gezondheid en Wetenschap: Cat scratch](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [Gezondheid en Wetenschap: Rabies](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hondsdolheid) · [Gezondheid en Wetenschap: Removing a tick](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Antigifcentrum: Tick bites](https://www.antigifcentrum.be/Toxinfos/tekenbeten/) · [Gezondheid en Wetenschap: Insect bites and stings](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Adder bites](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Jellyfish sting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
 - If you cannot see a doctor within 6 hours of a bite: disinfect the cleaned wound with a water-based antiseptic that does not stain.
-- Check a bite wound every day. Warmth, swelling, increasing pain, pus or fever point to infection. Seek medical help if so (see topic 17).
-- Adder: do not let the casualty walk on a bitten leg if there is another way. Carry them, seated or on a stretcher (see topic 28).
+- Check a bite wound every day. Warmth, swelling, increasing pain, pus or fever point to infection. Seek medical help if so (see [Wound care](/en/app/eerste-hulp/17-wondverzorging-en-infectie/)).
+- Adder: do not let the casualty walk on a bitten leg if there is another way. Carry them, seated or on a stretcher (see [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/)).
 - After an adder bite, keep watching the swelling and the level of consciousness. Children become seriously ill sooner.
 - After a sting you may start to feel unwell up to 24 hours later. If so, see a doctor.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Human bite](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-mensenbeet) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum: Adder bites](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Insect bites and stings](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken)
 
-
 ## Call 112 if
 
-- the casualty has signs of a severe allergic reaction (see topic 15);
+- the casualty has signs of a severe allergic reaction (see [Allergic reaction](/en/app/eerste-hulp/15-allergische-reactie/));
 - they were stung in the mouth or throat;
 - they were bitten by an adder or another venomous snake;
 - after a jellyfish sting they have trouble breathing or swallowing, vomit, have stomach cramps or feel faint;
-- a bite is bleeding heavily (see topic 3).
+- a bite is bleeding heavily (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Go to hospital with a large number of stings: more than 5 in a small child and, in an adult, more than 12 from hornets, 20 from wasps or 50 from bees.
 
@@ -130,11 +128,9 @@ See a doctor for every bite wound, for a sting in the eye, and if you cannot get
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 
 Source: [Gezondheid en Wetenschap: Insect bites and stings](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-insectenbeten-en-steken) · [Antigifcentrum: Adder bites](https://www.antigifcentrum.be/Toxinfos/adderbeten/) · [Gezondheid en Wetenschap: Jellyfish sting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-kwallenbeet) · [Antigifcentrum: Wasp, bee and hornet stings](https://www.antigifcentrum.be/Toxinfos/steken-van-wespen-bijen-en-hoornaars/) · [Gezondheid en Wetenschap: Removing a tick](https://www.gezondheidenwetenschap.be/eerste-hulp/de-beste-methoden-om-een-teek-te-verwijderen) · [Gezondheid en Wetenschap: Cat scratch](https://www.gezondheidenwetenschap.be/eerste-hulp/wat-doen-bij-een-krab-van-een-kat) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

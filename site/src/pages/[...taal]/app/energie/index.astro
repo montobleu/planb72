@@ -1,5 +1,7 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
+import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
@@ -13,10 +15,12 @@ const t = ENERGIE[taal];
 const maanden = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2026, i, 15)).toLocaleDateString(LOCALE[taal], { month: 'long', timeZone: 'UTC' }));
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="energie" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <h2>{t.uitkomst}</h2>
   <div id="uitkomst" class="kaart-blok" aria-live="polite"></div>
+  <GeenVoorraad taal={taal} />
 
   <h2>{t.toestellen}</h2>
   <ul id="toestellen" class="regels"></ul>

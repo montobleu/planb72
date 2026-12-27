@@ -1,0 +1,20 @@
+---
+// Alle schermen onder /bijdragen/, in vier talen: lege pagina's die public/bijdragen/app.js vult.
+// Ze staan in dezelfde build als de site, maar alleen de beheer-Worker geeft ze (zie docs/bijdragen.md).
+import Bijdragen from '../../../layouts/Bijdragen.astro';
+import { taalPaden, type Taal } from '../../../i18n/talen';
+
+export function getStaticPaths() {
+  const paginas = {
+    '': ['start', 'start_titel'], aanmelden: ['aanmelden', 'aan_titel'], teksten: ['teksten', 'tek_titel'], bewerken: ['bewerken', 'bew_titel'],
+    voorstellen: ['voorstellen', 'vst_titel'], voorstel: ['voorstel', 'nav_voorstellen'], geschiedenis: ['geschiedenis', 'ges_titel'],
+    profiel: ['profiel', 'pro_titel'], rangen: ['rangen', 'ran_titel'], dank: ['dank', 'dan_titel'],
+  };
+  const uit = taalPaden().flatMap(({ params, props }) => Object.entries(paginas).map(([pad, [naam, titel]]) =>
+    ({ params: { ...params, pagina: pad || undefined }, props: { ...props, naam, titel, pad } })));
+  // Het beheer is alleen in het Nederlands.
+  return [...uit, { params: { taal: undefined, pagina: 'beheer' }, props: { taal: 'nl', naam: 'beheer', titel: 'nav_beheer', pad: 'beheer' } }];
+}
+const { taal, naam, titel, pad } = Astro.props as { taal: Taal; naam: string; titel: string; pad: string };
+---
+<Bijdragen taal={taal} naam={naam} titel={titel} pad={pad} />

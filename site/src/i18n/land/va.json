@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "06 698112": "Urgences de la gendarmerie et des pompiers du Vatican. Depuis l’étranger : +39 06 698112.",
+      "112": "Numéro d’urgence italien, pour l’aide à Rome autour du Vatican",
+      "06 69883811": "Pompiers du Vatican, hors urgences"
+    },
+    "kanalen": {
+      "Radio Vaticana": {
+        "soort": "radio et télévision",
+        "wat": "Radio Vaticana Italia s’écoute à Rome et alentour sur 103.8 FM, aussi en DAB+. En cas d’urgence, écoutez aussi les stations italiennes.",
+        "voorbereiden": "Gardez une radio à piles.",
+        "url": null,
+        "bron": "https://www.vaticannews.va/it/mondo/news/2018-02/pregare-rosario-con-papa-francesco-radio-vaticana-italia.html"
+      },
+      "Gendarmerie (meldkamer)": {
+        "naam": "Gendarmerie (salle opérationnelle)",
+        "soort": "téléphone",
+        "wat": "La salle opérationnelle de la gendarmerie reçoit les appels d’urgence.",
+        "voorbereiden": "Enregistrez le 06 698112. Sans téléphone, adressez-vous à un gendarme ou un pompier.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      },
+      "Vaticaanstad (vaticanstate.va)": {
+        "naam": "Cité du Vatican (vaticanstate.va)",
+        "soort": "site officiel",
+        "wat": "Site officiel du Gouvernorat, avec les coordonnées de la gendarmerie et des pompiers.",
+        "voorbereiden": "Notez les numéros sur papier.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Aucun conseil officiel propre aux accidents nucléaires n’a été trouvé. Suivez les autorités et la radio ; la protection civile et les stations italiennes informent aussi.",
+      "opmerking": "Aucune centrale nucléaire au Vatican ni à moins de 100 km. Il n’y a donc pas de zones.",
+      "coordinaten_status": "sans objet : aucun site",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. Suivez les consignes de la gendarmerie et des pompiers. Si le téléphone ne marche pas, adressez-vous à eux sur place.",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité officielle du Vatican trouvée. Voir l’Italie pour un conseil comparable.",
+      "water_status": "non confirmé",
+      "advies_bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "06 698112": "Notruf von Gendarmerie und Feuerwehr des Vatikans. Aus dem Ausland +39 06 698112.",
+      "112": "Italienischer Notruf, für Hilfe in Rom rund um den Vatikan",
+      "06 69883811": "Feuerwehr des Vatikans, nicht für Notfälle"
+    },
+    "kanalen": {
+      "Radio Vaticana": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Radio Vaticana Italia ist in Rom und Umgebung auf 103.8 FM und über DAB+ zu hören. Hören Sie im Notfall auch italienische Sender.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit.",
+        "url": null,
+        "bron": "https://www.vaticannews.va/it/mondo/news/2018-02/pregare-rosario-con-papa-francesco-radio-vaticana-italia.html"
+      },
+      "Gendarmerie (meldkamer)": {
+        "naam": "Gendarmerie (Einsatzzentrale)",
+        "soort": "Telefon",
+        "wat": "Die Einsatzzentrale der Gendarmerie nimmt Notrufe entgegen.",
+        "voorbereiden": "Speichern Sie 06 698112. Ohne Telefon sprechen Sie einen Gendarmen oder Feuerwehrmann an.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      },
+      "Vaticaanstad (vaticanstate.va)": {
+        "naam": "Vatikanstadt (vaticanstate.va)",
+        "soort": "offizielle Website",
+        "wat": "Offizielle Website des Governatorats mit den Kontakten von Gendarmerie und Feuerwehr.",
+        "voorbereiden": "Notieren Sie die Nummern auf Papier.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Ein eigener amtlicher Rat für Nuklearunfälle wurde nicht gefunden. Folgen Sie den Behörden und dem Radio; auch der italienische Zivilschutz und italienische Sender informieren.",
+      "opmerking": "Kein Kernkraftwerk in der Vatikanstadt oder innerhalb von 100 km. Daher gibt es keine Zonen.",
+      "coordinaten_status": "entfällt: keine Standorte",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Folgen Sie Gendarmerie und Feuerwehr. Geht das Telefon nicht, sprechen Sie sie vor Ort an.",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    },
+    "voorraad": {
+      "water_bron": "Keine amtliche Menge des Vatikans gefunden. Vergleichbaren Rat gibt Italien.",
+      "water_status": "nicht bestätigt",
+      "advies_bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "06 698112": "Emergency line of the Vatican gendarmerie and fire brigade. From abroad +39 06 698112.",
+      "112": "Italian emergency number, for help in Rome around the Vatican",
+      "06 69883811": "Vatican fire brigade, not for emergencies"
+    },
+    "kanalen": {
+      "Radio Vaticana": {
+        "soort": "radio and TV",
+        "wat": "Radio Vaticana Italia can be heard in and around Rome on 103.8 FM, also on DAB+. In an emergency also listen to Italian stations.",
+        "voorbereiden": "Keep a battery radio.",
+        "url": null,
+        "bron": "https://www.vaticannews.va/it/mondo/news/2018-02/pregare-rosario-con-papa-francesco-radio-vaticana-italia.html"
+      },
+      "Gendarmerie (meldkamer)": {
+        "naam": "Gendarmerie (operations room)",
+        "soort": "telephone",
+        "wat": "The gendarmerie operations room takes emergency calls.",
+        "voorbereiden": "Save 06 698112. Without a phone, approach a gendarme or firefighter.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      },
+      "Vaticaanstad (vaticanstate.va)": {
+        "naam": "Vatican City (vaticanstate.va)",
+        "soort": "official website",
+        "wat": "Official site of the Governorate, with gendarmerie and fire brigade contacts.",
+        "voorbereiden": "Write the numbers on paper.",
+        "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+        "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "No specific official advice for a nuclear accident was found. Follow the authorities and the radio; Italian civil protection and stations also give information.",
+      "opmerking": "No nuclear power plant in Vatican City or within 100 km. So there are no zones.",
+      "coordinaten_status": "not applicable: no sites",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. Follow the gendarmerie and fire brigade. If calls fail, approach them in person.",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    },
+    "voorraad": {
+      "water_bron": "No official amount from the Vatican found. See Italy for comparable advice.",
+      "water_status": "not confirmed",
+      "advies_bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen : ambulance, pompiers et protection civile",
+      "113": "Police",
+      "116 123": "Ligne d'écoute en cas de détresse, gratuite, jour et nuit",
+      "01 520 99 00": "Ligne de détresse psychologique, chaque jour de 19 h à 7 h",
+      "116 111": "TOM : ligne pour enfants et jeunes, gratuite, chaque jour de 12 h à 20 h"
+    },
+    "kanalen": {
+      "SI-ALARM": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Message d'alerte de la protection civile sur tous les téléphones mobiles de la zone menacée, via les antennes-relais.",
+        "voorbereiden": "Activez les alertes d'urgence sur votre téléphone ; les messages manqués sont souvent dans l'historique."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Avertissement : son continu de 2 minutes. Danger immédiat : son ondulant d'1 minute. Fin du danger : son continu de 30 secondes. Essai : chaque premier samedi du mois à 12 heures, son continu de 30 secondes.",
+        "voorbereiden": "À l'avertissement ou au signal de danger : allumez la radio ou la télé et suivez les consignes."
+      },
+      "Radio en televisie": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "En cas d'accident nucléaire, les services publics envoient des messages urgents aux médias, qui les diffusent selon la loi.",
+        "voorbereiden": "Gardez une radio à piles avec des piles de réserve."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Restez à l'intérieur : un bâtiment ordinaire avec fenêtres fermées et ventilation coupée, ou un abri ; cela dure au maximum 24 heures. Prenez les comprimés d'iode quand les autorités le demandent. Ne consommez que des aliments et de l'eau emballés ou protégés, lavez-vous et rentrez les animaux. Suivez la radio et la télé.",
+      "opmerking": "Autour de Krško : 3 km (évacuation préventive), 10 km (mise à l'abri, comprimés d'iode, puis évacuation) et 25 km (mise à l'abri et radioprotection). Les communes à moins de 10 km distribuent à l'avance les comprimés d'iode.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain"
+    },
+    "schuilen": {
+      "advies": "Selon le gouvernement, il y a 2244 abris offrant au total 348.537 places, surtout dans les villes. Les communes tiennent le registre avec les adresses : notez à l'avance le plus proche. Sinon : un bâtiment ordinaire, fenêtres fermées."
+    },
+    "voorraad": {
+      "water_bron": "NIJZ (institut national de santé publique) : en situation exceptionnelle, au moins 7,5 litres par personne et par jour pour boire, cuisiner et l'hygiène de base ; réserve pour au moins trois jours",
+      "water_status": "confirmé par l'institut slovène de santé publique"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf: Rettung, Feuerwehr und Zivilschutz",
+      "113": "Polizei",
+      "116 123": "Sorgentelefon bei seelischer Not, kostenlos, rund um die Uhr",
+      "01 520 99 00": "Krisentelefon, täglich von 19 bis 7 Uhr",
+      "116 111": "TOM: Telefon für Kinder und Jugendliche, kostenlos, täglich von 12 bis 20 Uhr"
+    },
+    "kanalen": {
+      "SI-ALARM": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnmeldung des Zivilschutzes auf alle Mobiltelefone im gefährdeten Gebiet, über die Sendemasten.",
+        "voorbereiden": "Schalten Sie Notfallwarnungen auf dem Telefon ein; verpasste Meldungen stehen oft im Verlauf."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Warnung: 2 Minuten Dauerton. Unmittelbare Gefahr: 1 Minute an- und abschwellender Ton. Entwarnung: 30 Sekunden Dauerton. Probe: jeden ersten Samstag im Monat um 12 Uhr, 30 Sekunden Dauerton.",
+        "voorbereiden": "Bei Warnung oder Gefahrensignal: Radio oder TV einschalten und Anweisungen befolgen."
+      },
+      "Radio en televisie": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei einem Atomunfall schicken die Behörden dringende Meldungen an die Medien, die sie laut Gesetz senden.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Drinnen bleiben: ein normales Gebäude mit geschlossenen Fenstern und abgeschalteter Lüftung oder ein Schutzraum; das dauert höchstens 24 Stunden. Jodtabletten auf behördliche Anweisung einnehmen. Nur verpackte oder geschützte Lebensmittel und Wasser verzehren, sich waschen und Tiere hereinholen. Radio und TV verfolgen.",
+      "opmerking": "Um Krško: 3 km (vorsorgliche Evakuierung), 10 km (Schutz im Haus, Jodtabletten, dann Evakuierung) und 25 km (Schutz im Haus und Strahlenschutz). Gemeinden bis 10 km verteilen vorab Jodtabletten.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes"
+    },
+    "schuilen": {
+      "advies": "Laut Regierung gibt es 2244 Schutzräume mit insgesamt 348.537 Plätzen, vor allem in den Städten. Die Gemeinden führen das Verzeichnis mit Adressen: Notieren Sie vorab den nächsten. Sonst: ein normales Gebäude mit geschlossenen Fenstern."
+    },
+    "voorraad": {
+      "water_bron": "NIJZ (nationales Institut für öffentliche Gesundheit): in Ausnahmelagen mindestens 7,5 Liter pro Person und Tag zum Trinken, Kochen und für die Grundhygiene; Vorrat für mindestens drei Tage",
+      "water_status": "vom slowenischen Institut für öffentliche Gesundheit bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number: ambulance, fire and civil protection",
+      "113": "Police",
+      "116 123": "Helpline for people in distress, free, day and night",
+      "01 520 99 00": "Mental distress line, daily from 19 to 7",
+      "116 111": "TOM: line for children and young people, free, daily from 12 to 20"
+    },
+    "kanalen": {
+      "SI-ALARM": {
+        "soort": "alerts on your phone",
+        "wat": "Civil protection warning message to all mobile phones in the threatened area, sent through the masts.",
+        "voorbereiden": "Turn on emergency alerts on your phone; missed messages are often in the alert history."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Warning: steady tone for 2 minutes. Immediate danger: wavering tone for 1 minute. All clear: steady for 30 seconds. Test: every first Saturday of the month at 12, steady for 30 seconds.",
+        "voorbereiden": "On a warning or danger signal: turn on radio or TV and follow instructions."
+      },
+      "Radio en televisie": {
+        "naam": "Radio and television",
+        "soort": "radio and TV",
+        "wat": "In a nuclear accident the authorities send urgent messages to the media, which broadcast them by law.",
+        "voorbereiden": "Keep a battery radio with spare batteries."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Stay indoors: an ordinary building with windows closed and ventilation off, or a shelter; this lasts at most 24 hours. Take iodine tablets when the authorities say so. Only eat packaged or protected food and water, wash, and keep animals inside. Follow radio and TV.",
+      "opmerking": "Around Krško: 3 km (preventive evacuation), 10 km (sheltering, iodine tablets, then evacuation) and 25 km (sheltering and radiation protection). Municipalities within 10 km distribute iodine tablets in advance.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds"
+    },
+    "schuilen": {
+      "advies": "According to the government there are 2244 shelters with 348,537 places in total, mostly in towns. Municipalities keep the register with addresses: note the nearest one beforehand. Otherwise: an ordinary building with windows closed."
+    },
+    "voorraad": {
+      "water_bron": "NIJZ (national public health institute): in exceptional conditions at least 7.5 litres per person per day for drinking, cooking and basic hygiene; a stock for at least three days",
+      "water_status": "confirmed by the Slovenian public health institute"
+    }
+  }
+}

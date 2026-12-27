@@ -1,7 +1,7 @@
 ---
 titel: Borst- en buikletsel, voorwerp in de wonde, amputatie en neusbloeding
 volgorde: 25
-kort: "Druk op een bloedende wonde, maar plak een wonde aan de borst nooit luchtdicht af. Laat een voorwerp zitten. Duw darmen niet terug en dek ze vochtig af. Borst: halfzittend. Buik: liggen met opgetrokken knieën. Bel 112 of laat hulp halen."
+kort: "Laat een voorwerp zitten. Plak een borstwonde nooit luchtdicht af. Dek darmen vochtig af, duw ze niet terug. Borst: halfzittend. Buik: knieën opgetrokken."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -42,10 +42,9 @@ Een klein gaatje in de huid kan een groot letsel verbergen. Kijk na een val, aan
 
 - een wonde, soms met uitpuilende darmen;
 - zonder wonde: veel pijn, een harde, gespannen buik, blauwe vlekken, opgetrokken benen;
-- tekens van shock (zie onderwerp 6). Soms is bewusteloosheid het enige teken.
+- tekens van shock (zie [Shock](/app/eerste-hulp/06-shock/)). Soms is bewusteloosheid het enige teken.
 
 Bron: [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Buikwonde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Inwendige bloeding in de buik](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Wat doen
 
@@ -81,9 +80,9 @@ Bron: [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be
 
 ### Amputatie
 
-1. Stelp eerst de bloeding: 10 minuten stevig drukken, daarna een drukverband. Stopt het niet, gebruik dan een tourniquet (zie onderwerp 3).
+1. Stelp eerst de bloeding: 10 minuten stevig drukken, daarna een drukverband. Stopt het niet, gebruik dan een tourniquet (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Hangt het lichaamsdeel nog vast, hou het dan in zijn normale stand en maak het vast met verband.
-3. Is het helemaal af, pak het dan in zoals beschreven in onderwerp 3: vochtig kompres, gesloten zak, tweede zak met ijswater.
+3. Is het helemaal af, pak het dan in zoals beschreven in [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/): vochtig kompres, gesloten zak, tweede zak met ijswater.
 4. Schrijf naam en uur op de zak en geef hem mee met het slachtoffer.
 
 ### Neusbloeding
@@ -96,17 +95,16 @@ Bron: [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be
 
 Bron: [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Buikwonde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Inwendige bloeding in de buik](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Schotwonde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde) · [Gezondheid en Wetenschap: Amputatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Bloedneus](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Als hulp lang op zich laat wachten
 
-- Controleer elke minuut het bewustzijn en de ademhaling. Hou het slachtoffer warm (zie onderwerp 6).
+- Controleer elke minuut het bewustzijn en de ademhaling. Hou het slachtoffer warm (zie [Shock](/app/eerste-hulp/06-shock/)).
 - Moet een borstwonde voor een lang vervoer toch bedekt worden, gebruik dan een los gaasje dat lucht doorlaat. Kijk geregeld of het niet dichtkleeft door bloed.
 - Wordt de ademhaling slechter nadat je een borstwonde bedekte, haal het verband dan weg.
 - Kan het slachtoffer zijn zinnen niet meer afmaken of wordt het grauw, dan gaat het achteruit: zoek zelf vervoer. Vervoer het halfzittend bij een borstletsel en liggend bij een buikletsel.
 - Na een harde klap op de buik kunnen klachten pas uren later komen. Laat het slachtoffer die dag niet alleen.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Inwendige bloeding in de buik](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik)
-
 
 ## Bel 112 als
 
@@ -115,18 +113,16 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 - je een inwendige bloeding vermoedt of het slachtoffer tekens van shock heeft;
 - er een groot voorwerp in een wonde steekt;
 - een lichaamsdeel geheel of gedeeltelijk afgerukt is;
-- het slachtoffer na een klap waterig bloed uit de neus verliest en suf of verward is (zie onderwerp 9).
+- het slachtoffer na een klap waterig bloed uit de neus verliest en suf of verward is (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 Ga met een neusbloeding naar een arts als ze na 20 minuten knijpen niet stopt, als ze na een slag kwam, als het bloed in de keel blijft lopen of als je bloedverdunners neemt en vaak bloedt.
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Blijf zelf drukken en stuur iemand anders om hulp.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Klaplong](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Buikwonde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Inwendige bloeding in de buik](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Amputatie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Bloedneus](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

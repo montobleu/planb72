@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général (aussi en anglais et en français)",
+      "100": "Police",
+      "166": "Ambulance (EKAB)",
+      "199": "Pompiers",
+      "108": "Garde-côtes (détresse en mer et sur la côte)",
+      "210 7793 777": "Centre antipoison",
+      "1018": "Ligne de prévention du suicide (Klimaka), en grec",
+      "1056": "Ligne pour les enfants (The Smile of the Child)"
+    },
+    "kanalen": {
+      "112": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Les alertes de la protection civile arrivent sur le smartphone sous forme de message avec un son d'alarme distinctif (diffusion cellulaire).",
+        "voorbereiden": "Mettez votre téléphone à jour et laissez les alertes activées. Sans smartphone, vous pouvez vous inscrire auprès du 112."
+      },
+      "Civiele bescherming": {
+        "naam": "Protection civile",
+        "soort": "site officiel",
+        "wat": "Le secrétariat général de la protection civile publie des consignes par type de catastrophe.",
+        "voorbereiden": "Affichez les numéros d'urgence chez vous et gardez trousse de secours, lampe de poche et radio portable à portée."
+      },
+      "ERTnews Radio": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique d'information (ERT) ; à Athènes sur FM 105,8. La protection civile demande de suivre la radio et la télévision.",
+        "voorbereiden": "Notez la fréquence de votre région et gardez une radio à piles."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte aérienne : 60 secondes d'un son intermittent d'intensité variable. Fin d'alerte : 60 secondes d'un son continu et régulier. Testées lors d'exercices militaires.",
+        "voorbereiden": "Retenez les deux signaux. En cas d'alarme : abritez-vous et allumez la radio."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Restez loin du lieu de l'accident. Entrez, fermez portes et fenêtres, coupez climatisation et ventilation. Dehors : couvrez nez et bouche. Si vous êtes peut-être contaminé : vêtements dans des sacs en plastique, douche à l'eau et au savon. Suivez les autorités.",
+      "opmerking": "La Grèce n'a pas de centrale nucléaire. Le réacteur de recherche de Demokritos (Athènes) est à l'arrêt prolongé ; son combustible a quitté le pays (AIEA).",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur des abris publics. Abritez-vous dans le bâtiment intact le plus proche."
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité indiquée. Protection civile régionale : eau en bouteille, aliments emballés et radio à piles dans un sac d'urgence ; en cas de neige, nourriture et combustible pour plusieurs jours.",
+      "water_status": "aucune valeur en litres trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf (auch auf Englisch und Französisch)",
+      "100": "Polizei",
+      "166": "Rettungsdienst (EKAB)",
+      "199": "Feuerwehr",
+      "108": "Küstenwache (Notfälle auf See und an der Küste)",
+      "210 7793 777": "Giftnotrufzentrale",
+      "1018": "Suizid-Hotline (Klimaka), auf Griechisch",
+      "1056": "Kindertelefon (The Smile of the Child)"
+    },
+    "kanalen": {
+      "112": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnungen des Zivilschutzes kommen als Textmeldung mit auffälligem Alarmton auf das Smartphone (Cell Broadcast).",
+        "voorbereiden": "Halten Sie Ihr Telefon aktuell und lassen Sie Notfallwarnungen eingeschaltet. Ohne Smartphone können Sie sich beim 112-Dienst registrieren."
+      },
+      "Civiele bescherming": {
+        "naam": "Zivilschutz",
+        "soort": "offizielle Website",
+        "wat": "Das Generalsekretariat für Zivilschutz gibt Verhaltenshinweise je Katastrophenart.",
+        "voorbereiden": "Hängen Sie die Notrufnummern sichtbar auf und halten Sie Verbandskasten, Taschenlampe und tragbares Radio bereit."
+      },
+      "ERTnews Radio": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Nachrichtenradio (ERT); in Athen auf UKW 105,8. Der Zivilschutz bittet, Radio und Fernsehen zu verfolgen.",
+        "voorbereiden": "Notieren Sie die Frequenz Ihrer Region und halten Sie ein Batterieradio bereit."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Luftalarm: 60 Sekunden unterbrochener, wechselnder Ton. Entwarnung: 60 Sekunden gleichmäßiger Dauerton. Test bei Militärübungen.",
+        "voorbereiden": "Prägen Sie sich beide Signale ein. Bei Alarm: Schutz suchen und Radio einschalten."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Halten Sie sich vom Unfallort fern. Gehen Sie hinein, schließen Sie Fenster und Türen, schalten Sie Klimaanlage und Lüftung aus. Draußen: Nase und Mund bedecken. Möglicherweise kontaminiert: Kleidung in Plastiksäcke, mit Wasser und Seife duschen. Folgen Sie den Behörden.",
+      "opmerking": "Griechenland hat kein Kernkraftwerk. Der Forschungsreaktor von Demokritos (Athen) ist langfristig abgeschaltet; der Brennstoff wurde außer Landes gebracht (IAEA).",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      }
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine amtlichen Angaben gefunden. Suchen Sie im nächsten unbeschädigten Gebäude Schutz."
+    },
+    "voorraad": {
+      "water_bron": "Keine Menge genannt. Regionaler Zivilschutz: Wasser in Flaschen, verpackte Lebensmittel und Batterieradio im Notfallkoffer; bei Schnee Essen und Brennstoff für mehrere Tage.",
+      "water_status": "kein Wert in Litern gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number (also in English and French)",
+      "100": "Police",
+      "166": "Ambulance (EKAB)",
+      "199": "Fire service",
+      "108": "Coast guard (emergencies at sea and on the coast)",
+      "210 7793 777": "Poison centre",
+      "1018": "Suicide hotline (Klimaka), in Greek",
+      "1056": "Child helpline (The Smile of the Child)"
+    },
+    "kanalen": {
+      "112": {
+        "soort": "alerts on your phone",
+        "wat": "Civil protection alerts arrive on your smartphone as a text with a distinctive alarm sound (cell broadcast).",
+        "voorbereiden": "Keep your phone updated and leave emergency alerts on. Without a smartphone you can register with 112."
+      },
+      "Civiele bescherming": {
+        "naam": "Civil protection",
+        "soort": "official website",
+        "wat": "The General Secretariat for Civil Protection publishes guidance per type of disaster.",
+        "voorbereiden": "Display the emergency numbers at home and keep a first aid kit, torch and portable radio ready."
+      },
+      "ERTnews Radio": {
+        "soort": "radio and TV",
+        "wat": "Public news radio (ERT); in Athens on FM 105.8. Civil protection asks you to follow radio and TV.",
+        "voorbereiden": "Write down the frequency for your area and keep a battery radio ready."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Air raid alarm: 60 seconds of an intermittent, varying tone. All clear: 60 seconds of a continuous steady tone. Tested during military exercises.",
+        "voorbereiden": "Remember both signals. On alarm: take shelter and switch on the radio."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Stay away from the accident site. Go indoors, close windows and doors and switch off air conditioning and ventilation. Outside: cover nose and mouth. If possibly contaminated: put clothes in plastic bags and shower with soap and water. Follow the authorities.",
+      "opmerking": "Greece has no nuclear power plant. The Demokritos research reactor (Athens) is in extended shutdown; its fuel has left the country (IAEA).",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      }
+    },
+    "schuilen": {
+      "advies": "No official information about public shelters was found. Take shelter in the nearest undamaged building."
+    },
+    "voorraad": {
+      "water_bron": "No amount given. Regional civil protection: bottled water, packaged food and a battery radio in an emergency kit; for snow, food and heating fuel for several days.",
+      "water_status": "no value in litres found"
+    }
+  }
+}

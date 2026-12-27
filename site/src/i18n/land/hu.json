@@ -1,0 +1,143 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen, jour et nuit en hongrois, anglais et allemand. SMS possible.",
+      "104": "Ambulance",
+      "105": "Pompiers et protection civile",
+      "107": "Police",
+      "06 80 201 199": "Centre antipoison, gratuit, jour et nuit",
+      "116-123": "Premiers secours psychologiques par téléphone",
+      "116-111": "Kék Vonal : ligne pour enfants et jeunes jusqu'à 24 ans"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Catastrophe : son ondulant de 120 secondes. Alerte aérienne : 3 fois 30 secondes de son ondulant avec 30 secondes de pause. Fin d'alerte : 2 fois 30 secondes de son continu avec 30 secondes de pause. Essai le premier lundi du mois (si c'est un jour ouvrable), souvent un bref signal seulement.",
+        "voorbereiden": "Au son ondulant : mettez-vous à l'abri chez vous ou dans un bâtiment et allumez la radio. Toutes les localités n'ont pas de sirènes."
+      },
+      "Kossuth Rádió": {
+        "soort": "radio et télévision",
+        "wat": "La radio publique qui annonce le début et la fin des mesures de protection ; en cas d'évacuation aussi la chaîne M1.",
+        "voorbereiden": "Gardez une radio à piles avec des piles de réserve."
+      },
+      "Katasztrófavédelem (rampendienst)": {
+        "naam": "Katasztrófavédelem (protection civile)",
+        "soort": "site officiel",
+        "wat": "Site du service national de protection civile avec les consignes par type de catastrophe, en hongrois.",
+        "voorbereiden": "Lisez à l'avance la page sur le danger nucléaire et conservez-la."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Restez à l'intérieur, fenêtres et portes fermées, de préférence dans une pièce intérieure ou à la cave ; cela peut durer 1 à 2 jours. Douchez-vous si besoin et mettez des vêtements propres. Écoutez Kossuth Rádió. Ne prenez des comprimés d'iode que si les autorités le demandent. Ne partez pas de votre propre initiative ; attendez l'ordre d'évacuation.",
+      "opmerking": "Dans les communes à moins de 30 km de Paks, des comprimés d'iode sont en stock en pharmacie ou à la mairie ; un système d'alerte avec messages parlés y existe aussi. Les réacteurs de recherche sont à Budapest. Mochovce, Bohunice (Slovaquie) et Krško (Slovénie, environ 100 km) sont de l'autre côté de la frontière.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain ou du bâtiment ; Mochovce et Bohunice d'après Wikipédia et OpenStreetMap"
+    },
+    "schuilen": {
+      "advies": "Il n'existe pas d'inventaire national à jour des abris : le registre a été supprimé en 2016 et, en 2026, le ministère de l'Intérieur a indiqué recueillir à nouveau les données commune par commune. Renseignez-vous à l'avance auprès de votre commune. En cas d'alerte : restez à l'intérieur, dans une pièce intérieure ou à la cave."
+    },
+    "voorraad": {
+      "water_bron": "Service de protection civile (consignes nucléaires) : pendant la mise à l'abri, 3 à 4 litres d'eau potable par personne et par jour",
+      "water_status": "confirmé par les autorités hongroises, pour la mise à l'abri nucléaire"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf, rund um die Uhr auf Ungarisch, Englisch und Deutsch. Auch per SMS.",
+      "104": "Rettungsdienst",
+      "105": "Feuerwehr und Katastrophenschutz",
+      "107": "Polizei",
+      "06 80 201 199": "Giftinformationsdienst, kostenlos, rund um die Uhr",
+      "116-123": "Telefonseelsorge bei seelischer Not",
+      "116-111": "Kék Vonal: Telefon für Kinder und Jugendliche bis 24 Jahre"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Katastrophe: 120 Sekunden an- und abschwellender Ton. Luftalarm: 3 mal 30 Sekunden an- und abschwellend mit 30 Sekunden Pause. Entwarnung: 2 mal 30 Sekunden Dauerton mit 30 Sekunden Pause. Probe am ersten Montag im Monat (wenn Werktag), oft nur ein kurzes Signal.",
+        "voorbereiden": "Bei an- und abschwellendem Ton: zu Hause oder in einem Gebäude Schutz suchen und Radio einschalten. Nicht jeder Ort hat Sirenen."
+      },
+      "Kossuth Rádió": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Sender, auf dem Beginn und Ende von Schutzmassnahmen bekannt gegeben werden; bei Evakuierung auch der TV-Sender M1.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit."
+      },
+      "Katasztrófavédelem (rampendienst)": {
+        "naam": "Katasztrófavédelem (Katastrophenschutz)",
+        "soort": "offizielle Website",
+        "wat": "Website des nationalen Katastrophenschutzes mit Verhaltensregeln je Katastrophenart, auf Ungarisch.",
+        "voorbereiden": "Lesen und speichern Sie vorab die Seite zur Nukleargefahr."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Drinnen bleiben, Fenster und Türen geschlossen, am besten in einem Innenraum oder Keller; das kann 1 bis 2 Tage dauern. Bei Bedarf duschen und saubere Kleidung anziehen. Kossuth Rádió hören. Jodtabletten nur auf behördliche Anweisung einnehmen. Nicht eigenmächtig wegfahren; auf die Evakuierungsanordnung warten.",
+      "opmerking": "In Orten bis 30 km um Paks liegen Jodtabletten in Apotheken oder im Rathaus bereit; dort gibt es auch ein Warnsystem mit Sprachdurchsagen. Die Forschungsreaktoren stehen in Budapest. Mochovce, Bohunice (Slowakei) und Krško (Slowenien, etwa 100 km) liegen jenseits der Grenze.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes oder Gebäudes; Mochovce und Bohunice aus Wikipedia und OpenStreetMap"
+    },
+    "schuilen": {
+      "advies": "Es gibt keine aktuelle landesweite Übersicht über Schutzräume: Das Register wurde 2016 abgeschafft, und 2026 teilte das Innenministerium mit, die Daten erneut Gemeinde für Gemeinde zu erheben. Fragen Sie vorab bei Ihrer Gemeinde. Bei Alarm: drinnen bleiben, in einem Innenraum oder Keller."
+    },
+    "voorraad": {
+      "water_bron": "Katastrophenschutz (Hinweise zur Nukleargefahr): während des Aufenthalts im Haus 3 bis 4 Liter Trinkwasser pro Person und Tag",
+      "water_status": "von den ungarischen Behörden bestätigt, für den Schutz bei Nukleargefahr"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number, day and night in Hungarian, English and German. Text messages work too.",
+      "104": "Ambulance",
+      "105": "Fire and disaster service",
+      "107": "Police",
+      "06 80 201 199": "Poison information service, free, day and night",
+      "116-123": "Emotional first aid by phone",
+      "116-111": "Kék Vonal: line for children and young people under 24"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Disaster: a wavering tone for 120 seconds. Air raid: 3 times 30 seconds wavering with 30-second pauses. All clear: 2 times 30 seconds steady with a 30-second pause. Test on the first Monday of the month (if a working day), often only a brief signal.",
+        "voorbereiden": "On a wavering tone: take cover at home or in a building and turn on the radio. Not every place has sirens."
+      },
+      "Kossuth Rádió": {
+        "soort": "radio and TV",
+        "wat": "The public station that announces when protective measures start and end; for evacuation also TV channel M1.",
+        "voorbereiden": "Keep a battery radio with spare batteries."
+      },
+      "Katasztrófavédelem (rampendienst)": {
+        "naam": "Katasztrófavédelem (disaster management)",
+        "soort": "official website",
+        "wat": "Website of the national disaster management service with rules of conduct per type of disaster, in Hungarian.",
+        "voorbereiden": "Read and save the page on nuclear hazards in advance."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Stay indoors with windows and doors closed, preferably in an inner room or cellar; this may last 1 to 2 days. Shower if needed and put on clean clothes. Listen to Kossuth Rádió. Take iodine tablets only when the authorities say so. Do not leave on your own; wait for the evacuation order.",
+      "opmerking": "In towns within 30 km of Paks, iodine tablets are stocked in pharmacies or at the town hall; there is also a warning system with spoken messages. The research reactors are in Budapest. Mochovce, Bohunice (Slovakia) and Krško (Slovenia, about 100 km) are across the border.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds or building; Mochovce and Bohunice from Wikipedia and OpenStreetMap"
+    },
+    "schuilen": {
+      "advies": "There is no current national overview of shelters: the register was abolished in 2016 and in 2026 the Interior Ministry said it is collecting the data again town by town. Ask your municipality beforehand. When the alarm sounds: stay indoors, in an inner room or cellar."
+    },
+    "voorraad": {
+      "water_bron": "Disaster management (nuclear advice): while sheltering, 3 to 4 litres of drinking water per person per day",
+      "water_status": "confirmed by the Hungarian authorities, for sheltering in a nuclear emergency"
+    }
+  }
+}

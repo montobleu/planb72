@@ -15,17 +15,12 @@ function registreerServiceWorker() {
   navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch((e) => console.warn('Service worker niet geregistreerd', e));
 }
 
+/** Een label "Offline" in de kop zolang er geen verbinding is; met verbinding staat er niets. */
 function toonNetstatus() {
-  const stip = document.getElementById('netstip');
-  const tekst = document.getElementById('nettekst');
-  const t = klant().net;
-  const zet = () => {
-    const online = navigator.onLine;
-    stip?.classList.toggle('online', online);
-    stip?.classList.toggle('offline', !online);
-    if (tekst) tekst.textContent = online ? t.online : t.offline;
-    stip?.setAttribute('title', online ? t.titelOnline : t.titelOffline);
-  };
+  const label = document.getElementById('netlabel');
+  if (!label) return;
+  label.title = klant().net.titelOffline;
+  const zet = () => { label.hidden = navigator.onLine; };
   zet();
   addEventListener('online', zet);
   addEventListener('offline', zet);

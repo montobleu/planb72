@@ -39,11 +39,11 @@ const LAGEN = [
     naam: { nl: 'Nucleaire zones', fr: 'Zones nucléaires', de: 'Nukleare Zonen', en: 'Nuclear zones' } },
 ];
 
-/** Hulpmiddelen in de app; alleen de eerste vermelding per tekst wordt een link. */
+/** Hulpmiddelen in de app; alleen de eerste vermelding per tekst wordt een link. Voorraad, noodpakket en noodplan gaan naar de uitleg, niet naar de planner of lijst. */
 const HULPMIDDELEN = [
-  { pad: '/app/noodplan/', re: { nl: /gezinsnoodplan/i, fr: /plan d['’]urgence (familial|de la famille)/i, de: /familien-?notfallplan|notfallplan/i, en: /family emergency plan/i } },
-  { pad: '/app/checklists/', re: { nl: /noodpakket|vluchttas/i, fr: /kit d['’]urgence|sac d['’](évacuation|urgence)/i, de: /notgepäck|notfallrucksack|fluchtgepäck|notfallset/i, en: /emergency kit|grab bag|go bag/i } },
-  { pad: '/app/voorraad/', re: { nl: /noodvoorraad/i, fr: /réserves? d['’]urgence/i, de: /notvorrat/i, en: /emergency supplies/i } },
+  { pad: '/app/gids/gezinsnoodplan/', re: { nl: /gezinsnoodplan/i, fr: /plan d['’]urgence (familial|de la famille)/i, de: /familien-?notfallplan|notfallplan/i, en: /family emergency plan/i } },
+  { pad: '/app/gids/noodpakket-en-vluchttas/', re: { nl: /noodpakket|vluchttas/i, fr: /kit d['’]urgence|sac d['’](évacuation|urgence)/i, de: /notgepäck|notfallrucksack|fluchtgepäck|notfallset/i, en: /emergency kit|grab bag|go bag/i } },
+  { pad: '/app/gids/noodvoorraad/', re: { nl: /noodvoorraad/i, fr: /réserves? d['’]urgence/i, de: /notvorrat/i, en: /emergency supplies/i } },
   { pad: '/app/kompas/', re: { nl: /\bkompas\b/i, fr: /\bboussole\b/i, de: /\bkompass\b/i, en: /\bcompass\b/i } },
   { pad: '/app/signalen/', re: { nl: /\bmorse\b|SOS-signaal/i, fr: /\bmorse\b/i, de: /\bmorse/i, en: /\bmorse\b/i } },
   { pad: '/app/noodnummers/', re: { nl: /noodnummers/i, fr: /numéros d['’]urgence/i, de: /notrufnummern/i, en: /emergency numbers/i } },
@@ -145,7 +145,9 @@ export default function rehypeFunctioneel() {
     }
 
     // 2. Hulpmiddelen: eerste vermelding per tekst.
+    const eigen = /\/([^/]+)\.md$/.exec(String(file?.path ?? file?.history?.[0] ?? '').replace(/\\/g, '/'))?.[1];
     for (const h of HULPMIDDELEN) {
+      if (h.pad === `/app/gids/${eigen}/`) continue;
       linkInTekst(tree, h.re[taal], (woord) => ({
         type: 'element', tagName: 'a', properties: { href: appPad(taal, h.pad), className: ['hulpmiddel'] },
         children: [{ type: 'text', value: woord }],

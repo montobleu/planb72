@@ -75,9 +75,11 @@ Ga naar een tandarts als de pijn langer dan 2 dagen duurt, niet betert met een p
 
 **Een abces geneest niet vanzelf,** ook niet als het openbarst en de pijn plots verdwijnt. Steek of knijp er niet in. Blijf spoelen met zout water en zoek een tandarts of arts. Neem geen antibiotica die nog in de kast liggen: het middel kan verkeerd zijn en de tand moet toch behandeld worden.
 
+**Komt er dagenlang geen tandarts,** verminder dan de zwelling met warmte. Hou een doek met warm water tegen de wang en hou warm water in de mond, dicht bij de zwelling. Herhaal dat vele keren per dag. Voel vooraf of het water niet te heet is. Komt er een teken bij uit de lijst bovenaan, vertrek dan meteen naar een ziekenhuis.
+
 **Trek zelf geen tand.** Een afgebroken wortel, een zware bloeding of een kaakbreuk is zonder tandarts veel erger dan de pijn.
 
-Bron: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf)
+Bron: [NHS: Toothache](https://www.nhs.uk/conditions/toothache/) · [NHS: Dental abscess](https://www.nhs.uk/conditions/dental-abscess/) · [Hesperian: How to Treat a Cavity](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_10.pdf) · [Hesperian: Treating Some Common Problems](https://hesperian.org/wp-content/uploads/pdf/en_dent_2024/en_dent_2024_07.pdf)
 
 ## Een uitgeslagen tand
 

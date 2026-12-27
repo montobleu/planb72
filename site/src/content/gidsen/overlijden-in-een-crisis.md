@@ -2,7 +2,7 @@
 titel: "Overlijden in een crisis"
 module: samenleven
 volgorde: 6
-kort: "Wat je doet als iemand sterft en er niet meteen hulp komt: vaststellen, respectvol verzorgen en bewaren, wat wel en niet gevaarlijk is, identificeren, kinderen en rouw, en de formaliteiten nadien."
+kort: "Wat je doet als iemand sterft en er niet meteen hulp komt: vaststellen, respectvol verzorgen en bewaren, begraven als laatste keuze, wat wel en niet gevaarlijk is, identificeren, afscheid, kinderen en rouw."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -18,6 +18,8 @@ bronnen:
     url: "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+Body+After+Death.aspx"
   - naam: "WHO: vragen over overledenen na een ramp"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "HSE: Excavations"
+    url: "https://www.hse.gov.uk/construction/safetytopics/excavations.htm"
   - naam: "VRT NWS: wat mag en moet als iemand sterft"
     url: "https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/"
   - naam: "Belgium.be: begraven"
@@ -30,8 +32,6 @@ bronnen:
     url: "https://www.nji.nl/kennis/opvoeden-en-ouderschap/verlies-en-rouw-in-het-gezin"
   - naam: "Gezondheid en Wetenschap: eerste hulp bij rouw"
     url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw"
-  - naam: "Vlaanderen: regelingen bij een overlijden"
-    url: "https://www.vlaanderen.be/regelingen-bij-een-overlijden"
 ---
 
 In een zware crisis kan het uren of dagen duren voor een arts of begrafenisondernemer komt. Dat is zwaar, maar je hoeft niets te overhaasten. Een overledene is in de meeste gevallen geen gevaar voor de gezondheid. Deze gids helpt om rustig en met respect te doen wat nodig is. **De levenden gaan altijd voor**: help eerst wie gewond of ziek is.
@@ -103,9 +103,22 @@ Bron: [Marie Curie: zorg na het overlijden](https://www.mariecurie.org.uk/profes
 - Strooi geen kalk en spuit geen ontsmettingsmiddel. Dat helpt niet.
 - Leg de persoon niet in de buurt van eten, drinkwater of een waterput.
 
-**Begraven doe je niet zelf.** In België mag dat alleen op een begraafplaats en met toestemming van de gemeente. Duurt een ramp zo lang dat bewaren niet meer lukt, dan organiseert de overheid een tijdelijke begraafplaats met aparte, gemerkte graven. Vraag daarnaar bij de gemeente of politie.
+Bron: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: zorg na het overlijden](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: vragen over overledenen na een ramp](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies)
 
-Bron: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [Marie Curie: zorg na het overlijden](https://www.mariecurie.org.uk/professionals/palliative-care-knowledge-zone/care-after-death) · [WHO: vragen over overledenen na een ramp](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [VRT NWS: wat mag en moet als iemand sterft](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: begraven](https://www.belgium.be/nl/familie/overlijden/begraven)
+## Begraven is de laatste keuze
+
+Begraven mag alleen op een begraafplaats en met toestemming van de gemeente. Duurt een ramp zo lang dat bewaren niet meer lukt, dan organiseert de overheid een tijdelijke begraafplaats. Stuur daarom eerst iemand naar de gemeente, politie of brandweer, en probeer het elke dag opnieuw.
+
+**Alleen als er niemand te bereiken is en bewaren echt niet meer lukt,** maak je een tijdelijk graf. Doe het zo dat het later terug te vinden en te openen is.
+
+1. Geef eerst een code en maak foto's en notities, zoals hieronder bij Identificeren en documenteren.
+2. Kies een plek op minstens 200 m van elke waterput of drinkwaterbron en 30 m van een bron, beek of rivier. Niet waar grondwater in de put komt.
+3. Maak voor elke persoon een apart graf van 1,5 m diep. De wanden kunnen instorten op wie graaft: maak ze schuin, in natte grond nog schuiner, en leg de aarde niet op de rand.
+4. Wikkel de persoon in een laken en een stevig zeil. Strooi geen kalk.
+5. Zet de code op het lichaam en op een vast merkteken boven het graf. Teken een kaartje met afstanden tot vaste punten, zoals een muur of boom.
+6. Meld het graf aan de gemeente of politie zodra dat kan.
+
+Bron: [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [HSE: Excavations](https://www.hse.gov.uk/construction/safetytopics/excavations.htm) · [VRT NWS: wat mag en moet als iemand sterft](https://www.vrt.be/vrtnws/nl/2023/04/14/wat-mag-en-moet-ik-doen-wanneer-iemand-sterft/) · [Belgium.be: begraven](https://www.belgium.be/nl/familie/overlijden/begraven)
 
 ## Wat is gevaarlijk en wat niet
 
@@ -187,25 +200,10 @@ Meer staat in [Mentale veerkracht](/app/gids/mentale-veerkracht/).
 
 Bron: [Gezondheid en Wetenschap: eerste hulp bij rouw](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-rouw) · [WHO, PAHO, ICRC, IFRC: Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf)
 
-## Formaliteiten als alles weer werkt
+## Als de diensten weer werken
 
-1. **Arts:** vraag het attest van overlijden. Na een ongeval of verdacht overlijden komt er ook een verslag van de politie, en moet het parket toestemming geven voor de begrafenis.
-2. **Aangifte** zo snel mogelijk bij de gemeente waar de persoon overleed. Meestal doet de begrafenisondernemer dat. Je hebt nodig: het attest, de identiteitskaart van de overledene en van wie aangeeft, het rijbewijs en de laatste wilsbeschikking als die er is.
-3. **Toestemming** voor begraven of cremeren krijg je van diezelfde gemeente.
-4. **Verwittig** bank, werkgever, ziekenfonds, verzekeraars, notaris, verhuurder, energie en telefoon. De bank blokkeert de rekeningen tot de erfgenamen bekend zijn.
-5. **Nummerplaat** en andere documenten geef je terug aan de juiste dienst.
-6. **Vraag na** of er recht is op een overlevingspensioen of een tussenkomst van ziekenfonds of verzekering.
+1. Laat een arts het overlijden vaststellen en vraag het attest.
+2. Doe aangifte bij de gemeente waar de persoon overleed, met het attest en de identiteitskaart. Een begrafenisondernemer kan dat doen.
+3. Geef je notities, foto's en codes af aan de politie of gemeente, en hou zelf een kopie.
 
-Hou al je notities, foto's en bonnen bij: na een ramp vragen verzekering en overheid daar vaak naar.
-
-Bron: [Vlaanderen: overlijdensaangifte](https://www.vlaanderen.be/overlijdensaangifte) · [Vlaanderen: regelingen bij een overlijden](https://www.vlaanderen.be/regelingen-bij-een-overlijden) · [Belgium.be: begraven](https://www.belgium.be/nl/familie/overlijden/begraven)
-
-## Checklist
-
-- [ ] Bij twijfel: 112 en reanimeren.
-- [ ] Uur en omstandigheden zijn genoteerd.
-- [ ] Er is een arts verwittigd, of iemand is op weg.
-- [ ] De persoon ligt plat, bedekt en koel, met een naam of code erbij.
-- [ ] Iedereen heeft de handen gewassen.
-- [ ] De kinderen weten het, in gewone woorden.
-- [ ] De politie of gemeente weet waar de overledene is.
+Bron: [Vlaanderen: overlijdensaangifte](https://www.vlaanderen.be/overlijdensaangifte)

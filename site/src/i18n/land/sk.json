@@ -1,0 +1,146 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen, jour et nuit. SMS possible aussi.",
+      "150": "Pompiers",
+      "155": "Ambulance",
+      "158": "Police",
+      "18 300": "Secours en montagne (Horská záchranná služba)",
+      "02 5477 4166": "Centre antipoison de Bratislava, jour et nuit",
+      "0800 800 566": "Linka Nezábudka : aide en cas de détresse, gratuite, jour et nuit",
+      "116 111": "Ligne pour enfants et jeunes, gratuite, jour et nuit"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Danger général : son ondulant de 2 minutes. Danger d'eau : son continu de 6 minutes, ne vous mettez alors pas à l'abri mais suivez les consignes. Fin du danger : son continu de 2 minutes. Essai : son continu de 2 minutes, en général le deuxième vendredi du mois à 12 heures (sirènes électroniques deux fois par an).",
+        "voorbereiden": "Le signal est suivi d'une annonce parlée. Allumez la radio ou la télé."
+      },
+      "Slovenský rozhlas en televisie": {
+        "naam": "Radio et télévision slovaques",
+        "soort": "radio et télévision",
+        "wat": "La radio et la télé publiques diffusent les alertes et consignes, en plus des haut-parleurs communaux.",
+        "voorbereiden": "Gardez une radio à piles avec des piles de réserve ; l'autoradio convient aussi."
+      },
+      "ÚJD SR (nucleaire toezichthouder)": {
+        "naam": "ÚJD SR (autorité de sûreté nucléaire)",
+        "soort": "site officiel",
+        "wat": "En cas d'accident nucléaire, l'autorité publie des informations sur son site, avec des explications sur la mise à l'abri et l'iode.",
+        "voorbereiden": "Lisez-les à l'avance et conservez-les ; sans internet, écoutez la radio."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "À la sirène, entrez tout de suite dans le bâtiment le plus proche et restez-y. Fermez et calfeutrez fenêtres, portes et aérations, coupez la climatisation et restez au centre de la maison au rez-de-chaussée ou à la cave. Suivez la radio et la télé. Prenez les comprimés d'iode à l'appel. Si vous étiez dehors : laissez vêtements de dessus et chaussures dehors et douchez-vous. Ne mangez pas d'aliments non emballés de la zone touchée.",
+      "opmerking": "Zone de planification d'urgence : 21 km autour de Bohunice et 20 km autour de Mochovce. Les comprimés d'iode y ont été distribués ; retenez où vous les rangez. La centrale tchèque de Dukovany est à environ 70 km de la frontière.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain ; Mochovce d'après Wikipédia"
+    },
+    "schuilen": {
+      "advies": "Fin 2025, on comptait 1 474 abris renforcés ou étanches aux gaz avec 264 038 places, soit 4,15% des personnes à abriter. S'y ajoutent 304 504 abris simples (surtout des caves à aménager soi-même) avec 7 069 263 places. Demandez à l'avance à votre commune lequel vous est destiné. En cas d'alarme : le bâtiment solide le plus proche."
+    },
+    "voorraad": {
+      "water_bron": "Ministère de l'Intérieur : 3 à 5 litres d'eau potable par personne et par jour ; en cas de longue coupure, réserves pour au moins 14 jours, au minimum 4 litres d'eau par jour (2 à boire, 2 pour cuisine et hygiène)",
+      "water_status": "confirmé par les autorités slovaques"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf, rund um die Uhr. Auch per SMS.",
+      "150": "Feuerwehr",
+      "155": "Rettungsdienst",
+      "158": "Polizei",
+      "18 300": "Bergrettung (Horská záchranná služba)",
+      "02 5477 4166": "Giftinformationszentrum Bratislava, rund um die Uhr",
+      "0800 800 566": "Linka Nezábudka: Hilfe bei seelischer Not, kostenlos, rund um die Uhr",
+      "116 111": "Telefon für Kinder und Jugendliche, kostenlos, rund um die Uhr"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Allgemeine Gefahr: 2 Minuten an- und abschwellender Ton. Wassergefahr: 6 Minuten Dauerton, dann nicht Schutz suchen, sondern Anweisungen befolgen. Ende der Gefahr: 2 Minuten Dauerton. Probe: 2 Minuten Dauerton, meist am zweiten Freitag im Monat um 12 Uhr (elektronische Sirenen zweimal im Jahr).",
+        "voorbereiden": "Nach dem Signal folgt eine gesprochene Information. Radio oder TV einschalten."
+      },
+      "Slovenský rozhlas en televisie": {
+        "naam": "Slowakischer Rundfunk und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Radio und Fernsehen bringen Warnungen und Anweisungen, neben den Lautsprechern der Gemeinden.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit; das Autoradio geht auch."
+      },
+      "ÚJD SR (nucleaire toezichthouder)": {
+        "naam": "ÚJD SR (Atomaufsicht)",
+        "soort": "offizielle Website",
+        "wat": "Bei einem Atomunfall veröffentlicht die Behörde Informationen auf ihrer Website, auch zu Schutz und Jod.",
+        "voorbereiden": "Lesen und speichern Sie das vorab; ohne Internet Radio hören."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Beim Sirenensignal sofort ins nächste Gebäude gehen und bleiben. Fenster, Türen und Lüftungsöffnungen schliessen und abdichten, Klimaanlage aus, in der Mitte des Hauses im Erdgeschoss oder im Keller bleiben. Radio und TV verfolgen. Jodtabletten auf Aufruf einnehmen. Waren Sie draussen: Oberbekleidung und Schuhe draussen lassen und duschen. Keine unverpackten Lebensmittel aus dem betroffenen Gebiet essen.",
+      "opmerking": "Notfallplanungszone: 21 km um Bohunice und 20 km um Mochovce. Dort wurden Jodtabletten verteilt; merken Sie sich den Aufbewahrungsort. Das tschechische Kraftwerk Dukovany liegt etwa 70 km von der Grenze.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes; Mochovce aus Wikipedia"
+    },
+    "schuilen": {
+      "advies": "Ende 2025 gab es 1 474 verstärkte oder gasdichte Schutzräume mit 264 038 Plätzen, das sind 4,15% der zu schützenden Personen. Dazu kommen 304 504 einfache Schutzräume (vor allem selbst einzurichtende Keller) mit 7 069 263 Plätzen. Fragen Sie vorab bei Ihrer Gemeinde, welcher für Sie vorgesehen ist. Bei Alarm: das nächste feste Gebäude."
+    },
+    "voorraad": {
+      "water_bron": "Innenministerium: 3 bis 5 Liter Trinkwasser pro Person und Tag; bei langem Stromausfall Vorrat für mindestens 14 Tage, mindestens 4 Liter Wasser pro Tag (2 zum Trinken, 2 zum Kochen und für Hygiene)",
+      "water_status": "von den slowakischen Behörden bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number, day and night. Text messages also work.",
+      "150": "Fire service",
+      "155": "Ambulance",
+      "158": "Police",
+      "18 300": "Mountain rescue (Horská záchranná služba)",
+      "02 5477 4166": "Poison information centre in Bratislava, day and night",
+      "0800 800 566": "Linka Nezábudka: help in distress, free, day and night",
+      "116 111": "Line for children and young people, free, day and night"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "General danger: a wavering tone for 2 minutes. Water danger: a steady tone for 6 minutes, do not take shelter then but follow instructions. All clear: steady for 2 minutes. Test: steady for 2 minutes, usually the second Friday of the month at 12 (electronic sirens twice a year).",
+        "voorbereiden": "The signal is followed by spoken information. Turn on radio or TV."
+      },
+      "Slovenský rozhlas en televisie": {
+        "naam": "Slovak Radio and Television",
+        "soort": "radio and TV",
+        "wat": "Public radio and TV carry warnings and instructions, alongside municipal loudspeaker systems.",
+        "voorbereiden": "Keep a battery radio with spare batteries; a car radio also works."
+      },
+      "ÚJD SR (nucleaire toezichthouder)": {
+        "naam": "ÚJD SR (nuclear regulator)",
+        "soort": "official website",
+        "wat": "In a nuclear accident the regulator publishes information on its website, including on sheltering and iodine.",
+        "voorbereiden": "Read and save it in advance; without internet listen to the radio."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "When the siren sounds, go into the nearest building at once and stay. Close and seal windows, doors and vents, switch off air conditioning and stay in the middle of the house on the ground floor or in the cellar. Follow radio and TV. Take iodine tablets when called to. If you were outside: leave outer clothes and shoes outside and shower. Do not eat unpackaged food from the affected area.",
+      "opmerking": "Emergency planning zone: 21 km around Bohunice and 20 km around Mochovce. Iodine tablets have been distributed there; remember where you keep them. The Czech Dukovany plant is about 70 km from the border.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds; Mochovce from Wikipedia"
+    },
+    "schuilen": {
+      "advies": "At the end of 2025 there were 1 474 reinforced or gas-tight shelters with 264 038 places, enough for 4.15% of the people to be sheltered. There are also 304 504 simple shelters (mainly cellars you fit out yourself) with 7 069 263 places. Ask your municipality beforehand which one is meant for you. When the alarm sounds: the nearest solid building."
+    },
+    "voorraad": {
+      "water_bron": "Interior ministry: 3 to 5 litres of drinking water per person per day; for a long power cut, supplies for at least 14 days, at least 4 litres of water a day (2 to drink, 2 for cooking and hygiene)",
+      "water_status": "confirmed by the Slovak authorities"
+    }
+  }
+}

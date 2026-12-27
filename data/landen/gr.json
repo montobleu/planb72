@@ -1,0 +1,141 @@
+{
+  "code": "GR",
+  "naam": {
+    "nl": "Griekenland",
+    "fr": "Grèce",
+    "de": "Griechenland",
+    "en": "Greece"
+  },
+  "talen": [
+    "el"
+  ],
+  "bbox": [
+    19.37,
+    34.8,
+    29.65,
+    41.75
+  ],
+  "centrum": [
+    22.9,
+    39.1
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer (ook in het Engels en Frans)",
+      "dringend": true,
+      "bron": "https://web.archive.org/web/20260115000635/https://civilprotection.gov.gr/en/112"
+    },
+    {
+      "nummer": "100",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/100"
+    },
+    {
+      "nummer": "166",
+      "wat": "Ambulance (EKAB)",
+      "dringend": true,
+      "bron": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/166"
+    },
+    {
+      "nummer": "199",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/199"
+    },
+    {
+      "nummer": "108",
+      "wat": "Kustwacht (nood op zee en aan de kust)",
+      "dringend": true,
+      "bron": "https://web.archive.org/web/2026/https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/108"
+    },
+    {
+      "nummer": "210 7793 777",
+      "wat": "Antigifcentrum",
+      "dringend": true,
+      "bron": "https://kastoria.pdm.gov.gr/wp-content/uploads/2015/10/odigies_prostasias.pdf"
+    },
+    {
+      "nummer": "1018",
+      "wat": "Zelfmoordlijn (Klimaka), in het Grieks",
+      "dringend": false,
+      "bron": "https://findahelpline.com/organizations/1018-24"
+    },
+    {
+      "nummer": "1056",
+      "wat": "Kindertelefoon (The Smile of the Child)",
+      "dringend": false,
+      "bron": "https://www.hamogelo.gr/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "112",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingen van de civiele bescherming komen als tekstbericht met een opvallend alarmgeluid op je smartphone (cell broadcast).",
+      "voorbereiden": "Werk je telefoon bij en laat noodwaarschuwingen aan. Zonder smartphone kun je je bij 112 registreren.",
+      "url": "https://web.archive.org/web/20260115000635/https://civilprotection.gov.gr/en/112/pote-pos-me-eidopoiei",
+      "bron": "https://web.archive.org/web/20260115000635/https://civilprotection.gov.gr/en/112/pote-pos-me-eidopoiei"
+    },
+    {
+      "naam": "Civiele bescherming",
+      "soort": "officiële website",
+      "wat": "Het secretariaat-generaal voor civiele bescherming geeft richtlijnen per ramp.",
+      "voorbereiden": "Zet de noodnummers zichtbaar in huis en hou EHBO-koffer, zaklamp en draagbare radio klaar.",
+      "url": "https://web.archive.org/web/20260120204207/https://civilprotection.gov.gr/en/odigies-prostasias/genikes-odigies",
+      "bron": "https://web.archive.org/web/20260120204207/https://civilprotection.gov.gr/en/odigies-prostasias/genikes-odigies"
+    },
+    {
+      "naam": "ERTnews Radio",
+      "soort": "radio en tv",
+      "wat": "Publieke nieuwsradio (ERT); in Athene op FM 105,8. De civiele bescherming vraagt radio en tv te volgen.",
+      "voorbereiden": "Noteer de frequentie voor jouw streek en hou een radio op batterijen klaar.",
+      "url": "https://www.ertnews.gr/",
+      "bron": "https://www.ertnews.gr/"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Luchtalarm: 60 seconden onderbroken, wisselende toon. Einde alarm: 60 seconden ononderbroken, gelijke toon. Getest bij militaire oefeningen.",
+      "voorbereiden": "Onthoud beide signalen. Bij alarm: schuil en zet de radio aan.",
+      "url": "https://php.gov.gr/dokimastiki-ixisi-seirinon-tin-triti-9-oktovriou-ora-11-oo-m/",
+      "bron": "https://php.gov.gr/dokimastiki-ixisi-seirinon-tin-triti-9-oktovriou-ora-11-oo-m/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Blijf weg van de plaats van het ongeval. Ga naar binnen, sluit ramen en deuren en zet airco en ventilatie uit. Buiten: bedek neus en mond. Mogelijk besmet: kleren in plastic zakken en douchen met water en zeep. Volg de overheid.",
+    "bron": "https://eeae.gr/symvoules-odigies-se-periptosi-atyximatos/",
+    "uitbreidingszone_km": null,
+    "opmerking": "Griekenland heeft geen kerncentrale. De onderzoeksreactor van Demokritos (Athene) ligt langdurig stil; de splijtstof is uit het land afgevoerd (IAEA).",
+    "coordinaten_status": "coördinaten uit OpenStreetMap (27-12-2026): middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "agia paraskevi",
+        "naam": "Demokritos GRR-1",
+        "soort": "Onderzoeksreactor",
+        "land": "GR",
+        "lat": 37.998,
+        "lon": 23.819,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.iaea.org/sites/default/files/documents/review-missions/final_report_artemis_greece.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over openbare schuilplaatsen is geen officiële informatie gevonden. Schuil in het dichtstbijzijnde onbeschadigde gebouw.",
+    "bron": "https://php.gov.gr/dokimastiki-ixisi-seirinon-tin-triti-9-oktovriou-ora-11-oo-m/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen hoeveelheid genoemd. Regionale civiele bescherming: flesjes water, verpakt voedsel en een radio op batterijen in een noodkoffer; bij sneeuw eten en brandstof voor meerdere dagen.",
+    "water_status": "geen waarde in liters gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://grevena.pdm.gov.gr/wp-content/uploads/2018/08/odigies_prostasias.pdf"
+  }
+}

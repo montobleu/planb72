@@ -1,7 +1,7 @@
 ---
 titel: Crush injuries and blast injuries
 volgorde: 30
-kort: "Free a trapped person only straight away, and only if it can be done safely. If they have been trapped for more than 30 minutes or a large part of the body is crushed, leave them in place and get help. After an explosion, have everyone who was close by examined."
+kort: "Trapped under 30 minutes and safe: free them at once. Longer or a large body part: leave them and get help. After an explosion: watch for 48 hours."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -45,7 +45,6 @@ An explosion injures through the pressure wave, fragments, a fall or blow, and f
 
 Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering) · [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf)
 
-
 ## What to do
 
 ### Someone is trapped
@@ -58,7 +57,7 @@ Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetensc
    - you have too few people or too little equipment;
    - something could collapse or the injury could get worse.
 4. Call 112 or have someone call. If you cannot get through, see Call 112 if. Say how they are trapped and since when.
-5. Check consciousness and open the airway if needed. Stop any bleeding you can reach (see topic 3).
+5. Check consciousness and open the airway if needed. Stop any bleeding you can reach (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 6. Stay with them and say that help is coming. Check consciousness and breathing every minute. Keep them warm.
 7. Write down the time they were trapped and the time they were freed.
 
@@ -71,19 +70,19 @@ Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetensc
 ### After release
 
 1. Have the casualty lie down and keep them warm.
-2. Stop bleeding and treat them as someone in shock (see topic 6).
-3. Move the crushed body part as little as possible (see topic 8).
+2. Stop bleeding and treat them as someone in shock (see [Shock](/en/app/eerste-hulp/06-shock/)).
+3. Move the crushed body part as little as possible (see [Fractures](/en/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)).
 4. Always have them examined, even if they feel well.
 
 ### After an explosion
 
 1. Get away from the place as soon as you can. There may be a second explosion or a building may collapse.
-2. Call 112 or have someone call. If you cannot get through, see Call 112 if. If there are many injured, follow topic 29.
-3. Stop severe bleeding first. Press on the wound. If that does not work on an arm or leg, put on a tourniquet, 5 to 7.5 cm above the wound and not on a joint (see topic 3).
+2. Call 112 or have someone call. If you cannot get through, see Call 112 if. If there are many injured, follow [Several casualties](/en/app/eerste-hulp/29-meerdere-slachtoffers/).
+3. Stop severe bleeding first. Press on the wound. If that does not work on an arm or leg, put on a tourniquet, 5 to 7.5 cm above the wound and not on a joint (see [Severe bleeding](/en/app/eerste-hulp/03-ernstige-bloeding/)).
 4. Write the time of the tourniquet on the casualty or on a card. Do not loosen the tourniquet again.
 5. Leave fragments and objects in place. Put dressings around them.
-6. Let anyone who has trouble breathing sit upright. Do not cover an open chest wound airtight (see topic 25).
-7. Cool burns (see topic 7).
+6. Let anyone who has trouble breathing sit upright. Do not cover an open chest wound airtight (see [Chest and abdominal injury](/en/app/eerste-hulp/25-borst-en-buikletsel/)).
+7. Cool burns (see [Burns](/en/app/eerste-hulp/07-brandwonden/)).
 8. If someone cannot hear you, write down what you want to say or use gestures.
 
 ### You are under rubble yourself
@@ -94,16 +93,15 @@ Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetensc
 
 Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [Ready.gov: Earthquakes](https://www.ready.gov/earthquakes) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome)
 
-
 ## If help is a long time coming
 
-- Even then, leave someone who has been trapped for more than 30 minutes in place and keep looking for help. Free them only if they will otherwise certainly die, for example from fire or rising water. Their heart may then stop: be ready to give CPR (see topic 2).
+- Even then, leave someone who has been trapped for more than 30 minutes in place and keep looking for help. Free them only if they will otherwise certainly die, for example from fire or rising water. Their heart may then stop: be ready to give CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 - Keep watching someone who has been freed, even if they feel well. Look out for less urine or dark urine, weakness, confusion and a body part that keeps swelling or hurting.
 - Watch people who were close to an explosion for 48 hours, even if they have no symptoms. Look out for shortness of breath, stomach pain and vomiting.
 - Cover wounds cleanly. Ask a doctor about a tetanus vaccination.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering)
-
 
 ## Call 112 if
 
@@ -115,12 +113,10 @@ Source: [CDC (ACEP): Crush injury and crush syndrome](https://acep.org/imports/c
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - If someone is buried under rubble, mark the place and send someone to the fire service or the aid post.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Crush injury](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verplettering) · [CDC: Blast injuries, essential facts](https://stacks.cdc.gov/view/cdc/28989/cdc_28989_DS1.pdf) · [Ready.gov: Explosions](https://www.ready.gov/explosions) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

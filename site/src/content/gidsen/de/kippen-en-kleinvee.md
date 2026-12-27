@@ -2,7 +2,7 @@
 titel: "Hühner und Kleinvieh"
 module: voedsel
 volgorde: 7
-kort: "Hühner, Kaninchen und Ziegen für Eier, Fleisch und Milch halten: Platz, Futter, Eier lagern, Milch erhitzen, Krankheiten, Registrierung und was Sie zu Hause schlachten dürfen und was nicht."
+kort: "Hühner, Kaninchen und Ziegen für Eier, Fleisch und Milch halten: Platz, Futter, Eier lagern, Milch erhitzen, Krankheiten erkennen und ein Tier schlachten, ohne es leiden zu lassen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -30,14 +30,14 @@ bronnen:
     url: "https://www.cdc.gov/food-safety/foods/raw-milk.html"
   - naam: "Kind en Gezin: Flesvoeding"
     url: "https://publicaties.vlaanderen.be/view-file/56440"
-  - naam: "Vlaanderen.be: Dieren houden"
-    url: "https://www.vlaanderen.be/dieren-houden"
-  - naam: "FAVV: Types slachtingen pluimvee"
-    url: "https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf"
-  - naam: "Vlaanderen.be: Slachtaangifte voor thuisslachting"
-    url: "https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting"
   - naam: "CDC: Preventing Food Poisoning"
     url: "https://www.cdc.gov/food-safety/prevention/index.html"
+  - naam: "GOV.UK: Slaughtering poultry, rabbits and hares"
+    url: "https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers"
+  - naam: "Regulation 1099/2009, Annex I: stunning methods"
+    url: "https://www.legislation.gov.uk/eur/2009/1099/annex/I"
+  - naam: "Virginia Tech: small-scale poultry slaughter"
+    url: "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -50,11 +50,11 @@ Tiere liefern Nahrung, brauchen aber jeden Tag Futter, Wasser und Pflege, auch i
 | --- | --- | --- | --- |
 | Huhn | Eier, später Suppenfleisch | wenig Platz, täglich Körner und Wasser | Anfänger, Garten von einigen Dutzend m² |
 | Kaninchen | Fleisch, Mist | Stall, viel Heu und Grünfutter | wer selbst schlachten kann |
-| Ziege | Milch, nach einer Geburt | Weide, Stall, mindestens zwei Tiere, Registrierung | wer Erfahrung und Land hat |
+| Ziege | Milch, nach einer Geburt | Weide, Stall, mindestens zwei Tiere | wer Erfahrung und Land hat |
 
 **Beste Wahl für die meisten Familien:** 3 bis 6 junge Legehennen. Nehmen Sie nicht mehr Tiere, als Sie 1 Monat ohne Geschäft füttern können. Lagern Sie dieses Futter für einen Monat trocken und mäusesicher.
 
-Fragen Sie zuerst Ihre Gemeinde, ob Sie Tiere halten dürfen und wo der Stall stehen darf. Für Eier brauchen Sie keinen Hahn, und er sorgt schnell für Ärger mit den Nachbarn.
+Für Eier brauchen Sie keinen Hahn, und er sorgt schnell für Ärger mit den Nachbarn.
 
 Quelle: [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer konijn](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/konijn) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
@@ -133,30 +133,25 @@ Quelle: [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdieri
 **Achten Sie auf** ein Tier, das nicht frisst, abseits sitzt, hechelt, Durchfall hat, plötzlich weniger legt oder einen geschwollenen Kopf hat. Trennen Sie es und versorgen Sie es zuletzt.
 
 - **Hühner:** Suchen Sie nachts in den Ritzen des Stalls nach der Roten Vogelmilbe, kleinen roten Milben, die Blut saugen. Räumen Sie den Stall aus, schrubben Sie ihn und lassen Sie ihn trocknen. Kalkbeine, Würmer und Kokzidiose erfordern ein Mittel vom Tierarzt.
-- **Plötzliche Todesfälle bei Hühnern** können Vogelgrippe sein. Fassen Sie tote Tiere nicht mit bloßen Händen an, lassen Sie niemanden in den Auslauf und benachrichtigen Sie einen Tierarzt oder die Föderalagentur für Lebensmittelsicherheit. Halten Sie Hühner drinnen oder unter einem Netz, wenn das verlangt wird.
+- **Plötzliche Todesfälle bei Hühnern** können Vogelgrippe sein. Fassen Sie tote Tiere nicht mit bloßen Händen an, lassen Sie niemanden in den Auslauf. Halten Sie die anderen Hühner drinnen oder unter einem Netz und benachrichtigen Sie einen Tierarzt, wenn das möglich ist.
 - **Sich selbst schützen:** Waschen Sie nach jedem Kontakt die Hände. Lassen Sie Kinder unter 5 Jahren keine Hühner oder Küken anfassen. Keine Tiere in der Küche.
 
 Essen Sie nie ein Tier, das krank war oder von selbst gestorben ist.
 
 Quelle: [CDC: Backyard Poultry](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) · [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
-## Registrierung und Schlachtung: die Regeln
+## Schlachten
 
-**Registrierung in Flandern**
+Schlachten Sie nur ein Tier, das gesund war. Überlassen Sie eine Ziege jemandem, der es gelernt hat. Ein Huhn oder Kaninchen können Sie selbst schlachten, ruhig und in dieser Reihenfolge:
 
-- Hühner: als Privatperson nicht, solange Sie weniger als 200 Tiere haben und nichts auf einem Markt oder an die Lebensmittelkette verkaufen.
-- Ziegen: immer, ab dem ersten Tier. Sie brauchen eine Bestandsnummer, und jedes Tier trägt Ohrmarken.
-- Kaninchen: nur, wenn sie für die Lebensmittelkette bestimmt sind.
+1. **Zuerst betäuben.** Halten Sie das Tier mit dem Kopf nach unten gut fest und geben Sie ihm mit einem schweren Stück Holz einen einzigen harten Schlag auf den Kopf. Beim Kaninchen zielen Sie auf die Schädelbasis.
+2. **Prüfen.** Atmet es noch regelmäßig, schlagen Sie sofort noch einmal.
+3. **Ausbluten lassen.** Schneiden Sie gleich danach mit einem scharfen Messer beide Halsschlagadern durch, bevor das Tier wieder zu sich kommt. Lassen Sie es mindestens 90 Sekunden mit dem Kopf nach unten ausbluten.
+4. **Warten Sie, bis es sicher tot ist,** bevor Sie es in heißes Wasser tauchen, rupfen oder häuten.
+5. Nehmen Sie es aus wie in [Fischen und Wild](/de/app/gids/vissen-en-wild/) beschrieben.
 
-**Hausschlachtung in Flandern**
+Das Genick ohne Betäubung brechen Sie nur, wenn es wirklich nicht anders geht, und von Hand nur bei einem Tier unter 3 kg.
 
-- Geflügel und Kaninchen dürfen Sie für den eigenen Haushalt zu Hause schlachten, ohne Meldung. Sie müssen es können, und das Tier wird immer vorher betäubt.
-- Schafe, Ziegen und Schweine dürfen Sie seit dem 1. Januar 2025 nicht mehr zu Hause schlachten. Eine Ausnahme gilt für aktive Landwirte und Menschen mit einem Befähigungsnachweis, mit Meldung bei der Gemeinde.
-- Rinder und Pferde dürfen nie zu Hause geschlachtet werden.
-- Das Fleisch ist nur für den eigenen Haushalt. Sie verkaufen es nicht.
+**Lernen Sie es vorher** von jemandem mit Erfahrung. Eine schlecht ausgeführte Schlachtung ist Tierleid. Halten Sie Darm und Galle vom Fleisch fern und kühlen Sie den Schlachtkörper so schnell wie möglich unter 4 °C. Können Sie nicht kühlen, schlachten Sie nur, was Sie am selben Tag garen und essen. Hühnerfleisch muss innen mindestens 74 °C erreichen.
 
-In der Wallonie und in Brüssel gelten eigene Regeln. Fragen Sie Ihre Gemeinde danach, bevor Sie Tiere kaufen.
-
-**Haben Sie es noch nie getan,** lernen Sie es vorher von jemandem mit Erfahrung. Eine schlecht ausgeführte Schlachtung ist Tierleid. Arbeiten Sie sauber, halten Sie Darm und Galle vom Fleisch fern und kühlen Sie den Schlachtkörper so schnell wie möglich unter 4 °C. Können Sie nicht kühlen, schlachten Sie nur, was Sie am selben Tag garen und essen. Hühnerfleisch muss innen mindestens 74 °C erreichen.
-
-Quelle: [Vlaanderen.be: Dieren houden](https://www.vlaanderen.be/dieren-houden) · [FAVV: Types slachtingen pluimvee](https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf) · [Vlaanderen.be: Slachtaangifte voor thuisslachting](https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)
+Quelle: [GOV.UK: Slaughtering poultry, rabbits and hares](https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers) · [Regulation 1099/2009, Annex I: stunning methods](https://www.legislation.gov.uk/eur/2009/1099/annex/I) · [Virginia Tech: small-scale poultry slaughter](https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)

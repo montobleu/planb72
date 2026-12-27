@@ -1,5 +1,7 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
+import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
@@ -14,6 +16,7 @@ const n = (x: number) => x.toLocaleString(LOCALE[taal]);
 const gesorteerd = [...PRODUCTEN].sort((a, b) => t.producten[a[0]].localeCompare(t.producten[b[0]], taal));
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="voedsel" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <form id="wie">
@@ -48,6 +51,7 @@ const gesorteerd = [...PRODUCTEN].sort((a, b) => t.producten[a[0]].localeCompare
 
   <h2>{t.uitkomst}</h2>
   <div id="uitkomst" class="kaart-blok" aria-live="polite"></div>
+  <GeenVoorraad taal={taal} />
   <div id="eerst"></div>
   <ul class="klein">{t.noten.map((x) => <li>{x}</li>)}</ul>
   <details><summary>{GEMEEN[taal].rekenvoorbeeld}</summary><p>{t.formule}</p></details>

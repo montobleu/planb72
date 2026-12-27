@@ -2,18 +2,14 @@
 titel: "Radio in practice"
 module: communicatie
 volgorde: 11
-kort: "Choosing a receiver and improving reception, improvising an antenna and, with walkie-talkies, CB, amateur radio or Meshtastic, making arrangements, speaking briefly, passing on messages and saving batteries, within the Belgian rules."
+kort: "Getting better reception, improvising an antenna and, with walkie-talkies, CB or Meshtastic, making arrangements, speaking briefly, passing on messages and saving batteries. With channels, amateur radio emergency frequencies and the spelling alphabet."
 status: concept
 datum: "2026-12-26"
-vertaling: machine
-origineel_datum: "2026-12-26"
 bronnen:
   - naam: "National Crisis Center: Disruption of electricity"
     url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply"
   - naam: "BIPT: Free use of radio"
     url: "https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik"
-  - naam: "VRT NWS: 1 januari 2031 richtdatum einde FM"
-    url: "https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/"
   - naam: "Bureau of Meteorology: Introduction to HF Radio Propagation"
     url: "https://www.sws.bom.gov.au/Educational/5/2/2"
   - naam: "C. Crane: AM Reception Tips"
@@ -22,45 +18,35 @@ bronnen:
     url: "https://www.globalsecurity.org/military/library/policy/army/fm/24-19/Ch32.HTM"
   - naam: "RSGB: Your first antenna, the half-wave dipole"
     url: "https://rsgb.org/main/?p=3606"
+  - naam: "Preparecenter: Radio communication procedures"
+    url: "https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf"
+  - naam: "National Crisis Center: A plan for your home"
+    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home"
+  - naam: "PD1E: PMR446, frequenties en bereik"
+    url: "https://www.qsl.net/p/pd1e//PMR%20freqs.htm"
+  - naam: "Meshtastic: Introduction"
+    url: "https://meshtastic.org/docs/introduction/"
+  - naam: "IARU Region 1: Emergency communications frequencies"
+    url: "https://www.iaru-r1.org/index.php/emergency-communications/emergency-communications-frequencies"
+  - naam: "BIPT: application form for the amateur radio service 2026"
+    url: "https://www.bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/d1e2311787f247c5973bc69f88cc3c38b386cb28/ram-aanvraagformulier-2026.pdf"
   - naam: "BIPT: Radioamateurs"
     url: "https://www.bipt.be/consumers/radioamateurs"
   - naam: "BIPT: Standpunt inzake scanners"
     url: "https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf"
   - naam: "Meshtastic: LoRa Configuration"
     url: "https://meshtastic.org/docs/configuration/radio/lora/"
-  - naam: "Preparecenter: Radio communication procedures"
-    url: "https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf"
-  - naam: "Meshtastic: Introduction"
-    url: "https://meshtastic.org/docs/introduction/"
-  - naam: "PD1E: PMR446, frequenties en bereik"
-    url: "https://www.qsl.net/p/pd1e//PMR%20freqs.htm"
-  - naam: "National Crisis Center: A plan for your home"
-    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home"
   - naam: "Meshtastic: FAQs"
     url: "https://meshtastic.org/docs/faq/"
+  - naam: "VRT NWS: 1 januari 2031 richtdatum einde FM"
+    url: "https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/"
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-The frequencies of the public broadcasters, sirens and BE-Alert are in [communication and alerting](/en/app/gids/communicatie-en-alarmering/). Here you learn how to work with a radio: listen first, then transmit.
+The frequencies of the public broadcasters are in [communication and alerting](/en/app/gids/communicatie-en-alarmering/). Here you learn how to work with a radio: listen first, then transmit.
 
 Source: [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [BIPT: Free use of radio](https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik)
-
-## Choosing a receiver
-
-- **Best choice:** a portable radio with FM and DAB+, running on ordinary batteries (AA) and with a second source such as a crank, solar panel or USB.
-- **Good choice:** a simple battery-powered FM radio. FM uses little power, so a set of batteries lasts a long time.
-- **Stopgap:** the car radio, or an old clock radio with a battery compartment.
-- **Extra:** a world receiver with medium wave and short wave (SSB to understand radio amateurs).
-
-| Band | What you hear | Strong | Weak |
-| --- | --- | --- | --- |
-| FM | local and national stations | low consumption, still intelligible with noise | tens of km; will end in time (Flanders is aiming for 2031) |
-| DAB+ | the same stations, digital | clear sound, no frequency needed | drops out completely with a weak signal, higher consumption |
-| Medium wave (AM) | foreign stations, especially at night | hundreds of km after sunset | interference from appliances, few stations left |
-| Short wave | international stations, radio amateurs | thousands of km, independent of local transmitters | changes with time of day and season |
-
-Store the stations in advance and write them on a sticker on the radio. Keep batteries out of the device.
-
-Source: [VRT NWS: 1 januari 2031 richtdatum einde FM](https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/) · [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [Bureau of Meteorology: Introduction to HF Radio Propagation](https://www.sws.bom.gov.au/Educational/5/2/2)
 
 ## Better reception
 
@@ -92,37 +78,9 @@ PMR446 walkie-talkies may only be used with their fixed antenna. Extending or re
 
 Source: [U.S. Army FM 24-19: Radio Operator's Handbook, Antennas](https://www.globalsecurity.org/military/library/policy/army/fm/24-19/Ch32.HTM) · [RSGB: Your first antenna, the half-wave dipole](https://rsgb.org/main/?p=3606) · [BIPT: Free use of radio](https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik)
 
-## What is allowed in Belgium
+## Walkie-talkies: agreements on paper
 
-| System | Licence | Main rules |
-| --- | --- | --- |
-| Listening to broadcasting, CB, PMR446 and radio amateurs | no | listening in on the communications of police, emergency services or others is not allowed |
-| PMR446 | no | at most 0.5 W, fixed antenna, CE mark |
-| CB (27 MHz) | no | 40 channels, FM and AM up to 4 W, SSB up to 12 W, CE mark, no directional antenna and no data transmission |
-| Radio amateur | yes | exam, certificate and licence for your station |
-| Meshtastic on 868 MHz | no | power and airtime limited |
-
-Cheap sets that can transmit on every frequency are not PMR446 radios. Transmitting with them without a licence is forbidden. The BIPT advises against PMR446 and CB as the only means for your safety: everyone shares the channels and no one guarantees that your message arrives.
-
-Source: [BIPT: Free use of radio](https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik) · [BIPT: Radioamateurs](https://www.bipt.be/consumers/radioamateurs) · [BIPT: Standpunt inzake scanners](https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf) · [Meshtastic: LoRa Configuration](https://meshtastic.org/docs/configuration/radio/lora/)
-
-## How far you get
-
-| Means | In town | Open ground | From a high point |
-| --- | --- | --- | --- |
-| PMR446 | a few hundred metres | 2 to 3 km | further than 5 km |
-| Meshtastic, per hop | less than 1 to 2 km | a few km | tens of km |
-| Radio amateur | depends on band and repeater | depends on band and repeater | up to worldwide on short wave |
-
-With a good antenna on the car, CB reaches further than a PMR446 radio, but it performs less well inside buildings.
-
-The figures on the packaging only hold without obstacles. Height helps more than power: go to a loft, a roof with a railing or a hill. Test in advance from the places where you will really be and mark on a map where it works.
-
-**Relay by people.** If A can hear B but not C, B passes the message on word for word. Agree in advance who sits at the high point.
-
-Source: [Preparecenter: Radio communication procedures](https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf) · [Meshtastic: Introduction](https://meshtastic.org/docs/introduction/) · [PD1E: PMR446, frequenties en bereik](https://www.qsl.net/p/pd1e//PMR%20freqs.htm) · [U.S. Army FM 24-19: Radio Operator's Handbook, Antennas](https://www.globalsecurity.org/military/library/policy/army/fm/24-19/Ch32.HTM)
-
-## Arrangements on paper
+A set of batteries then lasts days instead of hours.
 
 1. **Channel and code:** one fixed channel and one spare. A subcode (CTCSS) only filters what you hear. Others can still hear you.
 2. **Listening times:** the first 5 minutes of every hour, or at 8, 12, 16 and 20 hours. After that the set is switched off. Set all clocks to the same time.
@@ -131,9 +89,22 @@ Source: [Preparecenter: Radio communication procedures](https://preparecenter.or
 5. **Who leads:** one person calls everyone in turn.
 6. **Log:** time, from whom, message.
 
-A set of batteries then lasts days instead of hours.
+**Different brands** work together if they are on the same PMR446 channel. If the other person cannot hear you, switch off the subcode on both devices.
 
-Source: [Preparecenter: Radio communication procedures](https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf) · [National Crisis Center: A plan for your home](https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home)
+| Channel | Frequency |
+| --- | --- |
+| 1 | 446.00625 MHz |
+| 2 | 446.01875 MHz |
+| 3 | 446.03125 MHz |
+| 4 | 446.04375 MHz |
+| 5 | 446.05625 MHz |
+| 6 | 446.06875 MHz |
+| 7 | 446.08125 MHz |
+| 8 | 446.09375 MHz |
+
+There is no official emergency channel for PMR446 or CB. Choose a channel yourselves in your neighbourhood and write it on the [noticeboard](/en/app/gids/communicatie-en-alarmering/).
+
+Source: [Preparecenter: Radio communication procedures](https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf) · [National Crisis Center: A plan for your home](https://crisiscenter.be/en/what-can-you-do/make-plan/emergency-plan-home) · [PD1E: PMR446, frequenties en bereik](https://www.qsl.net/p/pd1e//PMR%20freqs.htm)
 
 ## How to hold a conversation
 
@@ -153,9 +124,56 @@ Source: [Preparecenter: Radio communication procedures](https://preparecenter.or
 - "Bridge in Church Street closed, back past the station, 15:30. Over."
 - "Correct. Bicycle, out."
 
-Say nothing that could help thieves, such as an empty house or a stock of supplies: everyone is listening. If you hear a distress call, stay silent, write everything down and pass it on to the emergency services. The spelling alphabet is in [signals and emergency codes](/en/app/gids/signalen-en-noodcodes/).
+Do not say anything that could help thieves, such as an empty house or a stock of supplies: everyone can listen in. If you hear an emergency call, stay silent, note everything down and pass it on to the emergency services.
+
+**Spelling alphabet**
+
+| | | | |
+| --- | --- | --- | --- |
+| A Alfa | B Bravo | C Charlie | D Delta |
+| E Echo | F Foxtrot | G Golf | H Hotel |
+| I India | J Juliett | K Kilo | L Lima |
+| M Mike | N November | O Oscar | P Papa |
+| Q Quebec | R Romeo | S Sierra | T Tango |
+| U Uniform | V Victor | W Whiskey | X X-ray |
+| Y Yankee | Z Zulu | | |
 
 Source: [Preparecenter: Radio communication procedures](https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf) · [BIPT: Free use of radio](https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik)
+
+## How far you get
+
+| Means | In town | Open ground | From a high point |
+| --- | --- | --- | --- |
+| PMR446 | a few hundred metres | 2 to 3 km | further than 5 km |
+| Meshtastic, per hop | less than 1 to 2 km | a few km | tens of km |
+| Radio amateur | depends on band and repeater | depends on band and repeater | up to worldwide on short wave |
+
+With a good antenna on the car, CB reaches further than a PMR446 radio, but it performs less well inside buildings.
+
+The figures on the packaging only hold without obstacles. Height helps more than power: go to a loft, a roof with a railing or a hill. Test in advance from the places where you will really be and mark on a map where it works.
+
+**Relay by people.** If A can hear B but not C, B passes the message on word for word. Agree in advance who sits at the high point.
+
+Source: [Preparecenter: Radio communication procedures](https://preparecenter.org/wp-content/uploads/2021/03/Session-07-Radios-handout.pdf) · [Meshtastic: Introduction](https://meshtastic.org/docs/introduction/) · [PD1E: PMR446, frequenties en bereik](https://www.qsl.net/p/pd1e//PMR%20freqs.htm) · [U.S. Army FM 24-19: Radio Operator's Handbook, Antennas](https://www.globalsecurity.org/military/library/policy/army/fm/24-19/Ch32.HTM)
+
+## Listening in to radio amateurs
+
+Radio amateurs transmit on their own batteries and without a network, often over hundreds of kilometres. With a world receiver with SSB you can hear them on short wave. In a disaster they gather around these frequencies. Emergency traffic may be up to 20 kHz to either side.
+
+| Band | Frequency |
+| --- | --- |
+| 80 m | 3760 kHz |
+| 40 m | 7110 kHz |
+| 20 m | 14300 kHz |
+| 17 m | 18160 kHz |
+| 15 m | 21360 kHz |
+| 6 m (Belgium) | 51.510 MHz FM |
+| 2 m (Belgium) | 145.500 MHz FM |
+| 70 cm (Belgium) | 433.500 MHz FM |
+
+Anyone may listen. To transmit you need a licence, after an exam. If a radio amateur lives near you, recognisable by the large antenna, ask whether they can pass on an urgent message.
+
+Source: [IARU Region 1: Emergency communications frequencies](https://www.iaru-r1.org/index.php/emergency-communications/emergency-communications-frequencies) · [BIPT: application form for the amateur radio service 2026](https://www.bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/d1e2311787f247c5973bc69f88cc3c38b386cb28/ram-aanvraagformulier-2026.pdf) · [BIPT: Radioamateurs](https://www.bipt.be/consumers/radioamateurs) · [BIPT: Standpunt inzake scanners](https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf) · [Bureau of Meteorology: Introduction to HF Radio Propagation](https://www.sws.bom.gov.au/Educational/5/2/2)
 
 ## Meshtastic
 
@@ -173,11 +191,37 @@ Test every month. If there are too few devices in your area, the network does no
 
 Source: [Meshtastic: Introduction](https://meshtastic.org/docs/introduction/) · [Meshtastic: LoRa Configuration](https://meshtastic.org/docs/configuration/radio/lora/) · [Meshtastic: FAQs](https://meshtastic.org/docs/faq/)
 
-## Becoming a radio amateur
+## What is allowed in Belgium
 
-Anyone who really wants to transmit over longer distances takes an exam at the BIPT. You then need a certificate and a licence for your station. A local radio club helps with lessons and equipment. Listening to radio amateurs is already allowed, with a world receiver with SSB. In a disaster you listen in, but you keep the emergency frequencies clear.
+| System | Licence | Main rules |
+| --- | --- | --- |
+| Listening to broadcasting, CB, PMR446 and radio amateurs | no | listening in on the communications of police, emergency services or others is not allowed |
+| PMR446 | no | at most 0.5 W, fixed antenna, CE mark |
+| CB (27 MHz) | no | 40 channels, FM and AM up to 4 W, SSB up to 12 W, CE mark, no directional antenna and no data transmission |
+| Radio amateur | yes | exam, certificate and licence for your station |
+| Meshtastic on 868 MHz | no | power and airtime limited |
 
-Source: [BIPT: Radioamateurs](https://www.bipt.be/consumers/radioamateurs) · [BIPT: Standpunt inzake scanners](https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf)
+Cheap sets that can transmit on every frequency are not PMR446 radios. Transmitting with them without a licence is forbidden. The BIPT advises against PMR446 and CB as the only means for your safety: everyone shares the channels and no one guarantees that your message arrives.
+
+Source: [BIPT: Free use of radio](https://www.bipt.be/gebruikers/radiofrequenties/privegebruik-hobby/vrij-radiogebruik) · [BIPT: Radioamateurs](https://www.bipt.be/consumers/radioamateurs) · [BIPT: Standpunt inzake scanners](https://belgiancycling.be/app/uploads/2022/05/Rchtlijnen_Scanners_BIPT_nl_fr.pdf) · [Meshtastic: LoRa Configuration](https://meshtastic.org/docs/configuration/radio/lora/)
+
+## Choosing a receiver
+
+- **Best choice:** a portable radio with FM and DAB+, running on ordinary batteries (AA) and with a second source such as a crank, solar panel or USB.
+- **Good choice:** a simple battery-powered FM radio. FM uses little power, so a set of batteries lasts a long time.
+- **Stopgap:** the car radio, or an old clock radio with a battery compartment.
+- **Extra:** a world receiver with medium wave and short wave (SSB to understand radio amateurs).
+
+| Band | What you hear | Strong | Weak |
+| --- | --- | --- | --- |
+| FM | local and national stations | low consumption, still intelligible with noise | tens of km; will end in time (Flanders is aiming for 2031) |
+| DAB+ | the same stations, digital | clear sound, no frequency needed | drops out completely with a weak signal, higher consumption |
+| Medium wave (AM) | foreign stations, especially at night | hundreds of km after sunset | interference from appliances, few stations left |
+| Short wave | international stations, radio amateurs | thousands of km, independent of local transmitters | changes with time of day and season |
+
+Store the stations in advance and write them on a sticker on the radio. Keep batteries out of the device.
+
+Source: [VRT NWS: 1 januari 2031 richtdatum einde FM](https://www.vrt.be/vrtnws/nl/2024/05/19/1-januari-2031-wordt-richtdatum-om-radio-uitzendingen-via-de-fm/) · [National Crisis Center: Disruption of electricity](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-electricity-supply) · [Bureau of Meteorology: Introduction to HF Radio Propagation](https://www.sws.bom.gov.au/Educational/5/2/2)
 
 ## Checklist
 

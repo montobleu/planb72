@@ -1,6 +1,6 @@
 # PlanB72
 
-Gratis, open-source noodbibliotheek voor Europa die volledig werkt zonder internet: wat je moet doen bij een ramp, de noodnummers, een offline kaart met hulpposten en mogelijke schuilplekken, routeplanning op het toestel, en de nucleaire zones per land. De naam verwijst naar het Europese advies om 72 uur zelfredzaam te zijn.
+Gratis, open-source survivalgids voor Europa om op terug te vallen als stroom, internet, winkels, water of zorg dagen tot weken wegvallen. Alles staat op het toestel: gidsen per behoefte, eerste hulp, noodnummers, een offline kaart met hulpposten en mogelijke schuilplekken, routeplanning en de nucleaire zones per land. Wat erin hoort en wat niet, staat in [docs/schrijfwijzer.md](docs/schrijfwijzer.md), deel 0. De naam verwijst naar het Europese advies om 72 uur zelfredzaam te zijn.
 
 **Website:** [planb72.org](https://planb72.org) · **App:** [planb72.org/app](https://planb72.org/app/)
 
@@ -8,18 +8,17 @@ Gratis, open-source noodbibliotheek voor Europa die volledig werkt zonder intern
 
 ## Stand van zaken
 
-Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederland, Luxemburg, Frankrijk en Duitsland**. De gebruiker kiest in Instellingen een of meer landen.
+Een werkende eerste versie voor **heel Europa en de landen die eraan grenzen**. **België** is het verst uitgewerkt, daarna **Nederland, Luxemburg, Frankrijk en Duitsland**. De gebruiker kiest een of meer landen, heel Europa of alles.
 
 | Onderdeel | Stand |
 | --- | --- |
 | Website (start, download, meehelpen, bronnen, status, doneren, over) | gebouwd |
 | Web-app, installeerbaar en offline (service worker) | gebouwd |
-| Wat nu? — 34 scenariokaarten | concept, wacht op nazicht |
-| Gidsen — 79, in 18 rubrieken | concept, wacht op nazicht |
+| Situaties die een hele streek treffen — 18 | concept, wacht op nazicht |
+| Gidsen — 79, ingedeeld naar 12 behoeften | concept, wacht op nazicht |
 | Noodnummers en officiële kanalen België | gebouwd, bronnen gelinkt |
-| Landinfo Nederland, Luxemburg, Frankrijk, Duitsland | concept, wacht op nazicht door een landbeheerder |
+| Landinfo van alle andere landen: noodnummers, alarmering, schuilen, nucleaire sites | concept, wacht op nazicht door een landbeheerder |
 | Kaartlagen en kaartpakketten per land (overzicht, standaard, straatniveau per regio) | gebouwd |
-| Kaart: basiskaart België (PMTiles, tot zoom 9) en tien lagen uit OpenStreetMap | gebouwd |
 | Kaartlagen verrijkt met officiële bronnen en eigen, nagekeken aanvullingen; herkomst per punt; melden vanuit de app | gebouwd voor België, zie [docs/kaartdata.md](docs/kaartdata.md) |
 | Routeplanning te voet, fiets en auto, zonder internet (9 regio's) | gebouwd, zie [docs/routeplanning.md](docs/routeplanning.md) |
 | Satellietbeeld (10 m), hoogte, reliëf en hoogtelijnen voor België, Nederland en Luxemburg | gebouwd, zie [docs/satelliet.md](docs/satelliet.md) |
@@ -32,8 +31,8 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | Vraag het de gidsen: zoeken in gewone taal, letterlijke passages | gebouwd, zie [docs/vraag.md](docs/vraag.md); samenvatten met een taalmodel staat uit |
 | Nabij: berichten en delen zonder internet, baken via het startprogramma | gebouwd, zie [docs/nabij.md](docs/nabij.md) |
 | Eerste hulp — 31 onderwerpen | concept, wacht op nazicht door een zorgverlener |
-| Keuzehulp bij het downloaden (eigen land, buurlanden, kies of alles; per land een detailniveau) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
-| Startprogramma voor Linux, Mac, Windows | gebouwd, nog niet ondertekend |
+| Keuzehulp bij het downloaden (eigen land, buurlanden, kies, heel Europa of alles; per land een detailniveau; Wikipedia) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
+| Startprogramma voor Windows, Mac, Linux, Raspberry Pi en FreeBSD | gebouwd, nog niet ondertekend; alleen op een Mac uitgeprobeerd |
 | Bronnenregister en nachtelijke bronnenronde | gebouwd |
 | Website in vier talen (nl, fr, de, en) | gebouwd; vertalingen na te lezen |
 | App in vier talen (nl, fr, de, en) | gebouwd; inhoud automatisch vertaald, na te lezen (zie [docs/vertalen.md](docs/vertalen.md)) |
@@ -43,7 +42,7 @@ Wat er niet in zit en waarom: alles waarvoor nog toestemming nodig is (officiël
 ## Opbouw
 
 ```
-data/        landdata (be.json, nl.json, lu.json, fr.json, de.json), het bronnenregister en eigen aanvullingen op de kaart (data/eigen/)
+data/        landdata (één bestand per land), het bronnenregister en eigen aanvullingen op de kaart (data/eigen/)
 pipeline/    Python-scripts: kaartlagen uit OpenStreetMap, schuilplekken, nucleaire zones, basiskaart, routepakketten, bronnenronde
 site/        Astro-site: website op / en de offline web-app op /app/
   worker/    kleine Cloudflare Worker: basiskaart uit R2 (met Range-aanvragen) en de beheeromgeving /beheer/
@@ -75,11 +74,11 @@ Dat neemt eerst de stijl- en scriptbestanden van de vorige versies mee (`scripts
 
 ## Regels die niet onderhandelbaar zijn
 
-1. **Geen eigen noodadvies.** Elke inhoudelijke zin over gezondheid, water, straling of chemie komt uit een bron in het register.
+1. **Geen eigen medisch of technisch advies.** Elke inhoudelijke zin over gezondheid, water, straling of chemie komt uit een bron in het register. Praktische tips mogen gezond verstand of een eigen berekening zijn.
 2. **Alleen erkende bronnen**, met bron, datum en licentie op elke pagina.
 3. **Twee paar ogen** op alles wat levens raakt, waarvan één met vakkennis.
 4. **Offline is de norm.** De app laadt niets van andere servers, behalve het statistiekscript van Nvivio (afgedwongen met een Content-Security-Policy).
-5. **Geen account, geen reclame, geen cookies.** Alleen anonieme, cookieloze bezoekersstatistiek via [Nvivio](https://nvivio.com).
+5. **Lezen zonder account, zonder reclame en zonder cookies.** Alleen wie teksten wil verbeteren kan een account maken, op een apart adres (zie [docs/bijdragen.md](docs/bijdragen.md)). Alleen anonieme, cookieloze bezoekersstatistiek via [Nvivio](https://nvivio.com).
 
 ## Licenties
 

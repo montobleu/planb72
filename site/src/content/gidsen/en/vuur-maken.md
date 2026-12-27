@@ -22,7 +22,6 @@ origineel_datum: "2026-12-26"
 
 A fire costs time, wood and attention, and it can turn into a blaze. Make one only if it solves something: warming up, boiling water, drying wet clothes or being seen. Dry clothing, protection from wind and rain and insulation from the ground often help sooner. See [Surviving outdoors](/en/app/gids/buiten-overleven/).
 
-- **Rules.** In Flanders, fire is forbidden in forests and nature reserves, and minimum distances apply nearby. You need the owner's permission. The distances and the fire danger codes are in [Surviving outdoors](/en/app/gids/buiten-overleven/). Elsewhere, always find out first what applies.
 - **Drought and wind.** In a long drought or strong wind, make no open fire, even where it is normally allowed.
 - **Never indoors.** Do not make an open fire or use a barbecue or charcoal in a house, garage, tent, car or closed hut. You cannot see or smell carbon monoxide, and it can knock you out without warning. Headache, drowsiness or nausea near a fire: get outside at once. See [Poisoning and CO](/en/app/eerste-hulp/12-vergiftiging-en-co/).
 

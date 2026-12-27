@@ -2,89 +2,120 @@
 titel: Naviguer sans GPS
 module: buiten
 volgorde: 1
-kort: "Trouver votre chemin sans GSM ni GPS : carte et boussole, déterminer la direction avec le soleil, le bâton à ombre, la montre et l'étoile Polaire, estimer une distance avec vos pas, lire et transmettre des coordonnées, et que faire si vous êtes perdu."
+kort: "Trouver votre chemin sans GSM ni GPS : que faire si vous êtes perdu, s'orienter avec le soleil et les étoiles, votre région avec une carte routière, carte et boussole, et mesurer la distance avec vos pas."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)"
-    url: https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation
-  - naam: "US Army ATP 3-50.21 Survival (2018, diffusé pour usage public), chapitre 7"
-    url: https://archive.org/details/survival-atp-3-50-21
-  - naam: "IGN : Cartes topographiques"
-    url: https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/
-  - naam: "IGN : FAQ (cartographie et systèmes de coordonnées)"
-    url: https://ngi.be/fr/faq/
-  - naam: "IGN : Topomapviewer"
-    url: https://ngi.be/fr/online-resources/topomapviewer/
   - naam: "National Park Service: Outdoor Emergency Plan"
     url: https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf
+  - naam: "US Army ATP 3-50.21 Survival (2018, diffusé pour usage public), chapitre 7"
+    url: https://archive.org/details/survival-atp-3-50-21
+  - naam: "US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)"
+    url: https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation
   - naam: "National Park Service: Junior Ranger Park Explorer"
     url: https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm
-  - naam: "Deutscher Alpenverein: Erste Hilfe (brochure 2012)"
-    url: https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf
-  - naam: "Deutscher Alpenverein: So geht das, Notfall alpin"
-    url: https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83
-  - naam: "Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?"
-    url: https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur
-  - naam: "Centre de crise National : Feu de forêt et de végétation"
-    url: https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret
-  - naam: "IRM : Comment me protéger de la foudre ?"
-    url: https://www.meteo.be/fr/infos/faq/comment-se-proteger-contre/comment-se-proteger-de-la-foudre
-  - naam: "112.be : Application mobile 112 BE"
-    url: https://112.be/fr/application-mobile
-  - naam: "Ready.gov: Evacuation"
-    url: https://www.ready.gov/evacuation
+  - naam: "US Army FM 21-18 Foot Marches"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
+  - naam: "IGN : Cartes topographiques"
+    url: https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Pourquoi c'est nécessaire
+## Perdu : rester ou partir
 
-La navigation (carte, boussole et GPS) fait partie des dix équipements de base pour qui part dans la nature. Exercez-vous à l'avance avec une boussole ou un GPS et emportez des piles de rechange. Si votre GSM ou votre GPS tombe en panne, vous devez vous rabattre sur une carte, une boussole ou les repères que la nature vous offre.
+**Étape 1 : arrêtez-vous et respirez.** Prenez le temps de réfléchir calmement. Ne prenez pas de décision juste après le choc : attendez que la première frayeur soit passée, examinez ensuite la situation et décidez.
 
-Naviguer sans GPS, c'est combiner trois choses :
+**Étape 2 : déterminez votre position.** Utilisez votre carte, votre boussole, votre GPS ou des points de repère visibles.
 
-1. **La direction** : avec une boussole, ou sans boussole avec le soleil, un bâton à ombre, une montre ou les étoiles.
-2. **La distance** : avec vos pas ou par estimation.
-3. **Le terrain** : retrouver dans le paysage des points reconnaissables sur la carte.
+**Étape 3 : revenez sur vos pas**, si cela peut se faire en sécurité, jusqu'à ce que vous soyez de nouveau sur l'itinéraire prévu.
 
-Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
+**Étape 4 : si cela ne marche pas, restez où vous êtes** et faites des signaux. Si vous vous déplacez, il est plus difficile de vous trouver. Ne vous déplacez qu'en cas de danger de mort immédiat. Si vous avez du réseau, appelez le 112. Si vous rencontrez quelqu'un, demandez-lui d'aller chercher de l'aide. Voir [Appel d'urgence](/fr/app/gids/noodoproep/).
 
-## Avant de partir
+**Pendant que vous attendez**
 
-- **Emportez une carte.** Imprimez-la, téléchargez-la ou procurez-vous-la à l'avance. Pour la randonnée, prenez une carte topographique détaillée. Exercez-vous à lire une carte.
-- **Étudiez votre itinéraire sur la carte.** Notez les points de repère en chemin.
-- **Exercez-vous avec votre boussole** ou votre GPS avant de partir. Emportez des piles de rechange pour votre lampe.
-- **Laissez un plan d'itinéraire** à quelqu'un qui ne vient pas : où vous allez, par quel itinéraire, quand vous rentrez.
-- **Emportez un sifflet et un miroir.** Voir le guide sur les signaux et codes de détresse.
-- **Portez des vêtements de couleur vive**, pour que les équipes de recherche vous voient plus facilement.
+- Cherchez un abri contre le soleil, la pluie, le vent ou la neige.
+- Faites l'inventaire de ce que vous avez avec vous et utilisez-le avec parcimonie.
+- Restez au chaud : mettez des couches supplémentaires si vous avez froid.
+- Faites des signaux : sifflez trois fois, pause, à nouveau trois fois. Signalez SOS avec votre lampe. Faites des flashs avec votre miroir vers les avions et les hélicoptères. Disposez votre bâche ou des pierres selon une forme visible d'en haut.
+- Économisez votre énergie et attendez patiemment.
+- Ne faites pas de feu en cas de risque d'incendie élevé.
 
-**Cartes de Belgique (IGN).** L'Institut géographique national réalise quatre séries de cartes topographiques :
+**Quand partir malgré tout ?** Raisons de vous déplacer : l'endroit n'offre pas assez d'eau, de nourriture ou d'abri, ou vous ne pouvez pas y communiquer. Ne partez que si vous êtes sûr de pouvoir atteindre de l'eau, un abri, de la nourriture et de l'aide, ou si, après plusieurs jours d'attente, vous êtes convaincu qu'aucune aide ne viendra et que vous êtes équipé pour voyager. Ne quittez pas un abri sûr pour partir par mauvais temps. Si vous êtes blessé ou avez une blessure à la tête, cela limite votre capacité à partir et à bien décider.
 
-| Série | Échelle | 1 cm sur la carte correspond à | Convient pour |
-| --- | --- | --- | --- |
-| Topo25 | 1:25 000 | 250 m | Randonnée et vélo. Champ de carte de 16 sur 10 km. La carte de base de l'IGN ; les cartes au 1:10 000 et au 1:20 000 ne sont plus réalisées. |
-| Topo50 | 1:50 000 | 500 m | Explorer une région. Champ de carte de 32 sur 20 km. La cinquième édition est attendue pour toute la Belgique d'ici 2028. |
-| Topo100 | 1:100 000 | 1 km | Vue d'ensemble par province (neuf feuilles) |
-| Topo250 | 1:250 000 | 2,5 km | Vue d'ensemble du pays |
+**Si vous devez malgré tout partir**
 
-- Topo25 et Topo50 sont réalisées dans la projection belge Lambert 2008, avec en plus un quadrillage UTM (zone 31, en partie 32) et des coordonnées géographiques.
-- La **légende** et la **déclinaison magnétique** figurent dans la marge de la carte.
-- Les cartes topographiques classiques ne comportent **pas de noms de rues**.
-- Avec le **Topomapviewer** gratuit de l'IGN (web et app), vous pouvez consulter les cartes, mesurer des distances et enregistrer une portion de carte en PDF pour l'imprimer. Le viewer a besoin d'une connexion internet ; le PDF peut être imprimé à l'avance.
+- Utilisez les mains courantes du terrain (un ruisseau, une route, un chemin ou une ligne à haute tension) pour garder votre direction.
+- Évaluez sans cesse vos forces en chemin : repos, boisson, nourriture, blessures.
+- Observez si le temps change.
+- Arrêtez-vous assez tôt pour pouvoir encore construire un abri avant la nuit.
+- En groupe, surveillez-vous mutuellement, aussi pour les lésions dues au froid et à la chaleur.
 
-**Boussole et métal.** Le métal et l'électricité perturbent une boussole. Respectez ces distances :
+**Quelqu'un est blessé.** Soignez-le d'abord. Envoyez ensuite deux personnes chercher de l'aide, avec une description écrite de l'endroit. Les autres restent. Si vous êtes seul avec le blessé, ne le laissez seul que s'il n'y a pas d'autre possibilité.
 
-| Quoi | Distance |
+**Aux enfants**, apprenez ceci : reste où tu es si tu es perdu. Cherche un arbre ou un banc et restes-y. Écoute si tu entends ton nom, fais des signes et siffle. Personne n'est fâché contre toi.
+
+Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [National Park Service: Junior Ranger Park Explorer](https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm)
+
+## Déterminer la direction sans boussole
+
+| Méthode | Quand | Précision |
+| --- | --- | --- |
+| Bâton à ombre | De jour, avec du soleil, 10 à 15 minutes de temps | Simple et précise |
+| Montre à aiguilles | De jour, avec du soleil | Peut être fausse, surtout plus près de l'équateur |
+| Étoile Polaire | La nuit, ciel dégagé | Moins de 1 degré du nord géographique |
+| Lever et coucher du soleil | Direction approximative | Avant midi, le soleil est à l'est, après midi à l'ouest |
+
+**Le bâton à ombre**
+
+1. Plantez un bâton ou une branche droit dans le sol, à un endroit plat où il projette une ombre nette.
+2. Marquez la pointe de l'ombre avec un caillou ou une brindille. **Ce premier repère est toujours l'ouest**, partout sur terre.
+3. Attendez 10 à 15 minutes, jusqu'à ce que la pointe de l'ombre se soit déplacée de quelques centimètres. Marquez la nouvelle pointe.
+4. Tracez une ligne droite passant par les deux repères : c'est approximativement la ligne est-ouest.
+5. Placez-vous avec le premier repère (ouest) à votre gauche. Le nord est alors devant vous, l'est à droite et le sud derrière vous.
+
+Une ligne perpendiculaire à la ligne est-ouest est approximativement la ligne nord-sud.
+
+**La montre (hémisphère nord, comme la Belgique)**
+
+1. Tenez la montre à plat et pointez **l'aiguille des heures vers le soleil**.
+2. Le **sud** se trouve à mi-chemin entre l'aiguille des heures et **12 heures**. À l'heure d'été, prenez le milieu entre l'aiguille des heures et **13 heures**.
+3. Si vous doutez de quel côté se trouve le nord : avant midi, le soleil est à l'est, après midi à l'ouest.
+
+Cette méthode peut donner des erreurs et vous faire tourner en rond. Contrôlez-la à nouveau après une heure de marche, de préférence avec un bâton d'ombre.
+
+**L'étoile Polaire**
+
+1. Cherchez la Grande Ourse (la "casserole").
+2. Les deux étoiles à l'avant de la casserole s'appellent les **indicatrices**.
+3. Tracez une ligne imaginaire passant par les indicatrices et prolongez-la d'environ **cinq fois** la distance qui les sépare.
+4. Là se trouve l'**étoile Polaire**, la dernière étoile du manche de la Petite Ourse. Ce n'est pas l'étoile la plus brillante, mais elle reste presque au même endroit toute la nuit.
+5. Juste sous l'étoile Polaire, à l'horizon, se trouve le nord.
+
+Vous pouvez utiliser une étoile basse sur l'horizon nord comme point de visée pendant environ une demi-heure. Si vous allez vers le sud, contrôlez votre direction tous les quarts d'heure.
+
+Source : [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army ATP 3-50.21, chapitre 7](https://archive.org/details/survival-atp-3-50-21)
+
+## Dans votre région sans écran
+
+Le plus souvent, vous ne devez pas traverser une forêt, mais rejoindre de la famille, un point d'eau ou un village plus loin. Une carte routière, un vieil atlas ou le croquis de quelqu'un qui connaît le chemin suffisent.
+
+1. Notez sur une feuille, dans l'ordre, les villages et carrefours de votre itinéraire, avec la distance entre eux. Les panneaux le long de la route portent les mêmes noms.
+2. Calculez la distance à l'aide de l'échelle (voir le tableau). Posez un fil le long de la route sur la carte et mesurez le fil.
+3. À pied, comptez 4 km par heure de jour sur route revêtue et 3 km par heure dans l'obscurité, pauses non comprises.
+4. Suivez des lignes guides : un canal, une voie ferrée, une ligne à haute tension ou une grande route qui va dans votre direction. Marchez à côté, jamais sur les rails ni sur l'autoroute.
+5. Choisissez un point d'arrêt : un pont, un clocher ou un carrefour qui indique que vous êtes allé trop loin.
+6. Barrez chaque village dépassé. Vous savez ainsi, dans le brouillard ou l'obscurité, où vous étiez sûr pour la dernière fois.
+7. Notez en chemin sur votre feuille où se trouvent de l'eau, un magasin ouvert ou un barrage. C'est précieux pour ceux qui partent après vous.
+
+| Échelle | 1 cm sur la carte correspond à |
 | --- | --- |
-| Lignes à haute tension | 55 m |
-| Un véhicule | 18 m |
-| Fils téléphoniques et fil barbelé | 10 m |
-| Un casque en acier ou un fusil | 0,5 m |
+| 1:25 000 | 250 m |
+| 1:50 000 | 500 m |
+| 1:100 000 | 1 km |
+| 1:250 000 | 2,5 km |
 
-Contrôlez régulièrement votre boussole sur une direction connue. Vérifiez aussi que l'aiguille tourne librement et ne reste pas coincée.
-
-Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [IGN : Cartes topographiques](https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/) · [IGN : FAQ](https://ngi.be/fr/faq/) · [IGN : Topomapviewer](https://ngi.be/fr/online-resources/topomapviewer/) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
+Source : [US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [IGN : cartes topographiques](https://ngi.be/fr/offre/cartes-et-photos/cartes-topographiques/)
 
 ## Carte et boussole : les bases
 
@@ -118,48 +149,18 @@ Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/sub
 - **Point d'arrêt** : un point remarquable qui vous indique que vous devez tourner, ou que vous êtes allé trop loin.
 - **Point d'attaque** : le dernier point facile à reconnaître avant votre but. De là, vous continuez avec précision à la boussole et en comptant vos pas. De préférence pas plus de 500 mètres de votre but.
 
+**Boussole et métal.** Le métal et l'électricité perturbent une boussole. Respectez ces distances :
+
+| Quoi | Distance |
+| --- | --- |
+| Lignes à haute tension | 55 m |
+| Un véhicule | 18 m |
+| Fils téléphoniques et fil barbelé | 10 m |
+| Un casque en acier ou un fusil | 0,5 m |
+
+Contrôlez régulièrement votre boussole sur une direction connue. Vérifiez aussi que l'aiguille tourne librement et ne reste pas coincée.
+
 Source : [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
-
-## Déterminer la direction sans boussole
-
-| Méthode | Quand | Précision |
-| --- | --- | --- |
-| Bâton à ombre | De jour, avec du soleil, 10 à 15 minutes de temps | Simple et précise |
-| Montre à aiguilles | De jour, avec du soleil | Peut être fausse, surtout plus près de l'équateur |
-| Étoile Polaire | La nuit, ciel dégagé | Moins de 1 degré du nord géographique |
-| Lever et coucher du soleil | Direction approximative | Avant midi, le soleil est à l'est, après midi à l'ouest |
-
-**Le bâton à ombre**
-
-1. Plantez un bâton ou une branche droit dans le sol, à un endroit plat où il projette une ombre nette.
-2. Marquez la pointe de l'ombre avec un caillou ou une brindille. **Ce premier repère est toujours l'ouest**, partout sur terre.
-3. Attendez 10 à 15 minutes, jusqu'à ce que la pointe de l'ombre se soit déplacée de quelques centimètres. Marquez la nouvelle pointe.
-4. Tracez une ligne droite passant par les deux repères : c'est approximativement la ligne est-ouest.
-5. Placez-vous avec le premier repère (ouest) à votre gauche. Le nord est alors devant vous, l'est à droite et le sud derrière vous.
-
-Une ligne perpendiculaire à la ligne est-ouest est approximativement la ligne nord-sud.
-
-**L'horloge solaire.** Plantez le bâton droit au croisement des deux lignes. L'extrémité ouest de la ligne est-ouest correspond à 6 heures, l'extrémité est à 18 heures, la ligne nord-sud à 12 heures. L'ombre est l'aiguille des heures. Chaque jour compte ainsi 12 heures inégales, du lever du soleil (6 heures) au coucher du soleil (18 heures). Vers midi, l'heure est la plus proche de celle de la montre.
-
-**La montre (hémisphère nord, comme la Belgique)**
-
-1. Tenez la montre à plat et pointez **l'aiguille des heures vers le soleil**.
-2. Le **sud** se trouve à mi-chemin entre l'aiguille des heures et **12 heures**. À l'heure d'été, prenez le milieu entre l'aiguille des heures et **13 heures**.
-3. Si vous doutez de quel côté se trouve le nord : avant midi, le soleil est à l'est, après midi à l'ouest.
-
-Cette méthode peut donner des erreurs et vous faire tourner en rond. Réglez donc votre montre avec une horloge solaire et contrôlez-la à nouveau après une heure de marche.
-
-**L'étoile Polaire**
-
-1. Cherchez la Grande Ourse (la "casserole").
-2. Les deux étoiles à l'avant de la casserole s'appellent les **indicatrices**.
-3. Tracez une ligne imaginaire passant par les indicatrices et prolongez-la d'environ **cinq fois** la distance qui les sépare.
-4. Là se trouve l'**étoile Polaire**, la dernière étoile du manche de la Petite Ourse. Ce n'est pas l'étoile la plus brillante, mais elle reste presque au même endroit toute la nuit.
-5. Juste sous l'étoile Polaire, à l'horizon, se trouve le nord.
-
-Vous pouvez utiliser une étoile basse sur l'horizon nord comme point de visée pendant environ une demi-heure. Si vous allez vers le sud, contrôlez votre direction tous les quarts d'heure.
-
-Source : [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [US Army ATP 3-50.21, chapitre 7](https://archive.org/details/survival-atp-3-50-21)
 
 ## Mesurer et estimer une distance
 
@@ -187,108 +188,29 @@ Exemple : une personne qui a normalement besoin de 120 pas pour 100 mètres peut
 - Apprenez à vous représenter 100 mètres sur le terrain. Jusqu'à 500 mètres, comptez combien de fois 100 mètres il y a entre vous et le point.
 - Au-delà de 500 mètres : choisissez un point à mi-chemin, estimez la distance jusque-là et doublez-la.
 
-**Distance d'un orage.** Comptez les secondes entre l'éclair et le tonnerre et divisez par trois : c'est approximativement la distance en kilomètres. Si vous comptez 10 secondes ou moins, l'orage est dangereusement proche.
+Source : [US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
 
-Source : [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [IRM : Comment me protéger de la foudre ?](https://www.meteo.be/fr/infos/faq/comment-se-proteger-contre/comment-se-proteger-de-la-foudre)
+## Décrire votre position
 
-## Lire et transmettre des coordonnées
+Écrivez votre position sur papier pour la personne qui va chercher de l'aide. Une description reconnaissable marche toujours, des coordonnées seulement si l'autre peut les utiliser.
 
-**Les coordonnées géographiques** indiquent un lieu en degrés (°), minutes (') et secondes ("). Chaque degré compte 60 minutes, chaque minute 60 secondes.
+- Le dernier village, carrefour ou numéro de maison où vous étiez sûr, puis combien de temps et dans quelle direction vous avez marché.
+- Ce que vous voyez : pont, étang, clocher, pylône, parking, numéro sur une borne.
+- Les coordonnées d'un GPS ou d'un téléphone, qui fonctionne aussi sans réseau : notez tous les chiffres, avec N (nord) et E (est).
+- Sur une carte topographique, lisez la valeur du quadrillage d'abord vers la droite, puis vers le haut.
+- Combien vous êtes, qui est blessé et la couleur de vos vêtements.
 
-- **Latitude** : à quelle distance au nord ou au sud de l'équateur, de 0° à 90°. Indiquez toujours **N** ou **S** (en anglais N ou S).
-- **Longitude** : à quelle distance à l'est ou à l'ouest du méridien de Greenwich, de 0° à 180°. Indiquez toujours **E** ou **O** (en anglais E ou W).
-- La Belgique se trouve dans l'hémisphère nord et à l'est de Greenwich.
+Source : [US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf)
 
-**Les coordonnées de quadrillage** (Lambert 2008 ou UTM sur les cartes de l'IGN) : lisez toujours d'abord **vers la droite**, puis **vers le haut**. D'abord la valeur est-ouest, ensuite la valeur nord-sud.
+## Avant de partir
 
-**Quel système ?** Lambert 2008 est le système de coordonnées officiel belge. Il est rattaché au système européen ETRS89 et utilise le même modèle de référence que la navigation par satellite. Des systèmes mondiaux comme WGS 84 existent aussi. L'IGN propose avec cConvert un outil officiel de conversion. En transmettant des coordonnées, dites toujours quel système vous utilisez.
+- **Préparez une carte** de votre région et de l'itinéraire vers votre destination. Imprimez-la tant que c'est possible. Pour la marche, prenez une carte topographique.
+- **Étudiez votre itinéraire sur la carte.** Notez les points de repère en chemin.
+- **Exercez-vous avec votre boussole** ou votre GPS avant de partir. Emportez des piles de rechange pour votre lampe.
+- **Laissez un plan d'itinéraire** à quelqu'un qui ne vient pas : où vous allez, par quel itinéraire, quand vous rentrez.
+- **Emportez un sifflet et un miroir.** Voir [Signaux et codes de détresse](/fr/app/gids/signalen-en-noodcodes/).
+- **Portez des vêtements de couleur vive**, pour que les équipes de recherche vous voient plus facilement.
 
-**Transmettre votre position aux services de secours**, ou à la personne qui va chercher de l'aide pour vous
+- **Connaissez votre itinéraire en sens inverse** aussi bien qu'à l'aller. Retournez-vous régulièrement en chemin : le retour a un autre aspect.
 
-| Ce que vous avez | Ce que vous transmettez |
-| --- | --- |
-| L'app 112 BE (si le réseau fonctionne) | Appelez via l'app : la centrale d'urgence voit votre position. Confirmez-la oralement. |
-| Un GSM avec GPS | Les coordonnées GPS de votre appareil |
-| Une carte | Le nom du chemin ou de la zone d'où vous êtes parti, votre dernière position connue, les coordonnées de la carte si vous savez les lire |
-| Rien | Des points reconnaissables : chemins, mares, tours d'observation, parkings, points remarquables, l'altitude en montagne |
-
-Dites aussi quels vêtements vous portez (couleur), ce que vous avez avec vous, et si quelqu'un a un problème médical. Si vous n'avez pas de réseau et que quelqu'un d'autre va chercher de l'aide, donnez-lui les mêmes informations.
-
-Source : [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [IGN : FAQ](https://ngi.be/fr/faq/) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Centre de crise National : Feu de forêt et de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Deutscher Alpenverein: Erste Hilfe](https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf) · [112.be : Application mobile 112 BE](https://112.be/fr/application-mobile)
-
-## Retrouver votre chemin et laisser des traces
-
-- **Restez sur les chemins.** Dans les bois et les zones naturelles en Flandre, c'est aussi la règle : les piétons ne peuvent circuler que sur les routes et chemins prévus, sauf dans les zones de jeu délimitées. Vous risquez aussi moins de vous perdre.
-- **Faites attention en chemin** aux croisements de chemins, aux panneaux d'information et aux points de repère. Vérifiez régulièrement que vous êtes toujours sur l'itinéraire prévu.
-- **Connaissez votre itinéraire en sens inverse** aussi bien qu'à l'aller. Retournez-vous régulièrement : le chemin du retour a un autre aspect.
-- **Laissez une trace d'information** : un plan d'itinéraire chez quelqu'un à la maison. Si vous devez partir lors d'une situation d'urgence, laissez un mot indiquant quand vous êtes parti et où vous allez.
-
-Source : [Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21, chapitre 7](https://archive.org/details/survival-atp-3-50-21) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Perdu : rester ou partir
-
-**Étape 1 : arrêtez-vous et respirez.** Prenez le temps de réfléchir calmement. Ne prenez pas de décision juste après le choc : attendez que la première frayeur soit passée, examinez ensuite la situation et décidez.
-
-**Étape 2 : déterminez votre position.** Utilisez votre carte, votre boussole, votre GPS ou des points de repère visibles.
-
-**Étape 3 : revenez sur vos pas**, si cela peut se faire en sécurité, jusqu'à ce que vous soyez de nouveau sur l'itinéraire prévu.
-
-**Étape 4 : demandez de l'aide** si cela ne marche pas. Si vous avez du réseau, appelez le 112 (voir le guide sur l'appel d'urgence). Pas de réseau : abordez une personne que vous rencontrez et demandez-lui d'aller à un endroit où il y a du réseau pour y appeler le 112. S'il n'y a personne, restez où vous êtes et faites des signaux (voir plus loin).
-
-**Étape 5 : restez où vous êtes.** Si vous vous déplacez, il est plus difficile de vous trouver. Ne vous déplacez qu'en cas de danger de mort immédiat.
-
-**Pendant que vous attendez**
-
-- Cherchez un abri contre le soleil, la pluie, le vent ou la neige.
-- Faites l'inventaire de ce que vous avez avec vous et utilisez-le avec parcimonie.
-- Restez au chaud : mettez des couches supplémentaires si vous avez froid.
-- Faites des signaux : sifflez trois fois, pause, à nouveau trois fois. Signalez SOS avec votre lampe. Faites des flashs avec votre miroir vers les avions et les hélicoptères. Disposez votre bâche ou des pierres selon une forme visible d'en haut.
-- Économisez votre énergie et attendez patiemment.
-- Ne faites pas de feu en cas de risque d'incendie élevé.
-
-**Quand partir malgré tout ?** Raisons de vous déplacer : l'endroit n'offre pas assez d'eau, de nourriture ou d'abri, ou vous ne pouvez pas y communiquer. Ne partez que si vous êtes sûr de pouvoir atteindre de l'eau, un abri, de la nourriture et de l'aide, ou si, après plusieurs jours d'attente, vous êtes convaincu qu'aucune aide ne viendra et que vous êtes équipé pour voyager. Ne quittez pas un abri sûr pour partir par mauvais temps. Si vous êtes blessé ou avez une blessure à la tête, cela limite votre capacité à partir et à bien décider.
-
-**Si vous devez malgré tout partir**
-
-- Utilisez les mains courantes du terrain (un ruisseau, une route, un chemin ou une ligne à haute tension) pour garder votre direction.
-- Évaluez sans cesse vos forces en chemin : repos, boisson, nourriture, blessures.
-- Observez si le temps change.
-- Arrêtez-vous assez tôt pour pouvoir encore construire un abri avant la nuit.
-- En groupe, surveillez-vous mutuellement, aussi pour les lésions dues au froid et à la chaleur.
-
-Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army ATP 3-50.21, chapitre 7](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)
-
-## Quelqu'un est blessé
-
-- Envoyez deux personnes ou plus prévenir les services de secours. Les autres restent auprès du blessé.
-- Si vous êtes seul avec le blessé : soignez-le du mieux possible, puis allez chercher de l'aide.
-- Donnez aux personnes qui partent une description précise de l'endroit.
-- Ne déplacez le blessé qu'en cas de danger de mort immédiat.
-- Ne laissez un blessé seul que s'il n'y a pas d'autre possibilité.
-- Rendez-vous visible : disposez votre bâche ou des pierres selon une forme visible d'en haut.
-
-Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Deutscher Alpenverein: So geht das, Notfall alpin](https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83)
-
-## Selon la personne
-
-| Qui | Ce qui convient |
-| --- | --- |
-| Enfants | Apprenez-leur : si tu es perdu, **reste sur place**. Cherche un arbre (ou un banc, un réverbère, une grosse pierre) et restes-y. Écoute si tu entends appeler ton nom. Agite les bras, siffle dans ton sifflet, fais des flashs avec ta lampe. Ta famille n'est pas fâchée. |
-| Parents | Faites un plan d'itinéraire et donnez-le à quelqu'un qui ne vient pas. Emportez les dix équipements de base (carte et boussole, éclairage, premiers secours, eau, nourriture, vêtements supplémentaires, abri, protection solaire, feu, outils). Gardez le groupe ensemble ; si quelqu'un doit quitter le groupe, c'est avec un binôme. |
-| Groupes | Restez ensemble. Convenez d'un lieu de rendez-vous, comme dans un plan d'urgence familial. |
-| Personnes qui partent seules | Laissez toujours un plan d'itinéraire à quelqu'un qui reste à la maison. |
-| Personnes blessées ou qui se déplacent difficilement | Restez sur place et faites des signaux. |
-
-Source : [National Park Service: Junior Ranger Park Explorer](https://www.nps.gov/subjects/healthandsafety/junior-ranger-park-explorer.htm) · [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [Ready.gov: Evacuation](https://www.ready.gov/evacuation)
-
-## Selon l'endroit
-
-| Endroit | Ce qui convient |
-| --- | --- |
-| Bois ou zone naturelle en Flandre | Restez sur les chemins ; c'est aussi la règle. Appelez le 112 en donnant des points reconnaissables (chemins, mares, tours d'observation, parkings). En cas d'incendie, fuyez par les chemins existants loin du feu, de préférence perpendiculairement au vent, vers une voie publique ou une agglomération. Pas de réseau en cas d'incendie : évacuez le plus vite possible et abordez les personnes que vous rencontrez. |
-| Montagne | Faites le signal de détresse alpin si vous n'avez pas de téléphone mais êtes à portée de vue ou de voix d'une vallée ou d'un refuge. Lors d'un appel, donnez des points remarquables du terrain, l'altitude et si possible des coordonnées. |
-| La nuit | Utilisez l'étoile Polaire. Votre pas raccourcit dans l'obscurité. Choisissez des points de visée avec une forme nette. Arrêtez-vous assez tôt pour encore construire un abri. |
-| Brouillard, pluie, neige | Votre pas raccourcit. Comptez plus de pas par 100 mètres. Utilisez la boussole et les mains courantes du terrain. |
-| Pendant un orage | Comptez les secondes entre l'éclair et le tonnerre. À 10 secondes ou moins : cherchez un abri sûr. |
-
-Source : [Vlaanderen.be : Que pouvez-vous faire en tant que visiteur dans la nature flamande ?](https://www.vlaanderen.be/natuur-milieu-en-klimaat/wat-mag-u-als-bezoeker-doen-in-de-vlaamse-natuur) · [Centre de crise National : Feu de forêt et de végétation](https://centredecrise.be/fr/risques-en-belgique/risques-naturels/feu-de-foret) · [Deutscher Alpenverein: Erste Hilfe](https://www.forststeig.sachsen.de/download/Erste_Hilfe_2012_DAV.pdf) · [US Army FM 3-25.26](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation) · [IRM : Comment me protéger de la foudre ?](https://www.meteo.be/fr/infos/faq/comment-se-proteger-contre/comment-se-proteger-de-la-foudre) · [US Army ATP 3-50.21, chapitre 7](https://archive.org/details/survival-atp-3-50-21)
+Source : [National Park Service: Outdoor Emergency Plan](https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf) · [US Army FM 3-25.26 Map Reading and Land Navigation (2001, diffusé pour usage public)](https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation)

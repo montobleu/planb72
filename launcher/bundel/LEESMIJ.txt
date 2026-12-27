@@ -1,0 +1,52 @@
+PLANB72 OP EEN COMPUTER
+
+NEDERLANDS
+1. Pak het hele zip-bestand uit, op de computer, een USB-stick of een externe schijf.
+2. Meer kaarten, landen of Wikipedia? Kies ze op de website (Download), bewaar
+   planb72-pakketten.json en zet dat bestand naast deze tekst.
+3. Start:
+   Windows                       dubbelklik op start-windows.bat
+   Mac                           dubbelklik op start-mac.command
+   Linux, Raspberry Pi, FreeBSD  voer uit:  sh start-linux.sh
+De eerste keer haalt het programma op wat je koos. Daarna werkt alles zonder internet.
+Stopte een download halverwege? Start opnieuw: hij gaat verder waar hij was.
+
+De programma's zijn nog niet ondertekend. Windows toont "Uw pc is beschermd": kies
+Meer informatie, dan Toch uitvoeren. Een Mac weigert de eerste keer: open
+Systeeminstellingen, Privacy en beveiliging, en kies Open toch.
+
+FRANÇAIS
+1. Décompressez tout le fichier zip, sur l'ordinateur, une clé USB ou un disque externe.
+2. D'autres cartes, pays ou Wikipédia ? Choisissez-les sur le site (Télécharger),
+   enregistrez planb72-pakketten.json et placez ce fichier à côté de ce texte.
+3. Démarrez :
+   Windows                       double-cliquez sur start-windows.bat
+   Mac                           double-cliquez sur start-mac.command
+   Linux, Raspberry Pi, FreeBSD  exécutez :  sh start-linux.sh
+La première fois, le programme télécharge votre sélection. Ensuite tout fonctionne sans internet.
+Les programmes ne sont pas encore signés. Windows : Informations complémentaires, puis
+Exécuter quand même. Mac : Réglages Système, Confidentialité et sécurité, Ouvrir quand même.
+
+DEUTSCH
+1. Entpacken Sie die ganze Zip-Datei auf den Computer, einen USB-Stick oder eine externe Festplatte.
+2. Weitere Karten, Länder oder Wikipedia? Wählen Sie sie auf der Website (Download),
+   speichern Sie planb72-pakketten.json und legen Sie die Datei neben diesen Text.
+3. Starten:
+   Windows                       Doppelklick auf start-windows.bat
+   Mac                           Doppelklick auf start-mac.command
+   Linux, Raspberry Pi, FreeBSD  ausführen:  sh start-linux.sh
+Beim ersten Mal lädt das Programm Ihre Auswahl. Danach funktioniert alles ohne Internet.
+Die Programme sind noch nicht signiert. Windows: Weitere Informationen, dann Trotzdem
+ausführen. Mac: Systemeinstellungen, Datenschutz & Sicherheit, Dennoch öffnen.
+
+ENGLISH
+1. Unpack the whole zip file, on the computer, a USB stick or an external drive.
+2. More maps, countries or Wikipedia? Choose them on the website (Download), save
+   planb72-pakketten.json and put that file next to this text.
+3. Start:
+   Windows                       double-click start-windows.bat
+   Mac                           double-click start-mac.command
+   Linux, Raspberry Pi, FreeBSD  run:  sh start-linux.sh
+The first time, the program downloads your selection. After that everything works without internet.
+The programs are not signed yet. Windows: More info, then Run anyway. Mac: System Settings,
+Privacy & Security, Open Anyway.

@@ -1,24 +1,18 @@
 // Gedeelde basiskaart voor alle kaartpagina's van de app.
-// Stapelt de kaartpakketten van grof naar fijn (Europa, de gekozen landen, regio's). Op het toestel
-// bewaarde pakketten gaan voor; met verbinding vullen we aan van de server.
-// Dezelfde logica als in /app/kaart/; die pagina kan na het samenvoegen ook deze module gebruiken.
+// De tegels komen uit alle kaartpakketten samen, eerst van het toestel (lib/kaartbron.ts).
 
 import * as maplibregl from 'maplibre-gl';
 // De worker als eigen bestand meeleveren; MapLibre zoekt hem anders naast een bestand dat niet bestaat.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { Protocol, PMTiles, FileSource } from 'pmtiles';
-import { pakketLagen, smaakVan } from './kaartstijl';
-import { overzicht, opToestel, kiesZichtbaar, type Kaartpakket } from './kaarten';
+import { smaakVan } from './kaartstijl';
+import { maakKaartbron } from './kaartbron';
+import { overzicht, opToestel, lokaleNamen } from './kaarten';
 import { gekozenLanden } from './landkeuze';
 import { getekendSchema, volgWijzigingen } from './kleurschema';
-import { klant, pakketTekst } from '../i18n/klant';
+import { klant } from '../i18n/klant';
 
 export type Basiskaart = {
   stijl: maplibregl.StyleSpecification;
-  /** Pakketten die de kaart toont, van grof naar fijn. */
-  zichtbaar: Kaartpakket[];
-  /** Alle beschikbare pakketten (voor het laden van regio's op straatniveau). */
-  pakketten: Kaartpakket[];
   /** Aantal pakketten op dit toestel. */
   lokaal: number;
   licht: boolean;
@@ -26,57 +20,28 @@ export type Basiskaart = {
   melding: string;
 };
 
-let protocol: Protocol | null = null;
-
 /** Bouw de stijl van de basiskaart. Roept u één keer per pagina op. */
 export async function basiskaart(taal = 'nl'): Promise<Basiskaart> {
   maplibregl.setWorkerUrl(workerUrl);
-  if (!protocol) {
-    protocol = new Protocol();
-    maplibregl.addProtocol('pmtiles', protocol.tile);
-  }
   const licht = getekendSchema() === 'light';
   const pakketten = await overzicht();
   const lokaal = await opToestel();
-  const zichtbaar = kiesZichtbaar(pakketten, lokaal, gekozenLanden());
-
-  const bronnen: Record<string, maplibregl.SourceSpecification> = {};
-  const basislagen: maplibregl.LayerSpecification[] = [
-    { id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } },
-  ];
-  for (const p of zichtbaar) {
-    const bestand = lokaal.get(p.id);
-    let url = `pmtiles://${location.origin}${p.pad}`;
-    if (bestand instanceof File) {
-      protocol.add(new PMTiles(new FileSource(bestand)));
-      url = `pmtiles://${bestand.name}`;
-    }
-    bronnen[p.id] = {
-      type: 'vector',
-      url,
-      // Tegels buiten het pakket worden niet gevraagd.
-      bounds: p.bbox,
-      attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://protomaps.com">Protomaps</a>',
-    };
-    basislagen.push(...pakketLagen(p.id, licht, taal));
-  }
+  const basis = maakKaartbron(pakketten, lokaal, licht, taal);
   const tekst = klant().kaart;
   const melding =
-    zichtbaar.length === 0
+    !basis.iets
       ? tekst.geenKaart
       : !navigator.onLine
-        ? tekst.offline(zichtbaar.map((p) => pakketTekst(p)[0]).join(', '))
+        ? tekst.offline(lokaleNamen(basis.lokaal, gekozenLanden()))
         : '';
   return {
     stijl: {
       version: 8,
       glyphs: `${location.origin}/kaart/fonts/{fontstack}/{range}.pbf`,
       sprite: `${location.origin}/kaart/sprites/${licht ? 'light' : 'dark'}`,
-      sources: bronnen,
-      layers: basislagen,
+      sources: basis.bronnen,
+      layers: [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } }, ...basis.lagen],
     },
-    zichtbaar,
-    pakketten,
     lokaal: lokaal.size,
     licht,
     melding,

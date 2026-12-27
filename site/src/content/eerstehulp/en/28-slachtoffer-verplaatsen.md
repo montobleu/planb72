@@ -1,7 +1,7 @@
 ---
 titel: Moving a casualty
 volgorde: 28
-kort: "Only move a casualty if they are in danger or if no help can reach you. Take the shortest way to a safe place, let anyone who can walk do so, and lift with your legs, not your back."
+kort: "Move someone only if there is danger or no help can reach you. Take the shortest route, let those who can walk do so, and lift with your legs."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -37,10 +37,9 @@ The basic rule is: leave a casualty lying or sitting where they are. Moving can 
 
 **Move them later** if there is no immediate danger, but help will certainly not reach you. In that case take your time: give care first, make a stretcher and find helpers.
 
-**Suspect a neck or back injury** after a fall from a height, a road accident or a blow to the head (see topic 9). In that case, move the casualty only if there is immediate danger.
+**Suspect a neck or back injury** after a fall from a height, a road accident or a blow to the head (see [Head, neck and back injuries](/en/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)). In that case, move the casualty only if there is immediate danger.
 
 Source: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## What to do
 
@@ -106,18 +105,16 @@ Test the stretcher first with someone who is not injured.
 
 Source: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [DGUV Information 204-007: Handbuch zur Ersten Hilfe](https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
-
 ## If help is a long time coming
 
 - Lay the casualty on a blanket or cardboard and cover them. The ground draws away a lot of heat.
-- Let them choose the position that hurts least. Put an unconscious casualty who is breathing normally in the recovery position (see topic 1).
-- If the way is long or bumpy, splint a broken leg before you set off (see topic 8).
+- Let them choose the position that hurts least. Put an unconscious casualty who is breathing normally in the recovery position (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+- If the way is long or bumpy, splint a broken leg before you set off (see [Fractures](/en/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)).
 - If you have to carry them far, agree on resting points and send someone ahead to get help.
 - On the way, check consciousness, breathing and dressings every few minutes.
 - Leave a note with the time, the number of people and where you are going.
 
 Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Call 112 if
 
@@ -128,12 +125,10 @@ Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Send two people for help if possible. Give them a note with the location and the condition of the casualty.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Spinal injuries](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

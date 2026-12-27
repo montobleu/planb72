@@ -29,7 +29,7 @@ const SNEL = [1, 5, 10, 15, 30, 60];
     <h2 id="rooster-kop">{t.rooster}</h2>
     <p id="nu" class="uitkomst-groot niet-afdrukken"></p>
     <p id="straks" class="niet-afdrukken"></p>
-    <div id="rooster"></div>
+    <div id="rooster" role="region" aria-labelledby="rooster-kop" tabindex="0"></div>
     <p id="roostermelding" class="klein" role="status"></p>
     <div class="knoppen niet-afdrukken"><button class="knop hoofd" type="button" id="druk">{t.afdrukken}</button></div>
     <fieldset class="keuzes niet-afdrukken"><legend class="sr-only">{t.signaalWissel}</legend><div><label><input type="checkbox" id="wisselsignaal" />{t.signaalWissel}</label></div></fieldset>
@@ -61,6 +61,7 @@ const SNEL = [1, 5, 10, 15, 30, 60];
   #timers .over { font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; min-inline-size: 5.5rem; }
   #timers li[data-af] { background: var(--gevaar-bg); }
   #rooster tr[data-nu] td { font-weight: 700; background: var(--info-bg); }
+  #rooster { overflow-x: auto; }
   #rooster h3 { margin-top: 1rem; }
   @media print { #rooster tr { break-inside: avoid; } }
 </style>

@@ -119,7 +119,7 @@ Le séchage demande peu de matériel et le résultat ne pèse presque rien. Vise
 
 **Le séchage au soleil** ne convient qu'aux fruits et demande au moins 29 °C et une humidité de l'air inférieure à 60 pour cent. En Belgique, cela arrive rarement plusieurs jours de suite. Ne séchez ni légumes ni viande au soleil. Les haricots que vous voulez garder secs peuvent en revanche sécher sur la plante.
 
-**Sécher de la viande :** coupez de la viande maigre en lanières de 6 mm maximum et retirez la graisse. Faites d'abord bouillir les lanières 5 minutes dans une marinade ou de l'eau salée, jusqu'à 71 °C à cœur. Séchez-les ensuite à 60 °C, jusqu'à ce qu'une lanière se fende sans casser. À température ambiante, elles se gardent environ 2 semaines. Sécher de la viande sans la chauffer d'abord ne tue pas les microbes.
+**Sécher de la viande :** coupez de la viande maigre en lanières de 6 mm maximum et retirez la graisse. Faites d'abord bouillir les lanières 5 minutes dans une marinade ou de l'eau salée, jusqu'à 71 °C à cœur. Pour la volaille, c'est 74 °C, pour le gibier plus de 80 °C. Ne séchez pas de sanglier. Séchez-les ensuite à 60 °C, jusqu'à ce qu'une lanière se fende sans casser. À température ambiante, elles se gardent environ 2 semaines. Sécher de la viande sans la chauffer d'abord ne tue pas les microbes.
 
 **Conservation :** laissez refroidir et mettez dans des pots ou des sachets bien fermés. Secouez les fruits séchés chaque jour pendant 7 à 10 jours. Si vous voyez de la buée sur le verre, continuez à sécher. Gardez au frais, au sec et à l'abri de la lumière. Les fruits se gardent environ 1 an à 16 °C et 6 mois à 27 °C, les légumes environ moitié moins longtemps. Jetez tout ce qui moisit.
 

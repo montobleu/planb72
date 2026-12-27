@@ -2,7 +2,7 @@
 titel: "Désinformation"
 module: samenleven
 volgorde: 3
-kort: "Vérifier les rumeurs sans internet, reconnaître les faux messages et les images créées par IA, distinguer les sources officielles des imitations, ne rien propager et parler avec quelqu'un qui y croit."
+kort: "Vérifier une rumeur sans internet, un panneau de nouvelles dans la rue, ce que l'on entend presque toujours lors d'une catastrophe, reconnaître un faux et parler avec quelqu'un qui y croit."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -10,8 +10,6 @@ bronnen:
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie"
   - naam: "Centre de crise National : Comment fonctionne la désinformation"
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie"
-  - naam: "VRT NWS : désinformation par IA"
-    url: "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/"
   - naam: "MCF (Suède) : In case of crisis or war"
     url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Centre de crise National : Fact-checking"
@@ -20,49 +18,34 @@ bronnen:
     url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "Gouvernement britannique : Community Emergency Plan Toolkit"
     url: "https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf"
-  - naam: "Centre de crise National : S'informer pendant une situation d'urgence"
-    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence"
-  - naam: "Full Fact : reconnaître les images créées par IA"
-    url: "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/"
-  - naam: "The Debunking Handbook 2020"
-    url: "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf"
   - naam: "WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters"
     url: "https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf"
   - naam: "OMS : questions sur les défunts après une catastrophe"
     url: "https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies"
+  - naam: "Centre de crise National : S'informer pendant une situation d'urgence"
+    url: "https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence"
+  - naam: "The Debunking Handbook 2020"
+    url: "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf"
+  - naam: "Full Fact : reconnaître les images créées par IA"
+    url: "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/"
+  - naam: "VRT NWS : désinformation par IA"
+    url: "https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/"
   - naam: "Centre de crise National : Désinformation, que peuvent faire les parents et enseignants"
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen"
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-Dans une situation d'urgence, la demande d'informations est forte et les certitudes sont rares. Rumeurs et faux messages comblent ce vide. Ils peuvent être dangereux : des gens boivent une eau impropre, se rendent à un endroit où il n'y a rien ou s'en prennent à un groupe. Ce guide vous aide à décider : **croire, vérifier ou laisser de côté**. Les six questions rapides à poser devant un message figurent dans [Communication et alerte](/fr/app/gids/communicatie-en-alarmering/).
+Dans une situation d'urgence, la demande de nouvelles est forte et les certitudes sont rares. Les rumeurs et les faux messages comblent ce vide. Ils peuvent être dangereux : des gens boivent de l'eau impropre, roulent vers un endroit où il n'y a rien ou s'en prennent à un groupe. Ce guide vous aide à décider : **croire, vérifier ou laisser de côté**.
 
-## Trois sortes d'informations fausses
-
-| Sorte | Ce que c'est | Exemple |
-|---|---|---|
-| Rumeur | personne ne sait si c'est exact | « On dit que l'eau sera coupée demain. » |
-| Mésinformation | fausse, mais transmise sans mauvaise intention | une ancienne photo d'inondation que quelqu'un croit récente |
-| Désinformation | créée délibérément pour tromper, diviser ou gagner de l'argent | un faux message des autorités qui envoie les gens au mauvais endroit |
-
-La différence tient à l'intention, et elle ne se voit pas dans le message lui-même. Il contient souvent une part de vérité, qui rend le reste crédible.
-
-**Pourquoi tout le monde peut se faire avoir**
-
-- Nous croyons plus vite ce qui correspond à ce que nous pensions déjà.
-- Ce que nous entendons souvent finit par sembler vrai.
-- La peur et la colère poussent à transmettre avant de réfléchir.
-- Nous faisons confiance au message parce que nous faisons confiance à la personne qui l'a transmis.
-
-Source : [Centre de crise National : Qu'est-ce que la mésinformation et la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie) · [Centre de crise National : Comment fonctionne la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [VRT NWS : désinformation par IA](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/)
+Source : [Centre de crise National : Qu'est-ce que la mésinformation et la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie) · [Centre de crise National : Comment fonctionne la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie)
 
 ## Vérifier une rumeur sans internet
 
 1. **Arrêtez-vous.** Si vous ressentez de la peur ou de la colère, attendez 10 minutes avant d'agir. Si le message avertit d'un danger immédiat, comme un incendie ou une montée des eaux, mettez-vous d'abord en sécurité et vérifiez ensuite.
 2. **Questionnez.** « L'avez-vous vu vous-même ? De qui le tenez-vous ? Quand était-ce ? » Sans nom ni lieu, c'est une rumeur.
 3. **Cherchez une deuxième source qui ne vient pas de la première.** 5 voisins qui ont reçu le même message ne font ensemble que 1 source.
-4. **Écoutez la radio** à heure fixe, par exemple le journal de chaque heure. Voyez les fréquences dans le guide sur la communication.
+4. **Écoutez la radio** à heure fixe, par exemple aux informations de chaque heure. Les fréquences se trouvent dans [communication et alerte](/fr/app/gids/communicatie-en-alarmering/).
 5. **Demandez à quelqu'un qui peut savoir :** police, pompiers, maison communale, point de soutien d'urgence ou panneau d'affichage officiel.
 6. **Allez voir** si c'est sûr et proche.
 7. **Classez l'information dans l'une des trois cases :** confirmé, non confirmé, faux. Notez l'heure et la source.
@@ -72,6 +55,18 @@ Source : [Centre de crise National : Qu'est-ce que la mésinformation et la dés
 **Un panneau d'information dans la rue.** Affichez à 1 endroit fixe une feuille à 4 colonnes : heure, quoi, source, confirmé ou non. Confiez-la à 2 personnes. Barrez visiblement ce qui s'est révélé faux au lieu de l'enlever, pour que chacun voie que c'est corrigé.
 
 Source : [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Centre de crise National : Fact-checking](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [Gouvernement britannique : Community Emergency Plan Toolkit](https://oakhamtowncouncil.gov.uk/wp-content/uploads/2024/04/10.2-community_emergency_plan_toolkit.pdf)
+
+## Rumeurs fréquentes lors de catastrophes
+
+| Ce que vous entendez | Ce que l'on sait |
+|---|---|
+| « On pille partout. » | La criminalité n'augmente généralement pas après une catastrophe. Beaucoup de signalements de violences dans les refuges après l'ouragan Katrina se sont révélés faux. |
+| « Il y a des morts, donc il y aura une épidémie. » | Les corps de personnes mortes dans une catastrophe ne provoquent généralement pas d'épidémie. Voir [Décès pendant une crise](/fr/app/gids/overlijden-in-een-crisis/). |
+| « Tout le monde fuit et panique. » | La plupart des gens restent raisonnables et s'entraident. |
+| « Les autorités cachent le vrai nombre. » | Dans les premières heures, personne ne connaît le chiffre exact. Des chiffres qui changent sont normaux. |
+| « C'est ce groupe qui est derrière. » | Désigner un coupable avant toute enquête est un trait constant de la désinformation. |
+
+Source : [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [OMS : questions sur les défunts après une catastrophe](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [Centre de crise National : Qu'est-ce que la mésinformation et la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie)
 
 ## Reconnaître les sources officielles
 
@@ -93,59 +88,15 @@ Source : [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/
 
 Source : [Centre de crise National : S'informer pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [Centre de crise National : Comment fonctionne la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Centre de crise National : Fact-checking](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking)
 
-## Photos, vidéos et voix
+## Ne pas répéter
 
-Des images peuvent être réelles mais anciennes, venir d'un autre endroit, être recadrées ou entièrement créées par ordinateur.
+- **Si vous doutez, ne transmettez pas.** Posez-le comme une question : « Quelqu'un sait-il si c'est exact ? »
+- Ne citez ni noms ni adresses de suspects. Des innocents en ont déjà été victimes.
+- Si vous avez dit quelque chose de faux, retournez voir les mêmes personnes et rectifiez : « Ce que j'ai dit à 14 heures n'est pas exact. Voici ce que dit la commune. »
+- **Si le réseau fonctionne encore :** ne transférez pas de photos ou de vidéos dont vous ne savez pas qui les a faites, où et quand. Des images peuvent être vraies mais anciennes, ou entièrement créées par ordinateur.
+- **Un membre de la famille appelle, paniqué, pour demander de l'argent ?** Une voix peut être imitée. Raccrochez et rappelez au numéro que vous connaissez, ou demandez un mot familial convenu.
 
-**D'abord le contexte**
-
-- Qui l'a fait, où et quand ? Pas de réponse signifie : ne pas transmettre.
-- Est-ce cohérent avec la météo, la saison, la langue des panneaux, les plaques et les bâtiments ?
-- Quelqu'un d'autre a-t-il filmé le même événement sous un autre angle ?
-- Si internet fonctionne, vérifiez par une recherche d'image inversée si la photo est plus ancienne.
-
-**Ensuite les détails qui peuvent indiquer une IA**
-
-- Des mains, des dents, des oreilles ou des lunettes anormales.
-- Des lettres sans signification sur des panneaux ou des vêtements.
-- Des ombres dans des directions différentes, des objets qui se fondent l'un dans l'autre, une perspective impossible.
-- Une peau ou un arrière-plan trop lisse ou flou.
-- En vidéo : des lèvres décalées par rapport au son.
-
-**Les limites**
-
-- L'IA s'améliore : ne voir aucune erreur ne signifie pas que c'est réel.
-- L'absence de filigrane ne prouve rien, car il peut avoir été enlevé.
-- Les programmes qui détectent l'IA se trompent régulièrement.
-- Une voix imitée est très difficile à repérer. Si un proche paniqué appelle pour de l'argent, raccrochez et rappelez au numéro que vous connaissez, ou demandez un mot de famille convenu.
-
-La réponse la plus honnête est souvent : « probablement faux » ou « je ne sais pas ».
-
-Source : [Full Fact : reconnaître les images créées par IA](https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/) · [VRT NWS : désinformation par IA](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/) · [Centre de crise National : Comment fonctionne la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/hoe-werkt-desinformatie) · [Centre de crise National : Fact-checking](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking)
-
-## Ne pas propager
-
-- **En cas de doute, ne transmettez pas.** Pas même avec « quelqu'un sait si c'est vrai ? » à côté de l'image. Posez la question avec des mots, sans copier le message.
-- Ne mettez pas de noms, d'adresses ou de photos de suspects dans un groupe. Des innocents en ont déjà été victimes.
-- Laissez le réseau libre : les vidéos transférées occupent une place dont les appels d'urgence ont besoin.
-- Si vous avez transmis une erreur, corrigez-la dans le même groupe : « Ce que j'ai envoyé à 14 heures est inexact. Voici ce que dit la commune. » Supprimez l'ancien message.
-- Signalez les faux messages au service dont le nom est usurpé.
-
-**Dans un groupe ou une discussion de quartier :** convenez que chaque message porte une heure et une source, et que 1 ou 2 administrateurs retirent les messages non vérifiés.
-
-Source : [Centre de crise National : S'informer pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [Centre de crise National : Fact-checking](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf)
-
-## Rumeurs fréquentes lors de catastrophes
-
-| Ce que vous entendez | Ce que l'on sait |
-|---|---|
-| « On pille partout. » | La criminalité n'augmente généralement pas après une catastrophe. Beaucoup de signalements de violences dans les refuges après l'ouragan Katrina se sont révélés faux. |
-| « Il y a des morts, donc il y aura une épidémie. » | Les corps de personnes mortes dans une catastrophe ne provoquent généralement pas d'épidémie. Voir [Décès pendant une crise](/fr/app/gids/overlijden-in-een-crisis/). |
-| « Tout le monde fuit et panique. » | La plupart des gens restent raisonnables et s'entraident. |
-| « Les autorités cachent le vrai nombre. » | Dans les premières heures, personne ne connaît le chiffre exact. Des chiffres qui changent sont normaux. |
-| « C'est ce groupe qui est derrière. » | Désigner un coupable avant toute enquête est un trait constant de la désinformation. |
-
-Source : [Natural Hazards Center : sécurité dans les abris publics](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters) · [WHO, PAHO, ICRC, IFRC : Management of Dead Bodies after Disasters](https://extranet.who.int/emt/sites/default/files/DeadBodyManagement_0.pdf) · [OMS : questions sur les défunts après une catastrophe](https://www.who.int/news-room/questions-and-answers/item/emergencies-management-of-dead-bodies) · [Centre de crise National : Qu'est-ce que la mésinformation et la désinformation](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-misinformatie-en-desinformatie)
+Source : [Centre de crise National : S'informer pendant une situation d'urgence](https://centredecrise.be/fr/que-pouvez-vous-faire/informez-vous/linformation-pendant-une-situation-durgence) · [Centre de crise National : Fact-checking](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/factchecking) · [MCF (Suède) : In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/2/664/files/2020/10/DebunkingHandbook2020.pdf) · [Full Fact : reconnaître les images créées par IA](https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/) · [VRT NWS : désinformation par IA](https://www.vrt.be/vrtnws/nl/2026/03/10/turbodesinformatie/)
 
 ## Parler avec quelqu'un qui y croit
 
@@ -172,12 +123,3 @@ Source : [The Debunking Handbook 2020](https://bpb-us-e1.wpmucdn.com/blog.umd.ed
 - Convenez qu'ils ne transmettent pas d'images choquantes et vous les montrent.
 
 Source : [Centre de crise National : Désinformation, que peuvent faire les parents et enseignants](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/desinformatie/wat-kan-je-als-ouder-leerkracht-doen)
-
-## Liste de contrôle
-
-- [ ] Je connais la fréquence de la radio publique et j'ai une radio à piles.
-- [ ] J'attends 10 minutes avant de transmettre un message qui me met en colère ou me fait peur.
-- [ ] Je demande toujours : de qui, où et quand.
-- [ ] Nous avons un mot de famille pour reconnaître un véritable appel.
-- [ ] Dans la rue, il y a 1 endroit pour les informations confirmées.
-- [ ] Je corrige ce que j'ai moi-même transmis par erreur.

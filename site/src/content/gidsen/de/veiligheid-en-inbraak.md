@@ -2,32 +2,32 @@
 titel: "Sicherheit und Einbruch"
 module: samenleven
 volgorde: 2
-kort: "Ihre Wohnung ohne Strom sichern, gemeinsam auf die Nachbarschaft achten, was das Gesetz erlaubt und was nicht, Gewalt vermeiden und entkommen, Betrüger an der Tür und sicher unterwegs."
+kort: "Ihr Haus ohne Alarmanlage und Strom sichern, mit der Straße ein Signal vereinbaren, was Sie tun, wenn jemand im Haus ist, Streit und Gewalt ausweichen, Betrüger an der Tür und sicher unterwegs."
 status: concept
 datum: "2026-12-26"
 bronnen:
+  - naam: "Natural Hazards Center: Sicherheit in öffentlichen Unterkünften"
+    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe: Einbruchsprävention"
     url: "https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf"
   - naam: "BeSafe: sicher wohnen"
     url: "https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf"
-  - naam: "Natural Hazards Center: Sicherheit in öffentlichen Unterkünften"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe: Rundschreiben Nachbarschaftsinformationsnetze"
     url: "https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf"
   - naam: "BeSafe: Faltblatt Nachbarschaftsinformationsnetz"
     url: "https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf"
+  - naam: "VRT NWS: Einbrecher ertappen"
+    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
+  - naam: "VRT NWS: einen Dieb auf frischer Tat ertappen"
+    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
+  - naam: "CISA: einen Konflikt entschärfen"
+    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "Belgisches Strafgesetzbuch, Buch 1 (Staatsblatt)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel"
   - naam: "Gesetz vom 20. Juli 1990 über die Untersuchungshaft (Staatsblatt)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel"
-  - naam: "VRT NWS: einen Dieb auf frischer Tat ertappen"
-    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
-  - naam: "VRT NWS: Einbrecher ertappen"
-    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
   - naam: "FÖD Justiz: verbotene Waffen"
     url: "https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden"
-  - naam: "CISA: einen Konflikt entschärfen"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "BeSafe: Trickdiebstahl"
     url: "https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf"
   - naam: "ICRC: Staying alive"
@@ -37,6 +37,8 @@ origineel_datum: "2026-12-26"
 ---
 
 Nach Katastrophen gibt es oft Gerüchte über Plünderungen. Die Forschung zeigt, dass die Kriminalität dann meist nicht zunimmt und die Menschen einander vor allem helfen. Trotzdem ist es klug, Ihre Wohnung gut zu verschließen, besonders wenn Alarmanlage, Beleuchtung und Telefon nicht funktionieren. Die Regel in diesem Ratgeber: **vorbeugen, vermeiden, melden**. Sachen sind ersetzbar, Sie nicht.
+
+Quelle: [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Ihre Wohnung ohne Strom sichern
 
@@ -49,7 +51,7 @@ Einem Einbrecher genügt 1 Schwachstelle, und er gibt oft auf, wenn es zu lange 
 - Legen Sie keinen Schlüssel unter die Matte oder in einen Blumentopf. Geben Sie einen Ersatzschlüssel einem Nachbarn, dem Sie vertrauen.
 - Räumen Sie Leitern, Mülltonnen und Werkzeug weg. Sie dienen als Aufstieg oder Brecheisen.
 - Bewahren Sie Geld, Schmuck, Notvorrat und Brennstoff außer Sicht auf. Sprechen Sie auch nicht darüber.
-- Zeigen Sie nicht, dass Sie weg sind: Lassen Sie einen Nachbarn den Briefkasten leeren und die Vorhänge bewegen. Veröffentlichen Sie kein Abreisedatum in sozialen Medien.
+- Lassen Sie nicht erkennen, dass Sie weg sind: Bitten Sie einen Nachbarn, den Briefkasten zu leeren und die Vorhänge zu bewegen.
 
 **Gut: stabile Verriegelung**
 
@@ -68,8 +70,6 @@ Einem Einbrecher genügt 1 Schwachstelle, und er gibt oft auf, wenn es zu lange 
 
 **Beleuchtung.** Lampen mit kleinem Solarpanel und Sensor funktionieren ohne Netz. Schalten Sie abends eine kleine LED-Lampe ein und schließen Sie die Vorhänge, dann sieht niemand, was Sie im Haus haben.
 
-Eine Fachberatung für Diebstahlprävention der Gemeinde oder Polizei sieht sich Ihre Wohnung kostenlos an. Fragen Sie in ruhigen Zeiten danach.
-
 Quelle: [BeSafe: Einbruchsprävention](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe: sicher wohnen](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Gemeinsam auf die Nachbarschaft achten
@@ -86,37 +86,19 @@ Nachbarn, die einander kennen, sind die beste Sicherung, wenn das Telefon nicht 
 
 - Keine Patrouillen, keine Straßensperren, niemanden anhalten, um Papiere zu verlangen. Das ist Aufgabe der Polizei.
 - Keine Waffen oder Gegenstände, die als solche dienen sollen.
-- Keine erkennbaren Fotos oder Kennzeichen von „Verdächtigen“ verbreiten. Geben Sie sie der Polizei.
+- Keine Namen oder Fotos von „Verdächtigen“ am Schwarzen Brett. Geben Sie sie der Polizei.
 - Niemanden als verdächtig behandeln, weil er anders aussieht oder nicht aus dem Viertel ist. Notieren Sie Verhalten, keine Herkunft.
 
-Ein Nachbarschaftsnetzwerk (BIN) arbeitet so mit der lokalen Polizei zusammen: sehen, die Polizei anrufen und erst danach die Nachbarn informieren. Mehr über die Zusammenarbeit steht in [Nachbarschaftshilfe organisieren](/de/app/gids/buurthulp-organiseren/).
+Mehr zur Zusammenarbeit steht in [Nachbarschaftshilfe organisieren](/de/app/gids/buurthulp-organiseren/).
 
 Quelle: [BeSafe: Rundschreiben Nachbarschaftsinformationsnetze](https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf) · [BeSafe: Faltblatt Nachbarschaftsinformationsnetz](https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf) · [Natural Hazards Center: Sicherheit in öffentlichen Unterkünften](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
-
-## Was das Gesetz erlaubt
-
-Hier geht es um belgisches Recht. Es ändert sich nicht, weil der Strom weg ist.
-
-| Situation | Erlaubt | Nicht erlaubt |
-|---|---|---|
-| Sie sehen, wie jemand eine Straftat begeht | die Polizei rufen, Lärm machen, die Person kurz festhalten, bis die Polizei da ist, wenn das gefahrlos möglich ist | einsperren, bestrafen, verhören oder durchsuchen |
-| Sie hören später, wer es war | Anzeige erstatten | die Person selbst holen |
-| Sie werden angegriffen oder sehen, wie jemand angegriffen wird | sich mit dem verteidigen, was nötig ist, um den Angriff zu beenden, wenn es nicht anders geht | weitermachen, wenn der Angriff vorbei ist |
-| Jemand nimmt Ihre Sachen und läuft weg | rufen, einprägen, melden | ihn verfolgen und schlagen |
-
-- **Auf frischer Tat.** Wer jemanden festhält, der auf frischer Tat ertappt wurde, muss das sofort der Polizei melden. Festhalten ist nur bei dem erlaubt, was Sie selbst geschehen sehen, nicht bei kleinen Verstößen, und Gewalt ist grundsätzlich nicht erlaubt.
-- **Notwehr.** Sie gilt nur bei einem rechtswidrigen, schweren Angriff auf eine Person, der gerade stattfindet, den Sie nicht anders vermeiden können, und wenn Ihre Reaktion verhältnismäßig ist. Es geht um Menschen, nicht um Sachen. Ein Gericht beurteilt das im Nachhinein.
-- **Selbstjustiz** ist verboten.
-- **Verbotene Waffen.** Pfefferspray, Elektroschockgeräte, Schlagstöcke, Schlagringe, Butterfly- und Springmesser sind in Belgien verboten, auch zur Selbstverteidigung. Ein gewöhnlicher Gegenstand, den Sie mitnehmen, um jemanden zu verletzen, gilt ebenfalls als verbotene Waffe.
-
-Quelle: [Belgisches Strafgesetzbuch, Buch 1 (Staatsblatt)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Gesetz vom 20. Juli 1990 über die Untersuchungshaft (Staatsblatt)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS: einen Dieb auf frischer Tat ertappen](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS: Einbrecher ertappen](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [FÖD Justiz: verbotene Waffen](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## Es ist jemand im Haus
 
 1. **Gehen Sie nicht suchen.** Machen Sie bemerkbar, dass jemand da ist: Licht an, rufen, eine Tür zuschlagen. Die meisten Einbrecher fliehen dann.
 2. **Lassen Sie den Weg nach draußen frei.** Wer sich eingesperrt fühlt, wird gefährlich.
 3. **Bringen Sie alle zusammen** in ein abschließbares Zimmer, oder gehen Sie hinaus zu einem Nachbarn, wenn der Weg frei ist.
-4. **Rufen Sie 112 an**, oder pfeifen oder rufen Sie den Nachbarn. Flüstern Sie, wenn nötig, und nennen Sie zuerst Ihre Adresse.
+4. **Holen Sie Hilfe:** Pfeifen oder rufen Sie zu den Nachbarn, mit dem vereinbarten Signal. Funktioniert das Telefon, rufen Sie 101 (Polizei) an und nennen Sie zuerst Ihre Adresse.
 5. **Stehen Sie sich gegenüber:** Halten Sie Abstand, zeigen Sie Ihre Hände, sagen Sie ruhig, dass die Person gehen kann. Geben Sie, was verlangt wird.
 6. **Nicht verfolgen.** Merken Sie sich Merkmale und Richtung.
 7. **Berühren Sie danach nichts**, bis die Polizei da war. Gelingt das tagelang nicht, machen Sie Fotos und eine Liste und reparieren Sie das Schloss.
@@ -142,9 +124,20 @@ Knappheit, Müdigkeit und Angst machen Menschen schneller wütend, auch in einer
 
 **Gehen Sie weg**, sobald Ihr Gefühl sagt, dass es schiefgeht, bei einer Waffe, bei Trunkenheit oder bei einer Gruppe. Lassen Sie zurück, was Sie tragen. Gehen Sie zu Licht und Menschen, nicht in eine Sackgasse. Suchen Sie danach Hilfe und melden Sie es.
 
-Bei Gewalt zu Hause: Eine Krise ist keine Entschuldigung. Vereinbaren Sie mit einem Nachbarn oder Freund ein Codewort, das „Hol Hilfe“ bedeutet, halten Sie Papiere und eine Tasche außerhalb der Wohnung bereit und rufen Sie bei unmittelbarer Gefahr 112 an. Hilfsnummern stehen unter Notrufnummern in der App.
+Bei Gewalt zu Hause: Eine Krise ist keine Entschuldigung. Vereinbaren Sie mit einem Nachbarn oder Freund ein Codewort, das „hol Hilfe“ bedeutet, halten Sie Papiere und eine Tasche außer Haus bereit und gehen Sie bei unmittelbarer Gefahr weg. Funktioniert das Telefon, rufen Sie 101 (Polizei) an. Hilfsangebote stehen bei [Notrufnummern](/de/app/noodnummers/).
 
 Quelle: [CISA: einen Konflikt entschärfen](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
+
+## Was Sie dürfen und was nicht
+
+Das Gesetz ändert sich nicht, weil der Strom weg ist.
+
+- **Jemanden kurz festhalten** dürfen Sie nur, wenn Sie selbst sehen, wie er eine Straftat begeht, und es ohne Gefahr möglich ist. Verständigen Sie sofort die Polizei. Einsperren, verhören, durchsuchen oder bestrafen ist nicht erlaubt.
+- **Sich verteidigen** dürfen Sie, wenn Sie oder jemand anderes jetzt angegriffen werden, wenn Sie nicht wegkönnen, und nicht härter als nötig. Hört der Angriff auf, hören auch Sie auf. Es geht um Menschen, nicht um Sachen.
+- **Verfolgen, schlagen oder zurückholen,** was gestohlen wurde, ist nicht erlaubt. Merken Sie es sich, notieren und melden Sie es.
+- **Pfefferspray, Elektroschocker, Schlagstöcke, Schlagringe, Butterfly- und Springmesser** sind in Belgien verboten, auch zur Selbstverteidigung. Ein gewöhnlicher Gegenstand, den Sie mitnehmen, um jemanden zu verletzen, gilt ebenfalls als verbotene Waffe.
+
+Quelle: [Belgisches Strafgesetzbuch, Buch 1 (Staatsblatt)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Gesetz vom 20. Juli 1990 über die Untersuchungshaft (Staatsblatt)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS: einen Dieb auf frischer Tat ertappen](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS: Einbrecher ertappen](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [FÖD Justiz: verbotene Waffen](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## Betrüger an der Tür
 
@@ -189,3 +182,5 @@ Quelle: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_0
 - [ ] Alle im Haus wissen: nicht suchen, Lärm machen, hinaus oder einschließen, Hilfe holen.
 - [ ] Wer klingelt, zeigt zuerst einen Dienstausweis.
 - [ ] In Haus oder Auto liegt keine verbotene Waffe.
+
+Quelle: [BeSafe: Einbruchsprävention](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe: sicher wohnen](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [BeSafe: Trickdiebstahl](https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf)

@@ -1,0 +1,111 @@
+{
+  "code": "IS",
+  "naam": {
+    "nl": "IJsland",
+    "fr": "Islande",
+    "de": "Island",
+    "en": "Iceland"
+  },
+  "talen": [
+    "is"
+  ],
+  "bbox": [
+    -24.6,
+    63.3,
+    -13.4,
+    66.6
+  ],
+  "centrum": [
+    -18.6,
+    64.9
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Alle noodgevallen: politie, ambulance, brandweer, reddingsdienst. Bellen, sms, app of chat.",
+      "dringend": true,
+      "bron": "https://www.112.is/en"
+    },
+    {
+      "nummer": "543 2222",
+      "wat": "Antigifcentrum van het Landspítali-ziekenhuis, dag en nacht",
+      "dringend": false,
+      "bron": "https://island.is/en/accidents-and-emergencies"
+    },
+    {
+      "nummer": "1700",
+      "wat": "Medisch advies en gezondheidsinformatie: bel voor je naar een gezondheidscentrum gaat",
+      "dringend": false,
+      "bron": "https://island.is/en/life-events/getting-sick"
+    },
+    {
+      "nummer": "1717",
+      "wat": "Hulplijn van het Rode Kruis bij psychische nood, ook voor kinderen, dag en nacht",
+      "dringend": false,
+      "bron": "https://island.is/en/accidents-and-emergencies"
+    },
+    {
+      "nummer": "1799",
+      "wat": "Píeta: hulplijn bij zelfmoordgedachten, dag en nacht",
+      "dringend": false,
+      "bron": "https://pieta.is/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sms-waarschuwing van 112",
+      "soort": "alarmering op de telefoon",
+      "wat": "De civiele bescherming stuurt sms-berichten naar telefoons in het bedreigde gebied. Niet elk toestel krijgt ze: ongeveer 9-10% komt niet goed aan.",
+      "voorbereiden": "Je hoeft niets te installeren. Volg ook radio en tv.",
+      "url": "https://www.almannavarnir.is/112-alert-system/",
+      "bron": "https://www.almannavarnir.is/112-alert-system/"
+    },
+    {
+      "naam": "112 Iceland app",
+      "soort": "app",
+      "wat": "Stuurt bij een noodoproep je positie door; handig als je moeilijk kunt praten.",
+      "voorbereiden": "Zet de app vooraf op je telefoon.",
+      "url": "https://www.112.is/en",
+      "bron": "https://www.112.is/en"
+    },
+    {
+      "naam": "Verum viðbúin",
+      "soort": "officiële website",
+      "wat": "Gids van de civiele bescherming over voorbereiden, in het IJslands, Engels en Pools.",
+      "voorbereiden": "Druk het boekje af en bewaar het thuis.",
+      "url": "https://verumvidbuin.is/",
+      "bron": "https://verumvidbuin.is/"
+    },
+    {
+      "naam": "RÚV Rás 2",
+      "soort": "radio en tv",
+      "wat": "De noodzender van de publieke omroep: hier komen in een crisis de berichten van de overheid.",
+      "voorbereiden": "Houd een radio op batterijen klaar en zoek vooraf de frequentie van Rás 2 bij jou.",
+      "url": "https://verumvidbuin.is/wp-content/uploads/2026/11/beprepared_english_01-1.pdf",
+      "bron": "https://verumvidbuin.is/wp-content/uploads/2026/11/beprepared_english_01-1.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Neem jodiumtabletten alleen als de gezondheidsdienst het zegt. Zelf jodium kopen is niet nodig.",
+    "bron": "https://island.is/s/landlaeknir/frett/ekki-astaeda-fyrir-heimili-a-islandi-ad-eiga-jodtoeflur-vegna-astandsins-i-ukrainu",
+    "uitbreidingszone_km": null,
+    "opmerking": "IJsland heeft geen kerncentrales of kernreactoren. Volgens de stralingsdienst is het zeer onwaarschijnlijk dat een kernongeval ver weg hier schuilen, evacuatie of jodium nodig maakt.",
+    "coordinaten_status": "geen locaties",
+    "sites": [],
+    "zones_bron": "https://www.iaea.org/sites/default/files/21/07/national_report_of_iceland_for_the_8th_review_meeting.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Blijf bij storm, vervuiling of ander gevaar binnen en volg de media; ga pas naar buiten als gezegd is dat het veilig is. Bij een ramp openen opvangcentra, meestal in scholen. Waar ze zijn staat op de site van het Rode Kruis: spreek vooraf een ontmoetingsplek af.",
+    "bron": "https://verumvidbuin.is/wp-content/uploads/2026/11/beprepared_english_01-1.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen aantal liters genoemd: genoeg drink- en kookwater voor het hele huishouden voor minstens 3 dagen",
+    "water_status": "Geen officiële hoeveelheid in liters",
+    "advies_uren": 72,
+    "advies_bron": "https://verumvidbuin.is/wp-content/uploads/2026/11/beprepared_english_01-1.pdf"
+  }
+}

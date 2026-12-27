@@ -1,0 +1,173 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général (aussi sans parler, via l’application Alarm112)",
+      "999": "Ambulance",
+      "998": "Pompiers",
+      "997": "Police",
+      "987": "Centre de crise de la voïvodie (région)",
+      "800 190 590": "Ligne d’information des patients de la caisse NFZ : où trouver des soins",
+      "116 123": "Ligne d’écoute pour adultes en détresse psychique ; aussi 800 70 22 22",
+      "116 111": "Ligne d’aide pour enfants et adolescents"
+    },
+    "kanalen": {
+      "Alert RCB": {
+        "soort": "alerte sur le téléphone",
+        "wat": "SMS du Centre gouvernemental de sécurité (RCB) aux téléphones dans la zone menacée.",
+        "voorbereiden": "Gardez votre téléphone chargé et lisez ces messages tout de suite. Aucune inscription nécessaire."
+      },
+      "RSO (Regionalny System Ostrzegania)": {
+        "soort": "application",
+        "wat": "Système régional d’alerte des autorités.",
+        "voorbereiden": "Installez l’application RSO et choisissez votre région."
+      },
+      "Poradnik bezpieczeństwa": {
+        "soort": "site officiel",
+        "wat": "Guide officiel de sécurité, aussi en anglais et en ukrainien. Le livret a été envoyé à chaque foyer.",
+        "voorbereiden": "Gardez le livret papier ou téléchargez le pdf sur poradnikbezpieczenstwa.gov.pl."
+      },
+      "Polskie Radio en Telewizja Polska": {
+        "naam": "Polskie Radio et Telewizja Polska",
+        "soort": "radio et télévision",
+        "wat": "L’audiovisuel public et les stations régionales de Polskie Radio sont des sources fiables.",
+        "voorbereiden": "Gardez une radio à piles ou à manivelle et notez la fréquence de votre station régionale."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte : son modulé pendant 3 minutes. Fin d’alerte : son continu pendant 3 minutes. En cas d’alerte, allumez la radio ou la télévision.",
+        "voorbereiden": "Retenez la différence. Les exercices sont annoncés à l’avance."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Prévenez les personnes dans la zone de danger et quittez-la. Si vous restez à l’intérieur : fermez et calfeutrez fenêtres, ventilation et trappes des poêles, coupez la climatisation. En cas de contamination radioactive, prévoyez au moins quelques jours à l’intérieur. En rentrant, retirez les vêtements contaminés et lavez-vous. Suivez la radio, la télévision et les messages officiels.",
+      "opmerking": "La Pologne n’a pas de centrale nucléaire en service, mais le réacteur de recherche MARIA à Świerk, près de Varsovie. Aucune centrale étrangère à moins d’environ 100 km de la frontière.",
+      "coordinaten_status": "d’après Wikipedia (27-12-2026)",
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "Au signal d’alerte, rejoignez votre abri avec votre sac d’évacuation ; pas d’ascenseur. Les abris portent un signe spécial ; la commune ou les pompiers (aussi volontaires) savent où ils sont. Si vous ne pouvez pas y aller : restez chez vous, loin des fenêtres, près des murs porteurs, dans une pièce centrale. Dehors : cave, parking souterrain, tunnel ou passage souterrain."
+    },
+    "voorraad": {
+      "water_bron": "Poradnik bezpieczeństwa : au moins 3 litres d’eau par personne et par jour et des réserves pour au moins 3 jours",
+      "water_status": "valeur officielle"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf (auch ohne Sprechen über die App Alarm112)",
+      "999": "Rettungsdienst",
+      "998": "Feuerwehr",
+      "997": "Polizei",
+      "987": "Krisenzentrale der Woiwodschaft (Region)",
+      "800 190 590": "Patienteninformation der Krankenkasse NFZ: wo es medizinische Hilfe gibt",
+      "116 123": "Sorgentelefon für Erwachsene in seelischer Not; auch 800 70 22 22",
+      "116 111": "Hilfetelefon für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "Alert RCB": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "SMS des Regierungszentrums für Sicherheit (RCB) an Telefone im betroffenen Gebiet.",
+        "voorbereiden": "Halten Sie Ihr Telefon geladen und lesen Sie solche Nachrichten sofort. Keine Anmeldung nötig."
+      },
+      "RSO (Regionalny System Ostrzegania)": {
+        "soort": "App",
+        "wat": "Regionales Warnsystem der Behörden.",
+        "voorbereiden": "Installieren Sie die App RSO und wählen Sie Ihre Region."
+      },
+      "Poradnik bezpieczeństwa": {
+        "soort": "offizielle Website",
+        "wat": "Offizieller Sicherheitsratgeber, auch auf Englisch und Ukrainisch. Das Heft ging an jeden Haushalt.",
+        "voorbereiden": "Bewahren Sie das Heft auf oder laden Sie die PDF auf poradnikbezpieczenstwa.gov.pl herunter."
+      },
+      "Polskie Radio en Telewizja Polska": {
+        "naam": "Polskie Radio und Telewizja Polska",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk und die Regionalsender von Polskie Radio gelten als verlässliche Quelle.",
+        "voorbereiden": "Halten Sie ein Batterie- oder Kurbelradio bereit und notieren Sie die Frequenz Ihres Regionalsenders."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Alarm: 3 Minuten auf- und abschwellender Ton. Entwarnung: 3 Minuten gleichbleibender Ton. Bei Alarm Radio oder Fernsehen einschalten.",
+        "voorbereiden": "Merken Sie sich den Unterschied. Übungen werden vorher angekündigt."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Warnen Sie Menschen in der Gefahrenzone und verlassen Sie diese. Wenn Sie drinnen bleiben: Fenster, Lüftung und Ofenklappen schließen und abdichten, Klimaanlage aus. Bei radioaktiver Belastung mit mindestens einigen Tagen im Haus rechnen. Nach dem Hereinkommen belastete Kleidung ausziehen und sich waschen. Radio, Fernsehen und amtliche Meldungen verfolgen.",
+      "opmerking": "Polen hat kein Kernkraftwerk in Betrieb, aber den Forschungsreaktor MARIA in Świerk bei Warschau. Kein ausländisches Kraftwerk liegt näher als etwa 100 km an der Grenze.",
+      "coordinaten_status": "aus Wikipedia (27-12-2026)",
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei Alarm auf Ihrem Weg zum Schutzraum gehen und den Notfallrucksack mitnehmen; keinen Aufzug benutzen. Schutzräume sind besonders gekennzeichnet; Gemeinde oder (freiwillige) Feuerwehr wissen, wo sie sind. Wenn Sie nicht hinkönnen: zu Hause bleiben, weg von Fenstern, an tragenden Wänden in einem innenliegenden Raum. Unterwegs: Keller, Tiefgarage, Tunnel oder Unterführung."
+    },
+    "voorraad": {
+      "water_bron": "Poradnik bezpieczeństwa: mindestens 3 Liter Wasser pro Person und Tag und Vorräte für mindestens 3 Tage",
+      "water_status": "offizieller Wert"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number (also without speaking, via the Alarm112 app)",
+      "999": "Ambulance",
+      "998": "Fire brigade",
+      "997": "Police",
+      "987": "Voivodeship (regional) emergency dispatch centre",
+      "800 190 590": "NFZ patient information line: where to find medical care",
+      "116 123": "Helpline for adults in mental distress; also 800 70 22 22",
+      "116 111": "Helpline for children and young people"
+    },
+    "kanalen": {
+      "Alert RCB": {
+        "soort": "alerts on your phone",
+        "wat": "Text message from the Government Centre for Security (RCB) to phones in the threatened area.",
+        "voorbereiden": "Keep your phone charged and read such messages at once. No registration needed."
+      },
+      "RSO (Regionalny System Ostrzegania)": {
+        "soort": "app",
+        "wat": "The authorities’ regional warning system.",
+        "voorbereiden": "Install the RSO app and choose your region."
+      },
+      "Poradnik bezpieczeństwa": {
+        "soort": "official website",
+        "wat": "The official safety handbook, also in English and Ukrainian. The booklet was sent to every household.",
+        "voorbereiden": "Keep the printed booklet or download the PDF from poradnikbezpieczenstwa.gov.pl."
+      },
+      "Polskie Radio en Telewizja Polska": {
+        "naam": "Polskie Radio and Telewizja Polska",
+        "soort": "radio and TV",
+        "wat": "The public broadcaster and Polskie Radio’s regional stations are trusted sources.",
+        "voorbereiden": "Keep a battery or wind-up radio and note the frequency of your regional station."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Alarm: a modulated tone for 3 minutes. All clear: a steady tone for 3 minutes. On an alarm, switch on radio or TV.",
+        "voorbereiden": "Remember the difference. Exercises are announced in advance."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Alert people in the danger zone and leave it. If you stay indoors: close and seal windows, ventilation and stove flaps, switch off air conditioning. With radioactive contamination, be ready to stay inside for at least a few days. After coming in, remove contaminated clothes and wash. Follow radio, TV and official messages.",
+      "opmerking": "Poland has no operating nuclear power plant, but it has the MARIA research reactor in Świerk near Warsaw. No foreign plant is within about 100 km of the border.",
+      "coordinaten_status": "from Wikipedia (27-12-2026)",
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      }
+    },
+    "schuilen": {
+      "advies": "On an alarm signal, take your route to the shelter with your evacuation bag; no lift. Shelters have a special sign; your commune office or the (volunteer) fire service knows where they are. If you cannot go: stay at home, away from windows, by load-bearing walls in a central room. Away from home: basement, underground garage, tunnel or underpass."
+    },
+    "voorraad": {
+      "water_bron": "Safety Handbook: at least 3 litres of water per person per day and supplies for at least 3 days",
+      "water_status": "official value"
+    }
+  }
+}

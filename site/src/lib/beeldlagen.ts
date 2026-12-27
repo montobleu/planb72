@@ -76,7 +76,7 @@ class Bronnen {
 type Opties = {
   pakketten: Kaartpakket[];
   lokaal: Map<string, File | 'cache'>;
-  /** Id's van de vectorpakketten in de stijl; verandert mee met lib/straatniveau.ts. */
+  /** Id's van de vectorbronnen van de basiskaart (lib/kaartbron.ts). */
   aanwezig: Set<string>;
   taal: string;
   licht: boolean;
@@ -88,7 +88,7 @@ type Opties = {
 /**
  * Lege lagen die de volgorde vastleggen; achteraan in de basisstijl zetten. Van onder naar boven:
  * basiskaart, satelliet, hoogtekleuren, schaduw, wegen op het beeld, hoogtelijnen, namen, eigen lagen.
- * Elke laag komt vlak onder zijn anker. De basiskaart eindigt onder anker-beeld (lib/straatniveau.ts).
+ * Elke laag komt vlak onder zijn anker. De basiskaart eindigt onder anker-beeld.
  */
 const ANKERS = ['anker-beeld', 'anker-satelliet', 'anker-kleuren', 'anker-schaduw', 'anker-wegen', 'anker-lijnen', 'anker-namen'] as const;
 type Anker = (typeof ANKERS)[number];
@@ -320,11 +320,6 @@ export function maakBeeldlagen(kaart: maplibregl.Map, o: Opties) {
       gekozen = { ...gekozen, ...nieuw };
       pasToe();
       return volgBeeld();
-    },
-    /** lib/straatniveau.ts voegde een pakket toe of haalde er een weg. */
-    basisGewijzigd(id: string, erbijGekomen: boolean) {
-      if (!erbijGekomen) vectorlagen.delete(id);
-      if (stand.modus !== 'kaart' || stand.relief || stand.kleuren || stand.lijnen) zetNamen();
     },
     omgeving,
     heeft: { satelliet: o.pakketten.some((p) => p.groep === 'satelliet'), hoogte: o.pakketten.some((p) => p.groep === 'hoogte') },

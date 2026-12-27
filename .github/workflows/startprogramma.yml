@@ -1,0 +1,77 @@
+name: Startprogramma
+
+# Bouwt de startprogramma's en start ze echt op Windows, macOS, Linux en (nagebootst) 32-bits
+# Raspberry Pi, met de startbestanden die een gebruiker aanklikt. Publiceert niets.
+
+on:
+  push:
+    paths: ["launcher/**", ".github/workflows/startprogramma.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: startprogramma-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bouwen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-go@v7.1.0
+        with:
+          go-version-file: launcher/go.mod
+          cache: false
+      - run: go vet ./... && go test ./...
+        working-directory: launcher
+      - run: ./build.sh
+        working-directory: launcher
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: startprogrammas
+          path: launcher/dist
+          retention-days: 7
+
+  proef:
+    needs: bouwen
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { systeem: windows-latest, start: start-windows.bat }
+          - { systeem: windows-11-arm, start: start-windows.bat }
+          - { systeem: macos-latest, start: start-mac.command }
+          - { systeem: ubuntu-latest, start: start-linux.sh }
+          - { systeem: ubuntu-24.04-arm, start: start-linux.sh }
+    runs-on: ${{ matrix.systeem }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: startprogrammas
+          path: launcher/dist
+      - run: ./launcher/proef.sh ${{ matrix.start }}
+        shell: bash
+
+  raspberry:
+    # 32-bits Raspberry Pi OS: ARMv6 (eerste modellen en Zero) en ARMv7, nagebootst met QEMU.
+    needs: bouwen
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [linux/arm/v6, linux/arm/v7]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: startprogrammas
+          path: launcher/dist
+      - uses: docker/setup-qemu-action@v4.4.0
+      - run: >
+          docker run --rm --platform ${{ matrix.platform }} -v "$PWD/launcher:/launcher" alpine:3
+          sh -c 'apk add -q bash curl coreutils && /launcher/proef.sh start-linux.sh'

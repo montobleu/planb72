@@ -1,7 +1,7 @@
 ---
 titel: Diarrhée, vomissements et déshydratation
 volgorde: 23
-kort: "Faites boire souvent le malade, par petites quantités. En cas de pertes importantes, donnez une SRO en sachet, ou une solution maison avec 1 litre d'eau potable, une demi-cuillère à café de sel et 6 cuillères à café de sucre. Somnolent, confus ou difficile à réveiller - appelez le 112 ou faites chercher de l'aide."
+kort: "Faites boire souvent par petites gorgées. SRO maison : 1 litre d'eau potable, une demi-cuillère à café de sel et 6 cuillères à café de sucre, bien dissous."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -23,6 +23,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "Hesperian : Some Very Common Sicknesses"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf
+  - naam: "Hesperian : How to Take Care of a Sick Person"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -48,7 +52,6 @@ La diarrhée, ce sont des selles molles ou liquides 3 fois par jour ou plus. La 
 **Déshydratation grave :** personne somnolente, confuse ou difficile à réveiller, qui n'arrive plus à boire, n'urine plus depuis des heures, pli de peau qui met 2 secondes ou plus à s'effacer.
 
 Source : [Gezondheid en Wetenschap : Diarrhée grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap : Déshydratation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO : Diarrhoeal disease](https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [MSF : WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html)
-
 
 ## Que faire
 
@@ -83,7 +86,7 @@ Source : [Gezondheid en Wetenschap : Diarrhée grave](https://www.gezondheidenwe
 La SRO (solution de réhydratation orale) est une solution de sels et de sucre qui aide le corps à mieux absorber l'eau.
 
 1. Lavez-vous les mains et utilisez une bouteille ou une cruche propre.
-2. Prenez de l'eau potable. Si vous doutez de l'eau, faites-la d'abord bouillir et laissez-la refroidir (voir le guide Eau potable).
+2. Prenez de l'eau potable. Si vous doutez de l'eau, faites-la d'abord bouillir et laissez-la refroidir (voir [Eau potable : stocker, trouver et purifier](/fr/app/gids/water/)).
 3. **Avec un sachet :** dissolvez tout le sachet dans la quantité d'eau indiquée sur l'emballage.
 4. **Sans sachet :** mélangez dans 1 litre d'eau une demi-cuillère à café de sel et 6 cuillères à café de sucre. Utilisez des cuillères rases et remuez jusqu'à ce que tout soit dissous.
 5. Couvrez-la et n'en préparez pas plus que ce que vous buvez le jour même.
@@ -92,24 +95,44 @@ Mesurez précisément. Trop de sel est dangereux pour un enfant et trop de sucre
 
 Source : [Gezondheid en Wetenschap : Diarrhée grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap : Vomissements](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [Gezondheid en Wetenschap : Déshydratation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [WHO : Oral rehydration solution](https://applications.emro.who.int/docs/WHOEMCSR594E-eng.pdf) · [MSF : WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Si les secours tardent à arriver
 
 - Notez combien le malade boit, combien de fois il vomit ou a la diarrhée et quand il urine. Uriner régulièrement et clair est bon signe.
 - Donnez la SRO jusqu'à la fin de la diarrhée. Vérifiez chaque heure si les signes de déshydratation diminuent.
+- Donnez des gorgées toutes les 5 minutes, jour et nuit, jusqu'à ce que le malade urine à nouveau normalement. Un adulte de grande taille a besoin de 3 litres ou plus par jour.
+- Laissez le malade recommencer à manger dès qu'il en a envie : de petites portions, plusieurs fois par jour. Manger aide à guérir plus vite.
 - Si les paupières d'un enfant gonflent, arrêtez la SRO et donnez le sein ou de l'eau jusqu'à ce que le gonflement ait disparu.
 - Ne faites boire une personne somnolente que si elle avale bien. Couchez-la sur le côté.
-- Isolez le malade, donnez-lui ses propres toilettes ou son propre seau et ne le laissez pas cuisiner pour les autres. Comment faire sans eau du robinet, vous le lisez dans le guide Hygiène et sanitaires.
+- Isolez le malade, donnez-lui ses propres toilettes ou son propre seau et ne le laissez pas cuisiner pour les autres. Voir [Hygiène et sanitaires sans eau du robinet](/fr/app/gids/hygiene-en-sanitair/).
 - Si plusieurs personnes tombent malades en même temps, pensez à de l'eau ou à de la nourriture contaminée.
 
-Source : [MSF : WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap : Déshydratation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+### Un enfant avec des signes de déshydratation : les 4 premières heures
 
+Donnez la quantité ci-dessous par petites quantités, répartie sur 4 heures. Donnez en plus la SRO après chaque selle liquide, et continuez l'allaitement.
+
+| Poids de l'enfant | SRO en 4 heures |
+|---|---|
+| moins de 6 kg | 200 à 400 ml |
+| 6 à 10 kg | 400 à 700 ml |
+| 10 à 12 kg | 700 à 900 ml |
+| 12 à 19 kg | 900 à 1400 ml |
+| 19 à 30 kg | 1400 à 2200 ml |
+
+Réévaluez après 4 heures. Si les signes ont disparu, continuez avec la SRO après chaque selle liquide et donnez à manger toutes les 3 à 4 heures. S'ils sont encore là, recommencez les 4 heures et cherchez une aide médicale.
+
+**Transportez vous-même le malade vers une aide médicale s'il :**
+
+- n'a pas uriné depuis 12 heures ;
+- ne peut rien boire ou vomit tout pendant une journée ; pour un bébé, n'attendez que quelques heures ;
+- devient somnolent ou confus, ou a un pouls rapide et faible et une respiration rapide et profonde.
+
+Source : [MSF : WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [Gezondheid en Wetenschap : Déshydratation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Hesperian : Some Very Common Sicknesses](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_13.pdf) · [Hesperian : How to Take Care of a Sick Person](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_04.pdf)
 
 ## Appelez le 112 si
 
 - le malade est somnolent, confus, difficile à réveiller ou inconscient ;
 - il ne peut plus boire ;
-- il présente des signes de choc (voir le sujet 6).
+- il présente des signes de choc (voir [État de choc](/fr/app/eerste-hulp/06-shock/)).
 
 Consultez un médecin en cas de :
 
@@ -122,12 +145,10 @@ Consultez un médecin en cas de :
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Dites à la personne qui va chercher de l'aide depuis quand le malade vomit ou a la diarrhée et quand il a uriné pour la dernière fois.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Déshydratation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-uitdroging) · [Gezondheid en Wetenschap : Diarrhée grave](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [Gezondheid en Wetenschap : Vomissements](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-braken) · [MSF : WHO rehydration plan](https://medicalguidelines.msf.org/en/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

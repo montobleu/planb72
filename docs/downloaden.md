@@ -6,19 +6,24 @@ de apps voor iOS en Android. Overal dezelfde vragen, altijd met het eigen land a
 
 ## Wat de gebruiker kiest
 
-1. **Mijn land.** Eerder gekozen land (Instellingen), anders afgeleid uit de taal van het toestel
-   (`nl-BE` → België), anders uit de taal van de pagina. Een geraden land wordt nagevraagd.
-2. **Welke landen.** Vier voorstellen:
+1. **Mijn land.** Eerder gekozen land (Instellingen), anders afgeleid uit de tijdzone
+   (`Europe/Brussels` → België, `lib/tijdzones.ts`), dan uit de taal van het toestel. Een geraden land
+   wordt nagevraagd.
+2. **Welke landen.** Vijf voorstellen:
    - *Alleen mijn land*
    - *Mijn land en buurlanden* (landgrenzen in `pipeline/catalogus.py`, `BUREN`)
-   - *Kies landen* (zelf aanvinken)
-   - *Alles*: alle landen op straatniveau, met routes, uitgebreid Europa en alle talen
+   - *Kies landen* (zelf aanvinken, met een zoekveld; landen die aan Europa grenzen staan apart)
+   - *Heel Europa*: alle landen op standaarddetail, met kaartlagen
+   - *Alles*: alle landen op straatniveau, met routes, satelliet, hoogte, alle talen en de volledige Wikipedia
 3. **Per land**: detailniveau *overzicht*, *standaard* of *straatniveau*, en aan of uit:
    *kaartlagen* (ziekenhuizen, politie, AED, schuilplekken, nucleaire zones …), *routes en zoeken*,
    *satellietbeeld* en *hoogte* (waar beschikbaar, zie `satelliet.md`). Standaard: eigen land *standaard* met
    lagen en routes, andere landen *overzicht* met lagen. Satelliet en hoogte staan alleen bij *Alles* vanzelf aan.
 4. **Extra**: het uitgebreide overzicht van Europa.
-5. **Talen** van de app. De teksten zitten in de app zelf; niet gekozen talen blijven niet op het toestel.
+5. **Wikipedia**: geen, kort (inleidingen), uitgebreid (belangrijkste artikelen) of volledig (alle artikelen,
+   zonder foto's), per taal. Bestanden boven 8 GB (`extern` in de catalogus) kan een browser niet bewaren;
+   daar komt de uitgebreide versie (`voorBrowser`). Het startprogramma haalt ze wel, rechtstreeks bij Kiwix.
+6. **Talen** van de app. De teksten zitten in de app zelf; niet gekozen talen blijven niet op het toestel.
 
 **Altijd per land, nooit per provincie of regio.** In R2 staan straatniveau (en de
 standaardkaart van Frankrijk en Duitsland) in stukken per regio, omdat één bestand per land te
@@ -112,10 +117,16 @@ De website maakt met `maakManifest` een `planb72-pakketten.json`:
   "bestanden": [{ "pad": "data/be-z9.pmtiles", "url": "https://planb72.org/data/be-z9.pmtiles", "bytes": 10538252, "sha256": null }] }
 ```
 
-`planb72-start --pakketten planb72-pakketten.json` haalt de bestanden op naar `<site>/data/`,
-hervat een onderbroken download (Range), controleert grootte en sha256, en start daarna de
-site (zie `launcher/README.md`). Alleen `https://planb72.org` (en subdomeinen) is standaard
-toegestaan; spiegels met `--bron-toestaan`. De site toont ook de losse links en een tekstbestand
+Ligt `planb72-pakketten.json` naast het startbestand, dan haalt het startprogramma de bestanden vanzelf op
+naar `<site>/data/`, hervat een onderbroken download (Range) en controleert grootte en sha256 (zie
+`launcher/README.md`). Toegestaan zijn `planb72.org` met subdomeinen, het voorlopige adres op workers.dev, en
+`download.kiwix.org` voor bestanden met een controlesom; andere spiegels met `--bron-toestaan`.
+`bron` in de catalogus (`BRON` in `pipeline/catalogus.py`) is het adres waar de bestanden nu staan: zet dat op
+`https://planb72.org` zodra het domein gekoppeld is.
+
+Draait de app via het startprogramma, dan zegt `/data/aanwezig.json` wat er op schijf staat
+(`lib/schijf.ts`). Kaarten, routes, lagen en naslagwerken tellen dan als "op dit toestel" en werken zonder
+internet. Instellingen bewaart er de keuze als bestand in plaats van zelf te downloaden. De site toont ook de losse links en een tekstbestand
 met `url<TAB>pad` voor wie zelf downloadt.
 
 ## In de web-app (PWA)
@@ -165,7 +176,7 @@ De apps worden een Capacitor-schil rond dezelfde site (zie het plan). Ze gebruik
    - controle van grootte en `sha256` na elke download, zoals het startprogramma.
 5. **Kaart lezen**: PMTiles vanaf het toestel via een `Source` die bytes leest met
    `Filesystem.readFile` (bereik) of via een lokale URL (`Capacitor.convertFileSrc`), zodat de
-   kaartcode (`kiesZichtbaar`, `basiskaart.ts`) gelijk blijft.
+   kaartcode (`kaartbron.ts`, `basiskaart.ts`) gelijk blijft.
 6. **Talen**: de app-bundel bevat alle talen (klein); de taalkeuze bepaalt alleen de weergave.
 
 Zo blijft er één keuzelogica voor website, PWA, startprogramma en apps; elke vorm levert alleen
@@ -174,8 +185,5 @@ zijn eigen opslag en omgeving.
 ## Open punten
 
 - `sha256` voor de pakketten in R2 meeleveren vanuit de pijplijn.
-- Het startprogramma schrijft `data/pakketten.json`; de app leest dat nog niet. Op een computer
-  met het startprogramma ziet de app de opgehaalde kaarten nu alleen als "online" pakketten van
-  de lokale server.
 - Een keuze die al op het toestel staat bijwerken als er een nieuwere versie van een blok is
   (`versie` in de catalogus vergelijken met de bewaarde).

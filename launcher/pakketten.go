@@ -32,6 +32,7 @@ const (
 	deelAchtervoegsel = ".deel"
 	pakkettenNaam     = "pakketten.json"
 	standaardBron     = "planb72.org"
+	voorlopigeBron    = "planb72.bram-664.workers.dev" // tot planb72.org gekoppeld is
 	stilteLimiet      = 60 * time.Second
 	meldInterval      = 250 * time.Millisecond
 )
@@ -62,6 +63,30 @@ type samenvatting struct {
 
 var errStilte = errors.New("geen gegevens meer ontvangen / no data received")
 
+// afgebroken is de foutcode na Ctrl+C tijdens het ophalen.
+const afgebroken = 130
+
+// alBinnen zegt of alle bestanden uit het manifest er met de juiste grootte
+// staan. De controlesommen zijn bij het ophalen al nagekeken; bij elke start
+// tientallen GB opnieuw lezen zou te lang duren.
+func alBinnen(manifestPad, siteMap string) bool {
+	m, _, err := leesManifest(manifestPad)
+	if err != nil {
+		return false
+	}
+	for _, b := range m.Bestanden {
+		rest, err := dataPad(b.Pad)
+		if err != nil {
+			return false
+		}
+		st, err := os.Stat(filepath.Join(siteMap, "data", filepath.FromSlash(rest)))
+		if err != nil || st.Size() != b.Bytes {
+			return false
+		}
+	}
+	return true
+}
+
 // voerPakkettenUit is de stap uit run(): ophalen, en dan zeggen of het
 // programma moet stoppen (met welke code) of gewoon de server mag starten.
 func voerPakkettenUit(manifestPad, siteMap string, bronnen bronLijst, alleenOphalen bool, stdin *os.File, uit, fout *os.File) (code int, stoppen bool) {
@@ -70,7 +95,7 @@ func voerPakkettenUit(manifestPad, siteMap string, bronnen bronLijst, alleenOpha
 	sam, err := haalPakketten(ctx, manifestPad, siteMap, bronnen, uit)
 	if ctx.Err() != nil {
 		fmt.Fprintln(uit, "\nAfgebroken / Aborted. Wat binnen is blijft in .deel-bestanden staan; start opnieuw om te hervatten.")
-		return 1, true
+		return afgebroken, true
 	}
 	if err != nil {
 		return fataal(stdin, fout, err), true
@@ -195,7 +220,7 @@ func bronToegestaan(u *url.URL, extra []string) bool {
 	schema := strings.ToLower(u.Scheme)
 	host := strings.ToLower(u.Host)
 	naam := strings.ToLower(u.Hostname())
-	if schema == "https" && (naam == standaardBron || strings.HasSuffix(naam, "."+standaardBron)) {
+	if schema == "https" && (naam == standaardBron || strings.HasSuffix(naam, "."+standaardBron) || naam == voorlopigeBron) {
 		return true
 	}
 	for _, e := range extra {
@@ -214,9 +239,19 @@ func bronToegestaan(u *url.URL, extra []string) bool {
 	return false
 }
 
+// kiwixBron: de grote naslagwerken (Wikipedia) staan bij Kiwix zelf. Die stuurt
+// door naar wisselende spiegels, dus de host zegt niets; daarom alleen toegestaan
+// met een controlesom uit het manifest.
+const kiwixBron = "download.kiwix.org"
+
+func vanKiwix(u *url.URL, hash string) bool {
+	return hash != "" && u.Scheme == "https" && u.User == nil && u.Port() == "" && strings.ToLower(u.Hostname()) == kiwixBron
+}
+
 // ophaler haalt de bestanden van één manifest op.
 type ophaler struct {
 	client *http.Client
+	kiwix  *http.Client
 	root   *os.Root // <site>/data
 	extra  []string
 	uit    io.Writer
@@ -224,7 +259,7 @@ type ophaler struct {
 	binnen int64 // bytes van afgeronde (of overgeslagen) bestanden
 }
 
-func nieuweClient(extra []string) *http.Client {
+func nieuweClient(toegestaan func(*url.URL) bool) *http.Client {
 	tr := http.DefaultTransport.(*http.Transport).Clone()
 	tr.ResponseHeaderTimeout = 30 * time.Second
 	return &http.Client{
@@ -234,7 +269,7 @@ func nieuweClient(extra []string) *http.Client {
 			if len(via) >= 10 {
 				return errors.New("te veel doorverwijzingen / too many redirects")
 			}
-			if !bronToegestaan(req.URL, extra) {
+			if !toegestaan(req.URL) {
 				return fmt.Errorf("doorverwijzing naar niet-toegestane bron %s", req.URL.Redacted())
 			}
 			return nil
@@ -261,7 +296,9 @@ func haalPakketten(ctx context.Context, manifestPad, siteMap string, extra []str
 	}
 	defer root.Close()
 
-	o := &ophaler{client: nieuweClient(extra), root: root, extra: extra, uit: uit}
+	o := &ophaler{client: nieuweClient(func(u *url.URL) bool { return bronToegestaan(u, extra) }),
+		kiwix: nieuweClient(func(u *url.URL) bool { return u.Scheme == "https" && u.User == nil }),
+		root:  root, extra: extra, uit: uit}
 	for _, b := range m.Bestanden {
 		if b.Bytes > 0 {
 			o.totaal += b.Bytes
@@ -327,10 +364,6 @@ func (o *ophaler) haalBestand(ctx context.Context, label string, b pakketBestand
 	if err != nil {
 		return mislukt, fmt.Errorf("ongeldige url %q", b.URL)
 	}
-	if !bronToegestaan(u, o.extra) {
-		return mislukt, fmt.Errorf("bron niet toegestaan: %s (alleen https://planb72.org; vertrouw je deze bron, gebruik --bron-toestaan %s)",
-			u.Redacted(), u.Host)
-	}
 	if b.Bytes < 0 {
 		return mislukt, fmt.Errorf("ongeldige grootte %d", b.Bytes)
 	}
@@ -340,6 +373,11 @@ func (o *ophaler) haalBestand(ctx context.Context, label string, b pakketBestand
 		if d, err := hex.DecodeString(hash); err != nil || len(d) != sha256.Size {
 			return mislukt, fmt.Errorf("ongeldige sha256 %q", *b.SHA256)
 		}
+	}
+
+	if !bronToegestaan(u, o.extra) && !vanKiwix(u, hash) {
+		return mislukt, fmt.Errorf("bron niet toegestaan: %s (alleen https://planb72.org; vertrouw je deze bron, gebruik --bron-toestaan %s)",
+			u.Redacted(), u.Host)
 	}
 
 	naam := filepath.FromSlash(rest)
@@ -446,7 +484,11 @@ func (o *ophaler) download(ctx context.Context, u *url.URL, deel string, verwach
 	if n > 0 {
 		req.Header.Set("Range", fmt.Sprintf("bytes=%d-", n))
 	}
-	resp, err := o.client.Do(req)
+	client := o.client
+	if strings.ToLower(u.Hostname()) == kiwixBron {
+		client = o.kiwix
+	}
+	resp, err := client.Do(req)
 	if err != nil {
 		return stilteFout(ctx, err)
 	}

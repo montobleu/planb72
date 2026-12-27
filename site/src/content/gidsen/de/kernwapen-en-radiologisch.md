@@ -1,288 +1,197 @@
 ---
-titel: Kernwaffe, schmutzige Bombe und radiologischer Zwischenfall
+titel: "Kernwaffe, schmutzige Bombe und radiologischer Zwischenfall"
 module: nucleair
 volgorde: 3
-kort: "Was Sie bei einer Kernwaffe, einer schmutzigen Bombe und anderen radiologischen Zwischenfällen tun: die ersten Sekunden, Minuten, Stunden und Tage."
+kort: "Eine Kernexplosion: die ersten Sekunden, 10 Minuten, um einen dicken Schutzort zu finden, 24 Stunden drinnen, und ein vorsichtiger Tagesplan, um Wasser zu holen und hinauszugehen, wenn keine Meldung kommt. Kurz auch: die schmutzige Bombe."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Freisetzung nuklearer Stoffe"
-    url: https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen
-  - naam: "Nationales Krisenzentrum: Freisetzung radioaktiver Stoffe"
-    url: https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-radioaktiven-stoffen
-  - naam: "Nationales Krisenzentrum: Explosion explosiver Stoffe"
-    url: https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/detonation-explosionsfaehiger-stoffe
-  - naam: "Nationales Krisenzentrum: Angriff auf ein weiches Ziel (Soft Target)"
-    url: https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-ein-soft-target-weiches-ziel
-  - naam: "Nationales Krisenzentrum: Angriff auf eine CBRNe-Infrastruktur"
-    url: https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-eine-cbrne-anlage
-  - naam: "Nationales Krisenzentrum: Schutz suchen"
-    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/schutz-suchen
-  - naam: "Nuklearrisiko: Nukleartransporte"
-    url: https://nuklearrisiko.be/de/nukleares-risiko/atomtransporte
-  - naam: "Nuklearrisiko: Sich selbst dekontaminieren"
-    url: https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: https://112.be/de/haeufig-gestellte-fragen
-  - naam: "FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "MCF: In case of crisis or war (Broschüre)"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "MCF: Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "Suomi.fi: Radiation hazards"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards
-  - naam: "Suomi.fi: Military conflicts and civil defence"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence
-  - naam: "BABS: Der Schutzraum (Broschüre, Juni 2023)"
-    url: https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
-  - naam: "BBK: Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "Dovidka.info: What is a shelter"
-    url: https://dovidka.info/en/what-is-shelter/
   - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
+    url: "https://www.ready.gov/radiation"
+  - naam: "BBK: Schutz suchen"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html"
+  - naam: "MCF: In case of crisis or war (Broschüre)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Ready.gov: Nuclear detonation safety, food, drinking water and medicine"
-    url: https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf
+    url: "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf"
   - naam: "CDC: What to do, get inside"
-    url: https://cdc.gov/radiation-emergencies/response/get-inside.html
-  - naam: "CDC: What to do for different types of radiation emergencies"
-    url: https://www.cdc.gov/radiation-emergencies/about/what-to-do.html
-  - naam: "CDC: Radiological dispersal device"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html
+    url: "https://cdc.gov/radiation-emergencies/response/get-inside.html"
+  - naam: "CDC: What to do, stay inside"
+    url: "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html"
+  - naam: "US Army FM 21-76 Survival Manual"
+    url: "https://archive.org/details/fm-21-76-survival-manual"
+  - naam: "Innenministerium Tschechien: Sebeochrana ukrytím"
+    url: "https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx"
+  - naam: "CDC: Food, drinking water and medicine safety"
+    url: "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html"
+  - naam: "Nationales Krisenzentrum: Freisetzung nuklearer Stoffe"
+    url: "https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen"
   - naam: "CDC: Decontamination for yourself and others"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html
-  - naam: "WHO: Radiation and health"
-    url: https://www.who.int/news-room/questions-and-answers/item/radiation-and-health
-  - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
-    url: https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html"
+  - naam: "WHO: Radioactivity in food after a nuclear emergency"
+    url: "https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency"
+  - naam: "CDC: Radiological dispersal device"
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-## Was die belgischen Behörden sagen
+Außerhalb des Gebiets, das durch die Druckwelle selbst zerstört ist, ist der Fallout der ersten Stunden die größte Gefahr. Ohne Abschirmung bekommen Sie dann mehr Strahlung ab als im ganzen Rest der Woche. Wer schnell hinter dicker Abschirmung sitzt und einen Tag durchhält, vermeidet den größten Teil der Strahlung.
 
-Die belgischen Behörden geben keinen eigenen Rat für Kernwaffen. Für die Freisetzung nuklearer oder radioaktiver Stoffe, auch bei einem Angriff auf eine nukleare oder radiologische Anlage, gilt derselbe Rat:
+## Die ersten Sekunden
 
-- Schutz suchen ist die beste Art, sich zu schützen.
-- Gehen Sie in das nächstgelegene Gebäude und bleiben Sie drinnen, bis Sie die Nachricht erhalten, dass es sicher ist.
-- Schließen Sie Fenster und Türen und schalten Sie die Lüftungsanlagen ab. Halten Sie sich in einem zentralen Raum im Erdgeschoss auf. Wände und Decken schützen besser als Fenster.
-- Hören Sie auf die Behörden über das Radio, am besten ein batteriebetriebenes Radio oder ein Kurbelradio. Funktioniert das Internet, sehen Sie auch auf den offiziellen Websites und in den sozialen Medien nach.
-- Lassen Sie Ihre Kinder in der Schule.
-- Evakuieren Sie nie auf eigene Initiative.
-- Nehmen Sie Jodtabletten nur auf Anweisung der Behörden ein.
+**Sie sind draußen oder es gibt einen grellen Blitz**
 
-Für die Druckwelle, die Trümmer und die Hitze einer Kernwaffe gibt Belgien keine spezifische Richtlinie. Der Rest dieses Leitfadens folgt daher dem Bevölkerungsschutz anderer europäischer Länder und der Vereinigten Staaten. Diese Ratschläge sind für Krieg oder einen Anschlag gedacht und können vom belgischen Rat bei einem Unfall in einem Kernkraftwerk abweichen. Folgen Sie immer den Anweisungen der belgischen Behörden im jeweiligen Moment.
+1. Legen Sie sich flach auf den Bauch, Gesicht nach unten, bloße Haut unter dem Körper. Wählen Sie einen Graben, Bordstein oder eine kleine Mauer, wenn das mit einem Schritt geht.
+2. Bedecken Sie den Kopf mit den Händen.
+3. Bleiben Sie liegen, bis die Druckwelle vorbei ist und keine Trümmer mehr fallen. Sie kommt nach dem Blitz.
+4. Gehen Sie dann so schnell wie möglich in ein stabiles Gebäude.
 
-Quelle: [Nationales Krisenzentrum: Freisetzung nuklearer Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen) · [Nationales Krisenzentrum: Freisetzung radioaktiver Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-radioaktiven-stoffen) · [Nationales Krisenzentrum: Angriff auf eine CBRNe-Infrastruktur](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-eine-cbrne-anlage) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+**Sie sind drinnen**
 
-## Die Gefahren einer Kernwaffe
+- Bleiben Sie weg von Fenstern, auch wenn Sie nur Licht gesehen haben: Das Glas bricht erst, wenn die Druckwelle ankommt.
+- Gehen Sie in den Keller oder in einen Innenraum ohne Fenster. Nehmen Sie die Treppe, nicht den Aufzug.
 
-Eine nukleare Detonation ist der gefährlichste Strahlungsnotfall. Sie verursacht eine große, tödliche Druckwelle. Explodiert eine Kernwaffe am Boden, dann kann die Explosion Material in die Luft saugen und gefährliche radioaktive Teilchen bilden, so fein wie Sand: Niederschlag (Fallout).
+**Sie werden vorher gewarnt.** Suchen Sie Schutz wie bei einem [Luftalarm](/de/app/wat-nu/luchtalarm/), wenn möglich unter der Erde.
 
-Die Gefahren folgen aufeinander:
+Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [MCF: In case of crisis or war (Broschüre)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-| Gefahr | Wann | Was schützt |
-| --- | --- | --- |
-| Hitze | Bei der Detonation | Deckung; draußen mit dem Gesicht nach unten auf den Boden, sodass nackte Haut geschützt ist |
-| Druckwelle, Trümmer, Glas | Kurz nach der Detonation | Hinter etwas Stabilem, weg von Fenstern |
-| Radioaktiver Niederschlag | Nach 10 Minuten oder mehr | Tief in einem stabilen Gebäude oder unter der Erde |
+## Die zehn Minuten danach
 
-Ein Schutzraum, der nicht direkt am Zentrum der Explosion liegt, schützt vor Druckwelle, Hitze, Trümmern, Erschütterungen, radioaktiver Strahlung und radioaktivem Niederschlag.
+Nach 10 Minuten oder mehr fällt radioaktiver Staub aus der Luft, so fein wie Sand oder Asche: der Fallout. Suchen Sie vorher den dicksten Ort, den Sie erreichen können.
 
-Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+1. **Am besten:** der Keller oder die Mitte eines großen Gebäudes aus Ziegel oder Beton, oder eine Tiefgarage oder U-Bahn-Station.
+2. **Gut:** der Keller eines Hauses, in der Ecke, die am tiefsten unter der Erde liegt.
+3. **Auch möglich:** die Mitte eines Hauses ohne Keller, weg von Außenwänden und Dach.
+4. **Besser als nichts:** jedes Gebäude. Ein Auto oder ein leichtes Dach hält fast nichts ab.
 
-## Die ersten Sekunden und Minuten
+Nehmen Sie nur mit, was bereitsteht: Wasser, Essen, Radio, Medikamente, Decken. Schließen Sie Fenster, Türen und Kamin. Schalten Sie Lüftung, Klimaanlage und Heizung aus. Lassen Sie andere Menschen herein, ohne ihre äußere Kleidung und Schuhe.
 
-### Wenn Sie gewarnt werden
+**Sie sitzen in einem schlechten Gebäude?** Gibt es wenige Gehminuten entfernt ein besseres, gehen Sie, bevor der Staub fällt. Fällt er schon, bleiben Sie, wo Sie sind.
 
-- Suchen Sie Schutz wie bei einem Luftangriff. Ein Schutzraum bietet den besten Schutz. Danach Keller, Garagen und U-Bahn-Stationen unter der Erde, dann Tunnel und Mauern.
-- Drinnen ist besser als draußen: Wählen Sie einen Raum ohne Fenster oder mit der stabilsten Bauweise, wie die Mitte eines Gebäudes.
-- Zwischen Alarm und Gefahr liegt wenig Zeit. Suchen Sie daher oft dort Schutz, wo Sie sind.
-- Suchen Sie Deckung vor der Druckwelle hinter allem, was Schutz bieten kann.
+Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html)
 
-### Wenn Sie draußen sind
+## Wie viel Dicke Sie brauchen
 
-- Legen Sie sich sofort mit dem Gesicht nach unten auf den Boden, sodass Ihre nackte Haut vor der Hitze und vor umherfliegenden Trümmern geschützt ist. Eine Mulde, ein Graben, ein Bordstein oder eine Treppe kann zusätzlichen Schutz bieten.
-- Bedecken Sie Ihren Kopf mit den Händen.
-- Gehen Sie, nachdem die Druckwelle vorübergezogen ist, so schnell wie möglich in das nächstgelegene Gebäude.
+Jede Schicht dieser Dicke halbiert die Strahlung von Fallout. Schichten addieren sich: 15 cm Ziegel lassen noch 1/8 durch, 20 cm noch 1/16.
 
-### Wenn Sie drinnen sind
+| Material | Dicke, die halbiert |
+|---|---|
+| Stahl | 2 cm |
+| Ziegel | 5 cm |
+| Beton | 6 cm |
+| Erde | 8 cm |
+| Holz | 22 cm |
+| Schnee | 52 cm |
 
-- Halten Sie sich von Fenstern fern. Bringen Sie möglichst viele Wände zwischen sich und draußen.
-- Gehen Sie so tief wie möglich in das Gebäude: Keller oder Innenraum ohne Fenster.
-- Benutzen Sie keinen Aufzug.
+- 1 m Erde oder mehr um Sie herum und über Ihnen ist der beste Schutz, den Sie selbst finden oder herstellen können.
+- Setzen Sie sich im Keller an die Wand, an der draußen die Erde am höchsten steht.
+- Verschließen Sie ein Kellerfenster mit Ziegeln, Sand- oder Erdsäcken, so dick wie die Mauer. Tun Sie das, bevor Fallout fällt, oder von innen.
+- Stellen Sie Schweres zwischen sich und die schwache Seite: Kisten mit Büchern, volle Wasserflaschen, Möbel, Kisten mit Erde.
 
-Quelle: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Innenministerium Tschechien: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-## Nach der Detonation: den besten Schutzort suchen
+## Die ersten 24 Stunden
 
-Nach einer Detonation haben Sie 10 Minuten oder mehr Zeit, um einen geeigneten Schutzraum zu finden, bevor der Niederschlag ankommt.
+- Bleiben Sie dort, wo die Abschirmung am besten ist. Die Strahlung ist dann am stärksten und nimmt schnell ab.
+- Weg müssen Sie nur bei Brand, Gasleck, Einsturz oder einer schweren Verletzung, oder wenn die Behörden es sagen.
+- Holen Sie keine Angehörigen ab, auch keine Kinder in der Schule. Sie suchen Schutz, wo sie sind.
+- Essen und trinken Sie, was drinnen stand. Nehmen Sie Ihre Medikamente weiter.
+- Machen Sie kein Feuer und rauchen Sie nicht: Sie brauchen die Luft. Wird es stickig, öffnen Sie eine Innentür.
+- Waren Sie draußen, als Staub fiel, ziehen Sie die äußere Schicht aus und waschen oder wischen Sie sich ab. Die Schritte, auch ohne Dusche, stehen unter [Sich dekontaminieren](/de/app/gids/nucleair-schuilen-en-straling/).
+- Schalten Sie jede Stunde kurz das Radio ein. Nehmen Sie Jod nur, wenn die Behörden es sagen.
 
-### Reihenfolge der Präferenz
+Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Nationales Krisenzentrum: Freisetzung nuklearer Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-1. **Beste Wahl:** ein Gebäude mit mehreren Stockwerken oder ein Keller, den Sie innerhalb weniger Minuten sicher erreichen. Gehen Sie sofort dorthin. Die sichersten Gebäude haben Mauern aus Backstein oder Beton. In Ländern mit Schutzräumen: der nächstgelegene Schutzraum.
-2. **Gute Wahl:** eine Tiefgarage, eine unterirdische Garage oder eine U-Bahn-Station. Dicke Mauern und Erde erhöhen den Schutz.
-3. **Im Gebäude:** der Keller oder die Mitte des Gebäudes, so weit wie möglich von Außenwänden und Dach entfernt.
-4. **Notlösung:** Jedes Gebäude ist sicherer, als draußen zu bleiben.
+## Keine einzige Meldung: Wann können Sie hinaus
 
-### Je nach Ort
+Sagen die Behörden, dass es sicher ist oder dass Sie gehen müssen, folgen Sie dem. Hören Sie nichts, verwenden Sie diesen vorsichtigen Plan.
 
-| Wo Sie sind | Was Sie tun |
-| --- | --- |
-| Zu Hause, mit Keller | In den Keller, in den Teil, der am weitesten von den Außenwänden entfernt ist |
-| Zu Hause, ohne Keller | Zentraler Raum, weg von Außenwänden, Dach und Fenstern |
-| Wohnung | Keller oder Tiefgarage des Gebäudes; sonst die Mitte des Gebäudes, so weit wie möglich von Außenwänden und Dach entfernt |
-| Arbeit oder Schule | Bleiben Sie, wo Sie sind; Schulen und Kinderbetreuung haben Notfallpläne |
-| Zu Fuß | Sofort in das nächstgelegene stabile Gebäude |
-| Im Auto | Gehen Sie sofort in ein Gebäude |
-| Offenes Gelände | Liegen bleiben, bis die Druckwelle vorüber ist, danach das nächstgelegene Gebäude aufsuchen |
+**Warum Warten wirkt.** Jedes Mal, wenn siebenmal so viel Zeit vergangen ist, ist die Strahlung von Fallout etwa zehnmal schwächer. Nach 7 Stunden bleibt 1/10 der Strahlung nach der ersten Stunde übrig, nach 49 Stunden 1/100. Das gilt nicht für einen Unfall in einem Kernkraftwerk.
 
-Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
+| Tag nach der letzten Explosion | Was möglich ist |
+|---|---|
+| Tag 1 und 2 | Nicht hinausgehen |
+| Tag 3 | Nur um Wasser zu holen, höchstens 30 Minuten |
+| Tag 4 bis 6 | Drinnen bleiben |
+| Tag 7 | Einmal, höchstens 30 Minuten |
+| Tag 8 | Einmal, höchstens 1 Stunde |
+| Tag 9 bis 12 | 2 bis 4 Stunden pro Tag |
+| Ab Tag 13 | Normal draußen arbeiten, danach im Schutzort ausruhen |
 
-## Die ersten Stunden: drinnen bleiben
+- Haben Sie genug Wasser, lassen Sie Tag 3 aus.
+- Gehen Sie nur für etwas Notwendiges. Wissen Sie vorher, wo es steht und wer was tut.
+- Bedecken Sie Ihre ganze Haut. Binden Sie ein Tuch oder eine Maske vor Mund und Nase.
+- Lassen Sie beim nächsten Mal drinnen, wer schon draußen war.
+- Ziehen Sie an der Tür alles aus und waschen oder wischen Sie sich ab.
+- Gibt es eine neue Explosion, zählen Sie wieder von vorn.
+- Müssen Sie wirklich früher weg, weil Ihr Schutzort unbrauchbar wird: je später, desto besser, und auf dem kürzesten Weg in ein anderes stabiles Gebäude.
 
-- **Bleiben Sie drinnen.** Suchen Sie Schutz, es sei denn, Ihnen wird etwas anderes gesagt.
-- **Schalten Sie die Lüftung aus:** Ventilatoren, Klimaanlage und Warmluftheizung, die Außenluft ansaugen. Schließen Sie Fenster und Türen. Schließen Sie die Kaminklappe.
-- **Haustiere und Assistenztiere nach drinnen.**
-- **Waschen Sie sich**, wenn Sie draußen waren, als der Niederschlag fiel (siehe weiter unten).
-- **Essen und trinken Sie sicher:** Flaschenwasser und Lebensmittel in geschlossenen Verpackungen.
-- **Bleiben Sie informiert** über Radio und Fernsehen; funktioniert das Netz, auch über Ihr Telefon und andere Kanäle. Die Rettungsdienste sagen, wo Sie sich auf Kontamination untersuchen lassen können. Fällt der Strom aus, hilft ein batteriebetriebenes Radio oder ein Kurbelradio.
-- **Holen Sie Ihre Familie nicht ab.** Bleiben Sie, wo Sie sind.
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
+## Wasser nach Fallout
 
-## Die ersten 24 Stunden und die ersten Tage
+Abkochen entfernt radioaktiven Staub nicht, Filtern zum großen Teil schon. Verwenden Sie in dieser Reihenfolge:
 
-- Bleiben Sie die ersten 24 Stunden am am besten geschützten Ort (Keller oder Mitte eines großen Gebäudes), es sei denn, es besteht eine unmittelbare Gefahr (Feuer, Gasleck, Einsturz, schwere Verletzung) oder die Behörden sagen, dass Sie gehen dürfen.
-- Mindestens 24 Stunden drinnen zu bleiben schützt Sie und Ihre Familie, bis es sicher ist, das Gebiet zu verlassen. Schutz suchen dauert meist mindestens 24 Stunden.
-- Die Strahlungswerte sinken schnell und werden in den ersten 24 Stunden erheblich weniger gefährlich. Nach ein paar Tagen sind sie stark gesunken.
-- Bereiten Sie sich auf einen Aufenthalt von Stunden bis einigen Tagen in einem Schutzort vor.
+1. Flaschen, Dosen und anderes verschlossenes Wasser. Wischen Sie sie zuerst ab.
+2. Wasser aus dem Boiler, den Leitungen im Haus und dem Spülkasten der Toilette.
+3. Leitungswasser, wenn Druck da ist. Gibt es nichts anderes, ist Trinken besser als Austrocknen.
+4. Ein geschlossener, tiefer Brunnen oder eine Quelle.
+5. Ein Bach oder Fluss, nach einigen Tagen. Graben Sie neben dem Ufer ein Loch und schöpfen Sie das Wasser, das durch den Boden hineinsickert. Decken Sie es ab.
+6. Stehendes Wasser nur, wenn es nichts anderes gibt.
 
-### Wann Sie früher gehen
+**Wasser aus Teich oder Tonne reinigen**
 
-Nur bei einer unmittelbaren Gefahr an Ihrem Schutzort: Feuer, Gasleck, Einsturz oder Beschädigung des Schutzorts oder eine schwere Verletzung.
+1. Füllen Sie einen Eimer zu drei Vierteln mit Wasser.
+2. Graben Sie Erde aus mehr als 10 cm Tiefe aus, wohin kein Staub kam. Nehmen Sie etwa 2,5 cm Erde pro 10 cm Wasser.
+3. Rühren Sie gut um und lassen Sie es mindestens 6 Stunden stehen. Die Erde zieht den Staub mit auf den Boden.
+4. Schöpfen Sie das klare Wasser vorsichtig ab und gießen Sie es durch ein Tuch oder einen Filter.
+5. Kochen Sie es danach ab oder desinfizieren Sie es gegen Keime: siehe [Wasser](/de/app/gids/water/).
 
-### Wann Sie gehen
+Warten Sie mit Wasser von draußen möglichst bis 48 Stunden nach der Explosion.
 
-Wenn die Behörden es sagen. Müssen Sie evakuieren, dann hören Sie auf die Informationen über Routen, Aufnahmeorte und Abläufe. Kehren Sie erst zurück, wenn die örtlichen Behörden sagen, dass es sicher ist.
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
 
-Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+## Essen nach Fallout
 
-## Nach den ersten Tagen
+- **Zuerst:** was drinnen stand, und alles in Dosen, Gläsern oder dichter Verpackung. Wischen oder waschen Sie die Außenseite ab, bevor Sie öffnen.
+- **Aus dem Garten** essen Sie nichts, bis die Behörden es erlauben.
+- **Nur wenn Sie sonst nichts mehr haben** und keine Behörde erreichbar ist, vom geringsten zum größten Risiko: Kartoffeln, Karotten und Rüben, geschrubbt und geschält; dann Obst und Gemüse, das Sie waschen und schälen, etwa Äpfel und Tomaten; dann glatte Früchte, gut gewaschen. Salat und andere raue Blätter ganz zuletzt: Waschen entfernt dort nur etwa die Hälfte.
+- **Keine Milch** von Tieren aus dem Gebiet und kein Fleisch von einem kranken Tier. Eier sind möglich.
 
-Nach dem Schutz Suchen:
+Wie Sie Monate später wieder anbauen und essen, steht in [Nach der Wolke](/de/app/gids/na-de-wolk/).
 
-- **Helfen Sie anderen.** Wenn das Signal "Gefahr vorüber" ertönt, dürfen Sie den Schutzraum verlassen. Helfen Sie Verletzten und Menschen, die eingeschlossen sind.
-- **Berühren Sie keine Munition.** Militärische Operationen können nicht explodierte Munition oder Hülsen im Gelände zurücklassen. Berühren Sie verdächtige Gegenstände nicht und bewegen Sie sie nicht.
-- **Evakuierung in Kriegszeiten.** Die Behörden sagen, welche Gebiete und Gruppen evakuieren. Nehmen Sie nur das Nötige mit und nehmen Sie Ihr Haustier mit. Sie können an einen Ort gehen, den Sie selbst organisieren, wie ein Ferienhaus oder das Haus einer nahestehenden Person; wer das nicht kann, geht zu den Aufnahme- und Registrierungszentren, die die Behörden bestimmen.
-- **Beschädigtes Gebäude.** Verlassen Sie ein beschädigtes Gebäude über die Treppe, halten Sie Abstand zu Trümmern und achten Sie auf Gas und Strom.
-- **Desinformation.** Ausländische Mächte verbreiten Desinformation und Propaganda, vor allem über Online-Plattformen und soziale Medien. Teilen Sie nur Nachrichten von Behörden oder Rettungsdiensten.
-- **Lebensmittel und Rückkehr:** Siehe den Leitfaden "Nach der Wolke".
+Quelle: [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
 
-### Was ein Schutzraum bietet und was nicht
+## Wenn jemand krank wird
 
-Schutzräume mit Betonhülle und Lüftung bieten in den meisten Bedrohungslagen eine hohe Überlebenschance. Gegen nahe Einschläge und Splitter ist der Schutz sehr hoch. Gegen einen Volltreffer konventioneller Waffen schützen sie kaum. Ein Filter und Überdruck halten kontaminierte Außenluft bei biologischen und chemischen Waffen draußen. Schutzräume schützen besser als andere Räume vor radioaktivem Niederschlag, Gas aus chemischen Waffen und biologischen Waffen. Belgien hat kein Netz öffentlicher Schutzräume; siehe den Leitfaden "Öffentliche Schutzorte".
+- Übelkeit oder Erbrechen bedeutet nicht, dass jemand stirbt. Auch Stress und schlechtes Essen verursachen das.
+- Lassen Sie die Person ruhen, halten Sie sie warm, geben Sie viele kleine Schlucke zu trinken und weiter zu essen. Siehe [Durchfall, Erbrechen und Austrocknung](/de/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+- Bedecken Sie jede Wunde und halten Sie sie sauber. Eine Infektion ist die größte Gefahr.
+- Eine Blutung stillen oder jemandem beim Atmen helfen geht vor Dekontamination.
+- Mehr in [Krank ohne Arzt](/de/app/gids/ziek-zonder-arts/).
 
-Quelle: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf)
-
-## Dekontamination nach Niederschlag
-
-Nach einer radioaktiven Wolke:
-
-1. Ziehen Sie Ihre Kleidung aus und stecken Sie sie in einen Plastikbeutel. Stellen Sie den Beutel nach draußen.
-2. Duschen Sie und waschen Sie sich mit Seife.
-3. Ziehen Sie saubere Kleidung an.
-4. Trinken Sie ausreichend.
-
-Außerdem:
-
-- Das Ausziehen Ihrer obersten Kleidungsschicht kann bis zu 90 Prozent des radioaktiven Materials entfernen. Tun Sie es vorsichtig.
-- Verwenden Sie Seife und Shampoo, keine Haarspülung (Conditioner).
-- Schrubben, kratzen oder verbrühen Sie Ihre Haut nicht. Decken Sie kleine Wunden ab.
-- Keine Dusche: Waschen Sie Hände, Gesicht und nackte Haut an einem Wasserhahn oder wischen Sie sie mit einem Feuchttuch oder einem nassen Tuch ab.
-- Putzen Sie sich die Nase und wischen Sie Augenlider, Wimpern und Ohren ab.
-- Haustiere, die draußen waren: Bürsten Sie das Fell vorsichtig aus und waschen Sie das Tier mit Seife und Wasser.
-
-Mehr Einzelheiten stehen im Leitfaden "Nuklearer Unfall, Schutz suchen und Strahlung".
-
-Quelle: [Nuklearrisiko: Sich selbst dekontaminieren](https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
-
-## Essen, Trinken und Medikamente während des Schutz Suchens
-
-Nach einer nuklearen Detonation:
-
-- **Lebensmittel:** Was schon drinnen war, und Lebensmittel in Verpackungen von draußen, die Sie abgewischt haben, sind sicher. Essen Sie keine frischen Lebensmittel aus dem Garten.
-- **Wasser:** Trinken Sie genug. Flaschenwasser und verschlossene Getränke sind am besten. Wasser aus dem Spülkasten der Toilette (nicht aus der Schüssel) und aus dem Warmwasserspeicher ist ebenfalls sicher. Gibt es nichts anderes, dann verwenden Sie Leitungswasser, um ausreichend Flüssigkeit zu sich zu nehmen.
-- **Medikamente:** Nehmen Sie Ihre Medikamente weiter ein. Medikamente, die drinnen waren oder sich in abgewischten Verpackungen von draußen befinden, sind sicher.
-- **Reinigen:** Wischen Sie alle Verpackungen, Besteck und Oberflächen mit einem feuchten Tuch ab. Stecken Sie die Tücher in einen verschlossenen Beutel, weg von Menschen und Haustieren. Waschen Sie danach Ihre Hände.
-
-Quelle: [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
 
 ## Eine schmutzige Bombe
 
-Eine schmutzige Bombe ist eine Mischung aus Sprengstoffen, wie Dynamit, mit radioaktivem Pulver oder radioaktiven Kügelchen. Ein anderer Name ist radiologische Dispersionsvorrichtung. Die größte Gefahr einer schmutzigen Bombe geht von der Explosion aus, nicht von der Strahlung.
+Eine schmutzige Bombe ist eine gewöhnliche Sprengladung mit radioaktivem Pulver. Die Explosion ist die größte Gefahr, nicht die Strahlung.
 
-### Was Sie tun
+1. Gehen Sie von der Stelle und vom Rauch weg, quer zum Wind. Bedecken Sie Mund und Nase.
+2. Gehen Sie in das nächste unbeschädigte Gebäude. Schließen Sie Fenster, Türen und Lüftung.
+3. Äußere Kleidung in einen Beutel, dann waschen oder abwischen.
+4. Berühren Sie keine Bruchstücke.
+5. Bleiben Sie drinnen, bis die Behörden sagen, dass es sicher ist. Der Tagesplan oben gilt hier nicht.
 
-1. **Bei der Explosion:** Verlassen Sie den Ort so schnell wie möglich, wenn das sicher möglich ist. Können Sie nicht weg, dann verhalten Sie sich ruhig und warten Sie auf die Rettungsdienste. Bedecken Sie Nase und Mund gegen Staub und giftige Gase. Fallen Dinge herunter, suchen Sie Schutz unter einem stabilen Möbelstück. Bleiben Sie bei Rauch unten.
-2. **Danach:** Gehen Sie nach drinnen, bleiben Sie drinnen und bleiben Sie informiert. Schließen Sie Fenster und Türen und schalten Sie die Lüftung ab.
-3. **Waschen Sie sich**, wenn Sie in der Nähe waren: Kleidung aus, in einen Beutel, duschen.
-4. **Bleiben Sie in der Nähe, außerhalb der Gefahrenzone,** wenn Sie von den Rettungsdiensten betreut werden müssen. Die Behörden können ein Aufnahmezentrum für Dekontamination und medizinische Kontrolle einrichten.
-5. **Berühren Sie keine verdächtigen Gegenstände.** Nach einem Anschlag können noch weitere Sprengsätze liegen.
+Quelle: [CDC: Radiological dispersal device](https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html) · [Nationales Krisenzentrum: Freisetzung nuklearer Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-Quelle: [CDC: Radiological dispersal device](https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html) · [CDC: What to do for different types of radiation emergencies](https://www.cdc.gov/radiation-emergencies/about/what-to-do.html) · [Nationales Krisenzentrum: Explosion explosiver Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/detonation-explosionsfaehiger-stoffe) · [Nationales Krisenzentrum: Angriff auf ein weiches Ziel](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-ein-soft-target-weiches-ziel) · [Nationales Krisenzentrum: Schutz suchen](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/schutz-suchen) · [Nuklearrisiko: Sich selbst dekontaminieren](https://nuklearrisiko.be/de/was-koennen-sie-tun/sich-selbst-dekontaminieren) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+## Vorher bereitlegen
 
-## Andere radiologische Zwischenfälle
+- [ ] Sie kennen den dicksten Ort zu Hause, bei der Arbeit und unterwegs. Siehe [Öffentliche Schutzorte](/de/app/gids/openbare-schuilplekken/).
+- [ ] An diesem Ort oder an der Tür: Wasser und Essen für so viele Tage, wie Sie lagern können, am besten zwei Wochen.
+- [ ] Ein Batterie- oder Kurbelradio, eine Taschenlampe, ein Eimer mit Deckel.
+- [ ] Medikamente, Seife, Tücher, Müllsäcke, eine Garnitur Ersatzkleidung pro Person.
+- [ ] Säcke und eine Schaufel, um ein Kellerfenster zu verschließen.
+- [ ] Alle wissen, wo Sie sich wiederfinden, wenn das erst nach Tagen möglich ist.
 
-### Eine versteckte Strahlenquelle
-
-Dies nennt man eine radiologische Expositionsvorrichtung: eine Quelle, die irgendwo versteckt ist, um Menschen zu bestrahlen.
-
-- Melden Sie einen Verdacht sofort der Polizei. In Belgien: 101, oder 112 bei einer akuten Situation.
-- Halten Sie sich so weit wie möglich von der vermuteten Quelle fern.
-- Glauben Sie, dass Sie exponiert wurden, dann folgen Sie den Anweisungen der zuständigen Dienste und kontaktieren Sie Ihren Arzt.
-
-### Ein Unfall bei einem Transport radioaktiver Stoffe
-
-Auf belgischem Staatsgebiet werden jährlich ungefähr 400.000 Pakete mit radioaktiven Stoffen befördert, ungefähr 40.000 Transporte. Meist handelt es sich um schwach radioaktives Material, manchmal um hoch radioaktives Material. Belgien ist auch ein Transitland.
-
-- Melden Sie den Unfall sofort den Rettungsdiensten. In Belgien: 112.
-- Halten Sie sich so weit wie möglich vom Unfallort fern.
-- Berühren Sie keine Ladung aus dem Behälter.
-- Folgen Sie den Anweisungen; die Behörden können Sie bitten, Schutz zu suchen.
-
-Kommt kein Anruf zustande, lassen Sie jemand anderen anrufen oder bitten Sie in Ihrer Umgebung um Hilfe (siehe Notrufnummern in der App, Wenn kein Anruf möglich ist).
-
-Quelle: [CDC: What to do for different types of radiation emergencies](https://www.cdc.gov/radiation-emergencies/about/what-to-do.html) · [Nuklearrisiko: Nukleartransporte](https://nuklearrisiko.be/de/nukleares-risiko/atomtransporte) · [Nationales Krisenzentrum: Angriff auf ein weiches Ziel](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/angriff-auf-ein-soft-target-weiches-ziel) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Kinder, schutzbedürftige Personen und Tiere
-
-- **Kinder:** Lassen Sie sie in der Schule. Schulen, Kinderbetreuung, Krankenhäuser und Altenheime haben Notfallpläne. Holen Sie Ihre Familie nicht ab. Kinder sind empfindlicher für Strahlung: Lassen Sie sie nach der Notsituation ärztlich untersuchen, sobald die Behörden sagen, dass es sicher ist.
-- **Menschen, die Hilfe brauchen:** Regeln Sie im Voraus den Transport zu einem Schutzraum oder einem geschützten Ort. In Ländern mit Schutzräumen dürfen Blindenführhunde und andere Assistenzhunde mit in den Schutzraum.
-- **Haustiere:** drinnen halten. Die Wohnung ist der sicherste Ort für ein Haustier.
-
-Quelle: [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationales Krisenzentrum: Schutz suchen](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/schutz-suchen) · [WHO: Radiation and health](https://www.who.int/news-room/questions-and-answers/item/radiation-and-health) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
-
-## Vorbereiten
-
-- **Wissen Sie, wie Sie gewarnt werden.** Halten Sie ein Radio mit Batterien oder ein Kurbelradio bereit, am besten mit DAB+ und UKW. Melden Sie sich bei BE-Alert an. Sorgen Sie für mehrere Wege, um Warnungen zu erhalten.
-- **Kennen Sie Ihren besten Ort zu Hause und bei der Arbeit:** Keller oder die Mitte des Gebäudes, und einen unterirdischen Raum in der Nähe.
-- **Legen Sie bereit:** Wasser, verschlossene Lebensmittel, Medikamente, einen Satz Ersatzkleidung pro Familienmitglied und einen Müllsack für kontaminierte Kleidung.
-- **Erstellen Sie einen Kommunikationsplan:** wo Sie sich treffen, wenn Sie sich nicht zu Hause treffen können, eine weit entfernt wohnende Kontaktperson, und kennen Sie die Schutz- und Evakuierungspläne von Schule, Arbeit und Pflegeeinrichtung.
-- **Üben Sie:** Lernen Sie die Schritte des Schutz Suchens drinnen und wie Sie die Lüftung ausschalten. Halten Sie Klebeband bereit und bewahren Sie Jodtabletten auf, wie die Behörden es empfehlen.
-
-Quelle: [Nationales Krisenzentrum: Schutz suchen](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/schutz-suchen) · [Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet](https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Suomi.fi: Radiation hazards](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards)
-
-## Nicht tun
-
-- Nicht im Auto bleiben, wenn Sie ein Gebäude erreichen können.
-- Nicht Ihre Kinder oder Ihre Familie abholen.
-- Nicht auf eigene Initiative evakuieren oder Jod einnehmen.
-- Den Schutzort in den ersten 24 Stunden nicht ohne unmittelbare Gefahr oder Anordnung der Behörden verlassen.
-- Keine frischen Lebensmittel aus dem Garten essen.
-- Beim Waschen nach einer Kontamination keine Haarspülung (Conditioner) verwenden.
-
-Quelle: [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationales Krisenzentrum: Freisetzung nuklearer Stoffe](https://krisenzentrum.be/de/risiken-belgien/technologische-risiken/freisetzung-von-nuklearen-stoffen) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
+Quelle: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Innenministerium Tschechien: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

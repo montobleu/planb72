@@ -7,15 +7,13 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "NIOSH: Heat Stress Recommendations"
-    url: "https://www.cdc.gov/niosh/heat-stress/recommendations/index.html"
+    url: https://www.cdc.gov/niosh/heat-stress/recommendations/index.html
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
-  - naam: "US National Weather Service: Dust Storms"
-    url: "https://www.weather.gov/safety/wind-dust-storm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -30,9 +28,23 @@ Bei großer Hitze bestimmt das Wasser, wie lange Sie durchhalten, und Ihr Verhal
 4. **Entscheiden Sie:** bleiben oder gehen. Weiß jemand, wo Sie sind, bleiben Sie bei Fahrzeug oder Lager. Das wird schneller gefunden als ein Mensch zu Fuß, und es gibt Schatten.
 5. **Machen Sie sich sichtbar** mit einem großen, auffälligen Zeichen. Siehe [Signale und Notcodes](/de/app/gids/signalen-en-noodcodes/).
 
-Zu Hitze im Haus siehe [Wärme und Kühlung](/de/app/gids/warmte-en-koelte/).
+Zu Hitze im Haus siehe [Warm bleiben ohne Heizung, kühl bleiben ohne Strom](/de/app/gids/warmte-en-koelte/).
 
 Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21)
+
+## Hitzekrankheit: rechtzeitig erkennen
+
+Achten Sie aufeinander. Wer selbst betroffen ist, merkt es oft als Letzter. Vereinbaren Sie, dass Sie jede Stunde nacheinander sehen.
+
+| Zeichen | Was es ist | Was Sie tun |
+| --- | --- | --- |
+| Krämpfe in Beinen, Armen oder Bauch | Hitzekrampf | Aufhören, Schatten, trinken, Salziges essen, Muskel sanft dehnen |
+| Kopfschmerzen, schwindlig, blass, klamm, Übelkeit | Hitzeerschöpfung | Aufhören, Schatten, Kleidung lockern, nass machen und fächeln, kleine Schlucke |
+| **Verwirrt, wankend, seltsames Verhalten, Krampfanfälle, bewusstlos** | **Hitzschlag: Lebensgefahr** | **Sofort kühlen** und 112 rufen |
+
+Bei Hitzschlag zählt jede Minute. Legen Sie die Person in den Schatten, machen Sie sie nass mit allem, was Sie haben, auch mit schmutzigem oder brackigem Wasser, und fächeln Sie. Geben Sie Verwirrten oder Bewusstlosen nichts zu trinken. Kommt der Anruf nicht durch, schicken Sie jemanden um Hilfe und kühlen Sie weiter. Die vollständigen Schritte stehen in [Überhitzung und Hitzschlag](/de/app/eerste-hulp/11-oververhitting-en-hitteslag/).
+
+Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)
 
 ## Wasser: trinken, nicht sparen
 
@@ -74,7 +86,7 @@ Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-
 Im Schatten ist es 11 bis 17 °C kühler als außerhalb. Von gut bis Notlösung:
 
 1. **Natürlicher Schatten** an der Nordseite eines Felsens, einer Mauer oder eines Strauchs. Sehen Sie zuerst nach, ob dort Schlangen oder Skorpione sitzen.
-2. **Doppelte Plane.** Spannen Sie zwei Lagen übereinander mit 30 bis 45 cm Luft dazwischen und lassen Sie die Seiten offen. Das macht noch einmal 11 bis 22 °C Unterschied zu einer einzelnen Lage. Siehe [Schutz bauen](/de/app/gids/beschutting-bouwen/).
+2. **Doppelte Plane.** Spannen Sie zwei Lagen übereinander mit 30 bis 45 cm Luft dazwischen und lassen Sie die Seiten offen. Das macht noch einmal 11 bis 22 °C Unterschied zu einer einzelnen Lage. Siehe [Einen Unterstand bauen](/de/app/gids/beschutting-bouwen/).
 3. **Graben mit Plane.** Heben Sie einen Graben von etwa 45 cm Tiefe aus, lang und breit genug, um darin zu liegen, und spannen Sie eine Plane darüber. Der Boden ist dort kühler. Graben Sie nachts: Tagsüber kostet es mehr Schweiß, als es bringt.
 4. **Neben Ihrem Fahrzeug.** Suchen Sie den Schatten neben dem Auto, mit einer daran befestigten Plane oder Decke. Bleiben Sie nicht in einem geschlossenen Auto.
 
@@ -128,51 +140,15 @@ Graben Sie in der Kühle. Wird der Sand feucht, warten Sie, bis Wasser in das Lo
 
 **Sonnendestille.** Ein Loch von 1 m Breite und 60 cm Tiefe mit einem Becher am Boden und einer durchsichtigen Plane darüber, mit einem Stein in der Mitte. Sie liefert wenig: Für eine Person brauchen Sie drei oder mehr, und das Graben kostet oft mehr Wasser, als Sie gewinnen. Tun Sie es nur, wenn Sie lange bleiben.
 
-Reinigen Sie Wasser aus dem Boden immer: siehe [Wasser](/de/app/gids/water/). Haben Sie nichts zum Reinigen und kein anderes Wasser, ist Austrocknung die größere Gefahr.
+Reinigen Sie Wasser aus dem Boden immer: siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/). Haben Sie nichts zum Reinigen und kein anderes Wasser, ist Austrocknung die größere Gefahr.
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Sandsturm und Staubsturm
-
-Man sieht ihn oft als braune Wand kommen. Die größte Gefahr ist, dass Sie sich verirren oder angefahren werden.
-
-**Zu Fuß**
-
-1. Gehen Sie hinter einen Felsen, eine Mauer oder ein Fahrzeug, auf die windabgewandte Seite. Nicht in ein trockenes Flussbett.
-2. Schützen Sie die Augen mit einer Brille und Mund und Nase mit einem Tuch, am besten feucht.
-3. **Markieren Sie Ihre Gehrichtung** mit einem Pfeil aus Steinen oder einem Stock, bevor Sie nichts mehr sehen.
-4. Legen Sie sich mit dem Rücken zum Wind hin und warten Sie. Bleiben Sie zusammen, mit einem Seil oder Hand in Hand.
-5. Gehen Sie erst weiter, wenn Sie wieder weit sehen können.
-
-**Im Auto**
-
-1. Fahren Sie nicht in die Staubwolke. Können Sie noch weg, kehren Sie um.
-2. Fahren Sie so weit wie möglich **von der Straße ab** und halten Sie an.
-3. Schalten Sie **alle Lichter aus**, ziehen Sie die Handbremse an und nehmen Sie den Fuß von der Bremse. Sonst fahren andere auf Ihre Lichter zu.
-4. Schließen Sie Fenster und Lüftung. Bleiben Sie sitzen, bis es vorbei ist.
-
-Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [US National Weather Service: Dust Storms](https://www.weather.gov/safety/wind-dust-storm)
 
 ## Tiere und andere Gefahren
 
 - Stecken Sie Hand oder Fuß nie dorthin, wo Sie nicht hinsehen können. Schütteln Sie Schuhe, Kleidung und Schlafsack aus, bevor Sie sie benutzen.
 - Gehen Sie nie barfuß und benutzen Sie nachts eine Lampe.
-- Meiden Sie Ruinen, Höhlen und Holzstapel als Schlafplatz: Dort sitzen Schlangen, Spinnen und Skorpione.
 - Bei einem Biss oder Stich: siehe [Gefahren in der Natur](/de/app/gids/gevaren-in-de-natuur/).
 - Bei Dürre genügt ein Funke. Machen Sie kein offenes Feuer in dürrem Gras und parken Sie nicht auf hohem, trockenem Gras.
 
 Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Hitzekrankheit: rechtzeitig erkennen
-
-Achten Sie aufeinander. Wer selbst betroffen ist, merkt es oft als Letzter. Vereinbaren Sie, dass Sie jede Stunde nacheinander sehen.
-
-| Zeichen | Was es ist | Was Sie tun |
-| --- | --- | --- |
-| Krämpfe in Beinen, Armen oder Bauch | Hitzekrampf | Aufhören, Schatten, trinken, Salziges essen, Muskel sanft dehnen |
-| Kopfschmerzen, schwindlig, blass, klamm, Übelkeit | Hitzeerschöpfung | Aufhören, Schatten, Kleidung lockern, nass machen und fächeln, kleine Schlucke |
-| **Verwirrt, wankend, seltsames Verhalten, Krampfanfälle, bewusstlos** | **Hitzschlag: Lebensgefahr** | **Sofort kühlen** und 112 rufen |
-
-Bei Hitzschlag zählt jede Minute. Legen Sie die Person in den Schatten, machen Sie sie nass mit allem, was Sie haben, auch mit schmutzigem oder brackigem Wasser, und fächeln Sie. Geben Sie Verwirrten oder Bewusstlosen nichts zu trinken. Kommt der Anruf nicht durch, schicken Sie jemanden um Hilfe und kühlen Sie weiter. Die vollständigen Schritte stehen in [Überhitzung und Hitzschlag](/de/app/eerste-hulp/11-oververhitting-en-hitteslag/).
-
-Quelle: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [NIOSH: Heat Stress Recommendations](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html) · [National Park Service: Hike Smart](https://www.nps.gov/grca/planyourvisit/hike-smart.htm)

@@ -20,7 +20,6 @@ bronnen:
 
 Een vuur kost tijd, hout en aandacht, en het kan een brand worden. Maak het alleen als je er iets mee oplost: opwarmen, water koken, natte kleding drogen of gezien worden. Droge kleding, beschutting en isolatie van de grond helpen vaak sneller. Zie [Overleven in de natuur](/app/gids/buiten-overleven/).
 
-- **Regels.** In Vlaanderen is vuur in bossen en natuurgebieden verboden, en ook in de buurt ervan gelden afstandsregels. Je hebt de toestemming van de eigenaar nodig. De afstanden en de brandgevaarcodes staan in [Overleven in de natuur](/app/gids/buiten-overleven/). Vraag elders altijd eerst na wat er geldt.
 - **Droogte en wind.** Bij lange droogte of harde wind maak je geen open vuur, ook niet op een plek waar het anders mag.
 - **Nooit binnen.** Maak geen open vuur en gebruik geen barbecue of houtskool in een huis, garage, tent, auto of dichte schuilhut. Je ruikt of ziet koolmonoxide niet, en het kan je bewusteloos maken zonder waarschuwing. Hoofdpijn, sufheid of misselijkheid bij een vuur: meteen naar buiten. Zie [Vergiftiging en CO](/app/eerste-hulp/12-vergiftiging-en-co/).
 

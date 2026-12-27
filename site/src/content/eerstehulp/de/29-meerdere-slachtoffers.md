@@ -1,7 +1,7 @@
 ---
 titel: Mehrere betroffene Personen
 volgorde: 29
-kort: "Melden Sie zuerst, was passiert ist und wie viele Verletzte es gibt. Lassen Sie alle, die gehen können, zusammenkommen. Gehen Sie dann zu den stillen Personen, stoppen Sie starke Blutungen und machen Sie Atemwege frei, und kommen Sie erst danach für ausführlichere Hilfe zurück."
+kort: "Wer gehen kann, setzt sich zusammen. Zuerst zu den Stillen: Atemwege frei machen, starke Blutungen stoppen. Verletzte zählen, jemanden um Hilfe schicken."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -33,7 +33,6 @@ Die folgenden Schritte sind für Helfer mit einer Grundausbildung in Erster Hilf
 
 Quelle: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf)
 
-
 ## Was tun
 
 ### Die ersten Minuten
@@ -57,10 +56,10 @@ Sehen Sie nach einem Kind unter 2 Jahren immer bei den Ersten. Bei einem so jung
 
 Fassen Sie sich kurz. Stoppen Sie nur, was jetzt das Leben kostet, und gehen Sie dann weiter.
 
-1. **Blutet sie stark?** Drücken Sie auf die Wunde. Lassen Sie eine umstehende Person oder die betroffene Person selbst weiterdrücken. Haben Sie ein Tourniquet, dürfen Sie es hier bei einer lebensbedrohlichen Blutung an Arm oder Bein als erste schnelle Maßnahme verwenden (siehe Thema 3). **Zuerst.**
+1. **Blutet sie stark?** Drücken Sie auf die Wunde. Lassen Sie eine umstehende Person oder die betroffene Person selbst weiterdrücken. Haben Sie ein Tourniquet, dürfen Sie es hier bei einer lebensbedrohlichen Blutung an Arm oder Bein als erste schnelle Maßnahme verwenden (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)). **Zuerst.**
 2. **Spricht sie normal?** Suchen Sie nach einer Wunde durch einen scharfen oder umherfliegenden Gegenstand an Hals, Brust, Rücken, Achseln, Bauch, Leisten oder Gesäß. Gibt es eine: **zuerst.** Gibt es keine: **danach.**
 3. **Spricht sie nicht oder verwirrt?** Machen Sie die Atemwege frei und prüfen Sie höchstens 10 Sekunden die Atmung. Atmet sie, legen Sie sie in die stabile Seitenlage. **Zuerst.**
-4. **Atmet sie nicht?** Machen Sie die Atemwege frei. Beginnen Sie nur mit der Wiederbelebung, wenn genug Helfer da sind und niemand anders dadurch verblutet oder erstickt (siehe Thema 2). Gibt es zu wenige Helfer, legen Sie die Person auf die Seite und gehen Sie weiter.
+4. **Atmet sie nicht?** Machen Sie die Atemwege frei. Beginnen Sie nur mit der Wiederbelebung, wenn genug Helfer da sind und niemand anders dadurch verblutet oder erstickt (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)). Gibt es zu wenige Helfer, legen Sie die Person auf die Seite und gehen Sie weiter.
 
 ### Danach
 
@@ -71,10 +70,9 @@ Fassen Sie sich kurz. Stoppen Sie nur, was jetzt das Leben kostet, und gehen Sie
 
 Quelle: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
-- Bringen Sie die betroffenen Personen an einem geschützten Ort zusammen, wenn das sicher möglich ist (siehe Thema 28). Legen Sie, wer zuerst muss, am nächsten an den Zufahrtsweg.
+- Bringen Sie die betroffenen Personen an einem geschützten Ort zusammen, wenn das sicher möglich ist (siehe [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/)). Legen Sie, wer zuerst muss, am nächsten an den Zufahrtsweg.
 - Führen Sie für jede Person ein Kärtchen: Name, Verletzung, was getan wurde und die Uhrzeit. Stecken Sie es fest.
 - Halten Sie alle warm mit Decken, Jacken oder Karton unter und über dem Körper.
 - Lassen Sie Verletzte, die gut bei Bewusstsein sind, aufeinander achten.
@@ -96,7 +94,6 @@ Folgen Sie danach den Anweisungen der Rettungskräfte.
 
 Quelle: [NHS England: Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Rufen Sie 112 an, wenn
 
 - es mehr als eine verletzte Person gibt, auch wenn die Verletzungen leicht scheinen;
@@ -105,12 +102,10 @@ Quelle: [NHS England: Ten Second Triage, non-clinical responders](https://www.en
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Schicken Sie zwei Personen mit einem Zettel: Ort, was passiert ist, Zahl der Verletzten, Zahl in der Gruppe **zuerst**.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

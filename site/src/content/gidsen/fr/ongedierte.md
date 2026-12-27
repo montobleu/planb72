@@ -67,7 +67,7 @@ Source : [Vlaanderen.be: Overlast door ongewenste dieren](https://www.vlaanderen
 4. Placez-en tout de suite plusieurs, à quelques mètres les uns des autres. Tenez-les loin des enfants et des animaux domestiques.
 5. Contrôlez chaque jour.
 
-Nous déconseillons les pièges à colle et les pièges qui capturent l'animal vivant : de peur, les animaux urinent et répandent ainsi des microbes. Le poison à rats est dangereux pour les enfants et les animaux domestiques. Laissez cela à votre commune ou à un professionnel. Signalez les rats à votre commune dès que possible.
+Nous déconseillons les pièges à colle et les pièges qui capturent l'animal vivant : de peur, les animaux urinent et répandent ainsi des microbes. Le poison à rats est dangereux pour les enfants et les animaux domestiques. N'en répandez pas vous-même. Convenez avec les voisins que chacun pose des pièges et ferme ses déchets en même temps, sinon ils reviennent.
 
 **Nettoyer**
 

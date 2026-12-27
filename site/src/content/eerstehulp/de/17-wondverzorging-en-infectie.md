@@ -1,9 +1,9 @@
 ---
 titel: Wundversorgung, Infektion und Tetanus
 volgorde: 17
-kort: "Stillen Sie die Blutung, spülen Sie die Wunde mit fließendem Wasser, decken Sie sie ab und kontrollieren Sie sie jeden Tag. Denken Sie bei schmutzigen, tiefen oder Bisswunden an Tetanus."
+kort: "Stillen Sie die Blutung, spülen Sie die Wunde mit Trinkwasser, decken Sie sie ab und prüfen Sie sie täglich. Schmutzige, tiefe Wunden und Bisse nie zukleben."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei einer Hautwunde"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde
@@ -23,8 +23,14 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF: Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MSF: Treatment of a simple wound"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -69,10 +75,10 @@ Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap
 
 ### Kleine Wunde
 
-1. Beseitigen Sie die Ursache, wenn möglich. Steckt ein Gegenstand in der Wunde, lassen Sie ihn stecken (siehe Thema 3).
+1. Beseitigen Sie die Ursache, wenn möglich. Steckt ein Gegenstand in der Wunde, lassen Sie ihn stecken (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Vermeiden Sie Kontakt mit Blut: Waschen oder desinfizieren Sie Ihre Hände und ziehen Sie Einmalhandschuhe an. Berühren Sie die Wunde nicht mit bloßen Fingern.
 3. Entfernen Sie Schmuck und Kleidung um die verletzte Stelle.
-4. Stoppen Sie die Blutung, indem Sie auf die Wunde drücken. Blutet sie stark, folgen Sie Thema 3.
+4. Stoppen Sie die Blutung, indem Sie auf die Wunde drücken. Blutet sie stark, folgen Sie [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
 5. Untersuchen Sie die Wunde auf Schmutz und Fremdkörper, sobald die Blutung gestoppt ist.
 6. Spülen Sie die Wunde gründlich mit fließendem, vorzugsweise lauwarmem Leitungswasser. Richten Sie den Strahl direkt auf die Wunde.
 7. Wischen Sie wenn nötig leicht mit einer sterilen Kompresse, um hartnäckigen Schmutz zu entfernen.
@@ -99,30 +105,48 @@ Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap
 
 1. Reinigen Sie die Wunde so schnell wie möglich gründlich mit lauwarmem Leitungswasser und Seife, desinfizieren Sie sie und decken Sie sie mit einem sterilen Verband ab. Desinfizieren hilft nur begrenzt gegen das Tetanusbakterium.
 2. Bei einer Risikowunde: Wenden Sie sich an Ihren Hausarzt. Er prüft, ob eine neue Impfung nötig ist.
-3. Bei einer Risikowunde kann eine Auffrischungsimpfung nötig sein, wenn die letzte Impfung mehr als 5 Jahre zurückliegt.
+3. Eine Auffrischung kann nötig sein, wenn die letzte Impfung mehr als 5 Jahre zurückliegt. Suchen Sie diese Hilfe innerhalb von 2 Tagen.
 4. Wer nicht oder nicht vollständig geimpft ist, erhält bei einer Risikowunde auch Tetanus-Antikörper. Diese wirken sofort, während die Impfung Zeit braucht.
-5. Erwachsene erhalten standardmäßig alle 10 Jahre eine Auffrischungsimpfung. In Flandern wird diese vollständig erstattet. Wer als Kind nicht vollständig geimpft wurde, kann das Schema vervollständigen oder neu beginnen.
 
-Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Schnittwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap: Hundebiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)
+Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Schnittwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap: Hundebiss](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap: Tetanus](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Wenn Hilfe lange auf sich warten lässt
 
-- Kein Wasserhahn mit Trinkwasser: Stechen Sie ein kleines Loch in eine saubere, unbenutzte Wasserflasche und spritzen Sie damit einen sanft drückenden Wasserstrahl auf die Wunde. Verwenden Sie Flaschenwasser oder sauberes fließendes Wasser. Eine physiologische Kochsalzlösung ist noch besser, wenn Sie eine haben.
+### Täglich versorgen
+
+1. Waschen Sie sich die Hände mit Wasser und Seife. Ziehen Sie Handschuhe oder saubere Plastikbeutel an.
+2. Sehen Sie sich den Verband an. Eine kleine Wunde mit sauberem Verband lassen Sie in Ruhe. Eine schmutzige, tiefe oder offene Wunde reinigen Sie jeden Tag. Einen nassen oder schmutzigen Verband wechseln Sie sofort.
+3. Klebt der Verband fest, lösen Sie ihn mit sauberem Wasser. Nicht ziehen.
+4. Spülen Sie mit Flaschenwasser oder mit abgekochtem, abgekühltem Wasser. Stechen Sie ein kleines Loch in eine saubere Flasche und spritzen Sie damit einen sanften Strahl auf die Wunde. Waschen Sie die Haut ringsum mit Seife.
+5. Legen Sie einen sauberen, trockenen Verband an.
+6. Lassen Sie einen verletzten Arm oder ein verletztes Bein ruhen, höher als das Herz.
+
 - Kein sauberes Wasser: Reinigen Sie eine einfache Hautwunde mit einem Desinfektionsmittel.
-- Reinigen Sie auch die Haut um die Wunde vorsichtig mit Seife und sauberem Wasser.
-- Kontrollieren Sie den Verband jeden Tag. Ist er noch sauber, lassen Sie ihn liegen. Befindet sich etwas Blut oder klare Flüssigkeit darauf, entfernen Sie ihn, reinigen Sie die Wunde erneut und legen Sie einen neuen Verband an. Sehen Sie sich die Wunde mindestens alle 24 Stunden an.
+- Kein Verband mehr: Waschen Sie saubere Baumwolltücher und trocknen Sie sie in der Sonne oder bügeln Sie sie, an einem staubfreien Ort.
+- Kleben oder nähen Sie eine schmutzige Wunde, Bisswunde oder Stichwunde nicht zu: So schließen Sie Bakterien ein. Legen Sie locker einen sauberen Verband darauf und wechseln Sie ihn jeden Tag.
 - Eine saubere, offene Wunde decken Sie mit einem wasserdichten Verband ab, um einer Infektion vorzubeugen. Halten Sie sich mit einer offenen Wunde von Hochwasser fern.
-- Lassen Sie nach einer Katastrophe schmutzige Wunden, Bisswunden und Stichwunden offen, weil eine Wunde, die nicht gut gereinigt ist, Bakterien einschließen kann. Lassen Sie eine Wunde, die sich nicht richtig sauber bekommen lässt, so schnell wie möglich von einem Arzt ansehen.
-- Decken Sie eine infizierte Wunde nie ab und holen Sie medizinische Hilfe.
 - Verwenden Sie nie selbst Klammerpflaster (Wundnahtstreifen). Entfernen Sie Fäden oder Klammern nicht selbst.
-- Jeder mit einer Wunde muss prüfen, ob seine Tetanusimpfung auf dem neuesten Stand ist. Bei einer Stichwunde oder einer Wunde, die mit Mist, Erde oder Speichel verunreinigt ist, entscheidet medizinisches Fachpersonal anhand des Impfausweises, ob eine Auffrischungsimpfung nötig ist. Ihre Impfungen stehen in Ihrem Impfausweis und in Ihrer Krankenakte.
 - Kleine Wunden und Schürfwunden heilen meist innerhalb einiger Tage.
 
-Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde)
+### Wenn sich die Wunde entzündet
+
+- Holen Sie medizinische Hilfe. Verschließen Sie eine infizierte Wunde nie: keine Klebestreifen, kein luftdichter Verband. Legen Sie locker einen sauberen Verband darauf, damit Flüssigkeit abfließen kann, und wechseln Sie ihn mindestens jeden Tag.
+- Legen Sie 4-mal am Tag 20 Minuten lang ein warmes, feuchtes, sauberes Tuch auf die Wunde oder halten Sie die Hand oder den Fuß in einen Eimer mit warmem Wasser. Prüfen Sie zuerst an Ihrer eigenen Haut, ob es nicht zu heiß ist.
+- Halten Sie den Körperteil ruhig und höher als das Herz.
+- Notieren Sie jeden Tag, wie groß die rote Stelle ist und ob Fieber besteht.
+
+**Bringen Sie die Person selbst zu einem Arzt oder ins Krankenhaus bei:**
+
+- Fieber, einem roten Streifen, der von der Wunde ausgeht, oder geschwollenen, schmerzhaften Lymphknoten in Achsel, Leiste oder Hals: Die Infektion breitet sich aus;
+- schlechtem Geruch, brauner oder grauer Flüssigkeit oder Haut, die schwarz wird und Blasen oder Luftbläschen bildet: Das kann Wundbrand sein, fahren Sie sofort los;
+- Anzeichen einer Blutvergiftung;
+- steifer Kiefermuskulatur oder Krämpfen, auch Tage bis Wochen nach der Verletzung: Das kann Tetanus sein.
+
+Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF: Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MSF: Treatment of a simple wound](https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html)
 
 ## Rufen Sie 112 an, wenn
 
-- die Blutung schwer ist oder sich nicht stillen lässt (siehe Thema 3);
+- die Blutung schwer ist oder sich nicht stillen lässt (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/));
 - ein großer Gegenstand in der Wunde steckt: Verständigen Sie so schnell wie möglich den Rettungsdienst.
 
 Holen Sie sofort medizinische Hilfe bei Zeichen einer Blutvergiftung: Verwirrtheit, Atembeschwerden, schneller Herzschlag, Fieber oder Schüttelfrost, extreme Schmerzen oder feuchte Haut.
@@ -131,9 +155,8 @@ Gehen Sie so schnell wie möglich zu einem Arzt bei einer Wunde, die infiziert a
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
-- Bei einer schweren Blutung: Drücken Sie selbst weiter und schicken Sie jemand anderen um Hilfe (siehe Thema 3).
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
+- Bei einer schweren Blutung: Drücken Sie selbst weiter und schicken Sie jemand anderen um Hilfe (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 
@@ -144,8 +167,8 @@ Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap
 - Berühren Sie die Wunde nicht mehr, nachdem sie gereinigt und abgedeckt ist.
 - Verwenden Sie nicht selbst Klammerpflaster.
 - Entfernen Sie Fäden oder Klammern nicht selbst. Überlassen Sie das einer Pflegekraft oder einem Arzt.
-- Spülen Sie eine schwere Kopfwunde nicht aus (siehe Thema 9).
-- Decken Sie eine infizierte Wunde nicht ab.
+- Spülen Sie eine schwere Kopfwunde nicht aus (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- Verschließen Sie eine infizierte Wunde nicht luftdicht.
 - Gehen Sie mit einer offenen Wunde nicht in Hochwasser.
 
 Quelle: [Gezondheid en Wetenschap: Hautwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap: Stichwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC: Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)

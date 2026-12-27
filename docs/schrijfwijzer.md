@@ -1,6 +1,21 @@
 # Schrijfwijzer PlanB72
 
-Geldt voor alle inhoud in `site/src/content/`. Doel: de meest volledige, betrouwbare noodbibliotheek die bestaat, zonder ooit eigen advies te verzinnen.
+Geldt voor alle inhoud in `site/src/content/`. Doel: de meest volledige en betrouwbare survivalgids die bestaat, zonder ooit eigen advies te verzinnen.
+
+## 0. De lat: heb je hier iets aan als alles is weggevallen?
+
+PlanB72 is de gids waar je op terugvalt als stroom, internet, winkels, water of zorg dagen tot weken uitvallen. Alles wat erin staat, moet dan nuttig zijn. Een tekst, alinea of zin blijft alleen staan als ze op minstens een van deze vragen ja antwoordt:
+
+1. **Behoefte.** Helpt ze aan water, eten, warmte, licht, gezondheid, hygiëne, contact, veiligheid, verplaatsing of rust in huis, zonder de gewone voorzieningen?
+2. **Oorzaak.** Gaat ze over iets wat een hele streek treft en die voorzieningen wegneemt (lange uitval, storm, overstroming, oorlog, nucleair ongeval)?
+
+Wat er niet in hoort:
+
+- Gewone ongevallen en eenmalige incidenten waarbij alle diensten werken: een woningbrand, een verkeersongeval, een aanslag. Alleen wat verandert doordat er geen hulp komt, krijgt een plaats in de gids over dat onderwerp.
+- Folderinformatie: hoe een dienst georganiseerd is, wie wat beslist, waar je je inschrijft, wat je aan de gemeente kunt vragen.
+- Opsommingen van het vanzelfsprekende ("blijf kalm", "wees voorzichtig") en herhalingen van wat al in een andere tekst staat: link dan.
+
+Wat er wel in moet: **hoe je het doet**, met wat er in een gewoon huis ligt. Hoeveel, hoe lang, in welke volgorde, waaraan je ziet dat het lukt, wat je doet als je iets niet hebt, en hoe je het weken volhoudt.
 
 ## 1. Bronnen
 
@@ -55,29 +70,24 @@ Geef niet één antwoord maar de **mogelijkheden in volgorde van voorkeur**, met
 
 Frontmatter blijft zoals nu (`titel`, `volgorde`, `kort`, `stappen`, `niet`, `status: concept`, `datum`, `bronnen`). `stappen` is de samenvatting voor het eerste scherm (5 tot 7 punten).
 
-Daarna de tekst, met precies deze `##`-koppen in deze volgorde (laat een kop weg als ze niet van toepassing is):
+Daarna de tekst, met deze `##`-koppen in deze volgorde (laat een kop weg als ze niets toevoegt):
 
 ```
-## Herkennen
-## Voorbereiden
-## Tijdens
-### Thuis
-### Buiten of onderweg
-### In de auto
-### Op het werk of op school
-### Kinderen
-### Kwetsbare personen
-### Huisdieren en dieren
-## Daarna
+## Wat valt weg
+## Eerste uren
+## Eerste dagen
+## Langer dan drie dagen
+## Wie extra hulp nodig heeft
+## Als het voorbij is
 ## Niet doen
-## Meer informatie
+## Vooraf klaarleggen
 ```
 
-Richtlengte: 900 tot 1.800 woorden.
+Wat nu telt staat eerst; voorbereiden staat onderaan. Richtlengte: 700 tot 1.500 woorden. Uitleg over het hoe staat in de gidsen: link ernaar.
 
 ## 6. Opbouw van een gids (`gidsen/*.md`)
 
-Frontmatter: `titel`, `module`, `volgorde`, `kort`, `status: concept`, `datum`, `bronnen`. Vrije `##`-structuur, tabellen toegestaan (Markdown). Richtlengte: 1.500 tot 3.500 woorden.
+Frontmatter: `titel`, `module`, `volgorde`, `kort`, `status: concept`, `datum`, `bronnen`. Vrije `##`-structuur, tabellen toegestaan (Markdown). Begin met wat je meteen doet; zet voorbereiding en achtergrond achteraan. Richtlengte: 1.500 tot 3.500 woorden.
 
 ## 7. Opbouw van eerste hulp (`eerstehulp/*.md`)
 

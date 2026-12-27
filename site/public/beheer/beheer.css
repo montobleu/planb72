@@ -12,10 +12,16 @@
 
 .beheer .wrap { max-width: var(--breed); }
 .beheer-main { padding-bottom: 4rem; }
-.beheer-merk { font-weight: 600; color: var(--tekst-2); border-left: 1px solid var(--rand); padding-left: 10px; margin-left: 2px; }
+.beheer-merk { font-weight: 600; color: var(--tekst-2); }
+.beheer .kop .wrap { flex-wrap: wrap; }
+.beheer .kop nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.beheer .kop nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: var(--radius); color: var(--tekst); text-decoration: none; }
+.beheer .kop nav a:hover { background: var(--bg-3); }
+@media (max-width: 700px) { .beheer .kop nav { order: 3; inline-size: 100%; margin-inline: -12px; } }
+.beheer .kop .rechts { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
 .beheer-wrap { max-width: 60ch; margin: 3rem auto; padding-inline: 20px; font-family: var(--font, system-ui); }
 
-.melding.ok { border-color: var(--ok); }
+.melding.ok { background: var(--ok-bg); }
 .melding .knop { margin-left: 8px; min-height: 38px; }
 .ruwe-tekst { white-space: pre-wrap; font-size: 0.95rem; }
 
@@ -36,8 +42,8 @@ a.status:hover { text-decoration: underline; }
 /* ---------- Kerngegevens ---------- */
 
 .kern { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 12px; margin: 1.25rem 0; }
-.kern > div { background: var(--bg-2); border: 1px solid var(--rand); border-radius: var(--radius); padding: 12px 16px; }
-.kern dt { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tekst-2); }
+.kern > div { background: var(--bg-2); border-radius: var(--radius-groot); padding: 12px 16px; }
+.kern dt { font-size: 0.8rem; font-weight: 600; color: var(--tekst-2); }
 .kern dd { margin: 6px 0 0; }
 .kern ul { margin: 6px 0 0; padding-left: 1.1rem; font-size: 0.92rem; }
 .metaregel { color: var(--tekst-2); font-size: 0.95rem; margin-top: 0; }
@@ -51,7 +57,6 @@ a.status:hover { text-decoration: underline; }
 .overzicht caption { text-align: left; font-weight: 600; padding-bottom: 6px; color: var(--tekst-2); }
 .overzicht td, .overzicht th { padding-right: 16px; }
 .overzicht tbody th { font-weight: 400; }
-.overzicht tbody tr.kritiek th:first-child { box-shadow: inset 3px 0 0 var(--gevaar); padding-left: 8px; }
 .overzicht a { font-weight: 600; }
 .overzicht .nr { color: var(--tekst-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
 @container (width < 760px) {
@@ -104,16 +109,13 @@ pre.patch { font-size: 0.8rem; overflow-x: auto; background: var(--bg-2); paddin
 .voortgang { list-style: none; padding: 0; margin: 0.75rem 0; font-size: 0.92rem; color: var(--tekst-2); }
 .voortgang li::before { content: "› "; }
 .bevindingen { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 10px; }
-.bevinding { border: 1px solid var(--rand); border-left-width: 4px; border-radius: var(--radius); padding: 10px 14px; }
-.bevinding.hoog { border-left-color: var(--gevaar); }
-.bevinding.middel { border-left-color: var(--let-op); }
-.bevinding.laag { border-left-color: var(--rand-sterk); }
+.bevinding { background: var(--bg-2); border-radius: var(--radius-groot); padding: 12px 16px; }
 .bevinding > p { margin: 4px 0; }
 .bevinding .kopregel { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; font-size: 0.9rem; }
-.bevinding .ernst { font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; }
+.bevinding .ernst { font-weight: 700; }
 .bevinding.hoog .ernst { color: var(--gevaar); }
 .bevinding.middel .ernst { color: var(--let-op); }
-.bevinding blockquote { margin: 6px 0; padding-left: 10px; border-left: 2px solid var(--rand-sterk); color: var(--tekst-2); }
+.bevinding blockquote { margin: 6px 0; padding-left: 14px; color: var(--tekst-2); }
 
 /* ---------- Reacties en formulieren ---------- */
 

@@ -1,7 +1,7 @@
 ---
 titel: Epileptischer Anfall und Fieberkrämpfe
 volgorde: 19
-kort: "Schützen Sie den Kopf, räumen Sie gefährliche Gegenstände weg, halten Sie die Person nicht fest und stecken Sie nichts in den Mund. Notieren Sie, wie lange der Anfall dauert. Danach stabile Seitenlage. Dauert es länger als 5 Minuten, bei einem Kind mit Fieber länger als 2 Minuten: Rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Kopf schützen, nicht festhalten, nichts in den Mund stecken. Dauer notieren. Danach auf die Seite legen. Länger als 5 Minuten: Hilfe holen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -35,10 +35,9 @@ Ein Anfall kann auch still verlaufen: Die Person starrt vor sich hin und reagier
 
 **Fieberkrämpfe** kommen bei Kindern unter 5 Jahren mit Fieber vor, oft wenn das Fieber schnell steigt. Das Kind zuckt, kann das Bewusstsein verlieren, atmet stockend und kann blaue Lippen haben. Das sieht beängstigend aus.
 
-Kurze Zuckungen kommen auch bei einem Kreislaufstillstand vor. Kontrollieren Sie deshalb immer die Atmung, sobald das Zucken aufhört (siehe Thema 2).
+Kurze Zuckungen kommen auch bei einem Kreislaufstillstand vor. Kontrollieren Sie deshalb immer die Atmung, sobald das Zucken aufhört (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Fieberkrämpfe](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
-
 
 ## Was tun
 
@@ -58,8 +57,8 @@ Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap
 1. Notieren Sie, wie lange der Anfall gedauert hat.
 2. Nehmen Sie das Kissen oder den Pullover unter dem Kopf weg.
 3. Prüfen Sie das Bewusstsein, machen Sie die Atemwege frei und kontrollieren Sie die Atmung.
-4. Atmet die Person nicht normal, beginnen Sie mit der Wiederbelebung (siehe Thema 2).
-5. Ist sie bewusstlos und atmet normal, bringen Sie sie in die stabile Seitenlage (siehe Thema 5).
+4. Atmet die Person nicht normal, beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
+5. Ist sie bewusstlos und atmet normal, bringen Sie sie in die stabile Seitenlage (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 6. Kommt sie zu sich, sorgen Sie für Ruhe. Bleiben Sie bei ihr, bis sie wieder klar ist, und erzählen Sie ruhig, was passiert ist. Sie kann verwirrt oder gereizt sein.
 7. Sehen Sie nach, ob sie sich verletzt hat.
 
@@ -74,7 +73,6 @@ Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap
 
 Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Fieberkrämpfe](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Lassen Sie die Person in Seitenlage liegen und kontrollieren Sie jede Minute die Atmung, solange sie nicht richtig wach ist.
@@ -83,9 +81,9 @@ Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap
 - Kommt ein neuer Anfall, notieren Sie wieder Beginn und Ende. Anfälle, die aufeinander folgen, sind ein Notfall, auch wenn sie kurz sind.
 - Jemand mit bekannter Epilepsie, der sich nach einem üblichen, kurzen Anfall gut erholt, muss nicht immer ins Krankenhaus. Sorgen Sie dafür, dass die Person ihre eigenen Medikamente weiter nehmen kann und genug schläft: Eine vergessene Einnahme, Schlafmangel und Stress können einen neuen Anfall auslösen.
 - Schreiben Sie für den Arzt auf, wie der Anfall begann, was Sie gesehen haben, wie lange er dauerte und wie die Erholung verlief.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Rufen Sie 112 an, wenn
 
@@ -101,16 +99,14 @@ Rufen Sie bei Fieberkrämpfen auch dann 112 an, wenn:
 
 - es der erste Anfall eines Kindes zwischen 3 Monaten und 5 Jahren ist;
 - der Anfall länger als 2 Minuten dauert oder in derselben Fieberphase wiederkommt;
-- das Kind erbricht, kein Licht verträgt oder punktförmige Blutungen in der Haut hat (siehe Thema 24).
+- das Kind erbricht, kein Licht verträgt oder punktförmige Blutungen in der Haut hat (siehe [Fieber](/de/app/eerste-hulp/24-koorts-bij-kinderen-en-volwassenen/)).
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie jemanden bei der Person bleiben, bis sie wieder klar ist.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Epilepsie](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Fieberkrämpfe](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

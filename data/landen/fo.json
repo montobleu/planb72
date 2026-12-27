@@ -1,0 +1,98 @@
+{
+  "code": "FO",
+  "naam": {
+    "nl": "Faeröer",
+    "fr": "Îles Féroé",
+    "de": "Färöer",
+    "en": "Faroe Islands"
+  },
+  "talen": [
+    "fo",
+    "da"
+  ],
+  "bbox": [
+    -7.7,
+    61.35,
+    -6.2,
+    62.4
+  ],
+  "centrum": [
+    -6.9,
+    62.0
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Ambulance, brandweer, politie, redding op land en op zee",
+      "dringend": true,
+      "bron": "https://www.torshavn.fo/in-english/practical-matters-and-self-service/emergencies"
+    },
+    {
+      "nummer": "114",
+      "wat": "Politie, niet dringend",
+      "dringend": false,
+      "bron": "https://www.torshavn.fo/in-english/practical-matters-and-self-service/emergencies"
+    },
+    {
+      "nummer": "1870",
+      "wat": "Dokter buiten de kantooruren",
+      "dringend": false,
+      "bron": "https://www.torshavn.fo/in-english/practical-matters-and-self-service/emergencies"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Barnabati: hulplijn voor kinderen en jongeren, elke dag van 20 tot 24 uur",
+      "dringend": false,
+      "bron": "https://childhelplineinternational.org/faroe-islands-barnabati/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "KVF Útvarp (FM)",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep Kringvarp Føroya geeft bij een crisis de berichten van de overheid op FM, tv en online.",
+      "voorbereiden": "Houd een FM-radio klaar op batterijen, slinger of zon, of gebruik de autoradio.",
+      "url": "https://kvf.fo/",
+      "bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf"
+    },
+    {
+      "naam": "KVF online",
+      "soort": "officiële website",
+      "wat": "Website en sociale media van de omroep, waar de overheid ook informeert.",
+      "voorbereiden": "Zet kvf.fo als bladwijzer.",
+      "url": "https://kvf.fo/",
+      "bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf"
+    },
+    {
+      "naam": "Vørn: advies voor huishoudens",
+      "soort": "officiële website",
+      "wat": "Officieel advies om je 3 dagen zelf te redden, met een controlelijst (in het Faeröers).",
+      "voorbereiden": "Druk de folder af en bewaar ze thuis.",
+      "url": "https://www.vorn.fo/samfelagstrygd/tilmaelir-um-heimatilbugving",
+      "bron": "https://www.vorn.fo/samfelagstrygd/tilmaelir-um-heimatilbugving"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de berichten van de overheid via Kringvarp Føroya (radio, tv, website).",
+    "bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Er zijn geen kerncentrales op of bij de eilanden. Jodiumtabletten horen niet bij het huishoudadvies: de apotheekdienst kan ze bij nood op korte tijd maken en uitdelen.",
+    "coordinaten_status": "geen locaties",
+    "sites": [],
+    "zones_bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Zorg dat je het thuis 3 dagen uithoudt. Valt de verwarming uit, blijf dan zo veel mogelijk samen in één kamer en gebruik dekens, matrassen en warme kleren. Over openbare schuilplaatsen geeft het advies niets.",
+    "bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "9 liter water per persoon voor 3 dagen",
+    "water_status": "Officieel advies: 3 dagen zelf rondkomen",
+    "advies_uren": 72,
+    "advies_bron": "https://kvf.fo/sites/default/files/tilmaelir_um_heimatilbugving.pdf"
+  }
+}

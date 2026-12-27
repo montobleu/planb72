@@ -7,8 +7,8 @@ const DIST = path.resolve('dist');
 // Uit het plan: "Kern (app en hulpmiddelen) minder dan 15 MB". Dat is wat één toestel bewaart: alles wat niet
 // aan een taal hangt plus één taal. Andere talen komen er alleen bij als iemand ze kiest of opent.
 const BUDGET_KERN_MB = 15;
-const taalVan = (rel) => /^(fr|de|en)\/app\//.exec(rel)?.[1]
-  ?? (rel.startsWith('app/') ? 'nl' : null)
+const taalVan = (rel) => /^(fr|de|en)\/(?:app\/|index\.html$)/.exec(rel)?.[1]
+  ?? (rel.startsWith('app/') || rel === 'index.html' ? 'nl' : null)
   ?? /^pagefind\/(?:(?:fragment|index)\/|pagefind\.|wasm\.)(nl|fr|de|en)[_.]/.exec(rel)?.[1]
   ?? 'algemeen';
 
@@ -25,12 +25,14 @@ async function* wandel(map) {
 const hoortBijKern = (rel) =>
   // De app in alle talen: /app/, /fr/app/, /de/app/, /en/app/.
   /^((fr|de|en)\/)?app\//.test(rel) ||
+  // De homepage: het logo in de app leidt ernaartoe, ook zonder verbinding.
+  /^((fr|de|en)\/)?index\.html$/.test(rel) ||
+  /^beelden\/app-start-(donker|licht)\.jpg$/.test(rel) ||
   rel.startsWith('_astro/') ||
   // Zoekindex zonder de kant-en-klare zoekschermen van Pagefind: de app gebruikt alleen pagefind.js.
   (rel.startsWith('pagefind/') && !/^pagefind\/(pagefind-(component-ui|modular-ui|ui|highlight)\.|wasm\.unknown\.)/.test(rel)) ||
   rel.startsWith('kaart/') ||
   rel.startsWith('icons/') ||
-  rel.startsWith('fonts/') ||
   rel === 'favicon.svg' ||
   rel === 'data/kaarten.json' ||
   rel === 'data/routes.json' ||

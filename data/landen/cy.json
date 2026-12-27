@@ -1,0 +1,136 @@
+{
+  "code": "CY",
+  "naam": {
+    "nl": "Cyprus",
+    "fr": "Chypre",
+    "de": "Zypern",
+    "en": "Cyprus"
+  },
+  "talen": [
+    "el",
+    "tr"
+  ],
+  "bbox": [
+    32.27,
+    34.56,
+    34.6,
+    35.71
+  ],
+  "centrum": [
+    33.23,
+    35.05
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Politie, ambulance en brandweer. Gratis.",
+      "dringend": true,
+      "bron": "https://www.gov.cy/dikaiosyni-kai-dimosia-taxi/anakoinosi-schetika-me-tis-kliseis-ektaktis-anagkis-pou-apaiteitai-i-antapokrisi-tis-pyrosvestikis-ypiresias/"
+    },
+    {
+      "nummer": "199",
+      "wat": "Ouder nationaal noodnummer. Gebruik bij voorkeur 112.",
+      "dringend": true,
+      "bron": "https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/cy_en"
+    },
+    {
+      "nummer": "1460",
+      "wat": "Politie, voor wat niet dringend is",
+      "dringend": false,
+      "bron": "https://www.gov.cy/police/"
+    },
+    {
+      "nummer": "1401",
+      "wat": "Antigifcentrum. Gratis. Bij levensgevaar: 112.",
+      "dringend": false,
+      "bron": "https://sch.cy/sm/856/Ypiresia_asthenoforon.pdf"
+    },
+    {
+      "nummer": "22 403 451",
+      "wat": "Civiele bescherming: waar is de dichtstbijzijnde schuilplaats. Tweede nummer: 22 403 452.",
+      "dringend": false,
+      "bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/"
+    },
+    {
+      "nummer": "8000 7773",
+      "wat": "Samaritans: praten bij wanhoop of gedachten aan zelfdoding, elke dag van 16 tot 24 uur",
+      "dringend": false,
+      "bron": "https://cyprussamaritans.org/"
+    },
+    {
+      "nummer": "116111",
+      "wat": "Hulplijn voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/cy_en"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "CY-Alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing van de overheid op elke geschikte gsm in het getroffen gebied, in het Grieks en Engels. Werkt zonder internet of app. Stuurt nooit sms en vraagt nooit geld.",
+      "voorbereiden": "Werk de software van je gsm bij en laat noodmeldingen aanstaan.",
+      "url": "https://cyprus-mail.com/2026/05/26/cyprus-launches-nationwide-emergency-warning-system",
+      "bron": "https://cyprus-mail.com/2026/05/26/cyprus-launches-nationwide-emergency-warning-system"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Golvende toon: gevaar, volg de instructies en ga zo nodig schuilen. Aanhoudende vlakke toon: het directe gevaar is voorbij.",
+      "voorbereiden": "Onthoud de twee signalen en weet waar je gaat schuilen.",
+      "url": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/",
+      "bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/"
+    },
+    {
+      "naam": "Radio en tv (RIK)",
+      "soort": "radio en tv",
+      "wat": "De overheid geeft bij nood aankondigingen via radio en tv. RIK is de publieke omroep.",
+      "voorbereiden": "Hou een radio op batterijen en reservebatterijen klaar.",
+      "url": "https://news.rik.cy/",
+      "bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/"
+    },
+    {
+      "naam": "SafeCY",
+      "soort": "app",
+      "wat": "App van de civiele bescherming: toont de dichtstbijzijnde schuilplaatsen en stuurt waarschuwingen.",
+      "voorbereiden": "Installeer SafeCY, sta meldingen toe en noteer de schuilplaatsen bij huis en werk op papier.",
+      "url": "https://cyprus-mail.com/2026/03/11/safecy-app-upgraded-to-send-urgent-alerts-170000-downloads-so-far",
+      "bron": "https://cyprus-mail.com/2026/03/11/safecy-app-upgraded-to-send-urgent-alerts-170000-downloads-so-far"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de instructies van de overheid via CY-Alert, radio en televisie. Verspreid geen geruchten.",
+    "bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/",
+    "uitbreidingszone_km": null,
+    "opmerking": "Cyprus heeft geen kerncentrale. De Turkse centrale Akkuyu ligt ongeveer 100 km van de noordkust. We vonden geen apart overheidsadvies voor een kernongeval en geen zones.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "akkuyu",
+        "naam": "Akkuyu",
+        "soort": "Kerncentrale",
+        "land": "TR",
+        "lat": 36.1436,
+        "lon": 33.5348,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.openstreetmap.org/search?query=Akkuyu+Nuclear+Power+Plant"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Cyprus heeft openbare schuilplaatsen van de civiele bescherming, maar niet voor iedereen. Zoek vooraf de dichtstbijzijnde via SafeCY of 22 403 451. Je blijft er enkele uren, tot het gevaar voorbij is. Neem water, droog eten, medicijnen, papieren, geld, zaklamp en radio mee. Geen schuilplaats: blijf binnen, weg van ramen en deuren, en ga bij alarm op je buik liggen met je handen over je hoofd.",
+    "bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "Gov.cy noemt water en droog eten voor de noodtas, zonder hoeveelheid.",
+    "advies_uren": null,
+    "advies_bron": "https://www.gov.cy/esoterika-themata/odigies-aftoprostasias-se-periptosi-kindynou-apo-echthriki-energeia/"
+  }
+}

@@ -1,7 +1,7 @@
 ---
 titel: Epileptic seizure and febrile seizures
 volgorde: 19
-kort: "Protect the head, move dangerous objects away, do not hold the person down and put nothing in the mouth. Note how long the seizure lasts. Then the recovery position. If it lasts longer than 5 minutes, or longer than 2 minutes in a child with a fever: call 112 or send for help."
+kort: "Protect the head, do not hold the person down, put nothing in the mouth. Time it. Then lay them on their side. Longer than 5 minutes: get help."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -35,10 +35,9 @@ A seizure can also be quiet: the person stares ahead and does not respond for a 
 
 **Febrile seizures** occur in children under 5 years with a fever, often when the fever rises quickly. The child jerks, may lose consciousness, breathes unevenly and may have blue lips. It is frightening to watch.
 
-Brief jerking also occurs in cardiac arrest. So always check breathing as soon as the jerking stops (see topic 2).
+Brief jerking also occurs in cardiac arrest. So always check breathing as soon as the jerking stops (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Febrile seizures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
-
 
 ## What to do
 
@@ -58,8 +57,8 @@ Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.
 1. Write down how long the seizure lasted.
 2. Take the cushion or jumper away from under the head.
 3. Check consciousness, open the airway and check breathing.
-4. If the person is not breathing normally, start CPR (see topic 2).
-5. If they are unconscious and breathing normally, place them in the recovery position (see topic 5).
+4. If the person is not breathing normally, start CPR (see [CPR](/en/app/eerste-hulp/02-reanimatie-en-aed/)).
+5. If they are unconscious and breathing normally, place them in the recovery position (see [Recovery position](/en/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
 6. If they come round, keep things calm. Stay with them until they are clear-headed again and explain calmly what happened. They may be confused or irritable.
 7. Check whether they have hurt themselves.
 
@@ -74,7 +73,6 @@ Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.
 
 Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Febrile seizures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## If help is a long time coming
 
 - Leave the person on their side and check breathing every minute as long as they are not fully awake.
@@ -83,9 +81,9 @@ Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.
 - If another seizure follows, note the start and the end again. Seizures that follow one another are an emergency, even if they are short.
 - Someone with known epilepsy who recovers well after a usual, short seizure does not always need to go to hospital. Make sure they can keep taking their own medication and get enough sleep: a missed dose, lack of sleep and stress can trigger another seizure.
 - Write down for the doctor how the seizure started, what you saw, how long it lasted and how the person recovered.
+- If no ambulance is coming and any of the points under Call 112 if applies, take the person to a hospital or doctor yourself. How to do that safely: [Moving a casualty](/en/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Call 112 if
 
@@ -101,16 +99,14 @@ With febrile seizures, also call 112 if:
 
 - it is the first seizure of a child between 3 months and 5 years old;
 - the seizure lasts longer than 2 minutes or comes back during the same period of fever;
-- the child vomits, cannot bear light or has pinpoint bleeding in the skin (see topic 24).
+- the child vomits, cannot bear light or has pinpoint bleeding in the skin (see [Fever](/en/app/eerste-hulp/24-koorts-bij-kinderen-en-volwassenen/)).
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 - Have someone stay with the person until they are clear-headed again.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
 
 Source: [Gezondheid en Wetenschap: Epilepsy](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-epilepsie) · [Gezondheid en Wetenschap: Febrile seizures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-koortsstuipen) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
-
 
 ## Do not
 

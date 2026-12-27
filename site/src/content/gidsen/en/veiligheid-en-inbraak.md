@@ -2,32 +2,32 @@
 titel: "Safety and burglary"
 module: samenleven
 volgorde: 2
-kort: "Securing your home without electricity, keeping an eye on the neighbourhood together, what the law does and does not allow, avoiding violence and getting away, fraudsters at the door and staying safe on the move."
+kort: "Securing your home without an alarm and electricity, agreeing on a signal with the street, what to do if someone is in the house, avoiding arguments and violence, con artists at the door and staying safe when out and about."
 status: concept
 datum: "2026-12-26"
 bronnen:
+  - naam: "Natural Hazards Center: safety in public shelters"
+    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe: burglary prevention"
     url: "https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf"
   - naam: "BeSafe: safe at home"
     url: "https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf"
-  - naam: "Natural Hazards Center: safety in public shelters"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
   - naam: "BeSafe: circular on neighbourhood information networks"
     url: "https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf"
   - naam: "BeSafe: leaflet on neighbourhood information networks"
     url: "https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf"
+  - naam: "VRT NWS: catching burglars"
+    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
+  - naam: "VRT NWS: catching a thief in the act"
+    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
+  - naam: "CISA: de-escalation"
+    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "Belgian Criminal Code, book 1 (official gazette)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel"
   - naam: "Law of 20 July 1990 on pre-trial detention (official gazette)"
     url: "https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel"
-  - naam: "VRT NWS: catching a thief in the act"
-    url: "https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/"
-  - naam: "VRT NWS: catching burglars"
-    url: "https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/"
   - naam: "FPS Justice: prohibited weapons"
     url: "https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden"
-  - naam: "CISA: de-escalation"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
   - naam: "BeSafe: distraction burglary"
     url: "https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf"
   - naam: "ICRC: Staying alive"
@@ -37,6 +37,8 @@ origineel_datum: "2026-12-26"
 ---
 
 After disasters there are often rumours of looting. Research shows that crime does not usually rise then and that people mostly help each other. Even so, it is sensible to lock your home properly, especially when alarm, lighting and telephone are not working. The rule in this guide: **prevent, avoid, report**. Belongings can be replaced, you cannot.
+
+Source: [Natural Hazards Center: safety in public shelters](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Securing your home without electricity
 
@@ -49,7 +51,7 @@ A burglar needs only 1 weak spot and often gives up if it takes too long. So sta
 - Do not leave a key under the mat or in a flowerpot. Give a spare key to a neighbour you trust.
 - Put away ladders, bins and tools. They serve as a step or a crowbar.
 - Keep money, jewellery, emergency supplies and fuel out of sight. Do not talk about them either.
-- Do not show that you are away: ask a neighbour to empty the letterbox and move the curtains. Do not post a departure date on social media.
+- Do not let it show that you are away: have a neighbour empty the letterbox and move the curtains.
 
 **Good: solid locks**
 
@@ -68,8 +70,6 @@ A burglar needs only 1 weak spot and often gives up if it takes too long. So sta
 
 **Lighting.** Lamps with a small solar panel and a sensor work without the grid. In the evening, switch on a small LED lamp and close the curtains, so that nobody sees what you have at home.
 
-A burglary prevention adviser from the municipality or police will look at your home free of charge. Ask for this in quiet times.
-
 Source: [BeSafe: burglary prevention](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe: safe at home](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [Natural Hazards Center: safety in public shelters](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
 
 ## Watching over the neighbourhood together
@@ -86,37 +86,19 @@ Neighbours who know each other are the best security when the telephone does not
 
 - No patrols, no roadblocks, and do not stop anyone to ask for papers. That is police work.
 - No weapons or objects meant to serve as weapons.
-- Do not circulate recognisable photos or number plates of "suspects". Give them to the police.
+- No names or photos of "suspects" on the noticeboard. Give them to the police.
 - Do not treat anyone as a suspect because they look different or are not from the area. Write down behaviour, not origin.
 
-A neighbourhood information network (BIN) works like this with the local police: see, call the police, and only then inform the neighbours. There is more on working together in [Organising help in your neighbourhood](/en/app/gids/buurthulp-organiseren/).
+There is more about working together in [organising help in your neighbourhood](/en/app/gids/buurthulp-organiseren/).
 
 Source: [BeSafe: circular on neighbourhood information networks](https://www.besafe.be/sites/default/files/2022-10/OMZENDBRIEF%20BIN.pdf) · [BeSafe: leaflet on neighbourhood information networks](https://www.besafe.be/sites/default/files/2024-02/OPM_burger%20BIN-folder%20NL_0.pdf) · [Natural Hazards Center: safety in public shelters](https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters)
-
-## What the law allows
-
-This section is about Belgian law. It does not change because the power is off.
-
-| Situation | Allowed | Not allowed |
-|---|---|---|
-| You see someone committing an offence | calling the police, making noise, briefly holding the person until the police arrive if that is possible without danger | locking up, punishing, questioning or searching |
-| You hear afterwards who did it | reporting it to the police | going to get the person yourself |
-| You are attacked or see someone being attacked | defending yourself with what is needed to stop the attack, if there is no other way | carrying on once the attack is over |
-| Someone takes your belongings and runs off | shouting, remembering, reporting | chasing and hitting them |
-
-- **Caught in the act.** Anyone who holds a person caught in the act must report this to the police immediately. Holding someone is only allowed for what you see happening yourself, not for minor offences, and violence is in principle not allowed.
-- **Self-defence.** This applies only to an unlawful, serious attack on a person that is happening now, that you cannot avoid in any other way, and if your response is proportionate. It is about people, not belongings. A court judges this afterwards.
-- **Taking the law into your own hands** is prohibited.
-- **Prohibited weapons.** Pepper spray, electric shock devices, batons, knuckledusters, butterfly knives and spring knives are prohibited in Belgium, even for self-defence. An ordinary object that you carry in order to injure someone also counts as a prohibited weapon.
-
-Source: [Belgian Criminal Code, book 1 (official gazette)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Law of 20 July 1990 on pre-trial detention (official gazette)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS: catching a thief in the act](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS: catching burglars](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [FPS Justice: prohibited weapons](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## There is someone in the house
 
 1. **Do not go looking.** Make it clear that someone is there: put on a light, shout, slam a door. Most burglars then flee.
 2. **Leave the way out clear.** Someone who feels trapped becomes dangerous.
 3. **Bring everyone together** in a room that can be locked, or go outside to a neighbour if the way is clear.
-4. **Call 112**, or whistle or shout to the neighbours. Whisper if necessary and give your address first.
+4. **Get help:** whistle or shout to the neighbours, using the agreed signal. If the telephone works, call 101 (police) and give your address first.
 5. **If you come face to face:** keep your distance, show your hands, say calmly that they can leave. Give what is asked for.
 6. **Do not give chase.** Remember features and direction.
 7. **Do not touch anything afterwards** until the police have been. If that takes days, take photos, make a list and repair the lock.
@@ -142,9 +124,20 @@ Scarcity, tiredness and fear make people angry more quickly, including in a queu
 
 **Leave** as soon as you sense that it is going wrong, if there is a weapon, if people are drunk or if there is a group. Leave behind what you are carrying. Go towards light and people, not into a dead end. Then find help and report it.
 
-Violence at home: a crisis is no excuse. Agree a code word with a neighbour or friend that means "get help", keep papers and a bag ready outside the home and call 112 if there is immediate danger. Helplines are listed under Emergency numbers in the app.
+Violence in the home: a crisis is no excuse. Agree with a neighbour or friend on a code word that means "get help", keep papers and a bag ready outside your home and leave if there is immediate danger. If the telephone works, call 101 (police). Helplines are under [emergency numbers](/en/app/noodnummers/).
 
 Source: [CISA: de-escalation](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
+
+## What you may and may not do
+
+The law does not change because the power is out.
+
+- **Briefly detaining someone** is only allowed if you yourself see them committing an offence and it can be done without danger. Notify the police immediately. Locking up, questioning, searching or punishing them is not allowed.
+- **Defending yourself** is allowed if you or someone else is being attacked now, if you cannot get away, and with no more force than necessary. If the attack stops, you stop too. This is about people, not belongings.
+- **Chasing, hitting or taking back** what was stolen is not allowed. Remember, note down and report.
+- **Pepper spray, stun guns, batons, knuckledusters, butterfly knives and flick knives** are banned in Belgium, even for self-defence. An ordinary object that you carry in order to injure someone also counts as a prohibited weapon.
+
+Source: [Belgian Criminal Code, book 1 (official gazette)](https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel) · [Law of 20 July 1990 on pre-trial detention (official gazette)](https://www.ejustice.just.fgov.be/eli/wet/1990/07/20/1990099963/justel) · [VRT NWS: catching a thief in the act](https://www.vrt.be/vrtnws/nl/2025/04/07/wat-mag-ik-wel-en-niet-doen-als-ik-een-dief-op-heterdaad-betrap/) · [VRT NWS: catching burglars](https://www.vrt.be/vrtnws/nl/2023/11/14/wat-mag-je-doen-als-je-inbrekers-betrapt/) · [FPS Justice: prohibited weapons](https://justitie.belgium.be/nl/themas_en_dossiers/veiligheid_en_criminaliteit/wapens/categorie_n/verboden)
 
 ## Fraudsters at the door
 
@@ -189,3 +182,5 @@ Source: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_0
 - [ ] Everyone at home knows: do not search, make noise, get out or lock yourself in, get help.
 - [ ] Anyone who rings the bell shows a service card first.
 - [ ] There is no prohibited weapon in the house or car.
+
+Source: [BeSafe: burglary prevention](https://www.besafe.be/sites/default/files/2022-08/BeSafe_Inbraakpreventie_FolderA5_print_2021_Nl.pdf) · [BeSafe: safe at home](https://www.besafe.be/sites/default/files/2022-02/veilig_wonen_nl_web_1.pdf) · [BeSafe: distraction burglary](https://www.besafe.be/sites/default/files/2022-03/brochure_diefstal_met_lis_web.pdf)

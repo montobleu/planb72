@@ -2,26 +2,24 @@
 titel: "Bewaffneter Konflikt"
 module: conflict
 volgorde: 1
-kort: "Als Zivilperson in einem Kriegsgebiet leben: Schutz vor Beschuss, Luftangriffen und Drohnen, die Regel der zwei Wände, Wasser und Winter im Keller, Kontrollposten, Evakuierungskorridore und der Schutz, den Ihnen das Kriegsrecht gibt."
+kort: "Leben, wo gekämpft wird: Deckung suchen bei Schüssen, Tage im Keller durchhalten, hinausgehen, einen Kontrollposten passieren und einen Korridor nutzen."
 status: concept
 datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Internationaler bewaffneter Konflikt"
-    url: "https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/internationaler-bewaffneter-konflikt-ibk"
-  - naam: "ICRC: Staying alive"
-    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
   - naam: "dovidka.info: im Kampfgebiet"
     url: "https://dovidka.info/en/in-the-combat-area/"
-  - naam: "MCF (Schweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "dovidka.info: Schutzraum"
+  - naam: "ICRC: Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "Dovidka.info: What is a shelter"
     url: "https://dovidka.info/en/what-is-shelter/"
   - naam: "dovidka.info: Winter ohne Strom, Gas und Wasser"
     url: "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/"
-  - naam: "Suomi.fi (Finnland): militärische Konflikte"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
     url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
   - naam: "dovidka.info: Umgang mit Minengefahr"
     url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+  - naam: "MCF: In case of crisis or war (Broschüre)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "ICRC: humanitäre Korridore"
     url: "https://icrc.org/en/document/how-humanitarian-corridors-work"
   - naam: "ICRC: die Regeln des Krieges"
@@ -36,66 +34,28 @@ vertaling: machine
 origineel_datum: "2026-12-26"
 ---
 
-Die Wahrscheinlichkeit eines Krieges auf belgischem Gebiet ist laut den Behörden sehr gering. Dieser Ratgeber ist für den Ernstfall gedacht und für Menschen, die im Ausland in einen Konflikt geraten. Er bündelt Ratschläge des Internationalen Komitees vom Roten Kreuz und von Ländern mit Erfahrung im Zivilschutz. Für die ersten Minuten eines Alarms gibt es die Karte [Luftalarm oder bewaffneter Konflikt](/de/app/wat-nu/luchtalarm/), für die Vorbereitung die Karte [Kriegsgefahr oder Krieg](/de/app/wat-nu/gewapend-conflict/).
+Dieser Ratgeber behandelt das Leben in einem Gebiet, in dem gekämpft wird. Fallen jetzt Bomben oder Drohnen, gehen Sie zu [Luftalarm](/de/app/wat-nu/luchtalarm/). Zweifeln Sie, ob Sie bleiben oder gehen, beginnen Sie bei [Kriegsgefahr oder Krieg](/de/app/wat-nu/gewapend-conflict/).
 
-## Bleiben oder gehen
+## Schüsse oder Einschläge in der Nähe
 
-Entscheiden Sie früh. Wer wartet, bis gekämpft wird, geht im gefährlichsten Moment.
-
-| Situation | Entscheidung |
-|---|---|
-| Die Behörden fordern zum Verlassen auf und der Weg ist noch frei | gehen Sie, bei Tag |
-| Bei Ihnen leben Kinder, Kranke oder Menschen, die schlecht zu Fuß sind | gehen Sie früher als die anderen |
-| Auf dem Weg hinaus wird gekämpft | bleiben Sie im besten Schutzraum, bis es still ist oder es einen vereinbarten Durchgang gibt |
-| Ihr Haus liegt neben einem militärischen Ziel, einer Brücke, einem Bahnhof oder einem Treibstofflager | gehen Sie zumindest in ein anderes Viertel |
-| Sie haben Wasser, Essen, Wärme und einen guten Keller, und die Front ist weit weg | Bleiben ist möglich, mit einem Plan für den Aufbruch |
-
-Halten Sie die Fluchttasche bereit und hinterlassen Sie einen Zettel, wann und wohin Sie gegangen sind. Wie Sie aufbrechen, steht im Ratgeber [Evakuieren](/de/app/gids/evacuatie/).
-
-Quelle: [Nationales Krisenzentrum: Internationaler bewaffneter Konflikt](https://krisenzentrum.be/de/risiken-belgien/sicherheitsrisiken/internationaler-bewaffneter-konflikt-ibk) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Die Regel der zwei Wände
-
-Kommen Sie nicht unter die Erde, bringen Sie mindestens zwei Wände zwischen sich und draußen. Die erste Wand fängt den Schlag ab, die zweite Splitter und Trümmer.
-
-- Gute Orte: ein Flur, ein Badezimmer ohne Fenster, ein Abstellraum, der Platz unter einer stabilen Treppe in der Mitte des Gebäudes.
-- Wählen Sie tragende Wände aus Beton oder Vollziegel, keine Gipswand.
-- Bleiben Sie weg von Fenstern, Außenwänden, Spiegeln, Glastüren und schweren Schränken.
-- Meiden Sie die oberen Stockwerke, aber auch einen tief gelegenen Raum mit großen Fenstern zur Straße.
-- Setzen Sie sich mit dem Rücken an eine Innenwand auf den Boden oder legen Sie sich hin.
-
-**Von gut bis Notlösung:** ein eingerichteter Schutzraum oder eine U-Bahn-Station, ein Keller mit zwei Ausgängen, eine Tiefgarage, ein Innenraum mit zwei Wänden, ein Graben oder eine Mulde im offenen Gelände. Mehr dazu steht in [Der Schutzort in Ihrer eigenen Wohnung](/de/app/gids/schuilplek-in-huis/).
-
-Quelle: [dovidka.info: Schutzraum](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Beschuss, Bomben und Drohnen
-
-**Beschuss mit Granaten oder Raketen**
-
-- Ein Pfeifen und kurz danach eine Explosion bedeuten, dass es nah ist: Lassen Sie sich sofort fallen und schützen Sie Ihren Kopf.
-- Die ersten Einschläge sind oft der Beginn einer Serie. Nutzen Sie die Stille nach der ersten Salve, um in einen tieferen Schutzraum nahe einem Ausgang zu gehen, und bleiben Sie dort mindestens 10 Minuten.
-- Gehen Sie nicht nachsehen, wo es eingeschlagen hat. Ein zweiter Angriff auf dieselbe Stelle kommt vor.
-
-**Fliegerbomben.** Zwischen Alarm und Einschlag liegen manchmal nur 1 bis 5 Minuten. Gehen Sie in den Schutzort, den Sie in dieser Zeit sicher erreichen, nicht in einen besseren, der weiter weg liegt.
-
-**Drohnen.** Das Geräusch ähnelt einem Moped oder einer Kettensäge.
-
-- Gehen Sie in ein Gebäude, weg von Fenstern und Dach. Bäume verbergen Sie, schützen aber nicht vor Splittern.
-- Können Sie nirgends hinein, verlassen Sie offenes Gelände und ändern Sie regelmäßig die Richtung, etwa alle 7 bis 10 m.
-- Halten Sie sich von Militärfahrzeugen und von einer am Boden liegenden Drohne fern.
-
-**Schüsse auf der Straße**
+**Zu Fuß oder zu Hause**
 
 - Drinnen: Legen Sie sich hin, kriechen Sie in einen Innenraum, schauen Sie nicht hinaus.
 - Draußen: Legen Sie sich flach in einen Graben oder hinter eine Bordsteinkante oder dicke Mauer, mit den Füßen zum Geräusch. Ein Auto oder Kiosk hält keine Kugeln auf.
 - Bleiben Sie liegen, bis mindestens 5 Minuten kein Schuss mehr gefallen ist.
 - Ein Warnschuss ist ein Befehl anzuhalten. Gehen Sie nicht weiter.
 
+**Im Auto**
+
+- Fallen Einschläge in der Nähe, in 50 bis 100 m: Halten Sie an, steigen Sie aus und legen Sie sich flach in einen Graben, nicht unter oder neben das Auto.
+- Fallen sie weiter weg, fahren Sie zügig weiter.
+- Bleiben Sie weg von Militärfahrzeugen und Konvois.
+
 Quelle: [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf)
 
 ## Leben im Keller
 
-Rechnen Sie mit mindestens 2 Tagen, besser mit mehr. Richten Sie den Raum ein, bevor Sie ihn brauchen.
+Rechnen Sie mit mindestens 2 Tagen, besser mit mehr. Richten Sie den Raum ein, bevor Sie ihn brauchen. Den Raum wählen, Sandsäcke stapeln und Fenster schützen steht in [Schutzort zu Hause](/de/app/gids/schuilplek-in-huis/).
 
 **Der Raum**
 
@@ -127,7 +87,16 @@ Rechnen Sie mit mindestens 2 Tagen, besser mit mehr. Richten Sie den Raum ein, b
 - Führen Sie eine Liste, wer da ist und wer wann hinausgeht.
 - Halten Sie feste Zeiten für Essen und Schlafen ein und geben Sie jedem etwas zu tun.
 
-Quelle: [dovidka.info: Schutzraum](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: Winter ohne Strom, Gas und Wasser](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi (Finnland): militärische Konflikte](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
+**Durchhalten**
+
+- Lassen Sie immer eine Person wach bleiben: für den Alarm, für Brand und für schlechte Luft.
+- Nutzen Sie jeden stillen Moment, um zu lüften, den Toiletteneimer zu leeren und nasse Kleidung und Decken außerhalb des Kellers zu trocknen.
+- Lassen Sie eine einzige Lampe für alle brennen.
+- Waschen Sie sich die Hände nach der Toilette und vor dem Essen, auch bei wenig Wasser. Spülen Sie danach mit diesem Wasser den Toiletteneimer.
+- Stehen Sie jeden Tag eine Weile auf, gehen und strecken Sie sich.
+- Geht das Wasser aus, gehen Sie weg oder holen Sie Wasser bei der ersten langen Stille. Warten Sie nicht bis zur letzten Flasche.
+
+Quelle: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: Winter ohne Strom, Gas und Wasser](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
 
 ## Wieder hinausgehen
 
@@ -165,7 +134,7 @@ Quelle: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_0
 - Tragen Sie Ihren Personalausweis am Körper. Verteilen Sie Kopien, Geld und Telefonnummern auf verschiedene Stellen.
 - Fragen Sie sich, woher eine Nachricht kommt, bevor Sie sie weitererzählen. Siehe [Desinformation](/de/app/gids/desinformatie/).
 
-Quelle: [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Quelle: [dovidka.info: im Kampfgebiet](https://dovidka.info/en/in-the-combat-area/) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [MCF: In case of crisis or war (Broschüre)](https://rib.msb.se/filer/pdf/31523.pdf)
 
 ## Evakuierungskorridore
 
@@ -186,20 +155,9 @@ Auch im Krieg gelten Regeln. Sie halten keine Kugel auf, helfen Ihnen aber zu ve
 - Zivilpersonen dürfen nicht angegriffen werden. Im Zweifel gilt jemand als Zivilperson.
 - Sie verlieren diesen Schutz, solange Sie selbst unmittelbar an den Kämpfen teilnehmen.
 - Verwundete und Kranke müssen versorgt werden, egal zu welcher Seite sie gehören. Krankenhäuser, Rettungswagen und Helfende sind geschützt.
-- Zivilpersonen auszuhungern ist verboten. Nahrung, Wasser und Ernten sind geschützt.
 - Zivilpersonen müssen ein belagertes Gebiet verlassen können, und Menschen auf der Flucht dürfen nicht angegriffen werden.
-- In besetztem Gebiet muss die Besatzungsmacht für Nahrung und medizinische Versorgung sorgen und Schulen arbeiten lassen. Zwangsumsiedlung ist verboten.
 - Wer festgehalten wird, hat Anspruch auf menschliche Behandlung und auf Kontakt mit der Familie. Das Internationale Komitee vom Roten Kreuz kann Gefangene besuchen.
 
-**Das Schutzzeichen.** Ein rotes Kreuz, ein roter Halbmond oder ein roter Kristall auf weißem Grund schützt medizinische Dienste. Die drei Zeichen sind gleichwertig. Wer sie absichtlich angreift oder missbraucht, um Kämpfer zu verbergen, begeht ein Kriegsverbrechen. Bringen Sie das Zeichen nicht an Ihrem Haus, Auto oder Ihrer Tasche an, auch nicht in guter Absicht: Jeder Missbrauch schwächt den Schutz der echten Helfenden.
+**Das rote Kreuz, der rote Halbmond und der rote Kristall** schützen medizinische Dienste. Bringen Sie ein solches Zeichen nie an Ihrem Haus, Auto oder Ihrer Tasche an, auch nicht in guter Absicht.
 
 Quelle: [ICRC: die Regeln des Krieges](https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions) · [Rotes Kreuz Flandern: humanitäres Völkerrecht in Fragen und Antworten](https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf) · [ICRC: die Schutzzeichen](https://icrc.org/en/document/emblems) · [ICRC: humanitäre Korridore](https://icrc.org/en/document/how-humanitarian-corridors-work)
-
-## Checkliste
-
-- [ ] Ich kenne den besten Schutzort zu Hause, bei der Arbeit und in der Schule, und einen zweiten.
-- [ ] Der Keller hat 2 freie Ausgänge, Wasser, eine Toilette, Licht, ein Radio und warme Decken.
-- [ ] Papiere, Geld und Telefonnummern sind in der Fluchttasche und an meinem Körper.
-- [ ] Wir wissen, wann wir gehen und auf welchem Weg.
-- [ ] Die Kinder kennen die Regel für unbekannte Gegenstände.
-- [ ] Auf meinem Telefon sind keine Fotos von Soldaten oder Einschlägen.

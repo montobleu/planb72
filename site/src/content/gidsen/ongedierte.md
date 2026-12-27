@@ -65,7 +65,7 @@ Bron: [Vlaanderen.be: Overlast door ongewenste dieren](https://www.vlaanderen.be
 4. Zet er meteen meerdere, met enkele meters ertussen. Hou ze weg van kinderen en huisdieren.
 5. Controleer elke dag.
 
-Lijmvallen en vallen die het dier levend vangen, raden we af: de dieren plassen van angst en verspreiden zo ziektekiemen. Rattengif is gevaarlijk voor kinderen en huisdieren. Laat dat over aan je gemeente of een vakman. Meld ratten bij je gemeente zodra dat kan.
+Lijmvallen en vallen die het dier levend vangen, raden we af: de dieren plassen van angst en verspreiden zo ziektekiemen. Rattengif is gevaarlijk voor kinderen en huisdieren. Strooi het niet zelf. Spreek met de buren af dat iedereen tegelijk vallen zet en afval sluit, anders komen ze terug.
 
 **Opruimen**
 

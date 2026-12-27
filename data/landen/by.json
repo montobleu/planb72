@@ -1,0 +1,160 @@
+{
+  "code": "BY",
+  "naam": {
+    "nl": "Belarus",
+    "fr": "Biélorussie",
+    "de": "Belarus",
+    "en": "Belarus"
+  },
+  "talen": [
+    "be",
+    "ru"
+  ],
+  "bbox": [
+    23.17,
+    51.26,
+    32.77,
+    56.17
+  ],
+  "centrum": [
+    28.0,
+    53.7
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "101",
+      "wat": "Brandweer en reddingsdienst",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/belarus/getting-help"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/belarus/getting-help"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/belarus/getting-help"
+    },
+    {
+      "nummer": "8-801-100-1611",
+      "wat": "Kindertelefoon, gratis, dag en nacht",
+      "dringend": false,
+      "bron": "https://med.rechitsa.gov.by/index.php/informatsiya/profilaktika-suitsidov"
+    },
+    {
+      "nummer": "170",
+      "wat": "Telefonische psychologische hulp in Gomel en Grodno",
+      "dringend": false,
+      "bron": "https://med.rechitsa.gov.by/index.php/informatsiya/profilaktika-suitsidov"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio en tv",
+      "soort": "radio en tv",
+      "wat": "Na het signaal “Aandacht allen!” komt via de radio de boodschap wat er gebeurt en wat je moet doen.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van de staatsradio bij jou.",
+      "url": "https://belta.by/regions/view/kompleksnuju-proverku-sistemy-opoveschenija-grazhdanskoj-oborony-provedut-v-gomelskoj-oblasti-805463-2026/",
+      "bron": "https://belta.by/regions/view/kompleksnuju-proverku-sistemy-opoveschenija-grazhdanskoj-oborony-provedut-v-gomelskoj-oblasti-805463-2026/"
+    },
+    {
+      "naam": "Sirenes: «Внимание всем!»",
+      "soort": "signaal",
+      "wat": "De sirenes betekenen “Aandacht allen!”: zet de radio aan, luister het hele bericht af en doe wat het zegt. In de regio Gomel worden ze maandelijks getest; tests worden aangekondigd.",
+      "voorbereiden": "Onthoud: sirene betekent radio aan.",
+      "url": "https://belta.by/regions/view/kompleksnuju-proverku-sistemy-opoveschenija-grazhdanskoj-oborony-provedut-v-gomelskoj-oblasti-805463-2026/",
+      "bron": "https://belta.by/regions/view/rabotu-sistemy-opoveschenija-s-zapuskom-elektrosiren-proverjat-v-gomelskoj-oblasti-24-sentjabrja-802034-2026/"
+    },
+    {
+      "naam": "Waarschuwing rond de kerncentrale Astravets",
+      "soort": "alarmering op de telefoon",
+      "wat": "Binnen 5 km van de centrale: luidsprekers met geluid en spraak, plus sms.",
+      "voorbereiden": "Woon je in de buurt: weet waar je uitgiftepunt voor jodiumtabletten is.",
+      "url": "https://gosatomnadzor.mchs.gov.by/upload/iblock/a31/g4q1qb2i0ql5csznuh3u50lqowm8t71k/07092023_Otvety-na-voprosy-grazhdan-_dlya-publikatsii.pdf",
+      "bron": "https://gosatomnadzor.mchs.gov.by/upload/iblock/a31/g4q1qb2i0ql5csznuh3u50lqowm8t71k/07092023_Otvety-na-voprosy-grazhdan-_dlya-publikatsii.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Schuil binnen, bescherm je ademhaling en luister naar de berichten. Neem jodium alleen als de overheid dat meldt; haal je tabletten dan op bij je uitgiftepunt. Gebruik geen jodiumtinctuur als vervanging door in te nemen.",
+    "bron": "https://rbic.mchs.gov.by/upload/iblock/072/chto-takoe-provedenie-yodnoy-profilaktiki.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Zones rond Astravets: 3 km voor maatregelen vooraf of vlak na een lozing, 15 km voor dringende maatregelen (tabletten vooraf uitgedeeld); metingen tot 100 km, beperkingen op lokaal eten en water tot 300 km. Buurlanden hebben ook centrales dicht bij de grens.",
+    "coordinaten_status": "uit Wikipedia en OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "astravets",
+        "naam": "Astravets",
+        "soort": "Kerncentrale",
+        "land": "BY",
+        "lat": 54.7611,
+        "lon": 26.0892,
+        "schuilen_km": 15,
+        "jodium_km": 15,
+        "evacuatie_km": null
+      },
+      {
+        "id": "visaginas",
+        "naam": "Ignalina (Visaginas)",
+        "soort": "Kerncentrale (stilgelegd)",
+        "land": "LT",
+        "lat": 55.6011,
+        "lon": 26.5747,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "tsjornobyl",
+        "naam": "Tsjornobyl",
+        "soort": "Kerncentrale (stilgelegd)",
+        "land": "UA",
+        "lat": 51.3892,
+        "lon": 30.0994,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "varasj",
+        "naam": "Rivne (Varasj)",
+        "soort": "Kerncentrale",
+        "land": "UA",
+        "lat": 51.3278,
+        "lon": 25.8917,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "desnogorsk",
+        "naam": "Smolensk (Desnogorsk)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 54.1661,
+        "lon": 33.2392,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://gosatomnadzor.mchs.gov.by/upload/iblock/a31/g4q1qb2i0ql5csznuh3u50lqowm8t71k/07092023_Otvety-na-voprosy-grazhdan-_dlya-publikatsii.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Volg bij het signaal de radio. Bij stralingsgevaar is schuilen binnenshuis de eerste bescherming, samen met bescherming van neus en mond. Een openbare lijst met schuilplaatsen is niet gevonden; weet vooraf welke kelder of binnenruimte je gebruikt.",
+    "bron": "https://rbic.mchs.gov.by/upload/iblock/072/chto-takoe-provedenie-yodnoy-profilaktiki.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële norm gevonden",
+    "water_status": "niet genoemd door de overheid",
+    "advies_uren": null,
+    "advies_bron": "https://belta.by/regions/view/kompleksnuju-proverku-sistemy-opoveschenija-grazhdanskoj-oborony-provedut-v-gomelskoj-oblasti-805463-2026/"
+  }
+}

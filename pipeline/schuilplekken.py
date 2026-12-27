@@ -548,7 +548,7 @@ def main():
               "(gebruik --forceer).", file=sys.stderr)
         return 2
 
-    with open(doelmap / "schuilplekken.geojson", "w", encoding="utf-8") as f:
+    with open(op.lagenmap(land) / "schuilplekken.geojson", "w", encoding="utf-8") as f:
         f.write(tekst)
     UIT.mkdir(parents=True, exist_ok=True)
     csvpad = UIT / f"{land.lower()}-schuilplekken.csv"

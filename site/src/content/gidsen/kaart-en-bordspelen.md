@@ -4,17 +4,19 @@ module: kinderen
 volgorde: 6
 kort: "De regels van bekende kaartspelen, bordspelen die je zelf tekent, en spelletjes met papier en potlood of dobbelstenen, per leeftijd en aantal spelers, in eigen woorden."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "UNICEF en LEGO Foundation: Learning through play (2018)"
     url: "https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf"
+  - naam: "FIDE: Laws of Chess"
+    url: "https://handbook.fide.com/chapter/E012023"
 ---
 
 Spelletjes met kaarten, een getekend bord of papier en potlood vragen geen stroom en weinig ruimte. Ze passen bij elke leeftijd, je kunt ze spelen met twee of met tien, en kinderen oefenen er ongemerkt mee: tellen, plannen, beurten afwachten, tegen hun verlies kunnen. De regels hieronder zijn de gangbare basisregels, in eigen woorden. Van de meeste spelletjes bestaan veel huisregels. Spreek voor het begin af welke regels gelden.
 
 Wat je nodig hebt, staat bij elk spel. Een spel kaarten, een paar dobbelstenen, papier en potloden horen in het noodpakket: ze wegen bijna niets.
 
-Bron: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
+Bron: [UNICEF en LEGO Foundation: Learning through play (2018)](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf)
 
 ## Overzicht
 
@@ -31,9 +33,11 @@ Bron: [UNICEF: Learning through play](https://www.unicef.org/southsudan/media/53
 | Ludo | 2 tot 4 | 5 jaar | getekend bord, 1 dobbelsteen, 16 pionnen |
 | Molenspel | 2 | 7 jaar | getekend bord, 18 stukjes |
 | Dammen | 2 | 7 jaar | dambord, 40 schijven |
+| Schaken | 2 | 6 jaar | bord van 8 bij 8, 32 stukken |
 | Boter, kaas en eieren | 2 | 4 jaar | papier |
 | Kamertje verhuren | 2 tot 4 | 6 jaar | papier |
 | Galgje | 2 of meer | 6 jaar | papier |
+| Vier op een rij | 2 | 6 jaar | papier |
 | Zeeslag | 2 | 7 jaar | ruitjespapier |
 | Stad, land, rivier | 2 of meer | 8 jaar | papier |
 
@@ -178,13 +182,41 @@ Gangbaar is een bord van 10 bij 10 vakjes met 20 schijven per speler. Teken het 
 
 Voor jongere kinderen: speel op een bord van 8 bij 8 met 12 schijven per speler, en laat de verplichting om de meeste schijven te slaan weg.
 
-**Schaken** kun je ook spelen met zelf gemaakte stukken. Schrijf op elk stuk een letter: K (koning), D (dame), T (toren), L (loper), P (paard), en pionnen zonder letter. Ken je de regels, leer ze dan door aan kinderen vanaf ongeveer 6 jaar.
+**Schaken** (2 spelers, vanaf 6 jaar)
+
+Bord: 8 bij 8 vakjes. Het vakje rechtsonder is licht. Schrijf op elk stuk een letter: K (koning), D (dame), T (toren), L (loper), P (paard), en laat pionnen zonder letter. Elke speler heeft 16 stukken in een eigen kleur.
+
+Opstelling op de rij het dichtst bij jou: T, P, L, D, K, L, P, T. De dame staat op een vakje van haar eigen kleur. De 8 pionnen staan op de rij ervoor. Wit begint.
+
+| Stuk | Zo beweegt het |
+| --- | --- |
+| Koning | één vakje in elke richting |
+| Dame | zo ver je wilt, recht of schuin |
+| Toren | zo ver je wilt, recht |
+| Loper | zo ver je wilt, schuin |
+| Paard | twee vakjes recht en één opzij; het mag over andere stukken springen |
+| Pion | één vakje vooruit, vanaf de beginplaats ook twee; slaat één vakje schuin vooruit |
+
+1. Je slaat door op het vakje van een stuk van de ander te gaan staan. Dat stuk gaat van het bord.
+2. **Schaak.** Wordt je koning aangevallen, dan moet je dat meteen oplossen: de koning verzetten, een stuk ertussen zetten of de aanvaller slaan. Je mag je koning nooit zelf in schaak zetten.
+3. **Schaakmat.** Kan de koning niet meer weg uit schaak, dan is het spel voorbij en wint de ander.
+4. **Pat.** Sta je niet schaak maar kun je geen enkele geldige zet doen, dan is het gelijk.
+5. **Promotie.** Een pion die de overkant haalt, wordt een dame, toren, loper of paard naar keuze.
+6. **Rokade.** Staan koning en toren nog op hun beginplaats en is alles ertussen leeg, dan mag de koning twee vakjes naar de toren, en springt de toren over de koning. Het mag niet als de koning schaak staat of over of op een aangevallen vakje komt.
+7. **En passant.** Zet de ander een pion twee vakjes vooruit tot naast jouw pion, dan mag je die in je volgende zet slaan alsof hij één vakje ging.
+8. Komt dezelfde stand drie keer voor, dan mag je gelijkspel vragen.
+
+Voor beginners: speel eerst alleen met de pionnen en de koningen. Wie als eerste een pion aan de overkant krijgt, wint. Voeg daarna telkens één stuk toe.
+
+Bron: [FIDE: Laws of Chess](https://handbook.fide.com/chapter/E012023)
 
 ## Spelletjes met papier en potlood
 
 **Boter, kaas en eieren** (2 spelers, vanaf 4 jaar). Teken een rooster van 3 bij 3. Om de beurt zet je een kruisje of een rondje. Wie als eerste drie op een rij heeft, recht of schuin, wint.
 
 **Kamertje verhuren** (2 tot 4 spelers, vanaf 6 jaar). Zet een raster van stippen, bijvoorbeeld 6 bij 6. Om de beurt trek je een lijntje tussen twee stippen die naast elkaar liggen. Wie de vierde zijde van een hokje tekent, zet er zijn initiaal in en mag nog eens. Wie de meeste hokjes heeft, wint.
+
+**Vier op een rij** (2 spelers, vanaf 6 jaar). Teken een rooster van 7 kolommen en 6 rijen. Om de beurt kies je een kolom en teken je een kruisje of een rondje in het laagste vrije vakje. Wie vier op een rij heeft, recht of schuin, wint.
 
 **Galgje** (2 of meer spelers, vanaf 6 jaar). Een speler denkt aan een woord en zet een streepje per letter. De anderen raden om de beurt een letter. Zit die in het woord, dan komt ze op alle juiste plaatsen. Zit ze er niet in, dan teken je een deel van een galg of, rustiger voor jonge kinderen, een deel van een sneeuwpop of een bloem. Is de tekening af voordat het woord geraden is, dan wint de bedenker.
 

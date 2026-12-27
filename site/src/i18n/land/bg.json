@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général (police, ambulance, pompiers)",
+      "02 9154 411": "Intoxications : clinique de toxicologie Pirogov (Sofia)",
+      "116 111": "Ligne pour les enfants",
+      "0800 114 66": "Croix-Rouge : ligne de soutien psychosocial, gratuite"
+    },
+    "kanalen": {
+      "BG-ALERT": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alertes sur le téléphone mobile (diffusion cellulaire), en bulgare et en anglais. Testé en avril et en octobre.",
+        "voorbereiden": "Laissez les alertes d'urgence activées. Les messages de test ne s'affichent que si le canal de test est activé."
+      },
+      "Civiele bescherming (GDPBZN)": {
+        "naam": "Protection civile (GDPBZN)",
+        "soort": "site officiel",
+        "wat": "Direction de la sécurité incendie et de la protection civile : consignes par catastrophe et signaux des sirènes.",
+        "voorbereiden": "Gardez les signaux et les consignes sur papier."
+      },
+      "Bulgaarse nationale radio (Horizont) en tv (BNT)": {
+        "naam": "Radio nationale bulgare (Horizont) et télévision (BNT)",
+        "soort": "radio et télévision",
+        "wat": "En cas d'accident radiologique, les autorités informent par la radio et la télévision nationales.",
+        "voorbereiden": "Cherchez à l'avance la fréquence de votre région, notez-la et gardez une radio à piles."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte générale : 3 minutes, son qui monte par à-coups (toutes les 8 secondes). Fin d'alerte : 2 minutes de son continu. Alerte aérienne : 3 minutes de montée et descente progressive (toutes les 15 secondes) ; fin : 2 minutes de son continu. Essais : premier jour ouvrable d'avril et d'octobre ; alerte aérienne aussi le 2 juin à 12.00.",
+        "voorbereiden": "En cas d'alerte : rentrez et allumez la radio ou la télévision."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Restez calme et allumez la radio ou la télévision. Suivez strictement les consignes de radioprotection. Ne prenez pas d'iode sans ordre : de votre propre initiative, cela peut nuire. N'évacuez pas sans ordre. Respectez les consignes sur les aliments et l'eau.",
+      "opmerking": "La centrale de Kozloduy a des zones de planification d'urgence de 2 et 30 km. Dans les 30 km, l'alerte est donnée par sirènes. Cernavodă (Roumanie) est à moins de 100 km de la frontière. Le réacteur de recherche de Sofia est définitivement arrêté.",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "Aucune information sur un réseau national d'abris. Autour de Kozloduy : faute d'abri, calfeutrez portes et fenêtres chez vous et limitez les sorties."
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité indiquée. Protection civile : sac d'urgence avec trousse de secours, lampe, chargeur, radio, nourriture et eau pour 72 heures.",
+      "water_status": "aucune valeur en litres ; mais 72 heures"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf (Polizei, Rettungsdienst, Feuerwehr)",
+      "02 9154 411": "Vergiftungen: Toxikologische Klinik Pirogov (Sofia)",
+      "116 111": "Kindertelefon",
+      "0800 114 66": "Rotes Kreuz: psychosoziale Hilfe, kostenlos"
+    },
+    "kanalen": {
+      "BG-ALERT": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnungen auf dem Mobiltelefon (Cell Broadcast), auf Bulgarisch und Englisch. Test im April und Oktober.",
+        "voorbereiden": "Lassen Sie Notfallwarnungen eingeschaltet. Testmeldungen erscheinen nur bei aktiviertem Testkanal."
+      },
+      "Civiele bescherming (GDPBZN)": {
+        "naam": "Zivilschutz (GDPBZN)",
+        "soort": "offizielle Website",
+        "wat": "Direktion für Brandschutz und Zivilschutz: Verhaltensregeln je Katastrophe und Sirenensignale.",
+        "voorbereiden": "Bewahren Sie Signale und Regeln auf Papier auf."
+      },
+      "Bulgaarse nationale radio (Horizont) en tv (BNT)": {
+        "naam": "Bulgarischer Nationalrundfunk (Horizont) und Fernsehen (BNT)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei einem Strahlenunfall informieren die Behörden über den nationalen Rundfunk und das Fernsehen.",
+        "voorbereiden": "Suchen Sie vorab die Frequenz Ihrer Region, notieren Sie sie und halten Sie ein Batterieradio bereit."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Allgemeiner Alarm: 3 Minuten, sprunghaft ansteigender Ton (alle 8 Sekunden). Entwarnung: 2 Minuten Dauerton. Luftalarm: 3 Minuten gleichmäßig an- und abschwellend (alle 15 Sekunden); Ende: 2 Minuten Dauerton. Tests: erster Werktag im April und Oktober; Luftalarm auch am 2. Juni um 12.00 Uhr.",
+        "voorbereiden": "Bei Alarm: ins Haus gehen und Radio oder Fernseher einschalten."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Bleiben Sie ruhig und schalten Sie Radio oder Fernseher ein. Befolgen Sie die Strahlenschutzanweisungen genau. Nehmen Sie kein Jod ohne Anordnung: eigenmächtig kann das schaden. Evakuieren Sie nicht ohne Anordnung. Befolgen Sie die Regeln zu Lebensmitteln und Wasser.",
+      "opmerking": "Das Kernkraftwerk Kosloduj hat Notfallplanungszonen von 2 und 30 km. Innerhalb von 30 km wird per Sirene gewarnt. Cernavodă (Rumänien) liegt weniger als 100 km von der Grenze. Der Forschungsreaktor in Sofia ist endgültig stillgelegt.",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      }
+    },
+    "schuilen": {
+      "advies": "Zu einem landesweiten Schutzraumnetz wurden keine Angaben gefunden. Rund um Kosloduj: ohne Schutzraum Türen und Fenster zu Hause abdichten und das Hinausgehen einschränken."
+    },
+    "voorraad": {
+      "water_bron": "Keine Menge genannt. Zivilschutz: Notfallrucksack mit Verbandszeug, Taschenlampe, Ladegerät, Radio, Essen und Wasser für 72 Stunden.",
+      "water_status": "kein Wert in Litern; aber 72 Stunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number (police, ambulance, fire)",
+      "02 9154 411": "Poisoning: Pirogov toxicology clinic (Sofia)",
+      "116 111": "Child helpline",
+      "0800 114 66": "Red Cross psychosocial support line, free"
+    },
+    "kanalen": {
+      "BG-ALERT": {
+        "soort": "alerts on your phone",
+        "wat": "Alerts on your mobile phone (cell broadcast), in Bulgarian and English. Tested in April and October.",
+        "voorbereiden": "Leave emergency alerts on. Test messages only appear if the test channel is enabled."
+      },
+      "Civiele bescherming (GDPBZN)": {
+        "naam": "Civil protection (GDPBZN)",
+        "soort": "official website",
+        "wat": "Directorate for fire safety and civil protection: conduct rules per disaster and the siren signals.",
+        "voorbereiden": "Keep the signals and rules on paper."
+      },
+      "Bulgaarse nationale radio (Horizont) en tv (BNT)": {
+        "naam": "Bulgarian National Radio (Horizont) and TV (BNT)",
+        "soort": "radio and TV",
+        "wat": "In a radiation accident the authorities inform people through national radio and television.",
+        "voorbereiden": "Look up the frequency for your area in advance, write it down and keep a battery radio ready."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "General alarm: 3 minutes, tone jumping up repeatedly (every 8 seconds). All clear: 2 minutes steady tone. Air raid: 3 minutes smoothly rising and falling (every 15 seconds); end: 2 minutes steady tone. Tests: first working day of April and October; air raid signal also on 2 June at 12:00.",
+        "voorbereiden": "On alarm: go indoors and switch on radio or TV."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Stay calm and switch on radio or TV. Strictly follow radiation protection instructions. Do not take iodine without an order: on your own initiative it can harm you. Do not evacuate without an order. Follow the rules on food and water.",
+      "opmerking": "Kozloduy nuclear power plant has emergency planning zones of 2 and 30 km. Within 30 km sirens warn you. Cernavodă (Romania) is less than 100 km from the border. The research reactor in Sofia is permanently shut down.",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      }
+    },
+    "schuilen": {
+      "advies": "No information about a national shelter network was found. Around Kozloduy: without a shelter, seal doors and windows at home and limit going outside."
+    },
+    "voorraad": {
+      "water_bron": "No amount given. Civil protection: emergency backpack with first aid kit, torch, charger, radio, food and water for 72 hours.",
+      "water_status": "no value in litres; 72 hours stated"
+    }
+  }
+}

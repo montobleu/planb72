@@ -1,9 +1,9 @@
 ---
 titel: Verschlucken
 volgorde: 4
-kort: "Kann jemand nicht mehr husten, sprechen oder atmen: Geben Sie 5 Rückenschläge, dann 5 Oberbauchkompressionen (bei einem Säugling 5 Bruststöße), und wechseln Sie ab."
+kort: "Husten geht noch: husten lassen. Geht es nicht mehr: 5 Schläge zwischen die Schulterblätter, dann 5 Bauchstöße (Baby, Schwangere: Bruststöße). Wiederholen."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Verschlucken"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking
@@ -22,7 +22,7 @@ bronnen:
   - naam: "112.be: Häufig gestellte Fragen"
     url: https://112.be/de/haeufig-gestellte-fragen
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Erkennen
@@ -42,8 +42,6 @@ Schweres Verschlucken: Die Atemwege sind (fast) vollständig blockiert.
 - Sie greift mit einer oder beiden Händen an den Hals und gerät in Panik.
 - Der Kopf kann sich rot oder blau verfärben. Lippen, Ohren, Finger und Zehen werden bläulich.
 - Das Bewusstsein kann allmählich schwinden.
-
-Ein höheres Risiko haben: kleine Kinder, ältere Menschen, Menschen mit eingeschränktem Bewusstsein oder mit einer Erkrankung, die Schlucken und Husten stört (zum Beispiel nach einem Schlaganfall, bei Parkinson, Zerebralparese oder Demenz), Menschen unter dem Einfluss von Alkohol oder Drogen und Menschen mit schlechten Zähnen.
 
 Quelle: [Gezondheid en Wetenschap: Verschlucken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [VRT NWS: Rotes Kreuz über Ersticken](https://www.vrt.be/vrtnws/nl/2026/09/23/rode-kruis-eerste-hulp-bij-iemand-die-stikt-heimlich/)
 
@@ -92,8 +90,8 @@ Bei einem Säugling geben Sie Bruststöße, keine Oberbauchkompressionen.
 ### Wenn die Person bewusstlos wird
 
 1. Legen Sie die Person vorsichtig auf den Boden.
-2. Rufen Sie 112 an oder lassen Sie anrufen, wenn das noch nicht geschehen ist. Lassen Sie jemanden einen AED holen, wenn einer in der Nähe ist. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn und Thema 2.
-3. Beginnen Sie sofort mit der Wiederbelebung, mit Herzdruckmassage und Beatmungen (siehe Thema 2). Die Kompressionen erhöhen den Druck in den Atemwegen und können den Gegenstand lösen. Machen Sie weiter, auch wenn sich der Gegenstand nicht löst, bis der Rettungsdienst da ist.
+2. Rufen Sie 112 an oder lassen Sie anrufen, wenn das noch nicht geschehen ist. Lassen Sie jemanden einen AED holen, wenn einer in der Nähe ist. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn und [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/).
+3. Beginnen Sie sofort mit der Wiederbelebung, mit Herzdruckmassage und Beatmungen (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)). Die Kompressionen erhöhen den Druck in den Atemwegen und können den Gegenstand lösen. Machen Sie weiter, auch wenn sich der Gegenstand nicht löst, bis der Rettungsdienst da ist.
 4. Bei einem Säugling: Geben Sie Beatmungen und Herzdruckmassage wie bei der Wiederbelebung eines Säuglings.
 5. Sehen Sie den Gegenstand im Mund, entfernen Sie ihn vorsichtig.
 
@@ -106,6 +104,7 @@ Quelle: [Gezondheid en Wetenschap: Verschlucken](https://www.gezondheidenwetensc
 - Hat sich der Gegenstand gelöst und atmet die Person wieder normal, bleiben Sie bei ihr und beobachten Sie ihre Atmung. Nach Oberbauchkompressionen kann es innere Verletzungen geben, und ein Stück des Gegenstands kann in der Lunge stecken und später Beschwerden verursachen.
 - Lassen Sie die Person so schnell wie möglich von einem Arzt untersuchen, auch wenn das Problem gelöst scheint. So wird geprüft, ob der Gegenstand oder die Handgriffe keine Verletzung verursacht haben.
 - Achten Sie in den folgenden Stunden und Tagen auf anhaltenden Husten, Schluckbeschwerden oder das Gefühl, dass noch etwas im Hals steckt. Das sind Gründe, doch noch einen Arzt aufzusuchen.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [Gezondheid en Wetenschap: Verschlucken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking)
 
@@ -119,9 +118,8 @@ Gehen Sie auch zu einem Arzt, wenn die Person weiter hustet, schlecht schlucken 
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Verschluckt sich ein Kind schwer, bleiben Sie beim Kind und gehen Sie nicht selbst weg, um Hilfe zu holen.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Verschlucken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verslikking) · [Croix-Rouge de Belgique: mise à jour 2024](https://formations.croix-rouge.be/files/files/espace-relais/Relais-BEPS-Mise-jour-2024.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [ERC Guidelines 2021: Paediatric Life Support](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Pa.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 

@@ -1,7 +1,7 @@
 ---
 titel: Een slachtoffer verplaatsen
 volgorde: 28
-kort: "Verplaats een slachtoffer alleen als het in gevaar is of als er geen hulp tot bij jullie kan komen. Kies de kortste weg naar een veilige plek, laat zelf stappen wie dat kan en til met je benen, niet met je rug."
+kort: "Verplaats alleen bij gevaar of als er geen hulp tot bij jullie komt. Kies de kortste weg, laat zelf stappen wie dat kan en til met je benen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -35,10 +35,9 @@ De basisregel is: laat een slachtoffer liggen of zitten waar het is. Verplaatsen
 
 **Verplaats later** als er geen direct gevaar is, maar hulp zeker niet tot bij jullie komt. Neem dan de tijd: verzorg eerst, maak een draagberrie en zoek helpers.
 
-**Verdenk een nek- of rugletsel** na een val van hoogte, een verkeersongeval of een klap op het hoofd (zie onderwerp 9). Verplaats dan alleen bij direct gevaar.
+**Verdenk een nek- of rugletsel** na een val van hoogte, een verkeersongeval of een klap op het hoofd (zie [Hoofd-, nek- en rugletsel](/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)). Verplaats dan alleen bij direct gevaar.
 
 Bron: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [Gezondheid en Wetenschap: Wervelletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Wat doen
 
@@ -104,18 +103,16 @@ Test de draagberrie eerst met iemand die niet gewond is.
 
 Bron: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [DGUV Information 204-007: Handbuch zur Ersten Hilfe](https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [Gezondheid en Wetenschap: Wervelletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
-
 ## Als hulp lang op zich laat wachten
 
 - Leg het slachtoffer op een deken of karton en dek het toe. De grond koelt sterk af.
-- Laat het de houding kiezen die het minst pijn doet. Leg een bewusteloos slachtoffer dat normaal ademt in stabiele zijligging (zie onderwerp 1).
-- Is de weg lang of hobbelig, spalk een gebroken been dan voor je vertrekt (zie onderwerp 8).
+- Laat het de houding kiezen die het minst pijn doet. Leg een bewusteloos slachtoffer dat normaal ademt in stabiele zijligging (zie [Stabiele zijligging](/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+- Is de weg lang of hobbelig, spalk een gebroken been dan voor je vertrekt (zie [Breuken](/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)).
 - Moet je ver dragen, spreek dan rustpunten af en stuur iemand vooruit om hulp te halen.
 - Kijk onderweg elke paar minuten naar bewustzijn, ademhaling en verbanden.
 - Laat een briefje achter met de tijd, het aantal personen en waar jullie heen gaan.
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Bel 112 als
 
@@ -126,12 +123,10 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Stuur twee mensen om hulp als dat kan. Geef ze een briefje mee met de plaats en de toestand van het slachtoffer.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
 
 Bron: [Gezondheid en Wetenschap: Wervelletsels](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
-
 
 ## Niet doen
 

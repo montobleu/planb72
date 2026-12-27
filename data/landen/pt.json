@@ -1,0 +1,115 @@
+{
+  "code": "PT",
+  "naam": {
+    "nl": "Portugal",
+    "fr": "Portugal",
+    "de": "Portugal",
+    "en": "Portugal"
+  },
+  "talen": [
+    "pt"
+  ],
+  "bbox": [
+    -9.53,
+    36.95,
+    -6.18,
+    42.16
+  ],
+  "centrum": [
+    -8.2,
+    39.6
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: ambulance, brandweer, politie",
+      "dringend": true,
+      "bron": "https://prociv.gov.pt"
+    },
+    {
+      "nummer": "800 250 250",
+      "wat": "Vergiftiging: antigifcentrum (CIAV), gratis, 24 uur per dag",
+      "dringend": true,
+      "bron": "https://www.inem.pt/category/servicos/centro-de-informacao-antivenenos/"
+    },
+    {
+      "nummer": "808 24 24 24",
+      "wat": "SNS 24: medisch advies en doorverwijzing, niet voor levensgevaar",
+      "dringend": false,
+      "bron": "https://www.sns24.gov.pt/"
+    },
+    {
+      "nummer": "1411",
+      "wat": "Psychische nood en zelfmoordgedachten: psychologen en verpleegkundigen",
+      "dringend": false,
+      "bron": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/nova-linha-de-prevencao-do-suicidio-entra-em-funcionamento"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "SOS Criança: hulplijn voor kinderen",
+      "dringend": false,
+      "bron": "https://iacrianca.pt"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sms van de civiele bescherming (AvisoPROCIV)",
+      "soort": "alarmering op de telefoon",
+      "wat": "Bij extreem gevaar stuurt ANEPC een gratis sms naar alle toestellen in het bedreigde gebied, zonder inschrijving. De afzender is altijd AvisoPROCIV. Het gebeurt maar uitzonderlijk.",
+      "voorbereiden": "Negeer berichten van een andere afzender. Wacht niet op een sms als je zelf gevaar ziet.",
+      "url": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/",
+      "bron": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/"
+    },
+    {
+      "naam": "ANEPC (prociv.gov.pt)",
+      "soort": "officiële website",
+      "wat": "Officiële site van de civiele bescherming met waarschuwingen aan de bevolking en persberichten.",
+      "voorbereiden": "Noteer 112 en de adressen van brandweer (bombeiros) en politie bij je in de buurt.",
+      "url": "https://prociv.gov.pt",
+      "bron": "https://prociv.gov.pt"
+    },
+    {
+      "naam": "Radio (Antena 1 en lokale zenders)",
+      "soort": "radio en tv",
+      "wat": "De civiele bescherming zegt: zet na een aardbeving de radio aan en volg de aanbevelingen. Antena 1 is de publieke radio.",
+      "voorbereiden": "Hou een radio op batterijen, een zaklamp en een fluitje klaar.",
+      "url": null,
+      "bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Blijf binnen (thuis, op school, op het werk of op een plek die de overheid aanwijst) zolang de overheid dat vraagt: dat is een eenvoudige en zeer doeltreffende bescherming. Evacueer als de overheid het beveelt. Neem stabiel jodium alleen op aanwijzing van de overheid.",
+    "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao",
+    "uitbreidingszone_km": null,
+    "opmerking": "Portugal heeft geen kerncentrale. De Spaanse centrale van Almaraz, aan de Taag, ligt ongeveer 100 km van de grens. Er zijn geen Portugese planningszones in km gevonden. De Spaanse zones (10 en 30 km) blijven in Spanje. Jodium en evacuatie verwacht het Portugese milieuagentschap niet nodig te hebben in Portugal.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27)",
+    "sites": [
+      {
+        "id": "almaraz",
+        "naam": "Almaraz",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 39.8074,
+        "lon": -5.6956,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilplaatsen voor de bevolking. Schuilen doe je in een gebouw, thuis of op een plek die de overheid aanwijst. Werkt bellen niet, ga dan als het kan naar de brandweer (bombeiros) of de politie.",
+    "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "ANEPC (aardbevingsfolder): water en conserven in huis voor twee tot drie dagen, zonder hoeveelheid per persoon",
+    "water_status": "hoeveelheid water niet genoemd",
+    "advies_uren": 72,
+    "advies_bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+  }
+}

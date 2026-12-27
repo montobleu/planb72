@@ -1,0 +1,134 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général",
+      "129": "Police",
+      "127": "Ambulance (aide médicale urgente)",
+      "128": "Pompiers et secours",
+      "0800 0911": "Centre de contact de la protection civile, gratuit, aux heures de bureau",
+      "116 111": "Ligne pour les enfants (ALO 116)",
+      "116 117": "Ligne d'aide pour les femmes et les filles, aussi en cas de violences familiales"
+    },
+    "kanalen": {
+      "Civiele bescherming (AKMC)": {
+        "naam": "Protection civile (AKMC)",
+        "soort": "site officiel",
+        "wat": "Agence nationale de protection civile : guide par type de catastrophe et alertes en quatre couleurs (vert, jaune, orange, rouge).",
+        "voorbereiden": "Apprenez les codes couleur et gardez le guide de l'AKMC sur papier."
+      },
+      "Radio Tirana 1 (RTSH)": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique ; les alertes passent par la radio et la télévision. À Tirana sur FM 99,5.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre région."
+      },
+      "Sms-waarschuwing": {
+        "naam": "Alerte SMS",
+        "soort": "alerte sur le téléphone",
+        "wat": "Des alertes peuvent arriver par SMS. Il n'y a pas de diffusion cellulaire.",
+        "voorbereiden": "Suivez aussi la radio et la télévision et prévenez vos voisins."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez immédiatement. Laissez les vestes dehors si vous êtes resté longtemps à l'extérieur et lavez la peau découverte. Fermez portes et fenêtres, coupez climatisation et ventilation, bouchez les fentes et restez à l'intérieur, comptez 24 heures. Écoutez la radio ou la télévision.",
+      "opmerking": "L'Albanie n'a pas de centrale nucléaire et il n'y en a aucune à moins de 100 km de la frontière.",
+      "coordinaten_status": "aucun site repris",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur un réseau d'abris publics. En cas d'accident radiologique, abritez-vous dans une maison, un appartement ou un abri. Repérez à l'avance l'endroit le plus sûr chez vous, aussi pour un séisme."
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité d'eau indiquée. Protection civile (AKMC), en cas d'isolement par la neige : vivres, eau et bois de chauffage pour au moins 15 jours.",
+      "water_status": "aucune valeur en litres trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf",
+      "129": "Polizei",
+      "127": "Rettungsdienst (medizinischer Notfall)",
+      "128": "Feuerwehr und Rettung",
+      "0800 0911": "Kontaktzentrum des Zivilschutzes, kostenlos, zu Bürozeiten",
+      "116 111": "Kindertelefon (ALO 116)",
+      "116 117": "Hilfetelefon für Frauen und Mädchen, auch bei häuslicher Gewalt"
+    },
+    "kanalen": {
+      "Civiele bescherming (AKMC)": {
+        "naam": "Zivilschutz (AKMC)",
+        "soort": "offizielle Website",
+        "wat": "Nationale Zivilschutzagentur: Ratgeber je Katastrophenart und Warnstufen in vier Farben (Grün, Gelb, Orange, Rot).",
+        "voorbereiden": "Prägen Sie sich die Farbstufen ein und bewahren Sie den AKMC-Ratgeber auf Papier auf."
+      },
+      "Radio Tirana 1 (RTSH)": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Radio; Warnungen laufen über Radio und Fernsehen. In Tirana auf UKW 99,5.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz Ihrer Region."
+      },
+      "Sms-waarschuwing": {
+        "naam": "SMS-Warnung",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnungen können per SMS kommen. Cell Broadcast gibt es nicht.",
+        "voorbereiden": "Verfolgen Sie auch Radio und Fernsehen und warnen Sie Nachbarn."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort ins Haus. Lassen Sie Jacken draußen, wenn Sie lange draußen waren, und waschen Sie unbedeckte Haut. Schließen Sie Fenster und Türen, schalten Sie Klimaanlage und Lüftung aus, dichten Sie Ritzen ab und bleiben Sie drinnen, rechnen Sie mit 24 Stunden. Hören Sie Radio oder sehen Sie fern.",
+      "opmerking": "Albanien hat kein Kernkraftwerk, und es gibt keines innerhalb von 100 km der Grenze.",
+      "coordinaten_status": "keine Standorte aufgenommen",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Zu einem Netz öffentlicher Schutzräume wurden keine amtlichen Angaben gefunden. Bei einem Strahlenunfall suchen Sie Schutz im Haus, in der Wohnung oder in einem Schutzraum. Suchen Sie zu Hause vorab den sichersten Platz, auch für ein Erdbeben."
+    },
+    "voorraad": {
+      "water_bron": "Keine Wassermenge genannt. Zivilschutz (AKMC), bei Einschneien: Essen, Wasser und Brennholz für mindestens 15 Tage.",
+      "water_status": "kein Wert in Litern gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number",
+      "129": "Police",
+      "127": "Ambulance (emergency medical help)",
+      "128": "Fire and rescue service",
+      "0800 0911": "Civil protection contact centre, free, office hours",
+      "116 111": "Child helpline (ALO 116)",
+      "116 117": "Helpline for women and girls, including domestic violence"
+    },
+    "kanalen": {
+      "Civiele bescherming (AKMC)": {
+        "naam": "Civil protection (AKMC)",
+        "soort": "official website",
+        "wat": "National Civil Protection Agency: guide per type of disaster and alerts in four colours (green, yellow, orange, red).",
+        "voorbereiden": "Learn the colour codes and keep the AKMC guide on paper."
+      },
+      "Radio Tirana 1 (RTSH)": {
+        "soort": "radio and TV",
+        "wat": "Public radio; warnings go out on radio and television. In Tirana on FM 99.5.",
+        "voorbereiden": "Keep a battery radio ready and write down the frequency for your area."
+      },
+      "Sms-waarschuwing": {
+        "naam": "SMS alert",
+        "soort": "alerts on your phone",
+        "wat": "Warnings can arrive by text message. There is no cell broadcast.",
+        "voorbereiden": "Also follow radio and TV and warn neighbours."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get indoors immediately. Leave jackets outside if you were out for long and wash uncovered skin. Close windows and doors, switch off air conditioning and ventilation, seal gaps and stay inside, expect 24 hours. Listen to the radio or TV.",
+      "opmerking": "Albania has no nuclear power plant and there is none within 100 km of the border.",
+      "coordinaten_status": "no sites listed",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "No official information about a network of public shelters was found. In a radiation accident, shelter in a house, flat or shelter. Identify the safest spot at home in advance, also for an earthquake."
+    },
+    "voorraad": {
+      "water_bron": "No amount of water given. Civil protection (AKMC), when snowed in: food, water and firewood for at least 15 days.",
+      "water_status": "no value in litres found"
+    }
+  }
+}

@@ -5,10 +5,12 @@ import (
 	"net"
 	"net/http"
 	"net/http/httptest"
+	"net/url"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
+	"time"
 )
 
 func maakBestand(t *testing.T, p string, inhoud string) {
@@ -216,3 +218,94 @@ func TestPoortFallback(t *testing.T) {
 }
 
 func netIP(s string) net.IP { return net.ParseIP(s) }
+
+func TestZoekManifest(t *testing.T) {
+	basis := t.TempDir()
+	site := filepath.Join(basis, "planb72")
+	prog := filepath.Join(basis, "programma")
+	for _, m := range []string{site, prog} {
+		if err := os.Mkdir(m, 0o755); err != nil {
+			t.Fatal(err)
+		}
+	}
+	exe := filepath.Join(prog, "planb72-start")
+	if got := zoekManifest(site, exe); got != "" {
+		t.Fatalf("zonder manifest: %q", got)
+	}
+	oud := filepath.Join(basis, "planb72-pakketten.json")
+	nieuw := filepath.Join(basis, "planb72-pakketten (1).json")
+	for _, p := range []string{oud, nieuw} {
+		if err := os.WriteFile(p, []byte("{}"), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	vroeger := time.Now().Add(-time.Hour)
+	if err := os.Chtimes(oud, vroeger, vroeger); err != nil {
+		t.Fatal(err)
+	}
+	if got := zoekManifest(site, exe); got != nieuw {
+		t.Fatalf("nieuwste verwacht, kreeg %q", got)
+	}
+}
+
+func TestAlBinnen(t *testing.T) {
+	basis := t.TempDir()
+	site := filepath.Join(basis, "planb72")
+	if err := os.MkdirAll(filepath.Join(site, "data", "be"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	m := filepath.Join(basis, "planb72-pakketten.json")
+	inhoud := `{"formaat":"planb72-pakketten","versie":1,"bestanden":[{"pad":"data/be/a.geojson","url":"https://planb72.org/data/be/a.geojson","bytes":3,"sha256":null}]}`
+	if err := os.WriteFile(m, []byte(inhoud), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if alBinnen(m, site) {
+		t.Fatal("bestand ontbreekt nog")
+	}
+	if err := os.WriteFile(filepath.Join(site, "data", "be", "a.geojson"), []byte("abc"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if !alBinnen(m, site) {
+		t.Fatal("alles staat er met de juiste grootte")
+	}
+}
+
+func TestAanwezig(t *testing.T) {
+	site := t.TempDir()
+	for p, inhoud := range map[string]string{
+		"data/be-z9.pmtiles": "1234", "data/route/be-ant.pb72r": "12", "data/zim/w.zim": "1", "data/be/aed.geojson": "123",
+		"data/nl-z9.deel": "1", "data/kaarten.json": "{}", "data/.stil/x.zim": "1",
+	} {
+		if err := os.MkdirAll(filepath.Dir(filepath.Join(site, p)), 0o755); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.WriteFile(filepath.Join(site, p), []byte(inhoud), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	w := httptest.NewRecorder()
+	r := httptest.NewRequest("GET", "http://127.0.0.1:7272/data/aanwezig.json", nil)
+	nieuweHandler(site, true).ServeHTTP(w, r)
+	want := `{"bestanden":{"be-z9.pmtiles":4,"be/aed.geojson":3,"route/be-ant.pb72r":2,"zim/w.zim":1},"formaat":"planb72-aanwezig"}`
+	if got := strings.TrimSpace(w.Body.String()); got != want {
+		t.Fatalf("kreeg %s", got)
+	}
+}
+
+func TestVanKiwix(t *testing.T) {
+	for adres, wil := range map[string]bool{
+		"https://download.kiwix.org/zim/a.zim": true, "http://download.kiwix.org/zim/a.zim": false,
+		"https://download.kiwix.org.kwaad.example/a.zim": false, "https://x@download.kiwix.org/a.zim": false,
+	} {
+		u, err := url.Parse(adres)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if vanKiwix(u, "ab") != wil {
+			t.Errorf("%s: verwacht %v", adres, wil)
+		}
+		if vanKiwix(u, "") {
+			t.Errorf("%s: zonder controlesom nooit", adres)
+		}
+	}
+}

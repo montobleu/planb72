@@ -1,7 +1,7 @@
 ---
 titel: "Diabetes: zu niedriger oder zu hoher Zucker"
 volgorde: 20
-kort: "Wird jemand mit Diabetes plötzlich blass, schwitzig, zittrig oder verwirrt und kann noch schlucken, geben Sie sofort etwas mit viel Zucker. Wissen Sie nicht, ob der Zucker zu niedrig oder zu hoch ist, geben Sie ebenfalls Zucker. Bewusstlos oder keine Besserung: Rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Blass, schwitzend, zittrig oder verwirrt und kann schlucken: sofort viel Zucker geben, auch im Zweifel. Bewusstlos: nichts in den Mund, auf die Seite."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -43,7 +43,6 @@ Fragen Sie, ob die Person Diabetes hat. Achten Sie auf ein Armband, eine Karte, 
 
 Quelle: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Was tun
 
 ### Die Person ist wach und kann schlucken
@@ -62,7 +61,7 @@ Ein Kind, das wach ist, aber nicht mitmacht: Legen Sie einen halben Teelöffel Z
 
 1. Geben Sie nichts in den Mund.
 2. Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
-3. Bewusstlos und normale Atmung: stabile Seitenlage (siehe Thema 5). Keine normale Atmung: Beginnen Sie mit der Wiederbelebung (siehe Thema 2).
+3. Bewusstlos und normale Atmung: stabile Seitenlage (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)). Keine normale Atmung: Beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 4. Hat sie ein Notfallmittel mit Glukagon bei sich, darf jemand, der das gelernt hat, es wie verordnet geben.
 
 ### Verdacht auf zu hohen Zucker
@@ -72,33 +71,30 @@ Ein Kind, das wach ist, aber nicht mitmacht: Legen Sie einen halben Teelöffel Z
 
 Quelle: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Messen Sie nach einer Unterzuckerung den Blutzucker nach 15 Minuten erneut und danach regelmäßig. Eine Unterzuckerung kann wiederkommen. Lassen Sie die Person in den ersten Stunden nicht allein.
 - Halten Sie Zucker, Traubenzucker oder normale Limonade immer griffbereit, auch im Notgepäck und unterwegs.
 - Schreiben Sie auf, was die Person gegessen hat, wann sie Insulin oder Tabletten genommen hat und welche Werte gemessen wurden.
-- Ohne Insulin oder mit wenig Essen kann es in beide Richtungen schiefgehen. Wie Sie Insulin ohne Strom aufbewahren und was Sie vorab mit Ihrem Arzt vereinbaren, lesen Sie im Ratgeber Medikamente und Pflege.
+- Ohne Insulin oder mit wenig Essen kann es in beide Richtungen schiefgehen. Wie Sie Insulin ohne Strom aufbewahren und was Sie vorab mit Ihrem Arzt vereinbaren, lesen Sie in [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
 - Wer Diabetes hat und erbricht, Durchfall hat oder nicht essen kann, holt früher medizinische Hilfe als andere.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [Gezondheid en Wetenschap: Schwerer Durchfall](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ernstige-diarree) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
-
 
 ## Rufen Sie 112 an, wenn
 
 - die Person bewusstlos ist oder wird, Krämpfe hat oder nicht schlucken kann;
 - es ihr nicht besser geht, nachdem Sie Zucker gegeben haben;
 - sie benommen oder verwirrt ist und Sie einen zu hohen Zucker vermuten;
-- Sie nicht sicher sind, dass es eine Unterzuckerung ist, und auch ein Schlaganfall möglich ist (siehe Thema 10).
+- Sie nicht sicher sind, dass es eine Unterzuckerung ist, und auch ein Schlaganfall möglich ist (siehe [Schlaganfall und Herzinfarkt](/de/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Ist die Person wach, geben Sie zuerst Zucker und holen Sie erst danach Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Diabetes](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-diabetes) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

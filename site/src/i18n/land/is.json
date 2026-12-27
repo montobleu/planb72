@@ -1,0 +1,140 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Toutes les urgences : police, ambulance, pompiers, secours. Appel, SMS, application ou chat.",
+      "543 2222": "Centre antipoison de l'hôpital Landspítali, jour et nuit",
+      "1700": "Conseil médical et information santé : appelez avant d'aller dans un centre de santé",
+      "1717": "Ligne d'écoute de la Croix-Rouge en cas de détresse, aussi pour les enfants, jour et nuit",
+      "1799": "Píeta : ligne d'aide en cas d'idées suicidaires, jour et nuit"
+    },
+    "kanalen": {
+      "Sms-waarschuwing van 112": {
+        "naam": "Alerte SMS du 112",
+        "soort": "alerte sur le téléphone",
+        "wat": "La protection civile envoie des SMS aux téléphones dans la zone menacée. Tous ne les reçoivent pas : environ 9-10 % n'arrivent pas correctement.",
+        "voorbereiden": "Rien à installer. Suivez aussi la radio et la télévision."
+      },
+      "112 Iceland app": {
+        "soort": "application",
+        "wat": "Transmet votre position lors d'un appel d'urgence ; utile si vous avez du mal à parler.",
+        "voorbereiden": "Installez l'application à l'avance."
+      },
+      "Verum viðbúin": {
+        "soort": "site officiel",
+        "wat": "Guide de la protection civile sur la préparation, en islandais, anglais et polonais.",
+        "voorbereiden": "Imprimez la brochure et gardez-la chez vous."
+      },
+      "RÚV Rás 2": {
+        "soort": "radio et télévision",
+        "wat": "La station d'urgence de la radio publique : les messages des autorités y sont diffusés en cas de crise.",
+        "voorbereiden": "Gardez une radio à piles et cherchez à l'avance la fréquence de Rás 2 chez vous."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Ne prenez des comprimés d'iode que si les autorités sanitaires le demandent. Inutile d'en acheter.",
+      "opmerking": "L'Islande n'a ni centrale ni réacteur nucléaire. Selon l'autorité de radioprotection, il est très peu probable qu'un accident nucléaire lointain y impose une mise à l'abri, une évacuation ou de l'iode.",
+      "coordinaten_status": "aucun site",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "En cas de tempête, de pollution ou d'un autre danger, restez à l'intérieur et suivez les médias ; ne sortez que lorsqu'on annonce que c'est sûr. Lors d'une catastrophe, des centres d'accueil ouvrent, souvent dans des écoles. Leur emplacement figure sur le site de la Croix-Rouge : convenez d'un point de rendez-vous à l'avance."
+    },
+    "voorraad": {
+      "water_bron": "Aucun nombre de litres : assez d'eau à boire et à cuisiner pour tout le foyer pendant au moins 3 jours",
+      "water_status": "Pas de quantité officielle en litres"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Alle Notfälle: Polizei, Rettungsdienst, Feuerwehr, Bergrettung. Anruf, SMS, App oder Chat.",
+      "543 2222": "Giftzentrale des Krankenhauses Landspítali, Tag und Nacht",
+      "1700": "Medizinischer Rat und Gesundheitsauskunft: anrufen, bevor Sie in ein Gesundheitszentrum gehen",
+      "1717": "Hilfetelefon des Roten Kreuzes bei seelischer Not, auch für Kinder, Tag und Nacht",
+      "1799": "Píeta: Hilfetelefon bei Suizidgedanken, Tag und Nacht"
+    },
+    "kanalen": {
+      "Sms-waarschuwing van 112": {
+        "naam": "SMS-Warnung der 112",
+        "soort": "Warnung aufs Handy",
+        "wat": "Der Zivilschutz schickt SMS an Telefone im gefährdeten Gebiet. Nicht jedes Gerät erhält sie: etwa 9-10 % kommen nicht richtig an.",
+        "voorbereiden": "Sie müssen nichts installieren. Verfolgen Sie auch Radio und Fernsehen."
+      },
+      "112 Iceland app": {
+        "soort": "App",
+        "wat": "Übermittelt beim Notruf Ihren Standort; hilfreich, wenn Sie schwer sprechen können.",
+        "voorbereiden": "Installieren Sie die App vorab."
+      },
+      "Verum viðbúin": {
+        "soort": "offizielle Website",
+        "wat": "Ratgeber des Zivilschutzes zur Vorsorge, auf Isländisch, Englisch und Polnisch.",
+        "voorbereiden": "Drucken Sie die Broschüre aus und bewahren Sie sie zu Hause auf."
+      },
+      "RÚV Rás 2": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der Notfallsender des öffentlichen Rundfunks: Hier kommen in einer Krise die Meldungen der Behörden.",
+        "voorbereiden": "Halten Sie ein batteriebetriebenes Radio bereit und suchen Sie vorab die Frequenz von Rás 2 bei Ihnen."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Nehmen Sie Jodtabletten nur, wenn die Gesundheitsbehörden es sagen. Ein eigener Kauf ist nicht nötig.",
+      "opmerking": "Island hat keine Kernkraftwerke oder Reaktoren. Laut Strahlenschutzbehörde ist es sehr unwahrscheinlich, dass ein ferner Atomunfall hier Schutzsuchen, Evakuierung oder Jod nötig macht.",
+      "coordinaten_status": "keine Standorte",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Bleiben Sie bei Sturm, Verschmutzung oder anderer Gefahr drinnen und verfolgen Sie die Medien; gehen Sie erst hinaus, wenn es als sicher gemeldet wird. Bei einer Katastrophe öffnen Betreuungszentren, meist in Schulen. Wo sie sind, steht auf der Website des Roten Kreuzes: Vereinbaren Sie vorab einen Treffpunkt."
+    },
+    "voorraad": {
+      "water_bron": "Keine Literangabe: genug Trink- und Kochwasser für den ganzen Haushalt für mindestens 3 Tage",
+      "water_status": "Keine amtliche Literangabe"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "All emergencies: police, ambulance, fire, rescue. Call, text, app or chat.",
+      "543 2222": "Landspítali hospital Poison Centre, day and night",
+      "1700": "Medical advice and health information: call before going to a health centre",
+      "1717": "Red Cross helpline for distress, also for children, day and night",
+      "1799": "Píeta: helpline for suicidal thoughts, day and night"
+    },
+    "kanalen": {
+      "Sms-waarschuwing van 112": {
+        "naam": "112 SMS alert",
+        "soort": "phone alert",
+        "wat": "Civil protection sends text messages to phones in the affected area. Not every phone gets them: about 9-10% are not delivered correctly.",
+        "voorbereiden": "Nothing to install. Also follow radio and TV."
+      },
+      "112 Iceland app": {
+        "soort": "app",
+        "wat": "Sends your position with an emergency call; useful if you have trouble speaking.",
+        "voorbereiden": "Install the app in advance."
+      },
+      "Verum viðbúin": {
+        "soort": "official website",
+        "wat": "Civil protection preparedness guide in Icelandic, English and Polish.",
+        "voorbereiden": "Print the booklet and keep it at home."
+      },
+      "RÚV Rás 2": {
+        "soort": "radio and TV",
+        "wat": "The public broadcaster's emergency channel: government messages are broadcast here in a crisis.",
+        "voorbereiden": "Keep a battery radio and look up the Rás 2 frequency where you live in advance."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Take iodine tablets only if the health authorities tell you to. There is no need to buy your own.",
+      "opmerking": "Iceland has no nuclear power plants or reactors. The radiation safety authority considers it very unlikely that a distant nuclear accident would require sheltering, evacuation or iodine here.",
+      "coordinaten_status": "no sites",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "In storms, pollution or other danger, stay indoors and follow the media; do not go out until it is declared safe. After a disaster, mass care centres open, usually in schools. Their locations are on the Red Cross website: agree a meeting place in advance."
+    },
+    "voorraad": {
+      "water_bron": "No litre figure: enough drinking and cooking water for the whole household for at least 3 days",
+      "water_status": "No official quantity in litres"
+    }
+  }
+}

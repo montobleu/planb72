@@ -1,13 +1,13 @@
 ---
 import App from '../../../../layouts/App.astro';
-import { landenVoor, APP_VERSIE } from '../../../../lib/data';
+import { landen as alle, APP_VERSIE } from '../../../../lib/data';
 import KleurschemaKeuze from '../../../../components/KleurschemaKeuze.astro';
 import { APP } from '../../../../i18n/app';
 import { TALEN, TAALNAMEN, pad, taalPaden, taalVan } from '../../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].pakket;
-const landen = landenVoor(taal);
+const landen = alle.map((l) => ({ code: l.code.toLowerCase(), naam: l.naam[taal], bijgewerkt: l.bijgewerkt }));
 import Keuzehulp from '../../../../components/Keuzehulp.astro';
 ---
 <App taal={taal} titel={t.titel} tab="meer" zoekbaar={false}>
@@ -50,7 +50,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
     <h2>{t.versheidTitel}</h2>
     <div class="tabel-wrap"><table><tbody id="versheid">
       <tr><th>{t.app}</th><td>{t.versie(APP_VERSIE)}</td></tr>
-      {landen.map((x) => <tr data-land={x.code}><th>{t.landinfo(x.naam)}</th><td>{x.bijgewerkt}</td></tr>)}
+      {landen.map((x) => <tr data-eigen={x.code}><th>{t.landinfo(x.naam)}</th><td>{x.bijgewerkt}</td></tr>)}
     </tbody></table></div>
   </section>
 

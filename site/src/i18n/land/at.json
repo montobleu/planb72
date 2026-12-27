@@ -1,0 +1,164 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen. Gratuit, même sur un téléphone verrouillé sans code PIN.",
+      "122": "Pompiers",
+      "133": "Police",
+      "144": "Ambulance (Rettung)",
+      "141": "Médecin de garde (Ärztenotdienst)",
+      "1450": "Ligne santé : conseil médical sans danger de mort",
+      "01 406 43 43": "Centre antipoison, jour et nuit",
+      "142": "Telefonseelsorge : écoute en cas de détresse",
+      "147": "Ligne d'aide pour enfants et jeunes"
+    },
+    "kanalen": {
+      "AT-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte des autorités par diffusion cellulaire sur tout téléphone compatible dans la zone touchée. Ni application ni inscription.",
+        "voorbereiden": "Vérifiez dans les réglages du téléphone que les alertes d'urgence sont activées."
+      },
+      "ORF: radio en tv": {
+        "naam": "ORF : radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Les consignes des autorités passent par l'ORF (radio, télé, orf.at). La rédaction de Hitradio Ö3 travaille jour et nuit.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence d'Ö3 chez vous."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Warnung (son continu de 3 minutes) : allumez la radio ou la télé. Alarm (son montant et descendant d'1 minute) : mettez-vous à l'abri et suivez l'ORF. Entwarnung (son continu d'1 minute) : fin du danger. Essai le premier samedi d'octobre entre 12 et 13 heures.",
+        "voorbereiden": "Trois fois 15 secondes est le signal des pompiers, pas pour vous. Hors de Vienne, un essai retentit chaque samedi à 12 heures."
+      },
+      "notfallschutz.gv.at": {
+        "soort": "site officiel",
+        "wat": "Site officiel d'urgence en cas d'accident radiologique : mesures et numéros des points d'information. Aussi page 623 du télétexte ORF.",
+        "voorbereiden": "Ajoutez notfallschutz.gv.at aux favoris. Sans internet : radio ou télé de l'ORF."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche",
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Informez-vous par l'ORF et suivez les autorités. En cas d'alarme, rentrez tout de suite, loin des fenêtres, et restez-y jusqu'à la fin d'alerte (en général 2 jours au plus). Fermez fenêtres et portes, coupez ventilation et climatisation ; inutile de calfeutrer les fentes. Ne prenez les comprimés d'iodure de potassium que sur consigne des autorités. L'eau du robinet est sûre ; ne mangez rien de frais du jardin.",
+      "opmerking": "L'Autriche n'a pas de centrale nucléaire ; la seule installation nucléaire en service est le petit réacteur de recherche de Vienne. Distance à la frontière autrichienne : Dukovany 30 km, Temelín et Bohunice 50 km, Krško 80 km, Mochovce et Beznau 100 km, Leibstadt 105 km. Aucune évacuation n'est nécessaire en Autriche ; au pire, mise à l'abri et comprimés d'iode jusqu'à 100 km de la centrale. Les comprimés sont déconseillés à partir de 40 ans. On les trouve en pharmacie et aux points désignés par les autorités.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain ; Mochovce d'après Wikipédia"
+    },
+    "schuilen": {
+      "advies": "Ne comptez pas sur un abri public : il n'y a plus d'obligation d'en construire et le gouvernement fédéral ne publie pas de liste. Abritez-vous chez vous ou dans le bâtiment le plus proche, le plus à l'intérieur possible et loin des fenêtres."
+    },
+    "voorraad": {
+      "water_bron": "oesterreich.gv.at : valeur de référence 2,5 litres d'eau par personne et par jour ; eau et nourriture pour au moins 10 à 14 jours",
+      "water_status": "confirmé par les autorités autrichiennes"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Euro-Notruf. Kostenlos, auch am gesperrten Telefon ohne PIN.",
+      "122": "Feuerwehr",
+      "133": "Polizei",
+      "144": "Rettung",
+      "141": "Ärztenotdienst",
+      "1450": "Gesundheitshotline, wenn keine Lebensgefahr besteht",
+      "01 406 43 43": "Vergiftungszentrale, rund um die Uhr",
+      "142": "Telefonseelsorge: Gespräch bei seelischer Not",
+      "147": "Notrufdienst für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "AT-Alert": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnung der Behörden per Cell Broadcast auf jedes geeignete Handy im betroffenen Gebiet. Keine App und keine Anmeldung nötig.",
+        "voorbereiden": "Prüfen Sie in den Einstellungen, dass Notfallmeldungen aktiviert sind."
+      },
+      "ORF: radio en tv": {
+        "naam": "ORF: Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Anweisungen der Behörden kommen über den ORF (Radio, TV, orf.at). Die Nachrichtenredaktion von Hitradio Ö3 ist rund um die Uhr besetzt.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Ö3-Frequenz an Ihrem Ort."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Warnung (3 Minuten Dauerton): Radio oder TV einschalten. Alarm (1 Minute auf- und abschwellend): Schutz suchen und ORF verfolgen. Entwarnung (1 Minute Dauerton): Gefahr vorbei. Probealarm am ersten Samstag im Oktober zwischen 12 und 13 Uhr.",
+        "voorbereiden": "Dreimal 15 Sekunden ist das Feuerwehrsignal, nicht für Sie. Ausser in Wien gibt es jeden Samstag um 12 Uhr eine Sirenenprobe."
+      },
+      "notfallschutz.gv.at": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Notfallwebsite bei radiologischen Ereignissen: Massnahmen und Nummern der Auskunftsstellen. Auch ORF-Teletext Seite 623.",
+        "voorbereiden": "Speichern Sie notfallschutz.gv.at als Lesezeichen. Ohne Internet: ORF in Radio oder TV."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor",
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Informieren Sie sich über den ORF und folgen Sie den Behörden. Bei Alarm sofort ins Gebäude, weg von den Fenstern, und dort bleiben bis zur Entwarnung (voraussichtlich höchstens 2 Tage). Fenster und Türen schliessen, Lüftung und Klimaanlage aus; Spalten abkleben ist nicht nötig. Kaliumiodid-Tabletten erst auf behördliche Anweisung einnehmen. Leitungswasser ist unbedenklich; nichts Frisches aus dem Garten essen.",
+      "opmerking": "Österreich hat kein Kernkraftwerk; die einzige kerntechnische Anlage in Betrieb ist der kleine Forschungsreaktor in Wien. Abstand zur österreichischen Grenze: Dukovany 30 km, Temelín und Bohunice 50 km, Krško 80 km, Mochovce und Beznau 100 km, Leibstadt 105 km. Evakuierungen sind in Österreich nicht nötig; im schlimmsten Fall können Aufenthalt in Gebäuden und Jodtabletten bis 100 km von der Anlage nötig sein. Ab 40 Jahren wird von den Tabletten abgeraten. Es gibt sie in Apotheken und an behördlich benannten Abgabestellen.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes; Mochovce aus Wikipedia"
+    },
+    "schuilen": {
+      "advies": "Rechnen Sie nicht mit einem öffentlichen Schutzraum: Es gibt keine Pflicht mehr, Schutzräume zu bauen, und der Bund veröffentlicht kein Verzeichnis. Suchen Sie Schutz zu Hause oder im nächsten Gebäude, möglichst weit innen und weg von den Fenstern."
+    },
+    "voorraad": {
+      "water_bron": "oesterreich.gv.at: Referenzwert 2,5 Liter Wasser pro Person und Tag; Wasser und Lebensmittel für mindestens 10 bis 14 Tage",
+      "water_status": "von den österreichischen Behörden bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number. Free, also on a locked phone without the PIN.",
+      "122": "Fire service",
+      "133": "Police",
+      "144": "Ambulance (Rettung)",
+      "141": "Doctor on call (Ärztenotdienst)",
+      "1450": "Health line: medical advice when life is not at risk",
+      "01 406 43 43": "Poison control, day and night",
+      "142": "Telefonseelsorge: someone to talk to in distress",
+      "147": "Helpline for children and young people"
+    },
+    "kanalen": {
+      "AT-Alert": {
+        "soort": "alerts on your phone",
+        "wat": "Government warning by cell broadcast to every suitable mobile phone in the affected area. No app or registration needed.",
+        "voorbereiden": "Check in your phone settings that emergency alerts are on."
+      },
+      "ORF: radio en tv": {
+        "naam": "ORF: radio and TV",
+        "soort": "radio and TV",
+        "wat": "Government instructions are broadcast by ORF (radio, TV, orf.at). The Hitradio Ö3 newsroom is staffed day and night.",
+        "voorbereiden": "Keep a battery radio ready and note the Ö3 frequency where you live."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Warnung (steady tone for 3 minutes): turn on radio or TV. Alarm (rising and falling for 1 minute): take shelter and follow ORF. Entwarnung (steady tone for 1 minute): danger over. Test on the first Saturday of October between 12 and 13 hours.",
+        "voorbereiden": "Three times 15 seconds is the fire brigade signal, not for you. Outside Vienna there is a siren test every Saturday at 12."
+      },
+      "notfallschutz.gv.at": {
+        "soort": "official website",
+        "wat": "Official emergency website for radiological events: measures and numbers of information points. Also ORF teletext page 623.",
+        "voorbereiden": "Bookmark notfallschutz.gv.at. Without internet: ORF radio or TV."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor",
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Follow ORF and the authorities. When the alarm sounds, get indoors at once, away from windows, and stay until the all-clear (probably no more than 2 days). Close windows and doors, switch off ventilation and air conditioning; there is no need to tape gaps. Take potassium iodide tablets only when the authorities say so. Tap water is safe; eat nothing fresh from the garden.",
+      "opmerking": "Austria has no nuclear power plant; the only nuclear facility in operation is the small research reactor in Vienna. Distance to the Austrian border: Dukovany 30 km, Temelín and Bohunice 50 km, Krško 80 km, Mochovce and Beznau 100 km, Leibstadt 105 km. No evacuation is needed in Austria; in the worst case, staying indoors and iodine tablets may be needed up to 100 km from the plant. The tablets are not advised from age 40. They are available at pharmacies and at points named by the authorities.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds; Mochovce from Wikipedia"
+    },
+    "schuilen": {
+      "advies": "Do not count on a public shelter: there is no longer any duty to build shelters and the federal government publishes no list. Shelter at home or in the nearest building, as far inside as possible and away from windows."
+    },
+    "voorraad": {
+      "water_bron": "oesterreich.gv.at: reference value of 2.5 litres of water per person per day; water and food for at least 10 to 14 days",
+      "water_status": "confirmed by the Austrian authorities"
+    }
+  }
+}

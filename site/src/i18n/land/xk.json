@@ -1,0 +1,134 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général (centre d'urgence), gratuit",
+      "192": "Police",
+      "193": "Pompiers et secours",
+      "194": "Ambulance",
+      "0800 11 112": "Ligne d'aide contre les violences familiales, jour et nuit",
+      "0800 12345": "Prévention du suicide (Linja e Jetës), pas disponible toute la journée"
+    },
+    "kanalen": {
+      "Agentschap voor noodbeheer (AME)": {
+        "naam": "Agence de gestion des urgences (AME)",
+        "soort": "site officiel",
+        "wat": "Appels et avertissements du service qui gère aussi le 112, en albanais, serbe et anglais.",
+        "voorbereiden": "Enregistrez ame.rks-gov.net et mettez le 112 dans votre téléphone."
+      },
+      "Radio en tv (RTK)": {
+        "naam": "Radio et télévision (RTK)",
+        "soort": "radio et télévision",
+        "wat": "Les alertes publiques passent par la télévision et la radio. RTK est le service public, avec Radio Kosova 1.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de Radio Kosova 1 chez vous."
+      },
+      "Telefoonwaarschuwing": {
+        "naam": "Alerte sur téléphone",
+        "soort": "alerte sur le téléphone",
+        "wat": "Les alertes par diffusion cellulaire ou messages groupés étaient encore seulement recommandées en 2026. Ne comptez pas dessus.",
+        "voorbereiden": "Convenez avec vos voisins de vous prévenir."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Suivez les messages à la radio et à la télévision et les consignes des autorités.",
+      "opmerking": "Le Kosovo n'a pas de centrale nucléaire et il n'y en a aucune à moins de 100 km de la frontière. Aucun conseil public spécifique à un accident nucléaire n'a été trouvé.",
+      "coordinaten_status": "aucun site repris",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur des abris publics. En cas de danger, suivez les consignes à la radio et à la télévision et appelez le 112 en cas d'urgence."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf (Leitstelle), kostenlos",
+      "192": "Polizei",
+      "193": "Feuerwehr und Rettung",
+      "194": "Rettungsdienst",
+      "0800 11 112": "Hilfetelefon bei häuslicher Gewalt, Tag und Nacht",
+      "0800 12345": "Suizidprävention (Linja e Jetës), nicht den ganzen Tag erreichbar"
+    },
+    "kanalen": {
+      "Agentschap voor noodbeheer (AME)": {
+        "naam": "Agentur für Notfallmanagement (AME)",
+        "soort": "offizielle Website",
+        "wat": "Aufrufe und Warnungen der Stelle, die auch die 112 betreibt, auf Albanisch, Serbisch und Englisch.",
+        "voorbereiden": "Speichern Sie ame.rks-gov.net und die 112 in Ihrem Telefon."
+      },
+      "Radio en tv (RTK)": {
+        "naam": "Radio und Fernsehen (RTK)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliche Warnungen laufen über Fernsehen und Radio. RTK ist der öffentlich-rechtliche Sender, mit Radio Kosova 1.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz von Radio Kosova 1 bei Ihnen."
+      },
+      "Telefoonwaarschuwing": {
+        "naam": "Telefonwarnung",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnungen per Cell Broadcast oder Gruppennachricht wurden 2026 erst empfohlen, nicht eingeführt. Verlassen Sie sich nicht darauf.",
+        "voorbereiden": "Vereinbaren Sie mit Nachbarn, sich gegenseitig zu warnen."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Verfolgen Sie die Meldungen in Radio und Fernsehen und die Anweisungen der Behörden.",
+      "opmerking": "Das Kosovo hat kein Kernkraftwerk, und es gibt keines innerhalb von 100 km der Grenze. Ein öffentlicher Rat speziell für einen Nuklearunfall wurde nicht gefunden.",
+      "coordinaten_status": "keine Standorte aufgenommen",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine amtlichen Angaben gefunden. Folgen Sie bei Gefahr den Anweisungen in Radio und Fernsehen und wählen Sie im Notfall die 112."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number (emergency centre), free",
+      "192": "Police",
+      "193": "Fire and rescue service",
+      "194": "Ambulance",
+      "0800 11 112": "Domestic violence helpline, day and night",
+      "0800 12345": "Suicide prevention (Linja e Jetës), not available all day"
+    },
+    "kanalen": {
+      "Agentschap voor noodbeheer (AME)": {
+        "naam": "Emergency Management Agency (AME)",
+        "soort": "official website",
+        "wat": "Appeals and warnings from the agency that also runs 112, in Albanian, Serbian and English.",
+        "voorbereiden": "Bookmark ame.rks-gov.net and save 112 in your phone."
+      },
+      "Radio en tv (RTK)": {
+        "naam": "Radio and TV (RTK)",
+        "soort": "radio and TV",
+        "wat": "Public warnings are broadcast on TV and radio. RTK is the public broadcaster, with Radio Kosova 1.",
+        "voorbereiden": "Keep a battery radio ready and write down the frequency of Radio Kosova 1 where you live."
+      },
+      "Telefoonwaarschuwing": {
+        "naam": "Phone alerts",
+        "soort": "alerts on your phone",
+        "wat": "Alerts by cell broadcast or group messages were still only recommended in 2026, not in place. Do not count on them.",
+        "voorbereiden": "Agree with neighbours to warn each other."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Follow the messages on radio and TV and the instructions of the authorities.",
+      "opmerking": "Kosovo has no nuclear power plant and there is none within 100 km of the border. No public advice specifically for a nuclear accident was found.",
+      "coordinaten_status": "no sites listed",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "No official information about public shelters was found. In danger, follow the instructions on radio and TV and call 112 in an emergency."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

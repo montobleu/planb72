@@ -2,38 +2,34 @@
 titel: "Op de vlucht en in de opvang"
 module: samenleven
 volgorde: 4
-kort: "Langere tijd niet naar huis kunnen: aankomen in een opvangcentrum, je registreren, je rechten en privacy, veiligheid van kinderen en vrouwen, gezond blijven, tijdelijke bescherming in de EU, werk en school, en terugkeren."
+kort: "Langere tijd niet naar huis kunnen: onderdak kiezen, zelf een slaapzaal inrichten, de eerste dag in een opvang, papieren, veiligheid van kinderen en vrouwen, gezond blijven, samenleven en terugkeren."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "UNHCR: onderdak in noodsituaties"
-    url: "https://emergency.unhcr.org/node/620"
+    url: https://emergency.unhcr.org/node/620
   - naam: "UNHCR: bescherming van kinderen"
-    url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
+    url: https://emergency.unhcr.org/protection/persons-risk/child-protection
   - naam: "Nationaal Crisiscentrum: Evacueren"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren"
-  - naam: "Fedasil: huishoudelijk reglement van de opvang"
-    url: "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf"
-  - naam: "UNICEF: gescheiden gezinnen in een crisis"
-    url: "https://www.unicef.org/protection/family-separation-during-crisis"
-  - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
-    url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
-  - naam: "UNICEF: ontheemde kinderen beschermen"
-    url: "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine"
-  - naam: "Natural Hazards Center: veiligheid in openbare opvang"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren
+  - naam: "UNHCR: normen voor noodonderdak"
+    url: https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard
   - naam: "CDC: hygiëne in opvangcentra"
-    url: "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html"
+    url: https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html
+  - naam: "Fedasil: huishoudelijk reglement van de opvang"
+    url: https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf
+  - naam: "UNICEF: gescheiden gezinnen in een crisis"
+    url: https://www.unicef.org/protection/family-separation-during-crisis
+  - naam: "Rode Kruis-Vlaanderen: Restoring Family Links"
+    url: https://www.rodekruis.be/restoringfamilylinks/en/about-us
+  - naam: "UNICEF: ontheemde kinderen beschermen"
+    url: https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine
+  - naam: "Natural Hazards Center: veiligheid in openbare opvang"
+    url: https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters
   - naam: "CISA: een conflict laten afkoelen"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
-  - naam: "Europese Commissie: tijdelijke bescherming"
-    url: "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en"
-  - naam: "Dienst Vreemdelingenzaken: tijdelijke bescherming"
-    url: "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming"
-  - naam: "Vlaanderen: begeleiding van tijdelijk ontheemden"
-    url: "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden"
+    url: https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf
   - naam: "dovidka.info: omgaan met mijnengevaar"
-    url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+    url: https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/
 ---
 
 Een evacuatie duurt meestal uren of dagen. Soms worden het weken of maanden, omdat je huis vernield is of je streek onveilig blijft. Dan veranderen de vragen: waar slaap je, wie beslist, wat mag je, hoe blijven de kinderen veilig? Deze gids gaat over die langere periode. Hoe je vertrekt en wat je meeneemt, staat in [Evacueren](/app/gids/evacuatie/).
@@ -43,7 +39,6 @@ Een evacuatie duurt meestal uren of dagen. Soms worden het weken of maanden, omd
 | Keuze | Voordeel | Let op |
 |---|---|---|
 | **Beste:** familie of vrienden | rust, privacy, vertrouwde mensen | spreek kosten, taken en duur af |
-| **Goed:** een tijdelijke woning via gemeente, OCMW of verzekering | eigen deur en keuken | vraag een schriftelijk akkoord en de einddatum |
 | **Voor even:** opvangcentrum | bed, eten, hulp en informatie | weinig privacy, veel mensen |
 | **Noodoplossing:** auto, tent of leegstaand gebouw | direct onderdak | kou, koolstofmonoxide, geen hulp in de buurt |
 
@@ -52,6 +47,22 @@ Een evacuatie duurt meestal uren of dagen. Soms worden het weken of maanden, omd
 **Biedt een onbekende je onderdak aan,** ga dan niet alleen, geef je papieren niet af en laat iemand weten waar je bent. Onderdak in ruil voor werk zonder loon, geld of seks is misbruik: meld het aan de politie.
 
 Bron: [UNHCR: onderdak in noodsituaties](https://emergency.unhcr.org/node/620) · [UNHCR: bescherming van kinderen](https://emergency.unhcr.org/protection/persons-risk/child-protection) · [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren)
+
+## Zelf een slaapzaal inrichten
+
+Is er geen opvangcentrum, dan kan een groep buren samen slapen in een school, zaal of kerk die droog en stevig is. Gezinnen die in een eigen huis of kamer terechtkunnen, slapen daar beter.
+
+1. **Tel de plaatsen.** Reken 3,5 m² overdekte ruimte per persoon, bij koud weer binnen 4,5 tot 5,5 m². In een zaal van 100 m² slapen in de winter dus ongeveer 20 mensen.
+2. **Verwarm één lage ruimte** in plaats van een hoge zaal en streef naar 15 tot 19 °C. Zet nooit een barbecue, generator of open vuurkorf binnen.
+3. **Laat 1 m tussen de bedden** van verschillende gezinnen en een vrije doorgang naar elke uitgang.
+4. **Hou een aparte kamer vrij voor zieken**, met een eigen toilet als dat kan. Zet mensen met diarree niet bij mensen met koorts en hoest.
+5. **Zet zeep en water** bij de toiletten en waar het eten wordt uitgedeeld. Kan het niet, zet er dan handgel.
+6. **Hou een lijst bij** van wie er slaapt, met zorgnoden en het adres waar iemand naartoe vertrekt.
+7. **Verdeel de taken** op een blad aan de muur: water, eten, toiletten, afval, nachtwacht, kinderen. Wissel elke dag.
+
+Toiletten zonder spoelwater: [Hygiëne en sanitair zonder kraanwater](/app/gids/hygiene-en-sanitair/). Eten en hulp verdelen: [Buurthulp organiseren](/app/gids/buurthulp-organiseren/).
+
+Bron: [UNHCR: normen voor noodonderdak](https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard) · [CDC: hygiëne in opvangcentra](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html)
 
 ## De eerste dag in een opvangcentrum
 
@@ -72,8 +83,6 @@ Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-j
 
 - Toon je documenten, maar geef het origineel alleen af aan een bevoegde overheid en vraag een ontvangstbewijs.
 - Bewaar kopieën apart, op papier en op een geheugenstick.
-- Papieren kwijt? Zeg dat bij de registratie. Vraag de politie om een aangifte van verlies en daarna de gemeente of je ambassade om nieuwe.
-- Je mag vragen waarom iemand je gegevens nodig heeft, wie ze te zien krijgt en hoe je ze verbetert.
 - Vertel in de slaapzaal niet hoeveel geld je hebt of waar je huis leeg staat.
 - Laat geen foto's van je kinderen maken zonder jouw toestemming. Ben je bedreigd, zeg dan bij de registratie dat je naam niet doorgegeven mag worden.
 
@@ -111,11 +120,11 @@ Bron: [UNHCR: onderdak in noodsituaties](https://emergency.unhcr.org/node/620) �
 - **Meld meteen** koorts, hoest, uitslag, braken of diarree. Blijf dan apart en vraag een masker.
 - **Verlucht** de ruimte enkele keren per dag.
 - **Drink genoeg** en eet op vaste uren. Alleen water dat als drinkbaar is aangeduid.
-- **Geneesmiddelen:** laat je lijst zien en vraag een nieuw voorschrift voor de laatste week begint.
+- **Geneesmiddelen:** laat je lijst zien voor de laatste week begint, niet als de doos leeg is.
 - **Slaap:** oordoppen, een doek over de ogen, vaste uren.
 - **Beweeg elke dag** buiten, ook kort.
 
-Slecht slapen, schrikken en huilen zijn gewone reacties. Blijven ze weken duren of lukt de dag niet meer, vraag dan hulp. Zie [Mentale veerkracht](/app/gids/mentale-veerkracht/).
+Slecht slapen, schrikken en huilen zijn gewone reacties. Blijven ze weken duren of lukt de dag niet meer, vraag dan hulp. Zie [Mentale veerkracht en psychologische eerste hulp](/app/gids/mentale-veerkracht/).
 
 Bron: [CDC: hygiëne in opvangcentra](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html) · [Fedasil: huishoudelijk reglement van de opvang](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
@@ -128,46 +137,14 @@ Bron: [CDC: hygiëne in opvangcentra](https://archive.cdc.gov/www_cdc_gov/disast
 - Bij ruzie: loop weg, praat later, en vraag een medewerker om te bemiddelen.
 - Vraag voor je enkele dagen weggaat wat dat betekent voor je plaats.
 
+- **Zolang er geen school is:** elke dag 1 tot 2 uur lezen, rekenen en spelen. Zie [Thuisonderwijs zonder stroom: aanpak, dagritme en lesmateriaal](/app/gids/thuisonderwijs/).
+- **Spreek je de taal niet,** leer dan de eerste week 20 woorden: hulp, dokter, water, toilet, kind, ziek, waar, wanneer, dank u.
+
 Bron: [Fedasil: huishoudelijk reglement van de opvang](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [CISA: een conflict laten afkoelen](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
-
-## Vluchten naar een ander land
-
-**Tijdelijke bescherming** is een Europese regeling voor grote groepen mensen die plots moeten vluchten. De landen van de EU beslissen samen wanneer ze geldt en voor wie. Ze werd voor het eerst gebruikt in maart 2022, voor mensen die Oekraïne ontvluchtten.
-
-Wie eronder valt, krijgt onder meer:
-
-- een verblijfsvergunning voor de duur van de bescherming;
-- informatie in een taal die je begrijpt;
-- toegang tot onderdak, sociale hulp en medische zorg;
-- onderwijs voor wie jonger is dan 18 jaar;
-- toegang tot werk, volgens de regels van het land;
-- in bepaalde gevallen hereniging met je gezin;
-- het recht om ook asiel te vragen.
-
-**In België, voor wie uit Oekraïne vluchtte** (toestand in december 2026):
-
-1. Meld je persoonlijk aan bij het registratiecentrum van de Dienst Vreemdelingenzaken in Brussel, met je identiteitspapieren en die van je kinderen.
-2. Je krijgt een attest. Ga daarmee naar de gemeente waar je woont voor je verblijfskaart.
-3. De bescherming loopt nu tot 4 maart 2028. Je kaart verleng je bij de gemeente.
-4. Vraag je bescherming in een ander EU-land, dan stopt die in België.
-
-Voor een ander conflict kan een andere regeling gelden. Val je niet onder tijdelijke bescherming, dan kun je asiel vragen. Regels veranderen: vraag altijd de laatste informatie aan een officiële dienst en laat je bijstaan door een gratis juridische dienst, niet door iemand die geld vraagt voor "een sneller dossier".
-
-Bron: [Europese Commissie: tijdelijke bescherming](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en) · [Dienst Vreemdelingenzaken: tijdelijke bescherming](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: huishoudelijk reglement van de opvang](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
-
-## Werk, geld en school
-
-- **Werk.** Verwittig je werkgever snel. Met tijdelijke bescherming mag je in België meteen werken, met je kaart of het voorlopige document van de gemeente. Teken niets wat je niet begrijpt en geef je paspoort niet af.
-- **Geld.** Vraag bij het OCMW van je gemeente welke steun er is. Meld schade snel aan je verzekeraar, met foto's en een lijst.
-- **School.** Schrijf kinderen zo snel mogelijk in, ook als het tijdelijk is. School geeft vastheid. In Vlaanderen geldt de leerplicht van 5 tot 18 jaar, voor nieuwkomers vanaf de 60ste dag na de inschrijving in de gemeente. Kleuters zijn welkom vanaf 2,5 jaar.
-- **Zolang er geen school is:** elke dag 1 tot 2 uur lezen, rekenen en spelen. Zie [Thuisonderwijs](/app/gids/thuisonderwijs/).
-- **Taal.** Leer de eerste week 20 woorden: hulp, dokter, water, toilet, kind, ziek, waar, wanneer, dank u.
-
-Bron: [Vlaanderen: begeleiding van tijdelijk ontheemden](https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden) · [Dienst Vreemdelingenzaken: tijdelijke bescherming](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: huishoudelijk reglement van de opvang](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
 ## Terugkeren of blijven
 
-Ga pas terug als de overheid zegt dat het kan. Vraag vooraf:
+Ga pas terug als het gevaar voorbij is. Zoek dit vooraf uit, bij de overheid of bij mensen die er net vandaan komen:
 
 1. Is de weg veilig en is er vervoer?
 2. Is het huis nagekeken: stabiliteit, gas, stroom, water, en in oorlogsgebied ook munitie?
@@ -175,16 +152,6 @@ Ga pas terug als de overheid zegt dat het kan. Vraag vooraf:
 4. Wat gebeurt er met je plaats in de opvang en je rechten als je vertrekt?
 5. Kun je eerst met 1 of 2 volwassenen gaan kijken?
 
-Neem afscheid van mensen met wie je samenleefde en geef je nieuwe adres door. Kun je niet terug, vraag dan hulp bij een nieuwe woning, school en werk. Terugkeer naar een land dat je ontvlucht bent, moet vrijwillig zijn: praat er eerst over met je maatschappelijk werker, en vraag ook of een kort bezoek gevolgen heeft voor je bescherming.
+Neem afscheid van mensen met wie je samenleefde en geef je nieuwe adres door. Wat je bij je huis nakijkt, staat in [Evacueren](/app/gids/evacuatie/). Kom je terug in een oorlogsgebied, lees dan eerst [Mijnen en munitie](/app/gids/mijnen-en-munitie/).
 
 Bron: [Nationaal Crisiscentrum: Evacueren](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/evacueren) · [Fedasil: huishoudelijk reglement van de opvang](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checklist
-
-- [ ] Iedereen van het gezin is geregistreerd en we hebben het bewijs.
-- [ ] De medewerkers kennen onze medische noden.
-- [ ] Papieren, geld en geneesmiddelen dragen we op ons lichaam.
-- [ ] De kinderen hebben een kaartje en weten bij wie ze hulp vragen.
-- [ ] Ik weet waar de uitgangen zijn en wie onze contactpersoon is.
-- [ ] De kinderen zijn ingeschreven op school of hebben een dagschema.
-- [ ] Verzekeraar, werkgever en gemeente kennen ons tijdelijke adres.

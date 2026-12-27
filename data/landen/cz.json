@@ -1,0 +1,182 @@
+{
+  "code": "CZ",
+  "naam": {
+    "nl": "Tsjechië",
+    "fr": "Tchéquie",
+    "de": "Tschechien",
+    "en": "Czechia"
+  },
+  "talen": [
+    "cs"
+  ],
+  "bbox": [
+    12.09,
+    48.55,
+    18.86,
+    51.06
+  ],
+  "centrum": [
+    15.47,
+    49.82
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer",
+      "dringend": true,
+      "bron": "https://portal.gov.cz/sluzby-vs/tisnove-volani-S2824"
+    },
+    {
+      "nummer": "150",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://portal.gov.cz/sluzby-vs/tisnove-volani-S2824"
+    },
+    {
+      "nummer": "155",
+      "wat": "Ambulance. Hulp kan ook per sms of via de app Záchranka.",
+      "dringend": true,
+      "bron": "https://portal.gov.cz/sluzby-vs/tisnove-volani-S2824"
+    },
+    {
+      "nummer": "158",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://portal.gov.cz/sluzby-vs/tisnove-volani-S2824"
+    },
+    {
+      "nummer": "224 919 293",
+      "wat": "Antigifcentrum (Toxikologické informační středisko) bij vergiftiging",
+      "dringend": false,
+      "bron": "https://www.tis-cz.cz"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Eerste psychologische hulp, dag en nacht, gratis",
+      "dringend": false,
+      "bron": "https://www.72h.gov.cz/en/important-contacts"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen en studenten tot 26 jaar, dag en nacht, gratis",
+      "dringend": false,
+      "bron": "https://www.72h.gov.cz/en/important-contacts"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Algemene waarschuwing: 140 seconden een golvende toon. Ga naar binnen in het dichtstbijzijnde stevige gebouw en volg radio en tv. Proefalarm meestal op de eerste woensdag van de maand.",
+      "voorbereiden": "Ken het verschil met het brandweeralarm (onderbroken toon), dat alleen de brandweer oproept.",
+      "url": "https://www.72h.gov.cz/cs/ukryt",
+      "bron": "https://www.72h.gov.cz/cs/ukryt"
+    },
+    {
+      "naam": "Český rozhlas (Radiožurnál)",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep is een officiële bron bij rampen. In een crisis neemt Radiožurnál alle uitzendingen van de radio over. Ook Česká televize informeert.",
+      "voorbereiden": "Houd een radio op batterijen met reservebatterijen klaar en noteer de frequentie van Radiožurnál bij jou.",
+      "url": "https://www.lupa.cz/aktuality/cesky-rozhlas-ma-plan-pro-krizove-situace-radiozurnal-muze-prevzit-veskere-vysilani/",
+      "bron": "https://www.lupa.cz/aktuality/cesky-rozhlas-ma-plan-pro-krizove-situace-radiozurnal-muze-prevzit-veskere-vysilani/"
+    },
+    {
+      "naam": "72h.gov.cz",
+      "soort": "officiële website",
+      "wat": "Officiële site van binnenlandse zaken en brandweer over wat je doet in een crisis, ook in het Engels en Oekraïens.",
+      "voorbereiden": "Download of print de handleiding nu; bij een lange stroomuitval werken internet en gsm niet meer.",
+      "url": "https://www.72h.gov.cz/en/information-and-communication",
+      "bron": "https://www.72h.gov.cz/en/information-and-communication"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Bij de golvende sirene: ga meteen schuilen, liefst in een afgesloten bakstenen of betonnen ruimte zoals een kelder. Sluit ramen en deuren, dicht kieren, zet ventilatie en airco uit en volg radio en tv. Neem kaliumjodidetabletten pas na de oproep. Vertrek niet op eigen houtje. Schuilen duurt hoogstens 2 dagen.",
+    "bron": "https://sujb.gov.cz/fileadmin/sujb/docs/kkc/Prirucky_JE/Prirucka_ETE_2026_2027_na_web.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Noodplanningszone Temelín: 13 km (schuilen en jodium), evacuatie voorbereid tot 5 km. Dukovany: 20 km, evacuatie voorbereid tot 10 km. Huishoudens in deze zones hebben een handleiding en jodiumtabletten. Buitenland: Bohunice ligt 37 km van de grens, Mochovce 86 km. De Duitse centrale Isar is stilgelegd.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein; VR-1 op adres van de faculteit, Mochovce uit Wikipedia",
+    "sites": [
+      {
+        "id": "temelin",
+        "naam": "Temelín",
+        "soort": "Kerncentrale",
+        "land": "CZ",
+        "lat": 49.1797,
+        "lon": 14.3777,
+        "schuilen_km": 13,
+        "jodium_km": 13,
+        "evacuatie_km": 5
+      },
+      {
+        "id": "dukovany",
+        "naam": "Dukovany",
+        "soort": "Kerncentrale",
+        "land": "CZ",
+        "lat": 49.084,
+        "lon": 16.1504,
+        "schuilen_km": 20,
+        "jodium_km": 20,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "rez",
+        "naam": "Řež (LVR-15, LR-0)",
+        "soort": "Onderzoeksreactor",
+        "land": "CZ",
+        "lat": 50.1775,
+        "lon": 14.3588,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "praha",
+        "naam": "VR-1 (ČVUT Praha)",
+        "soort": "Onderzoeksreactor",
+        "land": "CZ",
+        "lat": 50.1148,
+        "lon": 14.449,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "bohunice",
+        "naam": "Bohunice",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.4932,
+        "lon": 17.6758,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "mochovce",
+        "naam": "Mochovce",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.2639,
+        "lon": 18.4569,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://sujb.gov.cz/fileadmin/sujb/docs/dokumenty/NRHP/NRHP.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Vaste schuilkelders zijn er maar voor een klein deel van de mensen (vooral in grote steden, zoals in de metro van Praag) en ze zijn voor oorlogstijd bedoeld. Schuil bij een ramp in het dichtstbijzijnde stevige gebouw: thuis, op het werk, op school of in een openbaar gebouw, niet in een auto of bushokje. Vermijd veel glas. Bij straling: een kelder of andere gesloten stenen ruimte. Bij een gaswolk juist hoger, aan de kant weg van de bron.",
+    "bron": "https://www.blesk.cz/clanek/836347"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 2,
+    "water_bron": "72h.gov.cz: in nood redt een volwassene zich met 2 liter water per dag; met koken en hygiëne kan het verbruik 10 tot 15 liter zijn. Voorraad voor 72 uur.",
+    "water_status": "bevestigd door de Tsjechische overheid",
+    "advies_uren": 72,
+    "advies_bron": "https://www.72h.gov.cz/en/emergency-supplies"
+  }
+}

@@ -13,21 +13,26 @@ const stand = (s: string) => (s === 'beschikbaar' ? d.beschikbaar : s === 'opbou
 <h2>{d.landTitel}</h2>
 <p>{d.land}</p>
 <h2>{d.vormenTitel}</h2>
-<div class="tabel-wrap"><table>
-  <tbody>
-    {d.vormen.map(([t, u, s, link]) => (
-      <tr>
-        <th scope="row" style="width:16rem">{t}</th>
-        <td>{u}{link && <> <a href={pad(taal, link)}>{d.verder}</a></>}</td>
-        <td style="width:9rem"><span class={`label ${s === 'beschikbaar' ? 'officieel' : ''}`}>{stand(s)}</span></td>
-      </tr>
-    ))}
-  </tbody>
-</table></div>
+<dl class="vormen">
+  {d.vormen.map(([t, u, s, link]) => (
+    <div>
+      <dt>{t} {s !== 'beschikbaar' && <span class="label">{stand(s)}</span>}</dt>
+      <dd>{u}{link && <> {link === 'ZIP' ? <a href="/data/programma/planb72-computer.zip" download>{d.zip}</a> : <a href={pad(taal, link)}>{d.verder}</a>}</>}</dd>
+    </div>
+  ))}
+</dl>
 <h2>{d.groottesTitel}</h2>
 <div class="tabel-wrap"><table>
   <thead><tr>{d.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
-  <tbody>{d.pakketten.map(([p, v, i, s]) => <tr><th scope="row">{p}</th><td>{v}</td><td>{i}</td><td>{stand(s)}</td></tr>)}</tbody>
+  <tbody>{d.pakketten.map(([p, v, i]) => <tr><th scope="row">{p}</th><td>{v}</td><td>{i}</td></tr>)}</tbody>
 </table></div>
 <h2>{d.echtTitel}</h2>
 <p>{d.echt}</p>
+
+<style>
+  .vormen { margin: 1rem 0 2rem; border-block-start: 1px solid var(--rand); }
+  .vormen > div { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 0.25rem 1.5rem; padding-block: 0.9rem; border-block-end: 1px solid var(--rand); }
+  .vormen dt { font-weight: 600; }
+  .vormen dd { margin: 0; color: var(--tekst-2); }
+  @media (max-width: 640px) { .vormen > div { grid-template-columns: minmax(0, 1fr); } }
+</style>

@@ -5,6 +5,8 @@ volgorde: 6
 kort: "Vorbereiten und helfen bei eingeschränkter Mobilität, schlechtem Hören oder Sehen, Demenz und Autismus, ein Hilfsnetz ohne Telefon, sicher die Treppe hinunter ohne Aufzug, ein Elektrorollstuhl ohne Strom und Karten zur Verständigung ohne Sprechen."
 status: concept
 datum: "2026-12-26"
+vertaling: machine
+origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov: People with Disabilities"
     url: "https://www.ready.gov/disability"
@@ -20,16 +22,12 @@ bronnen:
     url: "https://adata.org/factsheet/emergency-power"
   - naam: "UZ Leuven: Communicatietips bij gehoorverlies"
     url: "https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf"
-  - naam: "112.be: App 112 BE"
-    url: "https://112.be/nl/app"
   - naam: "RNIB: How to guide people with sight loss"
     url: "https://media.rnib.org.uk/documents/How_to_guide_people_with_sight_loss_2022.pdf"
   - naam: "UZ Leuven: Zorgen voor een persoon met dementie"
     url: "https://www.uzleuven.be/nl/brochure/701833"
   - naam: "NHS: Sudden confusion"
     url: "https://www.nhs.uk/symptoms/confusion/"
-vertaling: machine
-origineel_datum: "2026-12-26"
 ---
 
 Wer täglich Hilfe oder ein Gerät braucht, spürt eine Krise zuerst. Ein Netz von Menschen in der Nähe und ein Plan auf Papier machen den größten Unterschied. Fragen Sie immer die Person selbst, was funktioniert: Sie kennt ihren Körper und ihre Hilfsmittel am besten. Zu Arzneimitteln, Sauerstoff und anderen Geräten siehe [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
@@ -42,25 +40,8 @@ Wer täglich Hilfe oder ein Gerät braucht, spürt eine Krise zuerst. Ein Netz v
 4. Geben Sie zwei von ihnen einen Ersatzschlüssel.
 5. Zeigen Sie ihnen, wie Ihre Hilfsmittel funktionieren, wo Ihre Arzneimittel liegen und wie Sie getragen oder gestützt werden möchten.
 6. Üben Sie gemeinsam einmal im Jahr: aus dem Haus, im Dunkeln und ohne Aufzug.
-7. Fragen Sie Pflegedienst, Tagesstätte oder Pflegekraft, was sie tun, wenn sie nicht kommen können. Schreiben Sie auf, wer dann einspringt.
 
 **Hängen Sie ein Blatt innen an die Haustür** mit: Ihrem Namen und Geburtsdatum, was Sie haben, was Sie brauchen, Ihren Arzneimitteln und Allergien, wie Sie sich verständigen, was Sie auf keinen Fall dürfen oder können, und den Namen und Adressen Ihres Netzes. Stecken Sie eine Kopie in Ihre Fluchttasche und geben Sie jedem Helfer eine.
-
-Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
-
-## Zusätzlich bereitlegen
-
-| Für wen | Bereitlegen |
-| --- | --- |
-| schlecht zu Fuß | Ersatzstock oder Rollator, feste Schuhe, Handschuhe, eine Pfeife |
-| Rollstuhl | Reifenflickzeug und Pumpe, Ersatzbatterie, ein leichter Schieberollstuhl als Reserve, ein Tragesitz oder festes Laken |
-| schlechtes Hören | Batterien für das Hörgerät, Trockendose, Schreibblock und Stift, Taschenlampe zum Lippenlesen |
-| schlechtes Sehen | Ersatzbrille, zusätzlicher Stock, tastbare Markierungen oder große Buchstaben auf Kisten und Dosen, Radio mit Batterien |
-| Demenz | vertrauter Gegenstand, Fotos, Armband oder Karte mit Name und Adresse, aktuelles Foto |
-| Autismus oder schnelle Reizüberflutung | Gehörschutz, Sonnenbrille, gewohntes Essen, ein vertrauter Gegenstand, Piktogramme |
-| alle | Arzneimittel, Inkontinenzmaterial, Papiere, Liste mit Marke und Typ jedes Hilfsmittels |
-
-Stellen Sie das Hilfsmittel, das Sie zum Verlassen des Hauses brauchen, immer an denselben Platz, neben Ihr Bett.
 
 Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)
 
@@ -81,7 +62,7 @@ Quelle: [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Hesper
 
 Folgen Sie dieser Reihenfolge. Tragen ist das letzte Mittel, denn ein Sturz auf der Treppe ist für alle gefährlich.
 
-1. **Kein Brand, kein Rauch, keine andere Gefahr:** Bleiben Sie, wo Sie sind, und warten Sie auf Hilfe.
+1. **Kein Brand, kein Rauch, keine andere Gefahr:** Bleiben Sie oben. Lassen Sie sich Wasser, Essen und Medikamente bringen, auch tagelang. Siehe [Wohnen in einer Wohnung](/de/app/gids/wonen-in-een-appartement/). Muss die Person nach einiger Zeit doch hinunter, dann tagsüber, mit genügend Helfern und ohne Eile.
 2. **Gefahr auf dieser Etage:** Gehen Sie mit einer Begleitperson an einen sicheren Ort, etwa in einen anderen Brandabschnitt oder ein Zimmer mit geschlossener Tür nahe der Treppe. Schicken Sie jemanden mit der genauen Stelle zu den Rettungskräften.
 3. **Die Person kann etwas gehen:** Stützen Sie sie auf der Treppe.
 4. **Unmittelbare Lebensgefahr und keine Hilfe unterwegs:** Tragen Sie.
@@ -124,7 +105,7 @@ Quelle: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](htt
 4. Eine Ersatzbatterie hilft nur, wenn Sie sie rechtzeitig aufladen. Tragen Sie es in Ihren Kalender ein.
 5. Fragen Sie vorab Ihren Lieferanten, ob Sie über das Auto oder eine Powerstation laden können, und mit welchem Wandler. Basteln Sie nicht selbst an den Kabeln: Das kann Brand verursachen und die Steuerung zerstören.
 6. Stellen Sie bei einem Ausfall Geschwindigkeit und Beleuchtung niedrig ein, fahren Sie eben und bleiben Sie nah am Haus.
-7. Fragen Sie, wo in der Nähe ein Notstromaggregat läuft und ob Sie dort laden dürfen. Siehe [Licht und Energie ohne Netzstrom](/de/app/gids/licht-en-energie/).
+7. Suchen Sie in der Nachbarschaft ein Notstromaggregat oder eine große Batterie und vereinbaren Sie feste Ladezeiten. Siehe [Licht und Energie ohne Netzstrom](/de/app/gids/licht-en-energie/).
 
 Schieben ohne Batterie ist möglich: Stellen Sie die Motoren auf Freilauf. Tun Sie das nie am Hang, denn dann bremst der Stuhl nicht mehr. Üben Sie es vorab mit Ihren Helfern.
 
@@ -143,9 +124,7 @@ Quelle: [ADA National Network: Emergency Power Planning](https://adata.org/facts
 
 Eine Sirene, ein Lautsprecherwagen oder ein Klopfen an der Tür wird nicht gehört. Vereinbaren Sie, wer die Person persönlich warnt, auch nachts, mit Schlüssel und Lampe.
 
-**Wenn das Netz funktioniert,** erreichen Sie über die App 112 BE einen Hilfsdienst und können chatten, ohne zu sprechen. Installieren Sie sie vorab und geben Sie an, dass Sie schlecht hören.
-
-Quelle: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [112.be: App 112 BE](https://112.be/nl/app) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+Quelle: [UZ Leuven: Communicatietips bij gehoorverlies](https://www.uzleuven.be/nl/media/7f964dcb-129d-4332-8fb4-5702f4d61463/communicatietips.pdf) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
 
 ## Schlechtes Sehen
 
@@ -229,3 +208,19 @@ Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) 
 Bei einem akuten medizinischen Problem handeln Sie wie bei jedem anderen. Rufen Sie die 112 an. Gelingt das nicht, gehen Sie in ein Krankenhaus oder bitten Sie in Ihrer Nachbarschaft um Hilfe (siehe Notrufnummern, Wenn kein Anruf möglich ist). Zum Evakuieren mit dem ganzen Viertel siehe [Evakuieren](/de/app/gids/evacuatie/).
 
 Quelle: [Weill Cornell Medicine: Evacuating Physically Impaired Individuals](https://ehs.weill.cornell.edu/sites/default/files/evacphysicallyimpaired.pdf) · [UZ Leuven: Zorgen voor een persoon met dementie](https://www.uzleuven.be/nl/brochure/701833) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability)
+
+## Zusätzlich bereitlegen
+
+| Für wen | Bereitlegen |
+| --- | --- |
+| schlecht zu Fuß | Ersatzstock oder Rollator, feste Schuhe, Handschuhe, eine Pfeife |
+| Rollstuhl | Reifenflickzeug und Pumpe, Ersatzbatterie, ein leichter Schieberollstuhl als Reserve, ein Tragesitz oder festes Laken |
+| schlechtes Hören | Batterien für das Hörgerät, Trockendose, Schreibblock und Stift, Taschenlampe zum Lippenlesen |
+| schlechtes Sehen | Ersatzbrille, zusätzlicher Stock, tastbare Markierungen oder große Buchstaben auf Kisten und Dosen, Radio mit Batterien |
+| Demenz | vertrauter Gegenstand, Fotos, Armband oder Karte mit Name und Adresse, aktuelles Foto |
+| Autismus oder schnelle Reizüberflutung | Gehörschutz, Sonnenbrille, gewohntes Essen, ein vertrauter Gegenstand, Piktogramme |
+| alle | Arzneimittel, Inkontinenzmaterial, Papiere, Liste mit Marke und Typ jedes Hilfsmittels |
+
+Stellen Sie das Hilfsmittel, das Sie zum Verlassen des Hauses brauchen, immer an denselben Platz, neben Ihr Bett.
+
+Quelle: [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Ready.gov: Older Adults](https://www.ready.gov/older-adults) · [Duke University: Disaster Preparedness Tips for Families](https://autismcenter.duke.edu/blog/disaster-preparedness-tips-families)

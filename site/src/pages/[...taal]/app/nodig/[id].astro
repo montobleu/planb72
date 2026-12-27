@@ -1,0 +1,48 @@
+---
+// Eén behoefte (water, eten, warmte, ...): eerst wat je nu doet, dan de gidsen en hulpmiddelen die erbij horen.
+import App from '../../../../layouts/App.astro';
+import Tegels from '../../../../components/Tegels.astro';
+import { BEHOEFTE, BEHOEFTEN, BEHOEFTE_IDS, type Behoefte } from '../../../../i18n/behoeften';
+import { APP } from '../../../../i18n/app';
+import { tegels } from '../../../../i18n/menu';
+import { BRONTAAL, TALEN, pad, type Taal } from '../../../../i18n/talen';
+import { perBehoefte } from '../../../../lib/behoeften';
+import type { Item } from '../../../../lib/inhoud';
+
+export async function getStaticPaths() {
+  const paden = [];
+  for (const taal of TALEN) {
+    const alle = await perBehoefte(taal);
+    for (const id of BEHOEFTE_IDS) {
+      paden.push({ params: { taal: taal === BRONTAAL ? undefined : taal, id }, props: { taal, id, b: alle.find((x) => x.id === id)! } });
+    }
+  }
+  return paden;
+}
+type B = Awaited<ReturnType<typeof perBehoefte>>[number];
+const { taal, id, b } = Astro.props as { taal: Taal; id: Behoefte; b: B };
+const t = BEHOEFTE[taal];
+const [naam, uitleg, stappen] = t.items[id];
+const lijst = (items: Item[], soort: string) => items.map((x) => [`/app/${soort}/${x.id}/`, x.titel, x.kort] as [string, string, string]);
+const blokken = [
+  [t.gidsen, lijst(b.gidsen, 'gids')],
+  [t.eerstehulp, lijst(b.eerstehulp, 'eerste-hulp')],
+  [t.hulpmiddelen, tegels(taal, BEHOEFTEN[id].hulpmiddelen)],
+  [t.situaties, lijst(b.situaties, 'wat-nu')],
+] as const;
+---
+<App taal={taal} titel={naam} tab="gidsen">
+  <p class="terug niet-afdrukken"><a href={pad(taal, '/app/')}>{APP[taal].start.titel}</a></p>
+  <h1>{naam}</h1>
+  <p class="lead">{uitleg}</p>
+  <section class="eerste-stappen">
+    <h2>{t.eerst}</h2>
+    <ol class="stappen">{stappen.map((s) => <li>{s}</li>)}</ol>
+  </section>
+  {blokken.map(([kop, items]) => items.length > 0 && (
+    <section>
+      <h2 class="sectiekop">{kop}</h2>
+      <Tegels taal={taal} items={items} />
+    </section>
+  ))}
+</App>

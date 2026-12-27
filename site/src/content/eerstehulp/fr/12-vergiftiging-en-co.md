@@ -1,9 +1,9 @@
 ---
 titel: Intoxication et CO
 volgorde: 12
-kort: "En cas de CO : d'abord votre propre sécurité. Si le réseau fonctionne, appelez le Centre Antipoisons (070 245 245) et suivez strictement ses conseils. En cas de perte de connaissance, de détresse respiratoire ou de convulsions : 112 ou faites chercher de l'aide."
+kort: "Ne faites pas vomir. CO : ouvrez les fenêtres de l'extérieur, sortez tout le monde, couchez sur le côté qui est inconscient. Ne vous mettez pas en danger."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas d'intoxication"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging
@@ -23,8 +23,14 @@ bronnen:
     url: https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "NHS : Carbon monoxide poisoning"
+    url: https://www.nhs.uk/conditions/carbon-monoxide-poisoning/
+  - naam: "Antigifcentrum : Knoopbatterijen"
+    url: https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/
+  - naam: "CDC : What to Do to Protect Yourself During a Power Outage"
+    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -47,9 +53,13 @@ Une intoxication peut ressembler à d'autres affections, comme une crise, un AVC
 
 ### Monoxyde de carbone (CO)
 
-Le CO est incolore, inodore et sans goût. Vous ne le remarquez pas. Les plaintes sont souvent prises pour une grippe, une intoxication alimentaire ou un simple malaise : maux de tête, nausées et vertiges. Dans les cas graves, le CO entraîne une perte de connaissance ou la mort. Si vous trouvez quelqu'un inconscient dans un espace fermé, pensez immédiatement au CO. Environ la moitié des cas se produisent dans la salle de bains, souvent à cause d'une mauvaise aération. Le risque augmente pendant les mois froids, lorsque les fenêtres restent plus souvent fermées.
+Le CO est incolore, inodore et sans goût. Vous ne le remarquez pas. Les symptômes ressemblent à une grippe ou à une intoxication alimentaire : maux de tête, nausées et vertiges. Dans les cas graves, une perte de connaissance ou la mort s'ensuit. Pensez au CO si :
 
-Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+- les symptômes s'aggravent à l'intérieur et s'améliorent à l'air libre ;
+- on chauffe ou cuisine avec une flamme à l'intérieur, ou un groupe électrogène tourne à proximité ;
+- vous trouvez une personne inconsciente dans un espace fermé.
+
+Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [NHS : Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/)
 
 ## Que faire
 
@@ -65,7 +75,7 @@ Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenweten
 8. Inconsciente mais respire normalement : position latérale de sécurité, de préférence sur le côté gauche. Appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, voir Appelez le 112 si.
 9. Inconsciente et ne respire pas normalement : appelez le 112 ou faites appeler quelqu'un, et réanimez. S'il y a un produit nocif dans ou autour de la bouche, faites uniquement des compressions thoraciques, sans bouche-à-bouche.
 10. Rassemblez les bouteilles, les emballages et les étiquettes et remettez-les aux services de secours.
-11. Une pile bouton avalée se traite comme une intoxication.
+11. Pile bouton avalée : allez immédiatement à l'hôpital, même sans symptômes. N'attendez pas les secours. Ne donnez rien à manger ni à boire, sauf du miel si la personne a plus de 12 mois, avale normalement et a avalé la pile il y a moins de 12 heures : 2 cuillères à café (10 ml) toutes les 10 minutes pendant le trajet, 6 fois au maximum.
 12. Retirez ensuite vos gants et lavez-vous ou désinfectez-vous les mains.
 
 ### Gaz ou vapeurs inhalés
@@ -92,9 +102,9 @@ Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenweten
 
 ### Produit sur la peau ou dans les yeux
 
-Rincez à l'eau courante propre. Si le réseau fonctionne, appelez le Centre Antipoisons (voir le sujet 7).
+Rincez à l'eau courante propre. Si le réseau fonctionne, appelez le Centre Antipoisons (voir [Brûlures chimiques](/fr/app/eerste-hulp/27-chemische-brandwonden-en-ontsmetting/) et [Lésion oculaire](/fr/app/eerste-hulp/21-oogletsel/)).
 
-Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
+Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Antigifcentrum : Knoopbatterijen](https://www.antigifcentrum.be/Toxinfos/knoopbatterijen/)
 
 ## Si les secours tardent à arriver
 
@@ -102,10 +112,11 @@ Source : [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenweten
 - Placez la victime sur le côté gauche et surveillez en permanence la respiration et la conscience. Les plaintes peuvent n'apparaître que plus tard.
 - Notez ce qui s'est passé : quel produit, quelle quantité, par quelle voie et à quelle heure. Conservez les emballages et les étiquettes. Ces informations aident les secouristes à donner les bons soins.
 - Ne faites pas vomir. Ne donnez pas de lait, d'eau ou de charbon actif, sauf si le Centre Antipoisons le dit expressément.
-- Si le réseau fonctionne, vous pouvez aussi appeler le médecin de garde : 1733.
-- Prévenez de nouveaux cas : ne laissez jamais tourner un moteur dans un espace fermé comme un garage. Cela vaut pour tous les moteurs à combustion. Gardez les grilles de ventilation dégagées et aérez régulièrement. Un détecteur de CO avertit en cas de concentrations élevées, mais n'empêche pas le CO.
+- Après une exposition au CO : amenez à l'hôpital toutes les personnes qui ont eu des symptômes, même si elles vont mieux. C'est le seul endroit où l'on peut le mesurer et le traiter à l'oxygène. Ne conduisez pas si vous avez eu des symptômes. Ne retournez pas dans la pièce tant que la source est présente.
+- Cherchez vous-même un transport vers un hôpital en cas de perte de connaissance, de convulsions, de difficultés à respirer, de produit corrosif, ou de produit ou médicament inconnu. Emportez l'emballage.
+- Évitez de nouveaux cas. N'utilisez jamais un barbecue, un réchaud de camping, un groupe électrogène ou un moteur en marche dans la maison, une tente ou un garage, même fenêtres ouvertes. Ne chauffez pas avec un four à gaz. Placez un groupe électrogène dehors, à au moins 6 mètres des fenêtres, portes et grilles d'aération. Gardez les grilles dégagées et utilisez un détecteur de CO à piles.
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/)
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [NHS : Carbon monoxide poisoning](https://www.nhs.uk/conditions/carbon-monoxide-poisoning/) · [CDC : What to Do to Protect Yourself During a Power Outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
 ## Appelez le 112 si
 
@@ -122,11 +133,10 @@ Si le réseau fonctionne, appelez le Centre Antipoisons (070 245 245) pour toute
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont. Précisez aussi de quel produit il s'agit, comment la personne y a été exposée et quand.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Indiquez aussi quel est le produit, comment la personne y a été exposée et quand. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Restez auprès de la victime, dans un endroit sûr et à l'air frais. Surveillez la respiration et la conscience.
 - Rassemblez les flacons, emballages et étiquettes, si c'est sans danger, et remettez-les aux secouristes.
-- Si vous réanimez et êtes seul sans téléphone, voir le sujet 2 (Si l'appel ne passe pas).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Si vous réanimez et êtes seul sans téléphone, voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/) (Si l'appel ne passe pas).
 
 Source : [Centre Antipoisons : Quand appeler ?](https://www.centreantipoisons.be/quand-appeler/) · [Centre Antipoisons : campagne CO](https://www.centreantipoisons.be/le-monoxyde-de-carbone-continue-de-tuer-chaque-annee/) · [Gezondheid en Wetenschap : Intoxication](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-vergiftiging) · [Gezondheid en Wetenschap : Intoxication par inhalation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-inademing-van-giftige-stoffen) · [Gezondheid en Wetenschap : Intoxication au CO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [FEMA : Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 

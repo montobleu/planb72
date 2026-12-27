@@ -1,9 +1,9 @@
 ---
 titel: Soins des plaies, infection et tétanos
 volgorde: 17
-kort: "Arrêtez le saignement, rincez la plaie à l'eau courante, couvrez-la et contrôlez-la chaque jour. En cas de plaie sale, profonde ou de morsure, pensez au tétanos."
+kort: "Arrêtez le saignement, rincez la plaie à l'eau potable, couvrez-la et contrôlez-la chaque jour. Ne refermez jamais une plaie sale ou profonde, ni une morsure."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen) : Premiers secours en cas de plaie cutanée"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde
@@ -23,8 +23,14 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be : Questions fréquentes"
     url: https://112.be/fr/questions-frequentes
+  - naam: "Hesperian : First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
+  - naam: "MSF : Dressings"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html
+  - naam: "MSF : Treatment of a simple wound"
+    url: https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Reconnaître
@@ -69,10 +75,10 @@ Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwet
 
 ### Petite plaie
 
-1. Supprimez la cause si c'est possible. Si un objet se trouve dans la plaie, laissez-le en place (voir le sujet 3).
+1. Supprimez la cause si c'est possible. Si un objet se trouve dans la plaie, laissez-le en place (voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Évitez le contact avec le sang : lavez-vous ou désinfectez-vous les mains et mettez des gants jetables. Ne touchez pas la plaie avec les doigts nus.
 3. Retirez les bijoux et les vêtements autour de l'endroit blessé.
-4. Arrêtez le saignement en appuyant sur la plaie. Si elle saigne abondamment, suivez le sujet 3.
+4. Arrêtez le saignement en appuyant sur la plaie. Si elle saigne abondamment, suivez [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/).
 5. Dès que le saignement s'est arrêté, vérifiez si la plaie contient de la saleté ou des corps étrangers.
 6. Rincez la plaie à fond à l'eau courante du robinet, de préférence tiède. Dirigez le jet directement sur la plaie.
 7. Si nécessaire, frottez légèrement avec une compresse stérile pour enlever la saleté tenace.
@@ -99,30 +105,48 @@ Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwet
 
 1. Nettoyez la plaie à fond le plus vite possible à l'eau tiède du robinet et au savon, désinfectez et couvrez d'un pansement stérile. La désinfection n'aide que de façon limitée contre la bactérie du tétanos.
 2. En cas de plaie à risque : contactez votre médecin généraliste. Il examine si une nouvelle vaccination est nécessaire.
-3. En cas de plaie à risque, un rappel de vaccin peut être nécessaire si la dernière vaccination date de plus de 5 ans.
+3. Un rappel peut être nécessaire si la dernière vaccination date de plus de 5 ans. Cherchez cette aide dans les 2 jours.
 4. Une personne qui n'est pas vaccinée ou pas complètement vaccinée reçoit aussi, en cas de plaie à risque, des anticorps antitétaniques. Ils agissent immédiatement, alors que le vaccin a besoin de temps.
-5. Les adultes reçoivent en principe un rappel de vaccin tous les 10 ans. En Flandre, il est entièrement remboursé. Une personne qui n'a pas été complètement vaccinée dans l'enfance peut compléter le schéma ou recommencer.
 
-Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Coupure](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap : Morsure de chien](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap : Tétanos](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)
+Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Coupure](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-snijwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Gezondheid en Wetenschap : Morsure de chien](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hondenbeet) · [Gezondheid en Wetenschap : Tétanos](https://www.gezondheidenwetenschap.be/richtlijnen/tetanus) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Hesperian : First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Si les secours tardent à arriver
 
-- Pas de robinet d'eau potable : percez un petit trou dans une bouteille d'eau propre et non utilisée et projetez avec celle-ci un jet d'eau à pression douce sur la plaie. Utilisez de l'eau en bouteille ou de l'eau courante propre. Une solution saline physiologique est encore meilleure si vous en avez.
+### Soigner chaque jour
+
+1. Lavez-vous les mains à l'eau et au savon. Mettez des gants, ou des sachets en plastique propres.
+2. Regardez le pansement. Laissez tranquille une petite plaie dont le pansement est propre. Nettoyez chaque jour une plaie sale, profonde ou ouverte. Remplacez immédiatement un pansement mouillé ou sale.
+3. Si le pansement colle, décollez-le avec de l'eau propre. Ne tirez pas.
+4. Rincez avec de l'eau en bouteille ou de l'eau bouillie puis refroidie. Percez un petit trou dans une bouteille propre et projetez un jet doux sur la plaie. Lavez la peau autour avec du savon.
+5. Posez un pansement propre et sec.
+6. Laissez reposer un bras ou une jambe blessés, plus haut que le cœur.
+
 - Pas d'eau propre : nettoyez une plaie cutanée simple avec un désinfectant.
-- Nettoyez aussi délicatement la peau autour de la plaie avec du savon et de l'eau propre.
-- Contrôlez le pansement chaque jour. S'il est encore propre, laissez-le en place. S'il y a un peu de sang ou de liquide clair dessus, retirez-le, nettoyez à nouveau la plaie et posez un nouveau pansement. Examinez la plaie au moins toutes les 24 heures.
+- Plus de pansements : lavez des linges en coton propres et séchez-les au soleil ou repassez-les, dans un endroit sans poussière.
+- Ne refermez pas une plaie sale, une morsure ou une plaie par perforation avec de l'adhésif, de la colle ou du fil : vous y enfermeriez des bactéries. Posez dessus un pansement propre, sans serrer, et changez-le chaque jour.
 - Couvrez une plaie ouverte et propre d'un pansement étanche pour prévenir une infection. Avec une plaie ouverte, restez hors de l'eau de crue.
-- Après une catastrophe, laissez ouvertes les plaies sales, les morsures et les plaies par perforation, car une plaie mal nettoyée peut enfermer des bactéries. Faites voir une plaie que vous ne parvenez pas à bien nettoyer par un médecin le plus vite possible.
-- Ne couvrez jamais une plaie infectée et cherchez une aide médicale.
 - N'utilisez jamais vous-même de bandelettes de suture. Ne retirez pas vous-même les fils de suture ou les agrafes.
-- Toute personne ayant une plaie doit vérifier si sa vaccination contre le tétanos est en ordre. En cas de plaie par perforation ou de plaie souillée par du fumier, de la terre ou de la salive, un professionnel de santé décide sur la base du carnet de vaccination si un rappel est nécessaire. Vos vaccinations figurent dans votre carnet de santé et dans votre dossier médical.
 - Les petites plaies et les écorchures guérissent généralement en quelques jours.
 
-Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde)
+### Si la plaie s'infecte
+
+- Cherchez une aide médicale. Ne refermez jamais une plaie infectée : pas de bandelettes adhésives, pas de pansement étanche. Posez dessus un pansement propre, sans serrer, pour que le liquide puisse s'écouler, et changez-le au moins chaque jour.
+- Posez 4 fois par jour pendant 20 minutes un linge propre, chaud et humide sur la plaie, ou plongez la main ou le pied dans un seau d'eau chaude. Testez d'abord sur votre propre peau que ce n'est pas trop chaud.
+- Gardez la partie du corps immobile et plus haut que le cœur.
+- Notez chaque jour la taille de la zone rouge et s'il y a de la fièvre.
+
+**Transportez vous-même la personne chez un médecin ou à l'hôpital en cas de :**
+
+- fièvre, ligne rouge qui part de la plaie, ou ganglions gonflés et douloureux à l'aisselle, à l'aine ou au cou : l'infection s'étend ;
+- mauvaise odeur, liquide brun ou gris, ou peau qui noircit avec des cloques ou des bulles d'air : cela peut être une gangrène, partez immédiatement ;
+- signes d'empoisonnement du sang ;
+- mâchoire raide ou spasmes, même des jours ou des semaines après la blessure : cela peut être le tétanos.
+
+Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [Hesperian : First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf) · [MSF : Dressings](https://medicalguidelines.msf.org/en/viewport/CG/english/dressings-18482377.html) · [MSF : Treatment of a simple wound](https://medicalguidelines.msf.org/en/viewport/CG/english/treatment-of-a-simple-wound-18482379.html)
 
 ## Appelez le 112 si
 
-- le saignement est grave ou ne peut pas être arrêté (voir le sujet 3) ;
+- le saignement est grave ou ne peut pas être arrêté (voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)) ;
 - un gros objet se trouve dans la plaie : prévenez le plus vite possible les services de secours.
 
 Cherchez immédiatement des soins médicaux en cas de signes d'empoisonnement du sang : confusion, difficultés respiratoires, pouls rapide, fièvre ou frissons, douleur extrême ou peau moite.
@@ -131,9 +155,8 @@ Consultez un médecin le plus vite possible pour une plaie qui semble infectée,
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
-- En cas d'hémorragie grave : continuez vous-même à appuyer et envoyez quelqu'un d'autre chercher de l'aide (voir le sujet 3).
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
+- En cas d'hémorragie grave : continuez vous-même à appuyer et envoyez quelqu'un d'autre chercher de l'aide (voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)).
 
 Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
 
@@ -144,8 +167,8 @@ Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwet
 - Ne touchez plus la plaie une fois qu'elle a été nettoyée et couverte.
 - N'utilisez pas vous-même de bandelettes de suture.
 - Ne retirez pas vous-même les fils de suture ou les agrafes. Laissez-le faire par un infirmier ou un médecin.
-- Ne rincez pas une plaie grave à la tête (voir le sujet 9).
-- Ne couvrez pas une plaie infectée.
+- Ne rincez pas une plaie grave à la tête (voir [Lésions à la tête, à la nuque et au dos](/fr/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
+- Ne fermez pas une plaie infectée de façon étanche.
 - N'allez pas dans l'eau de crue avec une plaie ouverte.
 
 Source : [Gezondheid en Wetenschap : Plaie cutanée](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-huidwonde) · [Gezondheid en Wetenschap : Plaie par perforation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-steekwonde) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [CDC : Emergency Wound Care After a Natural Disaster](https://webharvest.gov/congress116th/20210116043740/https://www.cdc.gov/disasters/woundcare.html)

@@ -119,7 +119,7 @@ Drying takes little equipment and the result weighs almost nothing. Aim for 60 �
 
 **Drying in the sun** only works for fruit, and needs at least 29 째C and air humidity below 60 percent. In Belgium you rarely get that for several days in a row. Do not dry vegetables or meat in the sun. Beans you want to keep as dried beans can be left to dry on the plant.
 
-**Drying meat:** cut lean meat into strips of 6 mm at most and remove the fat. First boil the strips for 5 minutes in marinade or salted water, until they reach 71 째C inside. Only then dry them at 60 째C, until a strip cracks but does not break. They keep for about 2 weeks at room temperature. Drying meat without heating it first does not kill germs.
+**Drying meat:** cut lean meat into strips of 6 mm at most and remove the fat. First boil the strips for 5 minutes in marinade or salted water, until they reach 71 째C inside. For poultry that is 74 째C, for game above 80 째C. Do not dry wild boar. Only then dry them at 60 째C, until a strip cracks but does not break. They keep for about 2 weeks at room temperature. Drying meat without heating it first does not kill germs.
 
 **Storing:** let it cool and put it in well-sealed jars or bags. Shake dried fruit every day for 7 to 10 days. If you see moisture on the glass, dry it further. Store cool, dry and dark. Fruit keeps for about 1 year at 16 째C and 6 months at 27 째C, vegetables about half as long. Discard anything mouldy.
 

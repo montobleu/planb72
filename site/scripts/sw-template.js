@@ -10,8 +10,8 @@ const KERNBESTANDEN = __KERNBESTANDEN__;
 // talen blijven dan van het toestel; de offline-pagina en wat niet aan een taal hangt, altijd.
 const INSTELLINGEN = 'pb72-instellingen';
 // Ook de zoekindex is per taal: /pagefind/fragment/nl_….pf_fragment, /pagefind/pagefind.fr_….pf_meta, /pagefind/wasm.de.pagefind.
-const taalVanPad = (p) => /^\/(fr|de|en)\/app\//.exec(p)?.[1]
-  ?? (p.startsWith('/app/') ? 'nl' : null)
+const taalVanPad = (p) => /^\/(fr|de|en)\/(?:app\/|$)/.exec(p)?.[1]
+  ?? (p.startsWith('/app/') || p === '/' ? 'nl' : null)
   ?? /^\/pagefind\/(?:(?:fragment|index)\/|pagefind\.|wasm\.)(nl|fr|de|en)[_.]/.exec(p)?.[1]
   ?? null;
 const hoortErbij = (p, talen) => !talen || p === '/app/offline/' || !taalVanPad(p) || talen.includes(taalVanPad(p));
@@ -132,6 +132,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return; // PlanB72 laadt niets van buiten.
   // De beheeromgeving hoort niet bij de offline app: altijd rechtstreeks naar het netwerk.
   if (url.pathname === '/beheer' || url.pathname.startsWith('/beheer/')) return;
+  // Bijdragen draait op een andere hostnaam (docs/bijdragen.md): de publieke site stuurt alleen door.
+  if (/^\/(?:(?:fr|de|en)\/)?bijdragen(?:\/|$)/.test(url.pathname)) return;
 
   // Naslagwerken van de bibliotheek zijn tot gigabytes groot en gaan naar het bestandssysteem van de browser,
   // nooit in een cache. Ze lopen daarom helemaal buiten de service worker om.

@@ -63,7 +63,7 @@ Bron: [IFE Core Group: Supporting infants dependent on artificial feeding](https
 - **Honing** voor 1 jaar.
 - **Een opengemaakte fles of beker die al twee uur klaarstaat.**
 
-Is de melk op, zoek dan nog dezelfde dag hulp: bij andere ouders, een apotheek, de materniteit van een ziekenhuis, een vroedvrouw, Kind en Gezin of de gemeente.
+Is de melk op, zoek dan nog dezelfde dag hulp: bij andere ouders, een apotheek, de materniteit van een ziekenhuis of een vroedvrouw.
 
 Bron: [FDA: Do not make or feed homemade infant formula](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-parents-and-caregivers-not-make-or-feed-homemade-infant-formula-infants) · [Kind en Gezin: Flesvoeding](https://publicaties.vlaanderen.be/view-file/56440) · [IFE Core Group: Supporting infants dependent on artificial feeding](https://ennonline.net/sites/default/files/Supporting-Infants-Dependent-on-Artificial-Feeding-during-emergencies-%28ENGLISH%29.pdf) · [CDC: Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
 
@@ -93,7 +93,7 @@ Dat kan ook weken na het stoppen, en soms nog later. De eerste melk kan er na en
 4. Geef intussen de gewone hoeveelheid flesvoeding, liefst met een kopje. Een dun slangetje langs de tepel laat de baby melk drinken terwijl hij zuigt.
 5. Bouw de flesvoeding pas af als er elke dag genoeg natte luiers zijn en het gewicht stijgt. Laat de baby minstens elke week wegen.
 
-Een vroedvrouw of lactatiekundige maakt de kans op slagen veel groter. Vraag in je buurt, bij Kind en Gezin of in een ziekenhuis.
+Een vroedvrouw of lactatiekundige maakt de kans op slagen veel groter. Vraag in je buurt of in een ziekenhuis.
 
 Bron: [CDC: Relactation](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/relactation/index.html) · [HSE: Relactation](https://www.hse.ie/babies-children/breastfeeding/common-challenges/relactation/)
 
@@ -111,7 +111,7 @@ Poeder is niet steriel. Heet water doodt de ziektekiemen die erin kunnen zitten.
 
 Water van 70 °C is het belangrijkst voor baby's jonger dan 2 maanden, te vroeg geboren baby's en baby's met een zwakke afweer.
 
-**Geen vuur of stroom?** In deze volgorde: kant-en-klare vloeibare voeding, dan poeder met flessenwater, dan poeder met water dat je 1 minuut liet koken. Water dat je alleen met chloor kon ontsmetten, is de laatste keuze. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/). Kook één keer per dag en bewaar het hete water in een schone thermosfles. Neem poeder en water apart mee en meng pas op het moment zelf.
+**Geen vuur of stroom?** In deze volgorde: kant-en-klare vloeibare voeding, dan poeder met flessenwater, dan poeder met water dat je minstens 5 minuten liet koken. Water dat je alleen met chloor kon ontsmetten, is de laatste keuze. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/). Kook één keer per dag en bewaar het hete water in een schone thermosfles. Neem poeder en water apart mee en meng pas op het moment zelf.
 
 **Richthoeveelheid per dag:**
 

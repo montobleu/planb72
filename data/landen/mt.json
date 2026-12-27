@@ -1,0 +1,104 @@
+{
+  "code": "MT",
+  "naam": {
+    "nl": "Malta",
+    "fr": "Malte",
+    "de": "Malta",
+    "en": "Malta"
+  },
+  "talen": [
+    "mt",
+    "en"
+  ],
+  "bbox": [
+    14.18,
+    35.78,
+    14.59,
+    36.09
+  ],
+  "centrum": [
+    14.42,
+    35.9
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Politie, ambulance, brandweer en Civil Protection. Het algemene noodnummer.",
+      "dringend": true,
+      "bron": "https://www.um.edu.mt/services/health-wellness/counselling/emergency/moresupport/"
+    },
+    {
+      "nummer": "2545 0000",
+      "wat": "Ziekenhuis op Malta (niet voor levensgevaar, bel dan 112)",
+      "dringend": false,
+      "bron": "https://www.um.edu.mt/services/health-wellness/counselling/emergency/moresupport/"
+    },
+    {
+      "nummer": "179",
+      "wat": "Supportline: nationale hulplijn bij nood, met doorverwijzing",
+      "dringend": false,
+      "bron": "https://www.um.edu.mt/services/health-wellness/counselling/emergency/moresupport/"
+    },
+    {
+      "nummer": "1579",
+      "wat": "Psychische nood: gratis luisterlijn, 24 uur per dag",
+      "dringend": false,
+      "bron": "https://health.gov.mt/mental-health-helpline1579/"
+    },
+    {
+      "nummer": "2393 0000",
+      "wat": "Civil Protection Department, niet voor noodgevallen",
+      "dringend": false,
+      "bron": "https://homeaffairs.gov.mt/civil-protection-department/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Civil Protection Department",
+      "soort": "officiële website",
+      "wat": "De Civiele Bescherming helpt en redt in Malta en Gozo, met 10 brandweerkazernes en een maritieme post. Je bereikt ze via 112.",
+      "voorbereiden": "Zoek nu op waar de dichtstbijzijnde brandweerkazerne is. Zonder telefoon ga je daar zelf heen.",
+      "url": "https://homeaffairs.gov.mt/civil-protection-department/",
+      "bron": "https://homeaffairs.gov.mt/civil-protection-department/"
+    },
+    {
+      "naam": "Radju Malta en TVM",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep PBS: radio Radju Malta en tv TVM, met nieuws in het Maltees en Engels.",
+      "voorbereiden": "Hou een radio op batterijen klaar en stel Radju Malta nu al in.",
+      "url": null,
+      "bron": "https://www.pbs.com.mt/"
+    },
+    {
+      "naam": "112mt",
+      "soort": "app",
+      "wat": "App van de overheid om 112 te bellen of een sms te sturen en je locatie door te geven, met adressen van politie, brandweer en gezondheidscentra. Het is geen waarschuwingssysteem.",
+      "voorbereiden": "Installeer de app en noteer de adressen ook op papier.",
+      "url": "https://homeaffairs.gov.mt/112mt/",
+      "bron": "https://homeaffairs.gov.mt/112mt/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Malta heeft geen kerncentrale en geen onderzoeksreactor. Er is geen apart overheidsadvies voor het publiek bij een kernongeval gevonden. Luister bij een ongeval in het buitenland naar radio en tv voor instructies.",
+    "bron": "https://nuclear-safety-regulators.ec.europa.eu/ensreg/overview/nuclear-eu/malta_en",
+    "uitbreidingszone_km": null,
+    "opmerking": "Geen kerninstallaties in Malta en geen kerncentrale binnen 100 km. Daarom zijn er geen zones.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilplaatsen in Malta. Bel bij gevaar 112. Werkt bellen niet, ga dan als het kan naar een brandweerkazerne of politiepost.",
+    "bron": "https://homeaffairs.gov.mt/civil-protection-department/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen Maltese overheidswaarde gevonden",
+    "water_status": "niet bevestigd",
+    "advies_uren": null,
+    "advies_bron": "https://homeaffairs.gov.mt/civil-protection-department/"
+  }
+}

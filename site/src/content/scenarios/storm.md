@@ -1,239 +1,148 @@
 ---
 titel: Storm
 volgorde: 4
-kort: "Code geel, oranje of rood voor wind of onweer: zware windstoten, vallende takken, bliksem."
+kort: "Zware wind, onweer of een windhoos: wat je binnen, buiten en in de auto doet, en hoe je daarna verder kunt met een kapot dak en zonder stroom."
 stappen:
-  - "Zet of bind losse voorwerpen in tuin en op terras vast of zet ze binnen voor de storm komt. Haal huisdieren binnen."
-  - "Blijf binnen tijdens de storm, sluit ramen en deuren en blijf weg van ramen. Stel verplaatsingen uit. Luister naar het weerbericht op de radio, ook op batterijen als de stroom uitvalt."
-  - "Blijf uit bossen en parken en weg van bomen, steigers en metalen constructies. Schuil nooit onder een boom."
-  - "Trek bij onweer de stekker uit elektronische toestellen."
-  - "Raak nooit een afgevallen elektriciteitskabel aan."
-  - "Bel 112 alleen bij levensgevaar. Lukt dat niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers, Als bellen niet lukt). Niet-dringende hulp van de brandweer: werkt het netwerk, vraag die dan via 1722.be, of bel 1722 als dat nummer actief is."
-  - "Neem foto's van de schade en verwittig zo snel mogelijk je verzekeraar."
+  - "Haal mensen en dieren binnen en zet losse spullen vast of binnen, zolang het buiten nog veilig is."
+  - "Sluit ramen, deuren en luiken. Vul water en laad lampen en telefoon op voor de stroom uitvalt."
+  - "Blijf binnen, weg van ramen en buitenmuren. Ben je buiten, ga dan weg van bomen en zoek een stevig gebouw."
+  - "Hoor je donder, ga dan het water uit en naar binnen, trek stekkers uit en wacht tot 30 minuten na de laatste donder."
+  - "Zie je een draaiende slurf of hoor je een aanhoudend gebulder, ga dan naar de kelder of een binnenkamer beneden en bescherm je hoofd."
+  - "Blijf na de storm weg van kabels op de grond, losse dakdelen en hellende bomen."
 niet:
-  - "Niet schuilen onder een boom en niet parkeren bij bomen."
-  - "Niet rijden op overstroomde wegen."
-  - "Niet zwemmen tijdens onweer."
-  - "Geen afgevallen kabels aanraken."
-  - "Niet 112 bellen voor gewone stormschade."
+  - "Niet schuilen of parkeren onder een boom."
+  - "Niet door water op de weg rijden."
+  - "Niet in een tent, caravan of tuinhuis blijven."
+  - "Geen kabels op de grond aanraken."
+  - "Niet op het dak klimmen zolang het waait."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: wind en storm"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm
+  - naam: "CDC: what to do to protect yourself during a power outage"
+    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
   - naam: "Nationaal Crisiscentrum: bliksem"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem
   - naam: "Nationaal Crisiscentrum: tornado"
     url: https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado
-  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
-  - naam: "Nationaal Crisiscentrum: maak een plan"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan
-  - naam: "KMI: uitleg bij de waarschuwingen"
-    url: https://www.meteo.be/nl/weer/waarschuwingen/uitleg
-  - naam: "KMI: weer-app"
-    url: https://www.meteo.be/nl/diensten-v2/producten-diensten/aanbod/kmi-weer-app
-  - naam: "1722: niet-dringende hulp van de brandweer"
-    url: https://www.1722.be/nl/index.html
-  - naam: "112.be"
-    url: https://www.112.be/nl
-  - naam: "Vlaanderen: schadevergoeding Vlaams Rampenfonds aanvragen"
-    url: https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen
-  - naam: "Vlaanderen Huisdierinfo: dieren en koud weer"
-    url: https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer
-  - naam: "Brandweer Nederland: storm- en wateroverlast"
-    url: https://www.brandweer.nl/onderwerpen/storm-en-wateroverlast/
-  - naam: "Brandweer Nederland: onweer, donder en bliksem"
-    url: https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/
-  - naam: "Denk vooruit: extreem weer"
-    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer
+  - naam: "KMI: Hoe bescherm ik me tegen bliksem"
+    url: https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/hoe-bescherm-ik-me-tegen-bliksem
+  - naam: "US National Weather Service: Lightning Safety Outdoors"
+    url: https://www.weather.gov/safety/lightning-outdoors
+  - naam: "US National Weather Service: Lightning Safety Tips"
+    url: https://www.weather.gov/safety/lightning-tips
+  - naam: "Ready.gov: Tornadoes"
+    url: https://www.ready.gov/tornadoes
+  - naam: "National Weather Service: during a tornado"
+    url: https://www.weather.gov/safety/tornado-during
   - naam: "Ready.gov: thunderstorms and lightning"
     url: https://www.ready.gov/thunderstorms-lightning
-  - naam: "CDC: what to do to protect yourself during a power outage"
-    url: https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
+  - naam: "Nationaal Crisiscentrum: een noodpakket bij je thuis"
+    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis
+  - naam: "Denk vooruit: extreem weer"
+    url: https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer
+  - naam: "Vlaanderen Huisdierinfo: dieren en koud weer"
+    url: https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer
   - naam: "Nationaal Crisiscentrum: een plan in jouw buurt"
     url: https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
+  - naam: "Brandweer Nederland: onweer, donder en bliksem"
+    url: https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/
 ---
 
-## Herkennen
+## Wat valt weg
 
-**Wat is een storm**
+- **Stroom.** Bomen vallen op leidingen. Herstellen kan pas als de wind ligt. Zie [Stroomuitval](/app/wat-nu/stroomuitval/).
+- **Wegen.** Takken, bomen en water versperren de weg. Hulp komt later dan je gewend bent.
+- **Je dak.** Losse pannen vallen naar beneden en het regent binnen.
 
-- Een storm heeft een gemiddelde windsnelheid van minstens 75 km/u (9 Beaufort). Een zware storm begint bij 89 km/u, een zeer zware storm bij 103 km/u en een orkaan bij 117 km/u.
-- Tornado's en valwinden vallen niet onder deze definitie.
+Bron: [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
-**KMI-kleurcodes voor wind**
+## Eerste uren
 
-Het KMI waarschuwt per provincie. De drempels hangen af van het seizoen: van 15 april tot 15 november staan de bomen in blad en vallen takken sneller af, dus gelden lagere drempels.
+**De wind neemt toe**
 
-| Code | Windstoten | In het bladseizoen | Wat doen |
-|---|---|---|---|
-| Geel | 80 tot 100 km/u | 70 tot 90 km/u | Wees waakzaam. |
-| Oranje | verspreid 101 tot 130 km/u | 91 tot 120 km/u | Wees voorbereid en volg de raadgevingen. |
-| Rood | verspreid meer dan 130 km/u | meer dan 120 km/u | Onderneem actie en volg de raadgevingen strikt. |
+1. Haal mensen en dieren binnen. Zet tuinmeubels, potten en vuilnisbakken binnen of bind ze vast, zolang je buiten nog veilig staat.
+2. Zet de auto weg van bomen en hekken.
+3. Sluit ramen, deuren en luiken, eerst aan de kant van de wind.
+4. Vul flessen en emmers met water en laad telefoon en powerbank op, voor de stroom uitvalt.
+5. Leg lamp, radio op batterijen, schoenen en een warme jas klaar in de kamer waar je blijft.
+6. Ga zitten waar geen boom of schoorsteen op je kan vallen, weg van ramen, deuren en buitenmuren.
+7. Blijf binnen tot de wind echt weg is. Ga niet op het dak of op een ladder.
 
-- Code geel kan tot 48 uur vooraf komen, code oranje tot 24 uur vooraf, code rood ten vroegste 12 uur vooraf. Bij onzekerheid kan een waarschuwing korter vooraf komen.
-- Voor onweer geeft het KMI ook codes, op basis van regen, windstoten en hagel. Code oranje bij onweer betekent onder meer verspreid zware windstoten of hagel van 3 tot 5 cm, code rood extreme windstoten of hagel groter dan 5 cm.
-- De tekst bij de waarschuwing is belangrijker dan de kleur. Lees die altijd.
-- Op basis van de codes kunnen gemeente of provincie gebieden afsluiten of evenementen afgelasten.
+Ben je buiten, ga dan weg van bomen, bosranden, steigers en open water en zoek een stevig gebouw.
 
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [KMI: uitleg bij de waarschuwingen](https://www.meteo.be/nl/weer/waarschuwingen/uitleg)
+**Onweer**
 
-## Voorbereiden
+1. Hoor je donder, ga dan naar binnen. Tel de seconden tussen flits en donder en deel door 3: dat is de afstand in kilometer. Bij 10 seconden of minder moet je al binnen zijn.
+2. Trek vooraf de stekkers uit, ook van telefoon- en antennekabels. Een toestel waar iemand van afhangt, laat je aan.
+3. Blijf weg van ramen, kranen, leidingen en radiatoren. Geen douche of bad, geen vaste telefoon met snoer.
+4. Een auto met metalen dak is de tweede keuze. Een tent, carport, bushokje, open afdak of cabrio beschermt niet.
+5. Op of in het water: ga meteen aan land. Raak je er niet, ga dan in de kajuit, of anker en maak je laag.
+6. Kun je nergens heen: blijf weg van bomen, hoogtes en open vlaktes, en minstens 3 meter van hekken. Hurk op je tenen met de voeten tegen elkaar, hoofd laag. Ga niet liggen. Hou in een groep minstens 2 meter afstand.
+7. Wacht tot 30 minuten na de laatste donder.
 
-**Je woning**
+**Iemand is getroffen.** Raak die persoon gerust aan: er blijft geen stroom in het lichaam. Ademt die niet normaal, start dan meteen met [Reanimatie en AED](/app/eerste-hulp/02-reanimatie-en-aed/). Laat iemand 112 bellen. Lukt dat niet, stuur iemand om hulp en ga door.
 
-- Kijk na of er geen dakpannen los liggen.
-- Reinig de dakgoten elk jaar.
-- Laat de schouw regelmatig controleren. Een schouw kan bij storm instorten.
-- Snoei of vel bomen die op je huis kunnen vallen.
-- Plaats een centrale overspanningsbeveiliging om je elektrische installatie te beschermen tegen blikseminslag. Een overspanningsbeveiliging in het stopcontact is een alternatief.
+**Windhoos**
 
-**Voor de storm komt**
+Je herkent een windhoos aan een draaiende slurf, een wolk van stof en takken die dichterbij komt, of een aanhoudend gebulder als van een goederentrein. Je hebt vaak maar enkele minuten. Wacht niet op een bericht.
 
-- Volg de weersverwachting via radio, tv, de website of de app van het KMI.
-- Maak losse voorwerpen vast of zet ze binnen: tuinmeubels, trampolines, bloempotten, vuilnisbakken.
-- Sluit ramen en deuren, zeker aan de kant van de wind, en maak luiken vast.
-- Zet je auto weg van bomen en hekken, uit de wind.
-- Haal huisdieren binnen.
-- Leg een noodpakket klaar met zaklamp, radio op batterijen, opgeladen powerbank, water en voedsel. Storm kan de stroom doen uitvallen.
-- Neem bij elke verplaatsing je gsm en een lader mee. Leg een deken, een warme jas en een fles water in de auto.
+1. Ga naar de kelder of naar een kleine binnenkamer zonder ramen op de laagste verdieping.
+2. Kruip onder een stevige tafel, trek een matras of dekens over je heen en bescherm hoofd en nek met je armen.
+3. Verlaat een tent, caravan, tuinhuis, loods of sporthal en ga naar een stevig gebouw.
+4. Buiten zonder gebouw: ga plat in een droge greppel liggen, weg van bomen en auto's. Schuil niet onder een brug.
+5. In de auto: rij naar een stevig gebouw als dat dichtbij is. Word je ingehaald, zet je dan aan de kant, hou je gordel aan en buig je onder de rand van de ramen, armen over je hoofd.
 
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [Nationaal Crisiscentrum: noodpakket](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis) · [Denk vooruit: extreem weer](https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning)
+Bron: [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: Bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Nationaal Crisiscentrum: Tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [KMI: Hoe bescherm ik me tegen bliksem](https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/hoe-bescherm-ik-me-tegen-bliksem) · [US National Weather Service: Lightning Safety Outdoors](https://www.weather.gov/safety/lightning-outdoors) · [US National Weather Service: Lightning Safety Tips](https://www.weather.gov/safety/lightning-tips) · [Ready.gov: Tornadoes](https://www.ready.gov/tornadoes) · [National Weather Service: during a tornado](https://www.weather.gov/safety/tornado-during) · [Ready.gov: thunderstorms and lightning](https://www.ready.gov/thunderstorms-lightning)
 
-## Tijdens
+## Eerste dagen
 
-### Thuis
+1. Kijk iedereen na op wonden en trek stevige schoenen en handschoenen aan: er ligt glas en er steken spijkers uit het puin.
+2. Kijk eerst van op afstand naar je huis. Zie je scheuren, een doorhangend dak of een scheve schoorsteen, ga dan niet naar binnen en hou anderen weg.
+3. Blijf ver weg van kabels op de grond en van water waar een kabel in ligt. Zet er iets voor zodat ook anderen het zien.
+4. Ruik je gas, ga dan naar buiten zonder iets aan te steken of een schakelaar aan te raken. Zie [Gas, water en stroom afsluiten en weer in gebruik nemen](/app/gids/huis-afsluiten/).
+5. Vang binnenkomend regenwater op in emmers en leg beddengoed, eten en papieren droog.
+6. Ga langs bij buren die alleen wonen. Breng warmte, water en een lamp mee.
+7. Maak samen de weg vrij van losse takken. Blijf weg van een boom die nog ergens op steunt of onder spanning staat.
 
-**Binnen blijven**
+Gewonden: [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/) en [Beknelling en letsel door een explosie](/app/eerste-hulp/30-beknelling-en-explosieletsel/).
 
-- Blijf binnen en sluit ramen en deuren. Binnen is het veiligst.
-- Blijf weg van ramen, deuren en buitenmuren. Let op rondvliegend puin.
-- Luister naar het weerbericht en volg de aanbevelingen. Valt de stroom uit, gebruik dan een radio op batterijen of de autoradio.
+Bron: [Nationaal Crisiscentrum: Tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [Ready.gov: Tornadoes](https://www.ready.gov/tornadoes) · [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)
 
-**Bij onweer**
+## Langer dan drie dagen
 
-- Schakel elektronische toestellen uit en trek de stekker uit.
-- Gebruik geen toestellen die aan het stopcontact hangen en vermijd stromend water.
+- **Dak dichtmaken.** Doe dit alleen bij windstil, droog weer, bij daglicht en met iemand die de ladder vasthoudt. De stappen staan in [Noodherstellingen aan de woning](/app/gids/noodherstellingen-woning/).
+- **Nat huis.** Zet overdag ramen tegen elkaar open en haal natte tapijten en isolatie weg, voor er schimmel komt. Zie [Schoonmaken en drogen na een overstroming](/app/gids/na-overstroming-schoonmaken/).
+- **Nog geen stroom.** Verwarm en leef in één kamer en zet een generator alleen buiten. Zie [Warm blijven zonder verwarming, koel blijven zonder stroom](/app/gids/warmte-en-koelte/) en [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
+- **Water uit de kraan** valt weg als pompen geen stroom hebben. Reken 3 liter drinkwater per persoon per dag. Zie [Drinkwater: opslaan, vinden en zuiveren](/app/gids/water/).
 
-**Hulp vragen: wie verwittig je?**
+Bron: [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
 
-| Situatie | Wat doen |
-|---|---|
-| Iemand is in levensgevaar, of er is gevaar voor brand | Bel 112 of laat iemand bellen. Lukt bellen niet, zie hieronder. |
-| Je hebt de brandweer nodig, zonder levensgevaar (losgewaaide dakpannen, een boom die dreigt te vallen) | Werkt het netwerk: dien een aanvraag in via het digitaal loket 1722.be of het formulier van je brandweerzone. Bel 1722 alleen als dat nummer geactiveerd is. |
-| Schade zonder gevaar, waarvoor je de brandweer niet nodig hebt (omgevallen boom in de tuin, beschadigd tuinhuis) | Schakel een vakman in, zoals een dakdekker, of herstel het zelf. |
+## Wie extra hulp nodig heeft
 
-- Bel niet naar 112 voor gewone stormschade. Bij storm en hevig onweer raakt de brandweer overbelast. Het digitaal loket 1722.be is altijd beschikbaar, maar alleen via internet.
-- Werkt het netwerk, meld dan schade of bijzondere verschijnselen via de app van het KMI. Dat helpt het KMI om anderen te waarschuwen.
+- **Wie traag stapt,** gaat al naar binnen of naar beneden als de lucht dichttrekt. Is een trap te veel, kies dan een binnenkamer op dezelfde verdieping. Zet een rolstoel op de rem, weg van glas, en bescherm hoofd en nek met een kussen.
+- **Wie een toestel op stroom nodig heeft,** zoekt voor de storm een plek met een noodvoeding. Zie [Stroomuitval](/app/wat-nu/stroomuitval/).
+- **Kinderen** blijven bij jou, weg van ramen. Oefen één keer: naar de schuilplek, klein maken, handen op het hoofd.
+- **Dieren** haal je vroeg binnen. Dieren die buiten blijven, hebben een stevige, winddichte schuilplaats nodig en water en voer voor minstens 72 uur. Ga niet meer naar buiten voor een dier als het gevaar er is.
 
-Lukt bellen niet, laat iemand anders bellen of vraag hulp in je buurt, en volg de informatie van de overheid op de radio. Zie Noodnummers in de app, Als bellen niet lukt.
-
-**Valt de stroom uit**
-
-- Zie de kaart Stroomuitval. Gebruik een zaklamp in plaats van kaarsen.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [Nationaal Crisiscentrum: bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning) · [1722](https://www.1722.be/nl/index.html) · [112.be](https://www.112.be/nl) · [Brandweer Nederland: storm- en wateroverlast](https://www.brandweer.nl/onderwerpen/storm-en-wateroverlast/) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-### Buiten of onderweg
-
-**Bij storm**
-
-- Ga bij code rood alleen naar buiten als het echt nodig is. Neem dan water, voedsel, een deken, extra kleding en een opgeladen gsm mee, en laat iemand weten waar je naartoe gaat en langs welke weg.
-- Blijf uit bossen, parken en weg van open water, omdat takken en bomen kunnen vallen.
-- Schuil nooit onder een boom bij hevige wind.
-
-**Bij onweer**
-
-- Beste keuze: ga een gebouw binnen, weg van ramen. Goede keuze: een auto met een dak.
-- Blijf weg van metalen constructies, bomen, hoge punten en heuvels, hekken, bosranden en open velden.
-- Schuil niet onder een boom. Bij een inslag kan het sap in de stam verdampen en de stam doen openbarsten. Takken en hout kunnen dan tot 400 meter ver vliegen.
-- Ga niet zwemmen. Water geleidt goed: een inslag in het water kan tot 100 meter ver dodelijk zijn.
-- Loop niet tijdens een blikseminslag. Sta stil en hurk neer.
-
-Bron: [Denk vooruit: extreem weer](https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer) · [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Brandweer Nederland: onweer](https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning)
-
-### In de auto
-
-- Stel je rit uit als het kan.
-- Parkeer niet in de buurt van bomen.
-- Rij niet op overstroomde wegen. Een paar centimeter snelstromend water kan je omverduwen, ongeveer 30 cm water kan een voertuig meenemen.
-- Bij onweer is een auto met een dak een veilige schuilplaats. Wordt je auto getroffen, dan leidt de metalen carrosserie de stroom via dak en zijkanten naar de grond. Je hoeft geen paal of vangrail aan te raken.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning) · [Brandweer Nederland: onweer](https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/) · [Nationaal Crisiscentrum: bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem)
-
-### Op het werk of op school
-
-- Volg de maatregelen van gemeente of provincie. Bij code oranje of rood kunnen gebieden afgesloten en activiteiten afgelast worden.
-- Spreek vooraf met collega's af wat je doet bij een noodsituatie op het werk. Ga na of de school van je kinderen voorbereid is.
-- Ken stevige gebouwen in de buurt van je werk, school en de plekken waar je kinderen spelen, waar je bij onweer kunt schuilen.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: maak een plan](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning)
-
-### Kinderen
-
-- Hou kinderen binnen tijdens de storm en weg van ramen.
-- Laat kinderen tijdens de storm niet in parken, bossen of in de buurt van bomen spelen.
-- Leer kinderen dat ze bij onweer niet zwemmen en niet onder een boom schuilen.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Brandweer Nederland: onweer](https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/)
-
-### Kwetsbare personen
-
-- Spreek met buren af hoe jullie elkaar helpen, en hoe jullie elkaar bereiken zonder telefoon of internet. Ga na of buren die alleen wonen of minder mobiel zijn hulp nodig hebben.
-- Ben je afhankelijk van medische apparatuur op stroom, hou er dan rekening mee dat de stroom kan uitvallen. Zie de kaart Stroomuitval.
-
-Bron: [Nationaal Crisiscentrum: maak een plan](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan) · [Nationaal Crisiscentrum: plan in jouw buurt](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging) · [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm)
-
-### Huisdieren en dieren
-
-- Haal huisdieren binnen voor de storm komt.
-- Zorg dat dieren buiten een beschutte plek hebben, of neem ze mee. Voorzie voer en water voor minstens 72 uur.
-- Dieren die buiten leven hebben een stevige, water- en winddichte schuilplaats nodig. Bomen, struiken en hagen volstaan niet.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Denk vooruit: extreem weer](https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer) · [Vlaanderen Huisdierinfo](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer)
-
-## Daarna
-
-**Veiligheid**
-
-- Raak geen elektriciteitskabels aan die op de grond liggen. Rij ook niet door water waar afgevallen kabels in kunnen liggen.
-- Let op afgevallen takken, omgevallen bomen en losse dakpannen. Meld ze.
-- Ga pas naar buiten als de overheid en het weerbericht zeggen dat het veilig is. Let op mogelijke wateroverlast na hevige regen.
-
-**Schade**
-
-- Heb je hulp van de brandweer nodig zonder levensgevaar: werkt het netwerk, vraag die dan via 1722.be, het formulier van je zone of 1722 als dat nummer actief is. Hou 112 vrij voor levensgevaar.
-- Schakel anders een vakman in of herstel het zelf, bijvoorbeeld bij een omgevallen boom, een beschadigd tuinhuis of hagelschade aan je wagen.
-- Neem foto's van de schade voor je verzekeringsdossier.
-- Neem zo snel mogelijk contact op met je verzekeraar.
-- Ga na of het Vlaams Rampenfonds in jouw situatie tussenkomt. Dat kan alleen na een erkende ramp en in uitzonderlijke gevallen. Meld de schade eerst aan je verzekeraar.
-
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [CDC: power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Ready.gov: thunderstorms](https://www.ready.gov/thunderstorms-lightning) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Bron: [Nationaal Crisiscentrum: Tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [Ready.gov: Tornadoes](https://www.ready.gov/tornadoes) · [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Denk vooruit: extreem weer](https://www.denkvooruit.nl/risicos/risicos-in-nederland/extreem-weer) · [Vlaanderen Huisdierinfo: dieren en koud weer](https://www.vlaanderen.be/huisdierinfo/verzorging-van-huisdieren/dieren-en-koud-weer) · [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
 
 ## Niet doen
 
-- Niet schuilen onder een boom.
-- Niet parkeren in de buurt van bomen.
-- Niet rijden op overstroomde wegen.
-- Niet zwemmen bij onweer.
-- Niet lopen tijdens een blikseminslag.
-- Geen afgevallen elektriciteitskabels aanraken.
-- Niet 112 bellen voor gewone stormschade.
+- Niet schuilen of parkeren onder bomen: bij wind vallen takken, bij onweer kan de stam openbarsten.
+- Niet door water op de weg rijden: ongeveer 30 cm kan een auto meenemen.
+- Niet bij het raam gaan kijken of filmen.
+- Niet kort na de storm op het dak klimmen.
+- Geen kaarsen laten branden in een kamer waar het tocht.
 
-Bron: [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Brandweer Nederland: onweer](https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/) · [112.be](https://www.112.be/nl)
+Bron: [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Nationaal Crisiscentrum: Bliksem](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/bliksem) · [Brandweer Nederland: onweer, donder en bliksem](https://www.brandweer.nl/onderwerpen/onweer-donder-en-bliksem/) · [Ready.gov: thunderstorms and lightning](https://www.ready.gov/thunderstorms-lightning) · [Ready.gov: Tornadoes](https://www.ready.gov/tornadoes)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-Vooraf te lezen, of als het internet werkt:
+- Kies je schuilplek: kelder of kleine binnenkamer beneden. Leg er een lamp, een deken en een helm.
+- Kijk elk jaar dakpannen, goten en schoorsteen na en snoei takken die op het huis kunnen vallen.
+- Leg een zeil, touw en emmers klaar voor een lek dak.
+- Leer de lucht en de wind lezen, voor als er geen weerbericht is: [Weer en terrein](/app/gids/weer-en-terrein/).
 
-- KMI: weerwaarschuwingen, uitleg bij de kleurcodes en de KMI-app.
-- 1722.be: digitaal loket voor niet-dringende hulp van de brandweer.
-- Nationaal Crisiscentrum over wind en storm, bliksem en tornado's.
-- Vlaams Rampenfonds.
-
-Bron: [KMI: uitleg bij de waarschuwingen](https://www.meteo.be/nl/weer/waarschuwingen/uitleg) · [KMI: weer-app](https://www.meteo.be/nl/diensten-v2/producten-diensten/aanbod/kmi-weer-app) · [1722](https://www.1722.be/nl/index.html) · [Nationaal Crisiscentrum: wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm) · [Vlaams Rampenfonds](https://www.vlaanderen.be/schadevergoeding-vlaams-rampenfonds-aanvragen)
+Bron: [Nationaal Crisiscentrum: Tornado](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/tornado) · [Ready.gov: Tornadoes](https://www.ready.gov/tornadoes) · [Nationaal Crisiscentrum: Wind en storm](https://crisiscentrum.be/nl/risicos-belgie/natuurlijke-risicos/wind-en-storm)

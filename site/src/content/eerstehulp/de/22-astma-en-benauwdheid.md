@@ -1,7 +1,7 @@
 ---
 titel: Asthma, Atemnot und Hyperventilation
 volgorde: 22
-kort: "Lassen Sie jemanden, der schwer atmet, aufrecht sitzen, lockern Sie die Kleidung und lassen Sie das eigene Asthmaspray benutzen. Dauert es mehrere Minuten, hilft das Spray nach 10 Minuten nicht oder werden die Lippen blau - rufen Sie 112 an oder lassen Sie Hilfe holen. Behandeln Sie Atemnot nur als Panik, wenn Sie das sicher wissen."
+kort: "Aufrecht sitzen lassen, Kleidung lockern, eigenes Spray benutzen lassen. Blaue Lippen, erschöpft oder nach 10 Minuten nicht besser: sofort Hilfe suchen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -46,10 +46,9 @@ Wird die Atmung langsamer und leiser, während die Person erschöpft oder benomm
 
 **Pseudokrupp** bei einem kleinen Kind: bellender Husten, heisere Stimme und ein ziehendes Geräusch beim Einatmen, oft nachts.
 
-Atemnot kann auch durch Verschlucken (Thema 4), eine allergische Reaktion (Thema 15), ein Herzproblem (Thema 10), Rauch oder CO oder eine Brustverletzung (Thema 25) entstehen.
+Atemnot kann auch durch Verschlucken ([Verschlucken](/de/app/eerste-hulp/04-verslikking/)), eine allergische Reaktion ([Allergische Reaktion](/de/app/eerste-hulp/15-allergische-reactie/)), ein Herzproblem ([Schlaganfall und Herzinfarkt](/de/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), Rauch oder CO oder eine Brustverletzung ([Brust- und Bauchverletzung](/de/app/eerste-hulp/25-borst-en-buikletsel/)) entstehen.
 
 Quelle: [Gezondheid en Wetenschap: Asthma und COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Atemnot](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Pseudokrupp](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Was tun
 
@@ -62,7 +61,7 @@ Quelle: [Gezondheid en Wetenschap: Asthma und COPD](https://www.gezondheidenwete
 5. Fragen Sie, ob sie ein Asthmaspray hat und ob sie es schon benutzt hat. Lassen Sie sie ihr eigenes Spray wie verordnet benutzen, am besten mit einer Inhalierhilfe. Helfen Sie, wenn sie darum bittet.
 6. Bessert es sich nicht schnell oder ist der Anfall schwer: Rufen Sie 112 an oder lassen Sie jemanden anrufen. Kommt kein Anruf zustande, siehe Rufen Sie 112 an, wenn.
 7. Bleiben Sie bei ihr, bis sie wieder normal atmet.
-8. Wird sie bewusstlos, machen Sie die Atemwege frei und kontrollieren Sie die Atmung. Atmet sie nicht normal, beginnen Sie mit der Wiederbelebung (siehe Thema 2).
+8. Wird sie bewusstlos, machen Sie die Atemwege frei und kontrollieren Sie die Atmung. Atmet sie nicht normal, beginnen Sie mit der Wiederbelebung (siehe [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Hyperventilation
 
@@ -83,7 +82,7 @@ Nach einem Schock kann jemand zittern, weinen, erstarren oder ziellos umherlaufe
 2. Lassen Sie sie sitzen. Geben Sie ihr eine Decke oder etwas zu trinken, wenn sie das möchte.
 3. Hören Sie zu, ohne zu urteilen, und drängen Sie nicht zum Erzählen.
 4. Achten Sie auf Atemnot, Brustschmerzen und Verletzungen. Schreiben Sie sie nicht zu schnell dem Stress zu.
-5. Mehr dazu steht in Thema 31.
+5. Mehr dazu steht in [Psychische Not](/de/app/eerste-hulp/31-eerste-hulp-bij-psychische-nood/).
 
 ### Pseudokrupp bei einem Kind
 
@@ -95,18 +94,17 @@ Nach einem Schock kann jemand zittern, weinen, erstarren oder ziellos umherlaufe
 
 Quelle: [Gezondheid en Wetenschap: Asthma und COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Atemnot](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Pseudokrupp](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [Gezondheid en Wetenschap: Stress](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Lassen Sie die Person ihr Spray nach ihrer Verordnung oder ihrem Behandlungsplan erneut benutzen. Notieren Sie, wann.
 - Lassen Sie sie aufrecht sitzen, auch zum Ausruhen. Stützen Sie Rücken und Arme mit Kissen.
 - Kein Spray zur Hand: Ruhe, eine abgestützte Haltung, lockere Kleidung und ein Platz am offenen Fenster erleichtern das Atmen.
-- Ohne Strom funktionieren ein Vernebler und ein Sauerstoffgerät nicht. Wie Sie das vorab regeln, lesen Sie im Ratgeber Medikamente und Pflege.
+- Ohne Strom funktionieren ein Vernebler und ein Sauerstoffgerät nicht. Wie Sie das vorab regeln, lesen Sie in [Medikamente und Pflege in einer Notsituation](/de/app/gids/medicatie-en-zorg/).
 - Halten Sie Rauch, Zigaretten, Staub und starke Gerüche fern.
 - Prüfen Sie alle paar Minuten, ob die Person noch Sätze sprechen kann, welche Farbe ihre Lippen haben und ob sie klar bleibt. Verschlechtert sich das, bringen Sie sie sitzend zu medizinischer Hilfe.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [Gezondheid en Wetenschap: Asthma und COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Rufen Sie 112 an, wenn
 
@@ -121,12 +119,10 @@ Gehen Sie zu einem Arzt bei einem ersten Anfall von Atemnot, bei schnell auftret
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Lassen Sie jemanden bei der Person bleiben und beruhigen Sie sie weiter.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Asthma und COPD](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap: Atemnot](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap: Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap: Pseudokrupp](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

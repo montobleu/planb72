@@ -2,38 +2,34 @@
 titel: "Auf der Flucht und in der Unterkunft"
 module: samenleven
 volgorde: 4
-kort: "Längere Zeit nicht nach Hause können: in einer Unterkunft ankommen, sich registrieren, Ihre Rechte und Privatsphäre, Sicherheit von Kindern und Frauen, gesund bleiben, vorübergehender Schutz in der EU, Arbeit und Schule und die Rückkehr."
+kort: "Längere Zeit nicht nach Hause können: Unterkunft wählen, selbst einen Schlafsaal einrichten, der erste Tag in einer Unterkunft, Papiere, Sicherheit von Kindern und Frauen, gesund bleiben, zusammenleben und zurückkehren."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "UNHCR: Notunterkünfte"
-    url: "https://emergency.unhcr.org/node/620"
+    url: https://emergency.unhcr.org/node/620
   - naam: "UNHCR: Kinderschutz"
-    url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
+    url: https://emergency.unhcr.org/protection/persons-risk/child-protection
   - naam: "Nationales Krisenzentrum: Evakuieren"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung"
-  - naam: "Fedasil: Hausordnung der Aufnahme"
-    url: "https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf"
-  - naam: "UNICEF: getrennte Familien in Krisen"
-    url: "https://www.unicef.org/protection/family-separation-during-crisis"
-  - naam: "Rotes Kreuz Flandern: Restoring Family Links"
-    url: "https://www.rodekruis.be/restoringfamilylinks/en/about-us"
-  - naam: "UNICEF: vertriebene Kinder schützen"
-    url: "https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine"
-  - naam: "Natural Hazards Center: Sicherheit in öffentlichen Unterkünften"
-    url: "https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters"
+    url: https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung
+  - naam: "UNHCR: Standards für Notunterkünfte"
+    url: https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard
   - naam: "CDC: Hygiene in Notunterkünften"
-    url: "https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html"
+    url: https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html
+  - naam: "Fedasil: Hausordnung der Aufnahme"
+    url: https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf
+  - naam: "UNICEF: getrennte Familien in Krisen"
+    url: https://www.unicef.org/protection/family-separation-during-crisis
+  - naam: "Rotes Kreuz Flandern: Restoring Family Links"
+    url: https://www.rodekruis.be/restoringfamilylinks/en/about-us
+  - naam: "UNICEF: vertriebene Kinder schützen"
+    url: https://www.unicef.org/emergencies/guidance-protecting-displaced-children-ukraine
+  - naam: "Natural Hazards Center: Sicherheit in öffentlichen Unterkünften"
+    url: https://hazards.colorado.edu/news/research-counts/special-collection/safe-shelter-overcoming-fear-of-crime-in-public-shelters
   - naam: "CISA: einen Konflikt entschärfen"
-    url: "https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf"
-  - naam: "Europäische Kommission: vorübergehender Schutz"
-    url: "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en"
-  - naam: "Ausländeramt: vorübergehender Schutz"
-    url: "https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming"
-  - naam: "Flandern: Begleitung vorübergehend Vertriebener"
-    url: "https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden"
+    url: https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf
   - naam: "dovidka.info: Umgang mit Minengefahr"
-    url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
+    url: https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -45,7 +41,6 @@ Eine Evakuierung dauert meist Stunden oder Tage. Manchmal werden es Wochen oder 
 | Möglichkeit | Vorteil | Achten Sie auf |
 |---|---|---|
 | **Am besten:** Familie oder Freunde | Ruhe, Privatsphäre, vertraute Menschen | Kosten, Aufgaben und Dauer absprechen |
-| **Gut:** eine vorübergehende Wohnung über Gemeinde, ÖSHZ oder Versicherung | eigene Tür und Küche | schriftliche Vereinbarung und Enddatum verlangen |
 | **Für kurze Zeit:** Notunterkunft | Bett, Essen, Hilfe und Informationen | wenig Privatsphäre, viele Menschen |
 | **Notlösung:** Auto, Zelt oder leer stehendes Gebäude | sofort ein Dach | Kälte, Kohlenmonoxid, keine Hilfe in der Nähe |
 
@@ -54,6 +49,22 @@ Eine Evakuierung dauert meist Stunden oder Tage. Manchmal werden es Wochen oder 
 **Bietet Ihnen ein Unbekannter Unterkunft an**, gehen Sie nicht allein, geben Sie Ihre Papiere nicht ab und sagen Sie jemandem, wo Sie sind. Unterkunft im Tausch gegen unbezahlte Arbeit, Geld oder Sex ist Missbrauch: Melden Sie es der Polizei.
 
 Quelle: [UNHCR: Notunterkünfte](https://emergency.unhcr.org/node/620) · [UNHCR: Kinderschutz](https://emergency.unhcr.org/protection/persons-risk/child-protection) · [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung)
+
+## Selbst einen Schlafsaal einrichten
+
+Gibt es keine Notunterkunft, kann eine Gruppe von Nachbarn gemeinsam in einer trockenen und stabilen Schule, Halle oder Kirche schlafen. Familien, die in einem eigenen Haus oder Zimmer unterkommen können, schlafen dort besser.
+
+1. **Zählen Sie die Plätze.** Rechnen Sie mit 3,5 m² überdachter Fläche pro Person, bei Kälte drinnen mit 4,5 bis 5,5 m². In einem Saal von 100 m² schlafen im Winter also etwa 20 Menschen.
+2. **Heizen Sie einen niedrigen Raum** statt eines hohen Saals und streben Sie 15 bis 19 °C an. Stellen Sie nie Grill, Generator oder Feuerkorb nach drinnen.
+3. **Lassen Sie 1 m zwischen den Betten** verschiedener Familien und einen freien Durchgang zu jedem Ausgang.
+4. **Halten Sie einen eigenen Raum für Kranke frei**, möglichst mit eigener Toilette. Legen Sie Menschen mit Durchfall nicht zu Menschen mit Fieber und Husten.
+5. **Stellen Sie Seife und Wasser** an die Toiletten und an die Essensausgabe. Geht das nicht, stellen Sie dort Handgel hin.
+6. **Führen Sie eine Liste**, wer dort schläft, mit Pflegebedarf und der Adresse, zu der jemand weiterzieht.
+7. **Verteilen Sie die Aufgaben** auf einem Blatt an der Wand: Wasser, Essen, Toiletten, Müll, Nachtwache, Kinder. Wechseln Sie täglich.
+
+Toiletten ohne Spülwasser: [Hygiene und Sanitär ohne Leitungswasser](/de/app/gids/hygiene-en-sanitair/). Essen und Hilfe verteilen: [Nachbarschaftshilfe organisieren](/de/app/gids/buurthulp-organiseren/).
+
+Quelle: [UNHCR: Standards für Notunterkünfte](https://emergency.unhcr.org/emergency-assistance/shelter-camp-and-settlement/shelter/emergency-shelter-standard) · [CDC: Hygiene in Notunterkünften](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html)
 
 ## Der erste Tag in einer Unterkunft
 
@@ -74,8 +85,6 @@ Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-k
 
 - Zeigen Sie Ihre Dokumente, geben Sie das Original aber nur einer zuständigen Behörde und verlangen Sie eine Empfangsbestätigung.
 - Bewahren Sie Kopien getrennt auf, auf Papier und auf einem USB-Stick.
-- Papiere verloren? Sagen Sie es bei der Registrierung. Bitten Sie die Polizei um eine Verlustanzeige und danach die Gemeinde oder Ihre Botschaft um neue.
-- Sie dürfen fragen, warum jemand Ihre Daten braucht, wer sie sieht und wie Sie sie berichtigen.
 - Erzählen Sie im Schlafsaal nicht, wie viel Geld Sie haben oder wo Ihr Haus leer steht.
 - Lassen Sie Ihre Kinder nicht ohne Ihre Zustimmung fotografieren. Werden Sie bedroht, sagen Sie bei der Registrierung, dass Ihr Name nicht weitergegeben werden darf.
 
@@ -113,11 +122,11 @@ Quelle: [UNHCR: Notunterkünfte](https://emergency.unhcr.org/node/620) · [UNHCR
 - **Melden Sie sofort** Fieber, Husten, Ausschlag, Erbrechen oder Durchfall. Bleiben Sie dann getrennt und bitten Sie um eine Maske.
 - **Lüften** Sie den Raum mehrmals am Tag.
 - **Trinken Sie genug** und essen Sie zu festen Zeiten. Nur Wasser, das als trinkbar gekennzeichnet ist.
-- **Medikamente:** Zeigen Sie Ihre Liste und bitten Sie um ein neues Rezept, bevor die letzte Woche beginnt.
+- **Medikamente:** Zeigen Sie Ihre Liste, bevor die letzte Woche beginnt, nicht erst, wenn die Packung leer ist.
 - **Schlaf:** Ohrstöpsel, ein Tuch über den Augen, feste Zeiten.
 - **Bewegen Sie sich täglich** draußen, auch kurz.
 
-Schlechter Schlaf, Erschrecken und Weinen sind gewöhnliche Reaktionen. Dauern sie wochenlang oder gelingt der Tag nicht mehr, bitten Sie um Hilfe. Siehe [Psychische Widerstandskraft](/de/app/gids/mentale-veerkracht/).
+Schlechter Schlaf, Erschrecken und Weinen sind gewöhnliche Reaktionen. Dauern sie wochenlang oder gelingt der Tag nicht mehr, bitten Sie um Hilfe. Siehe [Psychische Widerstandskraft und psychologische Erste Hilfe](/de/app/gids/mentale-veerkracht/).
 
 Quelle: [CDC: Hygiene in Notunterkünften](https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html) · [Fedasil: Hausordnung der Aufnahme](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
@@ -130,46 +139,14 @@ Quelle: [CDC: Hygiene in Notunterkünften](https://archive.cdc.gov/www_cdc_gov/d
 - Bei Streit: Gehen Sie weg, sprechen Sie später und bitten Sie das Personal zu vermitteln.
 - Fragen Sie, bevor Sie einige Tage weggehen, was das für Ihren Platz bedeutet.
 
+- **Solange es keine Schule gibt:** jeden Tag 1 bis 2 Stunden lesen, rechnen und spielen. Siehe [Hausunterricht ohne Strom: Vorgehen, Tagesrhythmus und Lernmaterial](/de/app/gids/thuisonderwijs/).
+- **Sprechen Sie die Sprache nicht,** lernen Sie in der ersten Woche 20 Wörter: Hilfe, Arzt, Wasser, Toilette, Kind, krank, wo, wann, danke.
+
 Quelle: [Fedasil: Hausordnung der Aufnahme](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [CISA: einen Konflikt entschärfen](https://www.cisa.gov/sites/default/files/2025-09/De-escalation_Series_3-De-escalate_508_202509.pdf)
-
-## In ein anderes Land fliehen
-
-**Vorübergehender Schutz** ist eine europäische Regelung für große Gruppen von Menschen, die plötzlich fliehen müssen. Die Länder der EU entscheiden gemeinsam, wann und für wen sie gilt. Sie wurde erstmals im März 2022 angewendet, für Menschen, die aus der Ukraine flohen.
-
-Wer darunterfällt, erhält unter anderem:
-
-- einen Aufenthaltstitel für die Dauer des Schutzes;
-- Informationen in einer verständlichen Sprache;
-- Zugang zu Unterkunft, Sozialhilfe und medizinischer Versorgung;
-- Bildung für alle unter 18 Jahren;
-- Zugang zu Arbeit nach den Regeln des Landes;
-- in bestimmten Fällen Familienzusammenführung;
-- das Recht, auch Asyl zu beantragen.
-
-**In Belgien, für Menschen, die aus der Ukraine flohen** (Stand Dezember 2026):
-
-1. Melden Sie sich persönlich beim Registrierungszentrum des Ausländeramtes in Brüssel, mit Ihren Ausweispapieren und denen Ihrer Kinder.
-2. Sie erhalten eine Bescheinigung. Gehen Sie damit zur Gemeinde, in der Sie wohnen, für Ihre Aufenthaltskarte.
-3. Der Schutz läuft derzeit bis zum 4. März 2028. Ihre Karte verlängern Sie bei der Gemeinde.
-4. Beantragen Sie Schutz in einem anderen EU-Land, endet er in Belgien.
-
-Für einen anderen Konflikt kann eine andere Regelung gelten. Fallen Sie nicht unter den vorübergehenden Schutz, können Sie Asyl beantragen. Regeln ändern sich: Fragen Sie immer bei einer offiziellen Stelle nach den neuesten Informationen und lassen Sie sich von einem kostenlosen Rechtsdienst helfen, nicht von jemandem, der für „ein schnelleres Verfahren“ Geld verlangt.
-
-Quelle: [Europäische Kommission: vorübergehender Schutz](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/asylum-eu/temporary-protection_en) · [Ausländeramt: vorübergehender Schutz](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: Hausordnung der Aufnahme](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
-
-## Arbeit, Geld und Schule
-
-- **Arbeit.** Verständigen Sie Ihren Arbeitgeber schnell. Mit vorübergehendem Schutz dürfen Sie in Belgien sofort arbeiten, mit Ihrer Karte oder dem vorläufigen Dokument der Gemeinde. Unterschreiben Sie nichts, was Sie nicht verstehen, und geben Sie Ihren Pass nicht ab.
-- **Geld.** Fragen Sie beim ÖSHZ Ihrer Gemeinde, welche Unterstützung es gibt. Melden Sie Schäden schnell Ihrer Versicherung, mit Fotos und einer Liste.
-- **Schule.** Melden Sie Kinder so schnell wie möglich an, auch wenn es vorübergehend ist. Schule gibt Halt. In Flandern gilt die Schulpflicht von 5 bis 18 Jahren, für Neuankömmlinge ab dem 60. Tag nach der Anmeldung in der Gemeinde. Kleinkinder sind ab 2,5 Jahren willkommen.
-- **Solange es keine Schule gibt:** jeden Tag 1 bis 2 Stunden lesen, rechnen und spielen. Siehe [Hausunterricht](/de/app/gids/thuisonderwijs/).
-- **Sprache.** Lernen Sie in der ersten Woche 20 Wörter: Hilfe, Arzt, Wasser, Toilette, Kind, krank, wo, wann, danke.
-
-Quelle: [Flandern: Begleitung vorübergehend Vertriebener](https://www.vlaanderen.be/vlaanderen-helpt-oekraine/begeleiding-van-tijdelijk-ontheemden) · [Ausländeramt: vorübergehender Schutz](https://dofi.ibz.be/nl/themes/ukraine/tijdelijke-bescherming) · [Fedasil: Hausordnung der Aufnahme](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf)
 
 ## Zurückkehren oder bleiben
 
-Kehren Sie erst zurück, wenn die Behörden sagen, dass es möglich ist. Fragen Sie vorab:
+Kehren Sie erst zurück, wenn die Gefahr vorbei ist. Klären Sie das vorher, bei den Behörden oder bei Menschen, die gerade von dort kommen:
 
 1. Ist der Weg sicher und gibt es ein Verkehrsmittel?
 2. Ist das Haus geprüft: Stabilität, Gas, Strom, Wasser und in einem Kriegsgebiet auch Munition?
@@ -177,16 +154,6 @@ Kehren Sie erst zurück, wenn die Behörden sagen, dass es möglich ist. Fragen 
 4. Was geschieht mit Ihrem Platz in der Unterkunft und Ihren Rechten, wenn Sie gehen?
 5. Können Sie zuerst mit 1 oder 2 Erwachsenen nachsehen gehen?
 
-Verabschieden Sie sich von den Menschen, mit denen Sie zusammengelebt haben, und geben Sie Ihre neue Adresse weiter. Können Sie nicht zurück, bitten Sie um Hilfe bei neuer Wohnung, Schule und Arbeit. Die Rückkehr in ein Land, aus dem Sie geflohen sind, muss freiwillig sein: Sprechen Sie zuerst mit Ihrer Sozialarbeiterin oder Ihrem Sozialarbeiter und fragen Sie auch, ob ein kurzer Besuch Folgen für Ihren Schutz hat.
+Verabschieden Sie sich von den Menschen, mit denen Sie zusammengelebt haben, und geben Sie Ihre neue Adresse weiter. Was Sie am Haus prüfen, steht in [Evakuieren](/de/app/gids/evacuatie/). Kehren Sie in ein Kriegsgebiet zurück, lesen Sie zuerst [Minen und Munition](/de/app/gids/mijnen-en-munitie/).
 
 Quelle: [Nationales Krisenzentrum: Evakuieren](https://krisenzentrum.be/de/was-koennen-sie-tun/der-richtige-reflex/evakuierung) · [Fedasil: Hausordnung der Aufnahme](https://fedasilinfo.be/sites/default/files/public/related_documents/2021-08/ROI-HHR%20Nederlands.pdf) · [dovidka.info: Umgang mit Minengefahr](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Checkliste
-
-- [ ] Alle in der Familie sind registriert, und wir haben den Nachweis.
-- [ ] Das Personal kennt unseren medizinischen Bedarf.
-- [ ] Papiere, Geld und Medikamente tragen wir am Körper.
-- [ ] Die Kinder haben eine Karte und wissen, wen sie um Hilfe bitten.
-- [ ] Ich weiß, wo die Ausgänge sind und wer unsere Kontaktperson ist.
-- [ ] Die Kinder sind in der Schule angemeldet oder haben einen Tagesplan.
-- [ ] Versicherung, Arbeitgeber und Gemeinde kennen unsere vorübergehende Adresse.

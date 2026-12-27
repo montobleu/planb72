@@ -1,0 +1,171 @@
+{
+  "code": "FI",
+  "naam": {
+    "nl": "Finland",
+    "fr": "Finlande",
+    "de": "Finnland",
+    "en": "Finland"
+  },
+  "talen": [
+    "fi",
+    "sv"
+  ],
+  "bbox": [
+    19.1,
+    59.7,
+    31.6,
+    70.1
+  ],
+  "centrum": [
+    26.0,
+    64.5
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Enig noodnummer: politie, ambulance, brandweer. Ook per sms of via de app 112 Suomi.",
+      "dringend": true,
+      "bron": "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+    },
+    {
+      "nummer": "116117",
+      "wat": "Medische hulplijn: bel voor je naar een kliniek gaat",
+      "dringend": false,
+      "bron": "https://116117.fi/en"
+    },
+    {
+      "nummer": "0800 147 111",
+      "wat": "Antigifcentrum, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.hus.fi/en/patient/hospitals-and-other-units/poison-information-center"
+    },
+    {
+      "nummer": "09 2525 0111",
+      "wat": "MIELI-crisislijn in het Fins, dag en nacht",
+      "dringend": false,
+      "bron": "https://mieli.fi/tukea-ja-apua/kriisipuhelin/"
+    },
+    {
+      "nummer": "09 2525 0116",
+      "wat": "MIELI-crisislijn in het Engels",
+      "dringend": false,
+      "bron": "https://mieli.fi/en/news/mieli-crisis-helpline-new-opening-hours/"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen en jongeren (MLL)",
+      "dringend": false,
+      "bron": "https://www.nuortennetti.fi/apua-ja-tukea/lasten-ja-nuorten-puhelin/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Algemeen alarmsignaal",
+      "soort": "signaal",
+      "wat": "Stijgende en dalende toon van 1 minuut: ga meteen naar binnen. Vlakke toon van 1 minuut: gevaar voorbij.",
+      "voorbereiden": "Leer het signaal. Test: de eerste maandag van de maand (niet op feestdagen), een vlakke toon van 7 seconden.",
+      "url": "https://www.suomi.fi/citizen/safety-and-security/emergencies-and-security/guide/what-to-do-in-an-emergency/emergency-warnings-the-public-warning-signal-and-early-warnings",
+      "bron": "https://www.suomi.fi/citizen/safety-and-security/emergencies-and-security/guide/what-to-do-in-an-emergency/emergency-warnings-the-public-warning-signal-and-early-warnings"
+    },
+    {
+      "naam": "FI-Alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing rechtstreeks op je telefoon in het bedreigde gebied, met een sirenegeluid van 10 seconden, ook als het toestel stil staat.",
+      "voorbereiden": "Zet meldingen van rampenwaarschuwingen aan op je telefoon.",
+      "url": "https://www.suomi.fi/citizen/safety-and-security/emergencies-and-security/guide/what-to-do-in-an-emergency/emergency-warnings-the-public-warning-signal-and-early-warnings",
+      "bron": "https://www.suomi.fi/citizen/safety-and-security/emergencies-and-security/guide/what-to-do-in-an-emergency/emergency-warnings-the-public-warning-signal-and-early-warnings"
+    },
+    {
+      "naam": "112 Suomi",
+      "soort": "app",
+      "wat": "Alle openbare waarschuwingen komen in de app binnen; bij een noodoproep gaat je positie mee.",
+      "voorbereiden": "Installeer de app vooraf en sta locatie toe.",
+      "url": "https://72tuntia.fi/en/communication-in-a-disruption-and-reliable-information/",
+      "bron": "https://72tuntia.fi/en/communication-in-a-disruption-and-reliable-information/"
+    },
+    {
+      "naam": "Yle (radio en tv)",
+      "soort": "radio en tv",
+      "wat": "Publieke omroep. Vallen telefoon en internet uit, dan geven de autoriteiten instructies via de radio.",
+      "voorbereiden": "Houd een radio op batterijen en reservebatterijen klaar. Noteer de Yle-frequentie bij jou.",
+      "url": "https://72tuntia.fi/en/communication-in-a-disruption-and-reliable-information/",
+      "bron": "https://72tuntia.fi/en/communication-in-a-disruption-and-reliable-information/"
+    },
+    {
+      "naam": "72tuntia.fi",
+      "soort": "officiële website",
+      "wat": "Hoe je drie dagen zelf rondkomt: water, eten, stroomuitval, schuilen.",
+      "voorbereiden": "Lees de site en druk de lijst af.",
+      "url": "https://72tuntia.fi/en/",
+      "bron": "https://72tuntia.fi/en/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen en blijf binnen tot de overheid zegt dat het veilig is. Neem een jodiumtablet alleen als de overheid het zegt. Vertrek niet op eigen houtje.",
+    "bron": "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards",
+    "uitbreidingszone_km": 20,
+    "opmerking": "Finland heeft kerncentrales in Loviisa en Olkiluoto. Rond een centrale loopt een voorzorgszone van ongeveer 5 km en een noodplanzone van ongeveer 20 km. Forsmark (Zweden) en de centrale van Leningrad (Rusland) liggen op ongeveer 100 km of minder van Fins grondgebied. Jodium is in Finland aanbevolen tot en met 40 jaar, zwangeren en wie borstvoeding geeft.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026): terrein of gebouw van de centrale",
+    "sites": [
+      {
+        "id": "loviisa",
+        "naam": "Loviisa",
+        "soort": "Kerncentrale",
+        "land": "FI",
+        "lat": 60.3707,
+        "lon": 26.3454,
+        "schuilen_km": 20,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "olkiluoto",
+        "naam": "Olkiluoto",
+        "soort": "Kerncentrale",
+        "land": "FI",
+        "lat": 61.2372,
+        "lon": 21.4386,
+        "schuilen_km": 20,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "forsmark",
+        "naam": "Forsmark",
+        "soort": "Kerncentrale",
+        "land": "SE",
+        "lat": 60.4035,
+        "lon": 18.1667,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "sosnovy bor",
+        "naam": "Leningrad (Sosnovy Bor)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 59.8449,
+        "lon": 29.0415,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.eura.fi/wp-content/uploads/2020/11/Toimintaohje_sateilyvaara_2017__TVO_EN.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Binnen blijven is bij de meeste gevaren genoeg. Schuilkelders zitten vooral in grotere woongebouwen, werkplekken, scholen, herkenbaar aan een blauwe driehoek op oranje; vraag de beheerder of kijk in het reddingsplan van het gebouw. Gebruik ze als de overheid het zegt. In kleine huizen schuil je binnen.",
+    "bron": "https://www.kokkola.fi/en/news/pelastuslaitoksen-tiedote-vaestonsuojista/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Minstens 3 liter schoon water per persoon per dag, plus water om te koken en voor huisdieren",
+    "water_status": "Officieel advies: minstens 72 uur (3 dagen)",
+    "advies_uren": 72,
+    "advies_bron": "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  }
+}

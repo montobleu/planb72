@@ -1,9 +1,9 @@
 ---
 titel: Beroerte en hartinfarct herkennen
 volgorde: 16
-kort: "Scheve mond, zwakke arm, moeilijk spreken: bel 112 of laat hulp halen en noteer het uur. Drukkende pijn op de borst: bel 112, ook als het na 5 minuten overgaat."
+kort: "Scheve mond, zwakke arm, moeilijk spreken of drukkende pijn op de borst: noteer het uur, laat rusten en zoek de snelste weg naar een ziekenhuis."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij een beroerte"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut
@@ -86,7 +86,7 @@ Bron: [Gezondheid en Wetenschap: Beroerte](https://www.gezondheidenwetenschap.be
 7. Laat iemand een AED halen en dicht bij het slachtoffer leggen, voor het geval dat nodig is.
 8. Stel het slachtoffer gerust. Blijf bij het tot de hulpdiensten er zijn en volg ademhaling en bewustzijn op.
 9. Verandert de toestand, bijvoorbeeld als het slachtoffer in elkaar zakt, meld dat dan aan 112 als de verbinding werkt, of aan de hulpverleners als ze aankomen.
-10. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start reanimatie en gebruik de AED (zie onderwerp 2).
+10. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start reanimatie en gebruik de AED (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 Bron: [Gezondheid en Wetenschap: Beroerte](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Hartaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf)
 
@@ -99,6 +99,7 @@ Bron: [Gezondheid en Wetenschap: Beroerte](https://www.gezondheidenwetenschap.be
 - Volg ademhaling en bewustzijn voortdurend op. Noteer het uur waarop de klachten begonnen en elke verandering. Geef dat door aan de zorgverleners.
 - Ook als de klachten van een beroerte verdwijnen, moet het slachtoffer naar een arts. De tekens wijzen op hersenletsel.
 - Heeft iemand gekende angina pectoris en neemt hij zijn eigen medicatie, dan is 112 soms niet nodig. Bel wel 112 als de pijn niet zoals gewoonlijk binnen enkele minuten na de medicatie verdwijnt.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Hartaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [Gezondheid en Wetenschap: Beroerte](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut)
 
@@ -112,12 +113,11 @@ Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN
 
 **Lukt bellen niet**
 
-- Tijd telt: wacht niet af. Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn. Bij een beroerte: ook wanneer de klachten begonnen.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Bij een beroerte: ook wanneer de klachten begonnen. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 - Verdeel de taken onder de omstanders: hulp halen, het slachtoffer in het oog houden, de eigen medicatie of een AED halen.
 - Hartaanval: blijf bij het slachtoffer tot er hulp is. Laat het geen inspanning doen.
 - Beroerte: kan er geen ziekenwagen snel komen, dan moet je het slachtoffer soms zelf naar een ziekenhuis brengen (zie Als hulp lang op zich laat wachten).
-- Reanimeer je en ben je alleen zonder telefoon, zie dan onderwerp 2 (Lukt bellen niet).
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Reanimeer je en ben je alleen zonder telefoon, zie dan [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/) (Lukt bellen niet).
 
 Bron: [Gezondheid en Wetenschap: Beroerte](https://www.gezondheidenwetenschap.be/eerste-hulp/bij-een-beroerte-telt-elke-minuut) · [Gezondheid en Wetenschap: Hartaanval](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-hartaanval) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 for Everyone](https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

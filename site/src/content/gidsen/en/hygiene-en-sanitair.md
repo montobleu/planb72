@@ -2,249 +2,218 @@
 titel: "Hygiene and sanitation without tap water"
 module: hygiene
 volgorde: 1
-kort: "All variants of an emergency toilet, what to do with waste and excrement, washing your hands with little or no water, menstruation and nappies, and how to prevent diarrhoea."
+kort: "The toilet when the sewer no longer drains, an emergency toilet with two buckets, where to leave excrement for weeks, washing your hands with half a litre and your body with one litre."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "National Crisis Center: An emergency kit at home"
-    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
-  - naam: "National Crisis Center: brochure Prepared together"
-    url: "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf"
-  - naam: "National Crisis Center: Disruption of wastewater disposal"
-    url: "https://crisiscenter.be/en/risks-belgium/societal-risks/failure-sewage-disposal"
-  - naam: "Denk vooruit: Put together your emergency kit"
-    url: "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen"
-  - naam: "Denk vooruit: information booklet Prepare for an emergency"
-    url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Waterschap Zuiderzeeland: leaflet Prepare for an emergency"
-    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
-  - naam: "BBK: Hygiene in Notsituationen"
-    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html"
-  - naam: "MCF (Sweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Public Health Seattle and King County: How to create an emergency toilet"
-    url: "https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets"
-  - naam: "Seattle Public Utilities: Emergency Sanitation"
-    url: "https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf"
   - naam: "WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies"
     url: "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf"
+  - naam: "Oregon State University: Survival Basics, Sanitation and Waste Management"
+    url: "https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management"
+  - naam: "Waterschap Zuiderzeeland: leaflet Prepare for an emergency"
+    url: "https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf"
+  - naam: "National Park Service: Bucket Flush"
+    url: "https://www.nps.gov/grca/getinvolved/upload/Grand-Canyon-Community-At-Home-Conservation-Guide-Bucket-Flush.pdf"
+  - naam: "Public Health Seattle and King County: How to create an emergency toilet"
+    url: "https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets"
+  - naam: "Washington State Department of Health: Dangers of Mixing Bleach with Cleaners"
+    url: "https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers"
+  - naam: "MCF (Sweden): In case of crisis or war"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "Seattle Public Utilities: Emergency Sanitation"
+    url: "https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf"
+  - naam: "WHO: Water, sanitation, hygiene and waste management"
+    url: "https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4"
   - naam: "CDC: About Handwashing"
     url: "https://www.cdc.gov/clean-hands/about/index.html"
-  - naam: "CDC: How to Make Water Safe in an Emergency"
-    url: "https://www.cdc.gov/water-emergency/about/index.html"
-  - naam: "Ready.gov: Build A Kit"
-    url: "https://www.ready.gov/kit"
-  - naam: "Ready.gov: Food"
-    url: "https://www.ready.gov/food"
-  - naam: "Ready.gov: Pets"
-    url: "https://www.ready.gov/pets"
-  - naam: "National Crisis Center: Information during an emergency"
-    url: "https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation"
-  - naam: "National Crisis Center: A plan for people who need extra help"
-    url: "https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help"
+  - naam: "Open University: Hand-washing facilities"
+    url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=207&section=1.8"
+  - naam: "WHO: Handwashing alternatives"
+    url: "https://www.who.int/docs/default-source/wpro---documents/emergency/covid19/covid-ipc/handwashing-alternatives-20200608.pdf"
+  - naam: "CDC: How to Prevent Norovirus"
+    url: "https://www.cdc.gov/norovirus/prevention/index.html"
+  - naam: "US Army TC 4-02.3: Field Hygiene and Sanitation"
+    url: "https://www.armywriter.com/board/references/TC4-02x3.pdf"
+  - naam: "CDC: Managing Your Period During a Disaster"
+    url: "https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf"
+  - naam: "IFRC: Tips for your monthly period, reusable pads"
+    url: "https://wash.ifrc.org/wp-content/uploads/2025/06/ifrc-mhm-iec-flyer-reusable-pads-english_pr.pdf"
+  - naam: "CDC: Safe Diapering in an Emergency"
+    url: "https://www.cdc.gov/water-emergency/media/pdfs/328543-C_FS_SafeDiapering_EMERGENCY-508.pdf"
+  - naam: "National Crisis Center: An emergency kit at home"
+    url: "https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home"
+  - naam: "Open University: Water, sanitation and hygiene in emergencies"
+    url: "https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Without water you can no longer shower, wash your hands or flush the toilet. After a disaster, too little water and contaminated water are usually the first and most important causes of illness. Hygiene is therefore not a luxury. This guide gives the options per topic, from best choice to emergency solution.
+Without water and sewers you mainly fall ill from excrement that reaches your mouth through hands, flies or water. So two things matter most: shutting excrement away and washing your hands.
 
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+## Arrange this on the first day
 
-## What to get in beforehand
+1. **Check whether the sewer still drains** (see below) and decide: flush with a bucket, or an emergency toilet.
+2. **Set up a hand-washing point next to the toilet** and a second one where you eat: a bottle of water, soap, a tray to catch the water and a cloth.
+3. **Close off the lowest drains** if the sewer is filling up.
+4. **Put aside what you need:** bin bags, a bucket with a lid, cover material, toilet paper, gloves and soap.
+5. **Tell everyone in the house,** including children and visitors. Hang a note on the toilet.
 
-- Toilet paper.
-- Wet wipes and disinfecting gel.
-- Tissues.
-- Sanitary towels and tampons.
-- Nappies and baby wipes.
-- Soap, toothpaste and toothbrushes.
-- Bin bags, including large, strong ones to hang in the toilet.
-- Cat litter, sawdust, compost litter or shredded paper.
-- A bucket with a lid.
-- A camping toilet with spare bags or fluid.
-- Unscented household bleach.
-- Rubber or vinyl gloves, household gloves.
-- Kitchen roll, disinfectant and detergent.
-- Disposable cutlery and tableware.
-- Dry shampoo and hand-cleaning paste.
+Source: [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Waterschap Zuiderzeeland: leaflet Prepare for an emergency](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf)
 
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Denk vooruit: Put together your emergency kit](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [Ready.gov: Build A Kit](https://www.ready.gov/kit)
+## Does the sewer still drain
 
-## First: is the sewer still working
+Pour a bucket of water into the toilet and watch.
 
-There are two different situations.
-
-**1. No water comes out of the tap, but the sewer works.** Then also set water aside for flushing the toilet. If you pour a bucket of water into the bowl, count on 3 to 5 litres per person per day; an ordinary flush uses much more. Water that is not drinkable, such as water from the cistern, a swimming pool or a waterbed, can be used for the toilet (see the guide on water).
-
-**2. The sewer no longer drains.** During a prolonged power cut, the sewage pumping stations pump less. The toilet then sometimes does not flush properly, and an overfull sewer can push wastewater into your house through the toilet, floor drain or sink. In that case:
-
-- Pour as little water as possible down the sink and floor drains.
-- Flush the toilet as little as possible, or use a chemical toilet or a bucket with a bin bag.
-- To stop wastewater flowing back: stretch a towel over the toilet bowl, close the seat and lid and put something heavy such as a sandbag on the lid. Or use an inflatable pipe plug. Push a strong cloth into floor drains and put something heavy on top. This applies to the lowest points of the house.
-
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Waterschap Zuiderzeeland: leaflet](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf)
-
-## Emergency toilet: the variants
-
-| Variant | When |
+| What you see | What it means |
 | --- | --- |
-| Camping toilet or chemical toilet with spare bags or fluid | best choice if you have one |
-| Bag in the existing toilet bowl | the toilet is usable, but does not flush or must not be flushed |
-| Bucket with bin bag and lid | no usable toilet |
-| Urine and faeces kept separate | to limit odour |
-| Latrine in the ground | only outside built-up areas, not in the city |
+| The water drains away easily | you can flush with a bucket |
+| The water rises and sinks slowly, or it gurgles | stop flushing |
+| Water or a stench comes out of the toilet, shower or floor drain downstairs | the sewer is backing up: close it off and stop flushing anywhere in the house |
 
-Source: [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [Waterschap Zuiderzeeland: leaflet](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+In a long power cut the sewer pumps fail. So it may still work on the first day and not later. Test it every day. After an earthquake or flood the pipes may be broken: use an emergency toilet until you know the sewer works.
 
-## The bucket method, step by step
+**Flushing with a bucket**
 
-1. **Line the toilet bowl or bucket.** Use a bucket with a tight-fitting lid and line it, or the toilet bowl, with two strong bin bags. If the toilet bowl is usable but the sewer pipes are broken, pull the bag over the bowl.
-2. **Put absorbent material in the bottom.** Cat litter, sawdust, ash from the fireplace or shredded newspaper.
-3. **Cover faeces after each use** with compost litter or sawdust.
-4. **Disinfect after each use.** Pour a solution of ten parts water and one part bleach over the contents, to limit odour.
-5. **Close the lid** when the toilet is not in use, against insects and animals and to prevent accidents.
-6. **Urinate separately if possible.** You may urinate in the toilet, even if you cannot flush it. To limit odour, preferably do not mix urine and faeces.
-7. **Toilet paper** goes in a bin or bucket with a lid.
-8. **Close the bag.** At the end of each day, tie the bag tightly shut with a tie, put it in a second bag and close it again. Bags with handles are not moisture-proof without extra sealing.
-9. **Store the bags** in a sheltered place, such as a garage, cellar or outbuilding, where people cannot reach them and which is protected against rats and vermin. A wheelie bin for residual waste or garden waste protects against rats.
-10. **Wash your hands** after using the toilet and after handling the bags. Provide a place next to the emergency toilet where you can wash your hands.
+1. Take 4 to 8 litres of water that does not have to be drinkable: rainwater, bath water or rinsing water without grease or food scraps.
+2. Pour it straight into the bowl, first steadily, then fast. You do not need the button.
+3. Stop if the water rises and does not sink.
+4. Flush only after a bowel movement, not after every pee. That way you manage with 3 to 5 litres per person per day.
+5. Throw paper into a bin bag. Wet wipes, sanitary pads and cat litter never belong in the bowl.
 
-**Location.** Place the emergency toilet far from where you eat or prepare food. Supervise young children who use it.
+**The sewer backs up**
 
-**Where to dispose of it.** The municipality will announce where you can dispose of the waste. In an emergency, the authorities may announce that the bags can go out with the ordinary waste. So wait for that announcement. Follow it on the radio; the authorities can also inform you with police loudspeaker vans, information boards, leaflets or door-to-door visits.
+1. Stretch a towel over the bowl, close the seat and lid and put something heavy on top, such as a bag of sand.
+2. Push a sturdy cloth into every drain and put something heavy on it. This applies to the lowest floor and the cellar.
+3. Pour no more water into the sink, shower or toilet, on any floor. Throw washing water away outside.
 
-Source: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [National Crisis Center: Information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation) · [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)
+**A septic tank** usually keeps working if no pump is connected to it. Stop as soon as something leaks or backs up.
 
-## Outdoors: latrines
+Source: [National Park Service: Bucket Flush](https://www.nps.gov/grca/getinvolved/upload/Grand-Canyon-Community-At-Home-Conservation-Guide-Bucket-Flush.pdf) · [Waterschap Zuiderzeeland: leaflet Prepare for an emergency](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [WHO/WEDC: Technical notes on drinking-water, sanitation and hygiene in emergencies](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
 
-These options are for people outside built-up areas, or for larger groups. In the city, latrines in the ground, burning or burying are not advisable: the risk of vermin and contact with the excrement is too great.
+## An emergency toilet with two buckets
 
-**Where**
+Keeping urine and faeces apart is the best solution if it lasts for weeks. There is less smell, there are fewer flies and the bags stay light.
 
-- At least 30 metres from surface water such as lakes, rivers and streams.
-- At least 30 metres lower than or away from a drinking water source, dwelling or campsite.
+**What you need:** two sturdy buckets with lids of 10 to 20 litres, strong bin bags and **cover material**: sawdust, shredded paper or cardboard, dry leaves, cat litter or cold ash.
 
-**A simple latrine**
+1. **Mark the buckets** "pee" and "poo". Put them in a place with a door or a curtain, far from where you cook and eat.
+2. **Hang two bin bags in the poo bucket,** one inside the other. Put a layer of cover material on the bottom. No bag goes in the pee bucket.
+3. **Make a seat.** Put the toilet seat on the bucket, or clamp a piece of split foam pipe insulation on the rim. You can also hang the bag in the ordinary toilet bowl and fold the seat down over it. First scoop the water out of the bowl.
+4. **Cover after every bowel movement** with a handful (about 120 ml) until nothing can be seen. Toilet paper may go in too. A family of four then needs about 7 litres of cover material for two weeks.
+5. **Put the lid on,** against flies and smell.
+6. **Empty the pee bucket every day,** before it gets too heavy. Dilute with water if you have it and pour it out on grass or soil, each time in a different place and at least 30 m from a well or stream. If your ordinary toilet still drains, you can keep peeing there.
+7. **Fill the bag no more than half.** Put on gloves, tie the inner bag shut and then the outer one.
+8. **Wash your hands** with soap, every time.
 
-1. Dig a hole at least 90 centimetres deep. The bottom must be at least 30 centimetres above the groundwater or a hard layer. If that is not possible, the spot is unsuitable.
-2. After each use, throw soil, lime, mulch or ash into the latrine, against odour and against flies, mosquitoes and rodents.
-3. Cover the latrine between uses, for example with a board.
+**Never pour bleach into a bucket of urine.** It gives off toxic gas. Cover material is enough.
 
-**For groups**
+**Is something missing?**
 
-For the first days of a disaster with many displaced people, these are the options:
-
-- **Shallow trench latrine.** Trenches about 0.2 to 0.3 metres wide, 1.5 metres deep and 4 metres long, with a screen around them. Users squat over the trench and cover their excrement with soil. Make some trenches narrower for children and older people. Cover everything at least once a day and close the trench when the contents come to within 0.3 metres of the surface.
-- **Family latrine.** A simple hole with footrests, a screen and a place to wash hands.
-- **Defecation field.** Only as a temporary emergency solution, in strips that you use one per day, starting at the far end. Never on the bank of water that may be used as drinking water, and not on fields with crops.
-
-Source: [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
-
-## Washing your hands
-
-**When**
-
-Always wash your hands with soap and water at these four moments:
-
-1. After using the toilet.
-2. Before you prepare food.
-3. Before you eat, breastfeed or feed children.
-4. After cleaning a child's bottom.
-
-Also wash them before and after caring for someone who is vomiting or has diarrhoea; before and after treating a wound; after changing nappies; after blowing your nose, coughing or sneezing; after touching animals, animal feed or animal waste; after touching rubbish.
-
-**How**
-
-1. Wet your hands with clean running water, turn off the tap and apply soap.
-2. Rub well, including the backs of your hands, between your fingers and under your nails.
-3. Scrub for at least 20 seconds.
-4. Rinse well under clean running water.
-5. Dry with a clean towel or let them air dry.
-
-**Without running water**
-
-| Option | When |
+| What is missing | Use |
 | --- | --- |
-| Soap and water from a container with a tap | if there is water but no mains supply |
-| Hand gel with at least 60 per cent alcohol | if there is no soap and water |
-| Wet wipes and disinfecting wipes | to save water |
-| Hand-cleaning paste | to save water |
+| second bucket | hang a bag in the toilet bowl for the poo, and pee in a bucket or jug |
+| cover material | shred newspapers and cardboard, or take dry soil |
+| strong bags | put more thin bags inside each other and fill them less |
+| for anyone who cannot squat or stand up | place the bucket in a chair without a seat, or use a chamber pot |
 
-Soap and water remain the best choice in most situations. If you have no soap, ash will also do. Use only safe water for washing your hands; unsafe water does not get your hands clean.
+A camping toilet is just as good as long as you have bags or fluid for it. After that use bags and cover material. Stay with small children when they sit on the bucket.
 
-Source: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html)
+Source: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Washington State Department of Health: Dangers of Mixing Bleach with Cleaners](https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers) · [MCF (Sweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
 
-## Washing and cleaning with little water
+## Where to leave excrement for weeks
 
-- Shower less often. For your personal hygiene, use a little water and a flannel.
-- Reuse water as much as possible.
-- During longer water shortages, use disposable tableware and cutlery, so that you do not have to wash up.
-- Use products that need little or no water, such as dry shampoo and hand-cleaning paste.
-- Use wet and disinfecting wipes to clean your hands, and kitchen roll or wet cleaning cloths for cleaning.
-- Wear household gloves.
-- Clean surfaces regularly with a disinfectant, for example a solution of one part liquid bleach to ten parts water.
-- For basic hygiene, count on 2 to 6 litres per person per day.
+**Best choice: store it.** Put the tied double bags in a separate bin with a lid. Place it outside or in a garage or shed, out of the sun, far from food and water, and where children, pets, rats and flies cannot get at it. Write on it what is inside. Only put the bags with the ordinary rubbish when the authorities say you may. Listen to the radio for that.
 
-Source: [Waterschap Zuiderzeeland: leaflet](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [BBK: Hygiene in Notsituationen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen_node.html) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+**In a block of flats** agree with the neighbours on one locked place, outside or in the cellar, with lidded drums and someone who checks every day. Never throw bags down the rubbish chute.
 
-## Brushing your teeth
+**Good choice outside the city: a pit.** Only do this if you have enough land.
 
-- Keep toothpaste and a toothbrush in your emergency kit and grab bag.
-- Brush only with safe water. If a boil-water advisory applies, also use boiled water for brushing your teeth (see the guide on water).
+1. Choose a place at least 30 m from a well, stream, pond or house, and lower than your water source. If you do not have that distance, store it in bags.
+2. Dig at least 90 cm deep. The bottom must stay at least 30 cm above the groundwater. If water enters the pit, look for another place.
+3. Lay two strong planks across to stand on, and put a screen around it.
+4. After every use throw soil or ash on the faeces and lay a plank over the hole.
+5. When the pit is full to 30 cm below the edge, fill it with soil and make a new one.
 
-Source: [National Crisis Center: brochure Prepared together](https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf) · [Denk vooruit: Put together your emergency kit](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)
+Never bury plastic bags, nappies or sanitary pads.
 
-## Menstruation
+**In the city: do not bury and do not burn.** The ground is too close to people, and the bags attract rats.
 
-- Keep sanitary towels and tampons in your emergency supply and in your grab bag.
-- Keep wet wipes and disinfecting gel ready.
-- Women need water to wash during menstruation, and sometimes also to wash sanitary cloths. Take this into account when you share out water.
+**When the sewer works again,** pour the pee bucket into the toilet. Keep the closed bags apart until you hear where they may go.
 
-Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf)
+Source: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)
 
-## Nappies and babies
+## Washing your hands with half a litre
 
-- Disposable nappies, baby wipes and nappy rash cream in stock.
-- Wash your hands after changing nappies and after cleaning a child's bottom.
+With 0.5 litre you wash your hands well. With the technique below it even works with 0.2 litre, one glass.
 
-Source: [National Crisis Center: A plan for those who need extra help](https://crisiscenter.be/en/what-can-you-do/make-plan/people-who-need-additional-help) · [Ready.gov: Build A Kit](https://www.ready.gov/kit) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets)
+1. Pour a small splash over your hands. Stop the water.
+2. Take soap and rub for 20 seconds: palms, backs, between the fingers, thumbs and nails.
+3. Rinse with the rest, in a thin stream. Let the water run into a bucket.
+4. Dry with your own clean cloth.
 
-## Waste
+Never wash with several people in the same bowl: you pass on germs that way. Use the collected water for the toilet.
 
-Waste quickly becomes a health problem: flies, rats and other scavengers are attracted to it, pools of water near waste let mosquitoes breed, heaps of waste can catch fire, the smoke from burning plastic or chemical waste is harmful, sharp objects are dangerous, and rain washes waste into water sources.
+**Make a small tap from a bottle.** With a hot nail, make a small hole in a plastic bottle, about 2 cm above the bottom. Fill the bottle and screw the cap shut: nothing runs out. Loosen the cap a little and a thin stream comes. Hang a piece of soap in a sock on the bottle.
 
-What to do:
+**Always wash:** after the toilet and after a nappy, before you cook, before you eat or feed a child, before and after caring for a sick person or a wound, and after emptying the buckets.
 
-- Do not let waste pile up indoors, because of fire and hygiene.
-- Store bags containing excrement separately, well sealed, in a place where people cannot reach them and protected against rats and vermin.
-- Wait for the municipality's announcement about where and how you can dispose of waste. Without a network, it will come via the radio and the other channels of the authorities.
-- Do not burn or bury excrement in the city.
+**If drinking water is scarce,** wash with clear rainwater or water from a stream, with soap. Do not use floodwater or water that sewage has run into. For wounds and for baby food, do use safe water.
 
-Source: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [Ready.gov: Food](https://www.ready.gov/food) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [National Crisis Center: Disruption of wastewater disposal](https://crisiscenter.be/en/risks-belgium/societal-risks/failure-sewage-disposal) · [National Crisis Center: Information during an emergency](https://crisiscenter.be/en/what-can-you-do/stay-informed/get-informed-emergency-situation)
+**No soap:** use ash or clean sand, see [Cleaning and disinfecting](/en/app/gids/schoonmaken-en-ontsmetten/). Hand gel with at least 60 per cent alcohol helps if your hands are not visibly dirty, but works poorly against norovirus. So if there is diarrhoea in the house, wash with soap and water.
 
-## Preventing diarrhoea
+Source: [WHO: Water, sanitation, hygiene and waste management](https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [Open University: Hand-washing facilities](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=207&section=1.8) · [WHO: Handwashing alternatives](https://www.who.int/docs/default-source/wpro---documents/emergency/covid19/covid-ipc/handwashing-alternatives-20200608.pdf) · [CDC: How to Prevent Norovirus](https://www.cdc.gov/norovirus/prevention/index.html)
 
-The measures are in this and other guides. In summary:
+## Washing your body with one litre
 
-1. **Wash your hands** at the four set moments, and after caring for someone with diarrhoea.
-2. **Safe water.** Drink and cook only with water that is safe or has been treated. See the guide on water.
-3. **Keep water clean after treatment.** Store it in clean, covered containers in a cool, dark place, preferably with a tap so that hands and cups do not touch the water.
-4. **Safe food.** Throw away what has been left unrefrigerated for too long, what has come into contact with floodwater, and what smells or looks abnormal. See the guide on food without electricity.
-5. **Excrement away from water and food.** The emergency toilet far from food and drink, a latrine far from water sources.
-6. **Pets.** Clean up their excrement with bags, newspapers and kitchen roll and use bleach for their sanitation needs.
+Do this every day with a flannel, soap and about 1 litre of water, preferably lukewarm. It prevents skin infections and parasites.
 
-If someone gets diarrhoea: see the first aid pages. If it is severe or lasts a long time, find a doctor. If the network is not working, see Emergency numbers in the app, If you cannot call.
+1. Pour half of the water into a bowl for soap and half into a second one for rinsing.
+2. Wash in this order: face, neck, armpits, under the breasts, feet and between the toes.
+3. Wash groin, genitals and buttocks last, from front to back, with a different flannel.
+4. Dry well, especially in the folds and between the toes. That is where fungal infections start.
+5. Put on clean underwear and dry socks.
 
-Source: [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html) · [CDC: How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html) · [Ready.gov: Food](https://www.ready.gov/food) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Ready.gov: Pets](https://www.ready.gov/pets)
+If there is even less water, wash only armpits, groin, buttocks and feet. Put on completely clean clothes at least once a week, against [body lice](/en/app/gids/ongedierte/). Brush your hair and wash it rarely. Brushing your teeth works with half a cup, see [Mouth and teeth](/en/app/gids/mond-en-tanden/). How to wash someone in bed is in [Caring for a sick or injured person at home](/en/app/gids/thuis-verzorgen/).
 
-## Per person and per place
+Source: [US Army TC 4-02.3: Field Hygiene and Sanitation](https://www.armywriter.com/board/references/TC4-02x3.pdf)
 
-- **Flat.** High up in a building, the water may stop during a power cut and the toilet will no longer flush. The bucket or bag method also works in a small home. Store the bags in a cellar or communal area if you do not have a garage.
-- **Lowest floor and cellar.** Wastewater can flow back there; seal off the toilet and floor drains as described above.
-- **Children.** Supervise them when they use the emergency toilet. For trench latrines, make narrower trenches for children.
-- **Older people and people with limited mobility.** For trench latrines, make narrower trenches for older people.
-- **Sick people.** Wash your hands before and after caring for someone who is vomiting or has diarrhoea.
+## Menstruation and nappies
 
-Source: [Denk vooruit: information booklet](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [King County: emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [Waterschap Zuiderzeeland: leaflet](https://bijlagen.nos.nl/artikel-24778431/260226_digitaal_toegankelijke_versie_folder_noodsituatie_Waterschap_Zuiderzeeland.pdf) · [WHO/WEDC: Technical notes](https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf) · [CDC: About Handwashing](https://www.cdc.gov/clean-hands/about/index.html)
+**Out of sanitary pads?**
+
+1. Take a soft, clean cotton cloth, such as a T-shirt or towel. Fold it into a strip that fits in your underwear.
+2. Hold it in place by wrapping a second cloth or toilet paper around it.
+3. Change it every few hours, or as soon as it is dirty.
+4. Soak it for 15 minutes in cold water, wash with soap and water of drinking quality and dry it completely, preferably in the sun.
+
+Wash your hands before and after changing. Wash your vulva with water every day. Never wear a tampon for longer than 8 hours. When sharing out water, allow for anyone who is menstruating. Disposable pads go in a closed bag, never in the toilet.
+
+**Nappies**: making and washing them is in [Pregnancy and newborn baby](/en/app/gids/zwangerschap-en-baby/). Always wipe from front to back and wash the child's hands too.
+
+Source: [CDC: Managing Your Period During a Disaster](https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf) · [IFRC: Tips for your monthly period, reusable pads](https://wash.ifrc.org/wp-content/uploads/2025/06/ifrc-mhm-iec-flyer-reusable-pads-english_pr.pdf) · [CDC: Safe Diapering in an Emergency](https://www.cdc.gov/water-emergency/media/pdfs/328543-C_FS_SafeDiapering_EMERGENCY-508.pdf)
+
+## Keeping it up for weeks
+
+| When | What |
+| --- | --- |
+| Every day | empty the pee bucket, fill the hand-washing bottles, clean the seat and door handle, test the sewer |
+| When the bag is half full | tie shut, double bag, into the drum, new bags and cover material |
+| Every week | wash the buckets with soap, boil towels and flannels, count the supply of bags, soap and cover material |
+
+- **Share the work.** Do not always let the same person do the buckets. Whoever does it preferably does not cook that day.
+- **Start collecting cover material at once:** paper, cardboard, leaves and sawdust, kept dry in a bag.
+- **A sick person with diarrhoea** gets their own bucket. See [Preventing infectious diseases](/en/app/gids/infectieziekten-voorkomen/).
+- **Ordinary rubbish** is kept away from excrement. How to store it without collection is in [Pests and parasites](/en/app/gids/ongedierte/).
+
+Source: [Oregon State University: Survival Basics, Sanitation and Waste Management](https://extension.oregonstate.edu/catalog/em-9334-survival-basics-sanitation-waste-management) · [Public Health Seattle and King County: How to create an emergency toilet](https://kingcounty.gov/en/dept/dph/health-safety/safety-injury-prevention/emergency-preparedness/personal-preparedness/emergency-toilets) · [WHO: Water, sanitation, hygiene and waste management](https://www.who.int/publications/i/item/WHO-2019-nCoV-IPC-WASH-2020.4)
+
+## Get this in beforehand
+
+- Two buckets with lids, 2 strong bin bags per half-full bucket and a bag of cover material.
+- Toilet paper and gloves.
+- Soap: 250 g per person per month for the body and 200 g for laundry.
+- Hand gel with at least 60 per cent alcohol, wet wipes and bleach without perfume.
+- Disposable or washable sanitary pads, and nappies.
+- An old towel and a heavy bag to close off the lowest drains.
+
+Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home) · [Open University: Water, sanitation and hygiene in emergencies](https://www.open.edu/openlearncreate/mod/oucontent/view.php?id=80580&section=6.1) · [CDC: Managing Your Period During a Disaster](https://www.cdc.gov/natural-disasters/media/pdfs/2026/09/FS-Managing-Period-During-Disaster-508.pdf) · [Seattle Public Utilities: Emergency Sanitation](https://seattle.gov/Documents/Departments/Emergency/Preparedness/SPU%20Emergency%20Sanitation%20Trifold.pdf)

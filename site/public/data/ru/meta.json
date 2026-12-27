@@ -1,0 +1,12 @@
+{
+  "land": "RU",
+  "lagen": {
+    "nucleair": {
+      "naam": "Nucleaire sites en zones",
+      "aantal": 11,
+      "zones": 0,
+      "bytes": 2376,
+      "bron": "data/landen/ru.json"
+    }
+  }
+}

@@ -2,72 +2,49 @@
 titel: "Jeux et occupations sans électricité"
 module: kinderen
 volgorde: 5
-kort: "Des jeux pour l'intérieur et l'extérieur, pour tous les âges et pour les groupes, du bricolage avec ce qu'il y a à la maison, raconter des histoires, et des occupations pour les adolescents et les adultes, aussi dans un petit espace ou un centre d'accueil."
+kort: "Jeux pour l'intérieur, l'extérieur et les soirées dans le noir, pour tous les âges et pour les groupes, bricolages avec ce qu'il y a à la maison, histoires à raconter, et occupations pour adolescents et adultes, aussi dans un petit espace ou un centre d'accueil."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "UNICEF et LEGO Foundation : Learning through play (2018)"
     url: "https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf"
   - naam: "UNICEF : Activity guide for the Early Childhood Development Kit"
     url: "https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit"
-  - naam: "UNICEF : Indoor play ideas to stimulate young children at home"
-    url: "https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home"
-  - naam: "Global Education Cluster, IASC et Child Protection Working Group : Guidelines for child friendly spaces in emergencies (2011)"
-    url: "https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies"
-  - naam: "IFRC Reference Centre for Psychosocial Support et World Vision : Operational guidance for child friendly spaces (2018)"
-    url: "https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf"
-  - naam: "IFRC Reference Centre for Psychosocial Support : Moving Together (2014)"
-    url: "https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf"
-  - naam: "UNHCR Emergency Handbook : Child protection"
-    url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
-  - naam: "Gezond Leven : combien les enfants et les jeunes doivent-ils bouger"
-    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten"
-  - naam: "Gezond Leven : combien bouger en tant qu'adulte"
-    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten"
-  - naam: "Gezond Leven : combien les tout-petits et les enfants de maternelle doivent-ils bouger et dormir"
-    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap"
-  - naam: "OMS : Guidelines on physical activity and sedentary behaviour (2020)"
-    url: "https://www.who.int/publications/i/item/9789240015128"
   - naam: "Kind en Gezin : jouer a toujours de la valeur (Spelen is altijd waardevol)"
     url: "https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/spelen-altijd-waardevol"
   - naam: "Kind en Gezin : bouger et jouer pour les tout-petits de 1 à 2 ans"
     url: "https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-0"
   - naam: "Kind en Gezin : bouger et jouer pour les tout-petits de 2 à 3 ans"
     url: "https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-1"
+  - naam: "UNICEF : Indoor play ideas to stimulate young children at home"
+    url: "https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home"
+  - naam: "IFRC Reference Centre for Psychosocial Support : Moving Together (2014)"
+    url: "https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf"
+  - naam: "Global Education Cluster, IASC et Child Protection Working Group : Guidelines for child friendly spaces in emergencies (2011)"
+    url: "https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies"
   - naam: "Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?"
     url: "https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen"
+  - naam: "IFRC Reference Centre for Psychosocial Support et World Vision : Operational guidance for child friendly spaces (2018)"
+    url: "https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf"
+  - naam: "UNHCR Emergency Handbook : Child protection"
+    url: "https://emergency.unhcr.org/protection/persons-risk/child-protection"
+  - naam: "Gezond Leven : combien bouger en tant qu'adulte"
+    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten"
+  - naam: "Gezond Leven : combien les tout-petits et les enfants de maternelle doivent-ils bouger et dormir"
+    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap"
+  - naam: "Gezond Leven : combien les enfants et les jeunes doivent-ils bouger"
+    url: "https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten"
+  - naam: "OMS : Guidelines on physical activity and sedentary behaviour (2020)"
+    url: "https://www.who.int/publications/i/item/9789240015128"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 Pour les enfants, jouer n'est pas un passe-temps mais la façon dont ils apprennent et assimilent ce qu'ils vivent. En période de stress, prendre du temps pour jouer est l'une des choses les plus importantes que vous puissiez faire. Pour les adolescents et les adultes, c'est un peu pareil : une occupation qui demande de l'attention apporte du calme et le sentiment d'avoir prise sur quelque chose.
 
-Ce guide donne des idées sans électricité, par âge et par lieu. Les règles des jeux de cartes, de plateau et sur papier se trouvent dans un guide séparé.
+Ce guide donne des idées sans électricité, par âge et par lieu. Les règles des jeux de cartes, de plateau et sur papier se trouvent dans [jeux de cartes, de plateau et sur papier](/fr/app/gids/kaart-en-bordspelen/).
 
-Source : [UNICEF et LEGO Foundation : Learning through play](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf) · [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [Kind en Gezin : jouer a toujours de la valeur](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/spelen-altijd-waardevol)
-
-## Combien bouger
-
-| Qui | Recommandation |
-| --- | --- |
-| Tout-petits et enfants de maternelle (1 à 5 ans) | chaque jour au moins 3 heures de mouvement, réparties sur la journée ; pour les enfants de maternelle, dont au moins 60 minutes de façon soutenue ; ne pas rester assis plus d'une heure d'affilée |
-| Enfants et jeunes (6 à 17 ans) | bouger légèrement la plus grande partie de la journée, et en plus en moyenne 60 minutes par jour d'intensité modérée à très élevée ; au moins 3 jours par semaine à intensité très élevée |
-| Adultes | 150 à 300 minutes par semaine d'intensité modérée, ou 75 à 150 minutes d'intensité très élevée ; des exercices musculaires deux fois par semaine ; interrompre la position assise toutes les 20 à 30 minutes |
-
-Aider à la maison, aller chercher de l'eau et marcher comptent aussi comme mouvement. En situation d'urgence, plus n'est pas toujours mieux : veillez à manger et à boire suffisamment, et ne faites pas d'efforts intenses par forte chaleur ou si vous mangez peu.
-
-Source : [Gezond Leven : combien les tout-petits et les enfants de maternelle doivent-ils bouger et dormir](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap) · [Gezond Leven : combien les enfants et les jeunes doivent-ils bouger](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten) · [Gezond Leven : combien bouger en tant qu'adulte](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten) · [OMS : Guidelines on physical activity and sedentary behaviour](https://www.who.int/publications/i/item/9789240015128)
-
-## Ce que vous préparez à l'avance
-
-Rangez dans le kit d'urgence ou dans une boîte fixe une petite réserve qui ne demande pas d'électricité :
-
-- Un jeu de cartes, deux ou trois dés, quelques pions ou boutons.
-- Du papier, un cahier par enfant, des crayons, des crayons de couleur, une gomme et un taille-crayon.
-- Une pelote de ficelle, du papier collant, des ciseaux à bouts ronds, des élastiques.
-- Une balle souple ou une balle faite de chaussettes roulées, et des craies pour dehors.
-- Quelques livres à lire à voix haute, et des chansons écrites de votre main.
-- Pour chaque enfant, un jouet familier ou un doudou, qu'il choisit lui-même.
+Source : [UNICEF et LEGO Foundation : Learning through play (2018)](https://www.unicef.org/southsudan/media/5371/file/UNICEF-Lego-Foundation-Learning-through-Play-2018.pdf.pdf) · [UNICEF : Activity guide for the Early Childhood Development Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [Kind en Gezin : jouer a toujours de la valeur (Spelen is altijd waardevol)](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/spelen-altijd-waardevol)
 
 ## Bébés et tout-petits
 
@@ -82,7 +59,7 @@ Rangez dans le kit d'urgence ou dans une boîte fixe une petite réserve qui ne 
 
 Tenez les piles bouton, les ballons de baudruche, le verre et les petits objets hors de portée des enfants de moins de 3 ans.
 
-Source : [Kind en Gezin : bouger et jouer pour les tout-petits de 1 à 2 ans](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-0) · [Kind en Gezin : bouger et jouer pour les tout-petits de 2 à 3 ans](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-1) · [UNICEF : Indoor play ideas](https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home)
+Source : [Kind en Gezin : bouger et jouer pour les tout-petits de 1 à 2 ans](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-0) · [Kind en Gezin : bouger et jouer pour les tout-petits de 2 à 3 ans](https://www.kindengezin.be/nl/thema/spelen-en-bewegen/speel-en-beweegtips/bewegen-en-spelen-leeftijd/bewegen-en-spelen-voor-1) · [UNICEF : Indoor play ideas to stimulate young children at home](https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home)
 
 ## Jeux d'intérieur
 
@@ -101,7 +78,21 @@ Source : [Kind en Gezin : bouger et jouer pour les tout-petits de 1 à 2 ans](ht
 | Histoire à tour de rôle | 5 et plus | chacun ajoute une phrase |
 | Construire des cabanes | 3 à 10 | des couvertures sur la table et les chaises |
 
-Source : [UNICEF : Indoor play ideas](https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home) · [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit)
+Source : [UNICEF : Indoor play ideas to stimulate young children at home](https://www.unicef.org/parenting/stories/indoor-play-ideas-stimulate-young-children-home) · [UNICEF : Activity guide for the Early Childhood Development Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit)
+
+## Les soirées dans le noir
+
+La soirée est longue sans écran et sans lampe. Économisez la lumière : réunissez tout le monde autour d'une seule lampe et choisissez des jeux pour lesquels il ne faut rien voir.
+
+- **Ombres sur le mur** avec une seule lampe de poche : oiseau, chien, lapin. Devinez à tour de rôle.
+- **Deviner des bruits.** Quelqu'un fait un bruit avec un objet de la pièce. Les autres devinent ce que c'est.
+- **Sac à toucher.** Mettez cinq objets dans une taie d'oreiller. Devinez-les au toucher.
+- **Vingt questions.** Quelqu'un pense à quelque chose, les autres posent vingt questions auxquelles on répond par oui ou par non.
+- **Je pars en voyage et j'emporte.** Chacun répète toute la liste et ajoute une chose.
+- **Histoire à suivre.** Chaque soir un épisode, qui s'arrête à un moment palpitant.
+- **Regarder les étoiles.** Sans éclairage public, vous en voyez beaucoup plus. Voir [étoiles](/fr/app/sterren/).
+
+Ne jouez pas avec des bougies et n'y laissez jamais les enfants seuls.
 
 ## Jeux d'extérieur
 
@@ -128,7 +119,7 @@ Sortez si possible chaque jour, si c'est sans danger. Suivez toujours les instru
 - Gardez une trousse de secours à portée de main.
 - Fabriquez vous-même le matériel : une balle en chiffons ou en vieux journaux, des bouteilles remplies de sable comme piquets ou comme but, un cerf-volant fait d'un sac en plastique et de ficelle.
 
-Source : [IFRC : Moving Together](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [Guidelines for child friendly spaces in emergencies](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies)
+Source : [IFRC Reference Centre for Psychosocial Support : Moving Together (2014)](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [Global Education Cluster, IASC et Child Protection Working Group : Guidelines for child friendly spaces in emergencies (2011)](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies)
 
 ## Bricoler avec ce qu'il y a à la maison
 
@@ -157,7 +148,7 @@ Conservez et montrez ce que les enfants ont fait. N'utilisez pas de verre, de bo
 
 Ne forcez pas un enfant à raconter ou à dessiner ce qu'il a vécu. Laissez-le choisir lui-même.
 
-Source : [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Guidelines for child friendly spaces in emergencies](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies)
+Source : [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen) · [Global Education Cluster, IASC et Child Protection Working Group : Guidelines for child friendly spaces in emergencies (2011)](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies)
 
 ## Musique, danse et chant
 
@@ -166,7 +157,7 @@ Source : [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](h
 - Apprenez-vous mutuellement une chanson d'une autre langue ou d'une autre région. Dans un groupe aux langues différentes, cela crée des liens.
 - Les jeux avec des mouvements plutôt que des mots, comme les statues ou le miroir, fonctionnent aussi quand les enfants ne parlent pas la même langue.
 
-Source : [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC et World Vision : Operational guidance for child friendly spaces](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
+Source : [UNICEF : Activity guide for the Early Childhood Development Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC Reference Centre for Psychosocial Support et World Vision : Operational guidance for child friendly spaces (2018)](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf)
 
 ## Dans un petit espace
 
@@ -178,7 +169,7 @@ Source : [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply
 - **Exercices sur une petite surface :** s'étirer assis, cercles de bras, se mettre sur la pointe des pieds, respiration calme. Les personnes âgées et les personnes en situation de handicap peuvent ainsi participer aussi.
 - **Un moment à part.** Donnez à chaque membre de la famille un moment seul, même si c'est dans un coin avec une couverture comme paravent.
 
-Source : [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC : Moving Together](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf)
+Source : [UNICEF : Activity guide for the Early Childhood Development Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC Reference Centre for Psychosocial Support : Moving Together (2014)](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf)
 
 ## Dans un centre d'accueil ou avec beaucoup d'enfants ensemble
 
@@ -210,7 +201,7 @@ Un espace sûr et encadré pour les enfants leur donne de la sécurité, de la s
 
 **Ce que vous ne faites pas :** forcer les enfants à parler ou à dessiner à propos d'expériences difficiles. Un comportement difficile est souvent une façon de dire que quelque chose est lourd. Certains enfants ont besoin de plus d'aide que le jeu : orientez-les vers les intervenants du centre.
 
-Source : [Guidelines for child friendly spaces in emergencies](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies) · [IFRC et World Vision : Operational guidance for child friendly spaces](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf) · [UNICEF : Activity guide for the ECD Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC : Moving Together](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [UNHCR Emergency Handbook : Child protection](https://emergency.unhcr.org/protection/persons-risk/child-protection)
+Source : [Global Education Cluster, IASC et Child Protection Working Group : Guidelines for child friendly spaces in emergencies (2011)](https://resourcecentre.savethechildren.net/document/guidelines-child-friendly-spaces-emergencies) · [IFRC Reference Centre for Psychosocial Support et World Vision : Operational guidance for child friendly spaces (2018)](https://mhpsshub.org/wp-content/uploads/2018/11/Operational-Guidance-for-Child-friendly-spaces-low-res.pdf) · [UNICEF : Activity guide for the Early Childhood Development Kit](https://www.unicef.org/supply/documents/activity-guide-early-childhood-development-ecd-kit) · [IFRC Reference Centre for Psychosocial Support : Moving Together (2014)](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [UNHCR Emergency Handbook : Child protection](https://emergency.unhcr.org/protection/persons-risk/child-protection)
 
 ## Occupations pour les adolescents
 
@@ -232,4 +223,27 @@ Les adolescents veulent être pris au sérieux. Donnez-leur de vraies tâches et
 - **Travaux manuels.** Tricoter, coudre, réparer des vêtements et des outils, travailler le bois.
 - **Aider les autres.** Encadrer un moment de jeu pour les enfants, lire à voix haute pour des personnes âgées, aider au centre d'accueil. S'entraider donne le sentiment de faire quelque chose qui a du sens.
 
-Source : [Gezond Leven : combien bouger en tant qu'adulte](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten) · [IFRC : Moving Together](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen)
+Source : [Gezond Leven : combien bouger en tant qu'adulte](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten) · [IFRC Reference Centre for Psychosocial Support : Moving Together (2014)](https://mhpsshub.org/wp-content/uploads/2018/02/Moving-Together_English_low.pdf) · [Iedereen Leest : pourquoi faut-il continuer à lire à voix haute ?](https://www.iedereenleest.be/waarom-moeten-we-blijven-voorlezen)
+
+## Combien bouger
+
+| Qui | Recommandation |
+| --- | --- |
+| Tout-petits et enfants de maternelle (1 à 5 ans) | chaque jour au moins 3 heures de mouvement, réparties sur la journée ; pour les enfants de maternelle, dont au moins 60 minutes de façon soutenue ; ne pas rester assis plus d'une heure d'affilée |
+| Enfants et jeunes (6 à 17 ans) | bouger légèrement la plus grande partie de la journée, et en plus en moyenne 60 minutes par jour d'intensité modérée à très élevée ; au moins 3 jours par semaine à intensité très élevée |
+| Adultes | 150 à 300 minutes par semaine d'intensité modérée, ou 75 à 150 minutes d'intensité très élevée ; des exercices musculaires deux fois par semaine ; interrompre la position assise toutes les 20 à 30 minutes |
+
+Aider à la maison, aller chercher de l'eau et marcher comptent aussi comme mouvement. En situation d'urgence, plus n'est pas toujours mieux : veillez à manger et à boire suffisamment, et ne faites pas d'efforts intenses par forte chaleur ou si vous mangez peu.
+
+Source : [Gezond Leven : combien les tout-petits et les enfants de maternelle doivent-ils bouger et dormir](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/hoeveel-bewegen-en-slapen-peuters-en-kleuters-best/hoeveel-bewegen-peuters-en-kleuters-best-en-wat-met-slaap) · [Gezond Leven : combien les enfants et les jeunes doivent-ils bouger](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-kinderen-en-jongeren/hoeveel-bewegen-kinderen-en-jongeren-best-en-wat-met-stilzitten) · [Gezond Leven : combien bouger en tant qu'adulte](https://www.gezondleven.be/themas/beweging-sedentair-gedrag/beweegadvies-volgens-leeftijd/beweegadvies-voor-volwassenen-18-tot-64-jaar/hoeveel-beweeg-je-best-als-volwassene-en-wat-met-stilzitten) · [OMS : Guidelines on physical activity and sedentary behaviour (2020)](https://www.who.int/publications/i/item/9789240015128)
+
+## Ce que vous préparez à l'avance
+
+Rangez dans le kit d'urgence ou dans une boîte fixe une petite réserve qui ne demande pas d'électricité :
+
+- Un jeu de cartes, deux ou trois dés, quelques pions ou boutons.
+- Du papier, un cahier par enfant, des crayons, des crayons de couleur, une gomme et un taille-crayon.
+- Une pelote de ficelle, du papier collant, des ciseaux à bouts ronds, des élastiques.
+- Une balle souple ou une balle faite de chaussettes roulées, et des craies pour dehors.
+- Quelques livres à lire à voix haute, et des chansons écrites de votre main.
+- Pour chaque enfant, un jouet familier ou un doudou, qu'il choisit lui-même.

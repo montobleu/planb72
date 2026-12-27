@@ -7,17 +7,17 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-18 Foot Marches"
-    url: "https://archive.org/details/fm-21-18-foot-marches-1990"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "Rotes Kreuz Flandern: Erste Hilfe, Lektion 7 Hautwunden"
-    url: "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf"
+    url: https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
   - naam: "Vlaamse Codex: Straßenverkehrsordnung (Königlicher Erlass vom 1. Dezember 1975)"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782"
+    url: https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -39,7 +39,7 @@ Zu Fuß kommen Sie fast immer weiter als mit einem Auto, das feststeckt, aber la
 - **Der Langsamste bestimmt das Tempo.** Setzen Sie diese Person an die Spitze.
 - Planen Sie einen Punkt zum Übernachten und einen auf halber Strecke, an dem Sie anhalten können. Kommen Sie vor der Dunkelheit an, mindestens zwei Stunden vor Sonnenuntergang, wenn Sie noch einen Schlafplatz bauen müssen.
 
-Ob Sie besser bleiben oder gehen und was Sie mitnehmen, steht in [Evakuierung](/de/app/gids/evacuatie/). Den Weg ohne Telefon finden Sie mit [Navigation ohne GPS](/de/app/gids/navigatie-zonder-gps/).
+Ob Sie besser bleiben oder gehen und was Sie mitnehmen, steht in [Evakuieren](/de/app/gids/evacuatie/). Den Weg ohne Telefon finden Sie mit [Navigation ohne GPS](/de/app/gids/navigatie-zonder-gps/).
 
 Quelle: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
@@ -82,6 +82,8 @@ Ihre Füße entscheiden, ob Sie ankommen. Sehen Sie sie an, bevor sie wehtun.
 6. **Eine warme oder rote Stelle?** Halten Sie **sofort** an, nicht erst bei der nächsten Pause. Trocknen Sie sie ab und kleben Sie glattes Pflaster oder Sporttape darüber.
 7. **Abends:** waschen, gut trocknen, auch zwischen den Zehen, und barfuß ausruhen. Schlafen Sie in trockenen Socken.
 
+Schuhe reparieren, trocknen und wasserdicht machen: siehe [Kleidung und Schuhe](/de/app/gids/kleding-en-schoenen/).
+
 Füße, die stundenlang nass und kalt sind, können schwer geschädigt werden, auch über dem Gefrierpunkt. Kribbeln, Taubheit und weiße, runzlige Haut sind der Anfang. Trocknen und wärmen Sie sie dann, reiben Sie nicht, und gehen Sie nicht in nassen Socken weiter.
 
 Quelle: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
@@ -91,7 +93,7 @@ Quelle: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foo
 1. Waschen Sie sich die Hände und ziehen Sie Einweghandschuhe an, wenn Sie welche haben.
 2. **Die Blase stört nicht:** Lassen Sie sie heil. Kleben Sie sie ab, damit nichts daran scheuert.
 3. **Die Blase stört oder wird reißen, und sie ist geschlossen:** Reinigen Sie die Haut, stechen Sie sie am unteren Rand mit einer desinfizierten Nadel auf und drücken Sie die Flüssigkeit sanft heraus. Lassen Sie die Haut stehen. Decken Sie sie mit einem Blasenpflaster oder sterilen Verband ab.
-4. **Die Blase ist schon offen:** Versorgen Sie sie wie eine Wunde. Spülen Sie mit sauberem Wasser, tupfen Sie trocken und decken Sie ab. Siehe [Wundversorgung und Infektion](/de/app/eerste-hulp/17-wondverzorging-en-infectie/).
+4. **Die Blase ist schon offen:** Versorgen Sie sie wie eine Wunde. Spülen Sie mit sauberem Wasser, tupfen Sie trocken und decken Sie ab. Siehe [Wundversorgung, Infektion und Tetanus](/de/app/eerste-hulp/17-wondverzorging-en-infectie/).
 5. Beseitigen Sie die Ursache: eine Falte, ein Steinchen, nasse Socken, ein zu lockerer Schnürsenkel.
 
 Stechen Sie nicht selbst bei Menschen mit Diabetes oder geschwächter Abwehr: Fragen Sie einen Arzt. Tun Sie das auch, wenn die Stelle rot, warm, geschwollen oder eitrig wird. Das gilt für Reibungsblasen, nicht für Brand- oder Frostblasen.
@@ -102,7 +104,7 @@ Quelle: [Rotes Kreuz Flandern: Erste Hilfe, Lektion 7 Hautwunden](https://www.ro
 
 - **Trinken Sie, bevor Sie Durst haben,** kleine Mengen: etwa einen halben Liter pro Stunde Gehen, einen Liter bei Hitze und schwerer Anstrengung.
 - **Kontrolle:** Dunkler Urin bedeutet, dass Sie mehr trinken müssen.
-- **Tragen:** 1,5 bis 2 Liter pro Erwachsenem. Planen Sie die Route an Stellen vorbei, wo Sie nachfüllen können. Reinigen Sie Wasser aus Bächen und Teichen, siehe [Wasser](/de/app/gids/water/).
+- **Tragen:** 1,5 bis 2 Liter pro Erwachsenem. Planen Sie die Route an Stellen vorbei, wo Sie nachfüllen können. Reinigen Sie Wasser aus Bächen und Teichen, siehe [Trinkwasser: lagern, finden und aufbereiten](/de/app/gids/water/).
 - **Salz.** Essen Sie beim Trinken etwas Salziges, wenn Sie viel schwitzen. Literweise Wasser ohne Essen kann gefährlich sein.
 - **Essen** Sie stündlich etwas Kleines: Nüsse, Brot, Trockenobst, Kekse.
 - **Hitze:** Gehen Sie vor 10 Uhr und nach 16 Uhr. Rasten Sie dazwischen im Schatten. Siehe [Hitze und Dürre im Freien](/de/app/gids/hitte-en-droogte-buiten/).
@@ -128,9 +130,8 @@ Ein Auto ist für Sie gefährlicher als das meiste, wovor Sie fliehen, besonders
 1. Benutzen Sie in dieser Reihenfolge, was es gibt: Gehweg, Seitenstreifen, Radweg und erst dann die Fahrbahn.
 2. Gehen Sie auf der Fahrbahn **links**, dem Verkehr entgegen, so nah wie möglich am Rand. Sehen Sie in einer Kurve nichts kommen, wechseln Sie vorübergehend auf die Seite, wo man Sie am besten sieht.
 3. Gehen Sie hintereinander.
-4. Eine Gruppe mit einem Leiter darf rechts gehen. Ab fünf Personen mit einem Leiter darf sie auch links gehen, einer hinter dem anderen.
-5. **Überqueren:** im rechten Winkel, auf einem Fußgängerüberweg, wenn einer in etwa 20 m Entfernung liegt. Halten, schauen und hören Sie. Gehen Sie mit der ganzen Gruppe gleichzeitig hinüber, nicht in Grüppchen.
-6. Gehen Sie nie zu Fuß an oder über eine Autobahn oder Bahnlinie. Einen Zug hören Sie zu spät.
+4. **Überqueren:** rechtwinklig zur Straße, an einer Stelle, an der Sie in beide Richtungen weit sehen. Halten Sie an, schauen und hören Sie. Überqueren Sie die Straße mit der ganzen Gruppe gleichzeitig, nicht in einer langen Reihe.
+5. Gehen Sie nie zu Fuß an oder über eine Autobahn oder Bahnstrecke. Einen Zug hören Sie zu spät.
 
 Funktionieren die Ampeln nicht, gehen Sie davon aus, dass niemand anhält.
 

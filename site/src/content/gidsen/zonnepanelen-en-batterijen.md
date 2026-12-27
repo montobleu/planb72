@@ -78,7 +78,7 @@ Watt × uren = wattuur (Wh). Volt × ampère-uur (Ah) = ook wattuur.
 
 Een batterij van 12 V en 100 Ah bevat 1.200 Wh. Van een loodbatterij gebruik je best maar de helft: 600 Wh. Van een lithiumbatterij (LFP) kun je het grootste deel gebruiken.
 
-**Zomer en winter.** Een paneel van 100 W dat op een zomerdag 400 Wh geeft, haalt op een donkere winterdag soms minder dan 50 Wh. December levert ongeveer 2 % van een jaar, juni ongeveer 13 %. Reken in de winter dus op de batterij en laad die vooraf vol.
+**Zomer en winter.** Een paneel van 100 W dat op een zomerdag 400 Wh geeft, haalt op een donkere winterdag soms minder dan 50 Wh. December levert ongeveer 2 % van een jaar, juni ongeveer 13 %. Dat geldt voor vaste dakpanelen. Een los paneel dat je in de winter steil naar het zuiden zet, haalt in december bijna het dubbele aandeel. Reken in de winter dus op de batterij en laad die vooraf vol.
 
 Alles wat verwarmt (waterkoker, kookplaat, elektrische kachel) is te zwaar voor een kleine set.
 
@@ -163,7 +163,7 @@ Bron: [HSE: Using electric storage batteries safely](https://www.hse.gov.uk/PUBN
 
 - **Aanstekeraansluiting:** goed voor telefoons, een radio en kleine laders. De maximale stroom staat in de handleiding en op de zekering.
 - **Kleine omvormer van 12 naar 230 V:** tot ongeveer 150 W via de aansteker. Een zwaardere sluit je rechtstreeks op de batterij aan, met zekering.
-- **Laat de startbatterij niet leeglopen.** Laad liever terwijl je toch rijdt, of laat de motor elk uur een tijd draaien. Doe dat alleen buiten, nooit in een garage: uitlaatgas doodt.
+- **Laat de startbatterij niet leeglopen.** Laad liever terwijl je toch rijdt, en stop als de batterij halfleeg is. Laat je de motor toch even draaien, doe dat dan alleen buiten, nooit in een garage: uitlaatgas doodt.
 - **Elektrische auto met stopcontact (V2L):** een van de beste noodbronnen, vaak goed voor een koelkast, licht en laders gedurende dagen. Verbind toestellen rechtstreeks of met een verlengkabel met de auto. Hou genoeg over om te vertrekken.
 
 Een verbinding tussen de auto en de vaste installatie van je huis is verboden.

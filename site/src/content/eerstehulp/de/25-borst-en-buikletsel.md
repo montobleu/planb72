@@ -1,7 +1,7 @@
 ---
 titel: Brust- und Bauchverletzung, Gegenstand in der Wunde, Amputation und Nasenbluten
 volgorde: 25
-kort: "Drücken Sie auf eine blutende Wunde, aber kleben Sie eine Wunde an der Brust nie luftdicht ab. Lassen Sie einen Gegenstand stecken. Drücken Sie Därme nicht zurück und decken Sie sie feucht ab. Brust: halb sitzend. Bauch: liegend mit angezogenen Knien. Rufen Sie 112 an oder lassen Sie Hilfe holen."
+kort: "Gegenstand stecken lassen. Brustwunde nie luftdicht verkleben. Därme feucht abdecken, nicht zurückdrücken. Brust: halb sitzend. Bauch: Knie anziehen."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -44,10 +44,9 @@ Ein kleines Loch in der Haut kann eine große Verletzung verbergen. Sehen Sie na
 
 - eine Wunde, manchmal mit heraustretenden Därmen;
 - ohne Wunde: starke Schmerzen, ein harter, gespannter Bauch, blaue Flecken, angezogene Beine;
-- Zeichen eines Schocks (siehe Thema 6). Manchmal ist Bewusstlosigkeit das einzige Zeichen.
+- Zeichen eines Schocks (siehe [Schock](/de/app/eerste-hulp/06-shock/)). Manchmal ist Bewusstlosigkeit das einzige Zeichen.
 
 Quelle: [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Bauchwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Innere Blutung im Bauch](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Was tun
 
@@ -83,9 +82,9 @@ Quelle: [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetensc
 
 ### Amputation
 
-1. Stillen Sie zuerst die Blutung: 10 Minuten fest drücken, danach ein Druckverband. Hört sie nicht auf, verwenden Sie ein Tourniquet (siehe Thema 3).
+1. Stillen Sie zuerst die Blutung: 10 Minuten fest drücken, danach ein Druckverband. Hört sie nicht auf, verwenden Sie ein Tourniquet (siehe [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/)).
 2. Hängt der Körperteil noch fest, halten Sie ihn in seiner normalen Stellung und befestigen Sie ihn mit einem Verband.
-3. Ist er ganz abgetrennt, verpacken Sie ihn wie in Thema 3 beschrieben: feuchte Kompresse, geschlossener Beutel, zweiter Beutel mit Eiswasser.
+3. Ist er ganz abgetrennt, verpacken Sie ihn wie in [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/) beschrieben: feuchte Kompresse, geschlossener Beutel, zweiter Beutel mit Eiswasser.
 4. Schreiben Sie Name und Uhrzeit auf den Beutel und geben Sie ihn mit der betroffenen Person mit.
 
 ### Nasenbluten
@@ -98,17 +97,16 @@ Quelle: [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetensc
 
 Quelle: [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Bauchwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Innere Blutung im Bauch](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Schusswunde](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-schotwonde) · [Gezondheid en Wetenschap: Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Nasenbluten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025: First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
-- Kontrollieren Sie jede Minute Bewusstsein und Atmung. Halten Sie die betroffene Person warm (siehe Thema 6).
+- Kontrollieren Sie jede Minute Bewusstsein und Atmung. Halten Sie die betroffene Person warm (siehe [Schock](/de/app/eerste-hulp/06-shock/)).
 - Muss eine Brustwunde für einen langen Transport doch bedeckt werden, verwenden Sie eine lockere Gaze, die Luft durchlässt. Prüfen Sie regelmäßig, dass sie nicht durch Blut verklebt.
 - Wird die Atmung schlechter, nachdem Sie eine Brustwunde bedeckt haben, nehmen Sie den Verband weg.
 - Kann die betroffene Person ihre Sätze nicht mehr beenden oder wird sie grau, verschlechtert sich ihr Zustand: Suchen Sie selbst einen Transport. Transportieren Sie sie bei einer Brustverletzung halb sitzend und bei einer Bauchverletzung liegend.
 - Nach einem harten Schlag auf den Bauch können Beschwerden erst Stunden später auftreten. Lassen Sie die betroffene Person an diesem Tag nicht allein.
+- Kommt kein Rettungswagen und trifft einer der Punkte unter Rufen Sie 112 an, wenn zu, bringen Sie die Person selbst ins Krankenhaus oder zu einem Arzt. Wie das sicher geht: [Eine betroffene Person bewegen](/de/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Innere Blutung im Bauch](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik)
-
 
 ## Rufen Sie 112 an, wenn
 
@@ -117,18 +115,16 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 - Sie eine innere Blutung vermuten oder die betroffene Person Zeichen eines Schocks hat;
 - ein großer Gegenstand in einer Wunde steckt;
 - ein Körperteil ganz oder teilweise abgerissen ist;
-- die betroffene Person nach einem Schlag wässriges Blut aus der Nase verliert und benommen oder verwirrt ist (siehe Thema 9).
+- die betroffene Person nach einem Schlag wässriges Blut aus der Nase verliert und benommen oder verwirrt ist (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)).
 
 Gehen Sie mit Nasenbluten zu einem Arzt, wenn es nach 20 Minuten Zudrücken nicht aufhört, wenn es nach einem Schlag kam, wenn das Blut weiter in den Rachen läuft oder wenn Sie Blutverdünner nehmen und oft bluten.
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Drücken Sie selbst weiter und schicken Sie jemand anderen um Hilfe.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Pneumothorax](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-klaplong) · [Gezondheid en Wetenschap: Bauchwunde](https://www.gezondheidenwetenschap.be/eerste-hulp/buikwonde) · [Gezondheid en Wetenschap: Innere Blutung im Bauch](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [Gezondheid en Wetenschap: Amputation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-amputatie) · [Gezondheid en Wetenschap: Nasenbluten](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-een-bloedneus) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

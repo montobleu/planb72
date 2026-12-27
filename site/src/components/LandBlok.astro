@@ -1,0 +1,89 @@
+---
+// Eén stuk landinfo van één land: noodnummers, kanalen, nucleaire planning, advies over schuilen.
+// België staat zo in de pagina's zelf; de andere landen komen uit /app/landinfo/<land>/ (Landdeel.astro
+// en lib/landinfo.ts), zodat een pagina klein blijft met bijna zestig landen.
+import { landVoor } from '../lib/data';
+import { APP } from '../i18n/app';
+import type { Taal } from '../i18n/talen';
+import type { Deel } from '../lib/landinfo';
+interface Props { taal: Taal; code: string; deel: Deel }
+const { taal, code, deel } = Astro.props;
+const land = landVoor(taal, code);
+const t = APP[taal];
+const tl = t.landen;
+const l = (x: { lang: string }) => (x.lang !== taal ? x.lang : undefined);
+const nummers = land.noodnummers.filter((n) => n.dringend === (deel === 'nummers-dringend'));
+const tel = (n: string) => `tel:${n.replace(/[\s-]/g, '')}`;
+// De radio eerst: die werkt nog op batterijen als stroom, gsm en internet uitvallen.
+// De index blijft die uit de landinfo, zodat bewaarde vinkjes op hun plaats blijven.
+const kanalen = land.kanalen.map((k, i) => ({ k, i })).sort((a, b) => Number(b.k.radio) - Number(a.k.radio));
+const n = land.nucleair;
+// Per land de eigen planning: dezelfde centrale kan in twee landen andere zones hebben.
+const planning = { naam: land.naam, code: code.toUpperCase(), uitbreiding: n.uitbreidingszone_km, sites: n.sites };
+const km = (x: number | null) => (x === null ? '—' : `${x} km`);
+const netwerk = land.schuilen.officieel_netwerk;
+---
+{(deel === 'nummers-dringend' || deel === 'nummers-overig') && (
+  <section data-land={code}>
+    {deel === 'nummers-dringend' && <h2>{land.naam}</h2>}
+    <div class="nummers">
+      {nummers.map((x) => (
+        <div class:list={['nummer', { dringend: x.dringend }]}>
+          <a class="tel" href={tel(x.nummer)}>{x.nummer}</a>
+          <div><span lang={l(x.wat)}>{x.wat.tekst}</span></div>
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+{deel === 'info' && (
+  <section data-land={code}>
+    <h2>{land.naam}</h2>
+    <h3>{t.info.voorbereiding}</h3>
+    <ul class="vinklijst" data-lijst={code === 'be' ? 'info-voorbereiden' : `info-voorbereiden-${code}`}>
+      {kanalen.map(({ k, i }) => (
+        <li><input type="checkbox" id={`k-${code}-${i}`} /><label for={`k-${code}-${i}`} lang={l(k.voorbereiden)}>{k.voorbereiden.tekst}</label></li>
+      ))}
+    </ul>
+    <h3>{t.info.kanalen}</h3>
+    {kanalen.map(({ k }) => (
+      <div class="kaart-blok">
+        <h4 style="margin:0 0 .3rem">{k.naam} <span class="label" lang={l(k.soort)}>{k.soort.tekst}</span></h4>
+        <p lang={l(k.wat)}>{k.wat.tekst}</p>
+        <p class="klein">{k.url && <a href={k.url}>{k.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a>}</p>
+      </div>
+    ))}
+    {code === 'be' && <div class="melding" set:html={t.info.echtheid} />}
+  </section>
+)}
+{deel === 'nucleair-advies' && (
+  <div class="melding waarschuwing" data-land={code}>
+    <strong>{tl.advies(land.naam)}</strong> <span lang={l(n.kernboodschap)}>{n.kernboodschap.tekst}</span>
+  </div>
+)}
+{deel === 'nucleair-planning' && (
+  <section data-land={code} data-planning={JSON.stringify(planning)}>
+    <h3>{tl.planning(land.naam)}</h3>
+    {n.sites.length > 0 && (
+      <div class="tabel-wrap">
+        <table>
+          <thead><tr>{t.nucleair.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
+          <tbody>
+            {n.sites.map((s) => (
+              <tr><td>{s.naam}{s.land.toLowerCase() !== code && <span class="klein"> ({s.land})</span>}</td><td>{s.soort}</td><td>{km(s.schuilen_km)}</td><td>{km(s.jodium_km)}</td><td>{km(s.evacuatie_km)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+    <p lang={l(n.opmerking)}>{n.opmerking.tekst}</p>
+  </section>
+)}
+{deel === 'schuilen-advies' && (
+  <div class="melding waarschuwing" data-land={code}>
+    <strong>{land.naam}:</strong> <span lang={l(land.schuilen.advies)}>{land.schuilen.advies.tekst}</span>
+  </div>
+)}
+{deel === 'schuilen-netwerk' && (
+  <span data-land={code}>{land.naam}: {netwerk ? tl.netwerk.ja : netwerk === false ? tl.netwerk.nee : tl.netwerk.onbekend}</span>
+)}

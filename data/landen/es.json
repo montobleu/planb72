@@ -1,0 +1,176 @@
+{
+  "code": "ES",
+  "naam": {
+    "nl": "Spanje",
+    "fr": "Espagne",
+    "de": "Spanien",
+    "en": "Spain"
+  },
+  "talen": [
+    "es",
+    "ca",
+    "eu",
+    "gl"
+  ],
+  "bbox": [
+    -9.3,
+    35.17,
+    4.34,
+    43.8
+  ],
+  "centrum": [
+    -3.7,
+    40.4
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer voor alle nood. Gratis, werkt ook zonder simkaart.",
+      "dringend": true,
+      "bron": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/numeros-urgencia"
+    },
+    {
+      "nummer": "091",
+      "wat": "Nationale politie (Policía Nacional)",
+      "dringend": true,
+      "bron": "https://www.interior.gob.es/opencms/es/contacta-con-nosotros/"
+    },
+    {
+      "nummer": "062",
+      "wat": "Guardia Civil, dag en nacht",
+      "dringend": true,
+      "bron": "https://web.guardiacivil.es/es/colaboracion/"
+    },
+    {
+      "nummer": "91 562 04 20",
+      "wat": "Vergiftiging: toxicologische informatiedienst, 24 uur per dag",
+      "dringend": true,
+      "bron": "https://www.mjusticia.gob.es/es/institucional/organismos/instituto-nacional/servicios/servicio-informacion/servicio-informacion1"
+    },
+    {
+      "nummer": "024",
+      "wat": "Gedachten aan zelfdoding: gratis lijn, 24 uur per dag. Bij acuut gevaar 112.",
+      "dringend": false,
+      "bron": "https://www.sanidad.gob.es/linea024/home.htm"
+    },
+    {
+      "nummer": "900 20 20 10",
+      "wat": "Kinderen en jongeren: gratis hulplijn ANAR",
+      "dringend": false,
+      "bron": "https://www.anar.org/que-hacemos/telefono-chat-anar/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "ES-Alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing van de civiele bescherming die automatisch op alle gsm’s in het getroffen gebied komt. Inschrijven hoeft niet. Werkt alleen met mobiel bereik.",
+      "voorbereiden": "Zet noodmeldingen aan op je telefoon en hou hem opgeladen.",
+      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/",
+      "bron": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/"
+    },
+    {
+      "naam": "Radio",
+      "soort": "radio en tv",
+      "wat": "Bij een nucleaire noodsituatie komt de officiële informatie via de radiozenders. Luister aandachtig en volg de aanwijzingen.",
+      "voorbereiden": "Hou een radio op batterijen en reservebatterijen klaar. Weet welke zender je in jouw streek ontvangt.",
+      "url": null,
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+    },
+    {
+      "naam": "Protección Civil",
+      "soort": "officiële website",
+      "wat": "Site van de nationale civiele bescherming met waarschuwingen en advies per risico.",
+      "voorbereiden": "Maak nu je gezinsplan en noteer ontmoetingsplaats en nummers op papier.",
+      "url": "https://www.proteccioncivil.es",
+      "bron": "https://www.proteccioncivil.es"
+    },
+    {
+      "naam": "Luidsprekers bij kerncentrales",
+      "soort": "signaal",
+      "wat": "Binnen 10 km van een kerncentrale geven luidsprekers de te nemen maatregelen door aan de inwoners.",
+      "voorbereiden": "Woon je binnen 10 km: ga bij een omroep naar binnen en zet de radio aan.",
+      "url": null,
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Luister naar de radio en volg de autoriteiten. Blijf binnen: sluit deuren, ramen en openingen, dek kieren af met vochtige doeken en zet ventilatie en airco uit. Neem kaliumjodide alleen als de gezondheidsdiensten het zeggen. Bij evacuatie: neem documenten en medicijnen mee en sluit water en gas af.",
+    "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear",
+    "uitbreidingszone_km": null,
+    "opmerking": "Het nationale nucleaire noodplan (PLABEN) legt rond elke kerncentrale zone I vast, een cirkel van 10 km voor dringende maatregelen (schuilen, jodium, evacuatie), en zone II van 10 tot 30 km voor maatregelen op langere termijn. Geen buitenlandse kerncentrale ligt binnen 100 km van de grens. De centrale van Santa María de Garoña (Burgos) is buiten bedrijf en staat niet in de lijst.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27)",
+    "sites": [
+      {
+        "id": "almaraz",
+        "naam": "Almaraz",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 39.8074,
+        "lon": -5.6956,
+        "schuilen_km": 10,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "trillo",
+        "naam": "Trillo",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 40.7002,
+        "lon": -2.6234,
+        "schuilen_km": 10,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "cofrentes",
+        "naam": "Cofrentes",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 39.2146,
+        "lon": -1.0529,
+        "schuilen_km": 10,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "ascó",
+        "naam": "Ascó",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 41.2018,
+        "lon": 0.5663,
+        "schuilen_km": 10,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "vandellós",
+        "naam": "Vandellós II",
+        "soort": "Kerncentrale",
+        "land": "ES",
+        "lat": 40.9507,
+        "lon": 0.8654,
+        "schuilen_km": 10,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      }
+    ],
+    "zones_bron": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-13061"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilkelders in Spanje. Schuilen doe je thuis of in een gesloten gebouw: deuren en ramen dicht, ventilatie uit, radio aan. Werkt bellen niet, ga dan als het kan naar een post van politie, Guardia Civil of brandweer.",
+    "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Protección Civil vraagt een noodpakket voor 72 uur met flessenwater, zonder hoeveelheid per persoon",
+    "water_status": "hoeveelheid water niet genoemd",
+    "advies_uren": 72,
+    "advies_bron": "https://ficheros.proteccioncivil.es/unidadesFormativas/Plan_Familiar_Emergencias_Creacion_propia_UnidadPsicologiaDGPCYE.pdf"
+  }
+}

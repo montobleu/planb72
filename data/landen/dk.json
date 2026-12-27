@@ -1,0 +1,129 @@
+{
+  "code": "DK",
+  "naam": {
+    "nl": "Denemarken",
+    "fr": "Danemark",
+    "de": "Dänemark",
+    "en": "Denmark"
+  },
+  "talen": [
+    "da"
+  ],
+  "bbox": [
+    8.0,
+    54.5,
+    15.2,
+    57.8
+  ],
+  "centrum": [
+    10.0,
+    56.0
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Levensgevaar: ambulance, brandweer, politie",
+      "dringend": true,
+      "bron": "https://lifeindenmark.borger.dk/healthcare/emergencies"
+    },
+    {
+      "nummer": "114",
+      "wat": "Politie, niet dringend",
+      "dringend": false,
+      "bron": "https://lifeindenmark.borger.dk/healthcare/emergencies"
+    },
+    {
+      "nummer": "1813",
+      "wat": "Medische hulplijn bij plotselinge ziekte of letsel (alleen Hoofdstadregio Kopenhagen)",
+      "dringend": false,
+      "bron": "https://student.dtu.dk/en/help-and-guidance/emergency"
+    },
+    {
+      "nummer": "82 12 12 12",
+      "wat": "Giftlinjen: vergiftiging",
+      "dringend": false,
+      "bron": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/forgiftninger/giftige-svampe/"
+    },
+    {
+      "nummer": "70 201 201",
+      "wat": "Livslinien: bij zelfmoordgedachten, elke dag van 9 tot 5 uur",
+      "dringend": false,
+      "bron": "https://www.livslinien.dk/"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "BørneTelefonen: voor kinderen en jongeren, ook per sms",
+      "dringend": false,
+      "bron": "https://www.kk.dk/borger/udsatte-boern-og-unge/er-du-under-18-aar/der-er-ogsaa-andre-der-kan-hjaelpe-dig"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Waarschuwingssirenes",
+      "soort": "signaal",
+      "wat": "Toon die snel stijgt en traag daalt, 4 keer, 45 seconden: ga binnen en zet DR of TV 2 op. Snel dalende tonen van 1 seconde, 45 seconden: luchtalarm, zoek meteen dekking. Lange toon van 45 seconden: gevaar voorbij.",
+      "voorbereiden": "Leer de signalen. Test op de eerste woensdag van mei om 12 uur.",
+      "url": "https://www.brs.dk/en/sirenen/about-public-warnings/",
+      "bron": "https://www.brs.dk/en/what-you-can-do/in-case-of-an-emergency/public-warnings-in-case-of-emergencies/"
+    },
+    {
+      "naam": "S!RENEN",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing via cell broadcast op je telefoon in het gevarengebied, in het Deens en Engels, met een eigen geluid. Ook zonder Deense simkaart.",
+      "voorbereiden": "Geen app nodig. Houd je telefoonsoftware bijgewerkt.",
+      "url": "https://www.brs.dk/en/sirenen/",
+      "bron": "https://www.brs.dk/en/sirenen/"
+    },
+    {
+      "naam": "DR (radio en tv)",
+      "soort": "radio en tv",
+      "wat": "Vallen andere systemen uit, dan zendt DR de noodberichten van de overheid uit.",
+      "voorbereiden": "Houd een FM-radio klaar op batterijen, slinger of zon, of gebruik de autoradio.",
+      "url": "https://www.brs.dk/en/prepared",
+      "bron": "https://www.brs.dk/en/prepared"
+    },
+    {
+      "naam": "Forberedt på kriser (brs.dk)",
+      "soort": "officiële website",
+      "wat": "Advies om je 3 dagen zelf te redden: water, eten, medicijnen, radio.",
+      "voorbereiden": "Druk de checklist af en bewaar ze thuis.",
+      "url": "https://www.brs.dk/en/prepared",
+      "bron": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/krisekommunikation/2024/-prepared_for_crises_checklist-.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Blijf binnen, sluit ramen en deuren en zet de ventilatie uit. Volg de overheid via DR. Na de radioactieve wolk kunnen gewassen besmet zijn: volg de voedselbeperkingen.",
+    "bron": "https://www.brs.dk/da/borger/var-klar-nar-krisen-rammer/forbereddig/nukleare-handelser/",
+    "uitbreidingszone_km": null,
+    "opmerking": "Denemarken heeft geen kerncentrales. Ringhals in Zweden ligt op minder dan 100 km van Deens grondgebied (Kattegat). Er zijn geen vaste zones in km bekend. Jodiumtabletten in huis worden aangeraden voor wie jonger is dan 40, zwangeren en wie borstvoeding geeft.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026): terrein van de centrale",
+    "sites": [
+      {
+        "id": "ringhals",
+        "naam": "Ringhals",
+        "soort": "Kerncentrale",
+        "land": "SE",
+        "lat": 57.2614,
+        "lon": 12.1106,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.brs.dk/da/borger/var-klar-nar-krisen-rammer/forbereddig/nukleare-handelser/"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Er zijn openbare beschermingsruimten en \"sikringsrum\" in gebouwen (voor wie daar woont of werkt), met ongeveer 3,4 miljoen plaatsen die klaargemaakt kunnen worden. Ook ondergrondse parkings en tunnels geven enige bescherming. Vraag de gemeente of brandweer waar ze zijn. Bij de sirene: ga binnen.",
+    "bron": "https://www.borger.dk/politi-retsvaesen-forsvar/forsvar-og-beredskab/beskyttelsesrum-og-sikringsrum"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "3 liter water per persoon per dag om te drinken en eten klaar te maken: 9 liter voor 3 dagen",
+    "water_status": "Officieel advies: drie dagen zelf rondkomen",
+    "advies_uren": 72,
+    "advies_bron": "https://www.brs.dk/en/prepared"
+  }
+}

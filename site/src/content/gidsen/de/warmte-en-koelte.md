@@ -2,287 +2,323 @@
 titel: "Warm bleiben ohne Heizung, kühl bleiben ohne Strom"
 module: warmte
 volgorde: 1
-kort: "Wie Sie bei Kälte ohne Heizung warm bleiben (ein Raum, Kleidung in Schichten, warm schlafen), wie Sie sicher heizen ohne Kohlenmonoxidvergiftung und wie Sie bei Hitze kühl bleiben, wenn es keinen Strom gibt."
+kort: "Kohlenmonoxid erkennen und vermeiden, einen Raum warm halten, ein Nest oder Zelt drinnen, warm schlafen, sicher heizen mit dem, was Sie haben, wann Sie besser gehen und wie Sie bei Hitze ohne Strom kühl bleiben."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationales Krisenzentrum: Kältewelle"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
-  - naam: "Nationales Krisenzentrum: Hitzewelle"
-    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze"
-  - naam: "Nationales Krisenzentrum: Störung der Erdgasversorgung"
-    url: "https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung"
-  - naam: "Nationales Krisenzentrum: OFF ON, Tipps bei Stromknappheit"
-    url: "https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf"
-  - naam: "Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
-  - naam: "Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause"
-    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause"
+  - naam: "Krisinformation.se (MCF): heating during a crisis"
+    url: "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/"
   - naam: "Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen"
     url: "https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf"
-  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "HealthyChildren.org (AAP): warm when the power goes out"
+    url: "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx"
   - naam: "BBK: Vorsorge und Handeln bei Stromausfall"
     url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html"
-  - naam: "BBK: Stromausfall, Vorsorge und Selbsthilfe"
-    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17"
+  - naam: "Nationales Krisenzentrum: Kältewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0"
+  - naam: "Energimyndigheten: Wärme in der Wohnung bei Stromausfall"
+    url: "https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b"
+  - naam: "Energimyndigheten: Wärme im Haus bei Stromausfall"
+    url: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049"
+  - naam: "National Weather Service: during a winter storm"
+    url: "https://www.weather.gov/safety/winter-during"
+  - naam: "CDC: what to do to protect yourself during a power outage"
+    url: "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+  - naam: "CDC: stay safe during and after a winter storm"
+    url: "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html"
+  - naam: "Ready.gov: Winter Weather"
+    url: "https://www.ready.gov/winter-weather"
+  - naam: "Somerset Council: hot water bottle safety"
+    url: "https://somerset.gov.uk/news/now-its-getting-colder-have-you-dug-out-your-hot-water-bottle-here-are-a-few-things-to-remember"
+  - naam: "NHS Greater Glasgow and Clyde: hot water bottles"
+    url: "https://www.nhsggc.scot/?p=83335"
+  - naam: "CDC: winter weather, prevention"
+    url: "https://www.cdc.gov/winter-weather/prevention/index.html"
+  - naam: "U.S. Fire Administration: fireplace and wood stove safety"
+    url: "https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf"
+  - naam: "Speel niet met vuur: CO"
+    url: "https://speelnietmetvuur.be/co/"
+  - naam: "U.S. Fire Administration: heating fire safety"
+    url: "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+  - naam: "BBK: Vorsorgen für Krisen und Katastrophen"
+    url: "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  - naam: "CDC: carbon monoxide poisoning"
+    url: "https://www.cdc.gov/carbon-monoxide/about/index.html"
+  - naam: "EPA Burn Wise: best wood-burning practices"
+    url: "https://www.epa.gov/burnwise/best-wood-burning-practices"
+  - naam: "KMI: CO, ein schleichender Mörder im Haus"
+    url: "https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/co-een-sluipende-moordenaar-in-huis"
+  - naam: "Speel niet met vuur: Schouwbrand"
+    url: "https://speelnietmetvuur.be/schouwbrand/"
+  - naam: "Belgisches Giftnotrufzentrum: Kohlenmonoxid im Detail"
+    url: "https://www.antigifcentrum.be/koolstofmonoxide"
+  - naam: "be.brussels: Kohlenmonoxid (CO)"
+    url: "https://be.brussels/nl/veiligheid-preventie/brandpreventie-en-veiligheidsadvies/gebouw-woning-en-infrastructuren/veilig-huis/co"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei CO-Vergiftung"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging"
+  - naam: "112.be: Häufig gestellte Fragen"
+    url: "https://112.be/de/haeufig-gestellte-fragen"
+  - naam: "Netwerk Brandweer: CO-Vorbeugung zu Hause"
+    url: "https://assets.antwerpen.be/srv/assets/api/download/1a37d4f1-ad0e-4578-ab2a-b8266b3e35c6/COfolder_online.pdf"
+  - naam: "CDC: Preventing Frostbite"
+    url: "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+  - naam: "WHO: heat and health"
+    url: "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health"
+  - naam: "Nationales Krisenzentrum: Hitzewelle"
+    url: "https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze"
+  - naam: "Ready.gov: Extreme Heat"
+    url: "https://www.ready.gov/heat"
+  - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Hitzschlag"
+    url: "https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte"
+  - naam: "Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause"
+    url: "https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause"
   - naam: "MCF (Schweden): In case of crisis or war"
     url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Denk vooruit: Informationsheft Bereid je voor op een noodsituatie"
     url: "https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf"
-  - naam: "Ready.gov: Winter Weather"
-    url: "https://www.ready.gov/winter-weather"
-  - naam: "Ready.gov: Extreme Heat"
-    url: "https://www.ready.gov/heat"
-  - naam: "Ready.gov: Power Outages"
-    url: "https://www.ready.gov/power-outages"
-  - naam: "Ready.gov: People with Disabilities"
-    url: "https://www.ready.gov/disability"
-  - naam: "FÖD Wirtschaft: Häufig gestellte Fragen von Haushalten zur Stromknappheit"
-    url: "https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door"
-  - naam: "Rotes Kreuz Flandern: Strom- und Kommunikationsausfall"
-    url: "https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/"
-  - naam: "112.be: Häufig gestellte Fragen"
-    url: "https://112.be/de/haeufig-gestellte-fragen"
-  - naam: "ERC Guidelines 2021: First aid"
-    url: "https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf"
-  - naam: "IFRC: International First Aid, Resuscitation and Education Guidelines 2020"
-    url: "https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf"
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
-Fällt der Strom aus, fällt oft auch die Heizung aus: Heizkessel und Umwälzpumpen brauchen Strom. Im Winter kühlen die Räume dann schnell aus. Im Sommer funktionieren Ventilatoren und Klimaanlage nicht. Dieser Leitfaden behandelt beide Situationen.
+**Sofort nach draußen**, wenn der CO-Melder anschlägt oder wenn jemand bei einem Ofen, Kocher oder Motor Kopfschmerzen bekommt, schwindlig oder benommen wird oder Übelkeit spürt. Alle gehen mit, auch die Tiere. Lesen Sie dann [CO und was Sie tun](#co-und-was-sie-tun).
 
-Quelle: [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+**Ist es kalt und steht die Heizung still, tun Sie zuerst dies:**
 
-## Kälte: was Sie vorab ins Haus holen
+1. Wählen Sie einen einzigen Raum zum Leben und schließen Sie alle anderen Türen.
+2. Ziehen Sie schon jetzt mehrere Schichten, eine Mütze und warme Socken an. Warten Sie nicht, bis Ihnen kalt ist.
+3. Hängen Sie Decken vor die Fenster und legen Sie Teppiche auf den Boden.
+4. Bringen Sie Matratzen, Decken und Essen in diesen Raum.
+5. Holen Sie keinen Grill, Terrassenheizer oder Gas-Campingkocher ins Haus, um zu heizen, und benutzen Sie Herd und Backofen nicht als Heizung. Sie erzeugen Kohlenmonoxid (CO), und das riechen oder sehen Sie nicht.
+6. Schalten Sie elektrische Heizöfen, Kochplatten und Bügeleisen aus. Sonst springen sie ohne Aufsicht an, wenn der Strom zurückkommt.
 
-- Decken, Schlafsäcke und Isomatten.
-- Warme Kleidung: Wollkleidung, dicke Socken, Mützen, Handschuhe und Schals.
-- Kerzen, Teelichter, Streichhölzer und Anzündwürfel.
-- Einen Feuerlöscher.
-- Rauchmelder und einen CO-Melder.
-- Bei einem Ofen oder Kamin: einen Vorrat an Kohle, Briketts oder Holz.
-- Eine Wärmequelle, die ohne Strom funktioniert und für Innenräume zugelassen ist, mit Brennstoff.
+Quelle: [Krisinformation.se (MCF): heating during a crisis](https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [HealthyChildren.org (AAP): warm when the power goes out](https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0)
 
-Lassen Sie von einer Fachkraft prüfen, ob in Ihrer Wohnung eine alternative Wärmequelle aufgestellt werden kann. Dämmen Sie das Haus mit Dichtungsstreifen und Fugen ab, und lernen Sie, wie Sie das Einfrieren von Leitungen verhindern.
+## Einen Raum einrichten
 
-Quelle: [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather)
+**Wählen Sie den Raum, der am längsten warm bleibt.** Klein, mit wenig Außenwänden und Fenstern, und am besten neben oder über einem Raum, den die Nachbarn heizen. Gibt es einen Ofen mit Schornstein, ist das der richtige Raum. Ohne Ofen ist ein Raum nach Süden gut: Tagsüber kommt Sonnenwärme herein.
 
-## Das Haus warm halten: die Möglichkeiten
+1. **Fenster.** Hängen Sie nachts Decken, dicke Vorhänge oder eine Bettdecke vor das Glas, mit möglichst wenig Ritzen. Nehmen Sie sie weg, sobald die Sonne hereinscheint.
+2. **Türen.** Legen Sie ein aufgerolltes Handtuch unter die Tür. Hängen Sie eine Decke vor eine Türöffnung ohne Tür.
+3. **Boden.** Legen Sie Teppiche, Matten, Karton oder Matratzen auf den Boden. Sitzen oder schlafen Sie nie direkt auf einem kalten Boden.
+4. **Menschen.** Bleiben Sie zusammen in diesem Raum. Jeder Körper gibt Wärme ab.
+5. **Lüften.** Öffnen Sie einmal pro Tag die Fenster 10 Minuten weit und schließen Sie sie wieder. Wände und Möbel bleiben dann warm. Ein Fenster, das den ganzen Tag einen Spalt offen steht, kühlt den Raum aus.
 
-**1. Wärme drinnen halten**
+**Ausnahme: Im Raum brennt etwas.** Bei einem Ofen, einem Kocher oder Kerzen dichten Sie die Ritzen nicht ab und lassen Sie jedes Lüftungsgitter offen. Feuer braucht frische Luft. Ohne diese Luft entsteht CO.
 
-- Schließen Sie Fenster und Türen.
-- Schließen Sie die Räume, die Sie nicht oder selten nutzen.
-- Hängen Sie Decken vor die Fenster und legen Sie Teppiche auf den Boden.
+Quelle: [Energimyndigheten: Wärme in der Wohnung bei Stromausfall](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Krisinformation.se (MCF): heating during a crisis](https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/heating-during-a-crisis/) · [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-**2. In einem Raum leben**
+## Ein Nest oder Zelt im Raum
 
-- Bleiben Sie möglichst in einem Raum und halten Sie die Türen geschlossen, damit die Wärme nicht entweicht.
-- Kommen Sie mit mehreren Personen zusammen, um Licht und Wärme zu teilen. Vereinbaren Sie vorab mit Ihren Nachbarn, bei wem Sie unterkommen können und welche Dinge Sie teilen.
+In einem kleinen Raum bleibt Ihre Körperwärme hängen. Das hilft mehr, als einen größeren Raum heizen zu wollen.
 
-Wählen Sie einen Raum, den Sie lüften können: Auch in einem einzigen Raum bleibt regelmäßiges Lüften nötig (siehe unten).
+**Mit einem Zelt.** Stellen Sie ein Campingzelt im Raum auf, ohne Heringe. Legen Sie Matten oder eine Matratze hinein, darauf Decken.
 
-**3. Den Körper warm halten statt des Raums**
+**Ohne Zelt.** Stellen Sie den Tisch an eine Innenwand, oder stellen Sie Stühle und das Sofa in ein Viereck. Hängen Sie Decken darüber, bis auf den Boden. Legen Sie eine Matratze hinein. Lassen Sie unten auf einer Seite eine Öffnung für frische Luft.
 
-- Mit mehreren Schichten warmer Kleidung, Decken und Schlafsäcken können Sie den Ausfall eine Zeit lang überbrücken.
+Kriechen Sie zusammen hinein, um zu schlafen, zu lesen oder zu ruhen. Lassen Sie in oder neben einem Zelt oder Nest nie eine Kerze, einen Kocher oder einen Ofen brennen: Der Stoff fängt Feuer und CO sammelt sich schnell an. Nehmen Sie eine Taschenlampe.
 
-**4. Eine andere Wärmequelle**
+Quelle: [Energimyndigheten: Wärme in der Wohnung bei Stromausfall](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
 
-- Vermeiden Sie mobile Verbrennungsgeräte so weit wie möglich. Verwenden Sie dennoch einen Gasheizer, einen Ethanolkamin oder einen Petroleumofen, der ohne Strom funktioniert, dann nur ein für Innenräume zugelassenes Gerät, und halten Sie sich an die Regeln für sicheres Heizen weiter unten.
-- Bei Gasgeräten: Achten Sie darauf, dass sie eine Sauerstoffmangelsicherung und eine Zündsicherung haben.
-- Ein Holzofen oder Kamin, mit einem Brennstoffvorrat.
+## Tagsüber warm bleiben
 
-**5. An einen warmen Ort gehen**
+- **Ziehen Sie sich in lockeren Schichten an**: eine dünne Schicht, darüber Wolle oder Fleece, draußen eine winddichte Schicht. Mit Mütze, Schal, Fäustlingen und trockenen Socken verlieren Sie viel weniger Wärme.
+- **Bleiben Sie trocken.** Ziehen Sie nasse oder verschwitzte Kleidung sofort aus. Legen Sie eine Schicht ab, bevor Sie arbeiten, und ziehen Sie sie danach wieder an.
+- **Essen und trinken Sie regelmäßig.** Ihr Körper macht aus Essen Wärme. Nehmen Sie warme Suppe, Brühe oder süße Getränke, wenn Sie sicher kochen können: siehe [Kochen ohne Strom](/de/app/gids/koken-zonder-stroom/).
+- **Trinken Sie keinen Alkohol, um warm zu werden.** Sie verlieren dadurch gerade Wärme.
+- **Bewegen Sie sich jede Stunde einige Minuten**, ohne zu schwitzen. Sitzen Sie auf einem Kissen oder einer Decke und legen Sie auch eine Decke über die Beine.
+- **Teilen Sie die Arbeit draußen ein.** Schnee räumen oder Holz holen in der Kälte ist schwer für das Herz. Machen Sie Pausen und gehen Sie nicht allein.
 
-- Ist die Kälte extrem, gehen Sie zu einem Ort in der Gemeinde mit Strom und erkundigen Sie sich, welche warmen Orte geöffnet sind.
-- Bürgermeister und Gouverneure haben für eine Lastabschaltung Notmaßnahmen vorbereitet, etwa eine Informations- und Anlaufstelle. Fragen Sie vorab bei Ihrer Gemeinde nach, was sie vorsieht. Während der Unterbrechung: Hören Sie ein Batterieradio oder das Autoradio und bitten Sie in Ihrer Nachbarschaft um Hilfe.
+Kleidung herstellen, flicken und trocknen steht in [Kleidung und Schuhe](/de/app/gids/kleding-en-schoenen/).
 
-**Was nicht**
-
-- Heizen Sie Ihre Wohnung nicht mit einem Gasherd oder Backofen. Das erhöht das Risiko einer CO-Vergiftung, eines Brandes und von Verbrennungen.
-- Holen Sie keinen Grill ins Haus, um zu heizen.
-- Verwenden Sie einen Generator nur im Freien. Siehe den Leitfaden zu Licht und Energie.
-
-Quelle: [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Denk vooruit: Informationsheft](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages) · [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Rotes Kreuz Flandern: Strom- und Kommunikationsausfall](https://www.rodekruis.be/wat-doen-we/hulp-in-vlaanderen/goed-voorbereid/stroom-en-communicatie-uitval/) · [FÖD Wirtschaft: Fragen von Haushalten zur Stromknappheit](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Lüften, auch wenn es kalt ist
-
-Es scheint widersprüchlich, ist aber nötig.
-
-- Lüften Sie Ihre Wohnung jeden Tag 10 Minuten. Öffnen Sie die Fenster weit und schließen Sie sie danach wieder, damit das Haus nicht auskühlt.
-- Brennen Kerzen, lüften Sie häufiger, um den Sauerstoff zu erneuern.
-- Verwenden Sie eine andere Wärmequelle, öffnen Sie ein Fenster für Atemluft.
-
-Quelle: [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [BBK: Vorsorge und Handeln bei Stromausfall](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Stromausfall/stromausfall_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
-
-## Kleidung in Schichten
-
-- Ziehen Sie mehrere Schichten an und bedecken Sie Ihren ganzen Körper: Wollkleidung, dicke Socken, Handschuhe, einen Schal und eine Mütze.
-- Müssen Sie nach draußen: Begrenzen Sie Ihre Zeit im Freien und tragen Sie Schichten warmer Kleidung. Achten Sie auf Anzeichen von Erfrierungen und Unterkühlung.
-- Vermeiden Sie Überanstrengung beim Schneeschaufeln und beim Gehen im Schnee, um das Risiko eines Herzinfarkts zu verringern.
-
-Quelle: [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather)
+Quelle: [National Weather Service: during a winter storm](https://www.weather.gov/safety/winter-during) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather)
 
 ## Warm schlafen
 
-- Schlafsäcke, Decken und Isomatten.
-- Löschen Sie Wärmequellen und Kerzen, bevor Sie schlafen gehen.
-- Verwenden Sie mobile Verbrennungsgeräte nie in einem Schlafzimmer.
-- Bringen Sie CO-Melder auf jeder Etage an, an zentralen Stellen, mit Ersatzbatterie.
+1. **Dämmen Sie zuerst nach unten.** Legen Sie eine Matratze, Matten, Kissen oder Karton unter sich. Ohne Schicht unter sich verlieren Sie Wärme an den Boden, egal wie viele Decken Sie haben.
+2. **Schlafen Sie zusammen**, dicht aneinander, mit allen Decken über sich.
+3. **Gehen Sie trocken ins Bett**: trockene Socken, eine Mütze und eine trockene Schicht Kleidung, die Sie tagsüber nicht getragen haben.
+4. **Essen Sie etwas, bevor Sie schlafen gehen.**
+5. **Wärmen Sie das Bett** mit einer Wärmflasche vor.
+6. **Löschen Sie jede Flamme**, bevor Sie schlafen gehen: Kerzen, Gas- und Petroleumöfen. Haben Sie einen Holzofen mit gutem Schornstein, lassen Sie auch ihn ausgehen.
 
-Quelle: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Nationales Krisenzentrum: OFF ON](https://krisenzentrum.be/sites/default/files/documents/files/OffOn-triptyque-D.pdf) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+**Die Wärmflasche**
 
-## Sicher heizen und Kohlenmonoxid (CO)
+- Lassen Sie gekochtes Wasser zuerst einige Minuten abkühlen. Füllen Sie die Wärmflasche nie mit kochendem Wasser.
+- Füllen Sie sie zu zwei Dritteln, drücken Sie die Luft heraus und drehen Sie den Verschluss gut zu. Halten Sie sie kopfüber, um zu sehen, ob sie leckt.
+- Wickeln Sie eine Hülle, ein Handtuch oder einen Pullover darum. Legen Sie sie nie auf die nackte Haut und legen oder setzen Sie sich nicht darauf.
+- Benutzen Sie keine Wärmflasche mit Rissen oder mit einem Verschluss, der nicht gut schließt.
+- Legen Sie sie nicht in das Bett eines Babys. Bei einem kleinen Kind wärmen Sie das Bett vor und nehmen Sie sie heraus, bevor das Kind hineingeht.
 
-Kohlenmonoxid ist in Belgien für die meisten tödlichen Vergiftungsunfälle verantwortlich. Jedes Jahr sterben einige Dutzend Menschen und etwa 1.000 kommen ins Krankenhaus. Die meisten Unfälle geschehen zwischen Oktober und April. Alle Heizgeräte können CO erzeugen, außer elektrischen.
+**Babys unter 1 Jahr.** Lassen Sie ein Baby nicht in einem kalten Raum schlafen. Ziehen Sie ihm warme Kleidung an: einen Schlafanzug mit Füßchen und einen Schlafsack. Legen Sie keine Kissen, losen Decken oder Kuscheltiere ins Bett: Darin kann ein Baby ersticken. Können Sie den Raum nicht warm halten, gehen Sie mit dem Baby an einen warmen Ort. Nur wenn das wirklich nicht geht, halten Sie das Baby mit Ihrem Körper warm. Achten Sie dann darauf, dass Sie nicht einschlafen und auf das Baby rollen.
 
-**Was CO ist.** Ein Gas ohne Geruch, Farbe oder Geschmack. Sie können es selbst nicht wahrnehmen. Es entsteht bei unvollständiger Verbrennung von Holz, Kohle, Erdgas, Butan, Propan und Petroleum, wenn zu wenig Sauerstoff vorhanden ist. 0,1 Prozent CO in der Luft ist innerhalb von 1 bis 3 Stunden tödlich, 1 Prozent schon innerhalb von 15 Minuten. Kinder sind besonders empfindlich. Bei schwangeren Frauen kann eine längere Exposition dem ungeborenen Kind schaden.
+Quelle: [Energimyndigheten: Wärme in der Wohnung bei Stromausfall](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b) · [Somerset Council: hot water bottle safety](https://somerset.gov.uk/news/now-its-getting-colder-have-you-dug-out-your-hot-water-bottle-here-are-a-few-things-to-remember) · [NHS Greater Glasgow and Clyde: hot water bottles](https://www.nhsggc.scot/?p=83335) · [CDC: stay safe during and after a winter storm](https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html) · [CDC: winter weather, prevention](https://www.cdc.gov/winter-weather/prevention/index.html) · [U.S. Fire Administration: fireplace and wood stove safety](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf)
 
-**Nach Gerät**
+## Heizen: von sicher bis riskant
 
-| Gerät | Risiko | Was Sie tun |
+| Wärmequelle | Urteil | Worauf Sie achten |
 | --- | --- | --- |
-| Tragbarer Petroleumofen, tragbares Butangerät, Bioethanol-Dekokamin | nicht an einen Schornstein angeschlossen; verbraucht den Sauerstoff im Raum und die Verbrennungsgase bleiben im Raum | nicht dauerhaft verwenden; die Luft regelmäßig erneuern; eine Tür oder ein Fenster einen Spalt offen lassen; nicht in kleinen Räumen wie einem Wohnwagen; nie in einem Schlafzimmer |
-| Grill in Innenräumen | glimmende Kohle setzt viel CO frei, auch bei offenem Garagentor | nicht tun |
-| Auto oder Maschine mit Benzinmotor in einer Garage | Abgase enthalten CO | nicht in einem kleinen oder geschlossenen Raum laufen lassen |
-| Holzofen | feuchtes Holz stört den Zug; Asche bis zum Rost führt zu unvollständiger Verbrennung | nur trockenes und sauberes Holz; Asche regelmäßig entfernen; Schornstein einmal pro Jahr reinigen lassen |
-| Küchen-Durchlauferhitzer ohne Abzug | | höchstens etwa zehn Minuten pro halbe Stunde verwenden; nie zum Duschen oder Baden; keine Dunstabzugshaube oder Absaugung gleichzeitig |
-| Gasgerät | eine gelb-orange Flamme weist auf Sauerstoffmangel hin; eine gute Flamme ist blau | bei einer orangen Flamme eine Fachkraft kontaktieren |
+| Sonne durch das Fenster, Körperwärme, Wärmflasche | immer gut | keine Flamme, kein CO |
+| Warmer Raum bei Nachbarn oder Familie | immer gut | heizen Sie mit mehreren Personen einen einzigen Ofen |
+| Holz-, Kohle- oder Pelletofen mit Schornstein | gut, wenn der Schornstein frei und gekehrt ist | ein Pelletofen braucht oft Strom |
+| Gasofen mit Abzug nach draußen | gut | prüfen Sie, ob er ohne Strom funktioniert; die Flamme ist blau |
+| Offener Kamin mit Schornstein | gut, wenn der Schornstein frei und gekehrt ist | lüften Sie den Raum; Funkenschutz davor |
+| Tragbarer Ofen mit Petroleum, Gas oder Bioethanol | Notlösung | siehe unten; nie in einem Schlafzimmer |
+| Gasherd, Backofen, umgedrehte Blumentöpfe über einer Flamme | nie zum Heizen | viel CO, Brandgefahr |
+| Grill, Holzkohle, Feuerschale, Terrassenheizer, Campingkocher | nie drinnen | auch nicht in einer Garage mit offenem Tor |
+| Motor von Auto oder Generator | nie drinnen | auch nicht in Garage, Keller oder Abstellraum |
 
-Beschlag an Fenstern oder Wänden kann auf eine unzureichende Ableitung der Verbrennungsgase hinweisen.
+**Müssen Sie doch einen tragbaren Ofen benutzen?** Er hat keinen Schornstein, also bleiben die Verbrennungsgase in Ihrem Raum.
 
-**Allgemeine Regeln**
+1. Benutzen Sie nur ein Gerät, das für drinnen gemacht ist, mit dem Brennstoff, der darauf steht.
+2. Öffnen Sie eine Tür oder ein Fenster einen Spalt, solange er brennt. Hängen Sie einen CO-Melder im Raum auf.
+3. Lassen Sie ihn höchstens 1 Stunde am Stück brennen. Erneuern Sie dann die Luft vollständig.
+4. Benutzen Sie ihn nicht in einem kleinen Raum, einem Wohnwagen oder einem Schlafzimmer. Ein Ofen mit 2.000 Watt gehört nicht in einen Raum unter 13 m², einer mit 3.000 Watt nicht in einen Raum unter 20 m².
+5. Halten Sie 1 Meter rund um den Ofen frei. Hängen Sie keine Wäsche darüber.
+6. Achten Sie auf die Flamme. Ist sie bei einem Gasofen gelb oder orange statt blau, löschen Sie ihn und benutzen Sie ihn nicht mehr.
+7. Löschen Sie ihn und lassen Sie ihn abkühlen, bevor Sie Brennstoff nachfüllen. Tun Sie das draußen.
+8. Löschen Sie ihn, wenn Sie den Raum verlassen oder schlafen gehen.
 
-- Verwenden Sie in Innenräumen nur Geräte, die dafür zugelassen sind.
-- Bringen Sie geprüfte, zugelassene CO-Melder an allen sinnvollen Stellen im Haus an und testen Sie sie regelmäßig.
-- Heizen Sie Ihre Wohnung mit Gas, Heizöl, einem offenen Kamin oder einem Kohle-, Petroleum- oder Pelletofen, treffen Sie die nötigen Vorkehrungen gegen CO.
+**Wie lange es reicht.** Auf einer Stufe von 1.500 Watt brennt eine Gasflasche mit 6 kg etwa 56 Stunden und 10 Liter Petroleum etwa 63 Stunden. Bei 4 Stunden pro Tag ist eine Gasflasche mit 6 kg also nach 14 Tagen leer. Heizen Sie deshalb zu den Zeiten, auf die es ankommt: beim Aufstehen und vor dem Schlafengehen.
 
-Quelle: [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [Nationales Krisenzentrum: Ein Plan bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/make-plan/ein-notfallplan-zu-hause) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Ready.gov: Power Outages](https://www.ready.gov/power-outages)
+Quelle: [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [U.S. Fire Administration: heating fire safety](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44) · [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html)
 
-## CO-Vergiftung erkennen und was Sie tun
+## Heizen mit Holz
 
-**Erkennen**
+- **Verbrennen Sie nur trockenes, unbehandeltes Holz.** Trockenes Holz klingt hohl, wenn Sie zwei Scheite aneinanderschlagen, und hat Risse an der Stirnseite. Nasses Holz gibt Rauch, Ruß und CO. Frisch geschlagenes Holz muss mindestens 6 Monate trocknen, gespalten und nicht auf dem Boden liegend.
+- **Verbrennen Sie kein** gestrichenes oder imprägniertes Holz, keine Spanplatten, keinen Kunststoff und keinen Hausmüll. Der Rauch ist giftig und greift den Schornstein an.
+- **Machen Sie ein kleines, kräftiges Feuer** mit offener Luftzufuhr. Drosseln Sie einen Ofen nicht: Ein schwelendes Feuer gibt viel mehr CO und Ruß.
+- **Räumen Sie die Asche weg**, bevor sie bis zum Rost reicht. Geben Sie sie in einen Metalleimer mit Deckel und stellen Sie ihn draußen auf Stein, mindestens 3 Meter vom Haus entfernt. Asche kann noch lange glühen.
+- **Bei Nebel oder Windstille** zieht ein Schornstein schlecht. Schlägt Rauch in den Raum zurück, löschen Sie das Feuer und lüften Sie.
+- **Hören Sie ein dröhnendes Geräusch im Schornstein** oder kommen Funken heraus, ist das ein Schornsteinbrand: siehe [Brand im Haus](/de/app/gids/brandpreventie-en-blussen/).
 
-- **Akut**, bei viel CO: zuerst Kopfschmerzen und Schwindel, sehr müde, Übelkeit, Erbrechen. Wer nicht erkennt, dass er den Raum verlassen muss, wird bewusstlos und kann sich dann nicht mehr selbst retten.
-- **Chronisch**, bei kleinen Mengen über lange Zeit: vage Beschwerden wie Kopfschmerzen, ein schwerer Magen, Muskelschwäche, Konzentrationsprobleme, wechselnde Stimmung.
-- **Verdacht.** Er wird stärker, wenn mehrere Personen gleichzeitig dieselben Beschwerden haben oder wenn die Beschwerden im selben Raum auftreten und verschwinden, wenn Sie den Raum verlassen.
+Ein Feuer anzünden und Holz wählen steht in [Feuer machen](/de/app/gids/vuur-maken/).
 
-**Was Sie tun**
+Quelle: [EPA Burn Wise: best wood-burning practices](https://www.epa.gov/burnwise/best-wood-burning-practices) · [U.S. Fire Administration: fireplace and wood stove safety](https://www.usfa.fema.gov/downloads/pdf/publications/fireplace_woodstove_safety_card.pdf) · [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [KMI: CO, ein schleichender Mörder im Haus](https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/co-een-sluipende-moordenaar-in-huis) · [Speel niet met vuur: Schouwbrand](https://speelnietmetvuur.be/schouwbrand/)
 
-1. Betreten Sie nie einen Raum, in dem eine bewusstlose Person liegt. Schützen Sie sich selbst.
-2. Rufen Sie sofort die Rettungsdienste oder lassen Sie jemanden anrufen.
-3. Öffnen Sie Fenster und Türen, wenn Sie das ohne Risiko für sich selbst können.
-4. Ist die betroffene Person bewusstlos: Rufen Sie die 112 an und sagen Sie, dass es sich vermutlich um CO handelt. Schalten Sie wenn möglich das Gerät aus. Bringen Sie die Person aus dem Raum. Atmet sie nicht mehr, beatmen Sie sie Mund zu Mund; das ist hier sicher. Atmet sie noch, legen Sie sie ohne Kopfkissen auf die Seite.
-5. Ist die Person bei Bewusstsein: Rufen Sie den Hausarzt an, wenn das Netz funktioniert.
+## CO erkennen
 
-Gelingt der Anruf nicht: Versuchen Sie ein anderes Gerät oder lassen Sie Nachbarn oder Umstehende anrufen, und sagen Sie, dass es sich vermutlich um CO handelt. Ist gar kein Anruf möglich, schicken Sie jemanden zur nächsten Polizeiwache, Feuerwache oder zum nächsten Krankenhaus, um Hilfe zu holen (die Karte in der App zeigt sie, mit der Schaltfläche Am nächsten). Lassen Sie die betroffene Person nur allein, wenn es nicht anders geht.
+CO ist ein Gas ohne Geruch, Farbe oder Geschmack. Es entsteht, wenn etwas mit zu wenig Luft brennt: Holz, Kohle, Holzkohle, Gas, Petroleum, Benzin oder Diesel. Mit 0,1 Prozent CO in der Luft sterben Sie innerhalb von 1 bis 3 Stunden, mit 1 Prozent innerhalb von 15 Minuten.
 
-Das Antigiftzentrum ist Tag und Nacht kostenlos unter 070 245 245 erreichbar, wenn das Netz funktioniert. Notieren Sie die Nummer vorab auf Ihrer Papierliste. Siehe auch die Szenariokarte zu CO.
+**Beschwerden**
 
-Quelle: [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
+- Zuerst Kopfschmerzen, Schwindel, Müdigkeit, Übelkeit, Erbrechen. Bei Kindern oft auch Bauchschmerzen.
+- Danach Schwäche, Verwirrtheit, Schmerzen in der Brust, Benommenheit und Bewusstlosigkeit. Wer dann nicht draußen ist, kann sich nicht mehr selbst retten.
+- Wer schläft oder getrunken hat, kann sterben, ohne vorher etwas zu merken.
 
-## Brand beim Heizen und durch Kerzen
+**Es ähnelt einer Grippe oder Lebensmittelvergiftung. Denken Sie an CO, wenn**
 
-- Bei einem Stromausfall steigt die Brandgefahr durch falschen oder unbeaufsichtigten Gebrauch von Gasgeräten, Kerzen und Ähnlichem. Rauchmelder in jedem Wohnraum sind eine zusätzliche Sicherheit.
-- Schalten Sie gleich zu Beginn des Stromausfalls alle elektrischen Wärmegeräte aus: Herd, Backofen, Bügeleisen, Kaffeemaschine, Wasserkocher, Heizdecke, Heizlüfter. So verhindern Sie, dass sie unkontrolliert anspringen, wenn der Strom zurückkommt.
-- Halten Sie Löschmittel bereit: einen Feuerlöscher, einen Gartenschlauch, eine Löschdecke.
-- Brennendes Fett, Wachs oder flüssigen Brennstoff dürfen Sie nicht mit Wasser löschen; das Wasser verdampft sofort und verursacht eine Fettexplosion.
+- mehrere Menschen oder Tiere im Haus gleichzeitig krank werden;
+- die Beschwerden an der frischen Luft besser werden und drinnen zurückkommen;
+- ein Ofen, Durchlauferhitzer, Kocher oder Motor brennt oder läuft oder bis eben in Betrieb war.
 
-Mehr zu Kerzen im Leitfaden zu Licht und Energie.
+**Anzeichen am Gerät:** eine gelbe oder orange Gasflamme, Ruß rund um das Gerät, viel Beschlag an Fenstern und Wänden, Rauch, der zurückschlägt.
 
-Quelle: [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [BBK: Vorsorgen für Krisen und Katastrophen](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44)
+Kinder, Schwangere, ältere Menschen und Menschen mit einer Herz- oder Lungenkrankheit sind am stärksten gefährdet. Bei einer Schwangeren kann das ungeborene Kind Schaden nehmen, auch wenn sie selbst wenig Beschwerden hat.
 
-## Unterkühlung und Erfrierungen
+Quelle: [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Belgisches Giftnotrufzentrum: Kohlenmonoxid im Detail](https://www.antigifcentrum.be/koolstofmonoxide) · [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) · [HealthyChildren.org (AAP): warm when the power goes out](https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx) · [be.brussels: Kohlenmonoxid (CO)](https://be.brussels/nl/veiligheid-preventie/brandpreventie-en-veiligheidsadvies/gebouw-woning-en-infrastructuren/veilig-huis/co)
 
-| | Anzeichen | Was Sie tun |
-| --- | --- | --- |
-| Erfrierung | Gefühllosigkeit; weiße oder grau-gelbe Haut; feste oder wachsartige Haut, vor allem an Gesicht, Fingern und Zehen | gehen Sie in einen warmen Raum; in warmem Wasser baden; mit Körperwärme wärmen; nicht massieren und kein Heizkissen |
-| Unterkühlung | Zittern, Erschöpfung, Verwirrtheit, ungeschickte Hände, Gedächtnisverlust, undeutliche Sprache, Benommenheit; eine Körpertemperatur unter 35 °C ist ein Notfall | gehen Sie in einen warmen Raum; wärmen Sie zuerst die Körpermitte (Brust, Hals, Kopf, Leiste); halten Sie die Person trocken und in warme Decken gewickelt, auch Kopf und Hals |
+## CO und was Sie tun
 
-Siehe auch die Seiten zur Ersten Hilfe.
+**Alle sind bei Bewusstsein**
 
-Quelle: [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather)
+1. Gehen Sie sofort mit allen nach draußen, an die frische Luft.
+2. Öffnen Sie auf dem Weg nach draußen Fenster und Türen und schalten Sie das Gerät aus, nur wenn das schnell und ohne Risiko geht.
+3. Zählen Sie, ob alle da sind. Gehen Sie nicht zurück, um Sachen zu holen.
+4. Rufen Sie die 112 an, wenn jemand Beschwerden hat, und sagen Sie, dass es sich vermutlich um CO handelt. Gelingt der Anruf nicht, bringen Sie die Kranken in das nächste Krankenhaus, auch wenn sie sich draußen besser fühlen. Siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
+5. Lassen Sie niemanden, der krank war, allein und lassen Sie die Person ruhen.
+6. Gehen Sie erst wieder hinein, wenn das Gerät aus ist und alle Räume gut durchgelüftet sind. Kommen die Beschwerden zurück, gehen Sie wieder nach draußen.
+7. Benutzen Sie das Gerät nicht mehr, bis eine Fachkraft es geprüft hat.
 
-## Leitungen und nach der Kälte
+**Jemand liegt bewusstlos drinnen**
 
-- Bei strengem Frost können Wasserleitungen einfrieren und platzen.
-- Vorsicht bei Tauwetter: Eingefrorene Leitungen können beschädigt sein und lecken.
-- Nach einer Gasknappheit oder Energieknappheit bitten die Behörden manchmal darum, das Thermostat niedriger zu stellen und weniger Warmwasser zu verbrauchen.
+1. Gehen Sie nicht einfach hinein: Sie werden selbst ohnmächtig. Ein nasses Tuch vor dem Mund hilft nicht gegen CO.
+2. Rufen Sie die 112 an oder lassen Sie jemanden anrufen. Sagen Sie, dass es sich vermutlich um CO handelt und wie viele Menschen bewusstlos sind.
+3. Öffnen Sie von außen Türen und Fenster.
+4. Kommt keine Hilfe und können Sie den Raum gefahrlos durchlüften, schalten Sie das Gerät aus und bringen Sie die betroffene Person nach draußen.
+5. Atmet die Person nicht, beginnen Sie mit der [Wiederbelebung](/de/app/eerste-hulp/02-reanimatie-en-aed/). Mund-zu-Mund-Beatmung ist hier für Sie sicher.
+6. Atmet die Person, legen Sie sie auf die Seite, ohne Kissen, und bleiben Sie dabei.
 
-Quelle: [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [Nationales Krisenzentrum: Störung der Erdgasversorgung](https://krisenzentrum.be/de/risiken-belgien/maatschappelijke-risicos/ausfall-der-erdgasversorgung)
+Nach einer schweren Vergiftung können noch Tage später Beschwerden auftreten, etwa Verwirrtheit oder Vergesslichkeit. Lassen Sie die betroffene Person von einem Arzt untersuchen, sobald das geht. Mehr in [Vergiftung und CO](/de/app/eerste-hulp/12-vergiftiging-en-co/). Funktioniert das Netz, gibt das Antigiftzentrum Tag und Nacht Rat unter 070 245 245.
 
-## Kälte nach Person und Ort
+Quelle: [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei CO-Vergiftung](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-co-vergiftiging) · [Belgisches Giftnotrufzentrum: Kohlenmonoxid im Detail](https://www.antigifcentrum.be/koolstofmonoxide) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
 
-- **Ältere Menschen, Kinder, Kranke und Haustiere** sind bei Winterwetter stärker gefährdet.
-- **Haustiere.** Lassen Sie sie drinnen oder sorgen Sie dafür, dass sie genug Futter und Trinkwasser haben.
-- **Pflegebedürftige Angehörige.** Bereiten Sie sich darauf vor, sie eine Zeit lang selbst zu versorgen.
-- **Im Auto.** Nehmen Sie eine Decke, warme Getränke oder Wasser mit, für den Fall, dass Sie im Stau stecken. Sitzen Sie im Auto fest, bleiben Sie darin. Siehe den Leitfaden zum Notgepäck für das Winterpaket im Auto.
-- **Draußen.** Ohne Kopfbedeckung verlieren Sie 30 Prozent Ihrer Körperwärme.
-- **Wohnung.** Wenden Sie die Regeln für einen Raum und für das Lüften an. Tragbare Öfen ohne Schornstein erfordern besondere Aufmerksamkeit für die Belüftung.
+## CO vermeiden
 
-Quelle: [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0) · [BBK: Stromausfall, Vorsorge und Selbsthilfe](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17) · [Antigiftzentrum: CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf)
+- **Hängen Sie einen CO-Melder mit Batterien** in jeden Raum, in dem etwas brennt, und bei jedem Schlafplatz auf. Im Raum mit dem Gerät hängt er an der Decke, 1 bis 3 Meter vom Gerät und mindestens 30 cm von der Wand entfernt. In einem Schlafzimmer auf Schulterhöhe. Nicht im Badezimmer. Wählen Sie Norm EN 50291 und drücken Sie jeden Monat die Testtaste.
+- **Haben Sie keinen Melder**, lassen Sie nichts brennen, während alle schlafen. Lassen Sie bei jedem Feuer einen Erwachsenen wach bleiben und lüften Sie öfter.
+- **Halten Sie den Schornstein frei** von Nestern, Blättern und Ruß und lassen Sie ihn jedes Jahr kehren.
+- **Lassen Sie Gitter offen**, Tag und Nacht, auch wenn es friert.
+- **Schalten Sie keine Dunstabzugshaube und keinen Ventilator ein** in einem Haus, in dem ein Gerät mit Schornstein oder ein Durchlauferhitzer brennt: Sie saugen Rauchgase zurück ins Haus.
+- **Einen Küchen-Durchlauferhitzer ohne Schornstein** benutzen Sie höchstens 10 Minuten pro halbe Stunde, nie für ein Bad oder eine Dusche.
+- **Ein Generator steht draußen**, mindestens 6 Meter von Fenstern, Türen und Gittern entfernt, mit dem Auspuff vom Haus weg. Auch der Generator Ihrer Nachbarn kann CO in Ihr Haus bringen.
+- **Lassen Sie einen Motor nie in einer Garage laufen**, auch nicht mit offenem Tor. Machen Sie im Schnee zuerst den Auspuff des Autos frei.
 
-## Hitze: kühl bleiben ohne Strom
+Quelle: [Antigiftzentrum: Broschüre CO-Vergiftung vorbeugen](https://www.poisoncentre.be/app/uploads/2026/02/Brochure-CO-vergiftiging-voorkomen-NL-1.pdf) · [Netwerk Brandweer: CO-Vorbeugung zu Hause](https://assets.antwerpen.be/srv/assets/api/download/1a37d4f1-ad0e-4578-ab2a-b8266b3e35c6/COfolder_online.pdf) · [CDC: carbon monoxide poisoning](https://www.cdc.gov/carbon-monoxide/about/index.html) · [CDC: what to do to protect yourself during a power outage](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html) · [Speel niet met vuur: CO](https://speelnietmetvuur.be/co/) · [KMI: CO, ein schleichender Mörder im Haus](https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/co-een-sluipende-moordenaar-in-huis)
 
-Eine Hitzewelle ist ein Zeitraum von mindestens fünf aufeinanderfolgenden Sommertagen mit mindestens 25 Grad, davon drei Tage mit mindestens 30 Grad. Eine Hitzewelle kann auch Stromausfälle verursachen.
+## Wie schnell ein Haus auskühlt
 
-**Vor der Hitze**
+Ungefähr so lange dauert es, bis eine Wohnung von 20 °C auf 5 °C sinkt, wenn nichts geheizt wird.
 
-- Verfolgen Sie die Wettervorhersage des KMI, zum Beispiel über Radio oder Fernsehen.
-- Gehören Sie zu einer Risikogruppe, etwa als Herzpatient oder älterer Mensch, fragen Sie Ihren Hausarzt nach den Risiken.
-- Fragen Sie Ihren Arzt oder Apotheker, ob Hitze Ihre Medikamente ungünstig beeinflussen kann.
-- Besuchen Sie Menschen, die Hilfe brauchen, um ihnen bei der Vorbereitung zu helfen.
+| Wohnung | 0 °C draußen | −5 °C draußen | −10 °C draußen |
+| --- | --- | --- | --- |
+| Backsteinhaus aus den 50er Jahren | 2 Tage | gut 1 Tag | 1 Tag |
+| Gut gedämmtes Haus aus den 90er Jahren | fast 6 Tage | fast 4 Tage | fast 3 Tage |
+| Etagenwohnung aus den 50er Jahren | 10 Tage | fast 7 Tage | fast 5 Tage |
+| Gut gedämmte Etagenwohnung aus den 90er Jahren | fast 33 Tage | 21 Tage | fast 16 Tage |
 
-**Das Haus kühl halten**
+Wer gesund und gut angezogen ist, hält es bei 5 °C eine kurze Zeit aus. Bleibt es lange unter 10 °C, wird das Bleiben schwierig. Legen Sie ein Thermometer in Ihren Raum und in den Raum mit den Wasserleitungen. Sinkt es dort auf 5 °C, stellen Sie das Wasser ab und lassen Sie die Leitungen leerlaufen: siehe [Gas, Wasser und Strom abstellen](/de/app/gids/huis-afsluiten/).
 
-- Bedecken Sie Fenster mit Vorhängen oder Fensterläden.
-- Dichten Sie Türen und Fenster mit Dichtungsstreifen ab.
-- Verwenden Sie reflektierende Fensterfolie, die Wärme nach außen zurückwirft.
-- Verwenden Sie den Backofen weniger.
+Quelle: [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Energimyndigheten: Wärme in der Wohnung bei Stromausfall](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b)
 
-**Den Körper kühl halten**
+## Wann Sie besser gehen
 
-- Trinken Sie ausreichend, mehr als sonst. Warten Sie nicht, bis Sie Durst haben. Wasser ist besser als Limonade.
-- Nehmen Sie eine Flasche Wasser mit, wenn Sie lange im Bus, im Zug oder im Auto sitzen.
-- Befeuchten Sie regelmäßig Stirn und Nacken, oder nehmen Sie eine kühle Dusche oder ein kühles Bad.
-- Tragen Sie leichte, lockere Kleidung in hellen Farben.
-- Setzen Sie eine Kappe oder einen Hut auf; draußen einen Hut, der Ihr Gesicht schützt.
-- Meiden Sie die Sonne und bleiben Sie drinnen, bis es kühler ist. Geht das nicht, suchen Sie Schatten.
-- Vermeiden Sie schwere Anstrengungen und Sport, vor allem in der heißesten Zeit des Tages.
-- Verwenden Sie Sonnencreme mit mindestens Lichtschutzfaktor 30.
-- Ist es zu Hause zu heiß, suchen Sie einen kühlen Ort wie ein Dienstleistungszentrum, eine Bibliothek oder ein Einkaufszentrum.
+Gehen Sie zu Familie, Nachbarn oder einer Unterkunft mit Heizung, wenn
 
-**Ventilator.** Verlassen Sie sich nicht auf einen Ventilator als wichtigste Kühlung. Er vermittelt ein falsches Gefühl von Komfort, senkt aber die Körpertemperatur nicht und verhindert keine Hitzeerkrankung.
+- ein Baby, eine kranke Person oder jemand in hohem Alter da ist und Sie den Raum nicht auf 18 °C halten können;
+- es in Ihrem Raum lange unter 10 °C bleibt;
+- jemand nicht mehr aufhört zu zittern, verwirrt wird oder undeutlich spricht;
+- Sie nur noch mit etwas heizen können, das CO erzeugt.
 
-**Nie.** Lassen Sie keine Menschen oder Tiere in einem geparkten Fahrzeug zurück.
+Gehen Sie rechtzeitig, tagsüber und zusammen. Hinterlassen Sie einen Zettel, auf dem steht, wo Sie sind. Oft reicht es, wenn zwei oder drei Familien in das wärmste Haus ziehen: Sie heizen dann nur einen einzigen Ofen. Siehe [Evakuieren](/de/app/gids/evacuatie/).
 
-Quelle: [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze) · [Ready.gov: Extreme Heat](https://www.ready.gov/heat)
+**Zittern, verwirrt, träge oder kalt am Bauch?** Das kann Unterkühlung sein. **Weiße, harte, gefühllose Finger, Zehen oder Ohren?** Das ist eine Erfrierung: nicht reiben und nicht an einen Ofen halten. Lesen Sie [Unterkühlung und Erfrierung](/de/app/eerste-hulp/10-onderkoeling-en-bevriezing/).
 
-## Hitzeerkrankungen erkennen
+Quelle: [Energimyndigheten: Wärme im Haus bei Stromausfall](https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=16e894e9c3b94b7db363bf4d2105a049&res=07221f08af774d5284724a52ad2ccd38&lr=False&fn=ET2019_12_web_ny200225.pdf&elp=portal&elt=t&eloid=16e894e9c3b94b7db363bf4d2105a049) · [Energimyndigheten: Wärme in der Wohnung bei Stromausfall](https://energimyndigheten.a-w2m.se/arkitektkopia/GetTemplateResource/121?id=bc3dd45d915844efa78bf431a06bbc4b&res=9ea754570fb64e1bb974018808f19f41&lr=False&fn=ET2019_11_web_ny200225.pdf&elp=portal&elt=t&eloid=bc3dd45d915844efa78bf431a06bbc4b) · [HealthyChildren.org (AAP): warm when the power goes out](https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/warm-when-the-power-goes-out.aspx) · [Ready.gov: Winter Weather](https://www.ready.gov/winter-weather) · [CDC: Preventing Frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html)
 
-| | Anzeichen | Was Sie tun |
-| --- | --- | --- |
-| Hitzekrämpfe | Muskelschmerzen oder Krämpfe in Bauch, Armen oder Beinen | gehen Sie an einen kühleren Ort, ziehen Sie überflüssige Kleidung aus, trinken Sie kleine Schlucke Wasser oder ein Sportgetränk; rufen Sie Ihren Hausarzt an, wenn es schlimmer wird oder länger als eine Stunde dauert, wenn das Netz funktioniert |
-| Hitzeerschöpfung | starkes Schwitzen, Blässe, Muskelkrämpfe, Müdigkeit, Schwäche, schneller oder schwacher Puls, Schwindel, Kopfschmerzen, Ohnmacht, Übelkeit, Erbrechen | wie bei Hitzekrämpfen |
-| Hitzschlag | | rufen Sie die 112 an oder bringen Sie die Person in ein Krankenhaus; bringen Sie sie an einen kühlen, schattigen Ort; ziehen Sie die Oberbekleidung aus; legen Sie kalte, nasse Tücher oder Eis auf Kopf, Nacken, Achseln und Leiste, oder befeuchten Sie die Kleidung mit kühlem Wasser; lagern Sie die Füße hoch |
+## Kühl bleiben bei Hitze ohne Strom
 
-Haben Sie Krämpfe, hohes Fieber oder Kopfschmerzen oder werden Sie ohnmächtig, rufen Sie Ihren Hausarzt an. Rufen Sie die 112 nur in einer lebensbedrohlichen Situation an. Gelingt das nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
+**Kühlen Sie Ihre Haut mit Wasser.** Das wirkt besser als alles andere, wenn es keine Klimaanlage gibt.
 
-Quelle: [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze)
+1. Machen Sie Haut und Kleidung mit einem Tuch oder einer Sprühflasche nass und setzen Sie sich in den Luftzug. Wiederholen Sie es, wenn alles trocken ist. Auch Wasser, das Sie nicht trinken können, das aber sauber ist, eignet sich dafür.
+2. Ist genug Wasser da, nehmen Sie eine kühle Dusche oder waschen Sie sich mit einem nassen Tuch.
+3. Trinken Sie jede Stunde einen Becher Wasser, auch ohne Durst: mindestens 2 bis 3 Liter pro Tag.
+4. Erledigen Sie schwere Arbeit vor Sonnenaufgang oder nach Sonnenuntergang.
 
-## Hitze nach Person
+**Halten Sie das Haus kühl**
 
-- **Ältere Menschen, Kinder und Menschen mit bestimmten Krankheiten** sind stärker gefährdet.
-- **Querschnittslähmung.** Der Körper kann sich manchmal nicht durch Schwitzen abkühlen.
-- **Schwere psychische Erkrankungen.** Medikamente können die Abkühlung des Körpers stören.
-- **Demenz und geistige Behinderung.** Die Person kann schwer verstehen oder erklären, wie die Hitze sie beeinträchtigt. Bitten Sie pflegende Angehörige, Familie und Freunde, regelmäßig vorbeizukommen.
-- **Elektrische medizinische Geräte.** Fragen Sie Ihren Energieversorger nach Vorrang bei Stromausfällen. Können Sie mit Ihren medizinischen Bedürfnissen nicht zu Hause bleiben und auch nicht an einen gewöhnlichen kühlen Ort gehen, erstellen Sie vorab einen Plan mit einem Krankenhaus oder Pflegeheim in der Nähe. Siehe den Leitfaden zu Medikamenten und Pflege.
-- **Haustiere.** Sorgen Sie für viel kühles Wasser und Schatten. Asphalt kann für die Pfoten zu heiß sein.
-- **Nachbarn.** Schauen Sie nach Familie, älteren Menschen und Nachbarn.
+- Tagsüber: Fenster, Rollläden und Vorhänge auf der Sonnenseite zu. Hängen Sie ein Laken vor das Fenster, wenn es keinen Rollladen oder Vorhang gibt.
+- Nachts: Öffnen Sie Fenster auf zwei Seiten des Hauses, sobald es draußen kühler ist als drinnen. Schließen Sie sie morgens wieder.
+- Leben und schlafen Sie im kühlsten Raum. Das ist meistens unten oder auf der Nordseite.
+- Kochen Sie draußen oder essen Sie kalt.
 
-Nach der Hitze: Gehen Sie zu Ihrem Hausarzt, wenn Sie sich weiterhin schlecht fühlen, trinken Sie weiter und ruhen Sie sich ausreichend aus.
+**Ist es drinnen zu warm**, suchen Sie jeden Tag für 2 bis 3 Stunden einen kühleren Ort: einen Keller, eine Kirche, einen Wald. Ein Ventilator mit Batterien hilft nur unter 40 °C. Ist es wärmer, heizt er Sie auf.
 
-Quelle: [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [Ready.gov: People with Disabilities](https://www.ready.gov/disability) · [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze)
+Legen Sie nie ein trockenes Tuch über einen Kinderwagen: Darunter wird es heißer. Benutzen Sie ein dünnes nasses Tuch und machen Sie es immer wieder nass. Lassen Sie niemanden in einem Auto zurück, auch kein Tier.
+
+**Heiß, verwirrt, benommen oder bewusstlos?** Das ist ein Hitzschlag. Kühlen Sie sofort den ganzen Körper mit Wasser und lesen Sie [Überhitzung und Hitzschlag](/de/app/eerste-hulp/11-oververhitting-en-hitteslag/). Wer besonders gefährdet ist und wie Sie eine lange Hitzeperiode durchhalten, steht in [Hitze](/de/app/wat-nu/hitte/).
+
+Quelle: [WHO: heat and health](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) · [Nationales Krisenzentrum: Hitzewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/hitzewellesommerhitze) · [Ready.gov: Extreme Heat](https://www.ready.gov/heat) · [Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Erste Hilfe bei Hitzschlag](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hitteslag-of-hitteberoerte)
+
+## Vorher ins Haus holen
+
+- [ ] CO-Melder und Rauchmelder mit Batterien, mit Ersatzbatterien.
+- [ ] Für alle einen Schlafsack oder zwei Decken, eine Matte, Mütze, Handschuhe und dicke Socken.
+- [ ] Eine Wärmflasche mit Hülle.
+- [ ] Ein Zelt, oder Decken und Seil, um ein Nest zu bauen.
+- [ ] Ein Thermometer, das ohne Strom funktioniert.
+- [ ] Brennstoff für einen Ofen, der drinnen erlaubt ist, sicher gelagert.
+- [ ] Gekehrter Schornstein, Dichtungsstreifen, schwere Vorhänge.
+- [ ] Eine Sprühflasche und Sonnenschutz für die Fenster.
+- [ ] Eine Absprache mit Nachbarn oder Familie: Bei wem kommen Sie zusammen, wenn es zu kalt wird?
+
+Quelle: [Nationales Krisenzentrum: Ein Notfallpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause) · [MCF (Schweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Denk vooruit: Informationsheft Bereid je voor op een noodsituatie](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) · [Nationales Krisenzentrum: Kältewelle](https://krisenzentrum.be/de/risiken-belgien/naturrisiken/kaeltewelle-0)

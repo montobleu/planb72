@@ -1,0 +1,118 @@
+{
+  "code": "MK",
+  "naam": {
+    "nl": "Noord-Macedonië",
+    "fr": "Macédoine du Nord",
+    "de": "Nordmazedonien",
+    "en": "North Macedonia"
+  },
+  "talen": [
+    "mk",
+    "sq"
+  ],
+  "bbox": [
+    20.45,
+    40.85,
+    23.04,
+    42.38
+  ],
+  "centrum": [
+    21.7,
+    41.6
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: alle hulpdiensten, dag en nacht",
+      "dringend": true,
+      "bron": "https://cuk.gov.mk/"
+    },
+    {
+      "nummer": "192",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://mia.mk/en/story/north-macedonia-introduces-single-emergency-number-e112"
+    },
+    {
+      "nummer": "193",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://mia.mk/en/story/north-macedonia-introduces-single-emergency-number-e112"
+    },
+    {
+      "nummer": "194",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://mia.mk/en/story/north-macedonia-introduces-single-emergency-number-e112"
+    },
+    {
+      "nummer": "070 291 657",
+      "wat": "Crisislijn van de universitaire kliniek voor psychiatrie in Skopje",
+      "dringend": false,
+      "bron": "https://findahelpline.com/countries/mk"
+    },
+    {
+      "nummer": "+389 70 390 632",
+      "wat": "Lijn voor kinderen en jongeren (Alo Bushavko)",
+      "dringend": false,
+      "bron": "https://childhelplineinternational.org/north-macedonia-alo-bushavko/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Crisisportaal (CUK)",
+      "soort": "officiële website",
+      "wat": "Officiële meldingen en instructies in crisissituaties, van het Centrum voor crisisbeheer, in het Macedonisch en Albanees.",
+      "voorbereiden": "Bewaar cuk.gov.mk als bladwijzer.",
+      "url": "https://cuk.gov.mk/",
+      "bron": "https://cuk.gov.mk/"
+    },
+    {
+      "naam": "Radio en tv",
+      "soort": "radio en tv",
+      "wat": "Waarschuwingen gaan onder meer via radio en televisie. MRT is de openbare omroep.",
+      "voorbereiden": "Hou een radio op batterijen klaar.",
+      "url": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf",
+      "bron": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf"
+    },
+    {
+      "naam": "Sms-waarschuwing",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingen per sms bestaan, maar het systeem werkt volgens een ITU-overzicht (2025) niet goed. Er is geen cell broadcast.",
+      "voorbereiden": "Wacht niet op een sms. Luister naar radio en sirenes en waarschuw buren.",
+      "url": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf",
+      "bron": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Sirenes worden gebruikt om te waarschuwen. De betekenis van de signalen is niet in een officiële bron gevonden.",
+      "voorbereiden": "Bij een sirene: zet radio of tv aan.",
+      "url": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf",
+      "bron": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Bel bij een radiologisch incident meteen 112.",
+    "bron": "https://dzs.gov.mk/preparedness",
+    "uitbreidingszone_km": null,
+    "opmerking": "Noord-Macedonië heeft geen kerncentrale en er ligt er geen binnen 100 km van de grens. Uitgebreid publiek advies voor een kernongeval is niet gevonden.",
+    "coordinaten_status": "geen locaties opgenomen",
+    "sites": [],
+    "zones_bron": "https://dzs.gov.mk/preparedness"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over een netwerk van openbare schuilplaatsen is geen officiële informatie gevonden. De instructies per ramp staan bij de Directie voor bescherming en redding.",
+    "bron": "https://dzs.gov.mk/preparedness"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://dzs.gov.mk/preparedness"
+  }
+}

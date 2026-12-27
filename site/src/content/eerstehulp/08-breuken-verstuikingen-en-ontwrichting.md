@@ -1,9 +1,9 @@
 ---
 titel: Breuken, verstuikingen en ontwrichting
 volgorde: 8
-kort: "Hou het letsel stil in de houding waarin je het vindt, koel maximaal 20 minuten en zet nooit zelf iets recht."
+kort: "Hou het letsel stil in de houding waarin je het vindt, koel maximaal 20 minuten, spalk voor vervoer en zet nooit zelf iets recht."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij breuken"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken
@@ -17,6 +17,10 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "MedlinePlus: How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 ---
 
 ## Herkennen
@@ -61,7 +65,7 @@ Bron: [Gezondheid en Wetenschap: Breuken](https://www.gezondheidenwetenschap.be/
 3. Doe ringen en armbanden uit bij een breuk van arm of hand.
 4. Koel het letsel maximaal 20 minuten, met ijsblokjes in een zakje water of een koelzakje. Heb je geen ijs, gebruik dan koud water. Wikkel het ijs in een dunne doek en leg het nooit rechtstreeks op de huid.
 5. Stop met koelen als het slachtoffer er last van heeft. Komt de pijn terug, dan mag je opnieuw koelen zodra de huid weer een normale temperatuur heeft.
-6. Kijk na of er een bloeding is, uitwendig of inwendig, en let op tekens van shock, vooral bij een breuk van het dijbeen (zie onderwerp 6).
+6. Kijk na of er een bloeding is, uitwendig of inwendig, en let op tekens van shock, vooral bij een breuk van het dijbeen (zie [Shock](/app/eerste-hulp/06-shock/)).
 7. Bel 112 of laat bellen bij een breuk van been, enkel of voet. Lukt bellen niet, zie Bel 112 als. Bij een gesloten breuk van arm, pols of hand mag het slachtoffer zelf naar het ziekenhuis.
 8. Noteer het tijdstip van het letsel. Dat helpt de arts.
 
@@ -99,15 +103,31 @@ Bron: [Gezondheid en Wetenschap: Breuken](https://www.gezondheidenwetenschap.be/
 
 ## Als hulp lang op zich laat wachten
 
-- Moet het slachtoffer verplaatst worden en zal het vervoer hobbelig of schokkend zijn, bijvoorbeeld over een lange afstand in ruw terrein, bescherm dan het ledemaat, vooral een been, door het te spalken. Spalk zo dat de pijn beperkt blijft, er geen extra letsel ontstaat en het vervoer veilig en snel kan.
-- Spalk in de houding waarin je het ledemaat vond. Stabiliseer het zodat het zo weinig mogelijk beweegt.
-- Koel herhaaldelijk als de pijn terugkomt, telkens maximaal 20 minuten en pas als de huid weer normaal warm is.
+- Koel opnieuw als de pijn terugkomt, telkens maximaal 20 minuten en pas als de huid weer normaal warm is.
 - Volg bij een breuk van een groot bot de tekens van shock op en hou het slachtoffer liggend en warm.
-- Let op gevoelsstoornissen, zoals tintelingen, speldenprikken of een slapende voet, en op tekens van compartimentsyndroom. Dat zijn redenen om een arts te raadplegen.
-- Zet een gewricht of ledemaat in een abnormale stand nooit recht.
 - Ontwrichtingen en breuken moeten altijd door een zorgverlener behandeld worden. Zoek die zorg zodra het kan.
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Breuken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Ontwrichting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting)
+### Spalken
+
+Spalk als je het slachtoffer moet verplaatsen of als er uren of dagen geen zorgverlener komt.
+
+1. Verzorg eerst de wonde. Spoel een open breuk met gekookt en afgekoeld water, dek ze schoon af en duw nooit bot terug.
+2. Neem iets stevigs: een plank, stok of opgerolde krant. Een opgerolde deken kan ook. Leg er zachte stof tussen.
+3. Spalk in de houding waarin je het ledemaat vond. Neem het gewricht boven en onder het letsel mee.
+4. Bind vast met stroken stof, een riem of tape, boven en onder het letsel. Leg geen knoop op het letsel zelf.
+5. Een gebroken vinger of teen tape je aan de vinger of teen ernaast. Een arm leg je in een draagdoek van een sjaal of hemd, tegen de borst.
+6. Controleer de vingers of tenen, het eerste uur vaak en daarna enkele keren per dag. Worden ze bleek, koud, gezwollen of gevoelloos, maak de spalk dan losser. Neemt de pijn door de spalk toe, haal hem dan weg.
+
+### De dagen en weken erna
+
+- Een gebroken arm moet ongeveer 1 maand stil blijven, en daarna nog 1 maand zonder zwaar werk. Een gebroken been ongeveer 2 maanden.
+- Een verstuiking heeft 3 tot 4 weken nodig. Nemen pijn en zwelling na 48 uur niet af, zoek dan medische hulp: het kan een breuk zijn.
+- Gebroken ribben: bind de borst niet in. Laat rusten en elke 2 uur 4 tot 5 keer diep ademhalen, ook als dat pijn doet. Dat helpt longontsteking voorkomen.
+- Verzorg de wonde van een open breuk elke dag, zoals in [Wondverzorging](/app/eerste-hulp/17-wondverzorging-en-infectie/).
+
+**Vervoer het slachtoffer zelf naar een ziekenhuis** bij een open breuk, een breuk van het dijbeen, een ontwrichting, een ledemaat dat scheef staat, vingers of tenen die gevoelloos, bleek of koud blijven, of tekens van compartimentsyndroom. Wacht daar niet mee: een ontwrichting is moeilijker te behandelen naarmate ze langer duurt.
+
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Breuken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Ontwrichting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [MedlinePlus: How to make a splint](https://medlineplus.gov/ency/article/000040.htm) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Bel 112 als
 
@@ -121,8 +141,7 @@ Ga naar een arts als de zwelling erg uitgesproken is, het ledemaat abnormaal sta
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 
 Bron: [Gezondheid en Wetenschap: Breuken](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Verstuiking](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verstuiking) · [Gezondheid en Wetenschap: Ontwrichting](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 

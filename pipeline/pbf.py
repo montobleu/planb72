@@ -38,14 +38,66 @@ MAP = ROOT / "pipeline" / "out" / "pbf"
 USER_AGENT = "PlanB72-build/0.1 (+https://planb72.org)"
 MAX_OUDERDOM = 7 * 86400  # een extract van meer dan een week oud opnieuw downloaden
 
-# Landcode -> pad op download.geofabrik.de. "france" is het Europese Frankrijk met
-# Corsica; de overzeese gebieden zijn aparte extracten.
+# Landcode -> pad op download.geofabrik.de, of meerdere paden. "france" is het Europese
+# Frankrijk met Corsica; de overzeese gebieden zijn aparte extracten. Rusland: het Europese deel.
 GEOFABRIK = {
+    "AD": "europe/andorra",
+    "AL": "europe/albania",
+    "AM": "asia/armenia",
+    "AT": "europe/austria",
+    "AZ": "asia/azerbaijan",
+    "BA": "europe/bosnia-herzegovina",
     "BE": "europe/belgium",
+    "BG": "europe/bulgaria",
+    "BY": "europe/belarus",
+    "CH": "europe/switzerland",
+    "CY": "europe/cyprus",
+    "CZ": "europe/czech-republic",
     "DE": "europe/germany",
+    "DK": "europe/denmark",
+    "DZ": "africa/algeria",
+    "EE": "europe/estonia",
+    "ES": ["europe/spain", "africa/canary-islands"],
+    "FI": "europe/finland",
+    "FO": "europe/faroe-islands",
     "FR": "europe/france",
+    "GB": ["europe/united-kingdom", "europe/guernsey-jersey", "europe/isle-of-man"],
+    "GE": "europe/georgia",
+    "GR": "europe/greece",
+    "HR": "europe/croatia",
+    "HU": "europe/hungary",
+    "IE": "europe/ireland-and-northern-ireland",
+    "IS": "europe/iceland",
+    "IT": "europe/italy",
+    "KZ": "asia/kazakhstan",
+    "LI": "europe/liechtenstein",
+    "LT": "europe/lithuania",
     "LU": "europe/luxembourg",
+    "LV": "europe/latvia",
+    "MA": "africa/morocco",
+    "MC": "europe/monaco",
+    "MD": "europe/moldova",
+    "ME": "europe/montenegro",
+    "MK": "europe/macedonia",
+    "MT": "europe/malta",
     "NL": "europe/netherlands",
+    "NO": "europe/norway",
+    "PL": "europe/poland",
+    "PT": ["europe/portugal", "europe/azores"],
+    "RO": "europe/romania",
+    "RS": "europe/serbia",
+    "RU": ["russia/central-fed-district", "russia/northwestern-fed-district", "russia/south-fed-district", "russia/north-caucasus-fed-district", "russia/volga-fed-district", "russia/kaliningrad"],
+    "SE": "europe/sweden",
+    "SI": "europe/slovenia",
+    "SK": "europe/slovakia",
+    "TN": "africa/tunisia",
+    "TR": "europe/turkey",
+    "UA": "europe/ukraine",
+    "XK": "europe/kosovo",
+    # Zonder eigen extract: uit dat van het buurland, afgebakend met de landsgrens.
+    "GI": "europe/spain",
+    "SM": "europe/italy",
+    "VA": "europe/italy",
 }
 
 _FILTER = re.compile(r'^(nwr|node|way|rel|relation)((?:\[[^\]]+\])+)$')
@@ -120,16 +172,24 @@ def voorfilter(filt):
 # ---------------------------------------------------------------- bestanden
 
 def extract(land, log=print):
-    """Pad naar het landextract; downloadt het als het ontbreekt of te oud is."""
+    """Paden naar de extracten van een land; downloadt wat ontbreekt of te oud is."""
     land = land.upper()
     if land not in GEOFABRIK:
         raise SystemExit(f"Geen Geofabrik-extract gekend voor {land}; vul GEOFABRIK aan in pipeline/pbf.py.")
-    naam = GEOFABRIK[land].split("/")[-1]
-    doel = MAP / f"{naam}.osm.pbf"
+    return [_haal(pad, land, log) for pad in _paden(land)]
+
+
+def _paden(land):
+    p = GEOFABRIK[land]
+    return [p] if isinstance(p, str) else p
+
+
+def _haal(pad, land, log):
+    doel = MAP / f"{pad.split('/')[-1]}.osm.pbf"
     if doel.exists() and time.time() - doel.stat().st_mtime < MAX_OUDERDOM:
         return doel
     MAP.mkdir(parents=True, exist_ok=True)
-    url = f"https://download.geofabrik.de/{GEOFABRIK[land]}-latest.osm.pbf"
+    url = f"https://download.geofabrik.de/{pad}-latest.osm.pbf"
     log(f"{land}: extract downloaden van {url} ...", flush=True)
     tijdelijk = doel.with_suffix(".deel")
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -151,18 +211,23 @@ def _osmium(*args):
 
 def deelbestand(land, filters, log=print):
     """Gefilterd extract met coördinaten in de wegen; bewaard per set filters."""
-    bron = extract(land, log)
+    bronnen = extract(land, log)
+    nieuwste = max(b.stat().st_mtime for b in bronnen)
     uitdrukkingen = sorted({voorfilter(f) for f in filters})
-    sleutel = hashlib.sha1(("\n".join(uitdrukkingen) + str(bron.stat().st_mtime)).encode()).hexdigest()[:10]
+    sleutel = hashlib.sha1(("\n".join(uitdrukkingen) + str(nieuwste)).encode()).hexdigest()[:10]
     doel = MAP / f"{land.lower()}-{sleutel}.osm.pbf"
-    if doel.exists() and doel.stat().st_mtime >= bron.stat().st_mtime:
+    if doel.exists() and doel.stat().st_mtime >= nieuwste:
         return doel
     t0 = time.time()
     log(f"{land}: extract filteren ({len(uitdrukkingen)} uitdrukkingen) ...", flush=True)
     tussen = MAP / f"{land.lower()}-{sleutel}-tags.osm.pbf"
-    _osmium("tags-filter", str(bron), *uitdrukkingen, "-o", str(tussen), "--overwrite")
+    delen = [MAP / f"{land.lower()}-{sleutel}-tags{i}.osm.pbf" for i in range(len(bronnen))]
+    for bron, deel in zip(bronnen, delen):
+        _osmium("tags-filter", str(bron), *uitdrukkingen, "-o", str(deel), "--overwrite")
+    _osmium("merge", *map(str, delen), "-o", str(tussen), "--overwrite")
     _osmium("add-locations-to-ways", str(tussen), "-o", str(doel), "--overwrite")
-    tussen.unlink()
+    for f in (tussen, *delen):
+        f.unlink()
     log(f"  {doel.stat().st_size / 1e6:.0f} MB in {time.time() - t0:.0f} s", flush=True)
     return doel
 
@@ -346,17 +411,47 @@ class Grens:
         return binnen
 
 
+# Landen waarvan een deel een eigen landcode en grens heeft (de Kanaaleilanden, Man).
+GRENS_ISO = {"GB": ["GB", "GG", "JE", "IM"], "RU": []}
+# Rusland: alleen het Europese deel, dus de grens van de extracten zelf (de landsgrens zit er niet volledig in).
+GRENS_POLY = {"RU"}
+
+
+def _poly(pad):
+    """Ringen uit het .poly-bestand van een extract."""
+    req = urllib.request.Request(f"https://download.geofabrik.de/{pad}.poly", headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        regels = r.read().decode().splitlines()[1:]
+    ringen, ring = [], None
+    for regel in regels:
+        d = regel.split()
+        if d == ["END"]:
+            if ring:
+                ringen.append(ring + [ring[0]])
+            ring = None
+        elif len(d) == 1:
+            ring = []
+        elif len(d) == 2 and ring is not None:
+            ring.append([float(d[0]), float(d[1])])
+    return ringen
+
+
 def grens(land, log=print):
     """De landsgrens als Grens, of None als ze niet in het extract zit."""
     cache = MAP / f"{land.lower()}-grens.json"
-    bron = extract(land, log)
-    if cache.exists() and cache.stat().st_mtime >= bron.stat().st_mtime:
+    if cache.exists() and cache.stat().st_mtime >= max(b.stat().st_mtime for b in extract(land, log)):
         with open(cache, encoding="utf-8") as f:
             lijnen = json.load(f)
     else:
-        filt = f'rel["boundary"="administrative"]["admin_level"="2"]["ISO3166-1"="{land.upper()}"]'
-        els = index(land, [filt], log).zoek([filt], geom=True)
-        lijnen = [[[g["lon"], g["lat"]] for g in m["geometry"]]
+        els = []
+        for iso in GRENS_ISO.get(land.upper(), [land.upper()]):
+            filt = f'rel["boundary"="administrative"]["ISO3166-1"="{iso}"]'
+            els += index(land, [filt], log).zoek([filt], geom=True)
+        if land.upper() in GRENS_POLY:
+            els = []
+            lijnen = [r for pad in _paden(land.upper()) for r in _poly(pad)]
+        else:
+            lijnen = [[[g["lon"], g["lat"]] for g in m["geometry"]]
                   for el in els for m in el.get("members", [])
                   if m.get("role") in ("outer", "inner", "") and m.get("geometry")]
         with open(cache, "w", encoding="utf-8") as f:

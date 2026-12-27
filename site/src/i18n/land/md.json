@@ -1,0 +1,128 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général : ambulance, pompiers et police",
+      "116 111": "Téléphone de l’enfant",
+      "0 8008 8008": "Ligne de confiance pour femmes et filles victimes de violences (La Strada)",
+      "0 800 10 008": "Ligne gratuite d’information du régulateur de l’énergie ANRE (électricité et gaz)"
+    },
+    "kanalen": {
+      "Radio Moldova en publieke televisie": {
+        "naam": "Radio Moldova et télévision publique",
+        "soort": "radio et télévision",
+        "wat": "En cas d’alerte, allumez la radio ou la télévision et suivez les recommandations des autorités.",
+        "voorbereiden": "Gardez une radio à piles avec des piles de rechange (ou l’autoradio) et notez la fréquence de Radio Moldova chez vous."
+      },
+      "Sirenes en luidsprekers": {
+        "naam": "Sirènes et haut-parleurs",
+        "soort": "signal",
+        "wat": "Au signal d’une sirène ou d’un haut-parleur : restez calme, allumez la radio ou la télévision et voyez si des voisins ont besoin d’aide.",
+        "voorbereiden": "Convenez en famille de ce que vous ferez."
+      },
+      "IGSU (noodsituatiedienst)": {
+        "naam": "IGSU (service des situations d’urgence)",
+        "soort": "site officiel",
+        "wat": "Guide officiel des 72 premières heures sur igsu.gov.md.",
+        "voorbereiden": "Téléchargez le pdf et gardez-le sur le téléphone ou sur papier."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Entrez tout de suite dans un bâtiment, de préférence à la cave ou au centre d’un bâtiment solide. Fermez fenêtres et portes, coupez ventilation et climatisation. En entrant, retirez la couche extérieure de vêtements. Restez à l’intérieur au moins 24 heures et suivez les consignes.",
+      "opmerking": "La Moldavie n’a pas de centrale nucléaire et aucune ne se trouve à moins d’environ 100 km de la frontière. Les autorités ne donnent pas de zones en km.",
+      "coordinaten_status": "aucun site",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Sachez à l’avance où vous abriter : un local enterré comme une cave, un parking souterrain ou un passage piéton souterrain. Sans abri prévu : à l’intérieur, loin des fenêtres, avec deux murs entre vous et le dehors. Dehors : couchez-vous, protégez la tête, entrouvrez la bouche et rampez vers une tranchée ou une buse en béton."
+    },
+    "voorraad": {
+      "water_bron": "IGSU : en moyenne 3 litres d’eau potable par personne et par jour (4 litres par forte chaleur), à calculer pour 72 heures",
+      "water_status": "valeur officielle"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: Rettungsdienst, Feuerwehr und Polizei",
+      "116 111": "Kindertelefon",
+      "0 8008 8008": "Vertrauenstelefon für Frauen und Mädchen bei Gewalt (La Strada)",
+      "0 800 10 008": "Kostenlose Infoline der Energieaufsicht ANRE (Strom und Gas)"
+    },
+    "kanalen": {
+      "Radio Moldova en publieke televisie": {
+        "naam": "Radio Moldova und öffentliches Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei Alarm Radio oder Fernsehen einschalten und den Empfehlungen der Behörden folgen.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien (oder das Autoradio) bereit und notieren Sie die Frequenz von Radio Moldova an Ihrem Ort."
+      },
+      "Sirenes en luidsprekers": {
+        "naam": "Sirenen und Lautsprecher",
+        "soort": "Signal",
+        "wat": "Bei Warnsignal durch Sirene oder Lautsprecher: Ruhe bewahren, Radio oder TV einschalten und schauen, ob Nachbarn Hilfe brauchen.",
+        "voorbereiden": "Besprechen Sie in der Familie, was Sie dann tun."
+      },
+      "IGSU (noodsituatiedienst)": {
+        "naam": "IGSU (Dienst für Notsituationen)",
+        "soort": "offizielle Website",
+        "wat": "Offizieller Ratgeber für die ersten 72 Stunden auf igsu.gov.md.",
+        "voorbereiden": "Laden Sie die PDF herunter und bewahren Sie sie auf dem Telefon oder auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort in ein Gebäude, am besten in den Keller oder die Mitte eines festen Hauses. Fenster und Türen schließen, Lüftung und Klimaanlage aus. Beim Hereinkommen die äußere Kleidung ablegen. Mindestens 24 Stunden drinnen bleiben und den Anweisungen folgen.",
+      "opmerking": "Moldau hat kein Kernkraftwerk, und keines liegt näher als etwa 100 km an der Grenze. Die Behörden nennen keine Zonen in km.",
+      "coordinaten_status": "keine Standorte",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Wissen Sie vorher, wo Sie Schutz finden: ein tief liegender Raum wie Keller, Tiefgarage oder Fußgängerunterführung. Ohne eigenen Schutzraum: drinnen, weg von Fenstern, zwei Wände zwischen Ihnen und draußen. Im Freien: flach hinlegen, Kopf schützen, Mund leicht öffnen und zu einem Graben oder Betonrohr kriechen."
+    },
+    "voorraad": {
+      "water_bron": "IGSU: im Schnitt 3 Liter Trinkwasser pro Person und Tag (4 Liter bei Hitze), für 72 Stunden rechnen",
+      "water_status": "offizieller Wert"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: ambulance, fire and police",
+      "116 111": "Child helpline",
+      "0 8008 8008": "Trust line for women and girls facing violence (La Strada)",
+      "0 800 10 008": "Free information line of the energy regulator ANRE (electricity and gas)"
+    },
+    "kanalen": {
+      "Radio Moldova en publieke televisie": {
+        "naam": "Radio Moldova and public television",
+        "soort": "radio and TV",
+        "wat": "On an alarm, switch on radio or TV and follow the authorities’ recommendations.",
+        "voorbereiden": "Keep a battery radio with spare batteries (or your car radio) and note the Radio Moldova frequency where you live."
+      },
+      "Sirenes en luidsprekers": {
+        "naam": "Sirens and loudspeakers",
+        "soort": "signal",
+        "wat": "On a warning signal from a siren or loudspeaker: stay calm, switch on radio or TV and check whether neighbours need help.",
+        "voorbereiden": "Agree with your household what you will do."
+      },
+      "IGSU (noodsituatiedienst)": {
+        "naam": "IGSU (emergency situations service)",
+        "soort": "official website",
+        "wat": "Official guide for the first 72 hours at igsu.gov.md.",
+        "voorbereiden": "Download the PDF and keep it on your phone or on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get into a building at once, ideally the basement or the middle of a solid building. Close windows and doors, switch off ventilation and air conditioning. Take off your outer clothing when you come in. Stay inside at least 24 hours and follow instructions.",
+      "opmerking": "Moldova has no nuclear power plant and none lies within about 100 km of the border. The authorities give no zones in km.",
+      "coordinaten_status": "no sites",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Know beforehand where to shelter: a sunken space such as a cellar, underground car park or pedestrian underpass. No dedicated place: indoors, away from windows, with two walls between you and outside. Outdoors: lie flat, cover your head, keep your mouth slightly open and crawl to a trench or concrete pipe."
+    },
+    "voorraad": {
+      "water_bron": "IGSU: on average 3 litres of drinking water per person per day (4 litres in heat), plan for 72 hours",
+      "water_status": "official value"
+    }
+  }
+}

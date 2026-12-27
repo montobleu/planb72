@@ -1,9 +1,9 @@
 ---
 titel: Fractures, sprains and dislocations
 volgorde: 8
-kort: "Keep the injury still in the position in which you find it, cool for no more than 20 minutes and never straighten anything yourself."
+kort: "Keep the injury still in the position you find it, cool for no more than 20 minutes, splint before moving and never straighten anything yourself."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): First aid for fractures"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken
@@ -17,8 +17,12 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Frequently asked questions"
     url: https://112.be/en/frequently-asked-questions
+  - naam: "MedlinePlus: How to make a splint"
+    url: https://medlineplus.gov/ency/article/000040.htm
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 vertaling: machine
-origineel_datum: "2026-11-18"
+origineel_datum: "2026-12-26"
 ---
 
 ## Recognise
@@ -63,7 +67,7 @@ Source: [Gezondheid en Wetenschap: Fractures](https://www.gezondheidenwetenschap
 3. Remove rings and bracelets with a fracture of the arm or hand.
 4. Cool the injury for no more than 20 minutes, with ice cubes in a bag of water or a cold pack. If you have no ice, use cold water. Wrap the ice in a thin cloth and never put it directly on the skin.
 5. Stop cooling if it bothers the casualty. If the pain comes back, you may cool again as soon as the skin is back to a normal temperature.
-6. Check whether there is bleeding, external or internal, and watch for signs of shock, especially with a fracture of the thigh bone (see topic 6).
+6. Check whether there is bleeding, external or internal, and watch for signs of shock, especially with a fracture of the thigh bone (see [Shock](/en/app/eerste-hulp/06-shock/)).
 7. Call 112 or have someone call for a fracture of the leg, ankle or foot. If you cannot get through, see Call 112 if. With a closed fracture of the arm, wrist or hand, the casualty may go to hospital on their own.
 8. Write down the time of the injury. That helps the doctor.
 
@@ -101,15 +105,31 @@ Source: [Gezondheid en Wetenschap: Fractures](https://www.gezondheidenwetenschap
 
 ## If help is a long time coming
 
-- If the casualty has to be moved and the transport will be bumpy or jolting, for example over a long distance across rough terrain, protect the limb, especially a leg, by splinting it. Splint in such a way that pain is kept to a minimum, no additional injury occurs and transport can be safe and quick.
-- Splint in the position in which you found the limb. Stabilise it so that it moves as little as possible.
-- Cool repeatedly if the pain comes back, each time for no more than 20 minutes and only when the skin is back to its normal warmth.
+- Cool again if the pain returns, for no more than 20 minutes each time and only once the skin is back to a normal temperature.
 - With a fracture of a large bone, monitor the signs of shock and keep the casualty lying down and warm.
-- Watch for sensory disturbances, such as tingling, pins and needles or a foot that has gone to sleep, and for signs of compartment syndrome. These are reasons to consult a doctor.
-- Never straighten a joint or limb that is in an abnormal position.
 - Dislocations and fractures must always be treated by a healthcare professional. Seek that care as soon as possible.
 
-Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Fractures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Dislocations](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting)
+### Splinting
+
+Splint if you have to move the casualty or if no health professional will come for hours or days.
+
+1. Treat the wound first. Rinse an open fracture with water that has been boiled and cooled, cover it with something clean and never push bone back.
+2. Take something rigid: a board, a stick or a rolled-up newspaper. A rolled blanket also works. Put soft cloth in between.
+3. Splint the limb in the position you found it. Include the joint above and the joint below the injury.
+4. Tie it in place with strips of cloth, a belt or tape, above and below the injury. Do not place a knot on the injury itself.
+5. Tape a broken finger or toe to the one next to it. Put an arm in a sling made from a scarf or shirt, against the chest.
+6. Check the fingers or toes, often in the first hour and then several times a day. If they turn pale, cold, swollen or numb, loosen the splint. If the splint makes the pain worse, remove it.
+
+### The following days and weeks
+
+- A broken arm must be kept still for about 1 month, then another 1 month without heavy work. A broken leg about 2 months.
+- A sprain needs 3 to 4 weeks. If pain and swelling have not eased after 48 hours, seek medical help: it may be a fracture.
+- Broken ribs: do not bind the chest. Let the person rest and take 4 to 5 deep breaths every 2 hours, even if it hurts. This helps prevent pneumonia.
+- Care for the wound of an open fracture every day, as in [Wound care](/en/app/eerste-hulp/17-wondverzorging-en-infectie/).
+
+**Take the casualty to a hospital yourself** if there is an open fracture, a broken thigh bone, a dislocation, a limb at an odd angle, fingers or toes that stay numb, pale or cold, or signs of compartment syndrome. Do not wait: the longer a dislocation lasts, the harder it is to treat.
+
+Source: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Gezondheid en Wetenschap: Fractures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Dislocations](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [MedlinePlus: How to make a splint](https://medlineplus.gov/ency/article/000040.htm) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Call 112 if
 
@@ -123,8 +143,7 @@ See a doctor if the swelling is very pronounced, the limb is in an abnormal posi
 
 **If you cannot get through**
 
-- Only leave the casualty alone if there is no other option. Point directly at a bystander to get help and tell them where it is, what happened, how many casualties there are and what condition they are in.
-- See also topic 1 (If you cannot get through: getting help without a phone) and Emergency numbers in the app, If you cannot call.
+- Send someone for help and stay with the casualty yourself. Tell them: the location, what happened, how many casualties and their condition. Only leave yourself if there is really no other way. Other ways to get help are in [Emergency numbers](/en/app/noodnummers/#als-bellen-niet-lukt).
 
 Source: [Gezondheid en Wetenschap: Fractures](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-breuken) · [Gezondheid en Wetenschap: Sprains](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-verstuiking) · [Gezondheid en Wetenschap: Dislocations](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-ontwrichting) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Frequently asked questions](https://112.be/en/frequently-asked-questions)
 

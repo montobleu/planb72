@@ -1,152 +1,149 @@
 ---
 titel: "Oorlogsdreiging of oorlog"
 volgorde: 17
-kort: "De spanning loopt op, er wordt gevochten in de buurt of je leeft in een gebied in oorlog: wat je eerst regelt en hoe je veilig blijft."
+kort: "Dagen en weken met oorlog in de buurt: beslissen of je blijft of vertrekt, water en stroom benutten zolang ze er zijn, en een dagritme waarmee je het volhoudt."
 stappen:
-  - "Klinkt er een alarm of hoor je inslagen: schuil meteen onder de grond, of in een binnenruimte met minstens twee muren tussen jou en buiten."
-  - "Luister naar de radio op batterijen en volg alleen de instructies van de overheid en de hulpdiensten."
-  - "Leg vluchttas, papieren, geneesmiddelen en contant geld klaar bij de deur."
-  - "Vul water bij zolang er druk op de leiding staat en laad alles op zolang er stroom is."
-  - "Spreek met je gezin een schuilplek, een ontmoetingspunt en een contactpersoon buiten de streek af."
-  - "Beslis vroeg of je vertrekt. Vertrek overdag, langs wegen die anderen gebruiken en die de overheid aanraadt."
-  - "Blijf weg van militairen, militaire voertuigen en onbekende voorwerpen op de grond."
+  - "Klinkt er een alarm of hoor je inslagen, schuil dan eerst. Lees de rest daarna."
+  - "Vul nu alles met water en laad alles op, zolang er druk en stroom is."
+  - "Beslis vandaag of je blijft of vertrekt. Vertrek overdag, langs een weg die anderen nog gebruiken."
+  - "Richt de beste schuilplek in om er te slapen, met water, eten, licht, radio, dekens en een toiletemmer."
+  - "Steek papieren, geld en telefoonnummers op je lichaam en leg de vluchttas bij de deur."
+  - "Spreek een ontmoetingspunt af en een contactpersoon buiten de streek."
+  - "Ga alleen naar buiten voor water, geneesmiddelen of hulp, en zeg wanneer je terug bent."
 niet:
   - "Film of deel geen inslagen, troepen of verdedigingswerken."
   - "Raak geen munitie, wrakstukken of drones aan."
-  - "Ga niet naar de plaats van een inslag kijken: een tweede kan volgen."
-  - "Draag geen militaire kleding en neem niet deel aan gevechten."
+  - "Draag geen legerkleding en neem niet deel aan gevechten."
+  - "Stook of kook niet in de kelder. CO ruik je niet en het doodt."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "Nationaal Crisiscentrum: Internationaal gewapend conflict"
     url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc"
-  - naam: "Nationaal Crisiscentrum: Hybride dreigingen"
-    url: "https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen"
   - naam: "dovidka.info: in gevechtsgebied"
     url: "https://dovidka.info/en/in-the-combat-area/"
-  - naam: "MCF (Zweden): In case of crisis or war"
-    url: "https://rib.msb.se/filer/pdf/31523.pdf"
-  - naam: "Suomi.fi (Finland): militaire conflicten"
-    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
-  - naam: "American Academy of Pediatrics: je kinderen terugvinden na een ramp"
-    url: "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx"
-  - naam: "Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging"
-    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
-  - naam: "ICRC: Staying alive"
-    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
-  - naam: "dovidka.info: schuilplaats"
-    url: "https://dovidka.info/en/what-is-shelter/"
   - naam: "dovidka.info: winter zonder stroom, gas en water"
     url: "https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/"
+  - naam: "MCF: In case of crisis or war (brochure)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
+  - naam: "ICRC: Staying alive"
+    url: "https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf"
+  - naam: "Dovidka.info: What is a shelter"
+    url: "https://dovidka.info/en/what-is-shelter/"
+  - naam: "Suomi.fi: General instructions, how to seek shelter indoors"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations"
+  - naam: "Suomi.fi: Military conflicts and civil defence"
+    url: "https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence"
+  - naam: "Nationaal Crisiscentrum: Informatie tijdens een noodsituatie"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie"
   - naam: "UNICEF: kinderen en mijnveiligheid"
     url: "https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children"
+  - naam: "American Academy of Pediatrics: je kinderen terugvinden na een ramp"
+    url: "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx"
+  - naam: "Nationaal Crisiscentrum: een plan in jouw buurt of vereniging"
+    url: "https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging"
   - naam: "dovidka.info: omgaan met mijnengevaar"
     url: "https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/"
-  - naam: "Ready.gov: explosies"
+  - naam: "Ready.gov: Explosions"
     url: "https://www.ready.gov/explosions"
-  - naam: "Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden"
-    url: "https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf"
-  - naam: "ICRC: de regels van de oorlog"
-    url: "https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions"
-  - naam: "ICRC: humanitaire corridors"
-    url: "https://icrc.org/en/document/how-humanitarian-corridors-work"
 ---
 
-## Herkennen
+Vallen er nu bommen of drones, ga dan naar [Luchtalarm](/app/wat-nu/luchtalarm/). Deze kaart gaat over de uren ertussen en de weken erna. Hoe je leeft in een kelder, door een controlepost gaat of een corridor gebruikt, staat in de gids [Gewapend conflict](/app/gids/gewapend-conflict/).
 
-**De situatie in België.** Het Nationaal Crisiscentrum schat de kans op een gewapend conflict op Belgisch grondgebied zeer laag in. Waarschijnlijker zijn de gevolgen van een oorlog elders: verstoorde aanvoer van brandstof, voedsel en gas, onrust op de financiële markten en de komst van mensen op de vlucht. Ook sabotage, cyberaanvallen en misleidende berichten kunnen bij een oplopende spanning horen.
+## Wat valt weg
 
-| Fase | Wat je merkt | Wat je doet |
-|---|---|---|
-| Spanning loopt op | veel nieuws, hamsteren, storingen, geruchten | voorraad aanvullen, afspraken maken, papieren klaarleggen |
-| Aanvallen op afstand | alarmen, uitval van stroom, water of netwerk | bij elk alarm schuilen, daartussen water, eten en rust regelen |
-| Gevechten dichtbij | schoten, inslagen, militairen in de straat | binnen en laag blijven, of vroeg vertrekken langs een veilige weg |
+- **Stroom en netwerk,** soms uren, soms weken. Daarmee ook de pomp van de verwarming, de betaalkaart en de lift.
+- **Water,** vaak kort na de stroom.
+- **Winkels en apotheken** gaan onregelmatig open en nemen alleen contant geld.
+- **Hulpdiensten** komen laat of niet. Reken op jezelf en de buren: [Ziek zonder arts](/app/gids/ziek-zonder-arts/).
+- **Wegen** kunnen van de ene op de andere dag dicht zijn.
 
-Deze kaart gaat over de dagen en weken rond een oorlog. Voor de eerste minuten van een aanval uit de lucht is er de kaart [Luchtalarm of gewapend conflict](/app/wat-nu/luchtalarm/).
+Bron: [Nationaal Crisiscentrum: Internationaal gewapend conflict](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-Bron: [Nationaal Crisiscentrum: Internationaal gewapend conflict](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc) · [Nationaal Crisiscentrum: Hybride dreigingen](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/hybride-dreigingen) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/)
+## Eerste uren
 
-## Voorbereiden
+### Water en stroom binnenhalen
 
-- Zorg dat je minstens een week voor jezelf kunt zorgen. Hoeveel water en eten dat is, staat in de gids over de noodvoorraad.
-- Zoek de dichtste schuilplekken bij je huis, je werk en de school van je kinderen, en ga er één keer te voet heen.
-- Berg identiteitskaarten, bewijzen van gezinsband, medische gegevens en verzekeringspapieren samen op in een waterdichte map. Bewaar kopieën op een tweede plaats.
-- Verdeel geld en papieren over verschillende tassen en zakken, zodat je bij verlies niet alles kwijt bent.
-- Schrijf belangrijke telefoonnummers op papier. Laat kinderen de naam van hun ouders en 1 telefoonnummer uit het hoofd leren.
-- Spreek met de buren af wie hulp nodig heeft en wie een radio, gereedschap of medische kennis heeft. Zie [Buurthulp organiseren](/app/gids/buurthulp-organiseren/).
+1. Vul eerst flessen en potten met drinkwater: 3 liter per persoon per dag.
+2. Vul daarna het bad, emmers en vuilnisbakken met waswater. Schrijf erop wat drinkbaar is.
+3. Laad telefoons, powerbanks en lampen op. Zet daarna alles uit wat je niet nodig hebt.
+4. Kook wat bederft en eet dat eerst.
+5. Zoek de hoofdkraan van gas en water en de hoofdschakelaar. Sluit het gas af voor je gaat schuilen.
 
-Bron: [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi (Finland): militaire conflicten](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Nationaal Crisiscentrum: Een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
+### Blijven of vertrekken
 
-## Tijdens
+Beslis vroeg en samen. Vertrekken terwijl er gevochten wordt, is het gevaarlijkst.
 
-### Thuis
+**Vertrek als** de overheid het vraagt, als je huis bij een militair doel, brug, station of brandstofopslag ligt, als er iemand meegaat die traag is, of als je geen goede schuilplek hebt. En alleen zolang de weg nog open is.
 
-- Slaap en leef zo ver mogelijk van ramen, op een lage verdieping of in de kelder.
-- Kleef folie op de ruiten en hang zware gordijnen dicht: dat vermindert rondvliegend glas.
-- Hoor je schoten: ga liggen, blijf weg van het raam en kruip naar een ruimte met minstens twee muren tussen jou en het geluid.
-- Hou in de schuilplek water, eten, een zaklamp, een radio, geneesmiddelen, warme kleding en een emmer met zakken als toilet klaar.
-- Gebruik in een kelder geen vuur, kookstel of barbecue: koolstofmonoxide ruik je niet.
-- Moet je iemand laten weten hoe het gaat, stuur dan een kort tekstbericht in plaats van te bellen.
+**Blijf als** er op de weg gevochten wordt, als niemand kan zeggen of ze veilig is, of als het donker wordt.
 
-### Buiten of onderweg
+Vraag het aan mensen die er net vandaan komen. Laat een briefje achter: wanneer, met wie en waarheen. Hoe je vertrekt, staat in [Evacueren](/app/gids/evacuatie/).
 
-- Beperk verplaatsingen. Ga niet in het donker en niet tijdens een alarm.
-- Vraag aan mensen die er vandaan komen welke wegen nog gebruikt worden.
-- Hoor je een inslag of een fluitend geluid: laat je vallen, liefst in een greppel, en bedek je hoofd. Wacht niet op de volgende.
-- Blijf na schoten liggen tot het minstens 5 minuten stil is.
-- Aan een controlepost: traag naderen, stoppen, handen zichtbaar, beleefd blijven, papieren pas nemen als het gevraagd wordt.
+Bron: [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf) · [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [Nationaal Crisiscentrum: Internationaal gewapend conflict](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/internationaal-gewapend-conflict-igc)
 
-### In de auto
+## Eerste dagen
 
-- Hou afstand van militaire voertuigen en konvooien.
-- Vallen inslagen dichtbij, op ongeveer 50 tot 100 m: stop, stap uit en ga plat in een greppel liggen, niet onder of naast de auto. Vallen ze veraf, rij dan vlot door.
-- Dim je lichten ruim voor een controlepost en doe de binnenverlichting aan.
+**Verhuis naar binnen en naar beneden.** Slaap en leef in de kelder of in een gang met twee muren tot buiten. Kleef folie op de ramen en hou gordijnen dicht. Laat 's avonds geen licht naar buiten schijnen.
 
-### Op het werk of op school
+**Verdeel het werk.** Eén persoon per taak: water, eten, toilet, licht en radio, zieken, kinderen, uitkijk. Wissel elke paar dagen.
 
-- Ga naar de schuilplek van het gebouw en laat je registreren als iemand een lijst bijhoudt.
-- Haal kinderen niet op tijdens een alarm. Op school schuilen ze beter dan onderweg. Spreek vooraf af wie ze na het alarm ophaalt.
+**Hou een vast ritme.**
 
-### Kinderen
+| Moment | Wat je doet |
+|---|---|
+| Ochtend | Radio, water tellen, toiletemmer leegmaken, handen wassen |
+| Stilste uren overdag | Water of geneesmiddelen halen, verluchten, warm eten maken |
+| Namiddag | Slapen om beurten, herstellen, tas en licht nakijken |
+| Voor het donker | Eten, iedereen binnen, schoenen en lamp naast het bed |
+| Nacht | Eén persoon wakker, de anderen slapen |
 
-- Vertel in korte, eerlijke zinnen wat er gebeurt en wat jullie gaan doen.
-- Geef elk kind een kaartje met naam, geboortedatum en telefoonnummers van de ouders, onder de kleding.
-- Leer de regel voor onbekende voorwerpen: niets oprapen, dezelfde weg terug, een volwassene halen.
+**Naar buiten.** Ga met twee, overdag, langs een weg die je kent. Weet waar je onderweg dekking vindt. Is er een alarm, ga dan niet.
 
-### Kwetsbare personen
+**Luister op vaste uren** naar de radio, bijvoorbeeld twee keer per dag. Dat spaart batterijen en zenuwen. Werkt het netwerk, stuur dan een kort tekstbericht.
 
-- Vertrek met wie slecht ter been is vroeger dan de anderen; wachten maakt het moeilijker.
-- Regel op tijd een reserve van geneesmiddelen en hulpmiddelen. Zie [Medicatie en zorg](/app/gids/medicatie-en-zorg/).
-- Leg mensen met ademhalings- of hartproblemen in de schuilplek dicht bij de verluchting.
+Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [Suomi.fi: General instructions, how to seek shelter indoors](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/general-instructions-on-preparedness-home-emergency-supplies-and-on-what-to-do-in-different-situations) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Nationaal Crisiscentrum: Informatie tijdens een noodsituatie](https://crisiscentrum.be/nl/wat-kan-jij-doen/informeer-je/informatie-tijdens-een-noodsituatie)
 
-### Huisdieren en dieren
+## Langer dan drie dagen
 
-- Hou een reismand of leiband klaar bij de deur en oefen het binnengaan. Niet elke schuilplek laat dieren toe: vraag het vooraf.
+- **Tel de voorraad** en deel hem door het aantal dagen dat je moet volhouden, niet door de honger van vandaag. Zie [Lange uitval](/app/gids/lange-uitval/).
+- **Water is het eerste wat opraakt.** Zoek een put, beek of regenton voor je leeg bent, en zuiver alles: [Water](/app/gids/water/).
+- **Koken** doe je buiten of bij een open raam, nooit in de schuilplek: [Koken zonder stroom](/app/gids/koken-zonder-stroom/).
+- **Kou.** Leef met iedereen in één kleine ruimte en hang er dekens of folie rond: [Warm blijven](/app/gids/warmte-en-koelte/).
+- **Ziekte komt van vuile handen en een vol toilet.** Hou afval ver van water en eten: [Hygiëne en sanitair](/app/gids/hygiene-en-sanitair/).
+- **Kijk de beslissing elke dag na.** Is het water bijna op, komt het front dichter of raakt de schuilplek beschadigd, vertrek dan bij de eerstvolgende veilige kans.
+- **Doe iets gewoons:** een vast uur eten, een spel, een verhaal, een taak voor elk kind.
 
-Bron: [ICRC: Staying alive](https://www.icrc.org/eng/assets/files/other/icrc_002_0717.pdf) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: schuilplaats](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [Suomi.fi (Finland): militaire conflicten](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [UNICEF: kinderen en mijnveiligheid](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx)
+Bron: [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: winter zonder stroom, gas en water](https://dovidka.info/en/complete-apocalypse-how-to-survive-a-difficult-winter-without-electricity-gas-and-water/) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-## Daarna
+## Wie extra hulp nodig heeft
 
-- Blijf nog binnen tot de overheid zegt dat het veilig is.
-- Let op je voeten. Na gevechten kan overal munitie liggen, ook in bermen, tuinen en lege huizen. Zie [Mijnen en munitie](/app/gids/mijnen-en-munitie/).
-- Ga niet in beschadigde gebouwen.
-- Laat familie weten waar je bent. Ben je iemand kwijt, volg dan [Vermist en herenigen](/app/gids/vermist-en-herenigen/).
-- Ben je langere tijd weg van huis, lees dan [Op de vlucht en in de opvang](/app/gids/op-de-vlucht-en-in-de-opvang/).
-- Is iemand in direct gevaar: bel 112. Lukt bellen niet, probeer dan een ander toestel of ga naar een ziekenhuis, brandweerkazerne of politiekantoor. Zie Noodnummers in de app.
+- **Wie slecht stapt, zwanger is of kleine kinderen heeft,** vertrekt vroeger dan de anderen.
+- **Wie elke dag geneesmiddelen neemt:** schrijf naam, sterkte en uren op papier en haal een reserve zolang de apotheek open is. Zie [Medicatie en zorg](/app/gids/medicatie-en-zorg/).
+- **Hart- of longpatiënten** liggen in de schuilplek waar de verse lucht binnenkomt.
+- **Kinderen** dragen onder hun kleren een kaartje met naam, geboortedatum en telefoonnummers. Leer hen: niets oprapen, dezelfde weg terug, een volwassene halen.
+- **Buren die alleen wonen** neem je mee in jullie schuilplek en dagritme.
+- **Huisdieren:** hou leiband of mand bij de deur. Niet elke gedeelde schuilplek laat dieren toe.
 
-Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Ready.gov: explosies](https://www.ready.gov/explosions)
+Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [UNICEF: kinderen en mijnveiligheid](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Nationaal Crisiscentrum: een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)
 
-## Niet doen
+## Als het voorbij is
 
-- Film of deel geen inslagen, hun plaats of tijdstip, en geen militaire bewegingen.
-- Neem geen munitie, uniformdelen of wrakstukken mee als aandenken.
-- Gebruik het kenteken van het Rode Kruis niet op je auto of huis. Dat is misbruik en verzwakt de bescherming van wie het wel mag dragen.
-- Stuur geen berichten door die je niet kunt nagaan. Zie [Desinformatie](/app/gids/desinformatie/).
+- Blijf binnen tot de radio of de hulpdiensten zeggen dat het veilig is.
+- Loop alleen op verharde, gebruikte wegen. In bermen, tuinen en lege huizen kan munitie liggen: [Mijnen en munitie](/app/gids/mijnen-en-munitie/).
+- Ga geen beschadigd gebouw in, ook niet je eigen huis.
+- Iemand kwijt: [Vermist en herenigen](/app/gids/vermist-en-herenigen/). Langer weg van huis: [Op de vlucht en in de opvang](/app/gids/op-de-vlucht-en-in-de-opvang/).
 
-Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [Rode Kruis-Vlaanderen: internationaal humanitair recht in vragen en antwoorden](https://jeugd.rodekruis.be/storage/jrk/2024-122-brochure-ihr-vraag-antwoorden-210x285-dig.pdf) · [MCF (Zweden): In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf)
+Bron: [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [dovidka.info: omgaan met mijnengevaar](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/) · [Ready.gov: Explosions](https://www.ready.gov/explosions)
 
-## Meer informatie
+## Vooraf klaarleggen
 
-De gids [Gewapend conflict](/app/gids/gewapend-conflict/) legt alles uitgebreider uit: beschietingen en drones, het leven in een kelder, controleposten, evacuatiecorridors en wat het oorlogsrecht voor burgers betekent.
+- [ ] Water, eten en licht voor minstens een week: [Noodvoorraad](/app/gids/noodvoorraad/).
+- [ ] Een ingerichte schuilplek en een tweede buitenshuis: [Schuilplek in huis](/app/gids/schuilplek-in-huis/).
+- [ ] Papieren in een waterdichte map, kopieën op een tweede plaats.
+- [ ] Contant geld in kleine briefjes, verdeeld over verschillende zakken.
+- [ ] Telefoonnummers op papier. Elk kind kent één nummer uit het hoofd.
+- [ ] Twee wegen om te vertrekken, op een papieren kaart.
+- [ ] Afspraken met de buren over wie een radio, gereedschap of medische kennis heeft.
 
-Bron: [ICRC: de regels van de oorlog](https://www.icrc.org/en/document/ihl-rules-of-war-FAQ-Geneva-Conventions) · [ICRC: humanitaire corridors](https://icrc.org/en/document/how-humanitarian-corridors-work)
+Bron: [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [dovidka.info: in gevechtsgebied](https://dovidka.info/en/in-the-combat-area/) · [American Academy of Pediatrics: je kinderen terugvinden na een ramp](https://www.healthychildren.org/English/safety-prevention/all-around/Pages/reuniting-with-your-children-after-a-disaster.aspx) · [Nationaal Crisiscentrum: een plan in jouw buurt of vereniging](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-plan/een-plan-jouw-buurt-vereniging)

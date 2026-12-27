@@ -1,7 +1,7 @@
 ---
 titel: Plusieurs victimes
 volgorde: 29
-kort: "Signalez d'abord ce qui s'est passé et combien il y a de blessés. Rassemblez ceux qui peuvent marcher. Allez ensuite vers les victimes silencieuses, arrêtez les hémorragies graves et libérez les voies respiratoires, et ne revenez qu'après pour des soins plus complets."
+kort: "Regroupez ceux qui marchent. Allez d'abord vers les silencieux : libérez les voies respiratoires, arrêtez les hémorragies. Comptez, envoyez chercher de l'aide."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -33,7 +33,6 @@ Les étapes ci-dessous sont conçues pour des aidants ayant une formation de bas
 
 Source : [Rode Kruis Tervuren : Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England : Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf)
 
-
 ## Que faire
 
 ### Les premières minutes
@@ -57,10 +56,10 @@ Examinez toujours un enfant de moins de 2 ans parmi les premiers. Chez un enfant
 
 Soyez bref. N'arrêtez que ce qui met la vie en danger maintenant, puis continuez.
 
-1. **Saigne-t-elle gravement ?** Comprimez la plaie. Laissez un témoin ou la victime elle-même continuer à comprimer. Si vous avez un garrot, vous pouvez ici l'utiliser comme première mesure rapide en cas d'hémorragie d'un bras ou d'une jambe mettant la vie en danger (voir le sujet 3). **D'abord.**
+1. **Saigne-t-elle gravement ?** Comprimez la plaie. Laissez un témoin ou la victime elle-même continuer à comprimer. Si vous avez un garrot, vous pouvez ici l'utiliser comme première mesure rapide en cas d'hémorragie d'un bras ou d'une jambe mettant la vie en danger (voir [Hémorragie grave](/fr/app/eerste-hulp/03-ernstige-bloeding/)). **D'abord.**
 2. **Parle-t-elle normalement ?** Cherchez une plaie due à un objet tranchant ou projeté au cou, à la poitrine, au dos, aux aisselles, au ventre, aux aines ou aux fesses. S'il y en a une : **d'abord.** S'il n'y en a pas : **ensuite.**
 3. **Ne parle-t-elle pas ou est-elle confuse ?** Libérez les voies respiratoires et observez la respiration pendant 10 secondes au plus. Si elle respire, mettez-la en position latérale de sécurité. **D'abord.**
-4. **Ne respire-t-elle pas ?** Libérez les voies respiratoires. Ne commencez une réanimation que s'il y a assez d'aidants et si personne d'autre ne se vide de son sang ou n'étouffe pendant ce temps (voir le sujet 2). S'il y a trop peu d'aidants, mettez la victime sur le côté et continuez.
+4. **Ne respire-t-elle pas ?** Libérez les voies respiratoires. Ne commencez une réanimation que s'il y a assez d'aidants et si personne d'autre ne se vide de son sang ou n'étouffe pendant ce temps (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)). S'il y a trop peu d'aidants, mettez la victime sur le côté et continuez.
 
 ### Ensuite
 
@@ -71,10 +70,9 @@ Soyez bref. N'arrêtez que ce qui met la vie en danger maintenant, puis continue
 
 Source : [Rode Kruis Tervuren : Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [NHS England : Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Si les secours tardent à arriver
 
-- Rassemblez les victimes en un seul endroit abrité si c'est possible sans danger (voir le sujet 28). Placez celles qui passent d'abord le plus près de la voie d'accès.
+- Rassemblez les victimes en un seul endroit abrité si c'est possible sans danger (voir [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/)). Placez celles qui passent d'abord le plus près de la voie d'accès.
 - Tenez une fiche pour chaque victime : nom, lésion, ce qui a été fait et l'heure. Fixez-la sur elle.
 - Tenez tout le monde au chaud avec des couvertures, des vestes ou du carton sous et sur le corps.
 - Laissez les blessés bien conscients veiller les uns sur les autres.
@@ -96,7 +94,6 @@ Suivez ensuite les consignes des services de secours.
 
 Source : [NHS England : Ten Second Triage, non-clinical responders](https://www.england.nhs.uk/wp-content/uploads/2018/12/naru-tst-non-clinical-responders-supplementary-information.pdf) · [FEMA : CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
 
-
 ## Appelez le 112 si
 
 - il y a plus d'un blessé, même si les lésions semblent légères ;
@@ -105,12 +102,10 @@ Source : [NHS England : Ten Second Triage, non-clinical responders](https://www.
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Envoyez deux personnes avec un mot : lieu, ce qui s'est passé, nombre de blessés, nombre dans le groupe **d'abord**.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Rode Kruis Tervuren : Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

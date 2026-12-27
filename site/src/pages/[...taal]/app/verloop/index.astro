@@ -10,7 +10,7 @@ export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = VERLOOP[taal];
 const g = GEMEEN[taal];
-const verwant = hulpmiddelen(taal).groepen.flatMap(([, , tegels]) => tegels).filter(([href]) => ['/app/metronoom/', '/app/medische-kaart/'].includes(href));
+const verwant = hulpmiddelen(taal).groepen.flatMap(([, tegels]) => tegels).filter(([href]) => ['/app/metronoom/', '/app/medische-kaart/'].includes(href));
 const tellers = [['adem', t.adem, t.tikAdem], ['hart', t.hart, t.tikHart]];
 ---
 <App taal={taal} titel={t.titel} tab="meer">

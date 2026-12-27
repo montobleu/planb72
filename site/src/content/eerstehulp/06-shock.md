@@ -1,9 +1,9 @@
 ---
 titel: Shock
 volgorde: 6
-kort: "Shock is een falende bloedsomloop. Leg de persoon neer, behandel de oorzaak, laat 112 bellen of hulp halen en hou hem warm en rustig."
+kort: "Leg de persoon neer, stop het bloeden, hou hem warm en rustig en controleer elke minuut de ademhaling. Zoek zo snel mogelijk medische hulp."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
   - naam: "Gezondheid en Wetenschap (Rode Kruis-Vlaanderen): Eerste hulp bij shock"
     url: https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-shock
@@ -21,6 +21,8 @@ bronnen:
     url: https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf
   - naam: "112.be: Veelgestelde vragen"
     url: https://112.be/nl/veelgestelde-vragen
+  - naam: "Hesperian: First Aid"
+    url: https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf
 ---
 
 ## Herkennen
@@ -55,10 +57,10 @@ Bron: [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/ee
 3. Beoordeel de toestand: ga na wat er mis is, controleer het bewustzijn en open zo nodig de luchtweg en controleer de ademhaling.
 4. Bel 112 onmiddellijk of laat iemand bellen. Lukt bellen niet, zie Bel 112 als.
 5. Behandel de oorzaak als je die kent:
-   - Ernstige uitwendige bloeding: druk 10 minuten met je handen op de wonde, hou het ledemaat omhoog als dat kan, leg daarna een drukverband aan of druk op een propere doek, en blijf drukken tot de hulp er is (zie onderwerp 3).
-   - Zware allergische reactie: help de persoon zijn eigen adrenaline-auto-injector te gebruiken (zie onderwerp 15).
-   - Grote brandwonde: koel en dek af, en voorkom dat de brandwonde de grond raakt (zie onderwerp 7).
-   - Vermoeden van hartaanval: laat de persoon rusten (zie onderwerp 16).
+   - Ernstige uitwendige bloeding: druk 10 minuten met je handen op de wonde, hou het ledemaat omhoog als dat kan, leg daarna een drukverband aan of druk op een propere doek, en blijf drukken tot de hulp er is (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)).
+   - Zware allergische reactie: help de persoon zijn eigen adrenaline-auto-injector te gebruiken (zie [Allergische reactie](/app/eerste-hulp/15-allergische-reactie/)).
+   - Grote brandwonde: koel en dek af, en voorkom dat de brandwonde de grond raakt (zie [Brandwonden](/app/eerste-hulp/07-brandwonden/)).
+   - Vermoeden van hartaanval: laat de persoon rusten (zie [Beroerte en hartinfarct](/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)).
 6. Kies de houding volgens de situatie:
    - Standaard: plat op de rug.
    - Ademt de persoon moeilijk of voelt hij zich niet goed op de rug: help hem in de houding die voor hem het prettigst is, bijvoorbeeld zittend en achteroverleunend of voorovergebogen.
@@ -69,7 +71,7 @@ Bron: [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/ee
 8. Laat het slachtoffer geen inspanning doen. Hou het zo rustig mogelijk, bijvoorbeeld door met het te praten.
 9. Controleer elke minuut het bewustzijn en de ademhaling.
 10. Geef niets te eten of te drinken. Geef geen pijnstillers bij een vermoeden van inwendige bloeding, ook niet als het slachtoffer erom vraagt.
-11. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start dan reanimatie (zie onderwerp 2).
+11. Wordt het slachtoffer bewusteloos en ademt het niet normaal, start dan reanimatie (zie [Reanimatie](/app/eerste-hulp/02-reanimatie-en-aed/)).
 12. Trek na de eerste hulp je handschoenen uit en was of ontsmet je handen.
 
 ### Kinderen en ouderen
@@ -82,14 +84,15 @@ Bron: [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/ee
 
 Shock is levensbedreigend en heeft altijd medische zorg nodig. Wat je kan doen terwijl je wacht:
 
-- Blijf de oorzaak behandelen. Bij een bloeding: blijf drukken. Een tourniquet blijft zitten (zie onderwerp 3).
+- Blijf de oorzaak behandelen. Bij een bloeding: blijf drukken. Een tourniquet blijft zitten (zie [Ernstige bloeding](/app/eerste-hulp/03-ernstige-bloeding/)).
 - Voorkom warmteverlies. Ernstig gewonden koelen snel af en dat verhoogt het risico op overlijden. Doe natte kleding uit, leg karton, een jas of een deken tussen het slachtoffer en de grond, wikkel het in droge lagen of een nooddeken en bescherm het tegen de wind met je lichaam of met voorwerpen.
 - Hou het slachtoffer liggen en rustig. Laat het niet rechtstaan of rondlopen.
 - Praat met het slachtoffer, hou een hand vast en maak oogcontact. Moet je weg om een ander slachtoffer te helpen, zeg dat en vraag iemand om te blijven.
 - Controleer elke minuut het bewustzijn en de ademhaling. Noteer veranderingen.
-- Verandert de toestand en werkt de telefoon, meld dat dan opnieuw aan 112. Moet iemand om hulp gaan, geef die persoon precieze informatie over de plaats en de toestand mee.
+- Komt er urenlang geen hulp en is de persoon helder en kan hij goed slikken, geef dan kleine slokjes water of ORS. Doe dat niet bij een letsel aan buik of borst, bij een vermoeden van inwendige bloeding of als hij suf is.
+- Komt er geen ziekenwagen en geldt een van de punten onder Bel 112 als, breng de persoon dan zelf naar een ziekenhuis of arts. Hoe je dat veilig doet: [Een slachtoffer verplaatsen](/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
-Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-shock)
+Bron: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA: Until Help Arrives](https://ready.gov/sites/default/files/2020-07/until-help-arrives-instructor-guide.pdf) · [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-shock) · [Hesperian: First Aid](https://hesperian.org/wp-content/uploads/pdf/en_wtnd_2022/en_wtnd_2022_10.pdf)
 
 ## Bel 112 als
 
@@ -102,8 +105,7 @@ Leg de hulpdienst duidelijk uit wat de toestand is, welke tekens van shock je zi
 
 **Lukt bellen niet**
 
-- Laat het slachtoffer alleen als er geen andere mogelijkheid is. Wijs een omstander rechtstreeks aan om hulp te halen en geef mee waar het is, wat er gebeurd is, hoeveel slachtoffers er zijn en hoe ze eraan toe zijn.
-- Zie ook onderwerp 1 (Lukt bellen niet: hulp halen zonder telefoon) en Noodnummers in de app, Als bellen niet lukt.
+- Stuur iemand om hulp en blijf zelf bij het slachtoffer. Geef mee: de plaats, wat er gebeurd is, hoeveel slachtoffers en hun toestand. Ga alleen zelf weg als het echt niet anders kan. Hoe je verder hulp haalt, staat in [Noodnummers](/app/noodnummers/#als-bellen-niet-lukt).
 
 Bron: [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-shock) · [Gezondheid en Wetenschap: Inwendige bloeding in de buik](https://www.gezondheidenwetenschap.be/eerste-hulp/inwendige-bloeding-in-de-buik) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen)
 
@@ -112,7 +114,7 @@ Bron: [Gezondheid en Wetenschap: Shock](https://www.gezondheidenwetenschap.be/ee
 - Laat het slachtoffer geen inspanning doen en niet rechtstaan.
 - Leg iemand die moeilijk ademt niet plat als hij daardoor nog moeilijker ademt.
 - Til de benen niet op als ze gewond zijn of als het slachtoffer zich er slechter door voelt.
-- Geef niets te eten of te drinken.
+- Geef niets te eten of te drinken. De enige uitzondering staat onder Als hulp lang op zich laat wachten.
 - Geef geen pijnstillers bij een vermoeden van inwendige bloeding.
 - Laat het slachtoffer niet afkoelen.
 - Laat het slachtoffer niet alleen.

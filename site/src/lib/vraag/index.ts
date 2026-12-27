@@ -346,7 +346,9 @@ export function zoek(ix: VraagIndex, vraag: string, aantal = 6): Uitslag {
   // Bij een acuut woord staat eerst wat je moet doen op de juiste pagina, ook als de vraag er weinig woorden mee deelt.
   if (acuut.length) {
     const p = ix.paginas.findIndex((x) => x.pad === acuut[0]);
-    const doen = (i: number) => ix.passages[i].pagina === p && (acuut[0].startsWith('wat-nu/') ? !ix.passages[i].anker : ix.passages[i].kop.startsWith(WAT_DOEN[ix.taal]));
+    const soort = acuut[0].split('/')[0];
+    // Een gids begint met wat je meteen doet: het eerste deel met een kop.
+    const doen = (i: number) => ix.passages[i].pagina === p && (soort === 'wat-nu' ? !ix.passages[i].anker : soort === 'gids' ? !!ix.passages[i].anker : ix.passages[i].kop.startsWith(WAT_DOEN[ix.taal]));
     const alle = ix.passages.map((_, i) => i).filter(doen);
     // Altijd het begin van de handelingen, ook als een later stuk beter scoort: eerst druk zetten, dan pas een knelverband.
     // Bij Wat nu de laatste zonder kop: na de inleiding komen de eerste stappen.

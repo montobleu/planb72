@@ -1,21 +1,47 @@
 ---
-// Zet vóór het tekenen welke landen gekozen zijn, zodat blokken van andere landen
-// (data-land="xx") niet even zichtbaar worden. De regels hieronder verbergen een blok
-// als zijn land niet in <html data-landen> staat.
+// Zet vóór het tekenen welk land geldt, zodat tekst van een ander land niet even zichtbaar wordt.
+// - data-land: hoort bij het land dat de pagina toont (het eigen land, of tijdelijk een ander; lib/landinfo.ts).
+//   België staat in de pagina zelf, de andere landen worden ingevoegd.
+// - data-eigen: hoort bij het eigen land.
 import { landcodes, STANDAARD_LAND } from '../lib/data';
-const regels = landcodes
-  .map((c) => `html[data-landen]:not([data-landen~="${c}"]) [data-land="${c}"]{display:none!important}`)
-  .join('\n');
+import { ZONELAND } from '../lib/tijdzones';
+const zones = Object.fromEntries(Object.entries(ZONELAND).filter(([, c]) => landcodes.includes(c)));
+const regels = `html:not([data-toon-land="${STANDAARD_LAND}"]) [data-land="${STANDAARD_LAND}"]{display:none!important}\n` +
+  `[data-eigen]{display:none}\n` +
+  landcodes.map((c) => `html[data-eigen-land="${c}"] [data-eigen="${c}"]`).join(',') + '{display:revert}';
 ---
 <style is:inline set:html={regels}></style>
-<script is:inline define:vars={{ alle: landcodes, standaard: STANDAARD_LAND }}>
+<script is:inline define:vars={{ alle: landcodes, belgie: STANDAARD_LAND, zones }}>
+  var standaard = belgie;
   var d = document.documentElement;
   d.dataset.alleLanden = alle.join(' ');
+  // Nog niets gekozen: het land van de tijdzone, anders België.
+  try { standaard = zones[Intl.DateTimeFormat().resolvedOptions().timeZone] || standaard; } catch (e) {}
   d.dataset.standaardLand = standaard;
   var gekozen = [standaard];
   try {
+    // Vroegere versies leidden het land af uit de taal (nl-NL werd Nederland) en bewaarden dat. Staat het
+    // toestel in België en is de keuze sindsdien niet bevestigd, dan wordt België één keer het eigen land.
+    if (!localStorage.getItem('pb72-land-bevestigd') && Intl.DateTimeFormat().resolvedOptions().timeZone === 'Europe/Brussels') {
+      var o = JSON.parse(localStorage.getItem('pb72-landen') || 'null');
+      if (Array.isArray(o) && o.length && o[0] !== 'be') {
+        localStorage.setItem('pb72-landen', JSON.stringify(['be'].concat(o.filter(function (c) { return c !== 'be'; }))));
+        var q = JSON.parse(localStorage.getItem('pb72-keuze') || 'null');
+        if (q && Array.isArray(q.landen)) {
+          var be = q.landen.filter(function (l) { return l.code === 'be'; })[0] || { code: 'be', detail: 'standaard', lagen: true, routes: true, satelliet: false, hoogte: false };
+          q.landen = [be].concat(q.landen.filter(function (l) { return l.code !== 'be'; }));
+          q.eigen = 'be';
+          localStorage.setItem('pb72-keuze', JSON.stringify(q));
+        }
+      }
+      localStorage.setItem('pb72-land-bevestigd', '1');
+    }
     var k = JSON.parse(localStorage.getItem('pb72-landen') || 'null');
     if (Array.isArray(k)) { k = k.filter(function (c) { return alle.indexOf(c) >= 0; }); if (k.length) gekozen = k; }
   } catch (e) {}
   d.dataset.landen = gekozen.join(' ');
+  d.dataset.eigenLand = gekozen[0];
+  var toon = null;
+  try { toon = sessionStorage.getItem('pb72-toon-land'); } catch (e) {}
+  d.dataset.toonLand = alle.indexOf(toon) >= 0 ? toon : gekozen[0];
 </script>

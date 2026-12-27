@@ -1,7 +1,7 @@
 ---
 titel: Eine betroffene Person bewegen
 volgorde: 28
-kort: "Bewegen Sie eine betroffene Person nur, wenn sie in Gefahr ist oder wenn keine Hilfe zu Ihnen kommen kann. Nehmen Sie den kürzesten Weg an einen sicheren Ort, lassen Sie selbst gehen, wer das kann, und heben Sie mit den Beinen, nicht mit dem Rücken."
+kort: "Nur bei Gefahr bewegen oder wenn keine Hilfe zu Ihnen kommt. Kürzesten Weg wählen, gehen lassen, wer gehen kann, und aus den Beinen heben."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -37,10 +37,9 @@ Die Grundregel lautet: Lassen Sie eine betroffene Person dort liegen oder sitzen
 
 **Bewegen Sie sie später**, wenn keine unmittelbare Gefahr besteht, aber sicher keine Hilfe zu Ihnen kommt. Nehmen Sie sich dann Zeit: Versorgen Sie zuerst, bauen Sie eine Trage und suchen Sie Helfer.
 
-**Rechnen Sie mit einer Nacken- oder Rückenverletzung** nach einem Sturz aus der Höhe, einem Verkehrsunfall oder einem Schlag auf den Kopf (siehe Thema 9). Bewegen Sie die Person dann nur bei unmittelbarer Gefahr.
+**Rechnen Sie mit einer Nacken- oder Rückenverletzung** nach einem Sturz aus der Höhe, einem Verkehrsunfall oder einem Schlag auf den Kopf (siehe [Kopf-, Nacken- und Rückenverletzungen](/de/app/eerste-hulp/09-hoofd-nek-en-rugletsel/)). Bewegen Sie die Person dann nur bei unmittelbarer Gefahr.
 
 Quelle: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [Gezondheid en Wetenschap: Wirbelverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Was tun
 
@@ -106,18 +105,16 @@ Testen Sie die Trage zuerst mit jemandem, der nicht verletzt ist.
 
 Quelle: [Rode Kruis Tervuren: Eerste hulp, les 2](https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-2-3-stappen-in-eh-1.pdf) · [DGUV Information 204-007: Handbuch zur Ersten Hilfe](https://cdn.vbg.de/media/a7a3e8e60236440aadd1fe7c27afad8b/dld:attachment/DGUV%20I%20204-007%20VBG%20web_03062024.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [Gezondheid en Wetenschap: Wirbelverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels)
 
-
 ## Wenn Hilfe lange auf sich warten lässt
 
 - Legen Sie die betroffene Person auf eine Decke oder Karton und decken Sie sie zu. Der Boden kühlt stark aus.
-- Lassen Sie sie die Haltung wählen, die am wenigsten schmerzt. Legen Sie eine bewusstlose Person, die normal atmet, in die stabile Seitenlage (siehe Thema 1).
-- Ist der Weg lang oder holprig, schienen Sie ein gebrochenes Bein, bevor Sie aufbrechen (siehe Thema 8).
+- Lassen Sie sie die Haltung wählen, die am wenigsten schmerzt. Legen Sie eine bewusstlose Person, die normal atmet, in die stabile Seitenlage (siehe [Stabile Seitenlage](/de/app/eerste-hulp/05-bewusteloosheid-en-stabiele-zijligging/)).
+- Ist der Weg lang oder holprig, schienen Sie ein gebrochenes Bein, bevor Sie aufbrechen (siehe [Knochenbrüche](/de/app/eerste-hulp/08-breuken-verstuikingen-en-ontwrichting/)).
 - Müssen Sie weit tragen, vereinbaren Sie Ruhepunkte und schicken Sie jemanden voraus, um Hilfe zu holen.
 - Prüfen Sie unterwegs alle paar Minuten Bewusstsein, Atmung und Verbände.
 - Hinterlassen Sie einen Zettel mit der Uhrzeit, der Zahl der Personen und Ihrem Ziel.
 
 Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [Deutsches Rotes Kreuz: Ausbildungskonzept für ungebundene HelferInnen](https://www.drk.de/fileadmin/user_upload/PDFs/Forschung/Ungebundene-Helfende/Ausbildungskonzept_fuer_ungebundene_HelferInnen.pdf) · [FEMA: CERT Basic Training, Participant Manual](https://www.ready.gov/sites/default/files/2019.CERT_.Basic_.PM_FINAL_508c.pdf)
-
 
 ## Rufen Sie 112 an, wenn
 
@@ -128,12 +125,10 @@ Quelle: [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/
 
 **Kommt kein Anruf zustande**
 
-- Lassen Sie die betroffene Person nur allein, wenn es keine andere Möglichkeit gibt. Sprechen Sie Umstehende direkt an, damit sie Hilfe holen, und geben Sie mit, wo es ist, was passiert ist, wie viele Betroffene es gibt und in welchem Zustand sie sind.
+- Schicken Sie jemanden um Hilfe und bleiben Sie selbst bei der betroffenen Person. Geben Sie mit: den Ort, was passiert ist, wie viele Betroffene und ihren Zustand. Gehen Sie nur selbst weg, wenn es wirklich nicht anders geht. Wie Sie sonst Hilfe holen, steht in [Notrufnummern](/de/app/noodnummers/#als-bellen-niet-lukt).
 - Schicken Sie wenn möglich zwei Personen um Hilfe. Geben Sie ihnen einen Zettel mit dem Ort und dem Zustand der betroffenen Person mit.
-- Siehe auch Thema 1 (Kommt kein Anruf zustande: Hilfe holen ohne Telefon) und Notrufnummern in der App, Wenn kein Anruf möglich ist.
 
 Quelle: [Gezondheid en Wetenschap: Wirbelverletzungen](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-wervelletsels) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021: First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be: Häufig gestellte Fragen](https://112.be/de/haeufig-gestellte-fragen)
-
 
 ## Nicht tun
 

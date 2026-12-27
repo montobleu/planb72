@@ -1,7 +1,7 @@
 ---
 titel: Asthme, essoufflement et hyperventilation
 volgorde: 22
-kort: "Faites asseoir bien droit la personne qui respire mal, desserrez ses vêtements et laissez-la utiliser son propre inhalateur. Si cela dure plusieurs minutes, si l'inhalateur n'agit pas après 10 minutes ou si les lèvres bleuissent - appelez le 112 ou faites chercher de l'aide. Ne traitez un essoufflement comme de la panique que si vous en êtes certain."
+kort: "Faites asseoir bien droit, desserrez les vêtements, faites utiliser son propre inhalateur. Lèvres bleues, épuisement ou pas mieux après 10 minutes : de l'aide."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -46,10 +46,9 @@ Si la respiration devient plus lente et plus silencieuse alors que la personne s
 
 **Faux croup** chez un jeune enfant : toux aboyante, voix rauque et bruit aigu à l'inspiration, souvent la nuit.
 
-Un essoufflement peut aussi venir d'un étouffement (sujet 4), d'une réaction allergique (sujet 15), d'un problème cardiaque (sujet 10), de fumée ou de CO, ou d'une blessure à la poitrine (sujet 25).
+Un essoufflement peut aussi venir d'un étouffement ([Étouffement](/fr/app/eerste-hulp/04-verslikking/)), d'une réaction allergique ([Réaction allergique](/fr/app/eerste-hulp/15-allergische-reactie/)), d'un problème cardiaque ([AVC et infarctus](/fr/app/eerste-hulp/16-beroerte-en-hartinfarct-herkennen/)), de fumée ou de CO, ou d'une blessure à la poitrine ([Lésion de la poitrine et du ventre](/fr/app/eerste-hulp/25-borst-en-buikletsel/)).
 
 Source : [Gezondheid en Wetenschap : Asthme et BPCO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap : Essoufflement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap : Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap : Faux croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Que faire
 
@@ -62,7 +61,7 @@ Source : [Gezondheid en Wetenschap : Asthme et BPCO](https://www.gezondheidenwet
 5. Demandez si elle a un inhalateur et si elle l'a déjà utilisé. Laissez-la utiliser son propre inhalateur comme prescrit, de préférence avec une chambre d'inhalation. Aidez-la si elle le demande.
 6. Si cela ne s'améliore pas vite ou si la crise est grave : Appelez le 112 ou faites appeler quelqu'un. Si l'appel ne passe pas, voir Appelez le 112 si.
 7. Restez auprès d'elle jusqu'à ce qu'elle respire de nouveau normalement.
-8. Si elle perd connaissance, ouvrez les voies respiratoires et contrôlez la respiration. Si elle ne respire pas normalement, réanimez (voir le sujet 2).
+8. Si elle perd connaissance, ouvrez les voies respiratoires et contrôlez la respiration. Si elle ne respire pas normalement, réanimez (voir [Réanimation](/fr/app/eerste-hulp/02-reanimatie-en-aed/)).
 
 ### Hyperventilation
 
@@ -83,7 +82,7 @@ Après un choc, une personne peut trembler, pleurer, se figer ou errer sans but.
 2. Faites-la asseoir. Donnez-lui une couverture ou à boire si elle le souhaite.
 3. Écoutez sans juger et n'insistez pas pour qu'elle raconte.
 4. Soyez attentif à un essoufflement, à une douleur dans la poitrine et à des blessures. Ne les attribuez pas trop vite au stress.
-5. Vous en trouverez plus dans le sujet 31.
+5. Vous en trouverez plus dans [Détresse psychique](/fr/app/eerste-hulp/31-eerste-hulp-bij-psychische-nood/).
 
 ### Faux croup chez un enfant
 
@@ -95,18 +94,17 @@ Après un choc, une personne peut trembler, pleurer, se figer ou errer sans but.
 
 Source : [Gezondheid en Wetenschap : Asthme et BPCO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap : Essoufflement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap : Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap : Faux croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [Gezondheid en Wetenschap : Stress](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-stress) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2025 : First Aid](https://doi.org/10.1016/j.resuscitation.2025.110752)
 
-
 ## Si les secours tardent à arriver
 
 - Laissez la personne réutiliser son inhalateur selon sa prescription ou son plan de traitement. Notez l'heure.
 - Laissez-la assise bien droite, même pour se reposer. Soutenez le dos et les bras avec des coussins.
 - Pas d'inhalateur sous la main : le repos, une position d'appui, des vêtements desserrés et une place près d'une fenêtre ouverte aident à respirer.
-- Sans électricité, un nébuliseur et un appareil à oxygène ne fonctionnent pas. Comment vous y préparer, vous le lisez dans le guide Médicaments et soins.
+- Sans électricité, un nébuliseur et un appareil à oxygène ne fonctionnent pas. Comment vous y préparer, vous le lisez dans [Médicaments et soins en situation d'urgence](/fr/app/gids/medicatie-en-zorg/).
 - Tenez à distance la fumée, les cigarettes, la poussière et les odeurs fortes.
 - Regardez toutes les quelques minutes si elle peut encore dire des phrases, quelle est la couleur de ses lèvres et si elle reste lucide. Si cela se dégrade, transportez-la assise vers une aide médicale.
+- Si aucune ambulance ne vient et que l'un des points sous Appelez le 112 si s'applique, transportez vous-même la personne à l'hôpital ou chez un médecin. Comment le faire sans danger : [Déplacer une victime](/fr/app/eerste-hulp/28-slachtoffer-verplaatsen/).
 
 Source : [Gezondheid en Wetenschap : Asthme et BPCO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf)
-
 
 ## Appelez le 112 si
 
@@ -121,12 +119,10 @@ Consultez un médecin lors d'une première crise d'essoufflement, si les symptô
 
 **Si l'appel ne passe pas**
 
-- Ne laissez la victime seule que s'il n'y a pas d'autre possibilité. Désignez directement un témoin pour aller chercher de l'aide et indiquez-lui où c'est, ce qui s'est passé, combien de victimes il y a et dans quel état elles sont.
+- Envoyez quelqu'un chercher de l'aide et restez auprès de la victime. Transmettez : le lieu, ce qui s'est passé, le nombre de victimes et leur état. Ne partez vous-même que s'il n'y a vraiment pas d'autre solution. Les autres moyens de trouver de l'aide figurent dans [Numéros d'urgence](/fr/app/noodnummers/#als-bellen-niet-lukt).
 - Faites rester quelqu'un auprès de la personne et continuez à la rassurer.
-- Voir aussi le sujet 1 (Si l'appel ne passe pas : chercher de l'aide sans téléphone) et Numéros d'urgence dans l'application, Si l'appel ne passe pas.
 
 Source : [Gezondheid en Wetenschap : Asthme et BPCO](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-astma-en-copd) · [Gezondheid en Wetenschap : Essoufflement](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-kortademigheid) · [Gezondheid en Wetenschap : Hyperventilation](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-hyperventilatie) · [Gezondheid en Wetenschap : Faux croup](https://www.gezondheidenwetenschap.be/eerste-hulp/eerste-hulp-bij-valse-kroep) · [IFRC Guidelines 2020](https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf) · [ERC Guidelines 2021 : First aid](https://cprguidelines-old.erc.edu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Fi.pdf) · [112.be : Questions fréquentes](https://112.be/fr/questions-frequentes)
-
 
 ## À ne pas faire
 

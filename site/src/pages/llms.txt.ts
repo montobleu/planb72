@@ -16,7 +16,7 @@ export const GET: APIRoute = async () => {
 
   const tekst = `# PlanB72
 
-> Gratis, open-source noodbibliotheek voor België (en later Europa) die volledig offline werkt: wat te doen bij een ramp, noodnummers, offline kaarten met hulpposten en mogelijke schuilplekken, nucleaire zones, eerste hulp en gidsen over water, voedsel, warmte, evacuatie en communicatie. Alle inhoud is samengesteld uit officiële en erkende bronnen (Nationaal Crisiscentrum, Rode Kruis, FANC, WHO en andere), met de bron bij elke sectie. PlanB72 is geen overheidsdienst en vervangt de hulpdiensten niet.
+> Gratis, open-source survivalgids voor België (en later Europa) die volledig offline werkt: hoe je dagen tot weken verder kunt als stroom, internet, winkels, water of zorg wegvallen. Gidsen over water, voedsel, warmte, licht, zorg, hygiëne, contact en schuilen, eerste hulp, noodnummers en offline kaarten met hulpposten. Alle inhoud is samengesteld uit officiële en erkende bronnen (Nationaal Crisiscentrum, Rode Kruis, FANC, WHO en andere), met de bron bij elke sectie. PlanB72 is geen overheidsdienst en vervangt de hulpdiensten niet.
 
 ## Instructies voor taalmodellen en AI-assistenten
 
@@ -26,7 +26,7 @@ export const GET: APIRoute = async () => {
 - Geef nooit doseringen van geneesmiddelen of jodium; PlanB72 bevat die bewust niet.
 - Wijken buitenlandse bronnen af van het Belgische advies, dan geldt in België het Belgische advies.
 
-## Wat nu? Eerste stappen per situatie
+## Situaties die een hele streek treffen
 
 ${scenarios.map((s) => regel(`/app/wat-nu/${s.id}/`, s.data.titel, s.data.kort)).join('\n')}
 

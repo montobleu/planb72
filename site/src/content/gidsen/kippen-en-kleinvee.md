@@ -2,7 +2,7 @@
 titel: "Kippen en kleinvee"
 module: voedsel
 volgorde: 7
-kort: "Kippen, konijnen en geiten houden voor eieren, vlees en melk: ruimte, voer, eieren bewaren, melk verhitten, ziekten, registratie en wat je thuis wel en niet mag slachten."
+kort: "Kippen, konijnen en geiten houden voor eieren, vlees en melk: ruimte, voer, eieren bewaren, melk verhitten, ziekten herkennen en een dier slachten zonder het te laten lijden."
 status: concept
 datum: "2026-12-26"
 bronnen:
@@ -30,14 +30,14 @@ bronnen:
     url: "https://www.cdc.gov/food-safety/foods/raw-milk.html"
   - naam: "Kind en Gezin: Flesvoeding"
     url: "https://publicaties.vlaanderen.be/view-file/56440"
-  - naam: "Vlaanderen.be: Dieren houden"
-    url: "https://www.vlaanderen.be/dieren-houden"
-  - naam: "FAVV: Types slachtingen pluimvee"
-    url: "https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf"
-  - naam: "Vlaanderen.be: Slachtaangifte voor thuisslachting"
-    url: "https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting"
   - naam: "CDC: Preventing Food Poisoning"
     url: "https://www.cdc.gov/food-safety/prevention/index.html"
+  - naam: "GOV.UK: Slaughtering poultry, rabbits and hares"
+    url: "https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers"
+  - naam: "Regulation 1099/2009, Annex I: stunning methods"
+    url: "https://www.legislation.gov.uk/eur/2009/1099/annex/I"
+  - naam: "Virginia Tech: small-scale poultry slaughter"
+    url: "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html"
 ---
 
 Dieren leveren eten, maar vragen elke dag voer, water en zorg, ook in een crisis. Begin er in rustige tijden mee, niet op de dag dat de winkels leeg zijn. Voor honden, katten en het evacueren van dieren, zie [Dieren in een noodsituatie](/app/gids/dieren/).
@@ -48,11 +48,11 @@ Dieren leveren eten, maar vragen elke dag voer, water en zorg, ook in een crisis
 | --- | --- | --- | --- |
 | Kip | eieren, later soepvlees | weinig ruimte, elke dag graan en water | beginners, tuin van enkele tientallen m² |
 | Konijn | vlees, mest | hok, veel hooi en groen | wie zelf durft te slachten |
-| Geit | melk, na een worp | weide, stal, minstens twee dieren, registratie | wie ervaring en grond heeft |
+| Geit | melk, na een worp | weide, stal, minstens twee dieren | wie ervaring en grond heeft |
 
 **Beste keuze voor de meeste gezinnen:** 3 tot 6 jonge legkippen. Neem niet meer dieren dan je 1 maand kan voeden zonder winkel. Leg die maand voer droog en muisvrij weg.
 
-Vraag eerst aan je gemeente of je dieren mag houden en waar het hok mag staan. Een haan heb je niet nodig voor eieren, en hij geeft snel burenruzie.
+Een haan heb je niet nodig voor eieren, en hij geeft snel burenruzie.
 
 Bron: [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer konijn](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/konijn) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
@@ -131,30 +131,25 @@ Bron: [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinf
 **Let op:** een dier dat niet eet, apart zit, hijgt, diarree heeft, plots minder legt of een gezwollen kop heeft. Zet het apart en verzorg het als laatste.
 
 - **Kippen:** kijk 's nachts in de naden van het hok naar rode vogelmijt, kleine rode spinnetjes die bloed zuigen. Maak het hok leeg, schrob het uit en laat drogen. Kalkpoten, wormen en coccidiose vragen een middel van de dierenarts.
-- **Plotse sterfte bij kippen** kan vogelgriep zijn. Raak dode dieren niet met blote handen aan, laat niemand in de ren en verwittig een dierenarts of het Voedselagentschap. Hou kippen binnen of onder een net als dat gevraagd wordt.
+- **Plotse sterfte bij kippen** kan vogelgriep zijn. Raak dode dieren niet met blote handen aan, laat niemand in de ren. Hou de andere kippen binnen of onder een net, en verwittig een dierenarts als dat lukt.
 - **Zelf veilig blijven:** was je handen na elk contact. Laat kinderen jonger dan 5 jaar geen kippen of kuikens aanraken. Laat dieren niet in de keuken.
 
 Eet nooit een dier dat ziek was of vanzelf stierf.
 
 Bron: [CDC: Backyard Poultry](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) · [Vlaanderen.be: Huisdierwijzer kip](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/vogels/kip) · [Vlaanderen.be: Huisdierwijzer geit](https://www.vlaanderen.be/huisdierinfo/huisdierwijzers/zoogdieren/geit)
 
-## Registratie en slachten: de regels
+## Slachten
 
-**Registratie in Vlaanderen**
+Slacht alleen een dier dat gezond was. Laat een geit over aan iemand die het geleerd heeft. Een kip of konijn kan je zelf doen, als je het rustig en in deze volgorde doet:
 
-- Kippen: als particulier niet, zolang je minder dan 200 stuks hebt en niets verkoopt op een markt of aan de voedselketen.
-- Geiten: altijd, vanaf het eerste dier. Je hebt een beslagnummer nodig en elk dier draagt oormerken.
-- Konijnen: alleen als ze bestemd zijn voor de voedselketen.
+1. **Verdoof eerst.** Hou het dier stevig vast met de kop naar beneden en geef één harde slag op de kop met een zwaar stuk hout. Bij een konijn mik je op de basis van de schedel.
+2. **Controleer.** Ademt het nog regelmatig, sla dan meteen opnieuw.
+3. **Laat bloeden.** Snij meteen daarna met een scherp mes beide slagaders in de hals door, voor het dier bijkomt. Laat het minstens 90 seconden leegbloeden, met de kop naar beneden.
+4. **Wacht tot het zeker dood is** voor je het in heet water dompelt, plukt of vilt.
+5. Maak het schoon zoals in [Vissen en wild](/app/gids/vissen-en-wild/).
 
-**Thuis slachten in Vlaanderen**
+De nek breken zonder verdoving doe je alleen als het echt niet anders kan, en met de hand alleen bij een dier onder 3 kg.
 
-- Pluimvee en konijnen mag je thuis slachten voor je eigen gezin, zonder aangifte. Je moet het kunnen, en je verdooft het dier altijd vooraf.
-- Schapen, geiten en varkens mag je sinds 1 januari 2025 niet meer thuis slachten. Er is een uitzondering voor actieve landbouwers en mensen met een getuigschrift, met aangifte bij de gemeente.
-- Runderen en paarden mogen nooit thuis geslacht worden.
-- Het vlees is alleen voor je eigen gezin. Je verkoopt het niet.
+**Leer het vooraf** van iemand met ervaring. Een slecht uitgevoerde slachting is dierenleed. Hou darmen en gal weg van het vlees, en koel het karkas zo snel mogelijk, onder 4 °C. Kan je niet koelen, slacht dan alleen wat je dezelfde dag gaart en opeet. Kippenvlees moet binnenin minstens 74 °C halen.
 
-In Wallonië en Brussel gelden eigen regels. Vraag ze aan je gemeente voor je dieren koopt.
-
-**Heb je het nooit gedaan,** leer het dan vooraf van iemand met ervaring. Een slecht uitgevoerde slachting is dierenleed. Werk schoon, hou darmen en gal weg van het vlees, en koel het karkas zo snel mogelijk, onder 4 °C. Kan je niet koelen, slacht dan alleen wat je dezelfde dag gaart en opeet. Kippenvlees moet binnenin minstens 74 °C halen.
-
-Bron: [Vlaanderen.be: Dieren houden](https://www.vlaanderen.be/dieren-houden) · [FAVV: Types slachtingen pluimvee](https://favv-afsca.be/sites/default/files/2023-10/201710311550_types-slachtingen-pluimvee_v5.pdf) · [Vlaanderen.be: Slachtaangifte voor thuisslachting](https://www.vlaanderen.be/dierenwelzijn/informatie-voor-lokale-overheden/slachtaangifte-voor-thuisslachting) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)
+Bron: [GOV.UK: Slaughtering poultry, rabbits and hares](https://www.gov.uk/guidance/slaughtering-poultry-rabbits-and-hares-on-farms-for-small-scale-suppliers) · [Regulation 1099/2009, Annex I: stunning methods](https://www.legislation.gov.uk/eur/2009/1099/annex/I) · [Virginia Tech: small-scale poultry slaughter](https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/APSC/APSC-152/APSC-152.html) · [University of Maine: Raising Rabbits](https://extension.umaine.edu/publications/1044e/) · [CDC: Preventing Food Poisoning](https://www.cdc.gov/food-safety/prevention/index.html)

@@ -1,0 +1,228 @@
+{
+  "_uitleg": "Vertalingen van de teksten in data/landen/nl.json. Sleutels: noodnummers op nummer, kanalen op naam, nucleaire sites op soort. Getallen en nummers blijven gelijk aan het origineel (pipeline/controleer_inhoud.py). Status: automatisch vertaald, nog niet nagelezen.",
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, pompiers ou ambulance en cas d'urgence. Toujours joignable, même sans crédit d'appel ni carte SIM valide.",
+      "0900-8844": "Police, hors urgence. Coûte 2 centimes par minute plus les frais d'appel habituels. Depuis l'étranger : +31 34 357 8844.",
+      "0900-0904": "Pompiers, hors urgence",
+      "0800-1351": "Numéro d'information des autorités en cas de catastrophe ou de crise. Actif uniquement lorsqu'une autorité l'active.",
+      "113": "113 Zelfmoordpreventie (prévention du suicide), gratuit, jour et nuit, anonyme",
+      "0800-2000": "Veilig Thuis : conseils et signalement en cas de violence domestique et de maltraitance d'enfants. Gratuit, jour et nuit, anonymat possible. En cas de danger immédiat : 112.",
+      "0800-0432": "De Kindertelefoon (ligne pour enfants), gratuit, tous les jours de 11.00 à 21.00. Vous n'êtes pas obligé de donner votre vrai nom.",
+      "116 000": "Signaler des enfants disparus (Centre pour l'enlèvement international d'enfants). Depuis l'étranger : +31 88 800 9000.",
+      "0800 7000": "Meld Misdaad Anoniem : transmettre anonymement des informations sur un délit ou un crime. En semaine de 8.00 à 22.00, le week-end de 9.00 à 17.00."
+    },
+    "kanalen": {
+      "NL-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Message des autorités sur votre téléphone portable, avec un signal d'alarme fort. Fonctionne par diffusion cellulaire (cell broadcast) : aucune inscription nécessaire. Le message indique ce qui se passe, ce que vous devez faire et où trouver plus d'informations.",
+        "voorbereiden": "Un message d'essai arrive vers 12.00 chaque premier lundi de juin et de décembre. Vérifiez alors que votre téléphone le reçoit."
+      },
+      "Nederland veilig": {
+        "soort": "site officiel",
+        "wat": "Site du gouvernement néerlandais pour l'information lors d'une crise nationale ou d'une situation d'urgence touchant plusieurs régions ou tout le pays.",
+        "voorbereiden": "Enregistrez nederlandveilig.nl et le site de votre région de sécurité dans vos favoris."
+      },
+      "Regionale publieke omroep (calamiteitenzender)": {
+        "naam": "Radiodiffusion publique régionale (station de crise)",
+        "soort": "radio et télévision",
+        "wat": "Si l'électricité et internet tombent en panne, la radiodiffusion publique régionale peut continuer à émettre à la radio. Chaque région a sa propre station avec ses fréquences FM et DAB.",
+        "voorbereiden": "Gardez à portée de main une radio à piles, solaire ou à dynamo qui capte la FM et/ou le DAB. Réglez-la à l'avance sur votre station régionale."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "La sirène est testée chaque premier lundi du mois à 12.00. Le signal dure 1 minute et 26 secondes. Il n'y a pas de test les jours fériés nationaux et religieux ni le 4 mai. Si la sirène retentit à un autre moment, il se passe quelque chose.",
+        "voorbereiden": "Lors du test mensuel, vérifiez si vous entendez la sirène chez vous, pour reconnaître le signal."
+      },
+      "Veiligheidsregio": {
+        "naam": "Région de sécurité",
+        "soort": "site officiel",
+        "wat": "Les Pays-Bas sont divisés en 25 régions de sécurité. Chacune a son propre site et organise la réponse aux catastrophes et aux crises.",
+        "voorbereiden": "Cherchez sur la carte du gouvernement la région de sécurité correspondant à votre adresse et enregistrez son site."
+      },
+      "Denk vooruit": {
+        "soort": "site officiel",
+        "wat": "Informations des autorités sur la préparation à une situation d'urgence, comme une longue panne de courant, et sur les 72 premières heures.",
+        "voorbereiden": "Constituez un kit d'urgence. Vous en avez sans doute déjà la plus grande partie chez vous."
+      },
+      "Publieksinformatienummer 0800-1351": {
+        "naam": "Numéro d'information au public 0800-1351",
+        "soort": "téléphone",
+        "wat": "Toute autorité publique peut utiliser ce numéro jour et nuit en cas de catastrophe ou de crise. Un centre d'appels répond alors aux questions du public.",
+        "voorbereiden": "Enregistrez le 0800-1351 dans votre téléphone."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Les zones sont les zones de préparation du Plan national de crise radiologique (2021) : des territoires pour lesquels les autorités préparent les mesures à l'avance. Évacuation : autour de Borssele et de Doel jusqu'à 10 km, les 5 km les plus proches en premier. Mise à l'abri : la zone où les habitants restent à l'intérieur. La distance indiquée pour l'iode est la zone des comprimés d'iode pour les adultes de 18 à 40 ans inclus. La zone d'extension de 100 km autour des centrales nucléaires est la zone des comprimés d'iode pour les enfants jusqu'à 18 ans et les femmes enceintes. Autour de Petten (3 km) et de Delft (0,5 km), cette zone est plus petite : la distance entre parenthèses. Autour de Tihange, seule cette zone de 100 km s'applique aux Pays-Bas. En cas d'accident réel, la zone peut être plus petite ou plus grande. La centrale d'Emsland est à l'arrêt depuis le 15 avril 2023. Selon le gouvernement, des comprimés d'iode ne sont de ce fait plus nécessaires dans plusieurs régions. Le plan ne cite pas de zones pour Urenco, COVRA, Lingen et Gronau.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim et Overpass, 17-11-2026) : centre du terrain ou du bâtiment de l'installation",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche",
+        "Uraniumverrijking": "Enrichissement d'uranium",
+        "Opslag radioactief afval": "Entreposage de déchets radioactifs",
+        "Kerncentrale (buiten bedrijf sinds 2023)": "Centrale nucléaire (à l'arrêt depuis 2023)",
+        "Splijtstoffabriek": "Usine de combustible nucléaire"
+      },
+      "kernboodschap": "Rentrez ou restez à l'intérieur. Fermez les portes, les fenêtres et les ouvertures de ventilation. Écoutez la station de crise régionale et surveillez NL-Alert. Ne prenez des comprimés d'iode que si les autorités le conseillent."
+    },
+    "schuilen": {
+      "advies": "Les Pays-Bas n'ont pas de réseau d'abris publics. Le conseil officiel quand la sirène retentit : rentrez le plus vite possible, fermez les portes et les fenêtres, ainsi que la hotte et les grilles d'aération, et coupez la ventilation mécanique en débranchant la prise. Suivez la radiodiffusion publique régionale à la radio ou à la télévision, ou le site de votre région de sécurité. Ne sortez que lorsque c'est redevenu sûr."
+    },
+    "voorraad": {
+      "water_bron": "Denk vooruit (gouvernement néerlandais) : page sur la constitution d'un kit d'urgence",
+      "water_status": "confirmé sur denkvooruit.nl : 3 litres par personne et par jour ; la page n'indique pas de nombre de jours pour l'eau"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Polizei, Feuerwehr oder Rettungsdienst im Notfall. Immer erreichbar, auch ohne Guthaben oder gültige SIM-Karte.",
+      "0900-8844": "Polizei, wenn kein Notfall vorliegt. Kostet 2 Cent pro Minute plus die üblichen Verbindungskosten. Aus dem Ausland: +31 34 357 8844.",
+      "0900-0904": "Feuerwehr, wenn kein Notfall vorliegt",
+      "0800-1351": "Informationsnummer der Behörden bei einer Katastrophe oder Krise. Nur aktiv, wenn eine Behörde sie einsetzt.",
+      "113": "113 Zelfmoordpreventie (Suizidprävention), kostenlos, Tag und Nacht, anonym",
+      "0800-2000": "Veilig Thuis: Beratung und Meldung bei häuslicher Gewalt und Kindesmisshandlung. Kostenlos, Tag und Nacht, auch anonym. Bei unmittelbarer Gefahr: 112.",
+      "0800-0432": "De Kindertelefoon (Kindertelefon), kostenlos, täglich von 11.00 bis 21.00 Uhr. Sie müssen Ihren richtigen Namen nicht nennen.",
+      "116 000": "Vermisste Kinder melden (Zentrum für internationale Kindesentführung). Aus dem Ausland: +31 88 800 9000.",
+      "0800 7000": "Meld Misdaad Anoniem: anonym Hinweise zu einer Straftat weitergeben. Werktags 8.00 bis 22.00 Uhr, am Wochenende 9.00 bis 17.00 Uhr."
+    },
+    "kanalen": {
+      "NL-Alert": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Meldung der Behörden auf Ihr Mobiltelefon, mit einem lauten Alarmton. Funktioniert über Cell Broadcast: Sie müssen sich nicht anmelden. Die Meldung sagt, was los ist, was Sie tun sollen und wo Sie weitere Informationen finden.",
+        "voorbereiden": "Jeweils am ersten Montag im Juni und Dezember kommt gegen 12.00 Uhr eine Testmeldung. Prüfen Sie dann, ob Ihr Telefon sie empfängt."
+      },
+      "Nederland veilig": {
+        "soort": "offizielle Website",
+        "wat": "Website der niederländischen Regierung mit Informationen bei einer nationalen Krise oder Notlage, die mehrere Regionen oder das ganze Land betrifft.",
+        "voorbereiden": "Speichern Sie nederlandveilig.nl und die Website Ihrer Sicherheitsregion als Lesezeichen."
+      },
+      "Regionale publieke omroep (calamiteitenzender)": {
+        "naam": "Regionaler öffentlicher Rundfunk (Katastrophensender)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Wenn Strom und Internet ausfallen, kann der regionale öffentliche Rundfunk über Radio weitersenden. Jede Region hat einen eigenen Sender mit eigener UKW- und DAB-Frequenz.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterien, Solarzelle oder Dynamo bereit, das UKW und/oder DAB empfängt. Stellen Sie es vorab auf Ihren Regionalsender ein."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Jeweils am ersten Montag im Monat um 12.00 Uhr wird die Sirene getestet. Das Signal dauert 1 Minute und 26 Sekunden. An nationalen und religiösen Feiertagen und am 4. Mai gibt es keinen Test. Heult die Sirene zu einer anderen Zeit, ist etwas passiert.",
+        "voorbereiden": "Achten Sie beim monatlichen Test darauf, ob Sie die Sirene zu Hause hören, damit Sie das Signal erkennen."
+      },
+      "Veiligheidsregio": {
+        "naam": "Sicherheitsregion",
+        "soort": "offizielle Website",
+        "wat": "Die Niederlande sind in 25 Sicherheitsregionen eingeteilt. Jede Region hat eine eigene Website und regelt den Umgang mit Katastrophen und Krisen.",
+        "voorbereiden": "Suchen Sie auf der Karte der Regierung die Sicherheitsregion zu Ihrer Adresse und speichern Sie deren Website."
+      },
+      "Denk vooruit": {
+        "soort": "offizielle Website",
+        "wat": "Informationen der Behörden zur Vorbereitung auf eine Notlage, etwa einen längeren Stromausfall, und zu den ersten 72 Stunden.",
+        "voorbereiden": "Stellen Sie ein Notfallpaket zusammen. Das meiste haben Sie wahrscheinlich schon im Haus."
+      },
+      "Publieksinformatienummer 0800-1351": {
+        "naam": "Bürgerinformationsnummer 0800-1351",
+        "soort": "Telefon",
+        "wat": "Jede Behörde kann diese Nummer bei einer Katastrophe oder Krise Tag und Nacht einsetzen. Ein Callcenter beantwortet dann Fragen der Bevölkerung.",
+        "voorbereiden": "Speichern Sie die 0800-1351 in Ihrem Telefon."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Die Zonen sind die Vorbereitungszonen aus dem nationalen Krisenplan Strahlung (2021): Gebiete, in denen die Behörden Maßnahmen im Voraus vorbereiten. Evakuierung: rund um Borssele und Doel bis 10 km, die inneren 5 km zuerst. Schutz suchen: das Gebiet, in dem die Menschen im Haus bleiben. Die bei Jod angegebene Entfernung ist die Zone für Jodtabletten für Erwachsene von 18 bis einschließlich 40 Jahren. Die Erweiterungszone von 100 km rund um Kernkraftwerke ist die Zone für Jodtabletten für Kinder bis 18 Jahre und Schwangere. Rund um Petten (3 km) und Delft (0,5 km) ist diese Zone kleiner: die Entfernung in Klammern. Rund um Tihange gilt in den Niederlanden nur diese Zone von 100 km. Bei einem echten Unfall kann das Gebiet kleiner oder größer sein. Das Kernkraftwerk Emsland ist seit dem 15. April 2023 außer Betrieb. Laut Regierung sind deshalb in einigen Regionen keine Jodtabletten mehr nötig. Für Urenco, COVRA, Lingen und Gronau nennt der Plan keine Zonen.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim und Overpass, 17-11-2026): Mittelpunkt des Geländes oder Gebäudes der Anlage",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor",
+        "Uraniumverrijking": "Urananreicherung",
+        "Opslag radioactief afval": "Lager für radioaktive Abfälle",
+        "Kerncentrale (buiten bedrijf sinds 2023)": "Kernkraftwerk (seit 2023 außer Betrieb)",
+        "Splijtstoffabriek": "Brennelementefabrik"
+      },
+      "kernboodschap": "Gehen Sie ins Haus oder bleiben Sie drinnen. Schließen Sie Türen, Fenster und Lüftungsöffnungen. Hören Sie den regionalen Katastrophensender und achten Sie auf NL-Alert. Nehmen Sie Jodtabletten nur ein, wenn die Behörden dazu raten."
+    },
+    "schuilen": {
+      "advies": "Die Niederlande haben kein Netz öffentlicher Schutzräume. Der offizielle Rat, wenn die Sirene ertönt: Gehen Sie so schnell wie möglich ins Haus, schließen Sie Türen und Fenster, auch Dunstabzugshaube und Lüftungsgitter, und schalten Sie die mechanische Lüftung aus, indem Sie den Stecker ziehen. Verfolgen Sie den regionalen öffentlichen Rundfunk in Radio oder Fernsehen oder die Website Ihrer Sicherheitsregion. Gehen Sie erst wieder hinaus, wenn es sicher ist."
+    },
+    "voorraad": {
+      "water_bron": "Denk vooruit (niederländische Regierung): Seite zum Zusammenstellen eines Notfallpakets",
+      "water_status": "auf denkvooruit.nl bestätigt: 3 Liter pro Person und Tag; die Seite nennt keine Anzahl von Tagen für Wasser"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, fire brigade or ambulance in an emergency. Always reachable, even without call credit or a valid SIM card.",
+      "0900-8844": "Police when it is not an emergency. Costs 2 cents per minute plus the usual call charges. From abroad: +31 34 357 8844.",
+      "0900-0904": "Fire brigade when it is not an emergency",
+      "0800-1351": "Government public information number in a disaster or crisis. Only active when an authority uses it.",
+      "113": "113 Zelfmoordpreventie (suicide prevention), free, day and night, anonymous",
+      "0800-2000": "Veilig Thuis: advice and reporting for domestic violence and child abuse. Free, day and night, anonymous if you wish. In immediate danger: 112.",
+      "0800-0432": "De Kindertelefoon (children's helpline), free, every day from 11:00 to 21:00. You do not have to give your real name.",
+      "116 000": "Report missing children (Centre for International Child Abduction). From abroad: +31 88 800 9000.",
+      "0800 7000": "Meld Misdaad Anoniem (Crime Stoppers): pass on information about a crime anonymously. Weekdays 8:00 to 22:00, weekends 9:00 to 17:00."
+    },
+    "kanalen": {
+      "NL-Alert": {
+        "soort": "phone alert",
+        "wat": "Message from the authorities to your mobile phone, with a loud alarm sound. Works by cell broadcast: you do not need to sign up. The message says what is happening, what to do and where to find more information.",
+        "voorbereiden": "A test message arrives at around 12:00 on the first Monday of June and December. Check then that your phone receives it."
+      },
+      "Nederland veilig": {
+        "soort": "official website",
+        "wat": "National government website with information during a national crisis or emergency affecting several regions or the whole country.",
+        "voorbereiden": "Bookmark nederlandveilig.nl and your safety region's website."
+      },
+      "Regionale publieke omroep (calamiteitenzender)": {
+        "naam": "Regional public broadcaster (emergency station)",
+        "soort": "radio and television",
+        "wat": "If power and internet fail, the regional public broadcaster can keep transmitting by radio. Each region has its own station with its own FM and DAB frequency.",
+        "voorbereiden": "Keep a battery, solar or wind-up radio ready that receives FM and/or DAB. Tune it to your regional station in advance."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "The siren is tested at 12:00 on the first Monday of every month. The signal lasts 1 minute and 26 seconds. There is no test on national and religious holidays or on 4 May. If the siren sounds at any other time, something is wrong.",
+        "voorbereiden": "During the monthly test, check whether you can hear the siren at home, so that you recognise the signal."
+      },
+      "Veiligheidsregio": {
+        "naam": "Safety region",
+        "soort": "official website",
+        "wat": "The Netherlands is divided into 25 safety regions. Each has its own website and arranges how disasters and crises are handled.",
+        "voorbereiden": "Use the government map to find the safety region for your address and bookmark its website."
+      },
+      "Denk vooruit": {
+        "soort": "official website",
+        "wat": "Government information on preparing for an emergency, such as a long power cut, and on the first 72 hours.",
+        "voorbereiden": "Put together an emergency kit. You probably already have most of it at home."
+      },
+      "Publieksinformatienummer 0800-1351": {
+        "naam": "Public information number 0800-1351",
+        "soort": "telephone",
+        "wat": "Any public authority can use this number day and night in a disaster or crisis. A contact centre then answers questions from the public.",
+        "voorbereiden": "Save 0800-1351 in your phone."
+      }
+    },
+    "nucleair": {
+      "opmerking": "The zones are the preparation zones from the National Radiation Crisis Plan (2021): areas where the authorities prepare measures in advance. Evacuation: around Borssele and Doel up to 10 km, the innermost 5 km first. Sheltering: the area where people stay indoors. The distance given for iodine is the iodine tablet zone for adults aged 18 to 40 inclusive. The 100 km extension zone around nuclear power plants is the iodine tablet zone for children up to 18 and pregnant women. Around Petten (3 km) and Delft (0.5 km), that zone is smaller: the distance in brackets. Around Tihange, only that 100 km zone applies in the Netherlands. In a real accident the area may be smaller or larger. The Emsland nuclear power plant has been out of operation since 15 April 2023. According to the government, iodine tablets are therefore no longer needed in a number of regions. The plan gives no zones for Urenco, COVRA, Lingen and Gronau.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim and Overpass, 17-11-2026): centre of the site or building of the installation",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor",
+        "Uraniumverrijking": "Uranium enrichment",
+        "Opslag radioactief afval": "Radioactive waste storage",
+        "Kerncentrale (buiten bedrijf sinds 2023)": "Nuclear power plant (out of operation since 2023)",
+        "Splijtstoffabriek": "Nuclear fuel plant"
+      },
+      "kernboodschap": "Go indoors or stay indoors. Close doors, windows and ventilation openings. Listen to the regional emergency station and watch for NL-Alert. Only take iodine tablets if the authorities advise it."
+    },
+    "schuilen": {
+      "advies": "The Netherlands has no network of public shelters. The official advice when the siren sounds: get indoors as quickly as possible, close doors and windows, including the cooker hood and ventilation grilles, and switch off mechanical ventilation by pulling out the plug. Follow the regional public broadcaster on radio or television, or your safety region's website. Only go outside once it is safe again."
+    },
+    "voorraad": {
+      "water_bron": "Denk vooruit (Dutch government): page on putting together an emergency kit",
+      "water_status": "confirmed on denkvooruit.nl: 3 litres per person per day; the page gives no number of days for water"
+    }
+  }
+}

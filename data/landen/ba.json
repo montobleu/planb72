@@ -1,0 +1,117 @@
+{
+  "code": "BA",
+  "naam": {
+    "nl": "Bosnië en Herzegovina",
+    "fr": "Bosnie-Herzégovine",
+    "de": "Bosnien und Herzegowina",
+    "en": "Bosnia and Herzegovina"
+  },
+  "talen": [
+    "bs",
+    "hr",
+    "sr"
+  ],
+  "bbox": [
+    15.72,
+    42.55,
+    19.63,
+    45.28
+  ],
+  "centrum": [
+    17.8,
+    44.2
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "122",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+    },
+    {
+      "nummer": "123",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+    },
+    {
+      "nummer": "124",
+      "wat": "Ambulance (medische spoedhulp)",
+      "dringend": true,
+      "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+    },
+    {
+      "nummer": "121",
+      "wat": "Operatiecentrum van de civiele bescherming",
+      "dringend": true,
+      "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+    },
+    {
+      "nummer": "080 05 03 05",
+      "wat": "Kindertelefoon (Plavi telefon)",
+      "dringend": false,
+      "bron": "https://plavitelefon.ba/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Geen 112",
+      "soort": "telefoon",
+      "wat": "In Bosnië en Herzegovina werkt 112 niet als centraal noodnummer: je krijgt een automaat en de oproep komt nergens aan (stand 2021). Bel 122, 123, 124 of 121.",
+      "voorbereiden": "Schrijf 122, 123, 124 en 121 op papier. Sommige telefoons maken zelf 112 van een noodoproep: kies het nummer handmatig.",
+      "url": "https://www.slobodnaevropa.org/a/broj-hitni-slucajevi/31074497.html",
+      "bron": "https://www.slobodnaevropa.org/a/broj-hitni-slucajevi/31074497.html"
+    },
+    {
+      "naam": "Sirenes (Republika Srpska)",
+      "soort": "signaal",
+      "wat": "Regels in de Republika Srpska. Naderend gevaar: 60 seconden, twee gelijke tonen van 20 seconden met een golvende toon van 20 seconden ertussen. Onmiddellijk gevaar: golvende toon van 60 seconden. Gevaar voorbij: gelijke toon van 60 seconden. Brandweeroproep: 90 seconden met pauzes. Test: elke 15e van de maand om 12.00 uur met het signaal gevaar voorbij.",
+      "voorbereiden": "Bij een golvende of wisselende sirene: zet radio of tv aan.",
+      "url": "https://faolex.fao.org/docs/pdf/bih214623.pdf",
+      "bron": "https://faolex.fao.org/docs/pdf/bih214623.pdf"
+    },
+    {
+      "naam": "Radio en tv (BHRT en lokale zenders)",
+      "soort": "radio en tv",
+      "wat": "Bij gevaar komen berichten en instructies via landelijke en lokale media. BHRT is de openbare omroep van het hele land.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van je lokale zender.",
+      "url": "https://www.bhrt.ba/",
+      "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen naar binnen. Was onbedekte huid en laat je bovenkleding buiten als je lang buiten was. Sluit ramen en deuren, zet de ventilatie uit en blijf binnen. Luister naar radio of tv. Drink alleen flessenwater en water dat als hulp is aangevoerd.",
+    "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Bosnië en Herzegovina heeft geen kerncentrale. Krško (Slovenië) ligt binnen ongeveer 100 km van het noordwesten.",
+    "coordinaten_status": "coördinaten uit OpenStreetMap (27-12-2026): middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "krško",
+        "naam": "Krško",
+        "soort": "Kerncentrale",
+        "land": "SI",
+        "lat": 45.9382,
+        "lon": 15.5159,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over een netwerk van openbare schuilplaatsen is geen actuele officiële informatie gevonden. Bij een stralingsongeval schuil je in huis, flat of schuilkelder. Dicht kieren met tape, dekens of doeken en bedek neus en mond met een masker of doek.",
+    "bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://opcinasapna.ba/images/Porodicni_%20prirucnik_za_ponasanja_u_slucaju_prirodnih_i_drugih_nesreca.pdf"
+  }
+}

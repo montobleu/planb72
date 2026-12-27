@@ -2,103 +2,104 @@
 titel: "Fahrzeug und Fahrrad"
 module: evacuatie
 volgorde: 2
-kort: "Was im Auto liegen muss, sicher stehen bei einer Panne, Starthilfekabel, ein Rad wechseln, Kraftstoff lagern, elektrisch fahren bei Stromausfall, Fahren bei Nebel, Wasser und Schnee, und ein Fahrrad reparieren, beladen und mit Anhänger nutzen."
+kort: "Mobil bleiben ohne Kraftstoff und Pannendienst: den Tank einteilen, ein Fahrrad reparieren und beladen, Starthilfekabel, ein Rad wechseln und sicher fahren bei Nebel, Wasser und Schnee."
 status: concept
 datum: "2026-12-26"
-vertaling: machine
-origineel_datum: "2026-12-26"
 bronnen:
   - naam: "Ready.gov: Car Safety"
-    url: "https://www.ready.gov/car"
-  - naam: "KBC: Stappenplan voor pech onderweg"
-    url: "https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html"
-  - naam: "KBC: Wat hoort er echt in je auto te liggen?"
-    url: "https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html"
-  - naam: "Ethias: Verplicht veiligheidstoebehoren in een voertuig"
-    url: "https://www.ethias.be/pro/pdf/Verplicht-veiligheidstoebe-oren-in-een-voertuig.pdf"
-  - naam: "FOD Mobiliteit: Verkeersregels"
-    url: "https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels"
-  - naam: "ANWB: Auto te water"
-    url: "https://www.anwb.nl/auto/rijden/auto-te-water"
-  - naam: "Ethias: Wat te doen bij een lekke band op de snelweg?"
-    url: "https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf"
-  - naam: "Wegcode: koninklijk besluit van 1 december 1975"
-    url: "https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu"
-  - naam: "ANWB: Startkabels aansluiten"
-    url: "https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/startkabels-aansluiten"
-  - naam: "HSE: Using electric storage batteries safely"
-    url: "https://www.hse.gov.uk/PUBNS/indg139.pdf"
-  - naam: "ANWB: Lekke band en wiel verwisselen"
-    url: "https://www.anwb.nl/auto/banden/lekke-band-en-wiel-verwisselen"
-  - naam: "HSE: If you store petrol at home"
-    url: "https://www.hse.gov.uk/fireandexplosion/petrol-storage-club-association.htm"
-  - naam: "Essex County Fire and Rescue Service: Storing Fuel"
-    url: "https://www.essex-fire.gov.uk/storing-fuel"
-  - naam: "Omroep Brabant: Brandweer waarschuwt voor het inslaan van brandstof"
-    url: "https://www.omroepbrabant.nl/nieuws/6005512/brandstof-inslaan-door-stijgende-prijzen-brandweer-waarschuwt-voor-gevaren"
+    url: https://www.ready.gov/car
   - naam: "CPSC: Portable Generator Hazards"
-    url: "https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf"
-  - naam: "ANWB: Elektrische auto in de winter"
-    url: "https://www.anwb.nl/auto/elektrisch-rijden/techniek-en-onderhoud/elektrische-auto-winter"
-  - naam: "Vlaanderen.be: Uw elektrische wagen als thuisbatterij"
-    url: "https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij"
-  - naam: "ANWB: Rijden bij mist"
-    url: "https://www.anwb.nl/auto/rijden/rijden-bij-mist"
-  - naam: "National Weather Service: During a Winter Storm"
-    url: "https://www.weather.gov/safety/winter-during"
+    url: https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf
   - naam: "ANWB: Fietsband plakken"
-    url: "https://www.anwb.nl/fiets/onderhoud/fietsband-plakken"
+    url: https://www.anwb.nl/fiets/onderhoud/fietsband-plakken
   - naam: "ANWB: Fiets-vakantiecheck"
-    url: "https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck"
+    url: https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck
+  - naam: "Wegcode: koninklijk besluit van 1 december 1975"
+    url: https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu
   - naam: "Brussels Hoofdstedelijk Gewest: Een kind veilig vervoeren"
-    url: "https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/een-kind-veilig-vervoeren"
+    url: https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/een-kind-veilig-vervoeren
+  - naam: "ANWB: Startkabels aansluiten"
+    url: https://www.anwb.nl/auto/onderhoud-en-reparatie/autopech/startkabels-aansluiten
+  - naam: "HSE: Using electric storage batteries safely"
+    url: https://www.hse.gov.uk/PUBNS/indg139.pdf
+  - naam: "ANWB: Lekke band en wiel verwisselen"
+    url: https://www.anwb.nl/auto/banden/lekke-band-en-wiel-verwisselen
+  - naam: "Ethias: Wat te doen bij een lekke band op de snelweg?"
+    url: https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf
+  - naam: "KBC: Stappenplan voor pech onderweg"
+    url: https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html
+  - naam: "ANWB: Rijden bij mist"
+    url: https://www.anwb.nl/auto/rijden/rijden-bij-mist
+  - naam: "National Weather Service: During a Winter Storm"
+    url: https://www.weather.gov/safety/winter-during
+  - naam: "ANWB: Auto te water"
+    url: https://www.anwb.nl/auto/rijden/auto-te-water
+  - naam: "ANWB: Elektrische auto in de winter"
+    url: https://www.anwb.nl/auto/elektrisch-rijden/techniek-en-onderhoud/elektrische-auto-winter
+  - naam: "Vlaanderen.be: Uw elektrische wagen als thuisbatterij"
+    url: https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij
+  - naam: "HSE: If you store petrol at home"
+    url: https://www.hse.gov.uk/fireandexplosion/petrol-storage-club-association.htm
+  - naam: "Essex County Fire and Rescue Service: Storing Fuel"
+    url: https://www.essex-fire.gov.uk/storing-fuel
+  - naam: "Omroep Brabant: Brandweer waarschuwt voor het inslaan van brandstof"
+    url: https://www.omroepbrabant.nl/nieuws/6005512/brandstof-inslaan-door-stijgende-prijzen-brandweer-waarschuwt-voor-gevaren
+  - naam: "KBC: Wat hoort er echt in je auto te liggen?"
+    url: https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html
+vertaling: machine
+origineel_datum: "2026-12-26"
 ---
 
-Bei einem langen Stromausfall stehen Tankstellen und Ladesäulen still und der Pannendienst kommt später. Ein Fahrzeug, das startet, mit halbem Tank und dem richtigen Material, hält Sie mobil. Ein Fahrrad braucht keinen Kraftstoff und kommt an Staus und umgestürzten Bäumen vorbei.
+## Zuerst dies: Kraftstoff ist knapp
 
-Quelle: [Ready.gov: Car Safety](https://www.ready.gov/car) · [KBC: Stappenplan voor pech onderweg](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html)
+Bei einem langen Stromausfall stehen Zapfsäulen und Ladesäulen still, und der Pannendienst kommt später oder gar nicht. Was im Tank ist, ist alles, was Sie haben.
 
-## Was im Auto liegt
+1. Sehen Sie nach, wie viel in jedem Tank oder Akku ist, und schreiben Sie es auf.
+2. Bestimmen Sie, was Sie für eine Fahrt zu einem sicheren Ort oder Krankenhaus brauchen, hin und zurück. Diesen Teil rühren Sie nicht an.
+3. Erledigen Sie den Rest zu Fuß oder mit dem Fahrrad.
+4. Müssen Sie doch fahren, tun Sie es gemeinsam mit Nachbarn und bringen Sie gleich Wasser, Essen und Neuigkeiten mit.
+5. Laden Sie Telefon und Radio während einer solchen Fahrt, nicht mit laufendem Motor in der Garage. Abgase töten.
 
-**Pflicht in Belgien**
+Mehr zum Sparen von Kraftstoff: [Kraftstoff- und Gasmangel](/de/app/wat-nu/brandstoftekort/).
 
-| Was | Worauf Sie achten |
-| --- | --- |
-| Warndreieck | erreichbar, ohne den Kofferraum auszuräumen |
-| Feuerlöscher | mindestens 1 kg, zugelassen, versiegelt und nicht abgelaufen |
-| Verbandtasche | staubdicht und wasserdicht |
-| Warnweste | im Innenraum, nicht im Kofferraum; am besten eine pro Insasse |
-| Papiere | Führerschein, Zulassungsbescheinigung, Versicherungsnachweis, Prüfbescheinigung |
+Quelle: [Ready.gov: Car Safety](https://www.ready.gov/car) · [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf)
 
-**Zusätzlich für Pannen**
+## Das Fahrrad bereithalten
 
-- Starthilfekabel oder ein geladenes Starthilfegerät.
-- Reserverad mit Wagenheber und Radschlüssel oder ein Reparaturset. Sehen Sie jetzt nach, was von beidem Sie haben.
-- Der Schlüssel für Ihre Felgenschlösser.
-- Taschenlampe, Arbeitshandschuhe, Decke, Regenponcho, Wasser.
-- Handyladegerät für das Auto und eine Straßenkarte.
-- Nothammer mit Gurtschneider, in Reichweite Ihres Sitzes.
-- Von November bis März: Eiskratzer, kleine Schaufel, Sack Sand.
+Prüfen Sie vor jeder längeren Fahrt: Reifen hart, Bremsen greifen gut, Kette läuft leicht, Räder und Sattel sitzen fest, Licht funktioniert.
 
-Was Sie für Stunden im Stau brauchen, steht in [Notpaket und Fluchttasche](/de/app/gids/noodpakket-en-vluchttas/).
+**Reparaturset:** Ersatzschlauch in der richtigen Größe, Flickzeug, drei Reifenheber, Pumpe, Inbusschlüssel, Tuch.
 
-**Jeden Monat 10 Minuten:** Reifendruck (auch des Reserverads), Ölstand, Kühlflüssigkeit, Scheibenwasser und Lichter. Tanken Sie nach, sobald der Tank halb leer ist.
+**Platter Reifen**
 
-Quelle: [KBC: Wat hoort er echt in je auto te liggen?](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html) · [Ethias: Verplicht veiligheidstoebehoren in een voertuig](https://www.ethias.be/pro/pdf/Verplicht-veiligheidstoebe-oren-in-een-voertuig.pdf) · [FOD Mobiliteit: Verkeersregels](https://mobilit.belgium.be/nl/weg/rijden/wegcode-verkeersregels-en-sancties/verkeersregels) · [Ready.gov: Car Safety](https://www.ready.gov/car) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water)
+1. Stellen Sie das Fahrrad auf den Kopf. Legen Sie ein Elektrofahrrad auf die Seite, damit das Display heil bleibt.
+2. Prüfen Sie zuerst, ob das Ventil undicht ist. Ein nasses Ventil mit Blasen drehen Sie fest oder ersetzen es.
+3. Lassen Sie die Luft ab. Hebeln Sie den Mantel mit drei Reifenhebern ab, beginnend gegenüber dem Ventil.
+4. Ziehen Sie den Schlauch heraus, pumpen Sie ihn auf und suchen Sie das Loch in Wasser oder mit feuchten Lippen.
+5. Tasten Sie den Mantel innen vorsichtig nach Glas oder einem Dorn ab und entfernen Sie ihn.
+6. Trocknen Sie die Stelle, rauen Sie sie an, tragen Sie Kleber auf, warten Sie einige Minuten, bis er matt ist, und drücken Sie den Flicken fest an.
+7. Legen Sie alles zurück, enden Sie beim Ventil und pumpen Sie auf.
 
-## Panne: zuerst sicher stehen
+Ein Flicken hält unter 10 °C schlecht: Arbeiten Sie drinnen oder setzen Sie einen neuen Schlauch ein. Bei einem Riss hilft Flicken nicht. Als Notlösung fahren Sie sehr langsam oder schieben Sie das Fahrrad.
 
-1. Schalten Sie die vier Blinker ein. Fahren Sie bis zu einer Ausfahrt, einem Parkplatz oder dem Pannenstreifen weiter, auch mit plattem Reifen, wenn das langsam möglich ist.
-2. Stellen Sie das Auto so weit wie möglich nach rechts und drehen Sie die Räder zum Rand.
-3. Ziehen Sie die Warnweste an, bevor Sie aussteigen.
-4. Lassen Sie alle auf der vom Verkehr abgewandten Seite aussteigen. Stellen Sie sich hinter die Leitplanke. Bleiben Sie nicht im Auto oder dazwischen.
-5. Stellen Sie das Warndreieck mindestens 30 Meter entfernt auf gewöhnlichen Straßen und mindestens 100 Meter auf der Autobahn auf, sichtbar für alle, die sich nähern. Ist der Weg dorthin zu gefährlich, lassen Sie es und bleiben Sie hinter der Leitplanke.
-6. Bestimmen Sie Ihren Standort: Straßennummer, Fahrtrichtung und die Zahl auf dem Kilometerstein.
-7. Rufen Sie den Pannendienst. Stehen Sie an einer gefährlichen Stelle oder ist jemand verletzt, rufen Sie 112 an. Gelingt der Anruf nicht, siehe Notrufnummern in der App, Wenn kein Anruf möglich ist.
+Quelle: [ANWB: Fietsband plakken](https://www.anwb.nl/fiets/onderhoud/fietsband-plakken) · [ANWB: Fiets-vakantiecheck](https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck)
 
-Wechseln Sie nie ein Rad auf dem Pannenstreifen einer Autobahn.
+## Beladen und ein Fahrradanhänger
 
-Quelle: [KBC: Stappenplan voor pech onderweg](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html) · [Ethias: Wat te doen bij een lekke band op de snelweg?](https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf) · [Wegcode: koninklijk besluit van 1 december 1975](https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu)
+- Packen Sie das Schwerste nach unten, nah am Rahmen und links und rechts gleich schwer. Ein hoch beladener Gepäckträger über dem Rad macht das Fahrrad wackelig.
+- Befestigen Sie lose Riemen, weg von den Speichen.
+- Rechnen Sie mit einem längeren Bremsweg. Fahren Sie zuerst eine Proberunde.
+
+**Anhänger**
+
+- Praktisch für Wasser, ein Kind oder einen Hund. Halten Sie Anhänger und Ladung zusammen unter 80 kg, es sei denn, der Anhänger bremst selbst.
+- Befördern Sie ein Kind erst, wenn es selbstständig sitzen kann, ab etwa 9 Monaten. Immer angeschnallt, nie lose zwischen Gepäck.
+- Bringen Sie ein rotes Licht und eine Fahne am Anhänger an.
+- Nehmen Sie Kurven weit: Der Anhänger schneidet die Kurve.
+
+**Ohne Anhänger:** Hängen Sie zwei gleich schwere Taschen an den Lenker und schieben Sie das Fahrrad. So bewegen Sie viel mehr als auf dem Rücken.
+
+Quelle: [Wegcode: koninklijk besluit van 1 december 1975](https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu) · [Brussels Hoofdstedelijk Gewest: Een kind veilig vervoeren](https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/een-kind-veilig-vervoeren) · [ANWB: Fiets-vakantiecheck](https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck)
 
 ## Starthilfe mit Kabeln
 
@@ -138,6 +139,56 @@ Ein schmales Notrad darf höchstens 80 km/h fahren. **Kein Reserverad:** Ein Rep
 
 Quelle: [ANWB: Lekke band en wiel verwisselen](https://www.anwb.nl/auto/banden/lekke-band-en-wiel-verwisselen) · [Ethias: Wat te doen bij een lekke band op de snelweg?](https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf)
 
+## Panne unterwegs
+
+1. Fahren Sie bis zu einer Ausfahrt, einem Parkplatz oder einem breiten Seitenstreifen, auch mit einem Platten, wenn das langsam geht. Schalten Sie die Warnblinkanlage mit allen vier Blinkern ein.
+2. Ziehen Sie eine Warnweste oder etwas Helles an und lassen Sie alle auf der verkehrsabgewandten Seite aussteigen. Warten Sie hinter der Leitplanke, nicht im Auto.
+3. Stellen Sie das Warndreieck mindestens 30 Meter entfernt auf, auf der Autobahn mindestens 100 Meter. Ist das zu gefährlich, lassen Sie es.
+4. Ist niemand erreichbar, schreiben Sie auf, wo das Auto steht, schließen Sie es ab und gehen Sie auf einem sicheren Weg zu Fuß weiter. Legen Sie einen Zettel hinter die Windschutzscheibe.
+
+Wechseln Sie nie ein Rad auf dem Pannenstreifen einer Autobahn.
+
+Quelle: [KBC: Stappenplan voor pech onderweg](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/stappenplan-voor-pech-onderweg.html) · [Ethias: Wat te doen bij een lekke band op de snelweg?](https://www.ethias.be/pro/pdf/crevaison_blog/Tips-Wat-te-doen-bij-een-lekke-band-op-de-snelweg.pdf)
+
+## Nebel, Wasser und Schnee
+
+**Beste Wahl: nicht losfahren.** Muss es doch sein, sagen Sie jemandem, welchen Weg Sie nehmen und wann Sie ankommen.
+
+**Nebel**
+
+- Halbieren Sie Ihre Geschwindigkeit und verdoppeln Sie Ihren Abstand.
+- Schalten Sie das Abblendlicht selbst ein. Die Automatik reagiert oft nicht auf Nebel.
+- Überholen Sie nicht und orientieren Sie sich an der rechten Linie.
+
+**Wasser auf der Straße**
+
+- Fahren Sie nie durch fließendes Wasser oder Wasser, dessen Tiefe Sie nicht kennen. Bei 15 Zentimetern können Sie die Kontrolle verlieren, 30 Zentimeter können ein Auto aufschwimmen lassen. Kehren Sie um.
+- Nach der Überschwemmung kann die Straße unter dem Wasser weggespült sein.
+
+**Gerät das Auto ins Wasser:** Gurt lösen, Seitenfenster öffnen, raus. Die Tür geht wegen des Drucks nicht auf. Die erste Minute zählt. Die Schritte stehen in [Überschwemmung](/de/app/wat-nu/overstroming/).
+
+**Schnee und Glatteis**
+
+- Machen Sie alle Scheiben, Lichter und das Dach frei.
+- Bremsen und lenken Sie sanft. Rutscht das Auto, gehen Sie vom Gas und lenken Sie dorthin, wohin Sie wollen. Mit ABS halten Sie die Bremse gedrückt.
+- Benutzen Sie auf glatter Straße keinen Tempomat.
+- **Festgefahren:** Bleiben Sie beim Auto und machen Sie zuerst den Auspuff schneefrei. Die Schritte stehen in [Winter und Schnee im Freien](/de/app/gids/winter-en-sneeuw-buiten/).
+
+**Ein Stromkabel auf Ihrem Auto:** Bleiben Sie sitzen, berühren Sie kein Metall und warten Sie auf Hilfe.
+
+Quelle: [ANWB: Rijden bij mist](https://www.anwb.nl/auto/rijden/rijden-bij-mist) · [Wegcode: koninklijk besluit van 1 december 1975](https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu) · [Ready.gov: Car Safety](https://www.ready.gov/car) · [National Weather Service: During a Winter Storm](https://www.weather.gov/safety/winter-during) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water)
+
+## Elektrisch fahren bei Stromausfall
+
+- Halten Sie den Akku das ganze Jahr über der Hälfte. Laden Sie bis zum Maximum, wenn ein Sturm oder eine Abschaltung angekündigt ist.
+- Bei Frost können Sie bis zu 30 Prozent Reichweite verlieren. Heizen Sie das Auto vor, solange es am Ladegerät hängt, und nutzen Sie unterwegs Sitz- und Lenkradheizung.
+- Öffentliche Ladesäulen fallen im betroffenen Gebiet aus. Suchen Sie vor der Abfahrt eine außerhalb dieses Gebiets und wählen Sie ein Ziel in höchstens der Hälfte Ihrer Reichweite.
+- Nehmen Sie Ihr Ladekabel für eine gewöhnliche Steckdose mit. Bei Verwandten mit Strom laden Sie in einer Nacht genug für eine kurze Fahrt.
+- Auch ein Elektroauto hat eine 12V-Batterie. Ist sie leer, gehen die Türen manchmal nicht auf. Lernen Sie, wo der mechanische Schlüssel ist.
+- Manche Autos liefern Strom für Geräte. Siehe [Solarmodule und Batterien](/de/app/gids/zonnepanelen-en-batterijen/).
+
+Quelle: [ANWB: Elektrische auto in de winter](https://www.anwb.nl/auto/elektrisch-rijden/techniek-en-onderhoud/elektrische-auto-winter) · [Vlaanderen.be: Uw elektrische wagen als thuisbatterij](https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij)
+
 ## Kraftstoff lagern
 
 Der sicherste Vorrat ist in Ihrem Tank. Ein halber Tank reicht, um wegzukommen, und Sie müssen nichts im Haus lagern.
@@ -151,103 +202,22 @@ Wollen Sie doch eine Reserve, halten Sie sie klein:
 - Stellen Sie den Kanister zum Füllen oder Gießen auf den Boden, bei ausgeschaltetem und abgekühltem Motor.
 - Gießen Sie die Reserve regelmäßig in den Tank und füllen Sie den Kanister neu. Mit altem Benzin startet ein Motor schlecht.
 
-Wie viel Sie lagern und transportieren dürfen, hängt von Gemeinde und Gebäude ab. Fragen Sie die Feuerwehr und Ihren Versicherer.
-
 Quelle: [HSE: If you store petrol at home](https://www.hse.gov.uk/fireandexplosion/petrol-storage-club-association.htm) · [Essex County Fire and Rescue Service: Storing Fuel](https://www.essex-fire.gov.uk/storing-fuel) · [Omroep Brabant: Brandweer waarschuwt voor het inslaan van brandstof](https://www.omroepbrabant.nl/nieuws/6005512/brandstof-inslaan-door-stijgende-prijzen-brandweer-waarschuwt-voor-gevaren) · [CPSC: Portable Generator Hazards](https://www.cpsc.gov/s3fs-public/5123_SafetyAlert_PortableGenerators_102021_0.pdf)
 
-## Elektrisch fahren bei Stromausfall
+## Bereithalten
 
-- Halten Sie den Akku das ganze Jahr über der Hälfte. Laden Sie bis zum Maximum, wenn ein Sturm oder eine Abschaltung angekündigt ist.
-- Bei Frost können Sie bis zu 30 Prozent Reichweite verlieren. Heizen Sie das Auto vor, solange es am Ladegerät hängt, und nutzen Sie unterwegs Sitz- und Lenkradheizung.
-- Öffentliche Ladesäulen fallen im betroffenen Gebiet aus. Suchen Sie vor der Abfahrt eine außerhalb dieses Gebiets und wählen Sie ein Ziel in höchstens der Hälfte Ihrer Reichweite.
-- Nehmen Sie Ihr Ladekabel für eine gewöhnliche Steckdose mit. Bei Verwandten mit Strom laden Sie in einer Nacht genug für eine kurze Fahrt.
-- Auch ein Elektroauto hat eine 12V-Batterie. Ist sie leer, gehen die Türen manchmal nicht auf. Lernen Sie, wo der mechanische Schlüssel ist.
-- Manche Autos liefern Strom für Geräte. Siehe [Solarmodule und Batterien](/de/app/gids/zonnepanelen-en-batterijen/).
+**Im Auto**
 
-Quelle: [ANWB: Elektrische auto in de winter](https://www.anwb.nl/auto/elektrisch-rijden/techniek-en-onderhoud/elektrische-auto-winter) · [Vlaanderen.be: Uw elektrische wagen als thuisbatterij](https://www.vlaanderen.be/mobiliteit-en-openbare-werken/auto-en-motor/milieuvriendelijke-voertuigen/een-elektrische-wagen-laden/uw-elektrische-wagen-als-thuisbatterij)
+- Starthilfekabel oder ein geladenes Starthilfegerät.
+- Reserverad mit Wagenheber und Radschlüssel oder ein Reparaturset. Sehen Sie jetzt nach, was von beidem Sie haben.
+- Der Schlüssel für Ihre Felgenschlösser.
+- Taschenlampe, Arbeitshandschuhe, Decke, Regenponcho, Wasser.
+- Handyladegerät für das Auto und eine Straßenkarte.
+- Nothammer mit Gurtschneider, in Reichweite Ihres Sitzes.
+- Von November bis März: Eiskratzer, kleine Schaufel, Sack Sand.
 
-## Nebel, Wasser und Schnee
+**Jeden Monat 10 Minuten:** Reifendruck (auch des Reserverads), Ölstand, Kühlflüssigkeit, Scheibenwasser und Lichter. Tanken Sie nach, sobald der Tank halb leer ist.
 
-**Beste Wahl: nicht losfahren.** Muss es doch sein, sagen Sie jemandem, welchen Weg Sie nehmen und wann Sie ankommen.
+Verbandkasten, Warndreieck und Warnweste haben Sie schon. Legen Sie die Weste an Ihren Sitz, nicht in den Kofferraum. Flicken Sie einmal einen Reifen und wechseln Sie einmal ein Rad zur Übung, solange es noch nicht nötig ist.
 
-**Nebel**
-
-- Halbieren Sie Ihre Geschwindigkeit und verdoppeln Sie Ihren Abstand.
-- Schalten Sie das Abblendlicht selbst ein. Die Automatik reagiert oft nicht auf Nebel.
-- Nebelschlussleuchten sind Pflicht, wenn Sie weniger als 100 Meter weit sehen, und auch bei starkem Regen. Schalten Sie sie danach aus.
-- Überholen Sie nicht und orientieren Sie sich an der rechten Linie.
-
-**Wasser auf der Straße**
-
-- Fahren Sie nie durch fließendes Wasser oder Wasser, dessen Tiefe Sie nicht kennen. Bei 15 Zentimetern können Sie die Kontrolle verlieren, 30 Zentimeter können ein Auto aufschwimmen lassen. Kehren Sie um.
-- Nach der Überschwemmung kann die Straße unter dem Wasser weggespült sein.
-
-**Auto in tiefem Wasser: Gurt, Scheibe, raus**
-
-1. Gurt lösen.
-2. Öffnen Sie sofort das Seitenfenster. Die Tür geht wegen des Drucks nicht auf. Warten Sie nicht, bis das Auto voll Wasser ist.
-3. Geht das Fenster nicht auf, schlagen Sie mit dem Nothammer in eine Ecke. Bricht es nicht, nehmen Sie die Heckscheibe.
-4. Lösen Sie kleine Kinder und helfen Sie ihnen durch das Fenster hinaus. Folgen Sie ihnen. Die erste Minute zählt.
-
-**Schnee und Glatteis**
-
-- Machen Sie alle Scheiben, Lichter und das Dach frei.
-- Bremsen und lenken Sie sanft. Rutscht das Auto, gehen Sie vom Gas und lenken Sie dorthin, wohin Sie wollen. Mit ABS halten Sie die Bremse gedrückt.
-- Benutzen Sie auf glatter Straße keinen Tempomat.
-- **Festgefahren:** Bleiben Sie beim Auto. Machen Sie zuerst den Auspuff frei von Schnee. Lassen Sie den Motor 10 Minuten pro Stunde laufen, mit einem Fenster einen Spalt offen. Hängen Sie ein auffälliges Tuch hinaus und bewegen Sie Arme und Beine.
-
-**Ein Stromkabel auf Ihrem Auto:** Bleiben Sie sitzen, berühren Sie kein Metall und warten Sie auf Hilfe.
-
-Quelle: [ANWB: Rijden bij mist](https://www.anwb.nl/auto/rijden/rijden-bij-mist) · [Wegcode: koninklijk besluit van 1 december 1975](https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu) · [Ready.gov: Car Safety](https://www.ready.gov/car) · [National Weather Service: During a Winter Storm](https://www.weather.gov/safety/winter-during) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water)
-
-## Das Fahrrad bereithalten
-
-Prüfen Sie vor jeder längeren Fahrt: Reifen hart, Bremsen greifen gut, Kette läuft leicht, Räder und Sattel sitzen fest, Licht funktioniert.
-
-**Reparaturset:** Ersatzschlauch in der richtigen Größe, Flickzeug, drei Reifenheber, Pumpe, Inbusschlüssel, Tuch.
-
-**Platter Reifen**
-
-1. Stellen Sie das Fahrrad auf den Kopf. Legen Sie ein Elektrofahrrad auf die Seite, damit das Display heil bleibt.
-2. Prüfen Sie zuerst, ob das Ventil undicht ist. Ein nasses Ventil mit Blasen drehen Sie fest oder ersetzen es.
-3. Lassen Sie die Luft ab. Hebeln Sie den Mantel mit drei Reifenhebern ab, beginnend gegenüber dem Ventil.
-4. Ziehen Sie den Schlauch heraus, pumpen Sie ihn auf und suchen Sie das Loch in Wasser oder mit feuchten Lippen.
-5. Tasten Sie den Mantel innen vorsichtig nach Glas oder einem Dorn ab und entfernen Sie ihn.
-6. Trocknen Sie die Stelle, rauen Sie sie an, tragen Sie Kleber auf, warten Sie einige Minuten, bis er matt ist, und drücken Sie den Flicken fest an.
-7. Legen Sie alles zurück, enden Sie beim Ventil und pumpen Sie auf.
-
-Ein Flicken hält unter 10 °C schlecht: Arbeiten Sie drinnen oder setzen Sie einen neuen Schlauch ein. Bei einem Riss hilft Flicken nicht. Als Notlösung fahren Sie sehr langsam oder schieben Sie das Fahrrad.
-
-Quelle: [ANWB: Fietsband plakken](https://www.anwb.nl/fiets/onderhoud/fietsband-plakken) · [ANWB: Fiets-vakantiecheck](https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck)
-
-## Beladen und ein Fahrradanhänger
-
-- Packen Sie das Schwerste nach unten, nah am Rahmen und links und rechts gleich schwer. Ein hoch beladener Gepäckträger über dem Rad macht das Fahrrad wackelig.
-- Befestigen Sie lose Riemen, weg von den Speichen.
-- Die Ladung darf höchstens 1 Meter breit sein und hinten höchstens 50 Zentimeter überstehen.
-- Rechnen Sie mit einem längeren Bremsweg. Machen Sie zuerst eine Proberunde.
-
-**Anhänger**
-
-- Praktisch für Wasser, ein Kind oder einen Hund. Anhänger und Ladung dürfen zusammen höchstens 80 kg wiegen, außer der Anhänger bremst selbst.
-- Fahren Sie hintereinander, nicht nebeneinander.
-- Befördern Sie ein Kind erst, wenn es selbstständig sitzen kann, ab etwa 9 Monaten. Immer angeschnallt, nie lose zwischen Gepäck.
-- Bringen Sie ein rotes Licht und eine Fahne am Anhänger an.
-- Nehmen Sie Kurven weit: Der Anhänger schneidet die Kurve.
-
-**Ohne Anhänger:** Hängen Sie zwei gleich schwere Taschen an den Lenker und schieben Sie das Fahrrad. So bewegen Sie viel mehr als auf dem Rücken.
-
-Quelle: [Wegcode: koninklijk besluit van 1 december 1975](https://www.wegcode.be/nl/regelgeving/1975120109~hra8v386pu) · [Brussels Hoofdstedelijk Gewest: Een kind veilig vervoeren](https://be.brussels/nl/transport-mobiliteit/verkeersveiligheid/veiligheidstips/een-kind-veilig-vervoeren) · [ANWB: Fiets-vakantiecheck](https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck)
-
-## Checkliste
-
-- [ ] Pflichtmaterial im Auto und nicht abgelaufen.
-- [ ] Warnweste vom Sitz aus erreichbar.
-- [ ] Geprüft, ob ich ein Reserverad oder Reparaturset habe.
-- [ ] Starthilfekabel, Schlüssel für Felgenschlösser und Nothammer im Auto.
-- [ ] Tank oder Akku immer mindestens halb voll.
-- [ ] Höchstens eine kleine, sichere Kraftstoffreserve.
-- [ ] Fahrrad mit harten Reifen, funktionierendem Licht und Reparaturset.
-- [ ] Einmal zur Übung einen Reifen geflickt und ein Rad gewechselt.
-
-Quelle: [Ready.gov: Car Safety](https://www.ready.gov/car) · [KBC: Wat hoort er echt in je auto te liggen?](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html) · [ANWB: Fiets-vakantiecheck](https://www.anwb.nl/wegenwacht/informatie/fiets-vakantiecheck)
+Quelle: [KBC: Wat hoort er echt in je auto te liggen?](https://www.kbc.be/particulieren/nl/thema/mymobility/artikels/wat-hoort-er-echt-in-je-auto-te-liggen.html) · [Ready.gov: Car Safety](https://www.ready.gov/car) · [ANWB: Auto te water](https://www.anwb.nl/auto/rijden/auto-te-water)

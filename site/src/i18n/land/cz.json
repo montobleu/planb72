@@ -1,0 +1,140 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen",
+      "150": "Pompiers",
+      "155": "Ambulance. On peut aussi demander de l'aide par SMS ou avec l'application Záchranka.",
+      "158": "Police",
+      "224 919 293": "Centre antipoison (Toxikologické informační středisko)",
+      "116 123": "Premier secours psychologique, jour et nuit, gratuit",
+      "116 111": "Ligne pour enfants et étudiants jusqu'à 26 ans, jour et nuit, gratuite"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte générale : son ondulant de 140 secondes. Entrez dans le bâtiment solide le plus proche et suivez la radio et la télé. Essai en général le premier mercredi du mois.",
+        "voorbereiden": "Distinguez-la de l'alarme incendie (son interrompu), qui appelle seulement les pompiers."
+      },
+      "Český rozhlas (Radiožurnál)": {
+        "soort": "radio et télévision",
+        "wat": "La radio publique est une source officielle en cas de catastrophe. En crise, Radiožurnál reprend toute l'antenne de la radio. Česká televize informe aussi.",
+        "voorbereiden": "Gardez une radio à piles avec des piles de réserve et notez la fréquence de Radiožurnál chez vous."
+      },
+      "72h.gov.cz": {
+        "soort": "site officiel",
+        "wat": "Site officiel de l'intérieur et des pompiers sur la conduite en cas de crise, aussi en anglais et en ukrainien.",
+        "voorbereiden": "Téléchargez ou imprimez le guide maintenant ; lors d'une longue coupure, internet et le mobile ne marchent plus."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "À la sirène ondulante : abritez-vous tout de suite, de préférence dans une pièce fermée en brique ou béton comme une cave. Fermez fenêtres et portes, bouchez les fentes, coupez ventilation et climatisation et suivez la radio et la télé. Ne prenez les comprimés d'iodure de potassium qu'après l'appel. N'évacuez pas de votre propre initiative. La mise à l'abri dure au plus 2 jours.",
+      "opmerking": "Zone de planification de Temelín : 13 km (abri et iode), évacuation préparée jusqu'à 5 km. Dukovany : 20 km, évacuation préparée jusqu'à 10 km. Les ménages de ces zones ont un guide et des comprimés d'iode. À l'étranger : Bohunice est à 37 km de la frontière, Mochovce à 86 km. La centrale allemande d'Isar est arrêtée.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain ; VR-1 à l'adresse de la faculté, Mochovce d'après Wikipédia"
+    },
+    "schuilen": {
+      "advies": "Les abris permanents ne couvrent qu'une petite partie de la population (surtout dans les grandes villes, comme dans le métro de Prague) et sont prévus pour le temps de guerre. En cas de catastrophe, abritez-vous dans le bâtiment solide le plus proche : maison, travail, école ou bâtiment public, pas une voiture ni un arrêt de bus. Évitez les grandes surfaces vitrées. En cas de radiation : cave ou autre pièce fermée en dur. En cas de nuage toxique, au contraire en hauteur, du côté opposé à la source."
+    },
+    "voorraad": {
+      "water_bron": "72h.gov.cz : en urgence un adulte s'en sort avec 2 litres d'eau par jour ; avec cuisine et hygiène, la consommation peut atteindre 10 à 15 litres. Réserves pour 72 heures.",
+      "water_status": "confirmé par les autorités tchèques"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf",
+      "150": "Feuerwehr",
+      "155": "Rettungsdienst. Hilfe auch per SMS oder über die App Záchranka.",
+      "158": "Polizei",
+      "224 919 293": "Giftinformationszentrum (Toxikologické informační středisko)",
+      "116 123": "Erste psychologische Hilfe, rund um die Uhr, kostenlos",
+      "116 111": "Kinder- und Jugendtelefon bis 26 Jahre, rund um die Uhr, kostenlos"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Allgemeine Warnung: 140 Sekunden an- und abschwellender Ton. Ins nächste feste Gebäude gehen und Radio und TV verfolgen. Probealarm meist am ersten Mittwoch im Monat.",
+        "voorbereiden": "Unterscheiden Sie davon den Feueralarm (unterbrochener Ton), der nur die Feuerwehr ruft."
+      },
+      "Český rozhlas (Radiožurnál)": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk ist eine offizielle Quelle bei Katastrophen. In der Krise übernimmt Radiožurnál den gesamten Hörfunk. Auch Česká televize informiert.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit und notieren Sie die Frequenz von Radiožurnál an Ihrem Ort."
+      },
+      "72h.gov.cz": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Seite von Innenministerium und Feuerwehr zum Verhalten in Krisen, auch auf Englisch und Ukrainisch.",
+        "voorbereiden": "Laden Sie den Ratgeber jetzt herunter oder drucken Sie ihn; bei langem Stromausfall fallen Internet und Mobilfunk aus."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Beim an- und abschwellenden Sirenenton: sofort Schutz suchen, am besten in einem geschlossenen Raum aus Ziegel oder Beton, etwa im Keller. Fenster und Türen schliessen, Ritzen abdichten, Lüftung und Klimaanlage aus, Radio und TV verfolgen. Kaliumiodid-Tabletten erst nach dem Aufruf einnehmen. Nicht eigenmächtig wegfahren. Der Aufenthalt im Schutz dauert höchstens 2 Tage.",
+      "opmerking": "Notfallplanungszone Temelín: 13 km (Schutz und Jod), Evakuierung vorbereitet bis 5 km. Dukovany: 20 km, Evakuierung vorbereitet bis 10 km. Haushalte in diesen Zonen haben ein Merkheft und Jodtabletten. Ausland: Bohunice liegt 37 km von der Grenze, Mochovce 86 km. Das deutsche Kraftwerk Isar ist stillgelegt.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes; VR-1 an der Adresse der Fakultät, Mochovce aus Wikipedia"
+    },
+    "schuilen": {
+      "advies": "Ständige Schutzräume gibt es nur für einen kleinen Teil der Bevölkerung (vor allem in grossen Städten, etwa in der Prager Metro), und sie sind für Kriegszeiten gedacht. Bei Katastrophen Schutz im nächsten festen Gebäude suchen: zu Hause, bei der Arbeit, in der Schule oder einem öffentlichen Gebäude, nicht im Auto oder Wartehäuschen. Grosse Glasflächen meiden. Bei Strahlung: Keller oder anderer geschlossener Steinraum. Bei Giftwolken dagegen nach oben, auf der von der Quelle abgewandten Seite."
+    },
+    "voorraad": {
+      "water_bron": "72h.gov.cz: Im Notfall kommt ein Erwachsener mit 2 Litern Wasser pro Tag aus; mit Kochen und Hygiene kann der Verbrauch 10 bis 15 Liter betragen. Vorrat für 72 Stunden.",
+      "water_status": "von den tschechischen Behörden bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number",
+      "150": "Fire service",
+      "155": "Ambulance. You can also ask for help by text message or with the Záchranka app.",
+      "158": "Police",
+      "224 919 293": "Poison information centre (Toxikologické informační středisko)",
+      "116 123": "First psychological aid line, day and night, free",
+      "116 111": "Safety line for children and students up to 26, day and night, free"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "General warning: a wavering tone for 140 seconds. Go into the nearest solid building and follow radio and TV. Test usually on the first Wednesday of the month.",
+        "voorbereiden": "Tell it apart from the fire alarm (interrupted tone), which only calls the fire brigade."
+      },
+      "Český rozhlas (Radiožurnál)": {
+        "soort": "radio and TV",
+        "wat": "Public radio is an official source in disasters. In a crisis Radiožurnál takes over all radio broadcasting. Česká televize also informs.",
+        "voorbereiden": "Keep a battery radio with spare batteries and note the Radiožurnál frequency where you live."
+      },
+      "72h.gov.cz": {
+        "soort": "official website",
+        "wat": "Official site of the interior ministry and fire service on what to do in a crisis, also in English and Ukrainian.",
+        "voorbereiden": "Download or print the guide now; in a long power cut internet and mobile phones stop working."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "At the wavering siren: take shelter at once, ideally in a closed brick or concrete room such as a cellar. Close windows and doors, seal gaps, switch off ventilation and air conditioning and follow radio and TV. Take potassium iodide tablets only after the announcement. Do not evacuate on your own. Sheltering lasts at most 2 days.",
+      "opmerking": "Emergency planning zone of Temelín: 13 km (sheltering and iodine), evacuation prepared up to 5 km. Dukovany: 20 km, evacuation prepared up to 10 km. Households in these zones have a guide and iodine tablets. Abroad: Bohunice is 37 km from the border, Mochovce 86 km. The German Isar plant is shut down.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds; VR-1 at the faculty address, Mochovce from Wikipedia"
+    },
+    "schuilen": {
+      "advies": "Permanent shelters cover only a small part of the population (mainly in big cities, such as in the Prague metro) and are meant for wartime. In a disaster take shelter in the nearest solid building: home, work, school or a public building, not a car or bus stop. Avoid large glass surfaces. For radiation: a cellar or other closed masonry room. For a toxic cloud go higher instead, on the side away from the source."
+    },
+    "voorraad": {
+      "water_bron": "72h.gov.cz: in an emergency an adult can manage with 2 litres of water a day; with cooking and hygiene use can reach 10 to 15 litres. Supplies for 72 hours.",
+      "water_status": "confirmed by the Czech authorities"
+    }
+  }
+}

@@ -2,20 +2,18 @@
 titel: "Werkzeug und Messer"
 module: vaardigheden
 volgorde: 4
-kort: "Messer, Säge und Axt sicher benutzen, schärfen und pflegen, welches Grundwerkzeug Sie brauchen, was Sie improvisieren können und was das Waffengesetz sagt."
+kort: "Messer, Säge und Axt sicher benutzen, schärfen und pflegen, welches Grundwerkzeug Sie brauchen und was Sie improvisieren können."
 status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army TM 9-243 Use and Care of Hand Tools"
-    url: "https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983"
+    url: https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983
   - naam: "US Forest Service: An Ax to Grind"
-    url: "https://archive.org/details/an-ax-to-grind"
+    url: https://archive.org/details/an-ax-to-grind
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
-  - naam: "Belgisches Staatsblatt: Waffengesetz vom 8. Juni 2006"
-    url: "https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel"
+    url: https://archive.org/details/fm-21-76-survival-manual
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -32,7 +30,7 @@ Eine Schnittwunde ist in einer Krise ein großes Problem, denn Hilfe kommt langs
 6. Tragen Sie feste Schuhe und eine Brille beim Hacken, beim Sägen von Metall und beim Schlagen auf Metall.
 7. Räumen Sie es weg, sobald Sie es hinlegen. Lose im Gras ist es unauffindbar und gefährlich.
 
-Ein **scharfes** Messer ist sicherer als ein stumpfes: Sie brauchen weniger Kraft, und es rutscht weniger ab. Halten Sie den Verbandkasten bereit. Wie Sie einen Schnitt versorgen, steht in [Wundversorgung und Infektion](/de/app/eerste-hulp/17-wondverzorging-en-infectie/), bei starker Blutung in [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
+Ein **scharfes** Messer ist sicherer als ein stumpfes: Sie brauchen weniger Kraft, und es rutscht weniger ab. Halten Sie den Verbandkasten bereit. Wie Sie einen Schnitt versorgen, steht in [Wundversorgung, Infektion und Tetanus](/de/app/eerste-hulp/17-wondverzorging-en-infectie/), bei starker Blutung in [Schwere Blutung](/de/app/eerste-hulp/03-ernstige-bloeding/).
 
 Quelle: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/details/use-and-care-of-hand-tools-and-measuring-tools-1983) · [US Forest Service: An Ax to Grind](https://archive.org/details/an-ax-to-grind)
 
@@ -164,11 +162,3 @@ Quelle: [US Army TM 9-243 Use and Care of Hand Tools](https://archive.org/detail
 Metall können Sie schärfen, indem Sie es geduldig mit Wasser über einen rauen, flachen Stein reiben. Tragen Sie eine Brille oder schauen Sie weg, wenn Sie Stein oder Glas brechen.
 
 Quelle: [US Army ATP 3-50.21 Survival](https://archive.org/details/survival-atp-3-50-21) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
-
-## Was das Gesetz sagt
-
-- **Verboten** in Belgien, auch zu Hause: Spring- und Fallmesser mit Verriegelung, Butterflymesser, Wurfmesser, Schlagringe und Messer, die wie ein anderer Gegenstand aussehen.
-- **Tragen.** Eine frei erhältliche Waffe dürfen Sie nur tragen, wenn Sie dafür einen rechtmäßigen Grund nachweisen können. Gehen Sie davon aus, dass das auch für ein großes Messer oder eine Axt auf der Straße gilt.
-- **In der Praxis:** Transportieren Sie Messer und Axt in einer Hülle, unten im Rucksack, nicht am Gürtel und nicht griffbereit im Auto. Können Sie erklären, dass Sie zelten oder arbeiten gehen, haben Sie einen Grund.
-
-Quelle: [Belgisches Staatsblatt: Waffengesetz vom 8. Juni 2006](https://www.ejustice.just.fgov.be/eli/wet/2006/06/08/2006009449/justel)

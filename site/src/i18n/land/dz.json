@@ -1,0 +1,113 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "14": "Protection civile (pompiers)",
+      "1021": "Ambulance",
+      "17": "Police",
+      "1548": "Police, numéro vert",
+      "1055": "Gendarmerie nationale, numéro vert"
+    },
+    "kanalen": {
+      "Radio Algérienne": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique algérienne.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre région."
+      },
+      "APS": {
+        "soort": "site officiel",
+        "wat": "Agence de presse officielle qui relaie les annonces des autorités.",
+        "voorbereiden": "Enregistrez aps.dz dans vos favoris."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Suivez les annonces officielles à la radio et à la télévision.",
+      "opmerking": "L'Algérie n'a pas de centrale nucléaire, mais des réacteurs de recherche à Draria (Alger) et à Birine. Nous n'avons trouvé ni conseil officiel spécifique pour un accident nucléaire ni zones.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Nous n'avons pas trouvé d'information sur des abris publics. Suivez les annonces officielles à la radio et à la télévision."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Nous n'avons pas trouvé de conseil officiel sur les réserves."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "14": "Zivilschutz (Feuerwehr)",
+      "1021": "Rettungsdienst",
+      "17": "Polizei",
+      "1548": "Polizei, kostenlose Nummer",
+      "1055": "Nationale Gendarmerie, kostenlose Nummer"
+    },
+    "kanalen": {
+      "Radio Algérienne": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Radio Algeriens.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie Ihre Frequenz."
+      },
+      "APS": {
+        "soort": "offizielle Website",
+        "wat": "Amtliche Nachrichtenagentur mit Mitteilungen der Behörden.",
+        "voorbereiden": "Speichern Sie aps.dz als Lesezeichen."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen.",
+      "opmerking": "Algerien hat kein Kernkraftwerk, aber Forschungsreaktoren in Draria (Algier) und Birine. Wir haben keinen eigenen Behördenrat für einen Kernunfall und keine Zonen gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Wir haben keine Angaben zu öffentlichen Schutzräumen gefunden. Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Wir haben keine amtliche Vorratsempfehlung gefunden."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "14": "Civil protection (fire service)",
+      "1021": "Ambulance",
+      "17": "Police",
+      "1548": "Police, free number",
+      "1055": "National Gendarmerie, free number"
+    },
+    "kanalen": {
+      "Radio Algérienne": {
+        "soort": "radio and TV",
+        "wat": "Algerian public radio.",
+        "voorbereiden": "Keep a battery radio and write down your local frequency."
+      },
+      "APS": {
+        "soort": "official website",
+        "wat": "Official press agency carrying government announcements.",
+        "voorbereiden": "Bookmark aps.dz."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Follow official announcements on radio and TV.",
+      "opmerking": "Algeria has no nuclear power plant, but research reactors at Draria (Algiers) and Birine. We found no specific government advice for a nuclear accident and no zones.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "We found no information on public shelters. Follow official announcements on radio and TV."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "We found no official advice on emergency supplies."
+    }
+  }
+}

@@ -1,5 +1,7 @@
 ---
 import App from '../../../../layouts/App.astro';
+import Uitleg from '../../../../components/Uitleg.astro';
+import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import { APP } from '../../../../i18n/app';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
@@ -8,9 +10,11 @@ const taal = taalVan(Astro.params);
 const t = APP[taal].checklists;
 ---
 <App taal={taal} titel={t.titel} tab="meer">
+  <Uitleg taal={taal} hulpmiddel="checklists" />
   <h1>{t.titel}</h1>
   <p class="dempen">{t.uitleg}</p>
   <p class="dempen">{t.herkomst}</p>
+  <GeenVoorraad taal={taal} />
   {t.lijsten.map(([id, titel, items]) => (
     <section>
       <h2>{titel}</h2>

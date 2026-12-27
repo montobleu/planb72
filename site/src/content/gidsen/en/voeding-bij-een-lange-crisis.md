@@ -156,7 +156,7 @@ Source: [BMJ: Refeeding syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC24408
 
 ## When your supplies are almost gone
 
-1. Contact your municipality and your neighbours. Ask where meals or parcels are handed out, and who has transport.
+1. Ask around before your supplies run out: neighbours, a school, a church or a sports hall. Where are meals or parcels handed out, and who has transport?
 2. Go in time, not when you are too weak to walk.
 3. At a distribution point, say straight away who has a baby, a pregnancy, an illness or a diet.
 4. Swap and share: someone with salt, yeast or fuel can help someone who has grain.

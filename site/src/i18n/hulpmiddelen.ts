@@ -4,24 +4,27 @@ import type { Taal } from './talen';
 // een pagina onder src/pages/[...taal]/app/<pad>/ en de teksten van dat hulpmiddel in src/i18n/tools/<naam>.ts.
 
 type Tegel = [pad: string, naam: string, uitleg: string];
-type Overzicht = { titel: string; lead: string; groepen: [titel: string, rubriek: string, tegels: Tegel[]][] };
+type Overzicht = { titel: string; lead: string; groepen: [titel: string, tegels: Tegel[]][] };
 
 const PADEN = [
-  ['hulp', ['medische-kaart', 'metronoom', 'verloop', 'wachtrooster']],
-  ['kaart', ['signalen', 'fluit', 'nabij', 'taalgids', 'notities']],
-  ['kaart', ['kompas', 'sterren', 'zon-en-maan', 'coordinaten', 'meten', 'onweer', 'gevoelstemperatuur']],
-  ['voorbereiden', ['voorraad', 'water-zuiveren', 'voedsel', 'energie', 'omrekenen', 'checklists', 'noodplan']],
-  ['naslag', ['bibliotheek', 'vraag', 'zoeken', 'gidsen']],
+  ['medische-kaart', 'metronoom', 'verloop', 'wachtrooster'],
+  ['signalen', 'fluit', 'nabij', 'taalgids', 'notities'],
+  ['kompas', 'sterren', 'zon-en-maan', 'coordinaten', 'meten', 'onweer', 'gevoelstemperatuur'],
+  ['water-zuiveren', 'omrekenen'],
+  ['bibliotheek', 'vraag', 'zoeken', 'gidsen'],
 ] as const;
 
-type Sleutel = (typeof PADEN)[number][1][number];
+// Planners en lijsten staan niet los in het overzicht: eerst de uitleg, daar kies je de planner of lijst (BIJ_GIDS in menu.ts).
+export const BIJ_UITLEG = ['voorraad', 'voedsel', 'energie', 'checklists', 'noodplan'] as const;
+
+type Sleutel = (typeof PADEN)[number][number] | (typeof BIJ_UITLEG)[number];
 type Vertaling = { titel: string; lead: string; groepen: [string, string, string, string, string]; tegels: Record<Sleutel, [string, string]> };
 
 const T: Record<Taal, Vertaling> = {
   nl: {
     titel: 'Hulpmiddelen',
     lead: 'Alle hulpmiddelen werken zonder internet. Wat je invult, blijft op dit toestel.',
-    groepen: ['Zorg en toezicht', 'Contact en signalen', 'Richting, tijd en weer', 'Water, voedsel en energie', 'Opzoeken'],
+    groepen: ['Zorg en toezicht', 'Contact en signalen', 'Richting, tijd en weer', 'Water en maten', 'Opzoeken'],
     tegels: {
       'medische-kaart': ['Medische kaart', 'Allergieën, aandoeningen en contactpersonen per persoon'],
       metronoom: ['Reanimatieritme', 'Tempo voor borstcompressies en beademingen'],
@@ -39,7 +42,7 @@ const T: Record<Taal, Vertaling> = {
       meten: ['Meten en schatten', 'Afstand, hoogte, helling en lengte'],
       onweer: ['Afstand van onweer', 'Tijd tussen bliksem en donder'],
       gevoelstemperatuur: ['Gevoelstemperatuur', 'Risico bij wind, kou en hitte'],
-      voorraad: ['Voorraadplanner', 'Water voor personen en dagen'],
+      voorraad: ['Voorraadplanner', 'Water, eten en brandstof'],
       'water-zuiveren': ['Water zuiveren', 'Methode kiezen, tijden en hoeveelheden'],
       voedsel: ['Voedselplanner', 'Hoelang je voorraad meegaat'],
       energie: ['Energieplanner', 'Hoelang batterij, powerbank en zonnepaneel volstaan'],
@@ -55,7 +58,7 @@ const T: Record<Taal, Vertaling> = {
   fr: {
     titel: 'Outils',
     lead: 'Tous les outils fonctionnent sans internet. Ce que vous saisissez reste sur cet appareil.',
-    groepen: ['Soins et surveillance', 'Contact et signaux', 'Direction, heure et météo', 'Eau, nourriture et énergie', 'Rechercher'],
+    groepen: ['Soins et surveillance', 'Contact et signaux', 'Direction, heure et météo', 'Eau et mesures', 'Rechercher'],
     tegels: {
       'medische-kaart': ['Fiche médicale', 'Allergies, affections et contacts par personne'],
       metronoom: ['Rythme de réanimation', 'Cadence des compressions et des insufflations'],
@@ -73,7 +76,7 @@ const T: Record<Taal, Vertaling> = {
       meten: ['Mesurer et estimer', 'Distance, hauteur, pente et longueur'],
       onweer: ["Distance de l'orage", "Temps entre l'éclair et le tonnerre"],
       gevoelstemperatuur: ['Température ressentie', 'Risque par vent, froid et chaleur'],
-      voorraad: ['Planificateur de réserves', 'Eau selon les personnes et les jours'],
+      voorraad: ['Planificateur de réserves', 'Eau, nourriture et combustible'],
       'water-zuiveren': ["Purifier l'eau", 'Choisir la méthode, durées et quantités'],
       voedsel: ['Planificateur alimentaire', 'Combien de temps durent vos réserves'],
       energie: ["Planificateur d'énergie", 'Autonomie de la batterie, de la powerbank et du panneau solaire'],
@@ -89,7 +92,7 @@ const T: Record<Taal, Vertaling> = {
   de: {
     titel: 'Werkzeuge',
     lead: 'Alle Werkzeuge funktionieren ohne Internet. Ihre Eingaben bleiben auf diesem Gerät.',
-    groepen: ['Versorgung und Überwachung', 'Kontakt und Signale', 'Richtung, Zeit und Wetter', 'Wasser, Lebensmittel und Energie', 'Nachschlagen'],
+    groepen: ['Versorgung und Überwachung', 'Kontakt und Signale', 'Richtung, Zeit und Wetter', 'Wasser und Maße', 'Nachschlagen'],
     tegels: {
       'medische-kaart': ['Medizinische Karte', 'Allergien, Erkrankungen und Kontakte je Person'],
       metronoom: ['Reanimationstakt', 'Tempo für Herzdruckmassage und Beatmung'],
@@ -107,7 +110,7 @@ const T: Record<Taal, Vertaling> = {
       meten: ['Messen und schätzen', 'Entfernung, Höhe, Neigung und Länge'],
       onweer: ['Entfernung des Gewitters', 'Zeit zwischen Blitz und Donner'],
       gevoelstemperatuur: ['Gefühlte Temperatur', 'Risiko bei Wind, Kälte und Hitze'],
-      voorraad: ['Vorratsplaner', 'Wasser nach Personen und Tagen'],
+      voorraad: ['Vorratsplaner', 'Wasser, Essen und Brennstoff'],
       'water-zuiveren': ['Wasser aufbereiten', 'Methode wählen, Zeiten und Mengen'],
       voedsel: ['Lebensmittelplaner', 'Wie lange Ihr Vorrat reicht'],
       energie: ['Energieplaner', 'Wie lange Akku, Powerbank und Solarmodul reichen'],
@@ -123,7 +126,7 @@ const T: Record<Taal, Vertaling> = {
   en: {
     titel: 'Tools',
     lead: 'All tools work without internet. What you enter stays on this device.',
-    groepen: ['Care and monitoring', 'Contact and signals', 'Direction, time and weather', 'Water, food and energy', 'Look up'],
+    groepen: ['Care and monitoring', 'Contact and signals', 'Direction, time and weather', 'Water and units', 'Look up'],
     tegels: {
       'medische-kaart': ['Medical card', 'Allergies, conditions and contacts per person'],
       metronoom: ['CPR rhythm', 'Pace for chest compressions and rescue breaths'],
@@ -141,7 +144,7 @@ const T: Record<Taal, Vertaling> = {
       meten: ['Measure and estimate', 'Distance, height, slope and length'],
       onweer: ['Thunderstorm distance', 'Time between lightning and thunder'],
       gevoelstemperatuur: ['Apparent temperature', 'Risk from wind, cold and heat'],
-      voorraad: ['Supply planner', 'Water by people and days'],
+      voorraad: ['Supply planner', 'Water, food and fuel'],
       'water-zuiveren': ['Purify water', 'Choose a method, times and quantities'],
       voedsel: ['Food planner', 'How long your supplies last'],
       energie: ['Energy planner', 'How long battery, power bank and solar panel last'],
@@ -161,7 +164,7 @@ export function hulpmiddelen(taal: Taal): Overzicht {
   return {
     titel: t.titel,
     lead: t.lead,
-    groepen: PADEN.map(([rubriek, sleutels], i) => [t.groepen[i], rubriek, sleutels.map((s) => [`/app/${s}/`, ...t.tegels[s]] as Tegel)]),
+    groepen: PADEN.map((sleutels, i) => [t.groepen[i], sleutels.map((s) => [`/app/${s}/`, ...t.tegels[s]] as Tegel)]),
   };
 }
 

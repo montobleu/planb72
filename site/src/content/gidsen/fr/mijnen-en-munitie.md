@@ -49,7 +49,7 @@ Source : [dovidka.info : face au danger des mines](https://dovidka.info/en/a-gui
 
 ## Vieilles munitions en Belgique
 
-Le service de déminage de la Défense, le SEDEE, reçoit en moyenne environ 10 appels par jour et récupère chaque année plus de 200 tonnes de munitions. La plupart datent des deux guerres mondiales. On en trouve surtout dans le Westhoek, mais elles apparaissent partout où l'on creuse, laboure ou drague.
+La plupart des munitions datent des deux guerres mondiales. On en trouve surtout dans le Westhoek, mais elles apparaissent partout où l'on creuse, laboure ou drague.
 
 **À quoi cela ressemble.** Un cylindre ou un cône rouillé, une boule, un bloc de terre et de rouille, parfois impossible à distinguer d'un vieux tuyau ou d'une pierre. En cas de doute, considérez que c'est une munition.
 
@@ -72,6 +72,8 @@ Le service de déminage de la Défense, le SEDEE, reçoit en moyenne environ 10 
 6. Faites tenir les passants à distance par quelqu'un, à un endroit sûr, jusqu'à l'arrivée de la police.
 
 **Si l'appel échoue :** allez au commissariat ou à la caserne de pompiers et indiquez l'endroit. Voir Numéros d'urgence dans l'application.
+
+**Si personne ne vient pendant des jours :** laissez l'objet en place, restez à distance et gardez enfants et animaux à l'intérieur ou loin de là. Notez l'endroit sur papier et dites-le à tous les voisins.
 
 **Si vous l'avez tout de même touchée et qu'elle fuyait :** éloignez-vous, retirez les vêtements extérieurs sans les passer sur le visage, rincez longuement la peau et les yeux avec beaucoup d'eau et cherchez une aide médicale, même sans symptômes. Précisez tout de suite qu'il s'agit d'une munition. La fiche [Nuage chimique](/fr/app/wat-nu/chemisch/) en dit plus sur les substances dangereuses.
 
@@ -180,11 +182,3 @@ Les enfants sont curieux et prennent un objet brillant pour un jouet. Répétez 
 - Convenez des endroits où l'on peut jouer ou non. Dans une région où l'on s'est battu, les bâtiments abandonnés, les bois et les champs n'en font pas partie.
 
 Source : [UNICEF : les enfants et la sécurité face aux mines](https://www.unicef.org/ukraine/en/stories/fostering-culture-safety-among-children-and-youth-making-mine-safety-rules-known-children) · [dovidka.info : face au danger des mines](https://dovidka.info/en/a-guide-to-handling-the-threat-of-mining/)
-
-## Liste de contrôle
-
-- [ ] Tout le monde à la maison connaît les règles : ne pas s'approcher, ne pas toucher, signaler.
-- [ ] Les enfants se sont exercés.
-- [ ] Je sais que c'est la police qui appelle le SEDEE.
-- [ ] Lors de travaux de terrassement dans une ancienne zone de guerre, tous les ouvriers savent que faire en cas de découverte.
-- [ ] Dans une région où l'on s'est battu, je reste sur des routes en dur et fréquentées.

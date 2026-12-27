@@ -1,0 +1,155 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Police (touche 1), ambulance (touche 2) et pompiers (touche 3), via un menu vocal",
+      "112": "Numéro d’urgence européen, aussi depuis un mobile",
+      "111": "Crise psychique : ligne du service de santé, 24 heures par jour",
+      "116123": "GibSams : écoute confidentielle, tous les jours de 18 à 23 heures"
+    },
+    "kanalen": {
+      "Radio Gibraltar (GBC)": {
+        "naam": "Radio Gibraltar (GBC)",
+        "soort": "radio et télévision",
+        "wat": "La radio-télévision publique de Gibraltar, avec radio, télévision et informations.",
+        "voorbereiden": "Gardez une radio à piles et réglez-la dès maintenant sur Radio Gibraltar.",
+        "url": null,
+        "bron": "https://www.gbc.gi/radio"
+      },
+      "Royal Gibraltar Police": {
+        "soort": "site officiel",
+        "wat": "Site de la police avec les nouvelles et les numéros d’urgence et de renseignements.",
+        "voorbereiden": "Notez 999 et 112 sur papier. Sans téléphone, allez au poste de police de Rosia Road (New Mole House).",
+        "url": "https://www.police.gi",
+        "bron": "https://www.police.gi"
+      },
+      "Regering van Gibraltar": {
+        "naam": "Gouvernement de Gibraltar",
+        "soort": "site officiel",
+        "wat": "Site officiel du gouvernement avec ses communiqués.",
+        "voorbereiden": "Enregistrez l’adresse gibraltar.gov.gi.",
+        "url": "https://www.gibraltar.gov.gi",
+        "bron": "https://www.gibraltar.gov.gi"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Aucun conseil officiel propre aux accidents nucléaires n’a été trouvé. En cas d’accident, suivez les autorités via Radio Gibraltar.",
+      "opmerking": "Aucune centrale nucléaire à Gibraltar ni à moins de 100 km. Il n’y a donc pas de zones.",
+      "coordinaten_status": "sans objet : aucun site",
+      "bron": "https://www.gibraltar.gov.gi",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. En cas de danger, appelez le 999. Si le téléphone ne marche pas, allez si possible au poste de police ou à la caserne.",
+      "bron": "https://www.gibraltar.gov.gi/public-services/fire-and-rescue-service"
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle de Gibraltar trouvée",
+      "water_status": "non confirmé",
+      "advies_bron": "https://www.gibraltar.gov.gi"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Polizei (Taste 1), Rettungsdienst (Taste 2) und Feuerwehr (Taste 3), über ein Sprachmenü",
+      "112": "Europäischer Notruf, auch vom Handy",
+      "111": "Psychische Krise: Leitung des Gesundheitsdienstes, 24 Stunden am Tag",
+      "116123": "GibSams: vertrauliches Sorgentelefon, täglich von 18 bis 23 Uhr"
+    },
+    "kanalen": {
+      "Radio Gibraltar (GBC)": {
+        "naam": "Radio Gibraltar (GBC)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Sender Gibraltars mit Radio, Fernsehen und Nachrichten.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und stellen Sie Radio Gibraltar schon jetzt ein.",
+        "url": null,
+        "bron": "https://www.gbc.gi/radio"
+      },
+      "Royal Gibraltar Police": {
+        "soort": "offizielle Website",
+        "wat": "Website der Polizei mit Meldungen und Nummern für Notfälle und Anfragen.",
+        "voorbereiden": "Notieren Sie 999 und 112 auf Papier. Ohne Telefon gehen Sie zur Polizeiwache an der Rosia Road (New Mole House).",
+        "url": "https://www.police.gi",
+        "bron": "https://www.police.gi"
+      },
+      "Regering van Gibraltar": {
+        "naam": "Regierung von Gibraltar",
+        "soort": "offizielle Website",
+        "wat": "Offizielle Website der Regierung mit Pressemitteilungen.",
+        "voorbereiden": "Speichern Sie die Adresse gibraltar.gov.gi.",
+        "url": "https://www.gibraltar.gov.gi",
+        "bron": "https://www.gibraltar.gov.gi"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Ein eigener amtlicher Rat für Nuklearunfälle wurde nicht gefunden. Folgen Sie bei einem Unfall den Behörden über Radio Gibraltar.",
+      "opmerking": "Kein Kernkraftwerk in Gibraltar oder innerhalb von 100 km. Daher gibt es keine Zonen.",
+      "coordinaten_status": "entfällt: keine Standorte",
+      "bron": "https://www.gibraltar.gov.gi",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Rufen Sie bei Gefahr 999 an. Geht das Telefon nicht, gehen Sie wenn möglich zur Polizei- oder Feuerwache.",
+      "bron": "https://www.gibraltar.gov.gi/public-services/fire-and-rescue-service"
+    },
+    "voorraad": {
+      "water_bron": "Kein amtlicher Wert aus Gibraltar gefunden",
+      "water_status": "nicht bestätigt",
+      "advies_bron": "https://www.gibraltar.gov.gi"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Police (press 1), ambulance (press 2) and fire (press 3), through a menu",
+      "112": "European emergency number, also from a mobile",
+      "111": "Mental health crisis line of the health authority, 24 hours a day",
+      "116123": "GibSams: confidential helpline, daily from 18 to 23 hours"
+    },
+    "kanalen": {
+      "Radio Gibraltar (GBC)": {
+        "naam": "Radio Gibraltar (GBC)",
+        "soort": "radio and TV",
+        "wat": "Gibraltar’s public broadcaster, with radio, television and news.",
+        "voorbereiden": "Keep a battery radio and tune it to Radio Gibraltar now.",
+        "url": null,
+        "bron": "https://www.gbc.gi/radio"
+      },
+      "Royal Gibraltar Police": {
+        "soort": "official website",
+        "wat": "Police website with news and the numbers for emergencies and enquiries.",
+        "voorbereiden": "Write 999 and 112 on paper. Without a phone, go to the police station on Rosia Road (New Mole House).",
+        "url": "https://www.police.gi",
+        "bron": "https://www.police.gi"
+      },
+      "Regering van Gibraltar": {
+        "naam": "Government of Gibraltar",
+        "soort": "official website",
+        "wat": "Official government website with press releases.",
+        "voorbereiden": "Save the address gibraltar.gov.gi.",
+        "url": "https://www.gibraltar.gov.gi",
+        "bron": "https://www.gibraltar.gov.gi"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "No specific official advice for a nuclear accident was found. In an accident, follow the authorities via Radio Gibraltar.",
+      "opmerking": "No nuclear power plant in Gibraltar or within 100 km. So there are no zones.",
+      "coordinaten_status": "not applicable: no sites",
+      "bron": "https://www.gibraltar.gov.gi",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. In danger, call 999. If calls fail, go to the police station or fire station if you can.",
+      "bron": "https://www.gibraltar.gov.gi/public-services/fire-and-rescue-service"
+    },
+    "voorraad": {
+      "water_bron": "No official Gibraltar figure found",
+      "water_status": "not confirmed",
+      "advies_bron": "https://www.gibraltar.gov.gi"
+    }
+  }
+}

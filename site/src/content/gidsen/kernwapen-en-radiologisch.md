@@ -1,286 +1,195 @@
 ---
-titel: Kernwapen, vuile bom en radiologisch incident
+titel: "Kernwapen, vuile bom en radiologisch incident"
 module: nucleair
 volgorde: 3
-kort: "Wat je doet bij een kernwapen, een vuile bom en andere radiologische incidenten: de eerste seconden, minuten, uren en dagen."
+kort: "Een kernontploffing: de eerste seconden, 10 minuten om een dikke schuilplek te vinden, 24 uur binnen, en een voorzichtig dagschema om water te halen en buiten te komen als er geen enkel bericht komt. Ook kort: de vuile bom."
 status: concept
-datum: "2026-11-18"
+datum: "2026-12-26"
 bronnen:
-  - naam: "Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen
-  - naam: "Nationaal Crisiscentrum: Vrijkomen van radioactieve stoffen"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-radioactieve-stoffen
-  - naam: "Nationaal Crisiscentrum: Ontploffen van explosieve stoffen"
-    url: https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/ontploffen-van-explosieve-stoffen
-  - naam: "Nationaal Crisiscentrum: Aanval op een soft target"
-    url: https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-soft-target
-  - naam: "Nationaal Crisiscentrum: Aanval op een CBRNe-infrastructuur"
-    url: https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-cbrne-infrastructuur
-  - naam: "Nationaal Crisiscentrum: Schuilen"
-    url: https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen
-  - naam: "Nucleair risico: Nucleaire transporten"
-    url: https://nucleairrisico.be/nl/nucleaire-risicos/nucleaire-transporten
-  - naam: "Nucleair risico: Jezelf ontsmetten"
-    url: https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten
-  - naam: "112.be: Veelgestelde vragen"
-    url: https://112.be/nl/veelgestelde-vragen
-  - naam: "FOD Economie: vragen van gezinnen over elektriciteitsschaarste"
-    url: https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door
-  - naam: "MCF: In case of crisis or war (brochure)"
-    url: https://rib.msb.se/filer/pdf/31523.pdf
-  - naam: "MCF: Good to know about civil defence shelters"
-    url: https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/
-  - naam: "Suomi.fi: Radiation hazards"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards
-  - naam: "Suomi.fi: Military conflicts and civil defence"
-    url: https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence
-  - naam: "BABS: Der Schutzraum (brochure, juni 2023)"
-    url: https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2
-  - naam: "BBK: Schutz suchen"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html
-  - naam: "BBK: Explosionen, hier finden Sie Schutz"
-    url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html
-  - naam: "Dovidka.info: What is a shelter"
-    url: https://dovidka.info/en/what-is-shelter/
   - naam: "Ready.gov: Radiation emergencies"
-    url: https://www.ready.gov/radiation
+    url: "https://www.ready.gov/radiation"
+  - naam: "BBK: Schutz suchen"
+    url: "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html"
+  - naam: "MCF: In case of crisis or war (brochure)"
+    url: "https://rib.msb.se/filer/pdf/31523.pdf"
   - naam: "Ready.gov: Nuclear detonation safety, food, drinking water and medicine"
-    url: https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf
+    url: "https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf"
   - naam: "CDC: What to do, get inside"
-    url: https://cdc.gov/radiation-emergencies/response/get-inside.html
-  - naam: "CDC: What to do for different types of radiation emergencies"
-    url: https://www.cdc.gov/radiation-emergencies/about/what-to-do.html
-  - naam: "CDC: Radiological dispersal device"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html
+    url: "https://cdc.gov/radiation-emergencies/response/get-inside.html"
+  - naam: "CDC: What to do, stay inside"
+    url: "https://www.cdc.gov/radiation-emergencies/response/stay-inside.html"
+  - naam: "US Army FM 21-76 Survival Manual"
+    url: "https://archive.org/details/fm-21-76-survival-manual"
+  - naam: "Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím"
+    url: "https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx"
+  - naam: "CDC: Food, drinking water and medicine safety"
+    url: "https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html"
+  - naam: "Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen"
+    url: "https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen"
   - naam: "CDC: Decontamination for yourself and others"
-    url: https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html
-  - naam: "WHO: Radiation and health"
-    url: https://www.who.int/news-room/questions-and-answers/item/radiation-and-health
-  - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
-    url: https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html"
+  - naam: "WHO: Radioactivity in food after a nuclear emergency"
+    url: "https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency"
+  - naam: "CDC: Radiological dispersal device"
+    url: "https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html"
 ---
 
-## Wat de Belgische overheid zegt
+Buiten het gebied dat door de klap zelf verwoest is, is de neerslag in de eerste uren het grootste gevaar. Zonder afscherming loop je dan meer straling op dan in de rest van de week samen. Wie snel dik afgeschermd zit en een dag volhoudt, vermijdt het grootste deel van de straling.
 
-De Belgische overheid geeft geen apart advies voor kernwapens. Voor het vrijkomen van nucleaire of radioactieve stoffen, ook bij een aanval op een nucleaire of radiologische installatie, geldt hetzelfde advies:
+## De eerste seconden
 
-- Schuilen is de beste manier om je te beschermen.
-- Ga naar binnen in het dichtstbijzijnde gebouw en blijf binnen tot je bericht krijgt dat het veilig is.
-- Sluit ramen en deuren en zet ventilatiesystemen af. Neem plaats in een centrale ruimte op het gelijkvloers. Muren en plafonds beschermen beter dan ramen.
-- Luister naar de overheid via de radio, liefst een radio op batterijen of een opwindbare radio. Werkt het internet, kijk dan ook op de officiële websites en sociale media.
-- Laat je kinderen op school.
-- Evacueer nooit op eigen initiatief.
-- Neem jodiumtabletten alleen op instructie van de overheid.
+**Je bent buiten of er is een felle flits**
 
-Voor de drukgolf, het puin en de hitte van een kernwapen geeft België geen specifieke richtlijn. De rest van deze gids volgt daarom de civiele bescherming van andere Europese landen en de Verenigde Staten. Die adviezen zijn bedoeld voor oorlog of een aanslag en kunnen afwijken van het Belgische advies bij een ongeval in een kerncentrale. Volg altijd de instructies van de Belgische overheid op het moment zelf.
+1. Ga plat op je buik liggen, gezicht naar beneden, blote huid onder je lichaam. Kies een greppel, stoeprand of muurtje als dat binnen een stap kan.
+2. Bedek je hoofd met je handen.
+3. Blijf liggen tot de drukgolf voorbij is en er geen puin meer valt. Die komt na de flits.
+4. Ga dan zo snel mogelijk een stevig gebouw in.
 
-Bron: [Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen) · [Nationaal Crisiscentrum: Vrijkomen van radioactieve stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-radioactieve-stoffen) · [Nationaal Crisiscentrum: Aanval op een CBRNe-infrastructuur](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-cbrne-infrastructuur) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+**Je bent binnen**
 
-## De gevaren van een kernwapen
+- Blijf weg van ramen, ook als je alleen licht zag: het glas breekt pas als de drukgolf aankomt.
+- Ga naar de kelder of naar een binnenruimte zonder ramen. Neem de trap, niet de lift.
 
-Een nucleaire ontploffing is de gevaarlijkste stralingsnoodsituatie. Ze veroorzaakt een grote, dodelijke drukgolf. Ontploft een kernwapen op de grond, dan kan de explosie materiaal de lucht in zuigen en gevaarlijke radioactieve deeltjes vormen, zo fijn als zand: neerslag (fallout).
+**Je krijgt een waarschuwing vooraf.** Schuil zoals bij een [luchtalarm](/app/wat-nu/luchtalarm/), onder de grond als dat kan.
 
-De gevaren volgen elkaar op:
+Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [MCF: In case of crisis or war (brochure)](https://rib.msb.se/filer/pdf/31523.pdf)
 
-| Gevaar | Wanneer | Wat beschermt |
-| --- | --- | --- |
-| Hitte | Bij de ontploffing | Dekking; buiten met het gezicht naar beneden op de grond, zodat blote huid beschermd is |
-| Drukgolf, puin, glas | Kort na de ontploffing | Achter iets stevigs, weg van ramen |
-| Radioactieve neerslag | Na 10 minuten of meer | Diep in een stevig gebouw of onder de grond |
+## De tien minuten erna
 
-Een schuilkelder die niet vlak bij het centrum van de explosie ligt, beschermt tegen drukgolf, hitte, puin, schokken, radioactieve straling en radioactieve neerslag.
+Na 10 minuten of meer valt er radioactief stof uit de lucht, zo fijn als zand of as: de neerslag. Zoek voor die tijd de dikste plek die je kunt bereiken.
 
-Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+1. **Best:** de kelder of het midden van een groot gebouw van baksteen of beton, of een ondergrondse parking of metrostation.
+2. **Goed:** de kelder van een huis, in de hoek die het diepst onder de grond zit.
+3. **Kan ook:** het midden van een huis zonder kelder, weg van buitenmuren en dak.
+4. **Beter dan niets:** elk gebouw. Een auto of een licht dak houdt bijna niets tegen.
 
-## De eerste seconden en minuten
+Neem alleen mee wat klaarstaat: water, eten, radio, geneesmiddelen, dekens. Sluit ramen, deuren en de schouw. Zet ventilatie, airco en verwarming uit. Laat andere mensen binnen, zonder hun buitenste laag kleren en schoenen.
 
-### Als je gewaarschuwd wordt
+**Je zit in een slecht gebouw?** Is er binnen een paar minuten te voet een beter gebouw, ga dan voor het stof valt. Valt het al, blijf dan zitten.
 
-- Schuil zoals bij een luchtaanval. Een schuilkelder geeft de beste bescherming. Daarna kelders, garages en metrostations onder de grond, dan tunnels en muren.
-- Binnen is beter dan buiten: kies een ruimte zonder ramen of met de stevigste structuur, zoals het midden van een gebouw.
-- Er is weinig tijd tussen alarm en gevaar. Schuil daarom vaak waar je bent.
-- Zoek dekking tegen de drukgolf achter alles wat bescherming kan bieden.
+Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html)
 
-### Als je buiten bent
+## Hoeveel dikte je nodig hebt
 
-- Ga meteen met je gezicht naar beneden op de grond liggen, zodat je blote huid beschermd is tegen de hitte en rondvliegend puin. Een kuil, greppel, stoeprand of trap kan extra bescherming geven.
-- Bedek je hoofd met je handen.
-- Ga na het voorbijtrekken van de drukgolf zo snel mogelijk het dichtstbijzijnde gebouw binnen.
+Elke laag met deze dikte halveert de straling van neerslag. Lagen tellen op: 15 cm baksteen laat nog 1/8 door, 20 cm nog 1/16.
 
-### Als je binnen bent
+| Materiaal | Dikte die halveert |
+|---|---|
+| Staal | 2 cm |
+| Baksteen | 5 cm |
+| Beton | 6 cm |
+| Aarde | 8 cm |
+| Hout | 22 cm |
+| Sneeuw | 52 cm |
 
-- Blijf weg van ramen. Zet zoveel mogelijk muren tussen jou en buiten.
-- Ga zo diep mogelijk in het gebouw: kelder of binnenruimte zonder ramen.
-- Gebruik geen lift.
+- 1 m aarde of meer rondom en boven je is de beste bescherming die je zelf kunt vinden of maken.
+- Ga in de kelder tegen de muur zitten waar buiten de aarde het hoogst staat.
+- Stop een kelderraam dicht met bakstenen, zakken zand of aarde, even dik als de muur. Doe dat voor de neerslag valt, of van binnenuit.
+- Zet wat zwaar is tussen jou en de zwakke kant: dozen met boeken, volle waterflessen, meubels, bakken met aarde.
 
-Bron: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-## Na de ontploffing: de beste schuilplek zoeken
+## De eerste 24 uur
 
-Na een ontploffing heb je 10 minuten of meer om een geschikte schuilplaats te vinden voor de neerslag aankomt.
+- Blijf op de best afgeschermde plek. De straling is dan het sterkst en daalt snel.
+- Weg moet je alleen bij brand, een gaslek, instorting of een ernstige verwonding, of als de overheid het zegt.
+- Ga familie niet halen, ook geen kinderen op school. Zij schuilen waar ze zijn.
+- Eet en drink wat binnen stond. Neem je geneesmiddelen verder.
+- Maak geen vuur en rook niet: je hebt de lucht nodig. Wordt het benauwd, zet dan een binnendeur open.
+- Was je buiten toen er stof viel, doe dan je buitenste laag uit en was of veeg je af. De stappen, ook zonder douche, staan bij [Jezelf ontsmetten](/app/gids/nucleair-schuilen-en-straling/).
+- Zet elk uur kort de radio aan. Neem jodium alleen als de overheid het zegt.
 
-### Volgorde van voorkeur
+Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
 
-1. **Beste keuze:** een gebouw met meerdere verdiepingen of een kelder die je binnen enkele minuten veilig bereikt. Ga daar meteen heen. De veiligste gebouwen hebben muren van baksteen of beton. In landen met schuilkelders: de dichtstbijzijnde schuilkelder.
-2. **Goede keuze:** een ondergrondse parking, garage of metrostation. Dikke muren en aarde verhogen de bescherming.
-3. **In het gebouw:** de kelder of het midden van het gebouw, zo ver mogelijk van buitenmuren en dak.
-4. **Noodoplossing:** elk gebouw is veiliger dan buiten blijven.
+## Geen enkel bericht: wanneer kun je naar buiten
 
-### Per plek
+Zegt de overheid dat het veilig is of dat je moet vertrekken, volg dan dat. Hoor je niets, gebruik dan dit voorzichtige schema.
 
-| Waar je bent | Wat je doet |
-| --- | --- |
-| Thuis, met kelder | Naar de kelder, het deel het verst van buitenmuren |
-| Thuis, zonder kelder | Centrale ruimte, weg van buitenmuren, dak en ramen |
-| Appartement | Kelder of ondergrondse parking van het gebouw; anders het midden van het gebouw, zo ver mogelijk van buitenmuren en dak |
-| Werk of school | Blijf waar je bent; scholen en kinderopvang hebben noodplannen |
-| Te voet | Meteen het dichtstbijzijnde stevige gebouw in |
-| In de auto | Ga meteen een gebouw binnen |
-| Open terrein | Liggen tot de drukgolf voorbij is, daarna het dichtstbijzijnde gebouw zoeken |
+**Waarom wachten werkt.** Telkens als er zeven keer zoveel tijd voorbij is, is de straling van neerslag ongeveer tien keer zwakker. Na 7 uur blijft er 1/10 over van de straling na het eerste uur, na 49 uur 1/100. Dat geldt niet voor een ongeval in een kerncentrale.
 
-Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [BBK: Schutz suchen](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/schutz-suchen_node.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence)
+| Dag na de laatste ontploffing | Wat kan |
+|---|---|
+| Dag 1 en 2 | Niet naar buiten |
+| Dag 3 | Alleen om water te halen, hoogstens 30 minuten |
+| Dag 4 tot 6 | Binnen blijven |
+| Dag 7 | Eén keer, hoogstens 30 minuten |
+| Dag 8 | Eén keer, hoogstens 1 uur |
+| Dag 9 tot 12 | 2 tot 4 uur per dag |
+| Vanaf dag 13 | Gewoon werken buiten, daarna rusten in de schuilplek |
 
-## De eerste uren: binnen blijven
+- Heb je genoeg water, sla dan dag 3 over.
+- Ga alleen voor iets wat nodig is. Weet vooraf waar het staat en wie wat doet.
+- Bedek al je huid. Bind een doek of mondmasker voor mond en neus.
+- Laat wie al buiten was de volgende keer binnen.
+- Doe bij de deur alles uit en was of veeg je af.
+- Komt er een nieuwe ontploffing, dan begin je opnieuw te tellen.
+- Moet je echt eerder weg, omdat je schuilplek onbruikbaar wordt: hoe later, hoe beter, en langs de kortste weg naar een ander stevig gebouw.
 
-- **Blijf binnen.** Schuil tenzij je iets anders te horen krijgt.
-- **Zet ventilatie uit:** ventilatoren, airco en heteluchtverwarming die buitenlucht aanzuigen. Sluit ramen en deuren. Sluit de schoorsteenklep.
-- **Huisdieren en assistentiedieren binnen.**
-- **Was je af** als je buiten was toen de neerslag viel (zie verder).
-- **Eet en drink veilig:** flessenwater en voedsel in gesloten verpakkingen.
-- **Blijf op de hoogte** via radio en tv; werkt het netwerk, ook via je telefoon en andere kanalen. De hulpdiensten zeggen waar je je kunt laten onderzoeken op besmetting. Valt de stroom uit, dan helpt een radio op batterijen of een opwindbare radio.
-- **Ga je familie niet ophalen.** Blijf waar je bent.
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [CDC: What to do, stay inside](https://www.cdc.gov/radiation-emergencies/response/stay-inside.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
+## Water na neerslag
 
-## De eerste 24 uur en de eerste dagen
+Koken haalt radioactief stof niet weg, filteren wel voor een groot deel. Gebruik in deze volgorde:
 
-- Blijf de eerste 24 uur op de best beschermde plek (kelder of midden van een groot gebouw), tenzij er een onmiddellijk gevaar is (brand, gaslek, instorting, ernstige verwonding) of de overheid zegt dat je mag vertrekken.
-- Minstens 24 uur binnen blijven beschermt je en je gezin tot het veilig is om het gebied te verlaten. Schuilen duurt meestal minstens 24 uur.
-- De stralingsniveaus dalen snel en worden in de eerste 24 uur aanzienlijk minder gevaarlijk. Na een paar dagen zijn ze sterk gedaald.
-- Bereid je voor op een verblijf van uren tot enkele dagen in een schuilplaats.
+1. Flessen, blikken en ander gesloten water. Veeg ze eerst af.
+2. Water uit de boiler, de leidingen in huis en het reservoir van het toilet.
+3. Kraanwater als er druk is. Is er niets anders, dan is drinken beter dan uitdrogen.
+4. Een gesloten, diepe put of een bron.
+5. Een beek of rivier, na een paar dagen. Graaf een kuil naast de oever en schep het water op dat door de grond naar binnen sijpelt. Leg er een deksel op.
+6. Stilstaand water alleen als er niets anders is.
 
-### Wanneer je eerder vertrekt
+**Water uit een vijver of ton zuiveren**
 
-Alleen bij een onmiddellijk gevaar op je schuilplek: brand, gaslek, instorting of beschadiging van de schuilplaats, of een ernstige verwonding.
+1. Vul een emmer voor driekwart met water.
+2. Graaf aarde op van dieper dan 10 cm, waar geen stof bij kon. Neem ongeveer 2,5 cm aarde per 10 cm water.
+3. Roer goed en laat minstens 6 uur staan. De aarde trekt het stof mee naar de bodem.
+4. Schep het heldere water er voorzichtig af en giet het door een doek of filter.
+5. Kook het daarna of ontsmet het tegen ziektekiemen: zie [Water](/app/gids/water/).
 
-### Wanneer je vertrekt
+Wacht met water van buiten zo mogelijk tot 48 uur na de ontploffing.
 
-Als de overheid het zegt. Moet je evacueren, luister dan naar de informatie over routes, opvangplaatsen en procedures. Ga pas terug als de lokale overheid zegt dat het veilig is.
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
 
-Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [Dovidka.info: What is a shelter](https://dovidka.info/en/what-is-shelter/)
+## Eten na neerslag
 
-## Na de eerste dagen
+- **Eerst:** wat binnen stond, en alles in blik, glas of dichte verpakking. Veeg of was de buitenkant af voor je opent.
+- **Uit de tuin** eet je niets, tot de overheid zegt dat het kan.
+- **Alleen als je anders niets meer hebt** en er geen overheid te bereiken is, van minst naar meest riskant: aardappelen, wortelen en rapen, geschrobd en geschild; daarna fruit en groenten die je wast en schilt, zoals appels en tomaten; daarna gladde vruchten, goed gewassen. Sla en andere ruwe bladeren als allerlaatste: wassen haalt daar maar ongeveer de helft weg.
+- **Geen melk** van dieren uit het gebied en geen vlees van een ziek dier. Eieren kunnen wel.
 
-Na het schuilen:
+Hoe je maanden later weer teelt en eet, staat in [Na de wolk](/app/gids/na-de-wolk/).
 
-- **Help anderen.** Als het signaal "einde gevaar" klinkt, mag je de schuilkelder verlaten. Help gewonden en mensen die vastzitten.
-- **Raak geen munitie aan.** Militaire operaties kunnen niet-ontplofte munitie of hulzen in het terrein achterlaten. Raak verdachte voorwerpen niet aan en verplaats ze niet.
-- **Evacuatie in oorlogstijd.** De overheid zegt welke gebieden en groepen evacueren. Neem alleen het nodige mee en neem je huisdier mee. Je kunt naar een plek die je zelf regelt, zoals een vakantiehuisje of het huis van een naaste; wie dat niet kan, gaat naar de opvang- en registratiecentra die de overheid aanwijst.
-- **Beschadigd gebouw.** Verlaat een beschadigd gebouw via de trap, hou afstand van puin en let op gas en elektriciteit.
-- **Desinformatie.** Buitenlandse machten verspreiden desinformatie en propaganda, vooral via online platformen en sociale media. Deel alleen berichten van overheden of hulpdiensten.
-- **Voedsel en terugkeer:** zie de gids "Na de wolk".
+Bron: [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [WHO: Radioactivity in food after a nuclear emergency](https://www.who.int/news-room/questions-and-answers/item/radioactivity-in-food-after-a-nuclear-emergency)
 
-### Wat een schuilkelder biedt, en wat niet
+## Als iemand ziek wordt
 
-Schuilkelders met een betonnen omhulsel en ventilatie geven in de meeste dreigingssituaties een grote overlevingskans. Tegen inslagen dichtbij en splinters is de bescherming zeer hoog. Tegen een rechtstreekse treffer van conventionele wapens beschermen ze nauwelijks. Een filter en overdruk houden besmette buitenlucht buiten bij biologische en chemische wapens. Schuilkelders beschermen beter dan andere ruimtes tegen radioactieve neerslag, gas van chemische wapens en biologische wapens. België heeft geen netwerk van openbare schuilkelders; zie de gids "Openbare schuilplekken".
+- Misselijk zijn of overgeven betekent niet dat iemand sterft. Ook stress en slecht eten doen dat.
+- Laat rusten, hou warm, laat veel kleine slokjes drinken en blijf eten geven. Zie [Diarree, braken en uitdroging](/app/eerste-hulp/23-diarree-braken-en-uitdroging/).
+- Bedek elke wond en hou ze schoon. Een infectie is het grootste gevaar.
+- Een bloeding stelpen of iemand laten ademen gaat voor op ontsmetten.
+- Meer in [Ziek zonder arts](/app/gids/ziek-zonder-arts/).
 
-Bron: [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html) · [BABS: Der Schutzraum](https://www.sz.ch/public/upload/assets/87489/Der_Schutzraum.pdf?fp=2) · [MCF: Good to know about civil defence shelters](https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf)
-
-## Ontsmetting na neerslag
-
-Na een radioactieve wolk:
-
-1. Trek je kleren uit en stop ze in een plastic zak. Zet de zak buiten.
-2. Neem een douche en was je met zeep.
-3. Doe propere kleding aan.
-4. Drink voldoende.
-
-Verder:
-
-- Het uittrekken van je bovenste laag kleding kan tot 90 procent van het radioactieve materiaal verwijderen. Doe het voorzichtig.
-- Gebruik zeep en shampoo, geen conditioner.
-- Schrob, krab of verbrand je huid niet. Dek wondjes af.
-- Geen douche: was handen, gezicht en blote huid aan een kraan, of veeg ze af met een vochtig doekje of natte doek.
-- Snuit je neus en veeg oogleden, wimpers en oren af.
-- Huisdieren die buiten waren: borstel de vacht voorzichtig uit en was het dier met zeep en water.
-
-Meer details staan in de gids "Nucleair ongeval, schuilen en straling".
-
-Bron: [Nucleair risico: Jezelf ontsmetten](https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
-
-## Eten, drinken en medicatie tijdens het schuilen
-
-Na een nucleaire ontploffing:
-
-- **Voedsel:** wat al binnen was, en voedsel in verpakkingen van buiten die je hebt afgeveegd, is veilig. Eet geen vers voedsel uit de tuin.
-- **Water:** drink genoeg. Flessenwater en gesloten dranken zijn het best. Water uit het reservoir van het toilet (niet de pot) en uit de boiler is ook veilig. Is er niets anders, gebruik dan kraanwater om gehydrateerd te blijven.
-- **Medicatie:** blijf je medicatie nemen. Medicatie die binnen was, of in afgeveegde verpakkingen van buiten, is veilig.
-- **Schoonmaken:** veeg alle verpakkingen, bestek en oppervlakken af met een vochtige doek. Stop de doeken in een gesloten zak, weg van mensen en huisdieren. Was daarna je handen.
-
-Bron: [Ready.gov: Nuclear detonation safety, food, drinking water and medicine](https://www.ready.gov/sites/default/files/2023-01/ready-gov_nuclear-detonation-safety_flyer1.pdf) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
+Bron: [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual) · [CDC: Food, drinking water and medicine safety](https://www.cdc.gov/radiation-emergencies/safety/food-drinking-water-medicine-safety.html)
 
 ## Een vuile bom
 
-Een vuile bom is een mengsel van explosieven, zoals dynamiet, met radioactief poeder of korrels. Een andere naam is radiologisch verspreidingsapparaat. Het grootste gevaar van een vuile bom komt van de explosie, niet van de straling.
+Een vuile bom is een gewone springlading met radioactief poeder erin. De klap is het grootste gevaar, niet de straling.
 
-### Wat je doet
+1. Ga weg van de plek en van de rook, dwars op de wind. Bedek mond en neus.
+2. Ga het dichtstbijzijnde onbeschadigde gebouw in. Sluit ramen, deuren en ventilatie.
+3. Buitenste laag kleren in een zak, dan wassen of afvegen.
+4. Raak geen brokstukken aan.
+5. Blijf binnen tot de overheid zegt dat het veilig is. Het dagschema hierboven geldt hier niet.
 
-1. **Bij de ontploffing:** verlaat de plaats zo snel mogelijk als dat veilig kan. Kun je niet weg, hou je stil en wacht op de hulpdiensten. Bedek neus en mond tegen stof en giftige gassen. Vallen er dingen, schuil onder een stevig meubel. Blijf laag bij rook.
-2. **Daarna:** ga naar binnen, blijf binnen en blijf op de hoogte. Sluit ramen en deuren en zet de ventilatie af.
-3. **Was je af** als je in de buurt was: kleren uit, in een zak, douchen.
-4. **Blijf in de buurt, buiten de gevarenzone,** als je opgevangen moet worden door de hulpdiensten. De overheid kan een opvangcentrum inrichten voor ontsmetting en medische controle.
-5. **Raak geen verdachte voorwerpen aan.** Na een aanslag kunnen er nog andere explosieven liggen.
+Bron: [CDC: Radiological dispersal device](https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html) · [Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
 
-Bron: [CDC: Radiological dispersal device](https://www.cdc.gov/radiation-emergencies/infographic/radiological-dispersal-device.html) · [CDC: What to do for different types of radiation emergencies](https://www.cdc.gov/radiation-emergencies/about/what-to-do.html) · [Nationaal Crisiscentrum: Ontploffen van explosieve stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/ontploffen-van-explosieve-stoffen) · [Nationaal Crisiscentrum: Aanval op een soft target](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-soft-target) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nucleair risico: Jezelf ontsmetten](https://nucleairrisico.be/nl/wat-kan-jij-doen/jezelf-ontsmetten) · [BBK: Explosionen, hier finden Sie Schutz](https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Schutz-vor-Explosion/schutz-vor-explosion_node.html)
+## Vooraf klaarleggen
 
-## Andere radiologische incidenten
+- [ ] Je kent de dikste plek thuis, op het werk en onderweg. Zie [Openbare schuilplekken](/app/gids/openbare-schuilplekken/).
+- [ ] In die plek of bij de deur: water en eten voor zoveel dagen als je kunt bewaren, liefst twee weken.
+- [ ] Een radio op batterijen of met een slinger, een zaklamp, een emmer met deksel.
+- [ ] Geneesmiddelen, zeep, doeken, vuilniszakken, een stel reservekleren per persoon.
+- [ ] Zakken en een schop om een kelderraam te dichten.
+- [ ] Iedereen weet waar je elkaar terugvindt als dat pas na dagen kan.
 
-### Een verborgen stralingsbron
-
-Dit heet een radiologisch blootstellingsapparaat: een bron die ergens verborgen is om mensen te bestralen.
-
-- Meld een vermoeden onmiddellijk aan de politie. In België: 101, of 112 bij een acute situatie.
-- Blijf zo ver mogelijk weg van de vermoedelijke bron.
-- Denk je dat je blootgesteld bent, volg dan de instructies van de bevoegde diensten en contacteer je arts.
-
-### Een ongeval met een transport van radioactieve stoffen
-
-Op Belgisch grondgebied worden jaarlijks ongeveer 400.000 pakjes met radioactieve stoffen vervoerd, ongeveer 40.000 transporten. Meestal gaat het om laagradioactief materiaal, soms om hoogradioactief materiaal. België is ook een transitland.
-
-- Meld het ongeval onmiddellijk aan de hulpdiensten. In België: 112.
-- Blijf zo ver mogelijk weg van de plek van het ongeval.
-- Raak geen lading uit de container aan.
-- Volg de instructies; de overheid kan vragen om te schuilen.
-
-Lukt bellen niet, laat iemand anders bellen of vraag hulp in je buurt (zie Noodnummers in de app, Als bellen niet lukt).
-
-Bron: [CDC: What to do for different types of radiation emergencies](https://www.cdc.gov/radiation-emergencies/about/what-to-do.html) · [Nucleair risico: Nucleaire transporten](https://nucleairrisico.be/nl/nucleaire-risicos/nucleaire-transporten) · [Nationaal Crisiscentrum: Aanval op een soft target](https://crisiscentrum.be/nl/risicos-belgie/man-made-risicos/aanval-op-een-soft-target) · [112.be: Veelgestelde vragen](https://112.be/nl/veelgestelde-vragen) · [FOD Economie: vragen van gezinnen over elektriciteitsschaarste](https://economie.fgov.be/nl/themas/energie/bevoorradingszekerheid/elektriciteit/elektriciteitsschaarste/veelgestelde-vragen/veelgestelde-vragen-door)
-
-## Kinderen, kwetsbare personen en dieren
-
-- **Kinderen:** laat ze op school. Scholen, kinderopvang, ziekenhuizen en rusthuizen hebben noodplannen. Ga je familie niet ophalen. Kinderen zijn gevoeliger voor straling: laat hen na de noodsituatie medisch nakijken zodra de overheid zegt dat het veilig is.
-- **Mensen die hulp nodig hebben:** regel vooraf het vervoer naar een schuilplaats of beschermde plek. In landen met schuilkelders mogen geleidehonden en andere assistentiehonden mee in de schuilkelder.
-- **Huisdieren:** binnen houden. De woning is de veiligste plek voor een huisdier.
-
-Bron: [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [WHO: Radiation and health](https://www.who.int/news-room/questions-and-answers/item/radiation-and-health) · [MCF: In case of crisis or war](https://rib.msb.se/filer/pdf/31523.pdf) · [Suomi.fi: Military conflicts and civil defence](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/military-conflicts-and-civil-defence) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation)
-
-## Voorbereiden
-
-- **Weet hoe je gewaarschuwd wordt.** Hou een radio op batterijen of een opwindbare radio klaar, liefst met DAB+ en FM. Schrijf je in op BE-Alert. Zorg voor meerdere manieren om waarschuwingen te krijgen.
-- **Ken je beste plek thuis en op het werk:** kelder of het midden van het gebouw, en een ondergrondse ruimte in de buurt.
-- **Leg klaar:** water, gesloten voedsel, medicatie, een set reservekleding per gezinslid en een vuilniszak voor besmette kleding.
-- **Maak een communicatieplan:** waar je elkaar treft als je niet thuis kunt afspreken, een contactpersoon ver weg, en ken de schuil- en evacuatieplannen van school, werk en zorginstelling.
-- **Oefen:** leer de stappen van binnen schuilen en hoe je de ventilatie uitzet. Hou tape klaar en bewaar jodiumtabletten zoals de overheid aanraadt.
-
-Bron: [Nationaal Crisiscentrum: Schuilen](https://crisiscentrum.be/nl/wat-kan-jij-doen/reageer-correct/schuilen) · [Nationaal Crisiscentrum: brochure Samen voorbereid](https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Suomi.fi: Radiation hazards](https://www.suomi.fi/guides/preparedness/how-to-prepare-for-incidents-and-crises/radiation-hazards)
-
-## Niet doen
-
-- Niet in de auto blijven als je een gebouw kunt bereiken.
-- Niet je kinderen of familie gaan halen.
-- Niet op eigen initiatief evacueren of jodium nemen.
-- Niet de schuilplek verlaten in de eerste 24 uur zonder onmiddellijk gevaar of bevel van de overheid.
-- Geen vers voedsel uit de tuin eten.
-- Geen conditioner gebruiken bij het wassen na besmetting.
-
-Bron: [CDC: What to do, get inside](https://cdc.gov/radiation-emergencies/response/get-inside.html) · [Nationaal Crisiscentrum: Vrijkomen van nucleaire stoffen](https://crisiscentrum.be/nl/risicos-belgie/economische-en-technologische-risicos/vrijkomen-van-nucleaire-stoffen) · [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [CDC: Decontamination for yourself and others](https://www.cdc.gov/radiation-emergencies/infographic/decontamination.html)
+Bron: [Ready.gov: Radiation emergencies](https://www.ready.gov/radiation) · [Ministerie van Binnenlandse Zaken Tsjechië: Sebeochrana ukrytím](https://mv.gov.cz/clanek/sebeochrana-ukrytim.aspx) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)

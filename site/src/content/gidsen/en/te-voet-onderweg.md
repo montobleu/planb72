@@ -7,17 +7,17 @@ status: concept
 datum: "2026-12-26"
 bronnen:
   - naam: "US Army FM 21-18 Foot Marches"
-    url: "https://archive.org/details/fm-21-18-foot-marches-1990"
+    url: https://archive.org/details/fm-21-18-foot-marches-1990
   - naam: "US Army ATP 3-50.21 Survival"
-    url: "https://archive.org/details/survival-atp-3-50-21"
+    url: https://archive.org/details/survival-atp-3-50-21
   - naam: "US Army FM 21-76 Survival Manual"
-    url: "https://archive.org/details/fm-21-76-survival-manual"
+    url: https://archive.org/details/fm-21-76-survival-manual
   - naam: "Belgian Red Cross Flanders: First aid, lesson 7 Skin wounds"
-    url: "https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf"
+    url: https://www.rodekruis.be/storage/local/tervuren/eerste-hulp-les-7-huidwonden-1.pdf
   - naam: "National Park Service: Hike Smart"
-    url: "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+    url: https://www.nps.gov/grca/planyourvisit/hike-smart.htm
   - naam: "Vlaamse Codex: Highway Code (Royal Decree of 1 December 1975)"
-    url: "https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782"
+    url: https://codex.vlaanderen.be/PrintDocument.ashx?id=1023782
 vertaling: machine
 origineel_datum: "2026-12-26"
 ---
@@ -39,7 +39,7 @@ On foot you almost always get further than in a car that is stuck, but more slow
 - **The slowest sets the pace.** Put that person in front.
 - Plan a point to spend the night and a point halfway where you can stop. Arrive before dark, at least two hours before sunset if you still have to make a place to sleep.
 
-Whether you should stay or leave, and what to take, is in [Evacuation](/en/app/gids/evacuatie/). Finding the way without a phone is in [Navigation without GPS](/en/app/gids/navigatie-zonder-gps/).
+Whether you should stay or leave, and what to take, is in [Evacuating](/en/app/gids/evacuatie/). Finding the way without a phone is in [Navigation without GPS](/en/app/gids/navigatie-zonder-gps/).
 
 Source: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990)
 
@@ -82,6 +82,8 @@ Your feet decide whether you arrive. Look at them before they hurt.
 6. **A warm or red spot?** Stop **at once**, not at the next break. Dry it and stick smooth plaster or sports tape over it.
 7. **In the evening:** wash, dry well, also between the toes, and rest with bare feet. Sleep in dry socks.
 
+Repairing, drying and waterproofing shoes is covered in [Clothing and shoes](/en/app/gids/kleding-en-schoenen/).
+
 Feet that are wet and cold for hours can be seriously damaged, even above freezing. Tingling, numbness and white, wrinkled skin are the beginning. Dry and warm them, do not rub, and do not walk on in wet socks.
 
 Source: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foot-marches-1990) · [US Army FM 21-76 Survival Manual](https://archive.org/details/fm-21-76-survival-manual)
@@ -91,7 +93,7 @@ Source: [US Army FM 21-18 Foot Marches](https://archive.org/details/fm-21-18-foo
 1. Wash your hands and put on disposable gloves if you have them.
 2. **The blister is not a nuisance:** leave it intact. Cover it so nothing rubs on it.
 3. **The blister is a nuisance or will tear, and it is closed:** clean the skin, prick it at the lower edge with a disinfected needle and gently press the fluid out. Leave the skin in place. Cover with a blister plaster or a sterile dressing.
-4. **The blister is already open:** treat it as a wound. Rinse with clean water, pat dry and cover. See [Wound care and infection](/en/app/eerste-hulp/17-wondverzorging-en-infectie/).
+4. **The blister is already open:** treat it as a wound. Rinse with clean water, pat dry and cover. See [Wound care, infection and tetanus](/en/app/eerste-hulp/17-wondverzorging-en-infectie/).
 5. Remove the cause: a crease, a small stone, wet socks, a loose lace.
 
 Do not prick a blister yourself on someone with diabetes or reduced immunity: ask a doctor. Do the same if the spot becomes red, warm, swollen or full of pus. This applies to friction blisters, not to blisters from burns or frostbite.
@@ -102,7 +104,7 @@ Source: [Belgian Red Cross Flanders: First aid, lesson 7 Skin wounds](https://ww
 
 - **Drink before you are thirsty,** in small amounts: about half a litre per hour of walking, a litre in heat and heavy exertion.
 - **Check:** dark urine means you need to drink more.
-- **To carry:** 1.5 to 2 litres per adult. Plan your route past places where you can refill. Purify what comes from streams and ponds, see [Water](/en/app/gids/water/).
+- **To carry:** 1.5 to 2 litres per adult. Plan your route past places where you can refill. Purify what comes from streams and ponds, see [Drinking water: storing, finding and purifying](/en/app/gids/water/).
 - **Salt.** Eat something salty when you drink if you sweat a lot. Litres of water without food can be dangerous.
 - **Eat** something small every hour: nuts, bread, dried fruit, biscuits.
 - **Heat:** walk before 10:00 and after 16:00. Rest in the shade in between. See [Heat and drought outdoors](/en/app/gids/hitte-en-droogte-buiten/).
@@ -128,9 +130,8 @@ A car is more dangerous to you than most of what you are fleeing from, certainly
 1. Use what there is in this order: pavement, verge, cycle path, and only then the roadway.
 2. On the roadway walk on the **left**, facing the traffic, as close to the edge as possible. If you cannot see anything coming in a bend, move for a moment to the side where you are seen best.
 3. Walk one behind the other.
-4. A group with a leader may walk on the right. From five people with a leader, it may also walk on the left, in single file.
-5. **Crossing:** at right angles, at a pedestrian crossing if there is one within about 20 m. Stop, look and listen. Cross with the whole group at once, not strung out.
-6. Never walk along or across a motorway or railway line. You hear a train too late.
+4. **Crossing:** at right angles to the road, at a place where you can see far in both directions. Stop, look and listen. Cross with the whole group at once, not strung out.
+5. Never walk along or across a motorway or railway line. You hear a train too late.
 
 If the traffic lights are not working, assume that nobody will stop.
 
