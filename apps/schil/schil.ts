@@ -1,6 +1,6 @@
 // De schil: het eerste script van elke pagina in de iOS- en Android-app (zie ../scripts/www.mjs).
 // Ze geeft de webapp toegang tot de opslag en de downloads van de app (`pb72Schil`, de afspraken staan in
-// site/src/lib/schil.ts) en vult aan wat een WebView mist: afdrukken, delen, bestanden bewaren, locatie op iOS
+// site/src/lib/schil.ts) en vult aan wat een WebView mist: afdrukken, delen, bestanden bewaren, locatie
 // en het scherm aanhouden. De webapp zelf weet verder niet dat ze in een app draait.
 import { registerPlugin, SystemBars, SystemBarsStyle, type PluginListenerHandle } from '@capacitor/core';
 import type { Schil, SchilBestand, SchilFout } from '../../site/src/lib/schil';
@@ -120,13 +120,12 @@ async function legUit(wat: Recht) {
 
 // ---------- Locatie ----------
 
-// iOS: de WebView zou na het systeem ook zelf nog eens toestemming vragen, voor "localhost". Daarom via de app.
-const echteLocatie = navigator.geolocation as Geolocation | undefined;
+// Via de app, met de gps van het toestel. De WebView van Android steunt op plaatsbepaling via het netwerk, en die geeft
+// zonder internet niets; die van iOS zou na het systeem ook zelf nog eens toestemming vragen, voor "localhost".
 const nietGelukt = (code: number, message: string) => ({ code, message, PERMISSION_DENIED: 1, POSITION_UNAVAILABLE: 2, TIMEOUT: 3 }) as GeolocationPositionError;
 
 async function vraagPositie(ok: PositionCallback, mis?: PositionErrorCallback | null, o: PositionOptions = {}) {
   await legUit('locatie');
-  if (!ios && echteLocatie) return echteLocatie.getCurrentPosition(ok, mis, o);
   // Infinity overleeft de brug niet; ruim honderd jaar is genoeg.
   const eindig = (n: number | undefined, anders: number) => (n === undefined ? anders : Math.min(n, 4e12));
   try {

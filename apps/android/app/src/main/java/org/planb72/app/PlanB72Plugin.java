@@ -38,8 +38,14 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/** De brug naar schil/schil.ts. Locatie en camera vraagt de WebView zelf, na de uitleg van de schil. */
-@CapacitorPlugin(name = "PlanB72", permissions = @Permission(alias = "netwerk", strings = PlanB72Plugin.LOKAAL_NETWERK))
+/** De brug naar schil/schil.ts. De camera vraagt de WebView zelf, na de uitleg van de schil. */
+@CapacitorPlugin(
+    name = "PlanB72",
+    permissions = {
+        @Permission(alias = "netwerk", strings = PlanB72Plugin.LOKAAL_NETWERK),
+        @Permission(alias = "locatie", strings = { Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION })
+    }
+)
 public class PlanB72Plugin extends Plugin {
 
     /** Vanaf Android 17 nodig om toestellen op hetzelfde netwerk te bereiken (de pagina Nabij). */
@@ -155,6 +161,44 @@ public class PlanB72Plugin extends Plugin {
     @PermissionCallback
     private void naNetwerk(PluginCall call) {
         call.resolve();
+    }
+
+    // ---------- Locatie ----------
+
+    @PluginMethod
+    public void positie(PluginCall call) {
+        if (Plaatsbepaling.mag(getContext(), Manifest.permission.ACCESS_COARSE_LOCATION)) naLocatie(call);
+        else requestPermissionForAlias("locatie", call, "naLocatie");
+    }
+
+    @PermissionCallback
+    private void naLocatie(PluginCall call) {
+        if (!Plaatsbepaling.mag(getContext(), Manifest.permission.ACCESS_COARSE_LOCATION)) {
+            call.reject("Geen toestemming", String.valueOf(Plaatsbepaling.GEWEIGERD));
+            return;
+        }
+        boolean nauwkeurig = Boolean.TRUE.equals(call.getBoolean("nauwkeurig", false));
+        long leeftijd = call.getData().optLong("maxLeeftijd"), wachttijd = call.getData().optLong("wachttijd", 60_000);
+        getActivity().runOnUiThread(() ->
+            new Plaatsbepaling(getContext(), nauwkeurig, leeftijd, wachttijd, (l, fout) -> {
+                if (l == null) {
+                    call.reject("Geen positie", String.valueOf(fout));
+                    return;
+                }
+                Object niets = JSONObject.NULL;
+                call.resolve(
+                    new JSObject()
+                        .put("lat", l.getLatitude())
+                        .put("lon", l.getLongitude())
+                        .put("nauwkeurig", l.getAccuracy())
+                        .put("hoogte", l.hasAltitude() ? l.getAltitude() : niets)
+                        .put("hoogteNauwkeurig", l.hasVerticalAccuracy() ? l.getVerticalAccuracyMeters() : niets)
+                        .put("richting", l.hasBearing() ? l.getBearing() : niets)
+                        .put("snelheid", l.hasSpeed() ? l.getSpeed() : niets)
+                        .put("tijd", l.getTime())
+                );
+            })
+        );
     }
 
     // ---------- Delen, bewaren, afdrukken, scherm aan ----------
