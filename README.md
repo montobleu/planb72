@@ -32,6 +32,7 @@ Een werkende eerste versie voor **heel Europa en de landen die eraan grenzen**. 
 | Nabij: berichten en delen zonder internet, baken via het startprogramma | gebouwd, zie [docs/nabij.md](docs/nabij.md) |
 | Eerste hulp — 31 onderwerpen | concept, wacht op nazicht door een zorgverlener |
 | Keuzehulp bij het downloaden (eigen land, buurlanden, kies, heel Europa of alles; per land een detailniveau; Wikipedia) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
+| Apps voor iOS en Android (Capacitor), volledig offline | gebouwd en nagekeken in simulator en emulator, nog niet op echte toestellen en niet ingediend, zie [docs/apps.md](docs/apps.md) |
 | Startprogramma voor Windows, Mac, Linux, Raspberry Pi en FreeBSD | gebouwd, nog niet ondertekend; alleen op een Mac uitgeprobeerd |
 | Bronnenregister en nachtelijke bronnenronde | gebouwd |
 | Website in vier talen (nl, fr, de, en) | gebouwd; vertalingen na te lezen |
@@ -47,6 +48,7 @@ pipeline/    Python-scripts: kaartlagen uit OpenStreetMap, schuilplekken, nuclea
 site/        Astro-site: website op / en de offline web-app op /app/
   worker/    kleine Cloudflare Worker: basiskaart uit R2 (met Range-aanvragen) en de beheeromgeving /beheer/
 launcher/    startprogramma in Go: lokale webserver voor de download en de USB-stick, ook als hotspot
+apps/        schil voor iOS en Android rond de gebouwde site: zie docs/apps.md
 docs/        metingen en documentatie; nazicht van bijdragen via /beheer/: zie docs/beheer.md
 ```
 

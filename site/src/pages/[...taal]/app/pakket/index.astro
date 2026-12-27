@@ -20,7 +20,7 @@ import Keuzehulp from '../../../../components/Keuzehulp.astro';
 
   <section>
     <h2 id="taal">{t.taalTitel}</h2>
-    <p class="dempen">{t.taalUitleg}</p>
+    <p class="dempen" data-niet-in-app>{t.taalUitleg}</p>
     <ul class="taalkeuze-lijst" aria-labelledby="taal">
       {TALEN.map((l) => (
         <li>
