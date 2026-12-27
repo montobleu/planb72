@@ -44,6 +44,8 @@ final class Downloader: NSObject, URLSessionDownloadDelegate {
     private var stoppend: [String: Daarna] = [:]
     /// Tot het systeem gezegd heeft wat er nog loopt, wachten opdrachten.
     private var wachtend: [() -> Void]? = []
+    /// Taken die in die tijd al afgehandeld zijn.
+    private var vroeg = Set<Int>()
 
     override private init() {
         super.init()
@@ -63,9 +65,11 @@ final class Downloader: NSObject, URLSessionDownloadDelegate {
     func begin() {
         sessie.getAllTasks { alle in
             self.rij.async {
-                for case let t as URLSessionDownloadTask in alle where t.state == .running || t.state == .suspended {
+                // Ook wat intussen klaar is: het systeem downloadt verder als de app weg is, en meldt dat pas hierna.
+                for case let t as URLSessionDownloadTask in alle where t.state != .canceling && !self.vroeg.contains(t.taskIdentifier) {
                     if let b = Self.bestand(t) { self.taken[b.pad] = t }
                 }
+                self.vroeg = []
                 // Afgesloten tijdens het nakijken: opnieuw nakijken.
                 for u in (try? FileManager.default.contentsOfDirectory(at: Opslag.bezig, includingPropertiesForKeys: nil)) ?? [] where u.pathExtension == "json" {
                     if let s = Self.leesStand(u), Opslag.grootte(Self.plek(s.bestand.pad, "nakijken")) != nil { self.kijkNa(s.bestand) }
@@ -208,10 +212,11 @@ final class Downloader: NSObject, URLSessionDownloadDelegate {
 
     func urlSession(_ s: URLSession, downloadTask t: URLSessionDownloadTask, didFinishDownloadingTo plek: URL) {
         guard let b = Self.bestand(t) else { return }
-        // Van een taak die intussen verwijderd is, hoeft het bestand niet meer.
-        if wachtend == nil, taken[b.pad]?.taskIdentifier != t.taskIdentifier, stoppend[b.pad] == nil { return }
+        // Intussen verwijderd (weg): dan hoeft het bestand niet meer.
+        guard Self.leesStand(Self.plek(b.pad, "json"))?.bestand == b else { return }
         let status = (t.response as? HTTPURLResponse)?.statusCode ?? 0
-        taken.removeValue(forKey: b.pad)
+        if wachtend != nil { vroeg.insert(t.taskIdentifier) }
+        if let ander = taken.removeValue(forKey: b.pad), ander.taskIdentifier != t.taskIdentifier { ander.cancel() }
         guard status == 200 || status == 206 else {
             wisBezig(b.pad)
             return meld(b.pad, .fout, code: status == 404 ? "weg" : "server", detail: "\(b.pad): \(status)")
@@ -233,6 +238,7 @@ final class Downloader: NSObject, URLSessionDownloadDelegate {
     func urlSession(_ s: URLSession, task t: URLSessionTask, didCompleteWithError fout: Error?) {
         guard let fout = fout as NSError?, let b = Self.bestand(t) else { return }
         // Zelf gestopt: dat handelt stop() af. Bij het opstarten kent `taken` de taak nog niet.
+        if wachtend != nil { vroeg.insert(t.taskIdentifier) }
         if wachtend == nil, taken[b.pad]?.taskIdentifier != t.taskIdentifier { return }
         taken.removeValue(forKey: b.pad)
         bewaarHervat(b, fout.userInfo[NSURLSessionDownloadTaskResumeData] as? Data)

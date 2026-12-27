@@ -24,6 +24,10 @@ final class Scherm: CAPBridgeViewController {
 
     override func webView(with frame: CGRect, configuration: WKWebViewConfiguration) -> WKWebView {
         #if DEBUG
+        // Een testscript op elke pagina, bijvoorbeeld tests/toestel/online.js.
+        if let f = ProcessInfo.processInfo.environment["PB72_PROEF"], let js = try? String(contentsOfFile: f, encoding: .utf8) {
+            configuration.userContentController.addUserScript(WKUserScript(source: js, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+        }
         if (configuration as? Webinstellingen)?.offline == true {
             configuration.userContentController.addUserScript(WKUserScript(
                 source: "Object.defineProperty(Navigator.prototype,'onLine',{get:()=>false})", injectionTime: .atDocumentStart, forMainFrameOnly: false))
