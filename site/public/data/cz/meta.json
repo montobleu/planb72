@@ -54,6 +54,64 @@
       "naam": "Dierenartsen",
       "aantal": 529,
       "bytes": 120886
+    },
+    "schuilplekken": {
+      "naam": "Mogelijke schuilplekken",
+      "aantal": 10738,
+      "bytes": 2607355,
+      "opgehaald": "2026-12-27"
     }
-  }
+  },
+  "bestanden": [
+    {
+      "pad": "/data/cz/aed.geojson",
+      "bytes": 63052,
+      "sha256": "e09be41d0adeee3c4bee08edc6e162961f1018dae48a23d93ce1cbfa6ee4ce4c"
+    },
+    {
+      "pad": "/data/cz/apotheken.geojson",
+      "bytes": 589585,
+      "sha256": "84178ebe3632a8db215014a4bfacc15c6d898cb0583a805fc4ac28fe49ff36d3"
+    },
+    {
+      "pad": "/data/cz/brandweer.geojson",
+      "bytes": 1164560,
+      "sha256": "bc898efca333b90bb7d7235c078415d4a2021663456c9795e00fc3a1704d66ce"
+    },
+    {
+      "pad": "/data/cz/dierenarts.geojson",
+      "bytes": 120886,
+      "sha256": "2773669ab42e080b102a3e6bd20d33291232216b434c0e22dc977602e6c0b2e6"
+    },
+    {
+      "pad": "/data/cz/drinkwater.geojson",
+      "bytes": 280351,
+      "sha256": "f23a8ad19e0b93aed418ec1bd204772f0177e866f582673724f48410f87bbec4"
+    },
+    {
+      "pad": "/data/cz/medisch.geojson",
+      "bytes": 471984,
+      "sha256": "fc2863134c0eb693e5ad72a196ae7903f04b5c035b782d5af25fa326622deb75"
+    },
+    {
+      "pad": "/data/cz/overheid.geojson",
+      "bytes": 1379746,
+      "sha256": "620867f5294bf93c42de000cc9d0a8887e73f8a2df653c4335602a46441e2d27"
+    },
+    {
+      "pad": "/data/cz/politie.geojson",
+      "bytes": 225543,
+      "sha256": "da9dcd7719074711ce76304d1dbf559770babfb8c29fe9bc40fd457adb9b6667"
+    },
+    {
+      "pad": "/data/cz/schuilplekken.geojson",
+      "bytes": 2607355,
+      "sha256": "2ec16bd8c647308ed5327884e78310348edb3f7e396a7d43067c3bdbf2261d85"
+    },
+    {
+      "pad": "/data/cz/ziekenhuizen.geojson",
+      "bytes": 62814,
+      "sha256": "7b30f90bcbbf4806046bd01a677ff6da3befb037d083aa56af62461a390a5e13"
+    }
+  ]
 }
