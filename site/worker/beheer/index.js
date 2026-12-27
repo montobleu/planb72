@@ -8,6 +8,7 @@
 import { gh, GitHubFout, aanmeldUrl, wisselCode, trekTokenIn, rechten } from './github.js';
 import { overzicht, prDetail, prBestand, issueDetail, register } from './gegevens.js';
 import { laatClaudeNakijken, alsCommentaar, controleerResultaat } from './claude.js';
+import { bijdragen, isBijdragen } from '../bijdragen/index.js';
 import {
   SESSIE_COOKIE, OAUTH_COOKIE, SESSIE_DUUR, verzegel, ontzegel, leesCookie, zetCookie, wisCookie, willekeurig, pkceUitdaging,
 } from './sessie.js';
@@ -384,11 +385,12 @@ async function api(request, env, ctx, url) {
 const GEDEELD = /^\/(_astro\/[\w.-]+\.(css|js)|favicon\.svg)$/;
 
 /**
- * Aparte beheer-Worker (BEHEER_APART): alleen /beheer/ en de bestanden die het nodig heeft.
+ * Aparte beheer-Worker (BEHEER_APART): alleen /beheer/, /bijdragen/ en de bestanden die het nodig heeft.
  * De publieke site en de app draaien hier niet, zodat er geen andere scripts op deze origin komen.
  */
 export async function alleenBeheer(request, env, ctx, url) {
   if (url.pathname === '/beheer' || url.pathname.startsWith('/beheer/')) return beheer(request, env, ctx);
+  if (isBijdragen(url.pathname)) return bijdragen(request, env, ctx);
   if ((request.method === 'GET' || request.method === 'HEAD') && GEDEELD.test(url.pathname)) {
     const r = await env.ASSETS.fetch(request);
     const uit = new Response(r.body, r);
@@ -396,7 +398,7 @@ export async function alleenBeheer(request, env, ctx, url) {
     uit.headers.set('X-Content-Type-Options', 'nosniff');
     return uit;
   }
-  return new Response(null, { status: 302, headers: { Location: '/beheer/', ...BEVEILIGING } });
+  return new Response(null, { status: 302, headers: { Location: '/bijdragen/', ...BEVEILIGING } });
 }
 
 export async function beheer(request, env, ctx) {

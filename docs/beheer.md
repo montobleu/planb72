@@ -2,9 +2,11 @@
 
 Onder `/beheer/` kijken beheerders en nalezers na wat via GitHub binnenkomt: pull requests en issues op [github.com/montobleu/planb72](https://github.com/montobleu/planb72). Ze zien per pull request wat er inhoudelijk verandert, hoeveel goedkeuringen nodig zijn en of de controles slagen, en ze kunnen goedkeuren, wijzigingen vragen, reageren en samenvoegen. Voor issues: labelen, toewijzen, omzetten naar een taak en sluiten. Claude kan helpen bij het nazicht, maar telt nooit als goedkeuring.
 
+Voorstellen van bezoekers via de website, met accounts, rangen, nazicht en geschiedenis, staan los hiervan onder `/bijdragen/` op dezelfde Worker. Zie [bijdragen.md](bijdragen.md).
+
 De beheeromgeving hoort niet bij de offline app: ze staat niet in de service worker, wordt niet geïndexeerd (`noindex` en `X-Robots-Tag`) en staat niet in `/llms.txt`.
 
-Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, nu `https://planb72-beheer.bram-664.workers.dev/beheer/`, later bijvoorbeeld `beheer.planb72.org`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draait alleen `/beheer/` met de stijlen en scripts die het nodig heeft; al het andere wordt doorgestuurd naar `/beheer/`.
+Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, nu `https://planb72-beheer.bram-664.workers.dev/beheer/`, later bijvoorbeeld `beheer.planb72.org`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draaien alleen `/beheer/` en `/bijdragen/` met de stijlen en scripts die ze nodig hebben; al het andere wordt doorgestuurd naar `/bijdragen/`.
 
 ## Wat je ziet
 
@@ -36,13 +38,13 @@ Het issue krijgt het label `taak` (wordt aangemaakt als het nog niet bestaat), `
 
 Er zijn twee manieren.
 
-**1. De knop "Laat Claude nakijken" op een pull request.** De Worker haalt `docs/schrijfwijzer.md` en `docs/nazicht.md` van de doelbranch (een pull request kan de regels dus niet voor zichzelf versoepelen), de gewijzigde inhoud (hooguit 10 bestanden) en de bronpagina's (hooguit 10, eerst de nieuwe bronnen; pdf's worden als pdf meegestuurd). Claude (`claude-opus-5-5`) beoordeelt of elke bewering met de bron klopt, of er doseringen in staan, of getallen, telefoonnummers en frequenties gelijk zijn aan de bron, of iets botst met het Belgische advies en of de toon zakelijk is. Het resultaat is een lijst bevindingen met ernst (hoog, middel, laag), bestand en regel, en de regel uit de schrijfwijzer of het nazicht.
+**1. De knop "Laat Claude nakijken" op een pull request.** De Worker haalt `docs/schrijfwijzer.md` en `docs/nazicht.md` van de doelbranch (een pull request kan de regels dus niet voor zichzelf versoepelen), de gewijzigde inhoud (hooguit 10 bestanden) en de bronpagina's (hooguit 10, eerst de nieuwe bronnen; pdf's worden als pdf meegestuurd). Claude (`claude-opus-5-6`) beoordeelt of elke bewering met de bron klopt, of er doseringen in staan, of getallen, telefoonnummers en frequenties gelijk zijn aan de bron, of iets botst met het Belgische advies en of de toon zakelijk is. Het resultaat is een lijst bevindingen met ernst (hoog, middel, laag), bestand en regel, en de regel uit de schrijfwijzer of het nazicht.
 
 De nalezer kan het resultaat als commentaar op de pull request plaatsen. Dat commentaar begint met "Hulp van Claude bij het nazicht", vermeldt wie het opvroeg en zegt dat het niet telt als goedkeuring. Het is een gewone reactie, nooit een review. De Worker ondertekent het resultaat (geldig voor de nalezer die het opvroeg, een dag lang), zodat alleen wat Claude echt teruggaf onder die titel geplaatst kan worden. Links, beelden, vermeldingen en andere Markdown in de tekst van Claude worden geneutraliseerd en adressen staan als code: een pull request of bronpagina die Claude probeert te sturen, kan zo geen aanklikbare link onder het account van de nalezer zetten.
 
 Bronpagina's worden alleen via https opgehaald, met hooguit vijf omleidingen, 3 MB per pagina en 8 MB per pdf.
 
-Wat naar Anthropic gaat: de tekst van de pull request, de gewijzigde bestanden, de nazichtregels en de opgehaalde bronpagina's. Geen GitHub-token, geen cookies. Na afloop zie je het verbruik in tokens.
+Wat naar Anthropic gaat: de tekst van de pull request, de gewijzigde bestanden, de nazichtregels en de opgehaalde bronpagina's. Geen GitHub-token, geen cookies. Na afloop zie je het verbruik in tokens. Claude Opus 5.6 vraagt dat Anthropic aanvragen 30 dagen mag bewaren; een organisatie met "zero data retention" zet het model terug op `claude-opus-5-5`.
 
 **2. "@claude" in een issue of pull request.** De workflow `.github/workflows/claude.yml` gebruikt de officiële [Claude Code GitHub Action](https://github.com/anthropics/claude-code-action). Schrijf bijvoorbeeld in een reactie: `@claude vergelijk de nummers in data/landen/be.json met de bronpagina's`. Alleen de eigenaar en medewerkers kunnen dit starten. Claude antwoordt in een reactie, kan bronpagina's openen en `pipeline/controleer_inhoud.py` draaien, en kan op verzoek een wijziging voorstellen op een branch. Het keurt nooit goed en voegt nooit samen. Bij pull requests van forks mag het geen code uit de checkout uitvoeren (`restrict_untrusted_prs`).
 
@@ -140,5 +142,5 @@ Open `http://localhost:8787/beheer/`. Zonder `.dev.vars` toont de pagina welke i
 ## Onderhoud
 
 - **De versie van de action bijwerken.** `claude.yml` gebruikt een vaste commit met de versie als commentaar. Kies een nieuwe release op [github.com/anthropics/claude-code-action/releases](https://github.com/anthropics/claude-code-action/releases), lees wat er verandert en vervang de commit en het commentaar.
-- **Het model.** `claude-opus-5-5` staat in `site/worker/beheer/claude.js` en in `claude.yml`.
+- **Het model.** `claude-opus-5-6` staat in `site/worker/beheer/claude.js`, dat ook het advies bij voorstellen onder `/bijdragen/` geeft. De workflow `claude.yml` heeft zijn eigen instelling.
 - **Nazichtregels.** Paden en aantallen staan in `site/public/beheer/verschil.js` en in `pipeline/controleer_inhoud.py`.

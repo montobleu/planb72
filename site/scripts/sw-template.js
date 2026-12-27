@@ -132,6 +132,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return; // PlanB72 laadt niets van buiten.
   // De beheeromgeving hoort niet bij de offline app: altijd rechtstreeks naar het netwerk.
   if (url.pathname === '/beheer' || url.pathname.startsWith('/beheer/')) return;
+  // Bijdragen draait op een andere hostnaam (docs/bijdragen.md): de publieke site stuurt alleen door.
+  if (/^\/(?:(?:fr|de|en)\/)?bijdragen(?:\/|$)/.test(url.pathname)) return;
 
   // Naslagwerken van de bibliotheek zijn tot gigabytes groot en gaan naar het bestandssysteem van de browser,
   // nooit in een cache. Ze lopen daarom helemaal buiten de service worker om.

@@ -71,6 +71,7 @@ const nl = {
     lead: 'Bijdragen is mogelijk zonder medische of technische achtergrond. PlanB72 schrijft zelf geen advies; bijdragen betreffen bronnen, kaartgegevens, vertaling en inhoudelijk nazicht.',
     begin: 'Meer informatie',
     manieren: [
+      ['Verbeter een tekst', 'Pas een tekst aan en vermeld de bron, ook zonder account. Nakijkers lezen het voorstel na en een beheerder beslist. Elke vroegere versie blijft te lezen.', '/bijdragen/'],
       ['Verbeter de kaart', 'Vul in OpenStreetMap openingsuren en toegang aan voor parkings, onderdoorgangen, AED\'s en drinkwaterpunten in je buurt.', 'https://www.openstreetmap.org'],
       ['Stel een bron voor', 'Ken je een officiële noodbrochure, dataset of pagina die ontbreekt? Stel ze voor als nieuwe regel in het bronnenregister.', 'https://github.com/montobleu/planb72'],
       ['Lees na', 'Ben je zorgverlener, noodplanner of vertaler? Lees teksten na vóór ze gepubliceerd worden.', '/nazicht/'],
@@ -98,7 +99,7 @@ const nl = {
       ['nagekeken', 'Nagelezen door iemand met vakkennis; naam en datum staan op de pagina.'],
       ['officieel', 'Letterlijk overgenomen met toestemming van de bron.'],
     ],
-    hoe: 'Elke wijziging is een voorstel (pull request) in de openbare repository. Een automatische controle kijkt of elke tekst een bron heeft en zet het juiste aantal nalezers. Pas na hun goedkeuring komt de wijziging in een pakket.',
+    hoe: 'Elke wijziging is een voorstel, via de pagina Bijdragen of als pull request in de openbare repository. Een automatische controle kijkt of er een bron is en welke getallen, telefoonnummers en links veranderen, en bepaalt het aantal nalezers. De indiener telt nooit mee. Pas na hun goedkeuring aanvaardt een beheerder de tekst. Advies van een AI kan helpen, maar telt nooit als goedkeuring. Alle versies en beslissingen blijven bewaard.',
   },
   over: {
     titel: 'Over PlanB72',
@@ -131,7 +132,7 @@ const nl = {
   },
   privacy: {
     titel: 'Privacy',
-    punten: ['Geen account en geen cookies.', 'Voor anonieme bezoekersstatistieken gebruiken we Nvivio (Monto Bleu BV, gehost in de EU): cookieloos, zonder opslag van IP-adressen en zonder profielen. Browsers met Global Privacy Control worden niet geteld.', 'Alleen het statistiekscript van Nvivio komt van een andere server (nviv.io); verder laadt de app niets van buiten. Je positie, gezinsnoodplan en notities blijven op je toestel.', 'Bij het bijwerken haalt de app alleen een klein overzichtsbestand op, zonder gegevens over jou.', 'Links naar OpenStreetMap of officiële sites verlaten PlanB72; daar gelden hun regels.'],
+    punten: ['Lezen kan zonder account en zonder cookies.', 'Alleen voor bijdragen kan een account, op een apart adres zonder statistiekscript. Daar bewaren we een schuilnaam, taal, eventueel vakgebied, de publieke sleutel van de passkey en wat er bijgedragen is. Geen e-mailadres en geen IP-adres. Een cookie dient alleen om aangemeld te blijven.', 'Na het wissen van een account staat er "verwijderde gebruiker" bij de bijdragen. De geschiedenis van de teksten blijft bewaard, en gepubliceerde wijzigingen staan met de schuilnaam in de openbare Git-geschiedenis. Vraagt een nakijker advies aan Claude (Anthropic), dan gaat de tekst van het voorstel daarheen, zonder naam.', 'Voor anonieme bezoekersstatistieken gebruiken we Nvivio (Monto Bleu BV, gehost in de EU): cookieloos, zonder opslag van IP-adressen en zonder profielen. Browsers met Global Privacy Control worden niet geteld.', 'Alleen het statistiekscript van Nvivio komt van een andere server (nviv.io); verder laadt de app niets van buiten. Je positie, gezinsnoodplan en notities blijven op je toestel.', 'Bij het bijwerken haalt de app alleen een klein overzichtsbestand op, zonder gegevens over jou.', 'Links naar OpenStreetMap of officiële sites verlaten PlanB72; daar gelden hun regels.'],
   },
   bronnen: {
     titel: 'Bronnenregister',
@@ -220,6 +221,7 @@ const fr: Teksten = {
     lead: 'Il est possible de contribuer sans formation médicale ou technique. PlanB72 ne rédige aucun conseil ; les contributions portent sur les sources, les données cartographiques, la traduction et la relecture.',
     begin: 'En savoir plus',
     manieren: [
+      ['Améliorer un texte', 'Modifiez un texte et indiquez la source, même sans compte. Des relecteurs relisent la proposition et un administrateur décide. Chaque ancienne version reste lisible.', '/bijdragen/'],
       ['Améliorer la carte', 'Complétez dans OpenStreetMap les horaires et l\'accès des parkings, passages souterrains, DEA et points d\'eau près de chez vous.', 'https://www.openstreetmap.org'],
       ['Proposer une source', 'Vous connaissez une brochure officielle, un jeu de données ou une page qui manque ? Proposez-la dans le registre des sources.', 'https://github.com/montobleu/planb72'],
       ['Relire', 'Vous êtes soignant, planificateur d\'urgence ou traducteur ? Relisez les textes avant leur publication.', '/fr/nazicht/'],
@@ -247,7 +249,7 @@ const fr: Teksten = {
       ['nagekeken', 'Relu par un spécialiste ; le nom et la date figurent sur la page.'],
       ['officieel', 'Repris mot pour mot avec l\'autorisation de la source.'],
     ],
-    hoe: 'Chaque modification est une proposition (pull request) dans le dépôt public. Un contrôle automatique vérifie que chaque texte a une source et fixe le nombre de relecteurs. La modification n\'entre dans un pack qu\'après leur approbation.',
+    hoe: 'Chaque modification est une proposition, via la page Contributions ou sous forme de pull request dans le dépôt public. Un contrôle automatique vérifie la présence d\'une source, repère les nombres, numéros de téléphone et liens modifiés, et fixe le nombre de relecteurs. L\'auteur ne compte jamais parmi eux. Un administrateur n\'accepte le texte qu\'après leur approbation. L\'avis d\'une IA peut aider, mais ne vaut jamais approbation. Toutes les versions et décisions sont conservées.',
   },
   over: {
     titel: 'À propos de PlanB72',
@@ -280,7 +282,7 @@ const fr: Teksten = {
   },
   privacy: {
     titel: 'Vie privée',
-    punten: ['Pas de compte et pas de cookies.', 'Pour des statistiques de visite anonymes, nous utilisons Nvivio (Monto Bleu SRL, hébergé dans l\'UE) : sans cookies, sans stockage des adresses IP et sans profils. Les navigateurs avec Global Privacy Control ne sont pas comptés.', 'Seul le script de statistiques de Nvivio provient d\'un autre serveur (nviv.io) ; pour le reste, l\'app ne charge rien de l\'extérieur. Votre position, votre plan d\'urgence et vos notes restent sur votre appareil.', 'Lors d\'une mise à jour, l\'app ne télécharge qu\'un petit fichier de version, sans données sur vous.', 'Les liens vers OpenStreetMap ou des sites officiels quittent PlanB72 ; leurs règles s\'y appliquent.'],
+    punten: ['La lecture se fait sans compte et sans cookies.', 'Un compte n\'existe que pour contribuer, à une adresse distincte sans script de statistiques. Nous y conservons un pseudonyme, la langue, éventuellement le domaine professionnel, la clé publique de la clé d\'accès et les contributions. Ni adresse e-mail, ni adresse IP. Un cookie sert uniquement à rester connecté.', 'Après la suppression d\'un compte, les contributions portent la mention « utilisateur supprimé ». L\'historique des textes est conservé, et les modifications publiées figurent avec le pseudonyme dans l\'historique Git public. Si un relecteur demande l\'avis de Claude (Anthropic), le texte de la proposition y est envoyé, sans nom.', 'Pour des statistiques de visite anonymes, nous utilisons Nvivio (Monto Bleu SRL, hébergé dans l\'UE) : sans cookies, sans stockage des adresses IP et sans profils. Les navigateurs avec Global Privacy Control ne sont pas comptés.', 'Seul le script de statistiques de Nvivio provient d\'un autre serveur (nviv.io) ; pour le reste, l\'app ne charge rien de l\'extérieur. Votre position, votre plan d\'urgence et vos notes restent sur votre appareil.', 'Lors d\'une mise à jour, l\'app ne télécharge qu\'un petit fichier de version, sans données sur vous.', 'Les liens vers OpenStreetMap ou des sites officiels quittent PlanB72 ; leurs règles s\'y appliquent.'],
   },
   bronnen: {
     titel: 'Registre des sources',
@@ -367,6 +369,7 @@ const de: Teksten = {
     lead: 'Mitwirken ist ohne medizinischen oder technischen Hintergrund möglich. PlanB72 verfasst keine eigenen Empfehlungen; Beiträge betreffen Quellen, Kartendaten, Übersetzung und fachliche Prüfung.',
     begin: 'Mehr erfahren',
     manieren: [
+      ['Einen Text verbessern', 'Ändern Sie einen Text und nennen Sie die Quelle, auch ohne Konto. Prüfende Personen lesen den Vorschlag, die Verwaltung entscheidet. Jede frühere Fassung bleibt lesbar.', '/bijdragen/'],
       ['Karte verbessern', 'Ergänzen Sie in OpenStreetMap Öffnungszeiten und Zugang von Parkhäusern, Unterführungen, AEDs und Trinkwasserstellen in Ihrer Nähe.', 'https://www.openstreetmap.org'],
       ['Quelle vorschlagen', 'Kennen Sie eine offizielle Notfallbroschüre, einen Datensatz oder eine Seite, die fehlt? Schlagen Sie sie für das Quellenregister vor.', 'https://github.com/montobleu/planb72'],
       ['Gegenlesen', 'Sind Sie in der Pflege, im Katastrophenschutz oder als Übersetzer tätig? Lesen Sie Texte vor der Veröffentlichung gegen.', '/de/nazicht/'],
@@ -394,7 +397,7 @@ const de: Teksten = {
       ['nagekeken', 'Von einer Fachkraft geprüft; Name und Datum stehen auf der Seite.'],
       ['officieel', 'Wörtlich übernommen mit Erlaubnis der Quelle.'],
     ],
-    hoe: 'Jede Änderung ist ein Vorschlag (Pull Request) im öffentlichen Repository. Eine automatische Prüfung kontrolliert, dass jeder Text eine Quelle hat, und legt die Zahl der Prüfenden fest. Erst nach deren Zustimmung kommt die Änderung in ein Paket.',
+    hoe: 'Jede Änderung ist ein Vorschlag, über die Seite Mitarbeit oder als Pull Request im öffentlichen Repository. Eine automatische Prüfung kontrolliert, ob es eine Quelle gibt und welche Zahlen, Telefonnummern und Links sich ändern, und legt die Zahl der Prüfenden fest. Wer den Vorschlag einreicht, zählt nie mit. Erst nach der Zustimmung der Prüfenden nimmt die Verwaltung den Text an. Hinweise einer KI können helfen, zählen aber nie als Zustimmung. Alle Fassungen und Entscheidungen bleiben erhalten.',
   },
   over: {
     titel: 'Über PlanB72',
@@ -427,7 +430,7 @@ const de: Teksten = {
   },
   privacy: {
     titel: 'Datenschutz',
-    punten: ['Kein Konto und keine Cookies.', 'Für anonyme Besucherstatistiken nutzen wir Nvivio (Monto Bleu BV, in der EU gehostet): ohne Cookies, ohne Speicherung von IP-Adressen und ohne Profile. Browser mit Global Privacy Control werden nicht gezählt.', 'Nur das Statistikskript von Nvivio kommt von einem anderen Server (nviv.io); ansonsten lädt die App nichts von außen. Ihr Standort, Notfallplan und Ihre Notizen bleiben auf Ihrem Gerät.', 'Bei einer Aktualisierung lädt die App nur eine kleine Übersichtsdatei, ohne Daten über Sie.', 'Links zu OpenStreetMap oder offiziellen Seiten verlassen PlanB72; dort gelten deren Regeln.'],
+    punten: ['Lesen geht ohne Konto und ohne Cookies.', 'Ein Konto gibt es nur für die Mitarbeit, unter einer eigenen Adresse ohne Statistikskript. Dort speichern wir ein Pseudonym, die Sprache, gegebenenfalls das Fachgebiet, den öffentlichen Schlüssel des Passkeys und die Beiträge. Keine E-Mail-Adresse und keine IP-Adresse. Ein Cookie dient nur dazu, angemeldet zu bleiben.', 'Nach dem Löschen eines Kontos steht bei den Beiträgen „gelöschtes Konto“. Die Geschichte der Texte bleibt erhalten, und veröffentlichte Änderungen stehen mit dem Pseudonym in der öffentlichen Git-Geschichte. Bittet eine prüfende Person Claude (Anthropic) um Hinweise, wird der Text des Vorschlags dorthin gesendet, ohne Namen.', 'Für anonyme Besucherstatistiken nutzen wir Nvivio (Monto Bleu BV, in der EU gehostet): ohne Cookies, ohne Speicherung von IP-Adressen und ohne Profile. Browser mit Global Privacy Control werden nicht gezählt.', 'Nur das Statistikskript von Nvivio kommt von einem anderen Server (nviv.io); ansonsten lädt die App nichts von außen. Ihr Standort, Notfallplan und Ihre Notizen bleiben auf Ihrem Gerät.', 'Bei einer Aktualisierung lädt die App nur eine kleine Übersichtsdatei, ohne Daten über Sie.', 'Links zu OpenStreetMap oder offiziellen Seiten verlassen PlanB72; dort gelten deren Regeln.'],
   },
   bronnen: {
     titel: 'Quellenregister',
@@ -514,6 +517,7 @@ const en: Teksten = {
     lead: 'You can contribute without a medical or technical background. PlanB72 writes no advice of its own; contributions concern sources, map data, translation and expert review.',
     begin: 'Learn more',
     manieren: [
+      ['Improve a text', 'Edit a text and name the source, no account needed. Reviewers read the proposal and an administrator decides. Every earlier version stays readable.', '/bijdragen/'],
       ['Improve the map', 'Add opening hours and access for car parks, underpasses, AEDs and drinking water points near you in OpenStreetMap.', 'https://www.openstreetmap.org'],
       ['Suggest a source', 'Know an official emergency brochure, dataset or page that is missing? Suggest it for the source register.', 'https://github.com/montobleu/planb72'],
       ['Review', 'Are you a healthcare worker, emergency planner or translator? Review texts before they are published.', '/en/nazicht/'],
@@ -541,7 +545,7 @@ const en: Teksten = {
       ['nagekeken', 'Reviewed by a specialist; name and date are shown on the page.'],
       ['officieel', 'Reproduced word for word with the permission of the source.'],
     ],
-    hoe: 'Every change is a proposal (pull request) in the public repository. An automated check verifies that every text has a source and sets the number of reviewers. Only after their approval does the change go into a package.',
+    hoe: 'Every change is a proposal, made on the Contribute page or as a pull request in the public repository. An automated check looks for a source and for changed figures, phone numbers and links, and sets the number of reviewers. The author never counts as one. An administrator accepts the text only after their approval. Advice from an AI can help but never counts as an approval. All versions and decisions are kept.',
   },
   over: {
     titel: 'About PlanB72',
@@ -574,7 +578,7 @@ const en: Teksten = {
   },
   privacy: {
     titel: 'Privacy',
-    punten: ['No account and no cookies.', 'For anonymous visitor statistics we use Nvivio (Monto Bleu BV, hosted in the EU): cookieless, no storage of IP addresses and no profiles. Browsers with Global Privacy Control are not counted.', 'Only the Nvivio statistics script comes from another server (nviv.io); otherwise the app loads nothing from outside. Your location, emergency plan and notes stay on your device.', 'When updating, the app only fetches a small overview file, without any data about you.', 'Links to OpenStreetMap or official sites leave PlanB72; their rules apply there.'],
+    punten: ['Reading needs no account and no cookies.', 'An account exists only for contributing, at a separate address without the statistics script. There we keep a pseudonym, language, field of expertise if given, the public key of the passkey and the contributions. No email address and no IP address. One cookie keeps you signed in, nothing else.', 'After an account is deleted, its contributions show "deleted user". The history of the texts is kept, and published changes carry the pseudonym in the public Git history. If a reviewer asks Claude (Anthropic) for advice, the text of the proposal is sent there, without a name.', 'For anonymous visitor statistics we use Nvivio (Monto Bleu BV, hosted in the EU): cookieless, no storage of IP addresses and no profiles. Browsers with Global Privacy Control are not counted.', 'Only the Nvivio statistics script comes from another server (nviv.io); otherwise the app loads nothing from outside. Your location, emergency plan and notes stay on your device.', 'When updating, the app only fetches a small overview file, without any data about you.', 'Links to OpenStreetMap or official sites leave PlanB72; their rules apply there.'],
   },
   bronnen: {
     titel: 'Source register',

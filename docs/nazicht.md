@@ -1,6 +1,6 @@
 # Nazicht van wijzigingen
 
-Elke wijziging aan PlanB72 is een pull request in de openbare repository. Niets wordt rechtstreeks op `main` gezet.
+Elke wijziging aan PlanB72 is een pull request in de openbare repository, of een voorstel via `/bijdragen/` op de website. Niets wordt rechtstreeks op `main` gezet.
 
 ## Hoeveel nalezers
 
@@ -32,6 +32,17 @@ De auteur van een wijziging telt nooit mee als nalezer.
    - pull request verplicht, minstens 1 goedkeuring, review van code owners verplicht;
    - verplichte controles: `inhoud` en `nazicht`;
    - geen rechtstreekse pushes, ook niet voor beheerders.
+
+## Voorstellen via de website
+
+Voor voorstellen onder `/bijdragen/` gelden dezelfde aantallen; de Worker telt ze (`site/worker/bijdragen/rechten.js`). Alleen teksten kunnen zo gewijzigd worden: scenario's, gidsen en eerste hulp, in vier talen.
+
+- De indiener telt nooit mee. Een goedkeuring geldt voor één versie van het voorstel en vervalt als het voorstel wijzigt.
+- Eerste hulp, gezondheid, water en nucleair vragen minstens één goedkeuring van een deskundige met een bevestigd vakgebied. Een vertaling vraagt een goedkeurder met die taal als vakgebied.
+- Daarna aanvaardt een beheerder. Advies van Claude telt nooit mee.
+- Aanvaarde teksten komen in git met `site/scripts/bijdragen-ophalen.mjs`, dat `controleer_inhoud.py` draait. Een aanvaarde tekst krijgt weer status `concept`, een nagekeken vertaling weer `na te lezen`.
+
+Zie [bijdragen.md](bijdragen.md).
 
 ## Statussen van een tekst
 
