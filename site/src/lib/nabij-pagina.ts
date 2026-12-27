@@ -1,5 +1,6 @@
 // Bediening van /app/nabij/. De logica zit in nabij-groep, nabij-p2p, nabij-signaal en nabij-berichten.
 // Alles wat van een ander toestel komt, gaat via textContent in de pagina, nooit als HTML.
+import { webAdres } from './schil';
 import { NABIJ } from '../i18n/tools/nabij';
 import { locale } from '../i18n/klant';
 import { isTaal } from '../i18n/talen';
@@ -237,7 +238,7 @@ export function startNabij() {
 
   function toonCode(code: string, soort: 'aanbod' | 'antwoord') {
     // Een link: wie hem met de gewone camera leest, komt op deze pagina uit, ook offline als PlanB72 bewaard is.
-    const link = `${location.origin}/app/nabij/#${code}`;
+    const link = `${webAdres()}/app/nabij/#${code}`;
     op('code-kop').textContent = soort === 'aanbod' ? t.direct.stap1 : t.direct.antwoord;
     op('code-uitleg').textContent = soort === 'aanbod' ? t.direct.stap1Uitleg : t.direct.antwoordUitleg;
     toonQr(op('code-qr'), link, t.direct.qr, 'L');

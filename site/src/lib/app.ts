@@ -1,6 +1,7 @@
 // Gedeelde logica voor alle app-pagina's. Alles blijft op het toestel.
 import { klant, locale } from '../i18n/klant';
 import { isTaal, type Taal } from '../i18n/talen';
+import { schil } from './schil';
 
 export function startApp() {
   registreerServiceWorker();
@@ -9,7 +10,8 @@ export function startApp() {
 }
 
 function registreerServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
+  // De iOS- en Android-app heeft alles al bij zich.
+  if (!('serviceWorker' in navigator) || schil()) return;
   // Niet in de ontwikkelserver: daar is er geen gebouwde sw.js.
   if (import.meta.env.DEV) return;
   navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch((e) => console.warn('Service worker niet geregistreerd', e));
@@ -50,6 +52,7 @@ export function bewaar(sleutel: string, waarde: unknown): boolean {
 
 /** Vraagt de browser om de opslag niet automatisch te wissen (belangrijk op iPhone). */
 export async function vraagBlijvendeOpslag(): Promise<boolean> {
+  if (schil()) return true;
   try {
     if (navigator.storage?.persisted && (await navigator.storage.persisted())) return true;
     return (await navigator.storage?.persist?.()) ?? false;

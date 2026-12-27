@@ -7,9 +7,10 @@
 // protocol 404 en gebruikt MapLibre de tegel van het zoomniveau erboven.
 
 import * as maplibregl from 'maplibre-gl';
-import { PMTiles, FileSource } from 'pmtiles';
+import type { PMTiles } from 'pmtiles';
 import mlcontour from 'maplibre-contour';
-import type { Kaartpakket } from './kaarten';
+import type { Kaartpakket, OpToestel } from './kaarten';
+import { openPmtiles } from './pmtiles-bron';
 import { beeldLagen } from './kaartstijl';
 import { bereik, hoogteIn, kiesInterval, kleurstops, tegelVan, zoekHoger, type Hoogtetegel } from './hoogte';
 
@@ -27,10 +28,10 @@ const abort = (e: unknown) => (e as Error)?.name === 'AbortError';
 class Bronnen {
   private lijst: Bron[] = [];
   readonly maxzoom: number;
-  constructor(pakketten: Kaartpakket[], lokaal: Map<string, File | 'cache'>, soort: Soort) {
+  constructor(pakketten: Kaartpakket[], lokaal: Map<string, OpToestel>, soort: Soort) {
     for (const p of pakketten.filter((x) => x.groep === soort)) {
       const f = lokaal.get(p.id);
-      const pm = f instanceof File ? new PMTiles(new FileSource(f)) : new PMTiles(`${location.origin}${p.pad}`);
+      const pm = openPmtiles(p, f);
       this.lijst.push({ p, pm, lokaal: f !== undefined, weg: 0 });
     }
     this.lijst.sort((a, b) => Number(b.lokaal) - Number(a.lokaal) || b.p.maxzoom - a.p.maxzoom);
@@ -75,7 +76,7 @@ class Bronnen {
 
 type Opties = {
   pakketten: Kaartpakket[];
-  lokaal: Map<string, File | 'cache'>;
+  lokaal: Map<string, OpToestel>;
   /** Id's van de vectorbronnen van de basiskaart (lib/kaartbron.ts). */
   aanwezig: Set<string>;
   taal: string;

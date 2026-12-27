@@ -2,7 +2,8 @@
 // Hier staat wat niet aan de pagina of een worker hangt. Zie docs/bibliotheek.md.
 import catalogus from '../../../data/bibliotheek.json' with { type: 'json' };
 import type { Taal } from '../i18n/talen';
-import { opSchijf, schijfDeel, type SchijfDeel } from './schijf.ts';
+import { appDeel, opSchijf, schijfDeel, type SchijfDeel } from './schijf.ts';
+import { schil } from './schil.ts';
 
 export type Versie = { bestand: string; bytes: number; sha256: string };
 export type Soort =
@@ -73,22 +74,37 @@ async function opSchijfStaan(): Promise<Staat[]> {
   return uit;
 }
 
+/** In de iOS- en Android-app: volledige en halve naslagwerken in de opslag van de app. */
+async function inAppStaan(): Promise<Staat[]> {
+  const uit: Staat[] = [];
+  for (const [pad, { bytes, binnen }] of (await schil()?.lijst()) ?? []) {
+    const bestand = /^zim\/([^/]+\.zim)$/.exec(pad)?.[1];
+    const p = bestand && PAKKETTEN.find((x) => x.bestand === bestand || x.vorige?.bestand === bestand);
+    if (!bestand || !p) continue;
+    const v = p.bestand === bestand ? p : p.vorige!;
+    uit.push({ id: opslagId(v), pakket: p.id, bestand, bytes, sha256: v.sha256, klaar: binnen === bytes, gezet: '', binnen });
+  }
+  return uit;
+}
+
 /** Alles wat (geheel of gedeeltelijk) op dit toestel staat. */
 export async function opToestel(): Promise<Staat[]> {
-  const uit: Staat[] = await opSchijfStaan();
+  const uit: Staat[] = [...await opSchijfStaan(), ...await inAppStaan()];
+  const nieuwsteEerst = (l: Staat[]) => l.sort((a, b) => b.id.localeCompare(a.id));
   const map = await opslagMap();
-  if (!map) return uit;
+  if (!map) return nieuwsteEerst(uit);
   for await (const naam of (map as any).keys() as AsyncIterable<string>) {
     if (!naam.endsWith('.json')) continue;
     const s = await leesStaat(map, naam.slice(0, -5));
     if (s) uit.push(s);
   }
-  // Nieuwste versie eerst.
-  return uit.sort((a, b) => b.id.localeCompare(a.id));
+  return nieuwsteEerst(uit);
 }
 
 export async function bestandVan(id: string): Promise<File | SchijfDeel | null> {
   if (!naamGoed.test(id)) return null;
+  const inApp = (await schil()?.lijst())?.get(`zim/${id}.zim`);
+  if (inApp) return inApp.binnen === inApp.bytes ? appDeel(`zim/${id}.zim`, inApp.bytes) : null;
   const bytes = (await opSchijf())?.get(`zim/${id}.zim`);
   if (bytes) return schijfDeel(`zim/${id}.zim`, bytes);
   const map = await opslagMap();
@@ -97,6 +113,7 @@ export async function bestandVan(id: string): Promise<File | SchijfDeel | null> 
 }
 
 export async function verwijder(id: string) {
+  if (naamGoed.test(id)) await schil()?.weg(`zim/${id}.zim`);
   const map = await opslagMap();
   if (!map || !naamGoed.test(id)) return;
   // Eerst het grote bestand: mislukt dat (nog open in een ander tabblad), dan blijft het in de lijst staan.
@@ -106,6 +123,8 @@ export async function verwijder(id: string) {
 
 export async function vrijeRuimte(): Promise<number | null> {
   try {
+    const app = schil();
+    if (app) return (await app.ruimte()).vrij;
     const { quota, usage } = await navigator.storage.estimate();
     return quota === undefined || usage === undefined ? null : Math.max(0, quota - usage);
   } catch {

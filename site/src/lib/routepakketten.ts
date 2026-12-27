@@ -3,7 +3,8 @@
 
 import { bewaarBestand, opfsMap } from './kaarten';
 import { pakketTekst } from '../i18n/klant';
-import { opSchijf, schijfDeel, type SchijfDeel } from './schijf';
+import { appDeel, opSchijf, schijfDeel, type SchijfDeel } from './schijf';
+import { inSchil, onderData, schil } from './schil';
 
 export type Routepakket = {
   id: string;
@@ -42,6 +43,14 @@ export async function routeOverzicht(): Promise<Routepakket[]> {
 /** Routepakketten op dit toestel, met het bestand (OPFS, cache of naast de site op schijf). */
 export async function routesOpToestel(): Promise<Map<string, Blob | SchijfDeel>> {
   const uit = new Map<string, Blob | SchijfDeel>();
+  const inApp = await inSchil();
+  if (inApp) {
+    for (const [pad, bytes] of inApp) {
+      const id = /^route\/([^/]+)\.pb72r$/.exec(pad)?.[1];
+      if (id) uit.set(id, appDeel(pad, bytes));
+    }
+    return uit;
+  }
   const map = await opfsMap(MAP);
   if (map) {
     for await (const [n, handle] of (map as any).entries() as AsyncIterable<[string, FileSystemHandle]>) {
@@ -73,6 +82,8 @@ export function downloadRoute(p: Routepakket, voortgang: (f: number) => void, si
 }
 
 export async function verwijderRoute(p: Pick<Routepakket, 'id' | 'pad'>) {
+  const app = schil();
+  if (app) return app.weg(onderData(p.pad));
   const map = await opfsMap(MAP);
   try { await map?.removeEntry(naam(p.id)); } catch {}
   try { await map?.removeEntry(`${p.id}.deel`); } catch {}
