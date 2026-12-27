@@ -7,12 +7,19 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
+import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
+import android.os.Bundle;
+import android.os.CancellationSignal;
+import android.os.ParcelFileDescriptor;
+import android.print.PageRange;
 import android.print.PrintAttributes;
+import android.print.PrintDocumentAdapter;
 import android.print.PrintManager;
 import android.util.Base64;
 import android.view.WindowManager;
+import android.webkit.WebView;
 import androidx.activity.result.ActivityResult;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
@@ -282,9 +289,44 @@ public class PlanB72Plugin extends Plugin {
                 return;
             }
             // De opmaak voor papier van de pagina zelf (@media print).
-            p.print(naam, getBridge().getWebView().createPrintDocumentAdapter(naam), new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build());
+            PrintAttributes blad = new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build();
+            p.print(naam, new OpWit(getBridge().getWebView(), naam), blad);
             call.resolve();
         });
+    }
+
+    /** De marges van het blad krijgen de achtergrond van de WebView; die is donker. Wit zolang er afgedrukt wordt. */
+    private static final class OpWit extends PrintDocumentAdapter {
+
+        private final WebView web;
+        private final PrintDocumentAdapter echt;
+
+        OpWit(WebView web, String naam) {
+            this.web = web;
+            echt = web.createPrintDocumentAdapter(naam);
+        }
+
+        @Override
+        public void onStart() {
+            web.setBackgroundColor(Color.WHITE);
+            echt.onStart();
+        }
+
+        @Override
+        public void onLayout(PrintAttributes oud, PrintAttributes nieuw, CancellationSignal stop, LayoutResultCallback klaar, Bundle extra) {
+            echt.onLayout(oud, nieuw, stop, klaar, extra);
+        }
+
+        @Override
+        public void onWrite(PageRange[] bladen, ParcelFileDescriptor doel, CancellationSignal stop, WriteResultCallback klaar) {
+            echt.onWrite(bladen, doel, stop, klaar);
+        }
+
+        @Override
+        public void onFinish() {
+            echt.onFinish();
+            web.setBackgroundColor(ContextCompat.getColor(web.getContext(), R.color.achtergrond));
+        }
     }
 
     @PluginMethod

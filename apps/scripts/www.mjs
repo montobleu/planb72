@@ -50,11 +50,15 @@ export function pagina(html, web, inApp) {
   return eerste;
 }
 
-/** Het beleid van de website (public/_headers), zonder de statistiekserver. De apps laden niets van buiten. */
+/**
+ * Het beleid van de website (public/_headers), zonder de statistiekserver: de apps laden niets van buiten.
+ * De schil leest wel bestanden die de pagina zelf maakt (blob:), om ze te bewaren.
+ */
 export function beleid(headers) {
   const csp = /Content-Security-Policy: (.*)/.exec(headers)?.[1];
   if (!csp) throw new Error('Geen Content-Security-Policy in _headers');
-  return csp.replaceAll(' https://nviv.io', '').trim();
+  if (!csp.includes("connect-src 'self'")) throw new Error('Geen connect-src in het beleid');
+  return csp.replaceAll(' https://nviv.io', '').replace("connect-src 'self'", "connect-src 'self' blob: data:").trim();
 }
 
 const START = `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="color-scheme" content="dark"><title>PlanB72</title>

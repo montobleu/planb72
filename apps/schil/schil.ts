@@ -101,6 +101,7 @@ async function legUit(wat: Recht) {
     const h = document.createElement('h2');
     h.textContent = kop;
     h.id = 'schil-kop';
+    h.style.marginBlock = '0 8px';
     const p = document.createElement('p');
     p.textContent = uitleg;
     const form = document.createElement('form');
@@ -182,6 +183,12 @@ if (!ios && 'RTCPeerConnection' in globalThis) {
 // ---------- Afdrukken, delen en bestanden bewaren ----------
 
 window.print = () => { void app.drukaf({ naam: document.title }); };
+if (!ios) {
+  // Android drukt anders tot aan de rand van het blad.
+  const s = document.createElement('style');
+  s.textContent = '@page { margin: 13mm }';
+  document.documentElement.append(s);
+}
 
 const base64 = (b: Blob) => new Promise<string>((ok, mis) => {
   const l = new FileReader();
@@ -202,17 +209,25 @@ Object.defineProperty(navigator, 'share', {
 Object.defineProperty(navigator, 'canShare', { configurable: true, value: () => true });
 
 // Een WebView slaat <a download> niet op. Op iOS biedt het deelvenster "Bewaar in Bestanden"; Android vraagt waar.
+const zelfGemaakt = (a: HTMLAnchorElement) => /^(blob|data):/.test(a.href);
+async function bewaarLink(a: HTMLAnchorElement) {
+  const b = await (await fetch(a.href)).blob();
+  const bestand = await alsBestand(a.download || `planb72.${b.type.split('/')[1] ?? 'bin'}`, b);
+  if (ios) await app.deel({ bestanden: [bestand] });
+  else await app.bewaar(bestand);
+}
 addEventListener('click', (e) => {
   const a = (e.composedPath() as Element[]).find((x) => x instanceof HTMLAnchorElement) as HTMLAnchorElement | undefined;
-  if (!a || !/^(blob|data):/.test(a.href)) return;
+  if (!a || !zelfGemaakt(a)) return;
   e.preventDefault();
-  void (async () => {
-    const b = await (await fetch(a.href)).blob();
-    const bestand = await alsBestand(a.download || `planb72.${b.type.split('/')[1] ?? 'bin'}`, b);
-    if (ios) await app.deel({ bestanden: [bestand] });
-    else await app.bewaar(bestand);
-  })();
+  void bewaarLink(a);
 }, true);
+// Een link die niet in de pagina staat, geeft zijn klik niet door aan het venster.
+const klik = HTMLElement.prototype.click;
+HTMLAnchorElement.prototype.click = function () {
+  if (!this.isConnected && zelfGemaakt(this)) void bewaarLink(this);
+  else klik.call(this);
+};
 
 // ---------- Scherm aanhouden ----------
 
