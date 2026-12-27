@@ -5,7 +5,7 @@ type Tekst = { locatie: [string, string]; camera: [string, string]; verder: stri
 
 export const TEKSTEN: Record<Taal, Tekst> = {
   nl: {
-    locatie: ['Uw locatie gebruiken', 'PlanB72 gebruikt uw locatie om u op de kaart te tonen en om afstanden, richtingen en routes te berekenen. Uw locatie blijft op dit toestel. U kunt ook zonder verder: kies dan zelf een plaats.'],
+    locatie: ['Je locatie gebruiken', 'PlanB72 gebruikt je locatie om je op de kaart te tonen en om afstanden, richtingen en routes te berekenen. Je locatie blijft op dit toestel. Je kunt ook zonder verder: kies dan zelf een plaats.'],
     camera: ['De camera gebruiken', 'PlanB72 gebruikt de camera om een QR-code te lezen of om de lamp van dit toestel te laten knipperen. Er worden geen beelden bewaard of verstuurd.'],
     verder: 'Verder',
   },

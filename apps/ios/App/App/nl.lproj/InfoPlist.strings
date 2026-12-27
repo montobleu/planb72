@@ -1,4 +1,4 @@
 /* Uitleg bij de vraag om toestemming. Locatie en camera: zelfde strekking als apps/schil/teksten.ts. */
-"NSLocationWhenInUseUsageDescription" = "PlanB72 toont met uw locatie waar u bent op de kaart en berekent afstanden, richtingen en routes. Uw locatie blijft op dit toestel. Zonder toestemming kiest u zelf een plaats.";
+"NSLocationWhenInUseUsageDescription" = "PlanB72 toont met je locatie waar je bent op de kaart en berekent afstanden, richtingen en routes. Je locatie blijft op dit toestel. Zonder toestemming kies je zelf een plaats.";
 "NSCameraUsageDescription" = "PlanB72 gebruikt de camera om een QR-code te lezen of om de lamp van dit toestel te laten knipperen. Er worden geen beelden bewaard of verstuurd.";
-"NSLocalNetworkUsageDescription" = "PlanB72 zoekt toestellen op hetzelfde netwerk om berichten en bestanden rechtstreeks uit te wisselen, zonder internet. Alleen als u ‘Nabij’ gebruikt.";
+"NSLocalNetworkUsageDescription" = "PlanB72 zoekt toestellen op hetzelfde netwerk om berichten en bestanden rechtstreeks uit te wisselen, zonder internet. Alleen als je ‘Nabij’ gebruikt.";
