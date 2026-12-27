@@ -1,0 +1,81 @@
+---
+// Layout van /bijdragen/. Zoals Beheer.astro los van de site en de app: niet geïndexeerd, geen
+// statistiek, geen service worker, alleen scripts van eigen origine (strikte Content-Security-Policy).
+// De scripts staan in public/bijdragen/, zodat ze niet in de kern van de offline app komen.
+import { pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import ThemaKnop from '../components/ThemaKnop.astro';
+import { TALEN, TAALNAMEN, pad as taalPad, type Taal } from '../i18n/talen';
+interface Props { taal: Taal; naam: string; titel: string; pad: string }
+const { taal, naam, titel, pad } = Astro.props;
+// De woordenlijst staat in public/ omdat de browser ze ook leest.
+const { vertaler } = await import(/* @vite-ignore */ pathToFileURL(resolve('public/bijdragen/woorden.js')).href);
+const t = vertaler(taal);
+const beheer = naam === 'beheer';
+const link = (p: string) => taalPad(taal, `/bijdragen/${p}`);
+const nav: [string, string, string[]][] = [
+  ['nav_start', '', ['start']], ['nav_teksten', 'teksten/', ['teksten', 'bewerken', 'geschiedenis']],
+  ['nav_voorstellen', 'voorstellen/', ['voorstellen', 'voorstel']], ['nav_rangen', 'rangen/', ['rangen']], ['nav_dank', 'dank/', ['dank']],
+];
+---
+<!doctype html>
+<html lang={taal}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <script is:inline src="/beheer/thema.js"></script>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#131415" />
+  <title>{t(titel)} · {t('merk')} · PlanB72</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/beheer/beheer.css" />
+  <link rel="stylesheet" href="/bijdragen/bijdragen.css" />
+  <script is:inline type="module" src="/bijdragen/app.js"></script>
+</head>
+<body class="beheer bijdragen" data-pagina={naam}>
+  <a class="naar-inhoud" href="#inhoud">{t('naar_inhoud')}</a>
+  <header class="kop">
+    <div class="wrap">
+      <a class="logo" href={link('')}><Logo /> PlanB72 <span class="beheer-merk">{t('merk')}</span></a>
+      <nav aria-label={t('menu')}>
+        {nav.map(([sleutel, p, bij]) => <a href={link(p)} aria-current={bij.includes(naam) ? 'page' : undefined}>{t(sleutel)}</a>)}
+        <a href="/bijdragen/beheer/" data-beheerlink hidden aria-current={beheer ? 'page' : undefined}>{t('nav_beheer')}</a>
+      </nav>
+      <div class="rechts">
+        <a class="wie" href={link('aanmelden/')} data-wie>{t('aanmelden')}</a>
+        <ThemaKnop taal={taal} />
+      </div>
+    </div>
+  </header>
+  <main id="inhoud" class="wrap beheer-main">
+    <h1 data-titel tabindex="-1">{t(titel)}</h1>
+    <div class="melding" data-status role="status" aria-live="polite" hidden></div>
+    <div data-doel aria-busy="true"><p class="dempen">{t('laden')}</p></div>
+    <noscript><p class="melding gevaar">{t('geen_script')}</p></noscript>
+  </main>
+  <footer class="bijdragen-voet">
+    <div class="wrap">
+      <a href="/" data-site hidden>{t('nav_site')}</a>
+      {!beheer && (
+        <nav aria-label={t('talen')}>
+          {TALEN.map((x) => <a href={taalPad(x, `/bijdragen/${pad ? pad + '/' : ''}`)} hreflang={x} lang={x} data-taal={x} aria-current={x === taal ? 'true' : undefined}>{TAALNAMEN[x]}</a>)}
+        </nav>
+      )}
+    </div>
+  </footer>
+  <dialog id="venster" aria-labelledby="venster-titel">
+    <form method="dialog" novalidate>
+      <h2 id="venster-titel"></h2>
+      <div data-venster></div>
+      <p class="foutregel" data-venster-fout role="alert" hidden></p>
+      <div class="knoppen">
+        <button class="knop" value="" data-venster-nee>{t('annuleren')}</button>
+        <button class="knop hoofd" value="ja" data-venster-ja>{t('bevestigen')}</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

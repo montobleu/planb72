@@ -3,7 +3,7 @@
 // daar horen geen aangemelde sessies. Zie docs/bijdragen.md.
 //
 // Bindings: BIJDRAGEN (D1), BIJDRAGEN_REM (Rate Limiting, optioneel), ASSETS.
-// Variabelen: BIJDRAGEN_RP_ID (optioneel). Secret: ANTHROPIC_API_KEY (optioneel).
+// Variabelen: SITE_URL (publieke site), BIJDRAGEN_RP_ID (optioneel). Secret: ANTHROPIC_API_KEY (optioneel).
 import { Fout, eis, een, instellingen } from './db.js';
 import * as acc from './account.js';
 import * as vst from './voorstellen.js';
@@ -72,12 +72,12 @@ const ikVoorScherm = (ik) => ik && {
   mag: Object.keys(RECHTEN).filter((r) => mag(ik, r)),
 };
 
-async function status(env, ik) {
+async function status(env, ik, url) {
   const inst = await instellingen(env);
   const n = ik ? await een(env, 'SELECT COUNT(*) AS n FROM berichten WHERE gebruiker = ? AND gelezen = 0', ik.id) : { n: 0 };
   return {
     ik: ikVoorScherm(ik), ongelezen: n.n, registratie: Boolean(inst.registratie_open), naamloos: Boolean(inst.naamloos_aan),
-    rangen: RANGEN, vakgebieden: VAKGEBIEDEN, ervaren: { aantal: inst.ervaren_aantal, dagen: inst.ervaren_dagen },
+    site: env.SITE_URL || null, rpId: acc.rpId(env, url), rangen: RANGEN, vakgebieden: VAKGEBIEDEN, ervaren: { aantal: inst.ervaren_aantal, dagen: inst.ervaren_dagen },
   };
 }
 
@@ -115,7 +115,7 @@ async function api(request, env, ctx, url) {
 
   if (lezen) {
     switch (id ? `${wat}/*` : wat) {
-      case 'status': return json(await status(env, ik));
+      case 'status': return json(await status(env, ik, url));
       case 'teksten': return json(await vst.teksten(env));
       case 'tekst': return json(await vst.tekst(env, q.get('id')));
       case 'geschiedenis': return json(await vst.geschiedenis(env, q.get('id')));
