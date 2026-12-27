@@ -27167,5 +27167,110 @@
     "gebruikt_in": [
       "landinfo"
     ]
+  },
+  {
+    "id": "ru-gov",
+    "naam": "GOV.UK: Russia, getting help",
+    "eigenaar": "UK government",
+    "url": "https://www.gov.uk/foreign-travel-advice/russia/getting-help",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "Open Government Licence v3.0",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-num",
+    "naam": "Вызов экстренных служб",
+    "eigenaar": "МЧС России (Санкт-Петербург)",
+    "url": "https://78.mchs.gov.ru/deyatelnost/propaganda/propaganda-sredi-naseleniya/polezno-znat/vyzov-ekstrennyh-sluzhb",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-kind",
+    "naam": "Всероссийский детский телефон доверия",
+    "eigenaar": "Уполномоченный при Президенте РФ по правам ребенка",
+    "url": "https://deti.gov.ru/Press-Centr/region-news/22348",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-act",
+    "naam": "Памятка о действиях населения при получении сигналов",
+    "eigenaar": "МЧС России (Тульская область)",
+    "url": "https://71.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/vnimanie-vsem-deystviya-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-o-chs/pamyatka-o-deystviyah-naseleniya-pri-poluchenii-signalov-i-ekstrennoy-informacii-ob-ugroze-vozniknoveniya-ili-vozniknovenii-chrezvychaynyh-situaciy",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-sig",
+    "naam": "Сигнал «Внимание всем!»",
+    "eigenaar": "МЧС России (Псковская область)",
+    "url": "https://60.mchs.gov.ru/deyatelnost/poleznaya-informaciya/rekomendacii-naseleniyu/signal-vnimanie-vsem",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-home",
+    "naam": "МЧС России: официальный сайт",
+    "eigenaar": "МЧС России",
+    "url": "https://mchs.gov.ru/",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ru-rad",
+    "naam": "Памятка при сигнале о радиационной опасности",
+    "eigenaar": "МЧС России (Камчатский край)",
+    "url": "https://41.mchs.gov.ru/deyatelnost/poleznaya-informaciya/dopolnitelnye-stranicy/staticheskie-stranicy/kompleksnaya-sistema-ekstrennogo-opoveshcheniya-naseleniya/prakticheskie-meropriyatiya/pamyatki-po-deystviyam-naseleniya/pamyatka-po-deystviyam-naseleniya-pri-poluchenii-signala-ekstrennogo-opoveshcheniya-o-radiacionnoy-opasnosti",
+    "land": "RU",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
   }
 ]

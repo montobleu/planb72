@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Tous les secours",
+      "101": "Pompiers",
+      "102": "Police",
+      "103": "Ambulance",
+      "104": "Urgence gaz (fuite)",
+      "8-800-2000-122": "Ligne d’aide aux enfants, gratuite, jour et nuit (mobile aussi 124)"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Après le signal « Attention à tous ! », la radio et la télévision annoncent la situation et la conduite à tenir. Le message est répété.",
+        "voorbereiden": "Gardez une radio à piles."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirènes : « Внимание всем! »",
+        "soort": "signal",
+        "wat": "Sirènes, klaxons ou véhicules à haut-parleurs signifient « Attention à tous ! » : allumez aussitôt la radio ou la télévision. Les systèmes locaux sont contrôlés chaque mois et chaque trimestre.",
+        "voorbereiden": "Retenez : sirène = allumer radio ou télé."
+      },
+      "App van МЧС России": {
+        "naam": "Application du МЧС России",
+        "soort": "application",
+        "wat": "Application mobile officielle du ministère des Situations d’urgence, pour iPhone et Android.",
+        "voorbereiden": "Installez-la à l’avance via les liens sur mchs.gov.ru."
+      },
+      "mchs.gov.ru": {
+        "soort": "site officiel",
+        "wat": "Site du ministère des Situations d’urgence, avec des pages régionales.",
+        "voorbereiden": "Cherchez la page de votre région et gardez les conseils hors ligne."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez en protégeant le nez et la bouche ; retirez vêtements extérieurs et chaussures et douchez-vous. Fermez fenêtres et portes, bouchez aérations et fentes. Ne prenez de l’iode que selon les consignes des médias. Évacuez si les autorités le demandent.",
+      "opmerking": "Uniquement les centrales et réacteurs de recherche de la partie européenne (plus Beloïarsk dans l’Oural) et la centrale finlandaise de Loviisa. Les zones par centrale ne sont pas reprises.",
+      "coordinaten_status": "d’après Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactoren": "Réacteurs de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "Au signal, suivez la radio ou la télévision. En cas de danger extérieur : restez à l’intérieur, fermez fenêtres, portes et aérations et bouchez les fentes. En cas d’évacuation, emportez documents, argent, nourriture et eau potable. Demandez à l’avance à la protection civile locale comment vous serez alerté et où vous abriter."
+    },
+    "voorraad": {
+      "water_bron": "En cas d’évacuation, emportez si possible nourriture et eau pour 24 heures ; aucune quantité en litres n’est indiquée",
+      "water_status": "conseil du ministère pour le sac d’évacuation"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Alle Rettungsdienste",
+      "101": "Feuerwehr",
+      "102": "Polizei",
+      "103": "Rettungsdienst",
+      "104": "Gasnotdienst (Gasleck)",
+      "8-800-2000-122": "Kindertelefon, kostenlos, Tag und Nacht (mobil auch 124)"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Nach dem Signal „Achtung an alle!“ sagen Radio und Fernsehen, was los ist und was zu tun ist. Die Meldung wird wiederholt.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirenen: „Внимание всем!“",
+        "soort": "Signal",
+        "wat": "Sirenen, Hupen oder Lautsprecherwagen bedeuten „Achtung an alle!“: sofort Radio oder Fernseher einschalten. Lokale Anlagen werden monatlich und vierteljährlich geprüft.",
+        "voorbereiden": "Merken: Sirene heißt Radio oder TV an."
+      },
+      "App van МЧС России": {
+        "naam": "App des МЧС России",
+        "soort": "App",
+        "wat": "Offizielle Handy-App des Ministeriums für Notfälle, für iPhone und Android.",
+        "voorbereiden": "Vorab installieren, über die Links auf mchs.gov.ru."
+      },
+      "mchs.gov.ru": {
+        "soort": "offizielle Website",
+        "wat": "Website des Ministeriums für Notfälle, mit Regionalseiten.",
+        "voorbereiden": "Suchen Sie die Seite Ihrer Region und speichern Sie die Tipps offline."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie hinein, Mund und Nase schützen; Oberkleidung und Schuhe ausziehen und duschen. Fenster und Türen schließen, Lüftung und Ritzen abdichten. Jod nur nach Anweisung in den Medien nehmen. Evakuieren, wenn die Behörden es sagen.",
+      "opmerking": "Nur Kernkraftwerke und Forschungsreaktoren im europäischen Teil (plus Belojarsk im Ural) und das finnische Kraftwerk Loviisa. Zonen je Kraftwerk sind nicht angegeben.",
+      "coordinaten_status": "aus Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactoren": "Forschungsreaktoren"
+      }
+    },
+    "schuilen": {
+      "advies": "Beim Signal Radio oder Fernsehen verfolgen. Bei Gefahr von außen: drinnen bleiben, Fenster, Türen und Lüftung schließen und Ritzen abdichten. Bei Evakuierung Dokumente, Geld, Essen und Trinkwasser mitnehmen. Fragen Sie vorab beim örtlichen Zivilschutz, wie gewarnt wird und wo Schutz ist."
+    },
+    "voorraad": {
+      "water_bron": "Bei Evakuierung möglichst Essen und Trinkwasser für 24 Stunden mitnehmen; eine Menge in Litern wird nicht genannt",
+      "water_status": "Rat des Ministeriums für das Fluchtgepäck"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "All emergency services",
+      "101": "Fire brigade",
+      "102": "Police",
+      "103": "Ambulance",
+      "104": "Gas emergency (leak)",
+      "8-800-2000-122": "Child helpline, free, day and night (mobile also 124)"
+    },
+    "kanalen": {
+      "Radio en tv": {
+        "naam": "Radio and TV",
+        "soort": "radio and TV",
+        "wat": "After the “Attention all!” signal, radio and TV say what is happening and what to do. The message is repeated.",
+        "voorbereiden": "Keep a battery radio ready."
+      },
+      "Sirenes: «Внимание всем!»": {
+        "naam": "Sirens: “Внимание всем!”",
+        "soort": "signal",
+        "wat": "Sirens, horns or loudspeaker vehicles mean “Attention all!”: switch on radio or TV at once. Local systems are checked monthly and quarterly.",
+        "voorbereiden": "Remember: siren means radio or TV on."
+      },
+      "App van МЧС России": {
+        "naam": "МЧС России app",
+        "soort": "app",
+        "wat": "Official mobile app of the emergencies ministry, for iPhone and Android.",
+        "voorbereiden": "Install it beforehand, via the links on mchs.gov.ru."
+      },
+      "mchs.gov.ru": {
+        "soort": "official website",
+        "wat": "Website of the emergencies ministry, with regional pages.",
+        "voorbereiden": "Find your region’s page and save the advice offline."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get indoors, protecting nose and mouth; remove outer clothes and shoes and shower. Close windows and doors, seal vents and gaps. Take iodine only as instructed in the media. Evacuate when the authorities say so.",
+      "opmerking": "Only nuclear plants and research reactors in the European part (plus Beloyarsk in the Urals) and the Finnish Loviisa plant. Zones per plant are not listed.",
+      "coordinaten_status": "from Wikipedia (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactoren": "Research reactors"
+      }
+    },
+    "schuilen": {
+      "advies": "On the signal, follow radio or TV. With a danger outside: stay in, close windows, doors and vents and seal gaps. When evacuating, take documents, money, food and drinking water. Ask the local civil defence beforehand how you will be warned and where to shelter."
+    },
+    "voorraad": {
+      "water_bron": "When evacuating, take food and water for 24 hours if possible; no amount in litres is given",
+      "water_status": "ministry advice for the grab bag"
+    }
+  }
+}
