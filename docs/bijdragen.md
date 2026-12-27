@@ -64,7 +64,7 @@ Wat dit niet oplost: iemand kan zonder account een voorstel indienen en het daar
 
 ## Instellen, stap voor stap
 
-Doe dit in deze volgorde. De blok `d1_databases` staat uitgecommentarieerd in `site/wrangler.jsonc`: met een onbestaande databank mislukt elke uitrol. Tot dan meldt `/bijdragen/` dat het nog niet ingesteld is.
+**Stand op 27 december 2026:** stap 1 tot 4 zijn gedaan: de databank `planb72-bijdragen` bestaat (opslag in de EU), de tabellen staan erin en de geschiedenis uit git is ingelezen. Stap 5 en 7 tot 9 zijn aan de eigenaar. Zet je alles opnieuw op, doe het dan in deze volgorde; met een onbestaand `database_id` in `site/wrangler.jsonc` mislukt elke uitrol.
 
 **Kies eerst de definitieve hostnaam.** Passkeys zijn aan de hostnaam gebonden. Verhuist de Worker later van `planb72-beheer.bram-664.workers.dev` naar bijvoorbeeld `beheer.planb72.org`, dan werken bestaande passkeys niet meer: iedereen moet zich dan één keer met een herstelcode aanmelden en een nieuwe passkey maken. Pas bij een andere hostnaam `BEHEER_URL` aan. `SITE_URL` (bij `env.beheer`) is het adres van de publieke site.
 
@@ -76,7 +76,7 @@ Alle commando's in `site/`, na `npm ci`:
    npx wrangler d1 create planb72-bijdragen --jurisdiction eu --env beheer
    ```
 
-2. Zet het getoonde `database_id` in `site/wrangler.jsonc` onder `env.beheer` en haal de commentaartekens weg. Dit nummer is geen geheim.
+2. Zet het getoonde `database_id` in `site/wrangler.jsonc` onder `env.beheer` (`d1_databases`). Dit nummer is geen geheim.
 
 3. Maak de tabellen:
 

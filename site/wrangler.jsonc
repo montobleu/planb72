@@ -35,17 +35,13 @@
         "run_worker_first": true
       },
       "vars": { "BEHEER_APART": "1", "BEHEER_REPO": "montobleu/planb72", "BEHEER_SCOPE": "public_repo", "SITE_URL": "https://planb72.bram-664.workers.dev" },
-      // Bijdragen (docs/bijdragen.md): uitgecommentarieerd tot de databank bestaat, want met een
-      // onbestaand database_id mislukt elke deploy. Tot dan meldt /bijdragen/ "nog niet ingesteld".
-      //   1. npx wrangler d1 create planb72-bijdragen --jurisdiction eu --env beheer
-      //   2. zet het getoonde database_id hieronder en haal de commentaartekens weg
-      //   3. npx wrangler d1 migrations apply BIJDRAGEN --remote --env beheer
-      // "d1_databases": [{
-      //   "binding": "BIJDRAGEN",
-      //   "database_name": "planb72-bijdragen",
-      //   "database_id": "<HIER HET DATABASE_ID>",
-      //   "migrations_dir": "migraties"
-      // }],
+      // Bijdragen (docs/bijdragen.md): databank met opslag in de EU. Het nummer is geen geheim.
+      "d1_databases": [{
+        "binding": "BIJDRAGEN",
+        "database_name": "planb72-bijdragen",
+        "database_id": "5ba734e0-11c7-42db-8ba1-0c20784c8be1",
+        "migrations_dir": "migraties"
+      }],
       // Rem per minuut en per bezoeker op schrijven; bewaart niets in de databank.
       "ratelimits": [{ "name": "BIJDRAGEN_REM", "namespace_id": "7201", "simple": { "limit": 20, "period": 60 } }],
       "workers_dev": true,

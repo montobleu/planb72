@@ -1,5 +1,7 @@
 {
   "land": "HU",
+  "opgehaald": "2026-12-27",
+  "bron": "© OpenStreetMap-bijdragers, ODbL",
   "lagen": {
     "nucleair": {
       "naam": "Nucleaire sites en zones",
@@ -7,6 +9,109 @@
       "zones": 0,
       "bytes": 1302,
       "bron": "data/landen/hu.json"
+    },
+    "ziekenhuizen": {
+      "naam": "Ziekenhuizen",
+      "aantal": 345,
+      "bytes": 76104
+    },
+    "medisch": {
+      "naam": "Medische posten",
+      "aantal": 2670,
+      "bytes": 599482
+    },
+    "politie": {
+      "naam": "Politie",
+      "aantal": 632,
+      "bytes": 128242
+    },
+    "brandweer": {
+      "naam": "Brandweer",
+      "aantal": 361,
+      "bytes": 75592
+    },
+    "apotheken": {
+      "naam": "Apotheken",
+      "aantal": 2304,
+      "bytes": 532538
+    },
+    "aed": {
+      "naam": "AED's",
+      "aantal": 345,
+      "bytes": 60081
+    },
+    "drinkwater": {
+      "naam": "Drinkwater",
+      "aantal": 15393,
+      "bytes": 2611730
+    },
+    "overheid": {
+      "naam": "Gemeentehuizen",
+      "aantal": 2478,
+      "bytes": 529465
+    },
+    "dierenarts": {
+      "naam": "Dierenartsen",
+      "aantal": 497,
+      "bytes": 118178
+    },
+    "schuilplekken": {
+      "naam": "Mogelijke schuilplekken",
+      "aantal": 2035,
+      "bytes": 450338,
+      "opgehaald": "2026-12-27"
     }
-  }
+  },
+  "bestanden": [
+    {
+      "pad": "/data/hu/aed.geojson",
+      "bytes": 60081,
+      "sha256": "e552d2bf0ceb49d2a118b6d4c87123ea323563171249795fe6e961748d5e163a"
+    },
+    {
+      "pad": "/data/hu/apotheken.geojson",
+      "bytes": 532538,
+      "sha256": "59ce185111ef6de481bab84d69d41462054d57a95a6d3984253f46642f9cd713"
+    },
+    {
+      "pad": "/data/hu/brandweer.geojson",
+      "bytes": 75592,
+      "sha256": "7d9ab1fb660d2326ea1edacb5167b7af9b8ed4a890d2f64c668f2708b03650b5"
+    },
+    {
+      "pad": "/data/hu/dierenarts.geojson",
+      "bytes": 118178,
+      "sha256": "020a5c4ecac198079834afa9029ef863613f901054f53f75fd39a9d2ddc882d5"
+    },
+    {
+      "pad": "/data/hu/drinkwater.geojson",
+      "bytes": 2611730,
+      "sha256": "2d2d4df865ffaf208da764df7a970bf442bcc6a894ed10f133efb10773d64324"
+    },
+    {
+      "pad": "/data/hu/medisch.geojson",
+      "bytes": 599482,
+      "sha256": "44c3c4ec901a0e77dbd6c7eb8dcd663b3460261a6e1c8876d851e8867a54cf14"
+    },
+    {
+      "pad": "/data/hu/overheid.geojson",
+      "bytes": 529465,
+      "sha256": "9a1556e45beb01fd00987eeef6febc2f42c5a3fd4762b55c542b9c60011f9dd0"
+    },
+    {
+      "pad": "/data/hu/politie.geojson",
+      "bytes": 128242,
+      "sha256": "fb3f119275e17c29598d1dd7c74505a41aa4501df7c2b7b363e7deb7042704c2"
+    },
+    {
+      "pad": "/data/hu/schuilplekken.geojson",
+      "bytes": 450338,
+      "sha256": "37074a2e5c7766756922788486aa3075abcd573a23dd7d2b3b7a76c9f6c78b85"
+    },
+    {
+      "pad": "/data/hu/ziekenhuizen.geojson",
+      "bytes": 76104,
+      "sha256": "062684a27961e99e576b90d098c5e70a0ecd46732a43c7636e9fe20dbcc0b098"
+    }
+  ]
 }
