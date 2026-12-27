@@ -1,5 +1,7 @@
 {
   "land": "CZ",
+  "opgehaald": "2026-12-27",
+  "bron": "© OpenStreetMap-bijdragers, ODbL",
   "lagen": {
     "nucleair": {
       "naam": "Nucleaire sites en zones",
@@ -7,6 +9,51 @@
       "zones": 4,
       "bytes": 6993,
       "bron": "data/landen/cz.json"
+    },
+    "ziekenhuizen": {
+      "naam": "Ziekenhuizen",
+      "aantal": 303,
+      "bytes": 62814
+    },
+    "medisch": {
+      "naam": "Medische posten",
+      "aantal": 2085,
+      "bytes": 471984
+    },
+    "politie": {
+      "naam": "Politie",
+      "aantal": 1131,
+      "bytes": 225543
+    },
+    "brandweer": {
+      "naam": "Brandweer",
+      "aantal": 6768,
+      "bytes": 1164560
+    },
+    "apotheken": {
+      "naam": "Apotheken",
+      "aantal": 2549,
+      "bytes": 589585
+    },
+    "aed": {
+      "naam": "AED's",
+      "aantal": 349,
+      "bytes": 63052
+    },
+    "drinkwater": {
+      "naam": "Drinkwater",
+      "aantal": 1532,
+      "bytes": 280351
+    },
+    "overheid": {
+      "naam": "Gemeentehuizen",
+      "aantal": 6580,
+      "bytes": 1379746
+    },
+    "dierenarts": {
+      "naam": "Dierenartsen",
+      "aantal": 529,
+      "bytes": 120886
     }
   }
 }

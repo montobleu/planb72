@@ -111,8 +111,10 @@ stopt het na het ophalen. Het gebruikte manifest komt in
 
 Bouwt met `CGO_ENABLED=0 -trimpath -ldflags "-s -w"` naar `dist/` voor
 linux amd64, arm64, arm (ARMv6, dus elke Raspberry Pi met een 32-bits systeem), 386 en riscv64, freebsd amd64,
-mac amd64/arm64 en windows amd64, 386 en arm64, en meldt de groottes. Uitgeprobeerd op een Mac; de andere
-zijn alleen gebouwd, nog niet op een echt toestel gestart. Testen: `go vet ./... && go test -race ./...`.
+mac amd64/arm64 en windows amd64, 386 en arm64, en meldt de groottes. `proef.sh <startbestand>` start een klein pakket zoals een gebruiker dat
+doet, met een spatie in de mapnaam, en haalt een kaart op via een keuzebestand. `.github/workflows/startprogramma.yml` draait die proef bij
+elke wijziging op Windows (Intel en ARM), macOS, Linux (Intel en ARM) en in QEMU op ARMv6 en ARMv7 (32-bits Raspberry Pi). Alleen
+gebouwd, nog nooit gestart: Linux 386 en riscv64, FreeBSD, Mac met Intel, Windows 386. Testen: `go vet ./... && go test -race ./...`.
 `testdata/qr.json` is de gedeelde referentie met de QR-generator van de website
 (`site/src/lib/qr.ts`); bijwerken met `MAAK=1 node --test tests/nabij-qr-go.test.ts` in `site/`.
 
