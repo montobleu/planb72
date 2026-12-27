@@ -5,6 +5,9 @@
 import { landcodes, STANDAARD_LAND } from '../lib/data';
 const regels = landcodes
   .map((c) => `html[data-landen]:not([data-landen~="${c}"]) [data-land="${c}"]{display:none!important}`)
+  .join('\n') + '\n' + landcodes
+  // Met data-eigen toont een pagina alleen het eigen land, ook als er meer landen gekozen zijn.
+  .map((c) => `html:not([data-eigen-land="${c}"]) [data-eigen="${c}"]{display:none!important}`)
   .join('\n');
 ---
 <style is:inline set:html={regels}></style>
@@ -14,8 +17,25 @@ const regels = landcodes
   d.dataset.standaardLand = standaard;
   var gekozen = [standaard];
   try {
+    // Vroegere versies leidden het land af uit de taal (nl-NL werd Nederland) en bewaarden dat. Staat het
+    // toestel in België en is de keuze sindsdien niet bevestigd, dan wordt België één keer het eigen land.
+    if (!localStorage.getItem('pb72-land-bevestigd') && Intl.DateTimeFormat().resolvedOptions().timeZone === 'Europe/Brussels') {
+      var o = JSON.parse(localStorage.getItem('pb72-landen') || 'null');
+      if (Array.isArray(o) && o.length && o[0] !== 'be') {
+        localStorage.setItem('pb72-landen', JSON.stringify(['be'].concat(o.filter(function (c) { return c !== 'be'; }))));
+        var q = JSON.parse(localStorage.getItem('pb72-keuze') || 'null');
+        if (q && Array.isArray(q.landen)) {
+          var be = q.landen.filter(function (l) { return l.code === 'be'; })[0] || { code: 'be', detail: 'standaard', lagen: true, routes: true, satelliet: false, hoogte: false };
+          q.landen = [be].concat(q.landen.filter(function (l) { return l.code !== 'be'; }));
+          q.eigen = 'be';
+          localStorage.setItem('pb72-keuze', JSON.stringify(q));
+        }
+      }
+      localStorage.setItem('pb72-land-bevestigd', '1');
+    }
     var k = JSON.parse(localStorage.getItem('pb72-landen') || 'null');
     if (Array.isArray(k)) { k = k.filter(function (c) { return alle.indexOf(c) >= 0; }); if (k.length) gekozen = k; }
   } catch (e) {}
   d.dataset.landen = gekozen.join(' ');
+  d.dataset.eigenLand = gekozen[0];
 </script>
