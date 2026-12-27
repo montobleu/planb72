@@ -1,0 +1,139 @@
+{
+  "code": "RO",
+  "naam": {
+    "nl": "Roemenië",
+    "fr": "Roumanie",
+    "de": "Rumänien",
+    "en": "Romania"
+  },
+  "talen": [
+    "ro"
+  ],
+  "bbox": [
+    20.26,
+    43.62,
+    29.72,
+    48.27
+  ],
+  "centrum": [
+    25.0,
+    45.9
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer (politie, ambulance, brandweer)",
+      "dringend": true,
+      "bron": "https://app.dsu.mai.gov.ro/api/guides/19/?populate%5Bsections%5D=*&populate%5Bchapters%5D%5Bpopulate%5D=*&locale=ro"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon",
+      "dringend": false,
+      "bron": "https://telefonulcopilului.ro/"
+    },
+    {
+      "nummer": "0800 801 200",
+      "wat": "Zelfmoordpreventielijn (TelVerde Antisuicid), gratis",
+      "dringend": false,
+      "bron": "https://findahelpline.com/countries/ro"
+    },
+    {
+      "nummer": "0800 500 333",
+      "wat": "Hulplijn bij huiselijk geweld en mensenhandel, dag en nacht",
+      "dringend": false,
+      "bron": "https://findahelpline.com/countries/ro"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "RO-ALERT",
+      "soort": "alarmering op de telefoon",
+      "wat": "Gratis waarschuwingsberichten op je mobiele telefoon in het bedreigde gebied, met een eigen geluidssignaal en advies. Geen app nodig.",
+      "voorbereiden": "Laat noodwaarschuwingen op je telefoon aan.",
+      "url": "https://isubif.igsu.ro/adapostire/miercurea-alarmelor-2026-753",
+      "bron": "https://isubif.igsu.ro/adapostire/miercurea-alarmelor-2026-753"
+    },
+    {
+      "naam": "Fii Pregătit (DSU)",
+      "soort": "officiële website",
+      "wat": "Officiële bron van het departement voor noodsituaties: gidsen per noodsituatie en een kaart met schuilplaatsen.",
+      "voorbereiden": "Zoek nu de schuilplaats bij huis en werk op en noteer het adres.",
+      "url": "https://fiipregatit.ro/ghiduri/accident-nuclear-5",
+      "bron": "https://fiipregatit.ro/ghiduri/accident-nuclear-5"
+    },
+    {
+      "naam": "Radio România Actualități",
+      "soort": "radio en tv",
+      "wat": "Publieke nieuwsradio; in Boekarest op FM 105,3. Alarmberichten gaan ook via radio en televisie.",
+      "voorbereiden": "Noteer de frequentie voor jouw streek en hou een radio op batterijen klaar.",
+      "url": "https://www.romania-actualitati.ro/alte-pagini/frecvente-id23.html",
+      "bron": "https://www.romania-actualitati.ro/alte-pagini/frecvente-id23.html"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Rampenalarm: 5 tonen van 16 seconden, 10 seconden ertussen. Vooralarm luchtaanval: 3 tonen van 32 seconden (pauze 12). Luchtalarm: 15 tonen van 4 seconden (pauze 4). Einde: 2 minuten ononderbroken. Test: oefening 'Miercurea Alarmelor' op woensdag.",
+      "voorbereiden": "Leer de signalen. Bij alarm: schuil en zet de radio aan.",
+      "url": "https://igsu.ro/protectia-populatiei/instiintarea-avertizarea-si-alarmarea-populatiei-2485",
+      "bron": "https://isubif.igsu.ro/adapostire/miercurea-alarmelor-2026-753"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen naar binnen, liefst in een kelder of midden in een gebouw van baksteen of met meerdere verdiepingen. Sluit ramen en deuren en zet ventilatie, airco en toestellen die buitenlucht aanzuigen uit. Blijf 24 uur binnen, tenzij de overheid iets anders zegt. Volg de officiële berichten.",
+    "bron": "https://app.dsu.mai.gov.ro/api/guides/5/?populate%5Bsections%5D=*&populate%5Bchapters%5D%5Bpopulate%5D=*&locale=ro",
+    "uitbreidingszone_km": 100,
+    "opmerking": "Noodplanzones rond Cernavodă: 3 en 15 km, uitgebreid tot 100 km. Onderzoeksreactor Pitești: 1,5 km (uitgebreid 5 km). Voor Kozloduy (Bulgarije, aan de grens) rekent Roemenië met 25 km, uitgebreid tot 100 km.",
+    "coordinaten_status": "coördinaten uit OpenStreetMap (27-12-2026): middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "cernavoda",
+        "naam": "Cernavodă",
+        "soort": "Kerncentrale",
+        "land": "RO",
+        "lat": 44.321,
+        "lon": 28.06,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "mioveni",
+        "naam": "TRIGA (ICN Pitești)",
+        "soort": "Onderzoeksreactor",
+        "land": "RO",
+        "lat": 44.95,
+        "lon": 24.975,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "kozloduy",
+        "naam": "Kozloduy",
+        "soort": "Kerncentrale",
+        "land": "BG",
+        "lat": 43.75,
+        "lon": 23.77,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.ziuaconstanta.ro/images/stories/2025/06/21/ANA/148.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Er zijn schuilplaatsen van de civiele bescherming; de kaart staat op fiipregatit.ro. Zoek ze nu op. Is er geen in de buurt: een kelder, metro, tunnel of het midden van een stenen of betonnen gebouw.",
+    "bron": "https://fiipregatit.ro/harta/adaposturi-de-protectie-civila-5"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen hoeveelheid genoemd. Departement voor noodsituaties: noodrugzak en voorraad thuis voor minstens drie dagen, met water, eten en een radio op batterijen.",
+    "water_status": "geen waarde in liters; wel drie dagen",
+    "advies_uren": 72,
+    "advies_bron": "https://app.dsu.mai.gov.ro/api/guides/5/?populate%5Bsections%5D=*&populate%5Bchapters%5D%5Bpopulate%5D=*&locale=ro"
+  }
+}

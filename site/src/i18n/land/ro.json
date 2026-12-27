@@ -1,0 +1,146 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général (police, ambulance, pompiers)",
+      "116 111": "Ligne pour les enfants",
+      "0800 801 200": "Ligne de prévention du suicide (TelVerde Antisuicid), gratuite",
+      "0800 500 333": "Ligne d'aide contre les violences familiales et la traite, jour et nuit"
+    },
+    "kanalen": {
+      "RO-ALERT": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Messages d'alerte gratuits sur le téléphone mobile dans la zone menacée, avec un son particulier et des consignes. Aucune application nécessaire.",
+        "voorbereiden": "Laissez les alertes d'urgence activées sur votre téléphone."
+      },
+      "Fii Pregătit (DSU)": {
+        "soort": "site officiel",
+        "wat": "Source officielle du département des situations d'urgence : guides par situation et carte des abris.",
+        "voorbereiden": "Repérez dès maintenant l'abri près de chez vous et du travail et notez l'adresse."
+      },
+      "Radio România Actualități": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique d'information ; à Bucarest sur FM 105,3. Les alertes passent aussi par la radio et la télévision.",
+        "voorbereiden": "Notez la fréquence de votre région et gardez une radio à piles."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte catastrophe : 5 sons de 16 secondes, 10 secondes entre eux. Préalerte aérienne : 3 sons de 32 secondes (pause 12). Alerte aérienne : 15 sons de 4 secondes (pause 4). Fin : 2 minutes en continu. Essai : exercice « Miercurea Alarmelor » le mercredi.",
+        "voorbereiden": "Apprenez les signaux. En cas d'alarme : abritez-vous et allumez la radio."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez immédiatement, de préférence dans une cave ou au milieu d'un bâtiment en briques ou à plusieurs étages. Fermez portes et fenêtres, coupez ventilation, climatisation et appareils qui aspirent l'air extérieur. Restez 24 heures à l'intérieur, sauf consigne contraire. Suivez les informations officielles.",
+      "opmerking": "Zones d'urgence autour de Cernavodă : 3 et 15 km, étendue à 100 km. Réacteur de recherche de Pitești : 1,5 km (étendue 5 km). Pour Kozloduy (Bulgarie, à la frontière), la Roumanie retient 25 km, étendue à 100 km.",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "Il existe des abris de protection civile ; la carte est sur fiipregatit.ro. Repérez-les maintenant. Sinon : cave, métro, tunnel ou centre d'un bâtiment en briques ou en béton."
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité indiquée. Département des situations d'urgence : sac d'urgence et réserves pour au moins trois jours, avec eau, nourriture et radio à piles.",
+      "water_status": "aucune valeur en litres ; mais trois jours"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf (Polizei, Rettungsdienst, Feuerwehr)",
+      "116 111": "Kindertelefon",
+      "0800 801 200": "Suizidpräventionstelefon (TelVerde Antisuicid), kostenlos",
+      "0800 500 333": "Hilfetelefon bei häuslicher Gewalt und Menschenhandel, rund um die Uhr"
+    },
+    "kanalen": {
+      "RO-ALERT": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Kostenlose Warnmeldungen auf dem Mobiltelefon im betroffenen Gebiet, mit eigenem Signalton und Hinweisen. Keine App nötig.",
+        "voorbereiden": "Lassen Sie Notfallwarnungen auf dem Telefon eingeschaltet."
+      },
+      "Fii Pregătit (DSU)": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Quelle des Departements für Notsituationen: Ratgeber je Lage und Karte der Schutzräume.",
+        "voorbereiden": "Suchen Sie jetzt den Schutzraum bei Wohnung und Arbeit und notieren Sie die Adresse."
+      },
+      "Radio România Actualități": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Nachrichtenradio; in Bukarest auf UKW 105,3. Warnungen kommen auch über Radio und Fernsehen.",
+        "voorbereiden": "Notieren Sie die Frequenz Ihrer Region und halten Sie ein Batterieradio bereit."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Katastrophenalarm: 5 Töne von 16 Sekunden, dazwischen 10 Sekunden. Luftvoralarm: 3 Töne von 32 Sekunden (Pause 12). Luftalarm: 15 Töne von 4 Sekunden (Pause 4). Entwarnung: 2 Minuten Dauerton. Test: Übung „Miercurea Alarmelor“ mittwochs.",
+        "voorbereiden": "Lernen Sie die Signale. Bei Alarm: Schutz suchen und Radio einschalten."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort hinein, am besten in einen Keller oder in die Mitte eines Ziegel- oder mehrstöckigen Gebäudes. Schließen Sie Fenster und Türen, schalten Sie Lüftung, Klimaanlage und Geräte mit Außenluft aus. Bleiben Sie 24 Stunden drinnen, außer die Behörden sagen etwas anderes. Folgen Sie den amtlichen Meldungen.",
+      "opmerking": "Notfallzonen um Cernavodă: 3 und 15 km, erweitert bis 100 km. Forschungsreaktor Pitești: 1,5 km (erweitert 5 km). Für Kosloduj (Bulgarien, an der Grenze) rechnet Rumänien mit 25 km, erweitert bis 100 km.",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      }
+    },
+    "schuilen": {
+      "advies": "Es gibt Zivilschutzräume; die Karte steht auf fiipregatit.ro. Suchen Sie sie jetzt. Sonst: Keller, U-Bahn, Tunnel oder die Mitte eines Ziegel- oder Betongebäudes."
+    },
+    "voorraad": {
+      "water_bron": "Keine Menge genannt. Departement für Notsituationen: Notfallrucksack und Vorräte für mindestens drei Tage, mit Wasser, Essen und Batterieradio.",
+      "water_status": "kein Wert in Litern; aber drei Tage"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number (police, ambulance, fire)",
+      "116 111": "Child helpline",
+      "0800 801 200": "Suicide prevention line (TelVerde Antisuicid), free",
+      "0800 500 333": "Helpline for domestic violence and human trafficking, day and night"
+    },
+    "kanalen": {
+      "RO-ALERT": {
+        "soort": "alerts on your phone",
+        "wat": "Free alert messages on mobile phones in the threatened area, with a distinct sound and advice. No app needed.",
+        "voorbereiden": "Leave emergency alerts enabled on your phone."
+      },
+      "Fii Pregătit (DSU)": {
+        "soort": "official website",
+        "wat": "Official source of the Department for Emergency Situations: guides per emergency and a shelter map.",
+        "voorbereiden": "Look up the shelter near home and work now and write down the address."
+      },
+      "Radio România Actualități": {
+        "soort": "radio and TV",
+        "wat": "Public news radio; in Bucharest on FM 105.3. Alerts also go out on radio and television.",
+        "voorbereiden": "Write down the frequency for your area and keep a battery radio ready."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Disaster alarm: 5 tones of 16 seconds, 10 seconds apart. Air raid pre-alarm: 3 tones of 32 seconds (pause 12). Air raid alarm: 15 tones of 4 seconds (pause 4). All clear: 2 minutes continuous. Test: 'Miercurea Alarmelor' exercise on a Wednesday.",
+        "voorbereiden": "Learn the signals. On alarm: take shelter and switch on the radio."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get inside at once, ideally a basement or the middle of a brick or multi-storey building. Close windows and doors and switch off ventilation, air conditioning and anything drawing in outside air. Stay inside for 24 hours unless the authorities say otherwise. Follow official information.",
+      "opmerking": "Emergency zones around Cernavodă: 3 and 15 km, extended to 100 km. Pitești research reactor: 1.5 km (extended 5 km). For Kozloduy (Bulgaria, on the border) Romania uses 25 km, extended to 100 km.",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      }
+    },
+    "schuilen": {
+      "advies": "There are civil protection shelters; the map is on fiipregatit.ro. Find them now. If none is near: a basement, metro, tunnel or the middle of a brick or concrete building."
+    },
+    "voorraad": {
+      "water_bron": "No amount given. Department for Emergency Situations: emergency backpack and supplies for at least three days, with water, food and a battery radio.",
+      "water_status": "no value in litres; three days stated"
+    }
+  }
+}

@@ -26837,5 +26837,335 @@
     "gebruikt_in": [
       "landinfo"
     ]
+  },
+  {
+    "id": "bg-gdpbzn",
+    "naam": "Hoofddirectie civiele bescherming",
+    "eigenaar": "Ministerie van Binnenlandse Zaken (MVR)",
+    "url": "https://www.mvr.bg/gdpbzn",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-sig",
+    "naam": "Sirenesignalen",
+    "eigenaar": "MVR, GDPBZN",
+    "url": "https://www.mvr.bg/gdpbzn/footer/info-center/pravila-signali/signali",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-eq",
+    "naam": "Gedrag bij aardbeving",
+    "eigenaar": "MVR, GDPBZN",
+    "url": "https://www.mvr.bg/gdpbzn/info-center/pravila-povedenie/pri-zemetresenie",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-news",
+    "naam": "Test van NSRPO en BG-ALERT",
+    "eigenaar": "MVR, GDPBZN",
+    "url": "https://www.mvr.bg/gdpbzn/info-center/%D0%BF%D1%80%D0%B5%D1%81%D1%86%D0%B5%D0%BD%D1%82%D1%8A%D1%80/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/93218",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-pm",
+    "naam": "Beschermingsmaatregelen",
+    "eigenaar": "Bulgaarse nucleaire toezichthouder (BNRA)",
+    "url": "https://bnra.bg/en/avarien-tsentar/zashhitni-merki-pri-avarii-s-vazmozhni-radiatsionni-posledstviya-za-naselenieto/",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-kz",
+    "naam": "Gedragsregels bij verhoogde radioactiviteit",
+    "eigenaar": "Kerncentrale Kozloduy",
+    "url": "https://www.kznpp.org/upload/27242/Protective_Measures%20.pdf",
+    "land": "BG",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-sil",
+    "naam": "Rampenplan stralingsongeval",
+    "eigenaar": "Provincie Silistra",
+    "url": "https://silistra.government.bg/OA-SILISTRA/home.nsf/0/C30115CAC2EF8979C2258C35004DF5C3/%24FILE/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%E2%84%9612%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B7%D0%B0%20%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0%20%D0%BF%D1%80%D0%B8%20%D1%8F%D0%B4%D1%80%D0%B5%D0%BD%D0%B0,%20%D1%80%D0%B0%D0%B4%D0%B8%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%20%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%20%D0%BF%D1%80%D0%B5%D0%BD%D0%BE%D1%81%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%20%D0%B2%D0%B5%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0.pdf",
+    "land": "BG",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-irt",
+    "naam": "Onderzoeksreactor INRNE",
+    "eigenaar": "BNRA",
+    "url": "https://bnra.bg/en/yadreni-saorazheniya/iyaiyae/",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-pir",
+    "naam": "Toxicologische kliniek",
+    "eigenaar": "UMBALSM Pirogov",
+    "url": "https://pirogov.eu/bg/klinika-po-toksikologiia_p12.html",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-sacp",
+    "naam": "Nationale kindertelefoon",
+    "eigenaar": "Staatsagentschap voor kinderbescherming",
+    "url": "https://sacp.government.bg/",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-fh",
+    "naam": "Hulplijnen in Bulgarije",
+    "eigenaar": "Find a Helpline",
+    "url": "https://findahelpline.com/countries/bg",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "bg-bnr",
+    "naam": "Bulgaarse nationale radio",
+    "eigenaar": "BNR",
+    "url": "https://bnr.bg/",
+    "land": "BG",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-p112",
+    "naam": "Gids 112",
+    "eigenaar": "Departement voor noodsituaties (DSU)",
+    "url": "https://app.dsu.mai.gov.ro/api/guides/19/?populate%5Bsections%5D=*&populate%5Bchapters%5D%5Bpopulate%5D=*&locale=ro",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-nuc",
+    "naam": "Gids kernongeval (inhoud)",
+    "eigenaar": "DSU",
+    "url": "https://app.dsu.mai.gov.ro/api/guides/5/?populate%5Bsections%5D=*&populate%5Bchapters%5D%5Bpopulate%5D=*&locale=ro",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-nucw",
+    "naam": "Fii Pregătit, gids kernongeval",
+    "eigenaar": "DSU",
+    "url": "https://fiipregatit.ro/ghiduri/accident-nuclear-5",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-shel",
+    "naam": "Kaart schuilplaatsen",
+    "eigenaar": "DSU",
+    "url": "https://fiipregatit.ro/harta/adaposturi-de-protectie-civila-5",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-sir",
+    "naam": "Miercurea Alarmelor 2026",
+    "eigenaar": "ISU Boekarest-Ilfov",
+    "url": "https://isubif.igsu.ro/adapostire/miercurea-alarmelor-2026-753",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-ig",
+    "naam": "Alarmering van de bevolking",
+    "eigenaar": "IGSU",
+    "url": "https://igsu.ro/protectia-populatiei/instiintarea-avertizarea-si-alarmarea-populatiei-2485",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-ct",
+    "naam": "Risicoplan district Constanța 2025",
+    "eigenaar": "ISU Constanța (gepubliceerd via Ziua Constanța)",
+    "url": "https://www.ziuaconstanta.ro/images/stories/2025/06/21/ANA/148.pdf",
+    "land": "RO",
+    "soort": "pdf",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-tc",
+    "naam": "Telefonul Copilului",
+    "eigenaar": "Asociația Telefonul Copilului",
+    "url": "https://telefonulcopilului.ro/",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-fh",
+    "naam": "Hulplijnen in Roemenië",
+    "eigenaar": "Find a Helpline",
+    "url": "https://findahelpline.com/countries/ro",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
+  },
+  {
+    "id": "ro-rra",
+    "naam": "Frequenties",
+    "eigenaar": "Radio România Actualități",
+    "url": "https://www.romania-actualitati.ro/alte-pagini/frecvente-id23.html",
+    "land": "RO",
+    "soort": "pagina",
+    "licentie": "auteursrechtelijk beschermd, alleen feiten en samenvatting",
+    "toestemming": "samenvatting",
+    "route": "nazicht",
+    "frequentie": "jaarlijks",
+    "gebruikt_in": [
+      "landinfo"
+    ]
   }
 ]
