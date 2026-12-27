@@ -4,7 +4,7 @@ module: voorbereiding
 volgorde: 1
 kort: "What to keep at home to get through weeks without shops, electricity or tap water: quantities per person, what to choose, fuel for cooking, shelf life and storage."
 status: concept
-datum: "2026-12-26"
+datum: "2026-12-27"
 bronnen:
   - naam: "National Crisis Center: brochure Prepared together"
     url: "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf"
@@ -47,12 +47,23 @@ bronnen:
   - naam: "EFSA: Food date labelling"
     url: "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
 vertaling: machine
-origineel_datum: "2026-12-26"
+origineel_datum: "2026-12-27"
 ---
 
-An emergency supply is what you keep at home to get through a period without shops, electricity, gas or tap water. What you take with you if you have to leave is in [Emergency kit and grab bag](/en/app/gids/noodpakket-en-vluchttas/). If there is already a shortage, start with [Food shortage and empty shops](/en/app/wat-nu/voedseltekort/). The [food planner](/en/app/voedsel/) works out how many days you can manage with what you already have.
+An emergency supply is what you keep at home to get through a period without shops, electricity, gas or tap water. This guide explains how much you need, what to choose and where to keep it. At the bottom you decide for yourself whether to continue with a planner or a checklist. What you take with you if you have to leave is in [Emergency kit and grab bag](/en/app/gids/noodpakket-en-vluchttas/).
 
 Source: [National Crisis Center: An emergency kit at home](https://crisiscenter.be/en/what-can-you-do/build-emergency-kit/emergency-kit-home)
+
+## Choose what suits you
+
+| Your situation | How to go about it |
+| --- | --- |
+| There is already a shortage | read [No supplies, or too few](/en/app/gids/geen-voorraad/) and [Food shortage and empty shops](/en/app/wat-nu/voedseltekort/) |
+| You have time | first 3 days, then step by step to 2 weeks |
+| Little money | fill clean bottles with tap water and take one cheap extra product on every shopping trip: rice, pasta, oats, tinned beans, oil |
+| Little space | spread bottles and tins under the bed, behind the sofa and at the bottom of cupboards, or build up a supply with the neighbours |
+| You cannot cook safely indoors | choose food you can eat cold: tins, crackers, nuts, dried fruit |
+| You cannot lift heavy things | use small bottles and let someone help carry |
 
 ## How long: 72 hours as a minimum
 

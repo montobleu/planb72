@@ -4,7 +4,7 @@ module: voorbereiding
 volgorde: 1
 kort: "Wat je in huis haalt om weken zonder winkel, stroom of kraanwater door te komen: hoeveelheden per persoon, wat je kiest, brandstof om te koken, houdbaarheid en opslag."
 status: concept
-datum: "2026-12-26"
+datum: "2026-12-27"
 bronnen:
   - naam: "Nationaal Crisiscentrum: brochure Samen voorbereid"
     url: "https://crisiscentrum.be/sites/default/files/documents/files/WEB-Brochure%20Samen%20voorbereid-NL.pdf"
@@ -48,9 +48,20 @@ bronnen:
     url: "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
 ---
 
-Een noodvoorraad is wat je thuis hebt staan om een tijd zonder winkel, stroom, gas of kraanwater door te komen. Wat je meeneemt als je weg moet, staat in [Noodpakket en vluchttas](/app/gids/noodpakket-en-vluchttas/). Is er nu al een tekort, begin dan bij [Voedseltekort en lege winkels](/app/wat-nu/voedseltekort/). Met de [voedselplanner](/app/voedsel/) reken je uit hoeveel dagen je toekomt met wat er al staat.
+Een noodvoorraad is wat je thuis hebt staan om een tijd zonder winkel, stroom, gas of kraanwater door te komen. Deze gids legt uit hoeveel je nodig hebt, wat je kiest en waar je het bewaart. Onderaan kies je zelf of je verder wilt met een planner of een checklist. Wat je meeneemt als je weg moet, staat in [Noodpakket en vluchttas](/app/gids/noodpakket-en-vluchttas/).
 
 Bron: [Nationaal Crisiscentrum: Een noodpakket bij je thuis](https://crisiscentrum.be/nl/wat-kan-jij-doen/maak-een-noodpakket/een-noodpakket-bij-je-thuis)
+
+## Kies wat bij je past
+
+| Je situatie | Zo pak je het aan |
+| --- | --- |
+| Er is nu al een tekort | lees [Geen of te weinig voorraad](/app/gids/geen-voorraad/) en [Voedseltekort en lege winkels](/app/wat-nu/voedseltekort/) |
+| Je hebt tijd | eerst 3 dagen, daarna stap voor stap naar 2 weken |
+| Weinig geld | vul schone flessen met kraanwater en neem bij elke boodschappenronde één goedkoop product extra: rijst, pasta, havermout, bonen in blik, olie |
+| Weinig plaats | verdeel flessen en blikken onder het bed, achter de zetel en onderaan in kasten, of leg samen met de buren een voorraad aan |
+| Je kunt binnen niet veilig koken | kies eten dat je koud eet: blikken, crackers, noten, gedroogd fruit |
+| Je kunt niet zwaar tillen | neem kleine flessen en laat iemand helpen dragen |
 
 ## Hoe lang: 72 uur als minimum
 

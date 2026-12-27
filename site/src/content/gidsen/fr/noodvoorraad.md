@@ -4,7 +4,7 @@ module: voorbereiding
 volgorde: 1
 kort: "Ce que vous prévoyez à la maison pour tenir des semaines sans magasin, électricité ni eau du robinet : quantités par personne, que choisir, combustible pour cuisiner, conservation et stockage."
 status: concept
-datum: "2026-12-26"
+datum: "2026-12-27"
 bronnen:
   - naam: "Centre de crise National : brochure Samen voorbereid"
     url: "https://centredecrise.be/sites/default/files/documents/files/WEB-Brochure-Pr%C3%AAts.%20Ensemble-FR.pdf"
@@ -47,12 +47,23 @@ bronnen:
   - naam: "EFSA: Food date labelling"
     url: "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
 vertaling: machine
-origineel_datum: "2026-12-26"
+origineel_datum: "2026-12-27"
 ---
 
-Une réserve d'urgence est ce que vous avez chez vous pour tenir un certain temps sans magasin, électricité, gaz ni eau du robinet. Ce que vous emportez si vous devez partir figure dans [Kit d'urgence et sac d'évacuation](/fr/app/gids/noodpakket-en-vluchttas/). S'il y a déjà une pénurie, commencez par [Pénurie alimentaire et magasins vides](/fr/app/wat-nu/voedseltekort/). Le [planificateur alimentaire](/fr/app/voedsel/) calcule combien de jours vous tenez avec ce que vous avez déjà.
+Une réserve d'urgence est ce que vous avez chez vous pour tenir un certain temps sans magasin, électricité, gaz ni eau du robinet. Ce guide explique combien il vous faut, que choisir et où le conserver. En bas de page, vous choisissez vous-même si vous voulez continuer avec un calcul ou une liste de contrôle. Ce que vous emportez si vous devez partir figure dans [Kit d'urgence et sac d'évacuation](/fr/app/gids/noodpakket-en-vluchttas/).
 
 Source : [Centre de crise National : Un kit d'urgence chez vous](https://centredecrise.be/fr/que-pouvez-vous-faire/preparez-un-kit-durgence/un-kit-durgence-la-maison)
+
+## Choisissez ce qui vous convient
+
+| Votre situation | Comment vous y prendre |
+| --- | --- |
+| Il y a déjà une pénurie | lisez [Pas ou trop peu de réserves](/fr/app/gids/geen-voorraad/) et [Pénurie alimentaire et magasins vides](/fr/app/wat-nu/voedseltekort/) |
+| Vous avez le temps | d'abord 3 jours, puis étape par étape jusqu'à 2 semaines |
+| Peu d'argent | remplissez des bouteilles propres au robinet et prenez à chaque course un produit bon marché en plus : riz, pâtes, flocons d'avoine, haricots en conserve, huile |
+| Peu de place | répartissez bouteilles et conserves sous le lit, derrière le canapé et au bas des armoires, ou constituez une réserve avec les voisins |
+| Vous ne pouvez pas cuisiner en sécurité à l'intérieur | choisissez des aliments qui se mangent froids : conserves, crackers, noix, fruits secs |
+| Vous ne pouvez pas porter lourd | prenez de petites bouteilles et faites-vous aider |
 
 ## Combien de temps : 72 heures au minimum
 

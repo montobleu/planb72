@@ -4,7 +4,7 @@ module: voorbereiding
 volgorde: 1
 kort: "Was Sie sich ins Haus holen, um Wochen ohne Geschäft, Strom oder Leitungswasser zu überstehen: Mengen pro Person, was Sie wählen, Brennstoff zum Kochen, Haltbarkeit und Lagerung."
 status: concept
-datum: "2026-12-26"
+datum: "2026-12-27"
 bronnen:
   - naam: "Nationales Krisenzentrum: Broschüre Gemeinsam vorbereitet"
     url: "https://krisenzentrum.be/sites/default/files/documents/files/WEB-Brosch%C3%BCre%20Gemeinsam%20Vorbereitet-DE.pdf"
@@ -47,12 +47,23 @@ bronnen:
   - naam: "EFSA: Food date labelling"
     url: "https://www.efsa.europa.eu/en/safe2eat/food-date-labelling"
 vertaling: machine
-origineel_datum: "2026-12-26"
+origineel_datum: "2026-12-27"
 ---
 
-Ein Notvorrat ist das, was Sie zu Hause bereithalten, um eine Zeit ohne Geschäft, Strom, Gas oder Leitungswasser zu überstehen. Was Sie mitnehmen, wenn Sie weg müssen, steht in [Notpaket und Fluchttasche](/de/app/gids/noodpakket-en-vluchttas/). Gibt es bereits einen Mangel, dann beginnen Sie bei [Lebensmittelknappheit und leere Geschäfte](/de/app/wat-nu/voedseltekort/). Mit dem [Lebensmittelplaner](/de/app/voedsel/) berechnen Sie, wie viele Tage Sie mit dem Vorhandenen auskommen.
+Ein Notvorrat ist das, was Sie zu Hause bereithalten, um eine Zeit ohne Geschäft, Strom, Gas oder Leitungswasser zu überstehen. Dieser Ratgeber erklärt, wie viel Sie brauchen, was Sie wählen und wo Sie es lagern. Unten entscheiden Sie selbst, ob Sie mit einem Planer oder einer Checkliste weitermachen. Was Sie mitnehmen, wenn Sie weg müssen, steht in [Notpaket und Fluchttasche](/de/app/gids/noodpakket-en-vluchttas/).
 
 Quelle: [Nationales Krisenzentrum: Ein Notpaket bei Ihnen zu Hause](https://krisenzentrum.be/de/was-koennen-sie-tun/stelle-ein-notfallpaket-zusammen/ein-notfallset-fuer-zu-hause)
+
+## Wählen Sie, was zu Ihnen passt
+
+| Ihre Lage | So gehen Sie vor |
+| --- | --- |
+| Es gibt jetzt schon einen Mangel | lesen Sie [Kein oder zu wenig Vorrat](/de/app/gids/geen-voorraad/) und [Lebensmittelknappheit und leere Geschäfte](/de/app/wat-nu/voedseltekort/) |
+| Sie haben Zeit | zuerst 3 Tage, danach Schritt für Schritt bis 2 Wochen |
+| Wenig Geld | füllen Sie saubere Flaschen mit Leitungswasser und nehmen Sie bei jedem Einkauf ein günstiges Produkt mehr: Reis, Nudeln, Haferflocken, Bohnen in Dosen, Öl |
+| Wenig Platz | verteilen Sie Flaschen und Dosen unter dem Bett, hinter dem Sofa und unten in Schränken, oder legen Sie mit den Nachbarn einen Vorrat an |
+| Sie können drinnen nicht sicher kochen | wählen Sie Essen, das man kalt isst: Konserven, Cracker, Nüsse, Trockenobst |
+| Sie können nicht schwer heben | nehmen Sie kleine Flaschen und lassen Sie sich beim Tragen helfen |
 
 ## Wie lange: 72 Stunden als Minimum
 
