@@ -60,6 +60,8 @@ export async function startKeuzehulp(root: HTMLElement) {
   let keuze: S.Keuze = vanLink ?? bewaard ?? S.nieuweKeuze(cat, gok.land, 'eigen', taal);
   // In de app blijft de taal van het scherm altijd op het toestel.
   if (app && !keuze.talen.includes(taal)) keuze = { ...keuze, talen: cat.talen.filter((l) => l === taal || keuze.talen.includes(l)) };
+  // In de iOS- en Android-app zitten altijd alle talen: daar valt niets te kiezen.
+  if (schil()) keuze = { ...keuze, talen: [...cat.talen] };
   $('kh-geraden')!.hidden = !!(vanLink || bewaard) || gok.zeker;
 
   let aanwezig: Aanwezig = new Map();
@@ -396,7 +398,7 @@ export async function startKeuzehulp(root: HTMLElement) {
       [t.europaGroep, gewenst.filter((b) => b.niveau === 'europa')],
       ...keuze.landen.map((l): [string, S.Blok[]] => [landnaam(l.code), gewenst.filter((b) => b.land === l.code)]),
       [t.wikiTitel, gewenst.filter((b) => b.soort === 'naslag')],
-      [t.talenGroep, gewenst.filter((b) => b.kern)],
+      [t.talenGroep, gewenst.filter((b) => b.kern && !schil())],
     ];
     $('kh-blokken')!.innerHTML = groepen.filter(([, l]) => l.length).map(([titel, lijst]) => {
       const op = lijst.filter((b) => b.kern || volledig(aanwezig).has(b.id));
