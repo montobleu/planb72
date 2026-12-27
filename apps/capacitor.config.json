@@ -1,0 +1,15 @@
+{
+  "appId": "org.planb72.app",
+  "appName": "PlanB72",
+  "webDir": "www",
+  "backgroundColor": "#131415",
+  "loggingBehavior": "debug",
+  "zoomEnabled": true,
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    }
+  }
+}

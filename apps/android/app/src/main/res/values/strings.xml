@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PlanB72</string>
+    <string name="title_activity_main">PlanB72</string>
+    <string name="package_name">org.planb72.app</string>
+    <string name="custom_url_scheme">org.planb72.app</string>
+</resources>
