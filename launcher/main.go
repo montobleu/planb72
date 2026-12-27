@@ -8,6 +8,7 @@ package main
 import (
 	"bufio"
 	"context"
+	"encoding/json"
 	"errors"
 	"flag"
 	"fmt"
@@ -107,6 +108,16 @@ Voorbeeld / Example:
 		return fataal(stdin, fout, err)
 	}
 
+	// Zonder opdracht: ligt er een keuze van de website naast het programma of de site, haal die dan op.
+	if *pakketten == "" && !*alleenOphalen {
+		if m := zoekManifest(siteMap, exe); m != "" && !alBinnen(m, siteMap) {
+			fmt.Fprintf(uit, "Keuze gevonden / Selection found: %s\n", m)
+			// Lukt dit niet (geen internet, onleesbaar bestand), dan start PlanB72 met wat er al staat.
+			if code, stoppen := voerPakkettenUit(m, siteMap, bronnen, false, nil, uit, fout); stoppen && code == afgebroken {
+				return code
+			}
+		}
+	}
 	if *pakketten != "" {
 		if code, stoppen := voerPakkettenUit(*pakketten, siteMap, bronnen, *alleenOphalen, stdin, uit, fout); stoppen {
 			return code
@@ -262,6 +273,23 @@ func zoekMap(flagWaarde, exe string) (string, error) {
 			"\nof start het via de Terminal met --map."
 	}
 	return "", errors.New(msg)
+}
+
+// zoekManifest geeft de nieuwste planb72-pakketten*.json naast de map met de
+// site of naast het programma. Browsers zetten bij een tweede download " (1)"
+// in de naam; daarom een patroon.
+func zoekManifest(siteMap, exe string) string {
+	var beste string
+	var tijd time.Time
+	for _, m := range []string{filepath.Dir(siteMap), filepath.Dir(exe)} {
+		lijst, _ := filepath.Glob(filepath.Join(m, "planb72-pakketten*.json"))
+		for _, p := range lijst {
+			if st, err := os.Stat(p); err == nil && st.Mode().IsRegular() && st.ModTime().After(tijd) {
+				beste, tijd = p, st.ModTime()
+			}
+		}
+	}
+	return beste
 }
 
 // luisterVanaf luistert op host:start, of de eerstvolgende vrije poort.
@@ -426,6 +454,12 @@ func nieuweHandler(dir string, alleenLokaal bool) http.Handler {
 			return
 		}
 		p := path.Clean("/" + r.URL.Path)
+		if p == "/data/aanwezig.json" {
+			w.Header().Set("Content-Type", "application/json")
+			w.Header().Set("Cache-Control", "no-store")
+			_ = json.NewEncoder(w).Encode(map[string]any{"formaat": "planb72-aanwezig", "bestanden": aanwezig(dir)})
+			return
+		}
 		f, err := fsys.Open(p)
 		if err != nil {
 			w.Header().Set("Content-Type", "text/html; charset=utf-8")
@@ -446,6 +480,36 @@ func nieuweHandler(dir string, alleenLokaal bool) http.Handler {
 		}
 		files.ServeHTTP(w, r)
 	})
+}
+
+// aanwezig geeft de kaarten, routes, lagen en naslagwerken onder <site>/data, met
+// hun grootte. De app weet zo wat zonder internet werkt (site/src/lib/schijf.ts).
+func aanwezig(dir string) map[string]int64 {
+	uit := map[string]int64{}
+	basis := filepath.Join(dir, "data")
+	_ = filepath.WalkDir(basis, func(p string, d fs.DirEntry, err error) error {
+		if err != nil {
+			return nil // een onleesbare map overslaan, de rest wel tonen
+		}
+		if strings.HasPrefix(d.Name(), ".") {
+			if d.IsDir() {
+				return filepath.SkipDir
+			}
+			return nil
+		}
+		switch strings.ToLower(filepath.Ext(p)) {
+		case ".pmtiles", ".pb72r", ".zim", ".geojson":
+		default:
+			return nil
+		}
+		if st, err := os.Stat(p); err == nil && st.Mode().IsRegular() {
+			if rel, err := filepath.Rel(basis, p); err == nil {
+				uit[filepath.ToSlash(rel)] = st.Size()
+			}
+		}
+		return nil
+	})
+	return uit
 }
 
 func lokaleHost(hostPoort string) bool {

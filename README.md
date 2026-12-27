@@ -8,7 +8,7 @@ Gratis, open-source survivalgids voor Europa om op terug te vallen als stroom, i
 
 ## Stand van zaken
 
-Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederland, Luxemburg, Frankrijk en Duitsland**. De gebruiker kiest in Instellingen een of meer landen.
+Een werkende eerste versie voor **heel Europa en de landen die eraan grenzen**. **België** is het verst uitgewerkt, daarna **Nederland, Luxemburg, Frankrijk en Duitsland**. De gebruiker kiest een of meer landen, heel Europa of alles.
 
 | Onderdeel | Stand |
 | --- | --- |
@@ -17,9 +17,8 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | Situaties die een hele streek treffen — 18 | concept, wacht op nazicht |
 | Gidsen — 79, ingedeeld naar 12 behoeften | concept, wacht op nazicht |
 | Noodnummers en officiële kanalen België | gebouwd, bronnen gelinkt |
-| Landinfo Nederland, Luxemburg, Frankrijk, Duitsland | concept, wacht op nazicht door een landbeheerder |
+| Landinfo van alle andere landen: noodnummers, alarmering, schuilen, nucleaire sites | concept, wacht op nazicht door een landbeheerder |
 | Kaartlagen en kaartpakketten per land (overzicht, standaard, straatniveau per regio) | gebouwd |
-| Kaart: basiskaart België (PMTiles, tot zoom 9) en tien lagen uit OpenStreetMap | gebouwd |
 | Kaartlagen verrijkt met officiële bronnen en eigen, nagekeken aanvullingen; herkomst per punt; melden vanuit de app | gebouwd voor België, zie [docs/kaartdata.md](docs/kaartdata.md) |
 | Routeplanning te voet, fiets en auto, zonder internet (9 regio's) | gebouwd, zie [docs/routeplanning.md](docs/routeplanning.md) |
 | Satellietbeeld (10 m), hoogte, reliëf en hoogtelijnen voor België, Nederland en Luxemburg | gebouwd, zie [docs/satelliet.md](docs/satelliet.md) |
@@ -32,8 +31,8 @@ Fase 0–1: een werkende eerste versie voor **België**, uitgebreid met **Nederl
 | Vraag het de gidsen: zoeken in gewone taal, letterlijke passages | gebouwd, zie [docs/vraag.md](docs/vraag.md); samenvatten met een taalmodel staat uit |
 | Nabij: berichten en delen zonder internet, baken via het startprogramma | gebouwd, zie [docs/nabij.md](docs/nabij.md) |
 | Eerste hulp — 31 onderwerpen | concept, wacht op nazicht door een zorgverlener |
-| Keuzehulp bij het downloaden (eigen land, buurlanden, kies of alles; per land een detailniveau) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
-| Startprogramma voor Linux, Mac, Windows | gebouwd, nog niet ondertekend |
+| Keuzehulp bij het downloaden (eigen land, buurlanden, kies, heel Europa of alles; per land een detailniveau; Wikipedia) op website, app en startprogramma | gebouwd, zie [docs/downloaden.md](docs/downloaden.md) |
+| Startprogramma voor Windows, Mac, Linux, Raspberry Pi en FreeBSD | gebouwd, nog niet ondertekend; alleen op een Mac uitgeprobeerd |
 | Bronnenregister en nachtelijke bronnenronde | gebouwd |
 | Website in vier talen (nl, fr, de, en) | gebouwd; vertalingen na te lezen |
 | App in vier talen (nl, fr, de, en) | gebouwd; inhoud automatisch vertaald, na te lezen (zie [docs/vertalen.md](docs/vertalen.md)) |
@@ -43,7 +42,7 @@ Wat er niet in zit en waarom: alles waarvoor nog toestemming nodig is (officiël
 ## Opbouw
 
 ```
-data/        landdata (be.json, nl.json, lu.json, fr.json, de.json), het bronnenregister en eigen aanvullingen op de kaart (data/eigen/)
+data/        landdata (één bestand per land), het bronnenregister en eigen aanvullingen op de kaart (data/eigen/)
 pipeline/    Python-scripts: kaartlagen uit OpenStreetMap, schuilplekken, nucleaire zones, basiskaart, routepakketten, bronnenronde
 site/        Astro-site: website op / en de offline web-app op /app/
   worker/    kleine Cloudflare Worker: basiskaart uit R2 (met Range-aanvragen) en de beheeromgeving /beheer/

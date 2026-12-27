@@ -1,0 +1,149 @@
+{
+  "code": "PL",
+  "naam": {
+    "nl": "Polen",
+    "fr": "Pologne",
+    "de": "Polen",
+    "en": "Poland"
+  },
+  "talen": [
+    "pl"
+  ],
+  "bbox": [
+    14.07,
+    49.0,
+    24.15,
+    54.9
+  ],
+  "centrum": [
+    19.4,
+    52.1
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer (werkt ook zonder te kunnen praten via de app Alarm112)",
+      "dringend": true,
+      "bron": "https://www.gov.pl/web/numer-alarmowy-112"
+    },
+    {
+      "nummer": "999",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.pl/web/numer-alarmowy-112"
+    },
+    {
+      "nummer": "998",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.gov.pl/web/numer-alarmowy-112"
+    },
+    {
+      "nummer": "997",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.pl/web/numer-alarmowy-112"
+    },
+    {
+      "nummer": "987",
+      "wat": "Crisiscentrum van het woiwodschap (regio)",
+      "dringend": false,
+      "bron": "https://www.gov.pl/attachment/9aa63303-0c11-4756-9369-646f5ef4a595"
+    },
+    {
+      "nummer": "800 190 590",
+      "wat": "Patiënteninformatielijn van het ziekenfonds NFZ: waar vind je medische hulp",
+      "dringend": false,
+      "bron": "https://pacjent.gov.pl/"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Hulplijn voor volwassenen in psychische nood; ook 800 70 22 22",
+      "dringend": false,
+      "bron": "https://www.gov.pl/attachment/9aa63303-0c11-4756-9369-646f5ef4a595"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.gov.pl/web/numer-alarmowy-112"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Alert RCB",
+      "soort": "alarmering op de telefoon",
+      "wat": "Sms van het regeringscentrum voor veiligheid (RCB) naar telefoons in het bedreigde gebied.",
+      "voorbereiden": "Hou je telefoon opgeladen en lees zulke berichten meteen. Inschrijven is niet nodig.",
+      "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze",
+      "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze"
+    },
+    {
+      "naam": "RSO (Regionalny System Ostrzegania)",
+      "soort": "app",
+      "wat": "Regionaal waarschuwingssysteem van de overheid.",
+      "voorbereiden": "Installeer de app RSO en kies je regio.",
+      "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze",
+      "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze"
+    },
+    {
+      "naam": "Poradnik bezpieczeństwa",
+      "soort": "officiële website",
+      "wat": "Officiële veiligheidsgids van de overheid, ook in het Engels en Oekraïens. Het boekje is naar elk huishouden gestuurd.",
+      "voorbereiden": "Bewaar het papieren boekje of download de pdf op poradnikbezpieczenstwa.gov.pl.",
+      "url": "https://www.gov.pl/web/poradnikbezpieczenstwa",
+      "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa"
+    },
+    {
+      "naam": "Polskie Radio en Telewizja Polska",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep en de regionale zenders van Polskie Radio gelden als betrouwbare bron.",
+      "voorbereiden": "Hou een radio op batterijen of met slinger klaar en noteer de frequentie van je regionale zender.",
+      "url": "https://www.gov.pl/attachment/9aa63303-0c11-4756-9369-646f5ef4a595",
+      "bron": "https://www.gov.pl/attachment/9aa63303-0c11-4756-9369-646f5ef4a595"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Alarm: 3 minuten een op en neer gaande toon. Einde alarm: 3 minuten een gelijke toon. Zet bij alarm radio of tv aan.",
+      "voorbereiden": "Onthoud het verschil. Oefeningen worden vooraf aangekondigd.",
+      "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze",
+      "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/sygnaly-alarmowe-i-komunikaty-ostrzegawcze"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Verwittig wie in de gevarenzone is en verlaat die. Blijf je binnen: sluit en dicht ramen, ventilatie en kachelkleppen, zet de airco uit. Reken bij radioactieve besmetting op minstens enkele dagen binnen. Trek na buiten besmette kleren uit en was je. Volg radio, tv en officiële berichten.",
+    "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/zagrozenia-chemiczne-biologiczne-radiologiczne-i-nuklearne",
+    "uitbreidingszone_km": null,
+    "opmerking": "Polen heeft geen werkende kerncentrale, wel de onderzoeksreactor MARIA in Świerk bij Warschau. Er ligt geen buitenlandse centrale binnen ongeveer 100 km van de grens.",
+    "coordinaten_status": "uit Wikipedia (27-12-2026)",
+    "sites": [
+      {
+        "id": "świerk",
+        "naam": "Świerk (reactor MARIA)",
+        "soort": "Onderzoeksreactor",
+        "land": "PL",
+        "lat": 52.1228,
+        "lon": 21.3439,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/zagrozenia-chemiczne-biologiczne-radiologiczne-i-nuklearne"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Volg bij een alarmsignaal je route naar de schuilplaats en neem je noodrugzak mee; geen lift. Schuilplaatsen hebben een speciaal teken; waar ze zijn, hoor je bij de gemeente of de (vrijwillige) brandweer. Kun je er niet heen: blijf thuis, weg van ramen, bij dragende muren in een middenkamer. Buitenshuis: kelder, ondergrondse garage, tunnel of onderdoorgang.",
+    "bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/schronienia"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Poradnik bezpieczeństwa: minstens 3 liter water per persoon per dag en voorraad voor minstens 3 dagen",
+    "water_status": "officiële waarde",
+    "advies_uren": 72,
+    "advies_bron": "https://www.gov.pl/web/poradnikbezpieczenstwa/dlugotrwaly-brak-pradu-blackout"
+  }
+}

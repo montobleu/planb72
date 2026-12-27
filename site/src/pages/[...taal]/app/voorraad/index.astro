@@ -4,13 +4,14 @@ import Uitleg from '../../../../components/Uitleg.astro';
 import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
-import { landenVoor } from '../../../../lib/data';
+import { landVoor } from '../../../../lib/data';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].voorraad;
-const landen = landenVoor(taal);
+// Eén algemene waarde voor heel Europa; deze landen geven de onderbouwing.
+const landen = ['be', 'nl', 'lu', 'fr', 'de'].map((c) => landVoor(taal, c));
 ---
 <App taal={taal} titel={t.titel} tab="meer">
   <Uitleg taal={taal} hulpmiddel="voorraad" />

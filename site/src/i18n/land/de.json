@@ -1,0 +1,285 @@
+{
+  "_uitleg": "Vertalingen van de teksten in data/landen/de.json. Sleutels: noodnummers op nummer, kanalen op naam, nucleaire sites op soort. Getallen en nummers blijven gelijk aan het origineel (pipeline/controleer_inhoud.py). Status: automatisch vertaald, nog niet nagelezen.",
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Pompiers et ambulance",
+      "110": "Police",
+      "116 117": "Ärztlicher Bereitschaftsdienst : médecin de garde si vous êtes malade le soir, le week-end ou un jour férié. Joignable jour et nuit. En cas de danger de mort, appelez le 112.",
+      "115": "Behördenrufnummer : numéro d'information général de l'administration",
+      "0800 111 0 111": "Telefonseelsorge (écoute téléphonique) : jour et nuit, gratuit et anonyme sur demande",
+      "0800 111 0 222": "Telefonseelsorge (deuxième numéro) : jour et nuit, gratuit et anonyme sur demande",
+      "116 123": "Telefonseelsorge (troisième numéro) : jour et nuit, gratuit et anonyme sur demande",
+      "116 016": "Hilfetelefon Gewalt gegen Frauen (violences faites aux femmes) : jour et nuit, toute l'année, aussi dans 18 autres langues. Anonyme et gratuit.",
+      "116 111": "Nummer gegen Kummer : ligne pour enfants et adolescents, du lundi au samedi de 14 à 20 heures, gratuite et anonyme",
+      "0800 111 0 550": "Nummer gegen Kummer : ligne pour les parents, lundi, mercredi et vendredi de 9 à 17 heures, mardi et jeudi de 9 à 19 heures",
+      "116 000": "Ligne d'aide en cas d'enfants disparus (Initiative Vermisste Kinder) : jour et nuit, gratuite",
+      "030 19240": "Centre antipoison de Berlin (Charité Universitätsmedizin)",
+      "0228 19240": "Centre antipoison de Bonn (Universitätsklinikum Bonn)",
+      "0361 730730": "Centre antipoison d'Erfurt, pour le Mecklembourg-Poméranie-Occidentale, la Saxe, la Saxe-Anhalt et la Thuringe",
+      "0761 19240": "Centre antipoison de Fribourg (Universitätsklinikum Freiburg)",
+      "0551 19240": "Centre antipoison de Göttingen (GIZ-Nord), pour Brême, Hambourg, la Basse-Saxe et le Schleswig-Holstein",
+      "06131 19240": "Centre antipoison de Mayence, pour la Rhénanie-Palatinat, la Hesse et la Sarre",
+      "089 19240": "Centre antipoison de Munich (TUM Klinikum rechts der Isar)"
+    },
+    "kanalen": {
+      "Warn-App NINA": {
+        "soort": "application",
+        "wat": "Application d'alerte du gouvernement fédéral (BBK). Diffuse les alertes de la protection civile et de la police, les alertes météo du Deutscher Wetterdienst et des informations sur les crues. Sans zones auxquelles vous êtes abonné, vous ne recevez aucune alerte.",
+        "voorbereiden": "Installez NINA et abonnez-vous à votre lieu de résidence et au lieu où vous travaillez ou étudiez. Activez les notifications push, éventuellement aussi pour votre position actuelle."
+      },
+      "Cell Broadcast": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte envoyée directement sur votre téléphone portable, sans inscription et sans application. L'expéditeur est indiqué dans le message. Un message compte au maximum 500 caractères. La fin d'alerte n'est pas diffusée par Cell Broadcast.",
+        "voorbereiden": "Mettez votre téléphone à jour : Android 11 ou supérieur, iOS 16.1 ou supérieur. L'appareil doit être allumé et ne pas être en mode avion."
+      },
+      "Bundeswarnportal warnung.bund.de": {
+        "naam": "Portail fédéral d'alerte warnung.bund.de",
+        "soort": "site officiel",
+        "wat": "Vue d'ensemble de toutes les alertes en cours en Allemagne. Vous pouvez y vérifier qu'un message est authentique.",
+        "voorbereiden": "Enregistrez warnung.bund.de dans les favoris de votre téléphone."
+      },
+      "Modulares Warnsystem (MoWaS)": {
+        "naam": "Système d'alerte modulaire (MoWaS)",
+        "soort": "système d'alerte",
+        "wat": "Système par lequel la Fédération, les Länder et les communes diffusent des alertes. Une alerte part en même temps vers NINA, Cell Broadcast, la radio, la télévision, des sites web et les panneaux d'information numériques en ville. Les sirènes ne donnent qu'un signal d'alarme.",
+        "voorbereiden": "Aucune action nécessaire. Vous recevez les messages de MoWaS par les autres canaux de cette liste."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte : un son hurlant montant et descendant pendant une minute. Fin d'alerte : un son continu pendant une minute. Il n'y a pas de sirènes partout en Allemagne ; chaque commune décide elle-même. Une sirène ne dit pas ce qui se passe : cherchez l'explication à la radio, sur une application ou sur un site.",
+        "voorbereiden": "Demandez à votre commune s'il y a des sirènes et si elles utilisent des signaux supplémentaires propres."
+      },
+      "Bundesweiter Warntag": {
+        "naam": "Journée nationale d'alerte (Bundesweiter Warntag)",
+        "soort": "test",
+        "wat": "Chaque année, le deuxième jeudi de septembre, à 11 heures, une alerte d'essai est diffusée par la radio, la télévision, les panneaux numériques, les applications et Cell Broadcast. De nombreuses communes testent alors aussi les sirènes et les véhicules à haut-parleurs. La fin d'alerte suit vers 11.45. La prochaine journée d'alerte a lieu le 9 septembre 2027.",
+        "voorbereiden": "Lors de la journée d'alerte, vérifiez que votre téléphone reçoit l'alerte."
+      },
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Vous recevez la plupart des informations par les applications d'alerte et la radio. Si le réseau mobile et internet tombent en panne, les applications et les alertes sur téléphone disparaissent aussi. Les stations de radio fonctionnent encore.",
+        "voorbereiden": "Gardez à portée de main une radio à piles, une radio à manivelle ou l'autoradio. Ils fonctionnent aussi pendant une panne de courant."
+      },
+      "KATWARN, BIWAPP en regionale apps": {
+        "naam": "KATWARN, BIWAPP et applications régionales",
+        "soort": "application",
+        "wat": "Autres applications d'alerte que le BBK mentionne à côté de NINA.",
+        "voorbereiden": "Vérifiez quelle application votre Land ou votre commune utilise."
+      },
+      "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen": {
+        "soort": "site officiel",
+        "wat": "Guide du BBK avec des informations et des conseils pour toutes sortes de situations d'urgence, avec des listes de contrôle à la fin. Téléchargeable gratuitement ou à commander sur papier.",
+        "voorbereiden": "Téléchargez le guide et la liste de contrôle et conservez une version imprimée chez vous."
+      }
+    },
+    "nucleair": {
+      "opmerking": "L'Allemagne prévoit trois zones autour d'une centrale nucléaire. Zone centrale (Zentralzone), jusqu'à environ 5 km : la mise à l'abri, les comprimés d'iode et l'évacuation sont préparés, quelle que soit la direction du vent ; évacuation en 6 heures environ. Zone intermédiaire (Mittelzone), jusqu'à environ 20 km : les mêmes mesures, selon la direction du vent ; évacuation en 24 heures. Zone extérieure (Außenzone), jusqu'à environ 100 km : mise à l'abri, distribution de comprimés d'iode et mise en garde contre la consommation d'aliments fraîchement récoltés. Dans toute l'Allemagne, des comprimés d'iode sont prévus pour les enfants et les jeunes de moins de 18 ans et pour les femmes enceintes. Les limites sont adaptées sur place au relief, à l'habitat et aux limites administratives. L'Allemagne n'a plus elle-même de centrale nucléaire en service ; la carte montre les centrales des pays voisins pour lesquelles l'Allemagne prévoit des zones, et des installations nucléaires allemandes sans zones fixes.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, centre du terrain), consulté le 2026-11-17",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Kerncentrale, definitief stilgelegd in 2020": "Centrale nucléaire, définitivement arrêtée en 2020",
+        "Onderzoeksreactor": "Réacteur de recherche",
+        "Uraanverrijking": "Enrichissement d'uranium",
+        "Splijtstoffabriek": "Usine de combustible nucléaire"
+      },
+      "kernboodschap": "Rentrez et restez à l'intérieur. Fermez les fenêtres et les portes et coupez la ventilation et la climatisation. Ne prenez des comprimés d'iode que si les autorités le demandent expressément. C'est le Land qui décide d'une évacuation et qui la dirige."
+    },
+    "schuilen": {
+      "advies": "L'Allemagne a cessé en 2007 de construire et d'entretenir des abris publics. La Fédération et les Länder discutent de leur éventuelle remise en service. Un inventaire numérique de tous les abris accessibles est prévu. En cas d'explosions ou d'attaque aérienne : une cave sans fenêtres protège le mieux. Sans cave, allez dans un espace intérieur comme une cage d'escalier, une salle de bains ou un couloir, et évitez le grenier. Les écoles, les musées, les parkings souterrains et les stations de métro peuvent aussi offrir une protection ; restez loin des entrées ouvertes, des fenêtres et des portes. En cas de gaz ou de vapeurs dehors : entrez dans un bâtiment, fermez les fenêtres et les portes, coupez la ventilation et montez de préférence à un étage supérieur. En cas de rejet de substances radioactives : le plus bas possible, de préférence dans une cave."
+    },
+    "voorraad": {
+      "water_bron": "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen (2e édition, 11/2025) : idéalement 2 litres par personne et par jour, dont 0,5 litre pour cuisiner",
+      "water_status": "Confirmé dans le guide du BBK. Le BBK conseille que chaque ménage puisse si possible se débrouiller seul pendant 10 jours ; des réserves pour au moins 3 jours aident déjà beaucoup."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Feuerwehr und Rettungsdienst",
+      "110": "Polizei",
+      "116 117": "Ärztlicher Bereitschaftsdienst: wenn Sie abends, am Wochenende oder an einem Feiertag krank sind. Tag und Nacht erreichbar. Bei Lebensgefahr rufen Sie die 112 an.",
+      "115": "Behördenrufnummer: allgemeine Auskunftsnummer der Verwaltung",
+      "0800 111 0 111": "Telefonseelsorge: Tag und Nacht, kostenlos und auf Wunsch anonym",
+      "0800 111 0 222": "Telefonseelsorge (zweite Nummer): Tag und Nacht, kostenlos und auf Wunsch anonym",
+      "116 123": "Telefonseelsorge (dritte Nummer): Tag und Nacht, kostenlos und auf Wunsch anonym",
+      "116 016": "Hilfetelefon Gewalt gegen Frauen: Tag und Nacht, das ganze Jahr, auch in 18 weiteren Sprachen. Anonym und kostenlos.",
+      "116 111": "Nummer gegen Kummer: Kinder- und Jugendtelefon, montags bis samstags von 14 bis 20 Uhr, kostenlos und anonym",
+      "0800 111 0 550": "Nummer gegen Kummer: Elterntelefon, montags, mittwochs und freitags von 9 bis 17 Uhr, dienstags und donnerstags von 9 bis 19 Uhr",
+      "116 000": "Hotline für vermisste Kinder (Initiative Vermisste Kinder): Tag und Nacht, kostenlos",
+      "030 19240": "Giftnotruf Berlin (Charité Universitätsmedizin)",
+      "0228 19240": "Giftnotruf Bonn (Universitätsklinikum Bonn)",
+      "0361 730730": "Giftnotruf Erfurt, für Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen",
+      "0761 19240": "Giftnotruf Freiburg (Universitätsklinikum Freiburg)",
+      "0551 19240": "Giftnotruf Göttingen (GIZ-Nord), für Bremen, Hamburg, Niedersachsen und Schleswig-Holstein",
+      "06131 19240": "Giftnotruf Mainz, für Rheinland-Pfalz, Hessen und das Saarland",
+      "089 19240": "Giftnotruf München (TUM Klinikum rechts der Isar)"
+    },
+    "kanalen": {
+      "Warn-App NINA": {
+        "soort": "App",
+        "wat": "Warn-App des Bundes (BBK). Liefert Warnungen des Bevölkerungsschutzes und der Polizei, Wetterwarnungen des Deutschen Wetterdienstes und Informationen zu Hochwasser. Ohne abonnierte Gebiete erhalten Sie keine Warnung.",
+        "voorbereiden": "Installieren Sie NINA und abonnieren Sie Ihren Wohnort und den Ort, an dem Sie arbeiten oder studieren. Aktivieren Sie Push-Mitteilungen, eventuell auch für Ihren aktuellen Standort."
+      },
+      "Cell Broadcast": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnung direkt auf Ihr Mobiltelefon, ohne Anmeldung und ohne App. Der Absender steht in der Meldung. Eine Meldung ist höchstens 500 Zeichen lang. Eine Entwarnung kommt nicht über Cell Broadcast.",
+        "voorbereiden": "Aktualisieren Sie Ihr Telefon: Android 11 oder höher, iOS 16.1 oder höher. Das Gerät muss eingeschaltet und darf nicht im Flugmodus sein."
+      },
+      "Bundeswarnportal warnung.bund.de": {
+        "soort": "offizielle Website",
+        "wat": "Übersicht über alle aktuellen Warnungen in Deutschland. Hier können Sie prüfen, ob eine Meldung echt ist.",
+        "voorbereiden": "Speichern Sie warnung.bund.de als Lesezeichen auf Ihrem Telefon."
+      },
+      "Modulares Warnsystem (MoWaS)": {
+        "soort": "Warnsystem",
+        "wat": "System, mit dem Bund, Länder und Gemeinden warnen. Eine Warnung geht gleichzeitig an NINA, Cell Broadcast, Radio, Fernsehen, Websites und digitale Informationstafeln in der Stadt. Sirenen geben nur ein Alarmsignal.",
+        "voorbereiden": "Keine Handlung nötig. Sie erreichen MoWaS über die anderen Kanäle in dieser Liste."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Warnung: eine Minute lang ein auf- und abschwellender Heulton. Entwarnung: eine Minute lang ein gleichbleibender Ton. Nicht überall in Deutschland gibt es Sirenen; jede Gemeinde entscheidet selbst. Eine Sirene sagt nicht, was los ist: Suchen Sie die Erklärung über Radio, App oder Website.",
+        "voorbereiden": "Fragen Sie bei Ihrer Gemeinde, ob es Sirenen gibt und ob sie eigene, zusätzliche Signale verwenden."
+      },
+      "Bundesweiter Warntag": {
+        "soort": "Test",
+        "wat": "Jedes Jahr am zweiten Donnerstag im September wird um 11 Uhr eine Probewarnung über Radio, Fernsehen, digitale Tafeln, Apps und Cell Broadcast verschickt. Viele Gemeinden testen dann auch Sirenen und Lautsprecherwagen. Gegen 11.45 Uhr folgt die Entwarnung. Der nächste Warntag ist am 9. September 2027.",
+        "voorbereiden": "Prüfen Sie am Warntag, ob Ihr Telefon die Warnung empfängt."
+      },
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Die meisten Informationen erhalten Sie über Warn-Apps und Radio. Fallen Mobilfunk und Internet aus, fallen auch die Apps und die Warnungen auf das Telefon weg. Radiosender funktionieren dann noch.",
+        "voorbereiden": "Halten Sie ein Batterieradio, ein Kurbelradio oder das Autoradio bereit. Sie funktionieren auch bei einem Stromausfall."
+      },
+      "KATWARN, BIWAPP en regionale apps": {
+        "naam": "KATWARN, BIWAPP und regionale Apps",
+        "soort": "App",
+        "wat": "Weitere Warn-Apps, die das BBK neben NINA nennt.",
+        "voorbereiden": "Prüfen Sie, welche App Ihr Bundesland oder Ihre Gemeinde nutzt."
+      },
+      "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen": {
+        "soort": "offizielle Website",
+        "wat": "Ratgeber des BBK mit Informationen und Ratschlägen für verschiedenste Notlagen, mit Checklisten am Ende. Kostenlos herunterzuladen oder gedruckt zu bestellen.",
+        "voorbereiden": "Laden Sie den Ratgeber und die Checkliste herunter und bewahren Sie eine gedruckte Fassung zu Hause auf."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Deutschland plant rund um ein Kernkraftwerk drei Zonen. Zentralzone, bis etwa 5 km: Schutz suchen, Jodtabletten und Evakuierung werden vorbereitet, unabhängig von der Windrichtung; Evakuierung innerhalb von etwa 6 Stunden. Mittelzone, bis etwa 20 km: dieselben Maßnahmen, abhängig von der Windrichtung; Evakuierung innerhalb von 24 Stunden. Außenzone, bis etwa 100 km: Schutz suchen, Verteilung von Jodtabletten und eine Warnung vor dem Verzehr frisch geernteter Lebensmittel. In ganz Deutschland sind Jodtabletten für Kinder und Jugendliche unter 18 Jahren und für Schwangere vorgesehen. Die Grenzen werden vor Ort an Gelände, Besiedlung und Verwaltungsgrenzen angepasst. Deutschland selbst hat kein Kernkraftwerk mehr in Betrieb; die Karte zeigt die Kraftwerke in den Nachbarländern, für die Deutschland Zonen plant, und deutsche kerntechnische Anlagen ohne feste Zonen.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, Mittelpunkt des Geländes), abgerufen am 2026-11-17",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Kerncentrale, definitief stilgelegd in 2020": "Kernkraftwerk, 2020 endgültig stillgelegt",
+        "Onderzoeksreactor": "Forschungsreaktor",
+        "Uraanverrijking": "Urananreicherung",
+        "Splijtstoffabriek": "Brennelementefabrik"
+      },
+      "kernboodschap": "Gehen Sie ins Haus und bleiben Sie drinnen. Schließen Sie Fenster und Türen und schalten Sie Lüftung und Klimaanlage aus. Nehmen Sie Jodtabletten nur ein, wenn die Behörden ausdrücklich dazu auffordern. Das Bundesland entscheidet über eine Evakuierung und leitet sie."
+    },
+    "schuilen": {
+      "advies": "Deutschland hat 2007 den Bau und Unterhalt öffentlicher Schutzräume eingestellt. Bund und Länder beraten, ob sie wieder genutzt werden können. Ein digitales Verzeichnis aller zugänglichen Zufluchtsorte ist geplant. Bei Explosionen oder einem Luftangriff: Ein Keller ohne Fenster schützt am besten. Ohne Keller gehen Sie in einen innen liegenden Raum wie Treppenhaus, Badezimmer oder Flur und meiden Sie den Dachboden. Auch Schulen, Museen, Tiefgaragen und U-Bahn-Stationen können Schutz bieten; bleiben Sie weit weg von offenen Eingängen, Fenstern und Türen. Bei Gasen oder Dämpfen draußen: Gehen Sie in ein Gebäude, schließen Sie Fenster und Türen, schalten Sie die Lüftung aus und gehen Sie möglichst in ein höheres Stockwerk. Bei freigesetzten radioaktiven Stoffen: so tief wie möglich, am besten in einen Keller."
+    },
+    "voorraad": {
+      "water_bron": "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen (2. Auflage, 11/2025): idealerweise 2 Liter pro Person und Tag, davon 0,5 Liter zum Kochen",
+      "water_status": "Im BBK-Ratgeber bestätigt. Das BBK rät, dass sich jeder Haushalt möglichst 10 Tage selbst versorgen kann; ein Vorrat für mindestens 3 Tage hilft schon sehr."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Fire brigade and ambulance",
+      "110": "Police",
+      "116 117": "Ärztlicher Bereitschaftsdienst: out-of-hours doctor if you are ill in the evening, at the weekend or on a public holiday. Available day and night. If life is in danger, call 112.",
+      "115": "Behördenrufnummer: general government information number",
+      "0800 111 0 111": "Telefonseelsorge (crisis helpline): day and night, free and anonymous if you wish",
+      "0800 111 0 222": "Telefonseelsorge (second number): day and night, free and anonymous if you wish",
+      "116 123": "Telefonseelsorge (third number): day and night, free and anonymous if you wish",
+      "116 016": "Hilfetelefon Gewalt gegen Frauen (violence against women): day and night, all year, also in 18 other languages. Anonymous and free.",
+      "116 111": "Nummer gegen Kummer: helpline for children and young people, Monday to Saturday from 14 to 20 hours, free and anonymous",
+      "0800 111 0 550": "Nummer gegen Kummer: helpline for parents, Monday, Wednesday and Friday from 9 to 17 hours, Tuesday and Thursday from 9 to 19 hours",
+      "116 000": "Missing children helpline (Initiative Vermisste Kinder): day and night, free",
+      "030 19240": "Berlin poison centre (Charité Universitätsmedizin)",
+      "0228 19240": "Bonn poison centre (Universitätsklinikum Bonn)",
+      "0361 730730": "Erfurt poison centre, for Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia",
+      "0761 19240": "Freiburg poison centre (Universitätsklinikum Freiburg)",
+      "0551 19240": "Göttingen poison centre (GIZ-Nord), for Bremen, Hamburg, Lower Saxony and Schleswig-Holstein",
+      "06131 19240": "Mainz poison centre, for Rhineland-Palatinate, Hesse and Saarland",
+      "089 19240": "Munich poison centre (TUM Klinikum rechts der Isar)"
+    },
+    "kanalen": {
+      "Warn-App NINA": {
+        "soort": "app",
+        "wat": "Federal government warning app (BBK). Delivers civil protection and police warnings, weather warnings from the Deutscher Wetterdienst and flood information. Without subscribed areas you get no warning.",
+        "voorbereiden": "Install NINA and subscribe to your home town and the place where you work or study. Turn on push notifications, possibly also for your current location."
+      },
+      "Cell Broadcast": {
+        "soort": "phone alert",
+        "wat": "Warning sent straight to your mobile phone, with no sign-up and no app. The sender is shown in the message. A message is at most 500 characters long. No all-clear is sent by Cell Broadcast.",
+        "voorbereiden": "Update your phone: Android 11 or higher, iOS 16.1 or higher. The device must be on and not in flight mode."
+      },
+      "Bundeswarnportal warnung.bund.de": {
+        "naam": "Federal warning portal warnung.bund.de",
+        "soort": "official website",
+        "wat": "Overview of all current warnings in Germany. Here you can check whether a message is genuine.",
+        "voorbereiden": "Bookmark warnung.bund.de on your phone."
+      },
+      "Modulares Warnsystem (MoWaS)": {
+        "naam": "Modular warning system (MoWaS)",
+        "soort": "warning system",
+        "wat": "System used by the federal government, states and municipalities to issue warnings. A warning goes at the same time to NINA, Cell Broadcast, radio, television, websites and digital information boards in town. Sirens only give an alarm signal.",
+        "voorbereiden": "No action needed. MoWaS reaches you through the other channels in this list."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Warning: a wailing tone rising and falling for one minute. All clear: a steady tone for one minute. There are not sirens everywhere in Germany; each municipality decides for itself. A siren does not say what is happening: look for the explanation on the radio, an app or a website.",
+        "voorbereiden": "Ask your municipality whether there are sirens and whether they use extra signals of their own."
+      },
+      "Bundesweiter Warntag": {
+        "naam": "Nationwide Warning Day (Bundesweiter Warntag)",
+        "soort": "test",
+        "wat": "Every year on the second Thursday of September, a test warning is sent at 11 o'clock by radio, television, digital boards, apps and Cell Broadcast. Many municipalities also test sirens and loudspeaker vehicles then. The all clear follows at around 11:45. The next Warning Day is on 9 September 2027.",
+        "voorbereiden": "On Warning Day, check whether your phone receives the warning."
+      },
+      "Radio en tv": {
+        "naam": "Radio and television",
+        "soort": "radio and television",
+        "wat": "You get most information through warning apps and the radio. If the mobile network and internet fail, the apps and phone warnings are lost too. Radio stations still work then.",
+        "voorbereiden": "Keep a battery radio, a wind-up radio or your car radio ready. They also work during a power cut."
+      },
+      "KATWARN, BIWAPP en regionale apps": {
+        "naam": "KATWARN, BIWAPP and regional apps",
+        "soort": "app",
+        "wat": "Other warning apps that the BBK mentions alongside NINA.",
+        "voorbereiden": "Check which app your state or municipality uses."
+      },
+      "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen": {
+        "soort": "official website",
+        "wat": "BBK guide with information and advice for all kinds of emergencies, with checklists at the back. Free to download or to order on paper.",
+        "voorbereiden": "Download the guide and the checklist and keep a printed copy at home."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Germany plans three zones around a nuclear power plant. Central zone (Zentralzone), up to about 5 km: sheltering, iodine tablets and evacuation are prepared regardless of wind direction; evacuation within about 6 hours. Middle zone (Mittelzone), up to about 20 km: the same measures, depending on wind direction; evacuation within 24 hours. Outer zone (Außenzone), up to about 100 km: sheltering, distribution of iodine tablets and a warning against eating freshly harvested food. Throughout Germany, iodine tablets are provided for children and young people under 18 and for pregnant women. The boundaries are adjusted locally to terrain, settlement and administrative borders. Germany itself no longer has a nuclear power plant in operation; the map shows the plants in neighbouring countries for which Germany plans zones, and German nuclear installations without fixed zones.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, centre of the site), retrieved on 2026-11-17",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Kerncentrale, definitief stilgelegd in 2020": "Nuclear power plant, permanently shut down in 2020",
+        "Onderzoeksreactor": "Research reactor",
+        "Uraanverrijking": "Uranium enrichment",
+        "Splijtstoffabriek": "Nuclear fuel plant"
+      },
+      "kernboodschap": "Go indoors and stay indoors. Close windows and doors and switch off ventilation and air conditioning. Only take iodine tablets when the authorities expressly ask you to. The federal state decides on an evacuation and runs it."
+    },
+    "schuilen": {
+      "advies": "Germany stopped building and maintaining public shelters in 2007. The federal government and the states are discussing whether they can be used again. A digital register of all accessible shelter places is planned. In explosions or an air raid: a cellar without windows protects best. Without a cellar, go to an inner space such as a stairwell, bathroom or hallway, and avoid the attic. Schools, museums, underground car parks and metro stations can also offer protection; stay well away from open entrances, windows and doors. With gases or fumes outside: go into a building, close windows and doors, switch off ventilation and preferably go to a higher floor. If radioactive substances have been released: as low as possible, preferably in a cellar."
+    },
+    "voorraad": {
+      "water_bron": "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen (2nd edition, 11/2025): ideally 2 litres per person per day, of which 0.5 litres for cooking",
+      "water_status": "Confirmed in the BBK guide. The BBK advises that every household should if possible be able to manage on its own for 10 days; supplies for at least 3 days already help a lot."
+    }
+  }
+}

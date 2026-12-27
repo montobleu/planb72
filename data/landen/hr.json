@@ -1,0 +1,152 @@
+{
+  "code": "HR",
+  "naam": {
+    "nl": "Kroatië",
+    "fr": "Croatie",
+    "de": "Kroatien",
+    "en": "Croatia"
+  },
+  "talen": [
+    "hr"
+  ],
+  "bbox": [
+    13.49,
+    42.38,
+    19.45,
+    46.56
+  ],
+  "centrum": [
+    16.4,
+    45.1
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: alle hulpdiensten, dag en nacht, ook per sms",
+      "dringend": true,
+      "bron": "https://gov.hr/hr/112-jedinstveni-europski-broj-za-hitne-sluzbe/1184"
+    },
+    {
+      "nummer": "192",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://civilna-zastita.gov.hr/"
+    },
+    {
+      "nummer": "193",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://gov.hr/hr/112-jedinstveni-europski-broj-za-hitne-sluzbe/1184"
+    },
+    {
+      "nummer": "194",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://gov.hr/hr/112-jedinstveni-europski-broj-za-hitne-sluzbe/1184"
+    },
+    {
+      "nummer": "195",
+      "wat": "Redding op zee",
+      "dringend": true,
+      "bron": "https://gov.hr/hr/112-jedinstveni-europski-broj-za-hitne-sluzbe/1184"
+    },
+    {
+      "nummer": "01 2348 342",
+      "wat": "Antigifcentrum",
+      "dringend": false,
+      "bron": "https://www.imi.hr/hr/jedinica/centar-za-kontrolu-otrovanja/"
+    },
+    {
+      "nummer": "01 2376 470",
+      "wat": "Crisislijn zelfmoordpreventie (KBC Zagreb), dag en nacht",
+      "dringend": false,
+      "bron": "https://www.hzjz.hr/wp-content/uploads/2025/09/Letak_Svjetski-dan-prevencije-suicida.pdf"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon (Hrabri telefon), werkdagen 9 tot 20 uur",
+      "dringend": false,
+      "bron": "https://hrabritelefon.hr/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "SRUUK",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingsbericht van de overheid op elke mobiele telefoon in het getroffen gebied, ook bij roaming. Er staat in wat er dreigt en wat je moet doen.",
+      "voorbereiden": "Laat noodmeldingen op je telefoon aanstaan.",
+      "url": "https://gov.hr/hr/znakovi-za-uzbunjivanje/1640",
+      "bron": "https://gov.hr/hr/znakovi-za-uzbunjivanje/1640"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Naderend gevaar: 100 seconden, drie gelijke tonen van 20 seconden met twee golvende tonen van 20 seconden ertussen. Onmiddellijk gevaar: golvende toon van 60 seconden. Gevaar voorbij: gelijke toon van 60 seconden. Brandweeroproep: drie tonen van 20 seconden met pauzes van 15 seconden. Test: elke eerste zaterdag van de maand om 12 uur met het signaal gevaar voorbij.",
+      "voorbereiden": "Leer het verschil. Bij een alarmsignaal: ga binnen en zet radio of tv aan.",
+      "url": "https://gov.hr/hr/znakovi-za-uzbunjivanje/1640",
+      "bron": "https://narodne-novine.nn.hr/clanci/sluzbeni/2016_07_61_1527.html"
+    },
+    {
+      "naam": "HRT (openbare omroep)",
+      "soort": "radio en tv",
+      "wat": "De mededeling na de sirenes gaat via radio en tv. HRT is de openbare omroep, met Hrvatski radio als landelijke zender.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van Hrvatski radio bij jou.",
+      "url": "https://www.hrt.hr/",
+      "bron": "https://gov.hr/hr/znakovi-za-uzbunjivanje/1640"
+    },
+    {
+      "naam": "Civiele bescherming",
+      "soort": "officiële website",
+      "wat": "Ravnateljstvo civilne zaštite: instructies bij rampen en de alarmsignalen.",
+      "voorbereiden": "Bewaar de folder met alarmsignalen op papier.",
+      "url": "https://civilna-zastita.gov.hr/",
+      "bron": "https://civilna-zastita.gov.hr/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen naar binnen. Sluit ramen en deuren, zet alle ventilatie uit en dicht kieren. Zet radio of tv aan. Eet en drink alleen wat al in huis was. Neem jodiumtabletten alleen als de bevoegde diensten het zeggen.",
+    "bron": "https://gov.hr/hr/nuklearne-i-radioloske-nesrece/1180",
+    "uitbreidingszone_km": null,
+    "opmerking": "Kroatië heeft geen eigen kerncentrale. Krško (Slovenië) ligt vlak over de grens, niet ver van Zagreb. Paks (Hongarije) ligt binnen ongeveer 100 km van het noordoosten.",
+    "coordinaten_status": "coördinaten uit OpenStreetMap (27-12-2026): middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "krško",
+        "naam": "Krško",
+        "soort": "Kerncentrale",
+        "land": "SI",
+        "lat": 45.9382,
+        "lon": 15.5159,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "paks",
+        "naam": "Paks",
+        "soort": "Kerncentrale",
+        "land": "HU",
+        "lat": 46.5776,
+        "lon": 18.8487,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://gov.hr/hr/nuklearne-i-radioloske-nesrece/1180"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over een netwerk van openbare schuilplaatsen is geen officiële informatie gevonden. Bij een stralingsongeval schuil je binnen, in een kamer met zo weinig mogelijk ramen en deuren, tot de diensten zeggen dat het veilig is.",
+    "bron": "https://gov.hr/hr/nuklearne-i-radioloske-nesrece/1180"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://civilna-zastita.gov.hr/upute-za-gradjane-7375/7375"
+  }
+}

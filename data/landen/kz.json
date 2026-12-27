@@ -1,0 +1,113 @@
+{
+  "code": "KZ",
+  "naam": {
+    "nl": "Kazachstan",
+    "fr": "Kazakhstan",
+    "de": "Kasachstan",
+    "en": "Kazakhstan"
+  },
+  "talen": [
+    "kk",
+    "ru"
+  ],
+  "bbox": [
+    46.49,
+    40.56,
+    87.32,
+    55.45
+  ],
+  "centrum": [
+    66.92,
+    48.02
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Redding en noodhulp",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help"
+    },
+    {
+      "nummer": "101",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes „Aandacht allen”",
+      "soort": "signaal",
+      "wat": "Sirenes en luidsprekers roepen op om te luisteren: daarna volgt een noodbericht op tv en radio.",
+      "voorbereiden": "Zet bij de sirene meteen de tv of radio aan.",
+      "url": "https://rus.azattyq-ruhy.kz/society/47388-sireny-zazvuchat-po-vsemu-kazakhstanu-1-marta/amp",
+      "bron": "https://rus.azattyq-ruhy.kz/society/47388-sireny-zazvuchat-po-vsemu-kazakhstanu-1-marta/amp"
+    },
+    {
+      "naam": "Qazaq radio",
+      "soort": "radio en tv",
+      "wat": "Landelijke radio. FM onder meer: Astana 106,8, Almaty 101,0, Sjymkent 106,4, Qaraghandy 103,4.",
+      "voorbereiden": "Noteer de frequentie bij jou en hou een radio op batterijen klaar.",
+      "url": "https://qazradio.fm/kz/",
+      "bron": "https://qazradio.fm/kz/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Zet bij een sirene de tv of radio aan en volg de instructies.",
+    "bron": "https://rus.azattyq-ruhy.kz/society/47388-sireny-zazvuchat-po-vsemu-kazakhstanu-1-marta/amp",
+    "uitbreidingszone_km": null,
+    "opmerking": "Kazachstan heeft nog geen werkende kerncentrale, wel onderzoeksreactoren in Alatau (bij Almaty) en Koertsjatov. We vonden geen apart overheidsadvies voor een kernongeval en geen zones.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026); Koertsjatov: middelpunt van de stad, niet van de reactoren",
+    "sites": [
+      {
+        "id": "alatau",
+        "naam": "Alatau (VVR-K)",
+        "soort": "Onderzoeksreactor",
+        "land": "KZ",
+        "lat": 43.3484,
+        "lon": 77.1516,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "koertsjatov",
+        "naam": "Koertsjatov (IGR, IVG.1M)",
+        "soort": "Onderzoeksreactor",
+        "land": "KZ",
+        "lat": 50.747,
+        "lon": 78.5388,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.inp.kz/en"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "We vonden geen officiële informatie over openbare schuilplaatsen. Volg bij een sirene de instructies op tv en radio.",
+    "bron": "https://rus.azattyq-ruhy.kz/society/47388-sireny-zazvuchat-po-vsemu-kazakhstanu-1-marta/amp"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "We vonden geen officieel voorraadadvies.",
+    "advies_uren": null,
+    "advies_bron": "https://www.gov.kz/memleket/entities/emer"
+  }
+}

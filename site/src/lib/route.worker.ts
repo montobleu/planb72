@@ -6,11 +6,12 @@ import { leesNetwerkdeel, leesZoekdeel, PakketFout, voegSamen, type Graaf, type 
 import { bereken, maakGeheugen, maakRaster, type Geheugen, type Modus, type Punt, type Raster } from './route';
 import { AANWIJZINGEN } from '../i18n/tools/route-aanwijzingen';
 import type { Taal } from '../i18n/talen';
+import { alsBlob, type SchijfDeel } from './schijf';
 
 export type Vraag =
   // De taal van de pagina, als eerste bericht.
   | { soort: 'taal'; taal: Taal }
-  | { soort: 'pakketten'; pakketten: { id: string; bbox: [number, number, number, number]; bestand: Blob }[] }
+  | { soort: 'pakketten'; pakketten: { id: string; bbox: [number, number, number, number]; bestand: Blob | SchijfDeel }[] }
   | { soort: 'route'; nr: number; van: Punt; naar: Punt; modus: Modus }
   | { soort: 'zoek'; nr: number; tekst: string; nabij?: Punt };
 
@@ -159,7 +160,7 @@ self.onmessage = async (ev: MessageEvent<Vraag>) => {
       t = AANWIJZINGEN[taal];
       punten = null;
     } else if (v.soort === 'pakketten') {
-      pakketten = v.pakketten;
+      pakketten = v.pakketten.map((p) => ({ ...p, bestand: alsBlob(p.bestand) }));
       for (const id of [...zoekdelen.keys()]) if (!pakketten.some((p) => p.id === id)) zoekdelen.delete(id);
       for (const id of [...netwerken.keys()]) if (!pakketten.some((p) => p.id === id)) netwerken.delete(id);
       huidig = null;

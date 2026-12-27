@@ -1,0 +1,164 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen (centrale de la police). Fonctionne aussi avec une carte SIM étrangère ou sans crédit.",
+      "117": "Police",
+      "118": "Pompiers",
+      "144": "Ambulance",
+      "1414": "Rega, sauvetage par hélicoptère",
+      "145": "Centre antipoison (intoxication)",
+      "143": "La Main Tendue : écoute en cas de détresse (20 à 70 centimes par appel)",
+      "147": "Ligne d'aide pour enfants et jeunes (Pro Juventute)"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alarmes, alertes et consignes des autorités par application et site web, pour l'endroit où vous êtes.",
+        "voorbereiden": "Installez l'application et choisissez vos cantons comme favoris."
+      },
+      "Radio: SRG-zenders": {
+        "naam": "Radio : chaînes de la SSR",
+        "soort": "radio et télévision",
+        "wat": "Après une alarme, les chaînes de la SSR et de nombreuses radios privées diffusent les consignes. Réception en DAB+ ; la SSR émet aussi de nouveau en FM, sur les mêmes fréquences qu'avant (environ 80% de la population).",
+        "voorbereiden": "Gardez une radio à piles avec des piles de réserve, de préférence FM et DAB+. L'autoradio fonctionne aussi sans le réseau électrique. Notez votre fréquence FM."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alarme générale : son montant et descendant d'1 minute, répété dans les 5 minutes : allumez la radio, suivez les consignes, prévenez les voisins. Alarme eau (12 sons graves de 20 secondes, en aval des barrages) : quittez la zone sur-le-champ vers les hauteurs. Essai le premier mercredi de février.",
+        "voorbereiden": "Si vous habitez en aval d'un barrage, connaissez le chemin vers les hauteurs."
+      },
+      "Noodontmoetingspunten": {
+        "naam": "Points de rencontre d'urgence",
+        "soort": "site officiel",
+        "wat": "Quand les autorités les ouvrent, vous y obtenez des informations et pouvez lancer un appel d'urgence si téléphone et internet sont en panne.",
+        "voorbereiden": "Cherchez à l'avance le point de votre commune (carte sur map.geo.admin.ch) et notez-le."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Mettez-vous à l'abri dans un bâtiment. Fermez portes extérieures et fenêtres et coupez la ventilation. Écoutez la radio et la télévision et suivez les consignes. Gardez radio, couvertures et comprimés d'iode à portée de main et ne prenez les comprimés que sur ordre exprès des autorités.",
+      "opmerking": "Autour de chaque centrale il y a deux zones d'urgence : la zone 1 d'un rayon de 3 à 5 km (protection rapide, évacuation préventive si possible) et la zone 2 jusqu'à environ 20 km. Dans un rayon de 50 km des centrales suisses, les comprimés d'iode sont déjà distribués aux ménages, entreprises et écoles ; au-delà, le canton les distribue dans les 12 heures suivant l'ordre. Mühleberg est arrêtée. La centrale française du Bugey est à environ 80 km de Genève.",
+      "coordinaten_status": "d'après OpenStreetMap (Nominatim, 2026-12-27), centre du terrain ; CROCUS : campus de l'EPFL (Wikipédia)"
+    },
+    "schuilen": {
+      "advies": "La Suisse compte environ 370'000 abris privés et publics, avec en principe une place pour chaque habitant (1 par habitant) ; il y a des manques locaux. Votre abri est en général à moins de 2 km de chez vous, souvent à la cave. L'attribution n'est communiquée que si la situation sécuritaire l'exige ; renseignez-vous à l'avance auprès de la protection civile de votre commune ou canton. Prenez une radio et ne comptez pas sur une place pour les animaux."
+    },
+    "voorraad": {
+      "water_bron": "Kluger Rat (OFAE) : 9 litres d'eau par personne, de quoi boire et cuisiner 3 jours, plus de la nourriture pour environ une semaine",
+      "water_status": "confirmé par les autorités suisses"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf (Alarmzentrale der Polizei). Geht auch mit ausländischer SIM-Karte oder ohne Guthaben.",
+      "117": "Polizei",
+      "118": "Feuerwehr",
+      "144": "Ambulanz",
+      "1414": "Rega, Rettungshelikopter",
+      "145": "Vergiftungsnotruf",
+      "143": "Die Dargebotene Hand: Gespräch bei seelischer Not (20 bis 70 Rappen pro Anruf)",
+      "147": "Telefonhilfe für Kinder und Jugendliche (Pro Juventute)"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Alarme, Warnungen und Verhaltensanweisungen der Behörden per App und Website, für Ihren Standort.",
+        "voorbereiden": "Installieren Sie die App und wählen Sie Ihre Kantone als Favoriten."
+      },
+      "Radio: SRG-zenders": {
+        "naam": "Radio: SRG-Sender",
+        "soort": "Radio und Fernsehen",
+        "wat": "Nach einem Alarm verbreiten die SRG-Sender und viele Privatradios die Anweisungen. Empfang über DAB+; die SRG sendet auch wieder auf UKW, auf denselben Frequenzen wie früher (rund 80% der Bevölkerung).",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit, am besten mit UKW und DAB+. Das Autoradio funktioniert auch ohne Stromnetz. Notieren Sie Ihre UKW-Frequenz."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Allgemeiner Alarm: auf- und absteigender Ton von 1 Minute, Wiederholung innert 5 Minuten: Radio hören, Anweisungen befolgen, Nachbarn informieren. Wasseralarm (12 tiefe Töne von 20 Sekunden, unterhalb von Stauanlagen): sofort höher gelegenes Gebiet aufsuchen. Test am ersten Mittwoch im Februar.",
+        "voorbereiden": "Wenn Sie unterhalb einer Talsperre wohnen, kennen Sie den Weg nach oben."
+      },
+      "Noodontmoetingspunten": {
+        "naam": "Notfalltreffpunkte",
+        "soort": "offizielle Website",
+        "wat": "Wenn die Behörden sie in Betrieb nehmen, erhalten Sie dort Informationen und können Notrufe absetzen, falls Telefon und Internet ausfallen.",
+        "voorbereiden": "Suchen Sie vorab den Treffpunkt Ihrer Gemeinde (Karte auf map.geo.admin.ch) und notieren Sie ihn."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Suchen Sie Schutz im Inneren eines Gebäudes. Schliessen Sie Haustüren und Fenster und schalten Sie Lüftungen aus. Informieren Sie sich über Radio und Fernsehen und befolgen Sie die Anweisungen. Halten Sie Radio, Decken und Jodtabletten bereit und nehmen Sie die Tabletten nur auf ausdrückliche Anordnung der Behörden.",
+      "opmerking": "Um jedes Kernkraftwerk gibt es zwei Notfallschutzzonen: Zone 1 mit 3 bis 5 km Radius (rascher Schutz, wenn möglich vorsorgliche Evakuierung) und Zone 2 bis rund 20 km. Im Umkreis von 50 km um die Schweizer Werke sind Jodtabletten bereits in Haushalten, Betrieben und Schulen; ausserhalb gibt sie der Kanton innert 12 Stunden ab Anordnung ab. Mühleberg ist stillgelegt. Das französische Werk Bugey liegt etwa 80 km von Genf.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27), Mittelpunkt des Geländes; CROCUS: Campus der EPFL (Wikipedia)"
+    },
+    "schuilen": {
+      "advies": "Die Schweiz hat rund 370'000 private und öffentliche Schutzräume, grundsätzlich mit einem Platz für jede Person (1 pro Einwohner); örtlich gibt es Lücken. Ihr Schutzraum liegt in der Regel bis 2 km von zu Hause, oft im Keller. Die Zuweisung wird erst bekanntgegeben, wenn es die sicherheitspolitische Lage verlangt; fragen Sie vorab beim Zivilschutz Ihrer Gemeinde oder Ihres Kantons. Nehmen Sie ein Radio mit und rechnen Sie nicht mit Platz für Haustiere."
+    },
+    "voorraad": {
+      "water_bron": "Kluger Rat (BWL): 9 Liter Wasser pro Person, zum Trinken und Kochen für 3 Tage, dazu Lebensmittel für rund eine Woche",
+      "water_status": "von den Schweizer Behörden bestätigt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number (police control room). Also works with a foreign SIM card or without credit.",
+      "117": "Police",
+      "118": "Fire service",
+      "144": "Ambulance",
+      "1414": "Rega air rescue",
+      "145": "Poisoning helpline",
+      "143": "Offered Hand: talk when in distress (20 to 70 centimes per call)",
+      "147": "Helpline for children and young people (Pro Juventute)"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "alerts on your phone",
+        "wat": "Alarms, warnings and instructions from the authorities by app and website, for where you are.",
+        "voorbereiden": "Install the app and set your cantons as favourites."
+      },
+      "Radio: SRG-zenders": {
+        "naam": "Radio: SRG stations",
+        "soort": "radio and TV",
+        "wat": "After an alarm, the SRG stations and many private radios broadcast the instructions. Receive on DAB+; SRG is also back on FM, on the same frequencies as before (about 80% of the population).",
+        "voorbereiden": "Keep a battery radio with spare batteries, ideally FM and DAB+. A car radio also works without mains power. Note your FM frequency."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "General alarm: rising and falling tone for 1 minute, repeated within 5 minutes: turn on the radio, follow instructions, tell neighbours. Water alarm (12 low tones of 20 seconds, below dams): leave at once for higher ground. Test on the first Wednesday of February.",
+        "voorbereiden": "If you live below a dam, know the way uphill."
+      },
+      "Noodontmoetingspunten": {
+        "naam": "Emergency meeting points",
+        "soort": "official website",
+        "wat": "Once the authorities open them, you get information there and can raise an emergency call if phone and internet are down.",
+        "voorbereiden": "Look up your municipality's point in advance (map on map.geo.admin.ch) and write it down."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Take shelter inside a building. Close outside doors and windows and switch off ventilation. Listen to radio and TV and follow instructions. Keep a radio, blankets and iodine tablets ready and take the tablets only on the express order of the authorities.",
+      "opmerking": "Each nuclear power plant has two emergency zones: zone 1 with a radius of 3 to 5 km (rapid protection, precautionary evacuation if possible) and zone 2 up to about 20 km. Within 50 km of the Swiss plants, iodine tablets are already in homes, businesses and schools; further out the canton hands them out within 12 hours of the order. Mühleberg is shut down. The French plant at Bugey is about 80 km from Geneva.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27), centre of the grounds; CROCUS: EPFL campus (Wikipedia)"
+    },
+    "schuilen": {
+      "advies": "Switzerland has about 370'000 private and public shelters, in principle with a place for every resident (1 per inhabitant); there are local gaps. Your shelter is usually within 2 km of home, often in the cellar. Places are only announced when the security situation requires it; ask the civil protection office of your municipality or canton beforehand. Take a radio and do not count on room for pets."
+    },
+    "voorraad": {
+      "water_bron": "Kluger Rat (FONES): 9 litres of water per person, enough for drinking and cooking for 3 days, plus food for about a week",
+      "water_status": "confirmed by the Swiss authorities"
+    }
+  }
+}

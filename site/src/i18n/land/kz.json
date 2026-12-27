@@ -1,0 +1,115 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Secours et sauvetage",
+      "101": "Pompiers",
+      "102": "Police",
+      "103": "Ambulance"
+    },
+    "kanalen": {
+      "Sirenes „Aandacht allen”": {
+        "naam": "Sirènes « Attention à tous »",
+        "soort": "signal",
+        "wat": "Les sirènes et haut-parleurs demandent d'écouter : un message d'urgence suit à la télévision et à la radio.",
+        "voorbereiden": "Au son de la sirène, allumez aussitôt la télévision ou la radio."
+      },
+      "Qazaq radio": {
+        "naam": "Radio Qazaq",
+        "soort": "radio et télévision",
+        "wat": "Radio nationale. FM notamment : Astana 106,8, Almaty 101,0, Chymkent 106,4, Karaganda 103,4.",
+        "voorbereiden": "Notez la fréquence de votre région et gardez une radio à piles."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Au son d'une sirène, allumez la télévision ou la radio et suivez les consignes.",
+      "opmerking": "Le Kazakhstan n'a pas encore de centrale nucléaire en service, mais des réacteurs de recherche à Alataou (près d'Almaty) et à Kourtchatov. Nous n'avons trouvé ni conseil officiel spécifique pour un accident nucléaire ni zones.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) ; Kourtchatov : centre de la ville, pas des réacteurs"
+    },
+    "schuilen": {
+      "advies": "Nous n'avons pas trouvé d'information officielle sur des abris publics. Au son d'une sirène, suivez les consignes à la télévision et à la radio."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Nous n'avons pas trouvé de conseil officiel sur les réserves."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Rettung und Notfallhilfe",
+      "101": "Feuerwehr",
+      "102": "Polizei",
+      "103": "Rettungsdienst"
+    },
+    "kanalen": {
+      "Sirenes „Aandacht allen”": {
+        "naam": "Sirenen „Achtung an alle“",
+        "soort": "Signal",
+        "wat": "Sirenen und Lautsprecher rufen zum Zuhören auf: danach folgt eine Notfallmeldung in Fernsehen und Radio.",
+        "voorbereiden": "Beim Sirenenton sofort Fernseher oder Radio einschalten."
+      },
+      "Qazaq radio": {
+        "naam": "Qazaq-Radio",
+        "soort": "Radio und Fernsehen",
+        "wat": "Landesweites Radio. UKW u. a.: Astana 106,8, Almaty 101,0, Schymkent 106,4, Karaganda 103,4.",
+        "voorbereiden": "Notieren Sie Ihre Frequenz und halten Sie ein Batterieradio bereit."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Beim Sirenenton Fernseher oder Radio einschalten und den Anweisungen folgen.",
+      "opmerking": "Kasachstan hat noch kein laufendes Kernkraftwerk, aber Forschungsreaktoren in Alatau (bei Almaty) und Kurtschatow. Wir haben keinen eigenen Behördenrat für einen Kernunfall und keine Zonen gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026); Kurtschatow: Stadtmitte, nicht die Reaktoren"
+    },
+    "schuilen": {
+      "advies": "Wir haben keine amtlichen Angaben zu öffentlichen Schutzräumen gefunden. Folgen Sie beim Sirenenton den Anweisungen in Fernsehen und Radio."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Wir haben keine amtliche Vorratsempfehlung gefunden."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Emergency and rescue service",
+      "101": "Fire service",
+      "102": "Police",
+      "103": "Ambulance"
+    },
+    "kanalen": {
+      "Sirenes „Aandacht allen”": {
+        "naam": "\"Attention all\" sirens",
+        "soort": "signal",
+        "wat": "Sirens and loudspeakers call for attention: an emergency message follows on TV and radio.",
+        "voorbereiden": "When the siren sounds, turn on the TV or radio at once."
+      },
+      "Qazaq radio": {
+        "soort": "radio and TV",
+        "wat": "National radio. FM for example: Astana 106.8, Almaty 101.0, Shymkent 106.4, Karaganda 103.4.",
+        "voorbereiden": "Write down your local frequency and keep a battery radio."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "When a siren sounds, turn on the TV or radio and follow the instructions.",
+      "opmerking": "Kazakhstan has no operating nuclear power plant yet, but research reactors in Alatau (near Almaty) and Kurchatov. We found no specific government advice for a nuclear accident and no zones.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026); Kurchatov: town centre, not the reactors"
+    },
+    "schuilen": {
+      "advies": "We found no official information on public shelters. When a siren sounds, follow the instructions on TV and radio."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "We found no official advice on emergency supplies."
+    }
+  }
+}

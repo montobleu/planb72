@@ -3,6 +3,7 @@
 
 import { bewaarBestand, opfsMap } from './kaarten';
 import { pakketTekst } from '../i18n/klant';
+import { opSchijf, schijfDeel, type SchijfDeel } from './schijf';
 
 export type Routepakket = {
   id: string;
@@ -38,9 +39,9 @@ export async function routeOverzicht(): Promise<Routepakket[]> {
   }
 }
 
-/** Routepakketten op dit toestel, met het bestand (OPFS of cache). */
-export async function routesOpToestel(): Promise<Map<string, Blob>> {
-  const uit = new Map<string, Blob>();
+/** Routepakketten op dit toestel, met het bestand (OPFS, cache of naast de site op schijf). */
+export async function routesOpToestel(): Promise<Map<string, Blob | SchijfDeel>> {
+  const uit = new Map<string, Blob | SchijfDeel>();
   const map = await opfsMap(MAP);
   if (map) {
     for await (const [n, handle] of (map as any).entries() as AsyncIterable<[string, FileSystemHandle]>) {
@@ -60,6 +61,10 @@ export async function routesOpToestel(): Promise<Map<string, Blob>> {
       }
     }
   } catch {}
+  for (const [pad, bytes] of (await opSchijf()) ?? []) {
+    const id = /^route\/([^/]+)\.pb72r$/.exec(pad)?.[1];
+    if (id && !uit.has(id)) uit.set(id, schijfDeel(pad, bytes));
+  }
   return uit;
 }
 

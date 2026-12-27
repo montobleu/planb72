@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence de la centrale commune (police)",
+      "113": "Police, via la centrale commune",
+      "115": "Pompiers, via la centrale commune",
+      "118": "Ambulance et urgences de l’hôpital",
+      "0549 888888": "Centrale commune, aussi pour la protection civile, jour et nuit"
+    },
+    "kanalen": {
+      "Radio San Marino": {
+        "soort": "radio et télévision",
+        "wat": "La radio publique sur FM 102.7 et FM 103.2 (Classic). La protection civile informe la population par la radio locale.",
+        "voorbereiden": "Réglez dès maintenant votre radio à piles sur FM 102.7.",
+        "url": "https://www.sanmarinortv.sm/radio",
+        "bron": "https://gov.sm/pub1/GovSM/dam/jcr:3f035eb1-3ead-43ad-bbed-37d2aac34cc6/PIANO%20NEVE%202025_2026_web.pdf"
+      },
+      "Protezione Civile San Marino": {
+        "naam": "Protezione Civile de Saint-Marin",
+        "soort": "site officiel",
+        "wat": "La protection civile diffuse les alertes météo et les messages d’urgence, aussi sur ses réseaux sociaux.",
+        "voorbereiden": "Notez 0549 887088 pour les questions et 0549 888888 pour les urgences.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      },
+      "Meldkamer 0549 888888": {
+        "naam": "Centrale 0549 888888",
+        "soort": "téléphone",
+        "wat": "Joignable jour et nuit pour les urgences, aussi pour la protection civile.",
+        "voorbereiden": "Enregistrez 0549 888888.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Aucun conseil officiel propre aux accidents nucléaires n’a été trouvé. Suivez les autorités et la radio ; la protection civile et les stations italiennes informent aussi.",
+      "opmerking": "Aucune centrale nucléaire à Saint-Marin ni à moins de 100 km. Il n’y a donc pas de zones.",
+      "coordinaten_status": "sans objet : aucun site",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. Suivez les consignes des autorités et de la radio. Si le téléphone ne marche pas, allez si possible à la police, à la gendarmerie ou à l’hôpital.",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité officielle de Saint-Marin trouvée. Voir l’Italie pour un conseil comparable.",
+      "water_status": "non confirmé",
+      "advies_bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Notruf der gemeinsamen Leitstelle (Polizei)",
+      "113": "Polizei, über die gemeinsame Leitstelle",
+      "115": "Feuerwehr, über die gemeinsame Leitstelle",
+      "118": "Rettungsdienst und Notaufnahme des Krankenhauses",
+      "0549 888888": "Gemeinsame Leitstelle, auch für den Zivilschutz, rund um die Uhr"
+    },
+    "kanalen": {
+      "Radio San Marino": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Das öffentliche Radio auf FM 102.7 und FM 103.2 (Classic). Der Zivilschutz informiert die Bevölkerung über das Lokalradio.",
+        "voorbereiden": "Stellen Sie Ihr Batterieradio schon jetzt auf FM 102.7 ein.",
+        "url": "https://www.sanmarinortv.sm/radio",
+        "bron": "https://gov.sm/pub1/GovSM/dam/jcr:3f035eb1-3ead-43ad-bbed-37d2aac34cc6/PIANO%20NEVE%202025_2026_web.pdf"
+      },
+      "Protezione Civile San Marino": {
+        "naam": "Zivilschutz San Marino",
+        "soort": "offizielle Website",
+        "wat": "Der Zivilschutz verbreitet Wetterwarnungen und Notfallmeldungen, auch über soziale Medien.",
+        "voorbereiden": "Notieren Sie 0549 887088 für Fragen und 0549 888888 für Notfälle.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      },
+      "Meldkamer 0549 888888": {
+        "naam": "Leitstelle 0549 888888",
+        "soort": "Telefon",
+        "wat": "Rund um die Uhr für Notfälle erreichbar, auch für den Zivilschutz.",
+        "voorbereiden": "Speichern Sie 0549 888888.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Ein eigener amtlicher Rat für Nuklearunfälle wurde nicht gefunden. Folgen Sie den Behörden und dem Radio; auch der italienische Zivilschutz und italienische Sender informieren.",
+      "opmerking": "Kein Kernkraftwerk in San Marino oder innerhalb von 100 km. Daher gibt es keine Zonen.",
+      "coordinaten_status": "entfällt: keine Standorte",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Folgen Sie den Behörden und dem Radio. Geht das Telefon nicht, gehen Sie wenn möglich zur Polizei, Gendarmerie oder ins Krankenhaus.",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    },
+    "voorraad": {
+      "water_bron": "Keine amtliche Menge aus San Marino gefunden. Vergleichbaren Rat gibt Italien.",
+      "water_status": "nicht bestätigt",
+      "advies_bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Emergency number of the joint control room (police)",
+      "113": "Police, via the joint control room",
+      "115": "Fire, via the joint control room",
+      "118": "Ambulance and hospital emergency department",
+      "0549 888888": "Joint control room, also for civil protection, day and night"
+    },
+    "kanalen": {
+      "Radio San Marino": {
+        "soort": "radio and TV",
+        "wat": "Public radio on FM 102.7 and FM 103.2 (Classic). Civil protection informs the public through local radio.",
+        "voorbereiden": "Tune your battery radio to FM 102.7 now.",
+        "url": "https://www.sanmarinortv.sm/radio",
+        "bron": "https://gov.sm/pub1/GovSM/dam/jcr:3f035eb1-3ead-43ad-bbed-37d2aac34cc6/PIANO%20NEVE%202025_2026_web.pdf"
+      },
+      "Protezione Civile San Marino": {
+        "naam": "San Marino Civil Protection",
+        "soort": "official website",
+        "wat": "Civil protection issues weather warnings and emergency messages, also on social media.",
+        "voorbereiden": "Write down 0549 887088 for questions and 0549 888888 for emergencies.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      },
+      "Meldkamer 0549 888888": {
+        "naam": "Control room 0549 888888",
+        "soort": "telephone",
+        "wat": "Reachable day and night for emergencies, also for civil protection.",
+        "voorbereiden": "Save 0549 888888.",
+        "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+        "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "No specific official advice for a nuclear accident was found. Follow the authorities and the radio; Italian civil protection and stations also give information.",
+      "opmerking": "No nuclear power plant in San Marino or within 100 km. So there are no zones.",
+      "coordinaten_status": "not applicable: no sites",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. Follow the authorities and the radio. If calls fail, go to the police, gendarmerie or hospital if you can.",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    },
+    "voorraad": {
+      "water_bron": "No official amount from San Marino found. See Italy for comparable advice.",
+      "water_status": "not confirmed",
+      "advies_bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    }
+  }
+}

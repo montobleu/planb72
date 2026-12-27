@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Danger de mort : ambulance, pompiers, police",
+      "114": "Police, non urgent",
+      "1813": "Ligne médicale en cas de maladie ou blessure soudaine (région de la capitale, Copenhague, seulement)",
+      "82 12 12 12": "Giftlinjen : intoxications",
+      "70 201 201": "Livslinien : en cas d'idées suicidaires, tous les jours de 9 h à 5 h",
+      "116 111": "BørneTelefonen : pour les enfants et les jeunes, aussi par SMS"
+    },
+    "kanalen": {
+      "Waarschuwingssirenes": {
+        "naam": "Sirènes d'alerte",
+        "soort": "signal",
+        "wat": "Son qui monte vite et descend lentement, 4 fois, 45 secondes : rentrez et suivez DR ou TV 2. Tons descendant rapidement de 1 seconde, 45 secondes : alerte aérienne, abritez-vous immédiatement. Son long de 45 secondes : fin du danger.",
+        "voorbereiden": "Apprenez les signaux. Essai le premier mercredi de mai à 12 h."
+      },
+      "S!RENEN": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte par diffusion cellulaire sur les téléphones dans la zone de danger, en danois et en anglais, avec un son particulier. Fonctionne aussi sans carte SIM danoise.",
+        "voorbereiden": "Aucune application nécessaire. Gardez le logiciel du téléphone à jour."
+      },
+      "DR (radio en tv)": {
+        "naam": "DR (radio et télévision)",
+        "soort": "radio et télévision",
+        "wat": "Si les autres systèmes tombent, DR diffuse les messages d'urgence des autorités.",
+        "voorbereiden": "Gardez une radio FM à piles, à manivelle ou solaire, ou utilisez l'autoradio."
+      },
+      "Forberedt på kriser (brs.dk)": {
+        "soort": "site officiel",
+        "wat": "Conseils pour se débrouiller seul 3 jours : eau, nourriture, médicaments, radio.",
+        "voorbereiden": "Imprimez la liste et gardez-la chez vous."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Restez à l'intérieur, fermez fenêtres et portes et coupez la ventilation. Suivez les autorités via DR. Après le passage du nuage radioactif, les cultures peuvent être contaminées : respectez les restrictions alimentaires.",
+      "opmerking": "Le Danemark n'a pas de centrale nucléaire. Ringhals, en Suède, est à moins de 100 km du territoire danois (Kattegat). Aucune zone fixe en km n'est connue. Des comprimés d'iode à la maison sont conseillés aux moins de 40 ans, aux femmes enceintes et allaitantes.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) : terrain de la centrale",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "Il existe des abris publics et des « sikringsrum » dans les bâtiments (pour ceux qui y vivent ou travaillent), avec environ 3,4 millions de places pouvant être préparées. Les parkings souterrains et tunnels protègent aussi un peu. Demandez à la commune ou aux pompiers où ils sont. À la sirène : rentrez."
+    },
+    "voorraad": {
+      "water_bron": "3 litres d'eau par personne et par jour pour boire et cuisiner : 9 litres pour 3 jours",
+      "water_status": "Conseil officiel : tenir trois jours"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Lebensgefahr: Rettungsdienst, Feuerwehr, Polizei",
+      "114": "Polizei, nicht dringend",
+      "1813": "Medizinisches Hilfetelefon bei plötzlicher Krankheit oder Verletzung (nur Hauptstadtregion Kopenhagen)",
+      "82 12 12 12": "Giftlinjen: Vergiftungen",
+      "70 201 201": "Livslinien: bei Suizidgedanken, täglich von 9 bis 5 Uhr",
+      "116 111": "BørneTelefonen: für Kinder und Jugendliche, auch per SMS"
+    },
+    "kanalen": {
+      "Waarschuwingssirenes": {
+        "naam": "Warnsirenen",
+        "soort": "Signal",
+        "wat": "Ton, der schnell ansteigt und langsam abfällt, 4-mal, 45 Sekunden: ins Haus gehen und DR oder TV 2 einschalten. Schnell abfallende Töne von 1 Sekunde, 45 Sekunden: Luftalarm, sofort Deckung suchen. Langer Ton von 45 Sekunden: Gefahr vorbei.",
+        "voorbereiden": "Lernen Sie die Signale. Probe am ersten Mittwoch im Mai um 12 Uhr."
+      },
+      "S!RENEN": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Warnung per Cell Broadcast aufs Handy im Gefahrengebiet, auf Dänisch und Englisch, mit eigenem Ton. Auch ohne dänische SIM-Karte.",
+        "voorbereiden": "Keine App nötig. Halten Sie die Handysoftware aktuell."
+      },
+      "DR (radio en tv)": {
+        "naam": "DR (Radio und Fernsehen)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Fallen andere Systeme aus, sendet DR die Notfallmeldungen der Behörden.",
+        "voorbereiden": "Halten Sie ein UKW-Radio mit Batterien, Kurbel oder Solar bereit, oder nutzen Sie das Autoradio."
+      },
+      "Forberedt på kriser (brs.dk)": {
+        "soort": "offizielle Website",
+        "wat": "Rat, um 3 Tage allein zurechtzukommen: Wasser, Essen, Medikamente, Radio.",
+        "voorbereiden": "Drucken Sie die Checkliste aus und bewahren Sie sie zu Hause auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Bleiben Sie drinnen, schließen Sie Fenster und Türen und schalten Sie die Lüftung ab. Folgen Sie den Behörden über DR. Nach der radioaktiven Wolke können Pflanzen belastet sein: Beachten Sie die Lebensmittelbeschränkungen.",
+      "opmerking": "Dänemark hat keine Kernkraftwerke. Ringhals in Schweden liegt weniger als 100 km vom dänischen Gebiet entfernt (Kattegat). Feste Zonen in km sind nicht bekannt. Jodtabletten zu Hause werden Menschen unter 40, Schwangeren und Stillenden empfohlen.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026): Gelände des Kraftwerks",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Es gibt öffentliche Schutzräume und „sikringsrum“ in Gebäuden (für alle, die dort wohnen oder arbeiten), mit etwa 3,4 Millionen herrichtbaren Plätzen. Auch Tiefgaragen und Tunnel bieten etwas Schutz. Fragen Sie Gemeinde oder Feuerwehr, wo sie sind. Bei Sirene: ins Haus."
+    },
+    "voorraad": {
+      "water_bron": "3 Liter Wasser pro Person und Tag zum Trinken und Kochen: 9 Liter für 3 Tage",
+      "water_status": "Amtlicher Rat: drei Tage allein zurechtkommen"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Danger to life: ambulance, fire, police",
+      "114": "Police, non-urgent",
+      "1813": "Medical helpline for sudden illness or injury (Copenhagen Capital Region only)",
+      "82 12 12 12": "Giftlinjen: poisoning",
+      "70 201 201": "Livslinien: for suicidal thoughts, every day from 9 to 5 hours",
+      "116 111": "BørneTelefonen: for children and young people, also by text"
+    },
+    "kanalen": {
+      "Waarschuwingssirenes": {
+        "naam": "Warning sirens",
+        "soort": "signal",
+        "wat": "A tone rising quickly and falling slowly, 4 times, 45 seconds: go indoors and follow DR or TV 2. Rapidly falling tones of 1 second, 45 seconds: air raid, take cover at once. One long tone of 45 seconds: danger over.",
+        "voorbereiden": "Learn the signals. Test on the first Wednesday of May at 12."
+      },
+      "S!RENEN": {
+        "soort": "phone alert",
+        "wat": "Cell broadcast warning to phones in the danger area, in Danish and English, with a distinct sound. Works without a Danish SIM.",
+        "voorbereiden": "No app needed. Keep your phone software updated."
+      },
+      "DR (radio en tv)": {
+        "naam": "DR (radio and TV)",
+        "soort": "radio and TV",
+        "wat": "If other systems fail, DR broadcasts the authorities' emergency messages.",
+        "voorbereiden": "Keep a battery, wind-up or solar FM radio, or use the car radio."
+      },
+      "Forberedt på kriser (brs.dk)": {
+        "soort": "official website",
+        "wat": "Advice for managing on your own for 3 days: water, food, medicines, radio.",
+        "voorbereiden": "Print the checklist and keep it at home."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Stay indoors, close windows and doors and switch off ventilation. Follow the authorities via DR. After the radioactive cloud, crops may be contaminated: follow food restrictions.",
+      "opmerking": "Denmark has no nuclear power plants. Ringhals in Sweden is less than 100 km from Danish territory (Kattegat). No fixed zones in km are known. Iodine tablets at home are advised for people under 40 and pregnant and breastfeeding women.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026): plant site",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "There are public shelters and \"sikringsrum\" in buildings (for those who live or work there), with about 3.4 million places that can be made ready. Underground car parks and tunnels also give some protection. Ask the municipality or fire service where they are. When the siren sounds: go indoors."
+    },
+    "voorraad": {
+      "water_bron": "3 litres of water per person per day for drinking and food preparation: 9 litres for 3 days",
+      "water_status": "Official advice: manage for three days"
+    }
+  }
+}

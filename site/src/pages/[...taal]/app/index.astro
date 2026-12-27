@@ -1,6 +1,6 @@
 ---
 import App from '../../../layouts/App.astro';
-import { landenVoor } from '../../../lib/data';
+import { landen as alle } from '../../../lib/data';
 import Tegels from '../../../components/Tegels.astro';
 import Behoeften from '../../../components/Behoeften.astro';
 import { BEHOEFTE } from '../../../i18n/behoeften';
@@ -10,7 +10,8 @@ import { TALEN, TAALNAMEN, pad, taalPaden, taalVan } from '../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].start;
-const landen = landenVoor(taal);
+// Kort per land: naam en datum, zodat de tekst ook zonder script bij het eigen land past.
+const landen = alle.map((l) => ({ code: l.code.toLowerCase(), naam: l.naam[taal], bijgewerkt: l.bijgewerkt }));
 const tl = APP[taal].landen;
 const m = MENU[taal].start;
 ---

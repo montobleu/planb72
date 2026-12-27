@@ -1,0 +1,163 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général ; sans réseau mobile, en wifi avec l’application 112 Ukraine",
+      "101": "Pompiers et secours",
+      "102": "Police",
+      "103": "Ambulance",
+      "7333": "Lifeline Ukraine : idées suicidaires ou crise, jour et nuit",
+      "116 111": "Ligne d’aide aux enfants (depuis un mobile)"
+    },
+    "kanalen": {
+      "App Повітряна тривога (luchtalarm)": {
+        "naam": "Application Повітряна тривога (alerte aérienne)",
+        "soort": "application",
+        "wat": "Signale le début et la fin des alertes aériennes et autres pour votre région, même téléphone en silencieux.",
+        "voorbereiden": "Installez l’application, autorisez les notifications et choisissez votre région. Sans inscription."
+      },
+      "Sirenes: «Увага всім!»": {
+        "naam": "Sirènes : « Увага всім! »",
+        "soort": "signal",
+        "wat": "Sirènes hurlantes ou signaux d’usines et de véhicules : « Attention à tous ! ». Allumez radio ou télé ; le message suit en général dans les 5 minutes. En alerte aérienne : abri jusqu’à la fin de l’alerte.",
+        "voorbereiden": "Sachez où aller et préparez un sac."
+      },
+      "Українське Радіо (publieke radio)": {
+        "naam": "Українське Радіо (radio publique)",
+        "soort": "radio et télévision",
+        "wat": "Utile sans électricité ni réseau mobile. À Kyiv sur 105 FM ; fréquence différente selon la région, parfois aussi en ondes moyennes.",
+        "voorbereiden": "Gardez une radio à piles et notez dessus la fréquence de votre région."
+      },
+      "Dienst 112": {
+        "naam": "Service 112",
+        "soort": "téléphone",
+        "wat": "Pour de l’aide et des conseils, aussi pendant les coupures d’électricité et d’eau.",
+        "voorbereiden": "Installez l’application 112 Ukraine pour le cas où vous n’auriez que le wifi."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Mettez-vous à l’abri, fermez bien fenêtres et portes, n’aérez pas. Protégez les aliments et faites une réserve d’eau propre. Restez à l’abri jusqu’à un message officiel. Ne prenez de l’iodure de potassium qu’après un appel officiel.",
+      "opmerking": "Cinq centrales nucléaires dans le pays (dont Tchernobyl, à l’arrêt) et un réacteur de recherche à Kyiv. Koursk (Russie) est à moins d’environ 100 km de la frontière. Le ministère de la Santé ne donne pas de zones en km.",
+      "coordinaten_status": "d’après Wikipedia et OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Kerncentrale (stilgelegd)": "Centrale nucléaire (à l’arrêt)",
+        "Onderzoeksreactor": "Réacteur de recherche"
+      }
+    },
+    "schuilen": {
+      "advies": "En alerte aérienne : allez tout de suite à l’abri le plus proche et restez jusqu’à la fin de l’alerte. Pas d’ascenseur. Si c’est impossible : une pièce sans fenêtre, loin des murs extérieurs, avec au moins deux murs entre vous et la rue. Dehors : passage souterrain ou station de métro. Repérez dès maintenant les abris près de chez vous, du travail et sur vos trajets."
+    },
+    "voorraad": {
+      "water_bron": "Ministère de l’Intérieur : au moins 3 litres d’eau potable et 11–12 litres d’eau technique par personne et par jour ; conseil ДСНС : réserve pour au moins 72 heures",
+      "water_status": "valeur officielle"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf; ohne Mobilfunk über WLAN mit der App 112 Ukraine",
+      "101": "Feuerwehr und Rettung",
+      "102": "Polizei",
+      "103": "Rettungsdienst",
+      "7333": "Lifeline Ukraine: bei Suizidgedanken oder Krise, Tag und Nacht",
+      "116 111": "Kindertelefon (vom Handy)"
+    },
+    "kanalen": {
+      "App Повітряна тривога (luchtalarm)": {
+        "naam": "App Повітряна тривога (Luftalarm)",
+        "soort": "App",
+        "wat": "Meldet Beginn und Ende von Luft- und anderen Alarmen für Ihre Region, auch bei stummem Telefon.",
+        "voorbereiden": "App installieren, Mitteilungen erlauben und Region wählen. Keine Anmeldung nötig."
+      },
+      "Sirenes: «Увага всім!»": {
+        "naam": "Sirenen: „Увага всім!“",
+        "soort": "Signal",
+        "wat": "Heulende Sirenen oder Signaltöne von Betrieben und Fahrzeugen bedeuten „Achtung an alle!“. Radio oder TV einschalten; die Meldung folgt meist innerhalb von 5 Minuten. Bei Luftalarm: Schutz bis zur Entwarnung.",
+        "voorbereiden": "Wissen Sie, wohin, und halten Sie eine Tasche bereit."
+      },
+      "Українське Радіо (publieke radio)": {
+        "naam": "Українське Радіо (öffentliches Radio)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Nutzbar ohne Strom und Mobilfunk. In Kyiv auf 105 FM; je Region eine andere Frequenz, teils auch Mittelwelle.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und schreiben Sie die Frequenz Ihrer Region darauf."
+      },
+      "Dienst 112": {
+        "soort": "Telefon",
+        "wat": "Für Hilfe und Rat, auch bei Strom- und Wasserausfall.",
+        "voorbereiden": "Installieren Sie die App 112 Ukraine für den Fall, dass nur WLAN geht."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Suchen Sie Schutz, schließen Sie Fenster und Türen dicht, nicht lüften. Lebensmittel abdecken und sauberes Wasser bevorraten. Bleiben Sie, bis die Behörden etwas anderes melden. Kaliumjodid nur nach amtlichem Aufruf nehmen.",
+      "opmerking": "Fünf Kernkraftwerke im Land (darunter Tschornobyl, stillgelegt) und ein Forschungsreaktor in Kyiv. Kursk (Russland) liegt weniger als etwa 100 km von der Grenze. Das Gesundheitsministerium nennt keine Zonen in km.",
+      "coordinaten_status": "aus Wikipedia und OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Kerncentrale (stilgelegd)": "Kernkraftwerk (stillgelegt)",
+        "Onderzoeksreactor": "Forschungsreaktor"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei Luftalarm: sofort in den nächsten Schutzraum und bis zur Entwarnung bleiben. Keinen Aufzug benutzen. Wenn das nicht geht: ein Raum ohne Fenster, weg von Außenwänden, mit mindestens zwei Wänden zur Straße. Draußen: Unterführung oder Metrostation. Suchen Sie jetzt Schutzräume bei Wohnung, Arbeit und auf Ihren Wegen."
+    },
+    "voorraad": {
+      "water_bron": "Innenministerium: mindestens 3 Liter Trinkwasser und 11–12 Liter Brauchwasser pro Person und Tag; ДСНС-Rat: Vorrat für mindestens 72 Stunden",
+      "water_status": "offizieller Wert"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number; without mobile coverage, over wifi with the 112 Ukraine app",
+      "101": "Fire and rescue",
+      "102": "Police",
+      "103": "Ambulance",
+      "7333": "Lifeline Ukraine: suicidal thoughts or crisis, day and night",
+      "116 111": "Child helpline (from a mobile)"
+    },
+    "kanalen": {
+      "App Повітряна тривога (luchtalarm)": {
+        "naam": "Повітряна тривога (air raid alert) app",
+        "soort": "app",
+        "wat": "Signals the start and end of air raid and other alerts for your region, even on silent.",
+        "voorbereiden": "Install the app, allow notifications and choose your region. No registration."
+      },
+      "Sirenes: «Увага всім!»": {
+        "naam": "Sirens: “Увага всім!”",
+        "soort": "signal",
+        "wat": "Wailing sirens or blasts from factories and vehicles mean “Attention all!”. Switch on radio or TV; the message usually follows within 5 minutes. In an air alert: stay sheltered until the all-clear.",
+        "voorbereiden": "Know where to go and keep a bag ready."
+      },
+      "Українське Радіо (publieke radio)": {
+        "naam": "Українське Радіо (public radio)",
+        "soort": "radio and TV",
+        "wat": "Works without power or mobile network. In Kyiv on 105 FM; a different frequency in each region, sometimes also medium wave.",
+        "voorbereiden": "Keep a battery radio and write your region’s frequency on it."
+      },
+      "Dienst 112": {
+        "naam": "112 service",
+        "soort": "telephone",
+        "wat": "For help and advice, also during power and water cuts.",
+        "voorbereiden": "Install the 112 Ukraine app in case you only have wifi."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Take shelter, close windows and doors tightly and do not air the room. Cover food and store clean water. Stay until the authorities say otherwise. Take potassium iodide only after an official announcement.",
+      "opmerking": "Five nuclear power plants in the country (including Chornobyl, shut down) and a research reactor in Kyiv. Kursk (Russia) is less than about 100 km from the border. The Health Ministry gives no zones in km.",
+      "coordinaten_status": "from Wikipedia and OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Kerncentrale (stilgelegd)": "Nuclear power plant (shut down)",
+        "Onderzoeksreactor": "Research reactor"
+      }
+    },
+    "schuilen": {
+      "advies": "In an air alert: go straight to the nearest shelter and stay until the all-clear. No lift. If you cannot: a room without windows, away from outer walls, with at least two walls between you and the street. Outside: underpass or metro station. Find the shelters near home, work and your routes now."
+    },
+    "voorraad": {
+      "water_bron": "Interior Ministry: at least 3 litres of drinking water and 11–12 litres of other water per person per day; ДСНС advice: stock for at least 72 hours",
+      "water_status": "official value"
+    }
+  }
+}

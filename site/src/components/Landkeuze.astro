@@ -1,19 +1,22 @@
 ---
-// Zet vóór het tekenen welke landen gekozen zijn, zodat blokken van andere landen
-// (data-land="xx") niet even zichtbaar worden. De regels hieronder verbergen een blok
-// als zijn land niet in <html data-landen> staat.
+// Zet vóór het tekenen welk land geldt, zodat tekst van een ander land niet even zichtbaar wordt.
+// - data-land: hoort bij het land dat de pagina toont (het eigen land, of tijdelijk een ander; lib/landinfo.ts).
+//   België staat in de pagina zelf, de andere landen worden ingevoegd.
+// - data-eigen: hoort bij het eigen land.
 import { landcodes, STANDAARD_LAND } from '../lib/data';
-const regels = landcodes
-  .map((c) => `html[data-landen]:not([data-landen~="${c}"]) [data-land="${c}"]{display:none!important}`)
-  .join('\n') + '\n' + landcodes
-  // Met data-eigen toont een pagina alleen het eigen land, ook als er meer landen gekozen zijn.
-  .map((c) => `html:not([data-eigen-land="${c}"]) [data-eigen="${c}"]{display:none!important}`)
-  .join('\n');
+import { ZONELAND } from '../lib/tijdzones';
+const zones = Object.fromEntries(Object.entries(ZONELAND).filter(([, c]) => landcodes.includes(c)));
+const regels = `html:not([data-toon-land="${STANDAARD_LAND}"]) [data-land="${STANDAARD_LAND}"]{display:none!important}\n` +
+  `[data-eigen]{display:none}\n` +
+  landcodes.map((c) => `html[data-eigen-land="${c}"] [data-eigen="${c}"]`).join(',') + '{display:revert}';
 ---
 <style is:inline set:html={regels}></style>
-<script is:inline define:vars={{ alle: landcodes, standaard: STANDAARD_LAND }}>
+<script is:inline define:vars={{ alle: landcodes, belgie: STANDAARD_LAND, zones }}>
+  var standaard = belgie;
   var d = document.documentElement;
   d.dataset.alleLanden = alle.join(' ');
+  // Nog niets gekozen: het land van de tijdzone, anders België.
+  try { standaard = zones[Intl.DateTimeFormat().resolvedOptions().timeZone] || standaard; } catch (e) {}
   d.dataset.standaardLand = standaard;
   var gekozen = [standaard];
   try {
@@ -38,4 +41,7 @@ const regels = landcodes
   } catch (e) {}
   d.dataset.landen = gekozen.join(' ');
   d.dataset.eigenLand = gekozen[0];
+  var toon = null;
+  try { toon = sessionStorage.getItem('pb72-toon-land'); } catch (e) {}
+  d.dataset.toonLand = alle.indexOf(toon) >= 0 ? toon : gekozen[0];
 </script>

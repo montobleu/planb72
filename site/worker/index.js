@@ -67,10 +67,18 @@ export default {
       if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } });
       return zimBestand(request, env, url.pathname.slice('/data/zim/'.length));
     }
-    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r')) || url.pathname.startsWith('/data/model/');
+    const groot = url.pathname.endsWith('.pmtiles') || (url.pathname.startsWith('/data/route/') && url.pathname.endsWith('.pb72r')) || url.pathname.startsWith('/data/model/')
+      || url.pathname === '/data/programma/planb72-computer.zip'; // het pakket voor computers, zie launcher/bundel.sh
     if (url.pathname.startsWith('/data/') && groot && (request.method === 'GET' || request.method === 'HEAD')) {
       return pakket(request, env, url.pathname.slice('/data/'.length));
     }
-    return env.ASSETS.fetch(request);
+    const antwoord = await env.ASSETS.fetch(request);
+    // Kaartlagen van landen buiten de repository staan in R2 (pipeline/lagen_europa.py).
+    const laag = antwoord.status === 404 && request.method === 'GET' && /^\/data\/([a-z]{2}\/[a-z]+\.geojson)$/.exec(url.pathname);
+    if (laag) {
+      const obj = await env.PAKKETTEN.get(`lagen/${laag[1]}`);
+      if (obj) return new Response(obj.body, { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=3600', ETag: obj.httpEtag } });
+    }
+    return antwoord;
   },
 };

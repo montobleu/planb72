@@ -1,0 +1,194 @@
+{
+  "code": "GB",
+  "naam": {
+    "nl": "Verenigd Koninkrijk",
+    "fr": "Royaume-Uni",
+    "de": "Vereinigtes Königreich",
+    "en": "United Kingdom"
+  },
+  "talen": [
+    "en"
+  ],
+  "bbox": [
+    -8.7,
+    49.1,
+    1.8,
+    60.9
+  ],
+  "centrum": [
+    -2.5,
+    54.3
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "999",
+      "wat": "Levensgevaar: ambulance, brandweer, politie, kustwacht. 112 werkt ook. Ook op Man en de Kanaaleilanden.",
+      "dringend": true,
+      "bron": "https://www.gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers"
+    },
+    {
+      "nummer": "111",
+      "wat": "Medische hulp die niet kan wachten (NHS 111). In Noord-Ierland bel je de huisartsenwachtdienst van je regio; op Man en de Kanaaleilanden kan het anders zijn.",
+      "dringend": false,
+      "bron": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/"
+    },
+    {
+      "nummer": "101",
+      "wat": "Politie, niet dringend (Verenigd Koninkrijk)",
+      "dringend": false,
+      "bron": "https://www.gov.uk/contact-police"
+    },
+    {
+      "nummer": "01624 631212",
+      "wat": "Politie Man, niet dringend",
+      "dringend": false,
+      "bron": "https://www.iompolice.im/contact-us/"
+    },
+    {
+      "nummer": "01481 222222",
+      "wat": "Politie Guernsey, niet dringend",
+      "dringend": false,
+      "bron": "https://www.guernsey.police.uk/article/166573/Contact-Guernsey-Police"
+    },
+    {
+      "nummer": "105",
+      "wat": "Stroomstoring melden in Engeland, Schotland en Wales. Noord-Ierland: 03457 643643.",
+      "dringend": false,
+      "bron": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+    },
+    {
+      "nummer": "0800 111 999",
+      "wat": "Gaslucht of gaslek (Groot-Brittannië): meteen bellen, van buiten",
+      "dringend": false,
+      "bron": "https://www.wwutilities.co.uk/"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Samaritans: praten bij psychische nood of zelfmoordgedachten",
+      "dringend": false,
+      "bron": "https://www.samaritans.org/how-we-can-help/contact-samaritan/"
+    },
+    {
+      "nummer": "0800 1111",
+      "wat": "Childline: voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.nidirect.gov.uk/articles/mental-health-emergency-if-youre-crisis-or-despair"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Emergency Alerts",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing van de overheid bij levensgevaar, met een luid sirenegeluid, ook als het toestel stil staat.",
+      "voorbereiden": "Niets te installeren. Laat noodmeldingen op je telefoon aan staan.",
+      "url": "https://www.gov.uk/alerts",
+      "bron": "https://www.gov.uk/alerts"
+    },
+    {
+      "naam": "BBC en lokale radio",
+      "soort": "radio en tv",
+      "wat": "Bij een noodsituatie komt het officiële advies via radio en tv.",
+      "voorbereiden": "Houd een FM-radio op batterijen of met slinger klaar en schrijf de frequenties van je nationale en lokale zender op.",
+      "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+      "bron": "https://www.gov.uk/government/publications/radiation-emergencies-information-for-the-public/what-to-do-in-a-radiation-emergency"
+    },
+    {
+      "naam": "Be Ready",
+      "soort": "officiële website",
+      "wat": "Advies van de regering om 3 dagen zelf rond te komen; voor Noord-Ierland staat het ook op nidirect.",
+      "voorbereiden": "Vul het noodplan in en bewaar het op papier.",
+      "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+      "bron": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga binnen, blijf binnen, stem af: sluit ramen en deuren, blijf uit de buurt van buitenmuren, zet ventilatie uit en volg het officiële advies. Het kan 1 tot 2 dagen duren. Neem jodium alleen als het wordt gezegd.",
+    "bron": "https://www.gov.uk/government/publications/radiation-emergencies-information-for-the-public/what-to-do-in-a-radiation-emergency",
+    "uitbreidingszone_km": null,
+    "opmerking": "Rond kerncentrales maken lokale overheden noodplannen; de zones verschillen per centrale en zijn hier niet opgenomen. De zwaarst getroffen zone ligt meestal binnen enkele mijlen. De Franse centrales van Flamanville (bij de Kanaaleilanden) en Gravelines liggen binnen ongeveer 100 km.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026): terrein van de centrale",
+    "sites": [
+      {
+        "id": "sizewell",
+        "naam": "Sizewell B",
+        "soort": "Kerncentrale",
+        "land": "GB",
+        "lat": 52.2145,
+        "lon": 1.6189,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "hartlepool",
+        "naam": "Hartlepool",
+        "soort": "Kerncentrale",
+        "land": "GB",
+        "lat": 54.6355,
+        "lon": -1.181,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "heysham",
+        "naam": "Heysham 1 en 2",
+        "soort": "Kerncentrale",
+        "land": "GB",
+        "lat": 54.0287,
+        "lon": -2.9158,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "torness",
+        "naam": "Torness",
+        "soort": "Kerncentrale",
+        "land": "GB",
+        "lat": 55.9683,
+        "lon": -2.4088,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "flamanville",
+        "naam": "Flamanville",
+        "soort": "Kerncentrale",
+        "land": "FR",
+        "lat": 49.538,
+        "lon": -1.8809,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "gravelines",
+        "naam": "Gravelines",
+        "soort": "Kerncentrale",
+        "land": "FR",
+        "lat": 51.0153,
+        "lon": 2.1376,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.edfenergy.com/about/nuclear"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over openbare schuilkelders zegt de overheid niets. Bij straling: ga het dichtstbijzijnde stevige gebouw binnen of blijf waar je binnen bent, sluit alles en blijf weg van de buitenmuren.",
+    "bron": "https://www.gov.uk/government/publications/radiation-emergencies-information-for-the-public/what-to-do-in-a-radiation-emergency"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "3 liter drinkwater per persoon per dag; voor koken en wassen is meer nodig",
+    "water_status": "Officieel advies: voorraad voor 3 dagen",
+    "advies_uren": 72,
+    "advies_bron": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+  }
+}

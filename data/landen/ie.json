@@ -1,0 +1,116 @@
+{
+  "code": "IE",
+  "naam": {
+    "nl": "Ierland",
+    "fr": "Irlande",
+    "de": "Irland",
+    "en": "Ireland"
+  },
+  "talen": [
+    "en",
+    "ga"
+  ],
+  "bbox": [
+    -10.7,
+    51.35,
+    -5.9,
+    55.45
+  ],
+  "centrum": [
+    -8.0,
+    53.3
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Ambulance, brandweer, politie (Garda) en kustwacht. 999 werkt ook. Lukt bellen niet: sms naar 112.",
+      "dringend": true,
+      "bron": "https://www.gov.ie/en/office-of-emergency-planning/guides/make-a-plan/"
+    },
+    {
+      "nummer": "01 809 2166",
+      "wat": "Antigiflijn voor het publiek, elke dag van 8 tot 22 uur; daarbuiten huisarts of spoeddienst",
+      "dringend": false,
+      "bron": "https://poisons.ie/about/what-we-do/"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Samaritans: praten bij psychische nood of zelfmoordgedachten",
+      "dringend": false,
+      "bron": "https://www2.hse.ie/mental-health/services-support/supports-services/"
+    },
+    {
+      "nummer": "50808",
+      "wat": "Crisislijn per sms: stuur HELLO",
+      "dringend": false,
+      "bron": "https://www2.hse.ie/mental-health/services-support/supports-services/"
+    },
+    {
+      "nummer": "1800 66 66 66",
+      "wat": "Childline: voor kinderen, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.childline.ie/"
+    },
+    {
+      "nummer": "1800 372 999",
+      "wat": "ESB Networks: stroomstoring en gevaar door elektriciteitsleidingen",
+      "dringend": false,
+      "bron": "https://www.esbnetworks.ie/"
+    },
+    {
+      "nummer": "1800 278 278",
+      "wat": "Uisce Éireann: problemen met het drinkwater",
+      "dringend": false,
+      "bron": "https://www.water.ie/contact-us"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "RTÉ Radio 1 en lokale radio",
+      "soort": "radio en tv",
+      "wat": "Weerwaarschuwingen en berichten tijdens noodsituaties. RTÉ Radio 1 zit op FM; de lange golf 252 is gestopt.",
+      "voorbereiden": "Houd een radio op batterijen, slinger of zon klaar, of gebruik de autoradio. Noteer de FM-frequenties bij jou.",
+      "url": "https://about.rte.ie/2023/03/31/rte-radio-1-to-cease-broadcasting-on-long-wave/",
+      "bron": "https://www.gov.ie/en/office-of-emergency-planning/guides/advice-in-a-flooding-emergency/"
+    },
+    {
+      "naam": "Met Éireann waarschuwingen",
+      "soort": "officiële website",
+      "wat": "Officiële weerwaarschuwingen per county. Bij code rood: blijf binnen.",
+      "voorbereiden": "Zet de app of de pagina klaar en ken je county.",
+      "url": "https://www.met.ie/warnings",
+      "bron": "https://www.met.ie/warnings"
+    },
+    {
+      "naam": "Be Emergency Ready",
+      "soort": "officiële website",
+      "wat": "Advies van de overheid over voorbereiden, storm, overstroming en uitval.",
+      "voorbereiden": "Lees het boekje, vul de kaart met nummers en Eircodes in en bewaar ze op papier.",
+      "url": "https://www.gov.ie/en/office-of-emergency-planning/campaigns/be-emergency-ready/",
+      "bron": "https://www.gov.ie/en/office-of-emergency-planning/campaigns/be-emergency-ready/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg radio, tv en de berichten van de overheid. Gevaar voor Ierland is zeer onwaarschijnlijk.",
+    "bron": "https://www.epa.ie/environment-and-you/radiation/nuclear-and-radiological-emergencies/",
+    "uitbreidingszone_km": null,
+    "opmerking": "Ierland heeft geen kerncentrales en ligt meer dan 200 km van de dichtstbijzijnde, aan de westkust van Groot-Brittannië. Volgens de milieudienst EPA zou een ongeval daar geen schuilen, evacuatie of jodiumtabletten nodig maken. Wel kunnen voedsel en landbouw besmet raken: volg dan de instructies.",
+    "coordinaten_status": "geen locaties",
+    "sites": [],
+    "zones_bron": "https://www.epa.ie/environment-and-you/radiation/nuclear-and-radiological-emergencies/"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Blijf binnen wanneer de overheid dat vraagt, zeker bij een rode weerwaarschuwing. Bij overstroming kun je naar een opvangcentrum geëvacueerd worden. Rijd of loop niet door overstroomd water.",
+    "bron": "https://www.gov.ie/en/office-of-emergency-planning/guides/storms/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "2 tot 3 liter drinkwater per persoon per dag, plus 10 liter voor eenvoudig koken en hygiëne",
+    "water_status": "Officieel advies van het Office of Emergency Planning; geen aantal dagen genoemd",
+    "advies_uren": null,
+    "advies_bron": "https://www.gov.ie/en/office-of-emergency-planning/publications/loss-of-utilities/"
+  }
+}

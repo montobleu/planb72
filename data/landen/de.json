@@ -38,7 +38,7 @@
     {
       "naam": "Cell Broadcast",
       "soort": "alarmering op de telefoon",
-      "wat": "Waarschuwing rechtstreeks op je gsm, zonder inschrijving en zonder app. De afzender staat in het bericht. Een bericht is hoogstens 500 tekens lang. Er komt geen Entwarnung via Cell Broadcast.",
+      "wat": "Waarschuwing rechtstreeks op je gsm, zonder inschrijving en zonder app. De afzender staat in het bericht. Een bericht is hoogstens 500 tekens lang. Er komt geen eindmelding (Entwarnung) via Cell Broadcast.",
       "voorbereiden": "Werk je telefoon bij: Android 11 of hoger, iOS 16.1 of hoger. Het toestel moet aan staan en niet in vliegtuigmodus.",
       "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html",
       "bron": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html"
@@ -62,7 +62,7 @@
     {
       "naam": "Sirenes",
       "soort": "signaal",
-      "wat": "Waarschuwing: een minuut lang een aan- en afzwellende huiltoon. Entwarnung: een minuut lang een gelijkblijvende toon. Niet overal in Duitsland zijn sirenes; elke gemeente beslist zelf. Een sirene zegt niet wat er aan de hand is: zoek de uitleg via radio, app of website.",
+      "wat": "Waarschuwing: een minuut lang een aan- en afzwellende huiltoon. Eindmelding (Entwarnung): een minuut lang een gelijkblijvende toon. Niet overal in Duitsland zijn sirenes; elke gemeente beslist zelf. Een sirene zegt niet wat er aan de hand is: zoek de uitleg via radio, app of website.",
       "voorbereiden": "Vraag bij je gemeente of er sirenes zijn en of ze eigen, extra signalen gebruiken.",
       "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Sirenen/sirenen_node.html",
       "bron": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Sirenen/sirenen_node.html"
@@ -70,7 +70,7 @@
     {
       "naam": "Bundesweiter Warntag",
       "soort": "test",
-      "wat": "Elk jaar op de tweede donderdag van september wordt om 11 uur een proefwaarschuwing verstuurd via radio, tv, digitale borden, apps en Cell Broadcast. Veel gemeenten testen dan ook sirenes en luidsprekerwagens. Rond 11.45 uur volgt de Entwarnung. De volgende Warntag is op 9 september 2027.",
+      "wat": "Elk jaar op de tweede donderdag van september wordt om 11 uur een proefwaarschuwing verstuurd via radio, tv, digitale borden, apps en Cell Broadcast. Veel gemeenten testen dan ook sirenes en luidsprekerwagens. Rond 11.45 uur volgt de eindmelding (Entwarnung). De volgende Warntag is op 9 september 2027.",
       "voorbereiden": "Ga op de Warntag na of je telefoon de waarschuwing ontvangt.",
       "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html",
       "bron": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/bundesweiter-warntag-2383690"
@@ -128,7 +128,7 @@
   "voorraad": {
     "water_liter_pp_per_dag": 2,
     "water_bron": "BBK-Ratgeber Vorsorgen für Krisen und Katastrophen (2e druk, 11/2025): idealiter 2 liter per persoon per dag, waarvan 0,5 liter om te koken",
-    "water_status": "Bevestigd in de BBK-Ratgeber. Het BBK raadt aan dat elk huishouden zich zo mogelijk 10 dagen zelf kan redden; een voorraad voor minstens 3 dagen helpt al veel. 10 dagen is 240 uur.",
+    "water_status": "Bevestigd in de BBK-Ratgeber. Het BBK raadt aan dat elk huishouden zich zo mogelijk 10 dagen zelf kan redden; een voorraad voor minstens 3 dagen helpt al veel.",
     "advies_uren": 240,
     "advies_bron": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
   }

@@ -1,0 +1,142 @@
+{
+  "code": "LV",
+  "naam": {
+    "nl": "Letland",
+    "fr": "Lettonie",
+    "de": "Lettland",
+    "en": "Latvia"
+  },
+  "talen": [
+    "lv"
+  ],
+  "bbox": [
+    20.6,
+    55.67,
+    28.25,
+    58.09
+  ],
+  "centrum": [
+    24.9,
+    56.9
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer en brandweer",
+      "dringend": true,
+      "bron": "https://www.vugd.gov.lv/en/single-emergency-call-number-112-latvia"
+    },
+    {
+      "nummer": "113",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/latvia/getting-help"
+    },
+    {
+      "nummer": "110",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/latvia/getting-help"
+    },
+    {
+      "nummer": "116123",
+      "wat": "Crisistelefoon voor psychische nood, dag en nacht",
+      "dringend": false,
+      "bron": "https://skalbes.lv/"
+    },
+    {
+      "nummer": "116111",
+      "wat": "Vertrouwenstelefoon voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.uzticibastalrunis.lv/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Cell broadcast",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing op alle telefoons in een gebied. Bij een oranje melding over luchtgevaar ga je naar de schuilruimte of een veilige plek.",
+      "voorbereiden": "Zet noodmeldingen aan in de instellingen van je telefoon.",
+      "url": "https://www.vugd.gov.lv/lv/sunu-apraides-sistema",
+      "bron": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-ricibu-arkartas-gadijumos-un-civilo-aizsardzibu"
+    },
+    {
+      "naam": "App 112 Latvija",
+      "soort": "app",
+      "wat": "Officiële noodmeldingen en een kaart met schuilplaatsen; ook op 112.lv.",
+      "voorbereiden": "Installeer de app en kijk waar de schuilplaatsen bij huis en werk zijn.",
+      "url": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-ricibu-arkartas-gadijumos-un-civilo-aizsardzibu",
+      "bron": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-patvertnem"
+    },
+    {
+      "naam": "Latvijas Radio en Latvijas Televīzija",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep geeft de informatie van de overheid, ook op lsm.lv.",
+      "voorbereiden": "Hou een draagbare radio klaar en noteer de frequentie van Latvijas Radio bij jou.",
+      "url": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-ricibu-arkartas-gadijumos-un-civilo-aizsardzibu",
+      "bron": "https://www.mod.gov.lv/sites/mod/files/document/72H%20buklets_ENG_WEB_2024.pdf"
+    },
+    {
+      "naam": "Alarmsirenes",
+      "soort": "signaal",
+      "wat": "Hoor je sirenes of luidsprekers: zet tv of radio aan en lees lsm.lv.",
+      "voorbereiden": "Spreek met je gezin af wat jullie doen als de sirene gaat.",
+      "url": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-ricibu-arkartas-gadijumos-un-civilo-aizsardzibu",
+      "bron": "https://www.mod.gov.lv/sites/mod/files/document/72H%20buklets_ENG_WEB_2024.pdf"
+    },
+    {
+      "naam": "VUGD (brandweer en redding)",
+      "soort": "officiële website",
+      "wat": "Officiële uitleg over schuilen en gevaren op vugd.gov.lv.",
+      "voorbereiden": "Lees het advies over schuilen vooraf.",
+      "url": "https://www.vugd.gov.lv/lv/kur-patverties-gaisa-telpas-apdraudejuma-laika",
+      "bron": "https://www.vugd.gov.lv/lv/kur-patverties-gaisa-telpas-apdraudejuma-laika"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen, sluit ramen en deuren, zet de ventilatie uit en dicht kieren. Gebruik verpakt eten en water. Ging je door regen: neem een douche. Ga pas weer naar buiten als de diensten het toestaan.",
+    "bron": "https://www.vugd.gov.lv/lv/bistamu-kimisko-vielu-noplude-vai-radiacijas-avarija",
+    "uitbreidingszone_km": null,
+    "opmerking": "Letland heeft geen kerncentrale. De stilgelegde centrale Ignalina (Litouwen) ligt vlak bij de grens; Astravets (Belarus) op ruim 100 km. De brandweer noemt geen zones in km.",
+    "coordinaten_status": "uit Wikipedia en OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "visaginas",
+        "naam": "Ignalina (Visaginas)",
+        "soort": "Kerncentrale (stilgelegd)",
+        "land": "LT",
+        "lat": 55.6011,
+        "lon": 26.5747,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "astravets",
+        "naam": "Astravets",
+        "soort": "Kerncentrale",
+        "land": "BY",
+        "lat": 54.7611,
+        "lon": 26.0892,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.vugd.gov.lv/lv/bistamu-kimisko-vielu-noplude-vai-radiacijas-avarija"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Bij luchtgevaar: blijf in het gebouw en ga naar de schuilruimte daar. Is die er niet: kies een plek met minstens twee muren tussen jou en buiten (gang, badkamer zonder ramen, kelder). Buiten: alleen naar een publieke schuilplaats als die veilig en binnen 300 meter is; anders het dichtstbijzijnde gebouw, een greppel of een tunnel. Schuilplaatsen hebben een bordje; de kaart staat in de app 112 Latvija.",
+    "bron": "https://www.vugd.gov.lv/lv/biezak-uzdotie-jautajumi-par-patvertnem"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Brochure “72 uur” van het ministerie van Defensie: 3 liter water per dag voor een volwassene (4 liter bij warm weer)",
+    "water_status": "officiële waarde",
+    "advies_uren": 72,
+    "advies_bron": "https://www.mod.gov.lv/sites/mod/files/document/72H%20buklets_ENG_WEB_2024.pdf"
+  }
+}

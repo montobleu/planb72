@@ -4,12 +4,17 @@
 // Alles wat de omgeving geeft (opgeslagen landkeuze, talen van het toestel, vrije opslag,
 // soort verbinding) komt als argument binnen, zodat een native schil dezelfde code gebruikt.
 
+import { ZONELAND } from './tijdzones.ts';
+
 // ---------- Catalogus ----------
 
-export type Soort = 'basiskaart' | 'straat' | 'routes' | 'lagen' | 'satelliet' | 'hoogte' | 'inhoud';
+export type Soort = 'basiskaart' | 'straat' | 'routes' | 'lagen' | 'satelliet' | 'hoogte' | 'inhoud' | 'naslag';
 export type Niveau = 'europa' | 'overzicht' | 'standaard' | 'straat';
+/** Hoeveel van Wikipedia: alleen de inleidingen, de belangrijkste artikelen, of alles. */
+export type Omvang = 'kort' | 'uitgebreid' | 'volledig';
+export const OMVANGEN: Omvang[] = ['kort', 'uitgebreid', 'volledig'];
 /** Een bestand van een blok; `id` is het kaartpakket (kaarten.json) of routepakket (routes.json). */
-export type Bestand = { id?: string; pad: string; bytes: number; sha256: string | null };
+export type Bestand = { id?: string; url?: string; pad: string; bytes: number; sha256: string | null };
 export type Blok = {
   id: string;
   soort: Soort;
@@ -20,6 +25,9 @@ export type Blok = {
   versie: string | null;
   land?: string;
   taal?: string;
+  omvang?: Omvang;
+  /** Te groot voor een browser: alleen voor het startprogramma op een computer. */
+  extern?: boolean;
   maxzoom?: number;
   bbox?: [number, number, number, number];
   /** Hoort bij het kleinste pakket (Zak). */
@@ -30,7 +38,7 @@ export type Blok = {
   bestanden: Bestand[];
   vereist: string[];
 };
-export type CatLand = { code: string; naam: Record<string, string>; talen: string[]; buren: string[] };
+export type CatLand = { code: string; naam: Record<string, string>; talen: string[]; buren: string[]; /** Grenst aan Europa (Turkije, de Kaukasus, Noord-Afrika). */ rand?: boolean };
 export type Catalogus = { formaat: 'planb72-catalogus'; versie: number; bron: string; gemaakt?: string; landen: CatLand[]; talen: string[]; blokken: Blok[] };
 
 export function isCatalogus(x: unknown): x is Catalogus {
@@ -41,7 +49,7 @@ export function isCatalogus(x: unknown): x is Catalogus {
 // ---------- Keuze ----------
 // Per land een detailniveau, kaartlagen en routes; nooit per provincie of regio.
 
-export type Voorstel = 'eigen' | 'buren' | 'kies' | 'alles';
+export type Voorstel = 'eigen' | 'buren' | 'kies' | 'europa' | 'alles';
 export type Detail = 'overzicht' | 'standaard' | 'straat';
 export type LandKeuze = {
   code: string;
@@ -63,14 +71,19 @@ export type Keuze = {
   talen: string[];
   /** Het uitgebreide overzicht van Europa (meer steden en wegen) bovenop het gewone. */
   europa: boolean;
+  /** Wikipedia op het toestel, in de talen van `wikiTalen`. */
+  wiki: 'geen' | Omvang;
+  wikiTalen: string[];
 };
 
-export const VOORSTELLEN: Voorstel[] = ['eigen', 'buren', 'kies', 'alles'];
+export const VOORSTELLEN: Voorstel[] = ['eigen', 'buren', 'kies', 'europa', 'alles'];
 export const DETAILS: Detail[] = ['overzicht', 'standaard', 'straat'];
 
 const landVan = (cat: Catalogus, code: string) => cat.landen.find((l) => l.code === code);
 export const heeftOnderdeel = (cat: Catalogus, code: string, soort: Onderdeel) => cat.blokken.some((b) => b.soort === soort && b.land === code);
 export const heeftRoutes = (cat: Catalogus, code: string) => heeftOnderdeel(cat, code, 'routes');
+
+export const heeftWiki = (cat: Catalogus) => cat.blokken.some((b) => b.soort === 'naslag');
 
 /** Standaard per land: het eigen land wat ruimer, andere landen het overzicht. Satelliet en hoogte kies je zelf. */
 export function landStandaard(cat: Catalogus, code: string, eigen: boolean): LandKeuze {
@@ -90,8 +103,7 @@ export function raadEigenLand(
   const eerder = bron.opgeslagen?.find((c) => codes.includes(c));
   if (eerder) return { land: eerder, zeker: true };
   // De tijdzone zegt waar het toestel is; de taalinstelling niet altijd (nl-NL is ook in België gewoon).
-  const perZone: Record<string, string> = { 'Europe/Brussels': 'be', 'Europe/Amsterdam': 'nl', 'Europe/Luxembourg': 'lu', 'Europe/Paris': 'fr', 'Europe/Berlin': 'de' };
-  const zone = perZone[bron.tijdzone ?? ''];
+  const zone = ZONELAND[bron.tijdzone ?? ''];
   if (zone && codes.includes(zone)) return { land: zone, zeker: false };
   for (const t of bron.toesteltalen ?? []) {
     const regio = /^[a-z]{2,3}-([a-z]{2})\b/i.exec(t)?.[1]?.toLowerCase();
@@ -112,7 +124,7 @@ export function standaardTalen(cat: Catalogus, eigen: string, paginataal: string
 
 /** Een nieuwe keuze vanuit het eigen land en een voorstel. */
 export function nieuweKeuze(cat: Catalogus, eigen: string, voorstel: Voorstel, paginataal: string): Keuze {
-  const k: Keuze = { eigen, voorstel: 'eigen', landen: [landStandaard(cat, eigen, true)], talen: standaardTalen(cat, eigen, paginataal), europa: false };
+  const k: Keuze = { eigen, voorstel: 'eigen', landen: [landStandaard(cat, eigen, true)], talen: standaardTalen(cat, eigen, paginataal), europa: false, wiki: heeftWiki(cat) ? 'kort' : 'geen', wikiTalen: [paginataal] };
   return pasVoorstelToe(cat, k, voorstel);
 }
 
@@ -123,18 +135,23 @@ export function pasVoorstelToe(cat: Catalogus, k: Keuze, voorstel: Voorstel): Ke
   let codes: string[];
   if (voorstel === 'eigen') codes = [k.eigen];
   else if (voorstel === 'buren') codes = [k.eigen, ...(landVan(cat, k.eigen)?.buren ?? [])];
-  else if (voorstel === 'alles') codes = [k.eigen, ...cat.landen.map((l) => l.code).filter((c) => c !== k.eigen)];
+  else if (voorstel === 'alles' || voorstel === 'europa') codes = [k.eigen, ...cat.landen.map((l) => l.code).filter((c) => c !== k.eigen)];
   else codes = k.landen.map((l) => l.code);
   let landen = codes.map(houd);
-  let talen = k.talen;
-  let europa = k.europa;
+  let { talen, europa, wiki, wikiTalen } = k;
+  if (voorstel === 'europa') {
+    // Heel Europa om mee te reizen: overal de standaardkaart met de kaartlagen; het eigen land zoals het was.
+    europa = true;
+    landen = landen.map((l) => (l.code === k.eigen ? l : { ...landStandaard(cat, l.code, false), detail: 'standaard' }));
+  }
   if (voorstel === 'alles') {
     europa = true;
     // Alles: elk land volledig op straatniveau, met routes, lagen, satellietbeeld en hoogte, in alle talen.
     landen = landen.map((l) => ({ ...l, detail: 'straat', lagen: true, routes: heeftRoutes(cat, l.code), satelliet: heeftOnderdeel(cat, l.code, 'satelliet'), hoogte: heeftOnderdeel(cat, l.code, 'hoogte') }));
     talen = [...cat.talen];
+    if (heeftWiki(cat)) { wiki = 'volledig'; wikiTalen = [...cat.talen]; }
   }
-  return { ...k, voorstel, landen, talen, europa };
+  return { ...k, voorstel, landen, talen, europa, wiki, wikiTalen };
 }
 
 /** Een ander eigen land: komt vooraan, en het voorstel wordt opnieuw toegepast. */
@@ -172,10 +189,27 @@ export function wijzigLand(k: Keuze, code: string, wijziging: Partial<Omit<LandK
  */
 function blokkenVanLand(cat: Catalogus, l: LandKeuze): Blok[] {
   const eigen = cat.blokken.filter((b) => b.land === l.code);
-  const niveaus: Niveau[] = l.detail === 'overzicht' ? ['overzicht'] : l.detail === 'standaard' ? ['overzicht', 'standaard'] : ['overzicht', 'straat'];
+  // Is er voor dit land nog geen kaart op straatniveau, dan de fijnste die er wel is.
+  const detail = l.detail === 'straat' && !heeftDetail(cat, l.code, 'straat') ? 'standaard' : l.detail;
+  const niveaus: Niveau[] = detail === 'overzicht' ? ['overzicht'] : detail === 'standaard' ? ['overzicht', 'standaard'] : ['overzicht', 'straat'];
   const uit = eigen.filter((b) => (b.soort === 'basiskaart' || b.soort === 'straat') && niveaus.includes(b.niveau));
   for (const o of ONDERDELEN) if (l[o]) uit.push(...eigen.filter((b) => b.soort === o));
   return uit;
+}
+
+/** Bestaat dit detailniveau voor dit land? */
+export const heeftDetail = (cat: Catalogus, code: string, d: Detail) => cat.blokken.some((b) => b.land === code && b.niveau === d);
+
+/** Wikipedia in een taal. */
+export const wikiBlok = (cat: Catalogus, taal: string, omvang: Omvang) => cat.blokken.find((b) => b.soort === 'naslag' && b.taal === taal && b.omvang === omvang);
+
+/**
+ * De keuze zoals een browser ze kan bewaren: is Wikipedia in een taal te groot, dan de
+ * grootste versie die wel past. Het startprogramma op een computer neemt alles.
+ */
+export function voorBrowser(cat: Catalogus, blokken: Blok[]): Blok[] {
+  const uit = new Set(blokken.map((b) => (b.extern ? wikiBlok(cat, b.taal!, 'uitgebreid') ?? b : b)).filter((b) => !b.extern));
+  return cat.blokken.filter((b) => uit.has(b));
 }
 
 /** Alle blokken van een keuze, met hun afhankelijkheden, in de volgorde van de catalogus. */
@@ -183,6 +217,7 @@ export function blokkenVoor(cat: Catalogus, k: Keuze): Blok[] {
   const ids = new Set<string>();
   for (const l of k.landen) for (const b of blokkenVanLand(cat, l)) ids.add(b.id);
   for (const t of k.talen) ids.add(`inhoud-${t}`);
+  if (k.wiki !== 'geen') for (const t of k.wikiTalen) { const b = wikiBlok(cat, t, k.wiki); if (b) ids.add(b.id); }
   if (k.europa) for (const b of cat.blokken) if (b.niveau === 'europa') ids.add(b.id);
   const perId = new Map(cat.blokken.map((b) => [b.id, b]));
   const stapel = [...ids];
@@ -273,6 +308,7 @@ export function naarLink(k: Keuze): string {
   }
   p.set('talen', k.talen.join('.'));
   if (k.europa) p.set('europa', '1');
+  p.set('wiki', k.wiki === 'geen' ? 'geen' : [k.wiki, ...k.wikiTalen].join('.'));
   return p.toString();
 }
 
@@ -299,7 +335,12 @@ export function uitLink(cat: Catalogus, hash: string): Keuze | null {
   if (!landen.some((l) => l.code === eigen)) landen.unshift(landStandaard(cat, eigen, true));
   landen.sort((a, b) => (a.code === eigen ? -1 : b.code === eigen ? 1 : 0));
   const talen = (p.get('talen') ?? '').split('.').filter((t) => cat.talen.includes(t));
-  return { eigen, voorstel, landen, talen: talen.length ? talen : standaardTalen(cat, eigen, 'nl'), europa: p.get('europa') === '1' };
+  const gekozenTalen = talen.length ? talen : standaardTalen(cat, eigen, 'nl');
+  // Een link of keuze van vóór Wikipedia: de korte versie, in de eerste taal.
+  const [omvang, ...rest] = (p.get('wiki') ?? `kort.${gekozenTalen[0]}`).split('.');
+  const wikiTalen = rest.filter((t) => cat.talen.includes(t));
+  const wiki = heeftWiki(cat) && wikiTalen.length && (OMVANGEN as string[]).includes(omvang) ? (omvang as Omvang) : 'geen';
+  return { eigen, voorstel, landen, talen: gekozenTalen, europa: p.get('europa') === '1', wiki, wikiTalen: wikiTalen.length ? wikiTalen : [gekozenTalen[0]] };
 }
 
 /** Controleert een bewaarde keuze tegen de (mogelijk nieuwere) catalogus. */
@@ -327,7 +368,7 @@ export function maakManifest(cat: Catalogus, k: Keuze, bron = cat.bron, nu = new
   const blokken = blokkenVoor(cat, k).filter((b) => !b.kern);
   const bestanden = blokken.flatMap((b) => b.bestanden).map((f) => ({
     pad: f.pad.replace(/^\//, ''),
-    url: new URL(f.pad, bron).href,
+    url: f.url ?? new URL(f.pad, bron).href,
     bytes: f.bytes,
     sha256: f.sha256,
   }));

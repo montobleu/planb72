@@ -1,0 +1,26 @@
+---
+// Welk land deze pagina toont: het eigen land, of tijdelijk een ander (op reis, familie in het buitenland).
+// Verandert niets aan het eigen land of aan wat er op het toestel staat; dat staat in Instellingen.
+import { landen } from '../lib/data';
+import { APP } from '../i18n/app';
+import type { Taal } from '../i18n/talen';
+interface Props { taal: Taal }
+const { taal } = Astro.props;
+const lijst = landen.map((l) => ({ code: l.code.toLowerCase(), naam: l.naam[taal] })).sort((a, b) => a.naam.localeCompare(b.naam, taal));
+---
+<p class="landkiezer niet-afdrukken">
+  <label for="landkiezer">{APP[taal].landen.toonLand}</label>
+  <select id="landkiezer" autocomplete="off">
+    {lijst.map((l) => <option value={l.code} selected={l.code === 'be'}>{l.naam}</option>)}
+  </select>
+</p>
+<p class="melding" id="land-mist" role="status" hidden>{APP[taal].landen.nietGeladen}</p>
+<style>
+  .landkiezer { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; }
+  .landkiezer label { margin: 0; }
+  .landkiezer select { inline-size: auto; max-inline-size: 100%; margin: 0; }
+</style>
+<script>
+  import { startLandinfo } from '../lib/landinfo';
+  startLandinfo();
+</script>

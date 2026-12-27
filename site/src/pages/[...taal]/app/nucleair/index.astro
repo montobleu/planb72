@@ -1,27 +1,22 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLijst from '../../../../components/GidsLijst.astro';
-import { landenVoor } from '../../../../lib/data';
+import Landdeel from '../../../../components/Landdeel.astro';
+import Landkiezer from '../../../../components/Landkiezer.astro';
+import { landVoor } from '../../../../lib/data';
 import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 export const getStaticPaths = taalPaden;
 const taal = taalVan(Astro.params);
 const t = APP[taal].nucleair;
-const landen = landenVoor(taal);
+const be = landVoor(taal);
 const tl = APP[taal].landen;
-// Per land de eigen planning: dezelfde centrale kan in twee landen andere zones hebben.
-const planning = Object.fromEntries(landen.map((x) => [x.code, { naam: x.naam, code: x.code.toUpperCase(), uitbreiding: x.nucleair.uitbreidingszone_km, sites: x.nucleair.sites }]));
-const kmTekst = (x: number | null) => (x === null ? '—' : `${x} km`);
-const l = (x: { lang: string }) => (x.lang !== taal ? x.lang : undefined);
 ---
 <App taal={taal} titel={t.titel} tab="meer">
   <h1>{t.titel}</h1>
-  {landen.map((x) => (
-    <div class="melding waarschuwing" data-land={x.code}>
-      <strong>{tl.advies(x.naam)}</strong> <span lang={l(x.nucleair.kernboodschap)}>{x.nucleair.kernboodschap.tekst}</span>
-    </div>
-  ))}
+  <Landkiezer taal={taal} />
+  <Landdeel taal={taal} deel="nucleair-advies" />
 
   <GidsLijst taal={taal} module="nucleair" />
 
@@ -38,41 +33,27 @@ const l = (x: { lang: string }) => (x.lang !== taal ? x.lang : undefined);
       <div class="knoppen"><button class="knop" type="submit">{t.bereken}</button></div>
     </form>
   </details>
-  <div id="resultaat" aria-live="polite" data-planning={JSON.stringify(planning)}></div>
+  <div id="resultaat" aria-live="polite"></div>
 
   <h2>{t.sitesTitel}</h2>
-  {landen.map((x) => {
-    const n = x.nucleair;
-    return (
-      <section data-land={x.code}>
-        <h3>{tl.planning(x.naam)}</h3>
-        <div class="tabel-wrap">
-          <table>
-            <thead><tr>{t.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
-            <tbody>
-              {n.sites.map((s) => (
-                <tr><td>{s.naam}{s.land.toLowerCase() !== x.code && <span class="klein"> ({s.land})</span>}</td><td>{s.soort}</td><td>{kmTekst(s.schuilen_km)}</td><td>{kmTekst(s.jodium_km)}</td><td>{kmTekst(s.evacuatie_km)}</td></tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p lang={l(n.opmerking)}>{n.opmerking.tekst}</p>
-      </section>
-    );
-  })}
+  <Landdeel taal={taal} deel="nucleair-planning" />
   <p class="klein">{tl.zonesUitleg}</p>
   <div class="knoppen"><a class="knop" href={pad(taal, '/app/kaart/?laag=nucleair')}>{t.opKaart}</a></div>
-  <Bronnenlijst taal={taal} bronnen={landen.flatMap((x) => [x.nucleair.bron, x.nucleair.zones_bron, x.nucleair.jodium_bron].map((url) => ({ url, land: x.code })))} />
+  <Bronnenlijst taal={taal} bronnen={[be.nucleair.bron, be.nucleair.zones_bron, be.nucleair.jodium_bron].map((url) => ({ url, land: be.code }))} />
 </App>
 <script>
   import { afstandKm, richting, km, positie, bewaar } from '../../../../lib/app';
   import { klant } from '../../../../i18n/klant';
   const tk = klant().nucleair;
-  import { gekozenLanden } from '../../../../lib/landkeuze';
+  import { toonLand } from '../../../../lib/landinfo';
   type Site = { naam: string; land: string; lat: number; lon: number; schuilen_km: number | null; evacuatie_km: number | null; uitbreidingszone_km?: number | null; kerncentrale: boolean };
   type Planning = { naam: string; code: string; uitbreiding: number | null; sites: Site[] };
   const uit = document.getElementById('resultaat')!;
-  const planning: Record<string, Planning> = JSON.parse(uit.dataset.planning!);
+  /** De planning van het land dat de pagina toont (components/LandBlok.astro). */
+  const planning = (): Planning | null => {
+    const el = document.querySelector<HTMLElement>(`[data-planning][data-land="${toonLand()}"]`);
+    return el ? JSON.parse(el.dataset.planning!) : null;
+  };
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   let laatste: [number, number] | null = null;
 
@@ -95,11 +76,11 @@ const l = (x: { lang: string }) => (x.lang !== taal ? x.lang : undefined);
 
   function toon(lat: number, lon: number) {
     laatste = [lat, lon];
-    const lijst = gekozenLanden().map((c) => planning[c]).filter(Boolean);
-    uit.innerHTML = lijst.map((p) => tabel(p, lat, lon)).join('') +
+    const p = planning();
+    uit.innerHTML = (p?.sites.length ? tabel(p, lat, lon) : '') +
       `<p class="klein">${esc(tk.vogelvlucht(`${lat.toFixed(4)}, ${lon.toFixed(4)}`))} ${esc(klant().landen.zonesGelden)}</p>`;
   }
-  document.addEventListener('pb72-landen', () => laatste && toon(...laatste));
+  document.addEventListener('pb72-landinfo', () => laatste && toon(...laatste));
 
   document.getElementById('mijn-positie')!.addEventListener('click', async () => {
     uit.textContent = tk.zoeken;

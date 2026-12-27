@@ -1,0 +1,143 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Danger de mort : ambulance, pompiers, police, garde-côtes. Le 112 fonctionne aussi. Également sur l'île de Man et les îles Anglo-Normandes.",
+      "111": "Aide médicale qui ne peut pas attendre (NHS 111). En Irlande du Nord, appelez le service de garde de votre région ; sur Man et les îles Anglo-Normandes, cela peut différer.",
+      "101": "Police, non urgent (Royaume-Uni)",
+      "01624 631212": "Police de l'île de Man, non urgent",
+      "01481 222222": "Police de Guernesey, non urgent",
+      "105": "Signaler une coupure de courant en Angleterre, en Écosse et au pays de Galles. Irlande du Nord : 03457 643643.",
+      "0800 111 999": "Odeur ou fuite de gaz (Grande-Bretagne) : appelez immédiatement, depuis l'extérieur",
+      "116 123": "Samaritans : écoute en cas de détresse ou d'idées suicidaires",
+      "0800 1111": "Childline : pour les enfants et les jeunes"
+    },
+    "kanalen": {
+      "Emergency Alerts": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte des autorités en cas de danger de mort, avec un son de sirène fort, même en mode silencieux.",
+        "voorbereiden": "Rien à installer. Laissez les alertes d'urgence activées."
+      },
+      "BBC en lokale radio": {
+        "naam": "BBC et radios locales",
+        "soort": "radio et télévision",
+        "wat": "En cas d'urgence, les consignes officielles passent par la radio et la télévision.",
+        "voorbereiden": "Gardez une radio FM à piles ou à manivelle et notez les fréquences de vos stations nationales et locales."
+      },
+      "Be Ready": {
+        "soort": "site officiel",
+        "wat": "Conseils du gouvernement pour tenir 3 jours ; pour l'Irlande du Nord, aussi sur nidirect.",
+        "voorbereiden": "Remplissez le plan d'urgence et gardez-le sur papier."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez, restez à l'intérieur, informez-vous : fermez fenêtres et portes, éloignez-vous des murs extérieurs, coupez la ventilation et suivez les consignes officielles. Cela peut durer 1 à 2 jours. Ne prenez de l'iode que si on le demande.",
+      "opmerking": "Les autorités locales établissent des plans d'urgence autour des centrales ; les zones varient selon le site et ne sont pas reprises ici. La zone la plus touchée se situe généralement à quelques miles. Les centrales françaises de Flamanville (près des îles Anglo-Normandes) et de Gravelines sont à moins d'environ 100 km.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) : terrain de la centrale",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "Les autorités ne mentionnent pas d'abris publics. En cas de radiation : entrez dans le bâtiment solide le plus proche ou restez à l'intérieur, fermez tout et éloignez-vous des murs extérieurs."
+    },
+    "voorraad": {
+      "water_bron": "3 litres d'eau potable par personne et par jour ; il en faut plus pour cuisiner et se laver",
+      "water_status": "Conseil officiel : des réserves pour 3 jours"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Lebensgefahr: Rettungsdienst, Feuerwehr, Polizei, Küstenwache. 112 geht auch. Auch auf der Isle of Man und den Kanalinseln.",
+      "111": "Medizinische Hilfe, die nicht warten kann (NHS 111). In Nordirland den ärztlichen Bereitschaftsdienst Ihrer Region anrufen; auf Man und den Kanalinseln kann es anders sein.",
+      "101": "Polizei, nicht dringend (Vereinigtes Königreich)",
+      "01624 631212": "Polizei Isle of Man, nicht dringend",
+      "01481 222222": "Polizei Guernsey, nicht dringend",
+      "105": "Stromausfall melden in England, Schottland und Wales. Nordirland: 03457 643643.",
+      "0800 111 999": "Gasgeruch oder Gasleck (Großbritannien): sofort anrufen, von draußen",
+      "116 123": "Samaritans: Zuhören bei seelischer Not oder Suizidgedanken",
+      "0800 1111": "Childline: für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "Emergency Alerts": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Warnung der Behörden bei Lebensgefahr, mit lautem Sirenenton, auch im Lautlosmodus.",
+        "voorbereiden": "Nichts zu installieren. Lassen Sie Notfallwarnungen aktiviert."
+      },
+      "BBC en lokale radio": {
+        "naam": "BBC und Lokalradio",
+        "soort": "Radio und Fernsehen",
+        "wat": "Im Notfall kommt der amtliche Rat über Radio und Fernsehen.",
+        "voorbereiden": "Halten Sie ein UKW-Radio mit Batterien oder Kurbel bereit und notieren Sie die Frequenzen Ihrer nationalen und lokalen Sender."
+      },
+      "Be Ready": {
+        "soort": "offizielle Website",
+        "wat": "Rat der Regierung, um 3 Tage zurechtzukommen; für Nordirland auch auf nidirect.",
+        "voorbereiden": "Füllen Sie den Notfallplan aus und bewahren Sie ihn auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Hineingehen, drinnen bleiben, informieren: Fenster und Türen schließen, Abstand zu Außenwänden halten, Lüftung aus und dem amtlichen Rat folgen. Das kann 1 bis 2 Tage dauern. Jod nur auf Anweisung nehmen.",
+      "opmerking": "Um Kernkraftwerke erstellen die örtlichen Behörden Notfallpläne; die Zonen sind je Standort verschieden und hier nicht aufgeführt. Am stärksten betroffen ist meist das Gebiet im Umkreis weniger Meilen. Die französischen Kraftwerke Flamanville (bei den Kanalinseln) und Gravelines liegen innerhalb von etwa 100 km.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026): Gelände des Kraftwerks",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Öffentliche Schutzräume nennen die Behörden nicht. Bei Strahlung: ins nächste feste Gebäude gehen oder drinnen bleiben, alles schließen und Abstand zu den Außenwänden halten."
+    },
+    "voorraad": {
+      "water_bron": "3 Liter Trinkwasser pro Person und Tag; zum Kochen und Waschen mehr",
+      "water_status": "Amtlicher Rat: Vorräte für 3 Tage"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "999": "Danger to life: ambulance, fire, police, coastguard. 112 also works. Also on the Isle of Man and the Channel Islands.",
+      "111": "Medical help that cannot wait (NHS 111). In Northern Ireland call your area's GP out-of-hours service; on Man and the Channel Islands it may differ.",
+      "101": "Police, non-urgent (United Kingdom)",
+      "01624 631212": "Isle of Man police, non-urgent",
+      "01481 222222": "Guernsey police, non-urgent",
+      "105": "Report a power cut in England, Scotland and Wales. Northern Ireland: 03457 643643.",
+      "0800 111 999": "Smell of gas or gas leak (Great Britain): call at once, from outside",
+      "116 123": "Samaritans: someone to talk to in distress or with suicidal thoughts",
+      "0800 1111": "Childline: for children and young people"
+    },
+    "kanalen": {
+      "Emergency Alerts": {
+        "soort": "phone alert",
+        "wat": "Government warning when life is at risk, with a loud siren-like sound, even on silent.",
+        "voorbereiden": "Nothing to install. Keep emergency alerts switched on."
+      },
+      "BBC en lokale radio": {
+        "naam": "BBC and local radio",
+        "soort": "radio and TV",
+        "wat": "In an emergency official advice comes by radio and TV.",
+        "voorbereiden": "Keep a battery or wind-up FM radio and write down the frequencies of your national and local stations."
+      },
+      "Be Ready": {
+        "soort": "official website",
+        "wat": "Government advice on managing for 3 days; for Northern Ireland also on nidirect.",
+        "voorbereiden": "Fill in the emergency plan and keep it on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Go in, stay in, tune in: close windows and doors, keep away from external walls, turn off ventilation and follow official advice. It can last 1 to 2 days. Take iodine only if told to.",
+      "opmerking": "Local authorities make emergency plans around nuclear plants; zones differ per site and are not listed here. The most affected area is generally within a few miles. The French plants at Flamanville (near the Channel Islands) and Gravelines are within about 100 km.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026): plant site",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "The government mentions no public shelters. In a radiation emergency: go into the nearest solid building or stay indoors, close everything and keep away from external walls."
+    },
+    "voorraad": {
+      "water_bron": "3 litres of drinking water per person per day; more for cooking and washing",
+      "water_status": "Official advice: supplies for 3 days"
+    }
+  }
+}

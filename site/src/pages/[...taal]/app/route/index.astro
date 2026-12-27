@@ -229,7 +229,6 @@ const t = ROUTE[taal];
 <script>
   import 'maplibre-gl/dist/maplibre-gl.css';
   import * as maplibregl from 'maplibre-gl';
-  import { volgStraatniveau } from '../../../../lib/straatniveau';
   import { basiskaart, herlaadBijKleurwissel, kaartfoutTekst } from '../../../../lib/basiskaart';
   import { routeOverzicht, routesOpToestel, downloadRoute, type Routepakket, regionaam } from '../../../../lib/routepakketten';
   import { lees, bewaar, km, vraagBlijvendeOpslag, afstandKm, richting } from '../../../../lib/app';
@@ -290,8 +289,6 @@ const t = ROUTE[taal];
     locale: t.maplibre,
   });
   (window as any).__kaart = kaart;
-  // Met verbinding: regio's op straatniveau (met straatnamen) laden zodra ze in beeld komen.
-  volgStraatniveau(kaart, { pakketten: basis.pakketten, aanwezig: new Set(basis.zichtbaar.map((p) => p.id)), licht: basis.licht, taal });
   kaart.on('error', (e) => {
     console.error('Kaartfout', e.error);
     $('#kaart-status').textContent = kaartfoutTekst(e.error, basis.lokaal);
@@ -341,7 +338,7 @@ const t = ROUTE[taal];
   }
 
   let overzicht: Routepakket[] = [];
-  let opToestel = new Map<string, Blob>();
+  let opToestel: Awaited<ReturnType<typeof routesOpToestel>> = new Map();
   async function meldPakketten() {
     overzicht = await routeOverzicht();
     opToestel = await routesOpToestel();

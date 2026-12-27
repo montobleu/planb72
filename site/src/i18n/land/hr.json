@@ -1,0 +1,161 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général : tous les secours, jour et nuit, aussi par SMS",
+      "192": "Police",
+      "193": "Pompiers",
+      "194": "Ambulance",
+      "195": "Secours en mer",
+      "01 2348 342": "Centre antipoison",
+      "01 2376 470": "Ligne de crise pour la prévention du suicide (KBC Zagreb), jour et nuit",
+      "116 111": "Ligne pour les enfants (Hrabri telefon), en semaine de 9 à 20 heures"
+    },
+    "kanalen": {
+      "SRUUK": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Message d'alerte des autorités sur tous les téléphones mobiles de la zone touchée, aussi en itinérance. Il indique le danger et ce qu'il faut faire.",
+        "voorbereiden": "Laissez les alertes d'urgence activées sur votre téléphone."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Danger approchant : 100 secondes, trois sons continus de 20 secondes séparés par deux sons modulés de 20 secondes. Danger immédiat : son modulé de 60 secondes. Fin du danger : son continu de 60 secondes. Appel des pompiers : trois sons de 20 secondes avec des pauses de 15 secondes. Essai : chaque premier samedi du mois à 12 heures avec le signal de fin du danger.",
+        "voorbereiden": "Apprenez la différence. Au signal d'alarme : rentrez et allumez la radio ou la télévision."
+      },
+      "HRT (openbare omroep)": {
+        "naam": "HRT (service public)",
+        "soort": "radio et télévision",
+        "wat": "Le communiqué qui suit les sirènes passe par la radio et la télévision. HRT est le service public, avec Hrvatski radio comme station nationale.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de Hrvatski radio chez vous."
+      },
+      "Civiele bescherming": {
+        "naam": "Protection civile",
+        "soort": "site officiel",
+        "wat": "Direction de la protection civile : consignes en cas de catastrophe et signaux d'alarme.",
+        "voorbereiden": "Gardez le dépliant des signaux d'alarme sur papier."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez immédiatement. Fermez portes et fenêtres, coupez toute ventilation et bouchez les fentes. Allumez la radio ou la télévision. Ne mangez et ne buvez que ce qui était déjà à la maison. Ne prenez des comprimés d'iode que si les services compétents le disent.",
+      "opmerking": "La Croatie n'a pas de centrale nucléaire. Krško (Slovénie) se trouve juste de l'autre côté de la frontière, non loin de Zagreb. Paks (Hongrie) est à moins de 100 km environ du nord-est.",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur un réseau d'abris publics. En cas d'accident radiologique, abritez-vous à l'intérieur, dans une pièce avec le moins possible de fenêtres et de portes, jusqu'à ce que les services disent que c'est sûr."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: alle Rettungsdienste, Tag und Nacht, auch per SMS",
+      "192": "Polizei",
+      "193": "Feuerwehr",
+      "194": "Rettungsdienst",
+      "195": "Seenotrettung",
+      "01 2348 342": "Giftnotrufzentrale",
+      "01 2376 470": "Krisentelefon zur Suizidprävention (KBC Zagreb), Tag und Nacht",
+      "116 111": "Kindertelefon (Hrabri telefon), werktags 9 bis 20 Uhr"
+    },
+    "kanalen": {
+      "SRUUK": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnmeldung der Behörden auf jedes Mobiltelefon im betroffenen Gebiet, auch im Roaming. Sie nennt die Gefahr und was zu tun ist.",
+        "voorbereiden": "Lassen Sie Notfallwarnungen auf Ihrem Telefon eingeschaltet."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Herannahende Gefahr: 100 Sekunden, drei Dauertöne von 20 Sekunden mit zwei auf- und abschwellenden Tönen von 20 Sekunden dazwischen. Unmittelbare Gefahr: auf- und abschwellender Ton von 60 Sekunden. Entwarnung: Dauerton von 60 Sekunden. Feuerwehralarm: drei Töne von 20 Sekunden mit Pausen von 15 Sekunden. Probe: jeden ersten Samstag im Monat um 12 Uhr mit dem Entwarnungssignal.",
+        "voorbereiden": "Prägen Sie sich den Unterschied ein. Bei einem Alarmsignal: ins Haus gehen und Radio oder Fernseher einschalten."
+      },
+      "HRT (openbare omroep)": {
+        "naam": "HRT (öffentlich-rechtlich)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Die Durchsage nach den Sirenen läuft über Radio und Fernsehen. HRT ist der öffentlich-rechtliche Sender, mit Hrvatski radio als landesweitem Programm.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz von Hrvatski radio bei Ihnen."
+      },
+      "Civiele bescherming": {
+        "naam": "Zivilschutz",
+        "soort": "offizielle Website",
+        "wat": "Zivilschutzdirektion: Verhaltensregeln bei Katastrophen und die Warnsignale.",
+        "voorbereiden": "Bewahren Sie das Merkblatt mit den Warnsignalen auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort ins Haus. Schließen Sie Fenster und Türen, schalten Sie jede Lüftung aus und dichten Sie Ritzen ab. Schalten Sie Radio oder Fernseher ein. Essen und trinken Sie nur, was schon im Haus war. Nehmen Sie Jodtabletten nur, wenn die zuständigen Stellen es sagen.",
+      "opmerking": "Kroatien hat kein eigenes Kernkraftwerk. Krško (Slowenien) liegt knapp hinter der Grenze, nicht weit von Zagreb. Paks (Ungarn) liegt innerhalb von etwa 100 km des Nordostens.",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Zu einem Netz öffentlicher Schutzräume wurden keine amtlichen Angaben gefunden. Bei einem Strahlenunfall suchen Sie drinnen Schutz, in einem Raum mit möglichst wenigen Fenstern und Türen, bis die Dienste Entwarnung geben."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: all emergency services, day and night, also by text message",
+      "192": "Police",
+      "193": "Fire service",
+      "194": "Ambulance",
+      "195": "Sea rescue",
+      "01 2348 342": "Poison control centre",
+      "01 2376 470": "Suicide prevention crisis line (KBC Zagreb), day and night",
+      "116 111": "Child helpline (Hrabri telefon), weekdays 9 to 20"
+    },
+    "kanalen": {
+      "SRUUK": {
+        "soort": "alerts on your phone",
+        "wat": "Warning message from the authorities to every mobile phone in the affected area, including roaming. It states the danger and what to do.",
+        "voorbereiden": "Keep emergency alerts switched on on your phone."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Approaching danger: 100 seconds, three steady tones of 20 seconds with two wailing tones of 20 seconds in between. Immediate danger: wailing tone for 60 seconds. All clear: steady tone for 60 seconds. Fire brigade call: three tones of 20 seconds with pauses of 15 seconds. Test: every first Saturday of the month at 12 with the all-clear signal.",
+        "voorbereiden": "Learn the difference. At an alarm signal: go inside and turn on the radio or TV."
+      },
+      "HRT (openbare omroep)": {
+        "naam": "HRT (public broadcaster)",
+        "soort": "radio and TV",
+        "wat": "The announcement after the sirens is broadcast on radio and TV. HRT is the public broadcaster, with Hrvatski radio as its national station.",
+        "voorbereiden": "Keep a battery radio ready and write down the frequency of Hrvatski radio where you live."
+      },
+      "Civiele bescherming": {
+        "naam": "Civil protection",
+        "soort": "official website",
+        "wat": "Civil Protection Directorate: instructions for disasters and the warning signals.",
+        "voorbereiden": "Keep the leaflet with the warning signals on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get indoors immediately. Close windows and doors, switch off all ventilation and seal gaps. Turn on the radio or TV. Eat and drink only what was already in the house. Take iodine tablets only if the competent services tell you to.",
+      "opmerking": "Croatia has no nuclear power plant of its own. Krško (Slovenia) is just across the border, not far from Zagreb. Paks (Hungary) is within about 100 km of the north-east.",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "No official information about a network of public shelters was found. In a radiation accident, shelter indoors, in a room with as few windows and doors as possible, until the services say it is safe."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

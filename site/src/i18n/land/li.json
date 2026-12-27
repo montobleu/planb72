@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen",
+      "117": "Police",
+      "118": "Pompiers",
+      "144": "Ambulance (Rettung)",
+      "145": "Intoxication : ligne antipoison",
+      "230 30 30": "Médecin de garde",
+      "232 9000": "Ligne d'information des autorités en situation d'urgence, aussi pour les personnes disparues. Activée seulement en cas de besoin.",
+      "143": "La Main Tendue : quelqu'un à qui parler en cas de détresse",
+      "147": "Ligne d'aide pour enfants et jeunes"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Application des autorités suisses et liechtensteinoises avec alarmes, alertes et consignes pour votre région.",
+        "voorbereiden": "Installez l'application, activez les notifications et choisissez votre commune ou le Liechtenstein comme favori."
+      },
+      "Radio SRF 1 en SRF 3": {
+        "naam": "Radio SRF 1 et SRF 3",
+        "soort": "radio et télévision",
+        "wat": "La station nationale a cessé d'émettre en 2025. Les consignes des autorités liechtensteinoises passent désormais jour et nuit sur Radio SRF 1 et SRF 3.",
+        "voorbereiden": "Gardez une radio à piles. L'autoradio convient aussi."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alarme générale : un son régulier montant et descendant. Allumez la radio et suivez les consignes. Essai annuel le premier mercredi de février, en 2027 le 3 février de 13.30 à 14.00.",
+        "voorbereiden": "En cas d'alarme, prévenez aussi vos voisins. L'alarme eau suisse (12 sons graves) ne vaut pas pour le Liechtenstein."
+      },
+      "Noodontmoetingspunt en landeskanaal": {
+        "naam": "Point de rencontre d'urgence et chaîne nationale",
+        "soort": "site officiel",
+        "wat": "Chaque commune a un point de rencontre d'urgence (Notfalltreffpunkt) : en cas de catastrophe, vous y recevez information et aide quand les autorités l'ouvrent. En ligne et à la télé : le Landeskanal (landeskanal.li).",
+        "voorbereiden": "Cherchez à l'avance sur notfalltreffpunkt.li le point de votre commune et notez-le."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "En cas d'accident nucléaire, mettez-vous à l'abri dans un bâtiment. Fermez portes et fenêtres et coupez la ventilation. Écoutez Radio SRF 1 ou SRF 3 et suivez les consignes des autorités. Gardez radio, couvertures et comprimés d'iode à portée de main et ne prenez les comprimés que si les autorités le disent.",
+      "opmerking": "Le Liechtenstein n'a pas de centrale nucléaire et aucune ne se trouve à moins d'environ 100 km ; les centrales suisses de Leibstadt et Beznau sont plus éloignées. L'Amt für Gesundheit fournit les comprimés d'iode, avec l'Amt für Bevölkerungsschutz et la Suisse.",
+      "coordinaten_status": "sans objet : aucun site"
+    },
+    "schuilen": {
+      "advies": "Il y a environ 13'000 places d'abri, dans des bâtiments des communes et de l'État et dans des caves privées : de quoi accueillir environ un tiers des habitants. On n'en construit plus et personne n'a de place attribuée. Demandez à l'avance à votre commune où aller et, en cas d'alarme, suivez la radio."
+    },
+    "voorraad": {
+      "water_bron": "Notfalltreffpunkt : au moins 9 litres d'eau par personne (pour 3-4 jours) ; Kluger Rat : de quoi boire et cuisiner 3 jours. Nourriture et pharmacie de secours pour environ une semaine.",
+      "water_status": "confirmé par les autorités du Liechtenstein ; valeur par jour tirée de la brochure suisse"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Euro-Notruf",
+      "117": "Polizei",
+      "118": "Feuerwehr",
+      "144": "Rettung",
+      "145": "Vergiftungsnotruf",
+      "230 30 30": "Ärztlicher Notfalldienst",
+      "232 9000": "Hotline der Behörden in Notlagen, auch für vermisste Personen. Nur bei Bedarf in Betrieb.",
+      "143": "Die Dargebotene Hand: Gespräch bei seelischer Not",
+      "147": "Hilfe für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "App der Schweizer und Liechtensteiner Behörden mit Alarmen, Warnungen und Verhaltensanweisungen für Ihre Region.",
+        "voorbereiden": "Installieren Sie die App, aktivieren Sie Push-Nachrichten und wählen Sie Ihre Gemeinde oder Liechtenstein als Favorit."
+      },
+      "Radio SRF 1 en SRF 3": {
+        "naam": "Radio SRF 1 und SRF 3",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der Landessender wurde 2025 eingestellt. Anweisungen der Liechtensteiner Behörden kommen nun rund um die Uhr über Radio SRF 1 und SRF 3.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterien bereit. Das Autoradio geht auch."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Allgemeiner Alarm: ein regelmässig auf- und absteigender Ton. Radio einschalten und den Anweisungen folgen. Jährlicher Test am ersten Mittwoch im Februar, 2027 am 3. Februar von 13.30 bis 14.00 Uhr.",
+        "voorbereiden": "Informieren Sie bei Alarm auch die Nachbarn. Der Schweizer Wasseralarm (12 tiefe Töne) gilt nicht für Liechtenstein."
+      },
+      "Noodontmoetingspunt en landeskanaal": {
+        "naam": "Notfalltreffpunkt und Landeskanal",
+        "soort": "offizielle Website",
+        "wat": "Jede Gemeinde hat einen Notfalltreffpunkt: Dort erhalten Sie im Ereignisfall Information und Hilfe, wenn die Behörden ihn in Betrieb nehmen. Online und im TV: der Landeskanal (landeskanal.li).",
+        "voorbereiden": "Suchen Sie vorab auf notfalltreffpunkt.li den Treffpunkt Ihrer Gemeinde und notieren Sie ihn."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Suchen Sie bei einem Kernkraftwerkunfall Schutz in einem Gebäude. Schliessen Sie Türen und Fenster und schalten Sie die Lüftung aus. Hören Sie Radio SRF 1 oder SRF 3 und befolgen Sie die Anweisungen der Behörden. Halten Sie Radio, Decken und Jodtabletten bereit und nehmen Sie Tabletten nur auf Anordnung der Behörden.",
+      "opmerking": "Liechtenstein hat kein Kernkraftwerk und im Umkreis von rund 100 km liegt keines; die Schweizer Werke Leibstadt und Beznau sind weiter entfernt. Für Jodtabletten sorgt das Amt für Gesundheit mit dem Amt für Bevölkerungsschutz und der Schweiz.",
+      "coordinaten_status": "entfällt: keine Standorte"
+    },
+    "schuilen": {
+      "advies": "Es gibt rund 13'000 Schutzplätze in Gebäuden der Gemeinden und des Landes sowie in privaten Kellern: Platz für etwa ein Drittel der Einwohner. Neue werden nicht gebaut, und niemand hat vorab einen Platz zugewiesen. Fragen Sie vorab bei Ihrer Gemeinde, wohin Sie können, und hören Sie bei Alarm Radio."
+    },
+    "voorraad": {
+      "water_bron": "Notfalltreffpunkt: mindestens 9 Liter Wasser pro Person (für 3-4 Tage); Kluger Rat: zum Trinken und Kochen für 3 Tage. Lebensmittel und Notfallapotheke für rund eine Woche.",
+      "water_status": "von den Liechtensteiner Behörden bestätigt; Tageswert aus der Schweizer Broschüre abgeleitet"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number",
+      "117": "Police",
+      "118": "Fire service",
+      "144": "Ambulance (Rettung)",
+      "145": "Poisoning helpline",
+      "230 30 30": "Doctor on call",
+      "232 9000": "Government hotline in emergencies, also for missing persons. Only switched on when needed.",
+      "143": "Offered Hand: someone to talk to in distress",
+      "147": "Helpline for children and young people"
+    },
+    "kanalen": {
+      "Alertswiss": {
+        "soort": "alerts on your phone",
+        "wat": "App of the Swiss and Liechtenstein authorities with alarms, warnings and instructions for your area.",
+        "voorbereiden": "Install the app, switch on push notifications and set your municipality or Liechtenstein as a favourite."
+      },
+      "Radio SRF 1 en SRF 3": {
+        "naam": "Radio SRF 1 and SRF 3",
+        "soort": "radio and TV",
+        "wat": "The national station closed in 2025. Instructions from the Liechtenstein authorities now come day and night on Radio SRF 1 and SRF 3.",
+        "voorbereiden": "Keep a battery radio ready. A car radio also works."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "General alarm: a steady rising and falling tone. Turn on the radio and follow instructions. Annual test on the first Wednesday of February, in 2027 on 3 February from 13:30 to 14:00.",
+        "voorbereiden": "When the alarm sounds, also tell your neighbours. The Swiss water alarm (12 low tones) does not apply to Liechtenstein."
+      },
+      "Noodontmoetingspunt en landeskanaal": {
+        "naam": "Emergency meeting point and national channel",
+        "soort": "official website",
+        "wat": "Every municipality has an emergency meeting point (Notfalltreffpunkt): in a disaster you get information and help there once the authorities open it. Online and on TV: the Landeskanal (landeskanal.li).",
+        "voorbereiden": "Look up your municipality's point on notfalltreffpunkt.li in advance and write it down."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "In a nuclear accident, take shelter inside a building. Close doors and windows and switch off ventilation. Listen to Radio SRF 1 or SRF 3 and follow the authorities' instructions. Keep a radio, blankets and iodine tablets ready and take tablets only when the authorities say so.",
+      "opmerking": "Liechtenstein has no nuclear power plant and there is none within about 100 km; the Swiss plants Leibstadt and Beznau are further away. The Office of Public Health supplies iodine tablets, with the Office for Civil Protection and Switzerland.",
+      "coordinaten_status": "not applicable: no sites"
+    },
+    "schuilen": {
+      "advies": "There are about 13'000 shelter places in municipal and state buildings and private cellars: enough for about a third of residents. No new ones are built and nobody has a place assigned in advance. Ask your municipality beforehand where you can go, and follow the radio when the alarm sounds."
+    },
+    "voorraad": {
+      "water_bron": "Notfalltreffpunkt: at least 9 litres of water per person (for 3-4 days); Kluger Rat: enough for drinking and cooking for 3 days. Food and first-aid supplies for about a week.",
+      "water_status": "confirmed by the Liechtenstein authorities; daily value derived from the Swiss brochure"
+    }
+  }
+}

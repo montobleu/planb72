@@ -1,0 +1,155 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général : pompiers, police, ambulance",
+      "1856": "Numéro du service d’incendie et de secours (PAGD) pour des renseignements, hors urgence",
+      "116 123": "Vilties linija : soutien psychologique pour adultes",
+      "116 111": "Vaikų linija : ligne d’aide aux enfants",
+      "0 800 28888": "Jaunimo linija : ligne d’écoute pour les jeunes"
+    },
+    "kanalen": {
+      "Waarschuwingsberichten op je telefoon (cell broadcast)": {
+        "naam": "Messages d’alerte sur le téléphone (cell broadcast)",
+        "soort": "alerte sur le téléphone",
+        "wat": "Messages des autorités à tous les téléphones d’une zone, aussi en cas d’alerte aérienne. Couleurs : jaune = danger aérien possible, rouge = alerte aérienne, blanc = fin.",
+        "voorbereiden": "Activez les alertes d’urgence du téléphone. Sur un ancien téléphone à touches : activez le canal 578."
+      },
+      "LT72": {
+        "soort": "site officiel",
+        "wat": "Site et application officiels sur les situations d’urgence, avec les cartes des abris.",
+        "voorbereiden": "Installez l’application LT72 et notez les abris près de chez vous et du travail."
+      },
+      "LRT radio en televisie": {
+        "naam": "Radio et télévision LRT",
+        "soort": "radio et télévision",
+        "wat": "L’audiovisuel public diffuse après une alerte les informations et les consignes.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de LRT chez vous."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Sirènes avec un signal parlé, par exemple en cas de danger chimique, radiologique ou d’inondation. Écoutez l’annonce et allumez la radio ou la télévision.",
+        "voorbereiden": "Vérifiez si vous entendez la sirène chez vous."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Lisez le message d’alerte et écoutez LRT. Si vous devez rester à l’intérieur : fermez fenêtres, portes, ventilation et cheminée, colmatez les fentes, allez à la cave ou au centre du bâtiment. Ne prenez de l’iodure de potassium que si les autorités le demandent.",
+      "opmerking": "À moins de 30 km d’Astravets (Biélorussie) ou d’Ignalina : préparez-vous à évacuer ; à moins de 5 km, l’évacuation est immédiate. De 30 à 100 km, un déménagement temporaire peut être nécessaire. Ignalina est à l’arrêt.",
+      "coordinaten_status": "d’après Wikipedia et OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Kerncentrale (stilgelegd)": "Centrale nucléaire (à l’arrêt)"
+      }
+    },
+    "schuilen": {
+      "advies": "En cas d’alerte aérienne rouge : rejoignez tout de suite l’abri le plus proche. Une « priedanga » (carré jaune avec PRIEDANGA) sert pour quelques heures. S’il n’y en a pas : cave ou pièce intérieure sans fenêtre, avec deux murs entre vous et l’extérieur ; pas au dernier étage, pas d’ascenseur. Pour un séjour plus long, il y a des bâtiments communaux de protection (triangle bleu dans un carré orange), souvent des écoles ou des salles de sport. Notez les adresses maintenant."
+    },
+    "voorraad": {
+      "water_bron": "LT72 : de la nourriture et de l’eau pour au moins 72 heures ; 6 litres d’eau par personne pour 72 heures",
+      "water_status": "valeur officielle, convertie par jour"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: Feuerwehr, Polizei, Rettungsdienst",
+      "1856": "Nummer des Brand- und Rettungsdienstes (PAGD) für Auskünfte, kein Notfall",
+      "116 123": "Vilties linija: seelische Unterstützung für Erwachsene",
+      "116 111": "Vaikų linija: Kindertelefon",
+      "0 800 28888": "Jaunimo linija: Sorgentelefon für junge Menschen"
+    },
+    "kanalen": {
+      "Waarschuwingsberichten op je telefoon (cell broadcast)": {
+        "naam": "Warnmeldungen auf das Telefon (Cell Broadcast)",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Meldungen der Behörden an alle Telefone in einem Gebiet, auch bei Luftalarm. Farben: Gelb = mögliche Luftgefahr, Rot = Luftalarm, Weiß = vorbei.",
+        "voorbereiden": "Aktivieren Sie die Notfallwarnungen. Bei alten Tastenhandys: Kanal 578 aktivieren."
+      },
+      "LT72": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Website und App zu Notlagen, mit Karten der Schutzräume.",
+        "voorbereiden": "Installieren Sie die App LT72 und notieren Sie Schutzräume bei Wohnung und Arbeit."
+      },
+      "LRT radio en televisie": {
+        "naam": "LRT Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk sendet nach einem Alarm Informationen und Anweisungen.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die LRT-Frequenz an Ihrem Ort."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Sirenen mit gesprochenem Signal, zum Beispiel bei Chemie-, Strahlengefahr oder Überschwemmung. Auf die Durchsage hören und Radio oder Fernsehen einschalten.",
+        "voorbereiden": "Prüfen Sie, ob Sie die Sirene zu Hause hören."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Lesen Sie die Warnmeldung und hören Sie LRT. Wenn Sie drinnen bleiben sollen: Fenster, Türen, Lüftung und Kamin schließen, Ritzen abkleben, in den Keller oder die Gebäudemitte gehen. Kaliumjodid nur nehmen, wenn die Behörden es sagen.",
+      "opmerking": "Im Umkreis von 30 km um Astravets (Belarus) oder Ignalina: auf Evakuierung vorbereiten; innerhalb von 5 km wird sofort evakuiert. In 30 bis 100 km kann ein vorübergehender Umzug nötig sein. Ignalina ist stillgelegt.",
+      "coordinaten_status": "aus Wikipedia und OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Kerncentrale (stilgelegd)": "Kernkraftwerk (stillgelegt)"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei rotem Luftalarm: sofort zum nächsten Schutzort. Eine „priedanga“ (gelbes Quadrat mit PRIEDANGA) ist für einige Stunden. Ist keine da: Keller oder Innenraum ohne Fenster, mit zwei Wänden zwischen Ihnen und draußen; nicht im obersten Stock, kein Aufzug. Für längeren Aufenthalt gibt es kommunale Schutzgebäude (blaues Dreieck im orangen Quadrat), oft Schulen oder Sporthallen. Notieren Sie jetzt die Adressen."
+    },
+    "voorraad": {
+      "water_bron": "LT72: Essen und Wasser für mindestens 72 Stunden; 6 Liter Wasser pro Person für 72 Stunden",
+      "water_status": "offizieller Wert, auf den Tag umgerechnet"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: fire, police, ambulance",
+      "1856": "Number of the fire and rescue department (PAGD) for information, not for emergencies",
+      "116 123": "Vilties linija: emotional support for adults",
+      "116 111": "Vaikų linija: child helpline",
+      "0 800 28888": "Jaunimo linija: helpline for young people"
+    },
+    "kanalen": {
+      "Waarschuwingsberichten op je telefoon (cell broadcast)": {
+        "naam": "Warning messages on your phone (cell broadcast)",
+        "soort": "alerts on your phone",
+        "wat": "Messages from the authorities to all phones in an area, also for air alerts. Colours: yellow = possible air threat, red = air raid alert, white = over.",
+        "voorbereiden": "Turn on emergency alerts on your phone. On an old keypad phone: activate channel 578."
+      },
+      "LT72": {
+        "soort": "official website",
+        "wat": "Official website and app on emergencies, with shelter maps.",
+        "voorbereiden": "Install the LT72 app and note the shelters near home and work."
+      },
+      "LRT radio en televisie": {
+        "naam": "LRT radio and television",
+        "soort": "radio and TV",
+        "wat": "The public broadcaster gives information and instructions after an alert.",
+        "voorbereiden": "Keep a battery radio and note the LRT frequency where you live."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Sirens with a spoken signal, for example for chemical or radiation danger or flooding. Listen to the announcement and switch on radio or TV.",
+        "voorbereiden": "Check whether you can hear the siren at home."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Read the warning message and listen to LRT. If told to stay inside: close windows, doors, ventilation and chimney, tape up gaps, go to the basement or the middle of the building. Take potassium iodide only if the authorities say so.",
+      "opmerking": "Within 30 km of Astravets (Belarus) or Ignalina: be ready to evacuate; within 5 km you are evacuated at once. At 30 to 100 km you may need to move away temporarily. Ignalina is shut down.",
+      "coordinaten_status": "from Wikipedia and OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Kerncentrale (stilgelegd)": "Nuclear power plant (shut down)"
+      }
+    },
+    "schuilen": {
+      "advies": "On a red air alert: go at once to the nearest shelter. A “priedanga” (yellow square saying PRIEDANGA) is for a few hours. None nearby: basement or inner room without windows, with two walls between you and outside; not on the top floor, no lift. For longer stays there are municipal protection buildings (blue triangle in an orange square), often schools or sports halls. Note the addresses now."
+    },
+    "voorraad": {
+      "water_bron": "LT72: food and water for at least 72 hours; 6 litres of water per person for 72 hours",
+      "water_status": "official value, converted per day"
+    }
+  }
+}

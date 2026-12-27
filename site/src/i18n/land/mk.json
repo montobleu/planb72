@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général : tous les secours, jour et nuit",
+      "192": "Police",
+      "193": "Pompiers",
+      "194": "Ambulance",
+      "070 291 657": "Ligne de crise de la clinique universitaire de psychiatrie de Skopje",
+      "+389 70 390 632": "Ligne pour les enfants et les jeunes (Alo Bushavko)"
+    },
+    "kanalen": {
+      "Crisisportaal (CUK)": {
+        "naam": "Portail de crise (CUK)",
+        "soort": "site officiel",
+        "wat": "Alertes et consignes officielles en situation de crise, du Centre de gestion des crises, en macédonien et en albanais.",
+        "voorbereiden": "Enregistrez cuk.gov.mk dans vos favoris."
+      },
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Les alertes passent notamment par la radio et la télévision. MRT est le service public.",
+        "voorbereiden": "Gardez une radio à piles."
+      },
+      "Sms-waarschuwing": {
+        "naam": "Alerte SMS",
+        "soort": "alerte sur le téléphone",
+        "wat": "Des alertes par SMS existent, mais selon un état des lieux de l'UIT (2025) le système n'est pas efficace. Il n'y a pas de diffusion cellulaire.",
+        "voorbereiden": "N'attendez pas un SMS. Écoutez la radio et les sirènes et prévenez vos voisins."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Des sirènes servent à alerter. La signification des signaux n'a pas été trouvée dans une source officielle.",
+        "voorbereiden": "Au son d'une sirène : allumez la radio ou la télévision."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "En cas d'incident radiologique, appelez immédiatement le 112.",
+      "opmerking": "La Macédoine du Nord n'a pas de centrale nucléaire et il n'y en a aucune à moins de 100 km de la frontière. Aucun conseil public détaillé pour un accident nucléaire n'a été trouvé.",
+      "coordinaten_status": "aucun site repris",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur un réseau d'abris publics. Les consignes par type de catastrophe se trouvent auprès de la Direction de la protection et du sauvetage."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: alle Rettungsdienste, Tag und Nacht",
+      "192": "Polizei",
+      "193": "Feuerwehr",
+      "194": "Rettungsdienst",
+      "070 291 657": "Krisentelefon der Universitätsklinik für Psychiatrie in Skopje",
+      "+389 70 390 632": "Telefon für Kinder und Jugendliche (Alo Bushavko)"
+    },
+    "kanalen": {
+      "Crisisportaal (CUK)": {
+        "naam": "Krisenportal (CUK)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Meldungen und Anweisungen in Krisen vom Zentrum für Krisenmanagement, auf Mazedonisch und Albanisch.",
+        "voorbereiden": "Speichern Sie cuk.gov.mk als Lesezeichen."
+      },
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Warnungen laufen unter anderem über Radio und Fernsehen. MRT ist der öffentlich-rechtliche Sender.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit."
+      },
+      "Sms-waarschuwing": {
+        "naam": "SMS-Warnung",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnungen per SMS gibt es, das System funktioniert laut einer ITU-Übersicht (2025) aber nicht gut. Cell Broadcast gibt es nicht.",
+        "voorbereiden": "Warten Sie nicht auf eine SMS. Achten Sie auf Radio und Sirenen und warnen Sie Nachbarn."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Sirenen dienen zur Warnung. Die Bedeutung der Signale wurde in keiner amtlichen Quelle gefunden.",
+        "voorbereiden": "Bei Sirenenalarm: Radio oder Fernseher einschalten."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rufen Sie bei einem radiologischen Zwischenfall sofort die 112 an.",
+      "opmerking": "Nordmazedonien hat kein Kernkraftwerk, und es gibt keines innerhalb von 100 km der Grenze. Ein ausführlicher öffentlicher Rat für einen Nuklearunfall wurde nicht gefunden.",
+      "coordinaten_status": "keine Standorte aufgenommen",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Zu einem Netz öffentlicher Schutzräume wurden keine amtlichen Angaben gefunden. Verhaltensregeln je Katastrophenart gibt es bei der Direktion für Schutz und Rettung."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: all emergency services, day and night",
+      "192": "Police",
+      "193": "Fire service",
+      "194": "Ambulance",
+      "070 291 657": "Crisis line of the University Psychiatry Clinic in Skopje",
+      "+389 70 390 632": "Line for children and young people (Alo Bushavko)"
+    },
+    "kanalen": {
+      "Crisisportaal (CUK)": {
+        "naam": "Crisis portal (CUK)",
+        "soort": "official website",
+        "wat": "Official notices and instructions in crises from the Crisis Management Center, in Macedonian and Albanian.",
+        "voorbereiden": "Bookmark cuk.gov.mk."
+      },
+      "Radio en tv": {
+        "naam": "Radio and TV",
+        "soort": "radio and TV",
+        "wat": "Warnings go out on radio and television among other channels. MRT is the public broadcaster.",
+        "voorbereiden": "Keep a battery radio ready."
+      },
+      "Sms-waarschuwing": {
+        "naam": "SMS alert",
+        "soort": "alerts on your phone",
+        "wat": "Warnings by text message exist, but according to an ITU overview (2025) the system is not effective. There is no cell broadcast.",
+        "voorbereiden": "Do not wait for a text. Listen to the radio and sirens and warn neighbours."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Sirens are used for warnings. The meaning of the signals was not found in an official source.",
+        "voorbereiden": "At a siren: turn on the radio or TV."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "In a radiological incident, call 112 immediately.",
+      "opmerking": "North Macedonia has no nuclear power plant and there is none within 100 km of the border. No detailed public advice for a nuclear accident was found.",
+      "coordinaten_status": "no sites listed",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "No official information about a network of public shelters was found. Instructions per type of disaster are available from the Protection and Rescue Directorate."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

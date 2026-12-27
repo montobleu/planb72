@@ -1,5 +1,6 @@
 // Kaartpakketten voor offline gebruik.
-import { locale } from '../i18n/klant';
+import { locale, pakketTekst } from '../i18n/klant';
+import { opSchijf } from './schijf';
 // Grote PMTiles-bestanden gaan naar de toestelopslag van de browser (Origin Private
 // File System). Waar die niet beschikbaar is, vallen we terug op de Cache API; de
 // service worker beantwoordt dan de Range-aanvragen uit het bewaarde bestand.
@@ -78,6 +79,11 @@ export async function opToestel(): Promise<Map<string, File | 'cache'>> {
       if (!uit.has(id)) uit.set(id, 'cache');
     }
   } catch {}
+  // Naast de site op schijf: gewoon via het adres te lezen, net als uit de cache.
+  for (const pad of (await opSchijf())?.keys() ?? []) {
+    const id = /^([^/]+)\.pmtiles$/.exec(pad)?.[1];
+    if (id && !uit.has(id)) uit.set(id, 'cache');
+  }
   return uit;
 }
 
@@ -140,31 +146,11 @@ export function mb(bytes: number) {
     : `${Math.max(1, Math.round(bytes / 1048576)).toLocaleString(locale())} MB`;
 }
 
-/**
- * Welke pakketten de kaart toont, van grof naar fijn.
- * - Europa: het fijnste pakket op het toestel, plus een fijner online pakket erbovenop als er
- *   verbinding is. Valt de verbinding weg, dan blijft de lokale kaart eronder zichtbaar.
- * - Per gekozen land: het overzicht en de standaardkaart. Een groot land heeft de standaardkaart
- *   in stukken per regio; dan blijft het overzicht eronder voor wat niet gedownload is.
- * - Straatniveau: alles wat op het toestel staat.
- */
-export function kiesZichtbaar(pakketten: Kaartpakket[], lokaal: Map<string, unknown>, landen: string[], online = navigator.onLine): Kaartpakket[] {
-  const fijnste = (lijst: Kaartpakket[]) => lijst.reduce<Kaartpakket | undefined>((a, b) => (!a || b.maxzoom > a.maxzoom ? b : a), undefined);
-  const zichtbaar: Kaartpakket[] = [];
-  const eu = pakketten.filter((p) => p.groep === 'europa');
-  const lok = fijnste(eu.filter((p) => lokaal.has(p.id)));
-  const onl = online ? eu.find((p) => p.id === 'eu-z7' && !lokaal.has(p.id)) : undefined;
-  if (lok) zichtbaar.push(lok);
-  if (onl && (!lok || onl.maxzoom > lok.maxzoom)) zichtbaar.push(onl);
-  for (const c of landen) {
-    const eigen = pakketten.filter((p) => p.groep === 'land' && p.land === c);
-    const standaard = eigen.filter((p) => p.maxzoom === 12);
-    const lokStandaard = standaard.filter((p) => lokaal.has(p.id));
-    const onlStandaard = online ? standaard.filter((p) => !lokaal.has(p.id)) : [];
-    const overzichtLok = eigen.filter((p) => p.maxzoom < 12 && lokaal.has(p.id));
-    if (!(standaard.length === 1 && lokStandaard.length)) zichtbaar.push(...overzichtLok);
-    zichtbaar.push(...lokStandaard, ...onlStandaard);
-  }
-  zichtbaar.push(...pakketten.filter((p) => p.groep === 'regio' && lokaal.has(p.id)));
-  return zichtbaar.sort((a, b) => a.maxzoom - b.maxzoom);
+/** Wat er van de basiskaart op het toestel staat, kort: de gekozen landen, anders Europa. */
+export function lokaleNamen(lokaal: Kaartpakket[], landen: string[], hoogstens = 4): string {
+  const naam = (c: string) => new Intl.DisplayNames([locale()], { type: 'region' }).of(c.toUpperCase()) ?? c.toUpperCase();
+  const er = new Set(lokaal.map((p) => p.land).filter((c): c is string => !!c));
+  const op = [...landen.filter((c) => er.has(c)), ...[...er].filter((c) => !landen.includes(c))].map(naam);
+  if (!op.length) return lokaal.length ? pakketTekst(lokaal[0])[0] : '';
+  return op.slice(0, hoogstens).join(', ') + (op.length > hoogstens ? ` +${op.length - hoogstens}` : '');
 }

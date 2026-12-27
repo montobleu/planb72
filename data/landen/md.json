@@ -1,0 +1,97 @@
+{
+  "code": "MD",
+  "naam": {
+    "nl": "Moldavië",
+    "fr": "Moldavie",
+    "de": "Moldau",
+    "en": "Moldova"
+  },
+  "talen": [
+    "ro"
+  ],
+  "bbox": [
+    26.6,
+    45.45,
+    30.17,
+    48.5
+  ],
+  "centrum": [
+    28.5,
+    47.2
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: ambulance, brandweer en politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/moldova/getting-help"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon",
+      "dringend": false,
+      "bron": "https://www.telefonulcopilului.md/"
+    },
+    {
+      "nummer": "0 8008 8008",
+      "wat": "Vertrouwenslijn voor vrouwen en meisjes bij geweld (La Strada)",
+      "dringend": false,
+      "bron": "https://lastrada.md/"
+    },
+    {
+      "nummer": "0 800 10 008",
+      "wat": "Gratis informatielijn van de energieregulator ANRE (stroom en gas)",
+      "dringend": false,
+      "bron": "https://anre.md/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio Moldova en publieke televisie",
+      "soort": "radio en tv",
+      "wat": "Zet bij een alarm radio of tv aan en volg de aanbevelingen van de autoriteiten.",
+      "voorbereiden": "Hou een radio op batterijen met reservebatterijen klaar (of de autoradio) en noteer de frequentie van Radio Moldova bij jou.",
+      "url": "https://trm.md/ro/radio-moldova",
+      "bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf"
+    },
+    {
+      "naam": "Sirenes en luidsprekers",
+      "soort": "signaal",
+      "wat": "Hoor je een waarschuwingssignaal via sirene of luidspreker: blijf kalm, zet radio of tv aan en kijk of buren hulp nodig hebben.",
+      "voorbereiden": "Spreek met je gezin af wat jullie dan doen.",
+      "url": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf",
+      "bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf"
+    },
+    {
+      "naam": "IGSU (noodsituatiedienst)",
+      "soort": "officiële website",
+      "wat": "Officiële gids voor de eerste 72 uur op igsu.gov.md.",
+      "voorbereiden": "Download de pdf en bewaar hem op je telefoon of op papier.",
+      "url": "https://igsu.gov.md/ro/actiunile-situatiile-de-risc-pentru-primele-72-de-ore",
+      "bron": "https://igsu.gov.md/ro/actiunile-situatiile-de-risc-pentru-primele-72-de-ore"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen een gebouw binnen, liefst de kelder of het midden van een stevig gebouw. Sluit ramen en deuren, zet ventilatie en airco uit. Doe bij het binnenkomen je buitenste kleding uit. Blijf minstens 24 uur binnen en volg de instructies.",
+    "bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Moldavië heeft geen kerncentrale en er ligt er geen binnen ongeveer 100 km van de grens. De overheid noemt geen zones in km.",
+    "coordinaten_status": "geen sites",
+    "sites": [],
+    "zones_bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Weet van tevoren waar je kunt schuilen: een verdiepte ruimte zoals een kelder, ondergrondse garage of voetgangerstunnel. Geen speciale plek: binnen, ver van de ramen, met twee muren tussen jou en buiten. Buiten: ga plat liggen, bedek je hoofd, houd je mond iets open en kruip naar een greppel of betonnen buis.",
+    "bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "IGSU: gemiddeld 3 liter drinkwater per persoon per dag (4 liter bij hitte), reken voor 72 uur",
+    "water_status": "officiële waarde",
+    "advies_uren": 72,
+    "advies_bron": "https://igsu.gov.md/sites/default/files/media/images/preventie_documents/ghidul-actiunilor-in-situatii-de-risc.pdf"
+  }
+}

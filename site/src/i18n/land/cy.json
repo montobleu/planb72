@@ -1,0 +1,155 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, ambulance et pompiers. Gratuit.",
+      "199": "Ancien numéro d'urgence national. Utilisez de préférence le 112.",
+      "1460": "Police, pour ce qui n'est pas urgent",
+      "1401": "Centre antipoison. Gratuit. En danger de mort : 112.",
+      "22 403 451": "Protection civile : où se trouve l'abri le plus proche. Second numéro : 22 403 452.",
+      "8000 7773": "Samaritans : parler en cas de détresse ou d'idées suicidaires, tous les jours de 16 à 24 h",
+      "116111": "Ligne d'aide pour les enfants et les jeunes"
+    },
+    "kanalen": {
+      "CY-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte des autorités sur tous les mobiles compatibles de la zone touchée, en grec et en anglais. Fonctionne sans internet ni application. N'envoie jamais de SMS et ne demande jamais d'argent.",
+        "voorbereiden": "Mettez à jour votre téléphone et laissez les alertes d'urgence activées."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Son modulé : danger, suivez les instructions et abritez-vous si nécessaire. Son continu : le danger immédiat est passé.",
+        "voorbereiden": "Retenez les deux signaux et sachez où vous abriter."
+      },
+      "Radio en tv (RIK)": {
+        "naam": "Radio et télévision (RIK)",
+        "soort": "radio et télévision",
+        "wat": "En cas d'urgence, les autorités diffusent des annonces à la radio et à la télévision. La RIK est le service public.",
+        "voorbereiden": "Gardez une radio à piles et des piles de rechange."
+      },
+      "SafeCY": {
+        "soort": "application",
+        "wat": "Application de la protection civile : montre les abris les plus proches et envoie des alertes.",
+        "voorbereiden": "Installez SafeCY, autorisez les notifications et notez sur papier les abris près de chez vous et du travail."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Suivez les instructions des autorités via CY-Alert, la radio et la télévision. Ne répandez pas de rumeurs.",
+      "opmerking": "Chypre n'a pas de centrale nucléaire. La centrale turque d'Akkuyu se trouve à environ 100 km de la côte nord. Nous n'avons trouvé ni conseil officiel spécifique pour un accident nucléaire ni zones.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Chypre dispose d'abris publics de la protection civile, mais pas pour tout le monde. Repérez à l'avance le plus proche avec SafeCY ou au 22 403 451. On y reste quelques heures, jusqu'à la fin du danger. Emportez eau, aliments secs, médicaments, papiers, argent, lampe et radio. Sans abri : restez à l'intérieur, loin des fenêtres et des portes, et en cas d'alerte couchez-vous sur le ventre, les mains sur la tête."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Gov.cy cite eau et aliments secs pour le sac d'urgence, sans quantité."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Polizei, Rettungsdienst und Feuerwehr. Kostenlos.",
+      "199": "Älterer nationaler Notruf. Wählen Sie vorzugsweise die 112.",
+      "1460": "Polizei, für nicht dringende Anliegen",
+      "1401": "Giftnotruf. Kostenlos. Bei Lebensgefahr: 112.",
+      "22 403 451": "Zivilschutz: wo ist der nächste Schutzraum. Zweite Nummer: 22 403 452.",
+      "8000 7773": "Samaritans: Gespräche bei Verzweiflung oder Suizidgedanken, täglich von 16 bis 24 Uhr",
+      "116111": "Hilfetelefon für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "CY-Alert": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Behördliche Warnung auf alle geeigneten Handys im betroffenen Gebiet, auf Griechisch und Englisch. Funktioniert ohne Internet oder App. Verschickt nie SMS und verlangt nie Geld.",
+        "voorbereiden": "Aktualisieren Sie die Software Ihres Handys und lassen Sie Notfallwarnungen eingeschaltet."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Auf- und abschwellender Ton: Gefahr, Anweisungen befolgen und bei Bedarf Schutz suchen. Dauerton: die unmittelbare Gefahr ist vorbei.",
+        "voorbereiden": "Merken Sie sich die beiden Signale und wissen Sie, wo Sie Schutz suchen."
+      },
+      "Radio en tv (RIK)": {
+        "naam": "Radio und Fernsehen (RIK)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Im Notfall informieren die Behörden über Radio und Fernsehen. RIK ist der öffentliche Rundfunk.",
+        "voorbereiden": "Halten Sie ein Batterieradio und Ersatzbatterien bereit."
+      },
+      "SafeCY": {
+        "soort": "App",
+        "wat": "App des Zivilschutzes: zeigt die nächsten Schutzräume und sendet Warnungen.",
+        "voorbereiden": "Installieren Sie SafeCY, erlauben Sie Mitteilungen und notieren Sie die Schutzräume bei Wohnung und Arbeit auf Papier."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Befolgen Sie die Anweisungen der Behörden über CY-Alert, Radio und Fernsehen. Verbreiten Sie keine Gerüchte.",
+      "opmerking": "Zypern hat kein Kernkraftwerk. Das türkische Kraftwerk Akkuyu liegt etwa 100 km von der Nordküste entfernt. Wir haben keinen eigenen Behördenrat für einen Kernunfall und keine Zonen gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Zypern hat öffentliche Schutzräume des Zivilschutzes, aber nicht für alle. Suchen Sie vorab den nächsten über SafeCY oder 22 403 451. Man bleibt einige Stunden, bis die Gefahr vorbei ist. Nehmen Sie Wasser, trockene Lebensmittel, Medikamente, Dokumente, Geld, Taschenlampe und Radio mit. Ohne Schutzraum: drinnen bleiben, weg von Fenstern und Türen, und bei Alarm flach auf den Bauch legen, Hände über den Kopf."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Gov.cy nennt Wasser und trockene Lebensmittel für den Notfallrucksack, ohne Menge."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, ambulance and fire service. Free.",
+      "199": "Older national emergency number. Preferably use 112.",
+      "1460": "Police, for non-urgent matters",
+      "1401": "Poison centre. Free. If life is in danger: 112.",
+      "22 403 451": "Civil Defence: where the nearest shelter is. Second number: 22 403 452.",
+      "8000 7773": "Samaritans: talk when in despair or thinking of suicide, daily from 16 to 24 h",
+      "116111": "Helpline for children and young people"
+    },
+    "kanalen": {
+      "CY-Alert": {
+        "soort": "phone alert",
+        "wat": "Government warning on every compatible mobile in the affected area, in Greek and English. Works without internet or an app. Never sends SMS and never asks for money.",
+        "voorbereiden": "Update your phone software and keep emergency alerts switched on."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Wavering tone: danger, follow instructions and take shelter if needed. Continuous tone: the immediate danger has passed.",
+        "voorbereiden": "Remember the two signals and know where you will take shelter."
+      },
+      "Radio en tv (RIK)": {
+        "naam": "Radio and TV (RIK)",
+        "soort": "radio and TV",
+        "wat": "In an emergency the authorities make announcements on radio and TV. RIK is the public broadcaster.",
+        "voorbereiden": "Keep a battery radio and spare batteries ready."
+      },
+      "SafeCY": {
+        "soort": "app",
+        "wat": "Civil Defence app: shows the nearest shelters and sends warnings.",
+        "voorbereiden": "Install SafeCY, allow notifications and write down on paper the shelters near home and work."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Follow the instructions of the authorities via CY-Alert, radio and television. Do not spread rumours.",
+      "opmerking": "Cyprus has no nuclear power plant. Turkey's Akkuyu plant is about 100 km from the north coast. We found no specific government advice for a nuclear accident and no zones.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Cyprus has public Civil Defence shelters, but not for everyone. Find the nearest one in advance with SafeCY or on 22 403 451. You stay a few hours, until the danger has passed. Take water, dry food, medicines, documents, cash, torch and radio. No shelter: stay indoors, away from windows and doors, and in an alarm lie face down with your hands over your head."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "Gov.cy lists water and dry food for the emergency bag, without an amount."
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ambulance, pompiers, police (Garda) et garde-côtes. Le 999 fonctionne aussi. Si l'appel échoue : SMS au 112.",
+      "01 809 2166": "Centre antipoison pour le public, tous les jours de 8 h à 22 h ; en dehors, médecin ou urgences",
+      "116 123": "Samaritans : écoute en cas de détresse ou d'idées suicidaires",
+      "50808": "Ligne de crise par SMS : envoyez HELLO",
+      "1800 66 66 66": "Childline : pour les enfants, jour et nuit",
+      "1800 372 999": "ESB Networks : panne de courant et danger lié aux lignes électriques",
+      "1800 278 278": "Uisce Éireann : problèmes d'eau potable"
+    },
+    "kanalen": {
+      "RTÉ Radio 1 en lokale radio": {
+        "naam": "RTÉ Radio 1 et radios locales",
+        "soort": "radio et télévision",
+        "wat": "Alertes météo et messages en cas d'urgence. RTÉ Radio 1 émet en FM ; les grandes ondes 252 ont cessé.",
+        "voorbereiden": "Gardez une radio à piles, à manivelle ou solaire, ou utilisez l'autoradio. Notez les fréquences FM chez vous."
+      },
+      "Met Éireann waarschuwingen": {
+        "naam": "Alertes Met Éireann",
+        "soort": "site officiel",
+        "wat": "Alertes météo officielles par comté. En cas d'alerte rouge : restez à l'intérieur.",
+        "voorbereiden": "Installez l'application ou gardez la page, et connaissez votre comté."
+      },
+      "Be Emergency Ready": {
+        "soort": "site officiel",
+        "wat": "Conseils des autorités sur la préparation, les tempêtes, les inondations et les coupures.",
+        "voorbereiden": "Lisez la brochure, remplissez la fiche avec numéros et Eircodes et gardez-la sur papier."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Suivez la radio, la télévision et les messages des autorités. Un danger pour l'Irlande est très improbable.",
+      "opmerking": "L'Irlande n'a pas de centrale nucléaire et se trouve à plus de 200 km de la plus proche, sur la côte ouest de Grande-Bretagne. Selon l'agence EPA, un accident là-bas n'imposerait ni mise à l'abri, ni évacuation, ni comprimés d'iode. Les aliments et l'agriculture pourraient toutefois être contaminés : suivez alors les consignes.",
+      "coordinaten_status": "aucun site",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Restez à l'intérieur quand les autorités le demandent, surtout lors d'une alerte météo rouge. En cas d'inondation, vous pouvez être évacué vers un centre d'accueil. Ne roulez pas et ne marchez pas dans l'eau d'inondation."
+    },
+    "voorraad": {
+      "water_bron": "2 à 3 litres d'eau potable par personne et par jour, plus 10 litres pour une cuisine simple et l'hygiène",
+      "water_status": "Conseil officiel de l'Office of Emergency Planning ; aucun nombre de jours indiqué"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Rettungsdienst, Feuerwehr, Polizei (Garda) und Küstenwache. 999 geht auch. Wenn Anrufen nicht klappt: SMS an 112.",
+      "01 809 2166": "Giftinformation für die Bevölkerung, täglich von 8 bis 22 Uhr; sonst Hausarzt oder Notaufnahme",
+      "116 123": "Samaritans: Zuhören bei seelischer Not oder Suizidgedanken",
+      "50808": "Krisenhilfe per SMS: senden Sie HELLO",
+      "1800 66 66 66": "Childline: für Kinder, Tag und Nacht",
+      "1800 372 999": "ESB Networks: Stromausfall und Gefahr durch Stromleitungen",
+      "1800 278 278": "Uisce Éireann: Probleme mit dem Trinkwasser"
+    },
+    "kanalen": {
+      "RTÉ Radio 1 en lokale radio": {
+        "naam": "RTÉ Radio 1 und Lokalradio",
+        "soort": "Radio und Fernsehen",
+        "wat": "Wetterwarnungen und Meldungen im Notfall. RTÉ Radio 1 sendet auf UKW; die Langwelle 252 ist eingestellt.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterien, Kurbel oder Solar bereit, oder nutzen Sie das Autoradio. Notieren Sie die UKW-Frequenzen bei Ihnen."
+      },
+      "Met Éireann waarschuwingen": {
+        "naam": "Warnungen von Met Éireann",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Wetterwarnungen je County. Bei Warnstufe Rot: drinnen bleiben.",
+        "voorbereiden": "Halten Sie App oder Seite bereit und kennen Sie Ihr County."
+      },
+      "Be Emergency Ready": {
+        "soort": "offizielle Website",
+        "wat": "Behördlicher Rat zu Vorsorge, Sturm, Hochwasser und Ausfällen.",
+        "voorbereiden": "Lesen Sie die Broschüre, füllen Sie die Karte mit Nummern und Eircodes aus und bewahren Sie sie auf Papier auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Verfolgen Sie Radio, Fernsehen und die Meldungen der Behörden. Eine Gefahr für Irland ist sehr unwahrscheinlich.",
+      "opmerking": "Irland hat keine Kernkraftwerke und liegt mehr als 200 km vom nächsten entfernt, an der Westküste Großbritanniens. Laut Umweltbehörde EPA würde ein Unfall dort weder Schutzsuchen noch Evakuierung oder Jodtabletten nötig machen. Lebensmittel und Landwirtschaft könnten aber belastet werden: Folgen Sie dann den Anweisungen.",
+      "coordinaten_status": "keine Standorte",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Bleiben Sie drinnen, wenn die Behörden es verlangen, besonders bei roter Wetterwarnung. Bei Hochwasser können Sie in eine Notunterkunft evakuiert werden. Fahren und gehen Sie nicht durch Hochwasser."
+    },
+    "voorraad": {
+      "water_bron": "2 bis 3 Liter Trinkwasser pro Person und Tag, dazu 10 Liter für einfaches Kochen und Hygiene",
+      "water_status": "Amtlicher Rat des Office of Emergency Planning; keine Anzahl von Tagen genannt"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ambulance, fire, police (Garda) and coast guard. 999 also works. If you cannot call: text 112.",
+      "01 809 2166": "Public poisons line, every day from 8 to 22 hours; otherwise a GP or emergency department",
+      "116 123": "Samaritans: someone to talk to in distress or with suicidal thoughts",
+      "50808": "Crisis text line: text HELLO",
+      "1800 66 66 66": "Childline: for children, day and night",
+      "1800 372 999": "ESB Networks: power cuts and danger from electricity lines",
+      "1800 278 278": "Uisce Éireann: drinking water problems"
+    },
+    "kanalen": {
+      "RTÉ Radio 1 en lokale radio": {
+        "naam": "RTÉ Radio 1 and local radio",
+        "soort": "radio and TV",
+        "wat": "Weather warnings and emergency messages. RTÉ Radio 1 is on FM; long wave 252 has closed.",
+        "voorbereiden": "Keep a battery, wind-up or solar radio, or use the car radio. Note the FM frequencies where you live."
+      },
+      "Met Éireann waarschuwingen": {
+        "naam": "Met Éireann warnings",
+        "soort": "official website",
+        "wat": "Official weather warnings by county. In a red warning: stay indoors.",
+        "voorbereiden": "Have the app or page ready and know your county."
+      },
+      "Be Emergency Ready": {
+        "soort": "official website",
+        "wat": "Government advice on preparing, storms, floods and outages.",
+        "voorbereiden": "Read the booklet, fill in the card with numbers and Eircodes and keep it on paper."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Follow radio, TV and government messages. Danger to Ireland is very unlikely.",
+      "opmerking": "Ireland has no nuclear power plants and is more than 200 km from the nearest, on the west coast of Great Britain. According to the EPA, an accident there would not require sheltering, evacuation or iodine tablets. Food and farming could still be contaminated: then follow instructions.",
+      "coordinaten_status": "no sites",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Stay indoors when the authorities ask you to, especially during a red weather warning. In a flood you may be evacuated to an emergency centre. Do not drive or walk through floodwater."
+    },
+    "voorraad": {
+      "water_bron": "2 to 3 litres of drinking water per person per day, plus 10 litres for basic cooking and hygiene",
+      "water_status": "Official advice of the Office of Emergency Planning; no number of days given"
+    }
+  }
+}

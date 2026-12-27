@@ -1,0 +1,155 @@
+{
+  "code": "SK",
+  "naam": {
+    "nl": "Slowakije",
+    "fr": "Slovaquie",
+    "de": "Slowakei",
+    "en": "Slovakia"
+  },
+  "talen": [
+    "sk"
+  ],
+  "bbox": [
+    16.83,
+    47.73,
+    22.57,
+    49.62
+  ],
+  "centrum": [
+    19.7,
+    48.67
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer, dag en nacht. Je kunt ook een sms sturen.",
+      "dringend": true,
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+    },
+    {
+      "nummer": "150",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+    },
+    {
+      "nummer": "155",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+    },
+    {
+      "nummer": "158",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+    },
+    {
+      "nummer": "18 300",
+      "wat": "Bergreddingsdienst (Horská záchranná služba)",
+      "dringend": true,
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+    },
+    {
+      "nummer": "02 5477 4166",
+      "wat": "Antigifcentrum in Bratislava, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.ntic.sk"
+    },
+    {
+      "nummer": "0800 800 566",
+      "wat": "Linka Nezábudka: hulp bij psychische nood, gratis, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.linkanezabudka.sk"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen en jongeren, gratis, dag en nacht",
+      "dringend": false,
+      "bron": "https://ldi.sk/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Algemeen gevaar: 2 minuten golvende toon. Watergevaar: 6 minuten aanhoudende toon, ga dan niet schuilen maar volg de instructies. Einde gevaar: 2 minuten aanhoudend. Proef: 2 minuten aanhoudend, meestal elke tweede vrijdag van de maand om 12 uur (elektronische sirenes twee keer per jaar).",
+      "voorbereiden": "Na het signaal volgt gesproken informatie. Zet radio of tv aan.",
+      "url": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_kosice/o04_okr/dokumentynastiahnutie/informacie_preverejnost/InformacieOSposobeVarovaniaObyvatelstva.pdf",
+      "bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_kosice/o04_okr/dokumentynastiahnutie/informacie_preverejnost/InformacieOSposobeVarovaniaObyvatelstva.pdf"
+    },
+    {
+      "naam": "Slovenský rozhlas en televisie",
+      "soort": "radio en tv",
+      "wat": "Publieke radio en tv brengen de waarschuwingen en instructies, naast de gemeentelijke omroepinstallaties.",
+      "voorbereiden": "Houd een radio op batterijen met reservebatterijen klaar; de autoradio werkt ook.",
+      "url": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en",
+      "bron": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en"
+    },
+    {
+      "naam": "ÚJD SR (nucleaire toezichthouder)",
+      "soort": "officiële website",
+      "wat": "Bij een kernongeval publiceert de toezichthouder informatie op zijn website; er staat ook uitleg over schuilen en jodium.",
+      "voorbereiden": "Lees de uitleg vooraf en bewaar haar; zonder internet luister je naar de radio.",
+      "url": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en",
+      "bron": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga bij de sirene meteen het dichtstbijzijnde gebouw binnen en blijf er. Sluit en dicht ramen, deuren en ventilatieopeningen af, zet airco uit en blijf in het midden van het huis op de begane grond of in de kelder. Volg radio en tv. Neem jodiumtabletten op oproep. Ben je buiten geweest: laat bovenkleding en schoenen buiten en douche. Eet geen onverpakt voedsel uit het getroffen gebied.",
+    "bron": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en",
+    "uitbreidingszone_km": null,
+    "opmerking": "Noodplanningszone: 21 km rond Bohunice en 20 km rond Mochovce. In die zones zijn jodiumtabletten uitgedeeld; onthoud waar je ze bewaart. De Tsjechische centrale Dukovany ligt op ongeveer 70 km van de grens.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein; Mochovce uit Wikipedia",
+    "sites": [
+      {
+        "id": "bohunice",
+        "naam": "Bohunice",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.4932,
+        "lon": 17.6758,
+        "schuilen_km": 21,
+        "jodium_km": 21,
+        "evacuatie_km": null
+      },
+      {
+        "id": "mochovce",
+        "naam": "Mochovce",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.2639,
+        "lon": 18.4569,
+        "schuilen_km": 20,
+        "jodium_km": 20,
+        "evacuatie_km": null
+      },
+      {
+        "id": "dukovany",
+        "naam": "Dukovany",
+        "soort": "Kerncentrale",
+        "land": "CZ",
+        "lat": 49.084,
+        "lon": 16.1504,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.ujd.gov.sk/activities/emergency-preparedness/emergency-planning/public-protection-measures/?lang=en"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Eind 2025 waren er 1 474 versterkte of gasdichte schuilplaatsen met 264 038 plaatsen, goed voor 4,15% van wie moet kunnen schuilen. Daarnaast zijn er 304 504 eenvoudige schuilplaatsen (vooral kelders die je zelf inricht) met 7 069 263 plaatsen. Vraag vooraf bij je gemeente welke voor jou bedoeld is. Bij alarm: het dichtstbijzijnde stevige gebouw.",
+    "bron": "https://www.minv.sk/swift_data/source/civilna_ochrana/dokument_skr/co_oddelenie/Prehlad%20ukrytia%20na%20uzemi%20Slovenskej%20republiky%20k%2031.12.2025.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 4,
+    "water_bron": "Ministerie van Binnenlandse Zaken: 3 tot 5 liter drinkwater per persoon per dag; bij lange stroomuitval voorraad voor minstens 14 dagen, minimaal 4 liter water per dag (2 om te drinken, 2 voor koken en hygiëne)",
+    "water_status": "bevestigd door de Slowaakse overheid",
+    "advies_uren": 336,
+    "advies_bron": "https://www.minv.sk/swift_data/source/miestna_statna_sprava/okres_zm/krizove_riadenie/Co%20robit%20v%20pripade%20krizy%20alebo%20ozbrojeneho%20konfliktu.pdf"
+  }
+}

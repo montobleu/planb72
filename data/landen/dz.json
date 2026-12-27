@@ -1,0 +1,118 @@
+{
+  "code": "DZ",
+  "naam": {
+    "nl": "Algerije",
+    "fr": "Algérie",
+    "de": "Algerien",
+    "en": "Algeria"
+  },
+  "talen": [
+    "ar"
+  ],
+  "bbox": [
+    -8.68,
+    18.96,
+    11.99,
+    37.1
+  ],
+  "centrum": [
+    2.63,
+    28.16
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "14",
+      "wat": "Civiele bescherming (brandweer)",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/algeria/getting-help"
+    },
+    {
+      "nummer": "1021",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/algeria/getting-help"
+    },
+    {
+      "nummer": "17",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/algeria/getting-help"
+    },
+    {
+      "nummer": "1548",
+      "wat": "Politie, gratis nummer",
+      "dringend": true,
+      "bron": "https://news.radioalgerie.dz/fr/node/90709"
+    },
+    {
+      "nummer": "1055",
+      "wat": "Nationale gendarmerie, gratis nummer",
+      "dringend": true,
+      "bron": "https://news.radioalgerie.dz/fr/node/90709"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio Algérienne",
+      "soort": "radio en tv",
+      "wat": "Publieke radio van Algerije.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie bij jou.",
+      "url": "https://news.radioalgerie.dz/fr",
+      "bron": "https://news.radioalgerie.dz/fr"
+    },
+    {
+      "naam": "APS",
+      "soort": "officiële website",
+      "wat": "Officieel persagentschap met berichten van de overheid.",
+      "voorbereiden": "Bewaar aps.dz als bladwijzer.",
+      "url": "https://www.aps.dz/",
+      "bron": "https://www.aps.dz/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de officiële berichten via radio en tv.",
+    "bron": "https://news.radioalgerie.dz/fr",
+    "uitbreidingszone_km": null,
+    "opmerking": "Algerije heeft geen kerncentrale, wel onderzoeksreactoren bij Draria (Algiers) en Birine. We vonden geen apart overheidsadvies voor een kernongeval en geen zones.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "draria",
+        "naam": "Draria (Nur)",
+        "soort": "Onderzoeksreactor",
+        "land": "DZ",
+        "lat": 36.7254,
+        "lon": 3.0068,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "birine",
+        "naam": "Birine (Es-Salam)",
+        "soort": "Onderzoeksreactor",
+        "land": "DZ",
+        "lat": 35.5873,
+        "lon": 3.1172,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://comena.dz/en/organization/"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "We vonden geen informatie over openbare schuilplaatsen. Volg de officiële berichten via radio en tv.",
+    "bron": "https://news.radioalgerie.dz/fr"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "We vonden geen officieel voorraadadvies.",
+    "advies_uren": null,
+    "advies_bron": "https://news.radioalgerie.dz/fr"
+  }
+}

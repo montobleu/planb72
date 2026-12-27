@@ -1,0 +1,170 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence européen pour toutes les urgences. Gratuit, même sans carte SIM ni crédit.",
+      "113": "Police d’État (Polizia di Stato)",
+      "115": "Pompiers, aussi en cas d’intempéries",
+      "118": "Urgence médicale, aussi secours en montagne",
+      "02 6610 1029": "Intoxication : centre antipoison de Milan (Niguarda), 24 heures par jour",
+      "1.96.96": "Telefono Azzurro : enfants, jeunes et adultes inquiets pour un enfant",
+      "02 2327 2327": "Telefono Amico : écoute en cas de détresse, tous les jours, 24 heures par jour"
+    },
+    "kanalen": {
+      "IT-alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte nationale diffusée par cell broadcast sur tout mobile allumé dans la zone touchée. Utilisée en cas d’accident nucléaire ou radiologique, d’accident industriel majeur, de rupture de grand barrage et pour les Champs Phlégréens, le Vésuve et Vulcano.",
+        "voorbereiden": "Gardez le mobile allumé et chargé. Suivez la consigne du message.",
+        "url": "https://www.it-alert.gov.it/it/faq/",
+        "bron": "https://www.it-alert.gov.it/it/faq/"
+      },
+      "Radio en tv (nationale en lokale zenders)": {
+        "naam": "Radio et télévision (nationales et locales)",
+        "soort": "radio et télévision",
+        "wat": "En cas d’accident nucléaire ou radiologique, la protection civile informe par les médias nationaux et locaux.",
+        "voorbereiden": "Gardez une radio à piles ou à manivelle, avec des piles de rechange.",
+        "url": null,
+        "bron": "https://iononrischio.protezionecivile.gov.it/it/preparati/nucleare/cosa-fare/"
+      },
+      "Protezione Civile": {
+        "naam": "Protezione Civile",
+        "soort": "site officiel",
+        "wat": "Site officiel de la protection civile avec alertes et consignes par risque.",
+        "voorbereiden": "Préparez dès maintenant un sac d’urgence et sachez où le plan communal vous envoie.",
+        "url": "https://www.protezionecivile.gov.it/it/",
+        "bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Rentrez et restez à l’intérieur : fermez portes et fenêtres, coupez la climatisation et les prises d’air, allez si possible à la cave. La mise à l’abri dure de quelques heures à 48 heures. Ne mangez rien du jardin ou du potager. N’allez pas chercher les enfants à l’école. Ne prenez des comprimés d’iode que si les autorités le disent. Suivez la radio et la télévision.",
+      "opmerking": "L’Italie n’a pas de centrale nucléaire en service. Les anciennes sont en démantèlement. Aucune centrale étrangère à moins de 100 km, mais le plan national cite Krško (Slovénie), Saint-Alban (France) et Gösgen (Suisse) comme les plus proches. En cas d’accident grave à moins de 200 km de la frontière, le plan prévoit la mise à l’abri et, pour certains groupes, l’iode dans les provinces touchées.",
+      "coordinaten_status": "d’après OpenStreetMap (Nominatim, 2026-12-27) ; Pavie à l’adresse du LENA",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf",
+      "zones_bron": "https://www.protezionecivile.gov.it/static/da3c780d38a2f1abe6d0cf618c93a467/piano-nazionale-gestione-emergenze-radiologiche-nucleari-20220309-21_1.pdf"
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. On se met à l’abri chez soi ou dans un bâtiment fermé, de préférence en sous-sol, portes et fenêtres closes. Si le téléphone ne marche pas, allez si possible chez les pompiers, les carabiniers ou à la police.",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf"
+    },
+    "voorraad": {
+      "water_bron": "Protection civile : gardez à la maison une réserve d’eau d’au moins 2-3 litres par personne, animaux compris. Dans le sac d’urgence, au moins un litre par personne.",
+      "water_status": "pas indiqué par jour",
+      "advies_bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäischer Notruf für alle Notfälle. Kostenlos, auch ohne SIM-Karte oder Guthaben.",
+      "113": "Staatspolizei (Polizia di Stato)",
+      "115": "Feuerwehr, auch bei Unwetter",
+      "118": "Medizinischer Notfall, auch Bergrettung",
+      "02 6610 1029": "Vergiftung: Giftnotruf Mailand (Niguarda), 24 Stunden am Tag",
+      "1.96.96": "Telefono Azzurro: Kinder, Jugendliche und Erwachsene mit Sorge um ein Kind",
+      "02 2327 2327": "Telefono Amico: Sorgentelefon, täglich, 24 Stunden am Tag"
+    },
+    "kanalen": {
+      "IT-alert": {
+        "soort": "Warnung aufs Telefon",
+        "wat": "Nationaler Alarm per Cell Broadcast auf jedes eingeschaltete Handy im betroffenen Gebiet. Bei Nuklear- oder Strahlenunfall, schwerem Industrieunfall, Bruch eines großen Damms sowie an den Phlegräischen Feldern, am Vesuv und auf Vulcano.",
+        "voorbereiden": "Lassen Sie das Handy eingeschaltet und geladen. Folgen Sie der Anweisung in der Meldung.",
+        "url": "https://www.it-alert.gov.it/it/faq/",
+        "bron": "https://www.it-alert.gov.it/it/faq/"
+      },
+      "Radio en tv (nationale en lokale zenders)": {
+        "naam": "Radio und Fernsehen (national und lokal)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei einem Nuklear- oder Strahlenunfall informiert der Zivilschutz über nationale und lokale Medien.",
+        "voorbereiden": "Halten Sie ein Batterie- oder Kurbelradio mit Ersatzbatterien bereit.",
+        "url": null,
+        "bron": "https://iononrischio.protezionecivile.gov.it/it/preparati/nucleare/cosa-fare/"
+      },
+      "Protezione Civile": {
+        "naam": "Protezione Civile",
+        "soort": "offizielle Website",
+        "wat": "Offizielle Website des Zivilschutzes mit Warnungen und Verhaltensregeln je Risiko.",
+        "voorbereiden": "Packen Sie jetzt einen Notfallrucksack und wissen Sie, wohin der Gemeindenotfallplan Sie schickt.",
+        "url": "https://www.protezionecivile.gov.it/it/",
+        "bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Gehen Sie ins Haus und bleiben Sie dort: Türen und Fenster schließen, Klimaanlage und Außenluftzufuhr ausschalten, wenn möglich in den Keller. Der Aufenthalt dauert einige Stunden bis 48 Stunden. Nichts aus Garten oder Gemüsebeet essen. Kinder nicht von der Schule holen. Jodtabletten nur auf Anweisung der Behörden. Radio und Fernsehen verfolgen.",
+      "opmerking": "Italien hat kein Kernkraftwerk in Betrieb. Die alten werden zurückgebaut. Kein ausländisches Kraftwerk liegt näher als 100 km, der nationale Plan nennt aber Krško (Slowenien), Saint-Alban (Frankreich) und Gösgen (Schweiz) als die nächsten. Bei einem schweren Unfall innerhalb von 200 km von der Grenze sieht der Plan Aufenthalt im Haus und für bestimmte Gruppen Jod in den betroffenen Provinzen vor.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27); Pavia an der Adresse des LENA",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf",
+      "zones_bron": "https://www.protezionecivile.gov.it/static/da3c780d38a2f1abe6d0cf618c93a467/piano-nazionale-gestione-emergenze-radiologiche-nucleari-20220309-21_1.pdf"
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Schutz sucht man zu Hause oder in einem geschlossenen Gebäude, am besten im Keller, Türen und Fenster zu. Geht das Telefon nicht, gehen Sie wenn möglich zur Feuerwehr, zu den Carabinieri oder zur Polizei.",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf"
+    },
+    "voorraad": {
+      "water_bron": "Zivilschutz: Halten Sie zu Hause einen Wasservorrat von mindestens 2-3 Litern pro Person, Haustiere eingeschlossen. Im Notfallrucksack mindestens einen Liter pro Person.",
+      "water_status": "nicht pro Tag angegeben",
+      "advies_bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number for all emergencies. Free, even without SIM card or credit.",
+      "113": "State police (Polizia di Stato)",
+      "115": "Fire brigade, also for severe weather",
+      "118": "Medical emergency, also mountain rescue",
+      "02 6610 1029": "Poisoning: Milan poison centre (Niguarda), 24 hours a day",
+      "1.96.96": "Telefono Azzurro: children, young people and adults worried about a child",
+      "02 2327 2327": "Telefono Amico: listening line, every day, 24 hours a day"
+    },
+    "kanalen": {
+      "IT-alert": {
+        "soort": "phone alert",
+        "wat": "National alert sent by cell broadcast to every switched-on mobile in the affected area. Used for nuclear or radiological accidents, major industrial accidents, large dam collapse, and the Campi Flegrei, Vesuvius and Vulcano.",
+        "voorbereiden": "Keep your phone on and charged. Follow the instruction in the message.",
+        "url": "https://www.it-alert.gov.it/it/faq/",
+        "bron": "https://www.it-alert.gov.it/it/faq/"
+      },
+      "Radio en tv (nationale en lokale zenders)": {
+        "naam": "Radio and TV (national and local)",
+        "soort": "radio and TV",
+        "wat": "In a nuclear or radiological accident, civil protection informs you through national and local media.",
+        "voorbereiden": "Keep a battery or wind-up radio with spare batteries.",
+        "url": null,
+        "bron": "https://iononrischio.protezionecivile.gov.it/it/preparati/nucleare/cosa-fare/"
+      },
+      "Protezione Civile": {
+        "naam": "Protezione Civile",
+        "soort": "official website",
+        "wat": "Official civil protection website with alerts and advice for each risk.",
+        "voorbereiden": "Pack an emergency backpack now and know where your municipal plan sends you.",
+        "url": "https://www.protezionecivile.gov.it/it/",
+        "bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Go indoors and stay there: close doors and windows, turn off air conditioning and air intakes, go to a cellar if you can. Sheltering lasts from a few hours up to 48 hours. Eat nothing from the garden or vegetable patch. Do not collect children from school. Take iodine tablets only if the authorities say so. Follow radio and TV.",
+      "opmerking": "Italy has no operating nuclear power plant. The old ones are being dismantled. No foreign plant is within 100 km, but the national plan names Krško (Slovenia), Saint-Alban (France) and Gösgen (Switzerland) as the closest. For a severe accident within 200 km of the border, the plan provides for sheltering and, for certain groups, iodine in the affected provinces.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27); Pavia at the LENA address",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf",
+      "zones_bron": "https://www.protezionecivile.gov.it/static/da3c780d38a2f1abe6d0cf618c93a467/piano-nazionale-gestione-emergenze-radiologiche-nucleari-20220309-21_1.pdf"
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. Shelter at home or in a closed building, preferably in a cellar, with doors and windows shut. If calls fail, go to the fire brigade, carabinieri or police if you can.",
+      "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf"
+    },
+    "voorraad": {
+      "water_bron": "Civil protection: keep at home a water stock of at least 2-3 litres per person, pets included. In the emergency backpack at least one litre per person.",
+      "water_status": "not stated per day",
+      "advies_bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+    }
+  }
+}

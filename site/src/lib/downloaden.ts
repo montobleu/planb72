@@ -9,6 +9,9 @@
 
 import { bewaarBestand, opfsMap, opToestel, verwijder as kaartVerwijder } from './kaarten';
 import { routesOpToestel, verwijderRoute } from './routepakketten';
+import { opToestel as naslagOpToestel, opslagId, verwijder as naslagVerwijder } from './bibliotheek';
+import { opSchijf } from './schijf';
+import { haalNaslag } from './naslag-download';
 import { isCatalogus, type Bestand, type Blok, type Catalogus } from './selectie';
 
 const CATALOGUS = '/data/catalogus.json';
@@ -24,7 +27,7 @@ const isKaart = (b: Blok) => ['basiskaart', 'straat', 'satelliet', 'hoogte'].inc
 
 /** De catalogus: met verbinding vers (en bewaard voor offline), anders de bewaarde. */
 export async function laadCatalogus(): Promise<Catalogus | null> {
-  if (navigator.onLine) {
+  if (navigator.onLine || (await opSchijf())) {
     try {
       const r = await fetch(CATALOGUS, { cache: 'no-store' });
       if (r.ok) {
@@ -46,25 +49,31 @@ export async function laadCatalogus(): Promise<Catalogus | null> {
 }
 
 /** Per blok hoeveel van zijn bestanden al op dit toestel staan. */
-export type Aanwezig = Map<string, { delen: number; van: number; bytes: number }>;
+export type Aanwezig = Map<string, { delen: number; van: number; bytes: number; schijf?: boolean }>;
 
 /** Welke blokken van de catalogus (helemaal of gedeeltelijk) op dit toestel staan. */
 export async function aanwezigheid(cat: Catalogus): Promise<Aanwezig> {
   const uit: Aanwezig = new Map();
   const kaarten = await opToestel();
   const routes = await routesOpToestel();
+  const naslag = new Map((await naslagOpToestel()).filter((s) => s.klaar).map((s) => [s.pakket, s]));
+  const schijf = await opSchijf();
   for (const b of cat.blokken) {
     if (b.kern) continue;
     let binnen: Bestand[] = [];
     if (isKaart(b)) binnen = b.bestanden.filter((f) => kaarten.has(f.id!));
     else if (b.soort === 'routes') binnen = b.bestanden.filter((f) => routes.has(f.id!));
+    // Ook een vorige uitgave telt: die blijft leesbaar tot ze in de bibliotheek vernieuwd wordt.
+    else if (b.soort === 'naslag') binnen = b.bestanden.filter((f) => naslag.has(f.id!));
     else if (b.soort === 'lagen') {
       try {
         const cache = await caches.open(lagenCache(b.land!));
         if (await cache.match(`/data/${b.land}/meta.json`)) binnen = b.bestanden;
       } catch {}
     }
-    if (binnen.length) uit.set(b.id, { delen: binnen.length, van: b.bestanden.length, bytes: binnen.reduce((t, f) => t + f.bytes, 0) });
+    const vast = schijf ? b.bestanden.filter((f) => schijf.has(f.pad.replace(/^\/data\//, ''))) : [];
+    if (vast.length > binnen.length) binnen = vast;
+    if (binnen.length) uit.set(b.id, { schijf: vast.length > 0, delen: binnen.length, van: b.bestanden.length, bytes: binnen.reduce((t, f) => t + f.bytes, 0) });
   }
   return uit;
 }
@@ -79,6 +88,10 @@ export const volledig = (a: Aanwezig) => new Set([...a].filter(([, x]) => x.dele
 export async function downloadBlok(b: Blok, voortgang: (bytes: number) => void, signaal?: AbortSignal) {
   if (b.kern) return;
   if (b.soort === 'lagen') return downloadLagen(b, voortgang, signaal);
+  if (b.soort === 'naslag') {
+    for (const f of b.bestanden) await haalNaslag(f, voortgang, signaal);
+    return;
+  }
   const doel = b.soort === 'routes' ? ROUTE : KAART;
   const al: Map<string, unknown> = b.soort === 'routes' ? await routesOpToestel() : await opToestel();
   let klaar = 0;
@@ -100,8 +113,10 @@ export type Oud = { soort: 'kaart' | 'route'; id: string; bytes: number };
 export async function verouderd(cat: Catalogus): Promise<Oud[]> {
   const bekend = new Set(cat.blokken.flatMap((b) => b.bestanden.map((f) => f.id)));
   const uit: Oud[] = [];
+  // Bestanden naast de site beheer je in de map zelf.
+  if (await opSchijf()) return uit;
   for (const [id, f] of await opToestel()) if (!bekend.has(id)) uit.push({ soort: 'kaart', id, bytes: f instanceof File ? f.size : 0 });
-  for (const [id, f] of await routesOpToestel()) if (!bekend.has(id)) uit.push({ soort: 'route', id, bytes: f.size });
+  for (const [id, f] of await routesOpToestel()) if (!bekend.has(id)) uit.push({ soort: 'route', id, bytes: 'size' in f ? f.size : 0 });
   return uit;
 }
 
@@ -115,6 +130,9 @@ export async function verwijderBlok(b: Blok) {
   for (const f of b.bestanden) {
     if (isKaart(b)) await kaartVerwijder(f.id!);
     else if (b.soort === 'routes') await verwijderRoute({ id: f.id!, pad: f.pad });
+  }
+  if (b.soort === 'naslag') {
+    for (const s of await naslagOpToestel()) if (b.bestanden.some((f) => f.id === s.pakket)) await naslagVerwijder(opslagId(s));
   }
   if (b.soort === 'lagen') { try { await caches.delete(lagenCache(b.land!)); } catch {} }
 }

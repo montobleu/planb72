@@ -1,0 +1,156 @@
+{
+  "code": "EE",
+  "naam": {
+    "nl": "Estland",
+    "fr": "Estonie",
+    "de": "Estland",
+    "en": "Estonia"
+  },
+  "talen": [
+    "et"
+  ],
+  "bbox": [
+    21.3,
+    57.5,
+    28.3,
+    59.95
+  ],
+  "centrum": [
+    25.5,
+    58.7
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: ambulance, brandweer en politie",
+      "dringend": true,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    },
+    {
+      "nummer": "1247",
+      "wat": "Informatielijn van de staat, ook voor vragen in een crisis",
+      "dringend": false,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    },
+    {
+      "nummer": "16662",
+      "wat": "Vergiftigingslijn",
+      "dringend": false,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    },
+    {
+      "nummer": "1220",
+      "wat": "Advieslijn van de huisarts",
+      "dringend": false,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    },
+    {
+      "nummer": "6 558 088",
+      "wat": "Emotionele steun, in het Estisch; in het Russisch: 6 555 688 (19.00-07.00 uur)",
+      "dringend": false,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon",
+      "dringend": false,
+      "bron": "https://www.olevalmis.ee/en/helplines"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "EE-ALARM",
+      "soort": "alarmering op de telefoon",
+      "wat": "Sms van de overheid aan iedereen in het getroffen gebied, bij direct levensgevaar. Het bericht begint met de naam van de dienst. Met een buitenlandse simkaart komt het van +372 5950 0000.",
+      "voorbereiden": "Je hoeft je niet in te schrijven. Stel je taalvoorkeur in bij je telefoonbedrijf.",
+      "url": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm",
+      "bron": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm"
+    },
+    {
+      "naam": "Apps Eesti en Ole valmis!",
+      "soort": "app",
+      "wat": "De officiële waarschuwingsapps. Ole valmis! geeft ook instructies, noodnummers en eerste hulp.",
+      "voorbereiden": "Installeer ze, zet meldingen aan en zet in Eesti de kritieke meldingen aan.",
+      "url": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm",
+      "bron": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm"
+    },
+    {
+      "naam": "Kriis.ee",
+      "soort": "officiële website",
+      "wat": "Officiële crisiswebsite; achtergrond en voorbereiding op olevalmis.ee.",
+      "voorbereiden": "Bewaar kriis.ee en olevalmis.ee als bladwijzer.",
+      "url": "https://kriis.ee/en",
+      "bron": "https://www.olevalmis.ee/en/frequently-asked-questions"
+    },
+    {
+      "naam": "ERR en Vikerraadio",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep: de overheid geeft updates via de ERR-zenders en Vikerraadio.",
+      "voorbereiden": "Hou een radio op batterijen of met slinger klaar (of de autoradio) en noteer de frequentie van Vikerraadio bij jou.",
+      "url": "https://www.olevalmis.ee/en/power-cuts",
+      "bron": "https://www.olevalmis.ee/en/power-cuts"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Een toon die 1 minuut op en neer gaat, minstens 3 keer met 30 seconden pauze: ga meteen schuilen, weg van ramen. Sirenes staan in steden en zijn binnen soms niet te horen.",
+      "voorbereiden": "Luister het geluid vooraf op olevalmis.ee. Tests worden vooraf aangekondigd.",
+      "url": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm",
+      "bron": "https://www.olevalmis.ee/en/public-warning-system-known-as-ee-alarm"
+    },
+    {
+      "naam": "Informatielijn 1247",
+      "soort": "telefoon",
+      "wat": "Informatie van de staat als je geen internet hebt. Vanuit het buitenland: +372 600 1247.",
+      "voorbereiden": "Sla 1247 op in je telefoon.",
+      "url": "https://www.olevalmis.ee/en/helplines",
+      "bron": "https://www.olevalmis.ee/en/frequently-asked-questions"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga snel de dichtstbijzijnde ruimte binnen en sluit deuren, ramen, ventilatie en schoorsteen. Blijf binnen tot het gevaar voorbij is en volg de officiële berichten. Neem alleen jodiumtabletten als de Estse overheid dat zegt.",
+    "bron": "https://www.olevalmis.ee/en/chemical-and-radiation-accidents",
+    "uitbreidingszone_km": null,
+    "opmerking": "Estland heeft geen kerncentrale. Leningrad (Rusland) en Loviisa (Finland) liggen op minder dan ongeveer 100 km. De overheid noemt geen zones in km.",
+    "coordinaten_status": "uit Wikipedia (27-12-2026)",
+    "sites": [
+      {
+        "id": "leningrad",
+        "naam": "Leningrad (Sosnovy Bor)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 59.8525,
+        "lon": 29.0486,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "loviisa",
+        "naam": "Loviisa",
+        "soort": "Kerncentrale",
+        "land": "FI",
+        "lat": 60.3722,
+        "lon": 26.3472,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.olevalmis.ee/en/chemical-and-radiation-accidents"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Bij een sirene of bericht: ga meteen naar de dichtstbijzijnde ruimte binnen, zo laag mogelijk, met minstens twee muren tussen jou en buiten, weg van ramen. Er zijn openbare schuilplaatsen, herkenbaar aan een blauwe driehoek op een oranje vlak; veel gaan pas open bij een verhoogde militaire dreiging. Zoek nu de plaats bij huis en werk op de kaart (olevalmis.ee of de app Ole valmis!).",
+    "bron": "https://www.olevalmis.ee/en/preparing-a-place-to-take-cover"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Päästeamet: 3 liter drinkwater per persoon per dag, minstens voor één dag in huis; voorraad voor minstens een week",
+    "water_status": "officiële waarde",
+    "advies_uren": 168,
+    "advies_bron": "https://www.olevalmis.ee/en/emergency-supplies"
+  }
+}

@@ -221,7 +221,7 @@ def main():
     ruwmap = ROOT / "pipeline" / "out" / "osm" / land.lower()
     ruwmap.mkdir(parents=True, exist_ok=True)
     for laag, (tekst, aantal, grootte) in resultaten.items():
-        for pad in (doelmap / f"{laag}.geojson", ruwmap / f"{laag}.geojson"):
+        for pad in (op.lagenmap(land) / f"{laag}.geojson", ruwmap / f"{laag}.geojson"):
             with open(pad, "w", encoding="utf-8") as f:
                 f.write(tekst)
         meta["lagen"][laag] = {"naam": LAGEN[laag][0], "aantal": aantal, "bytes": grootte}

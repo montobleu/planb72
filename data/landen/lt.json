@@ -1,0 +1,134 @@
+{
+  "code": "LT",
+  "naam": {
+    "nl": "Litouwen",
+    "fr": "Lituanie",
+    "de": "Litauen",
+    "en": "Lithuania"
+  },
+  "talen": [
+    "lt"
+  ],
+  "bbox": [
+    20.9,
+    53.89,
+    26.84,
+    56.45
+  ],
+  "centrum": [
+    23.9,
+    55.2
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer: brandweer, politie, ambulance",
+      "dringend": true,
+      "bron": "https://lt72.lt/skubiosios-pagalbos-tarnybu-telefono-numeris-112/"
+    },
+    {
+      "nummer": "1856",
+      "wat": "Telefoonnummer van de brandweer- en reddingsdienst (PAGD) voor informatie, geen noodgeval",
+      "dringend": false,
+      "bron": "https://lt72.lt/"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Vilties linija: emotionele steun voor volwassenen",
+      "dringend": false,
+      "bron": "https://www.viltieslinija.lt/"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Vaikų linija: kindertelefoon",
+      "dringend": false,
+      "bron": "https://www.vaikulinija.lt/"
+    },
+    {
+      "nummer": "0 800 28888",
+      "wat": "Jaunimo linija: hulplijn voor jongeren",
+      "dringend": false,
+      "bron": "https://www.jaunimolinija.lt/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Waarschuwingsberichten op je telefoon (cell broadcast)",
+      "soort": "alarmering op de telefoon",
+      "wat": "Berichten van de overheid aan alle telefoons in een gebied, ook bij luchtalarm. Kleuren: geel = mogelijk luchtgevaar, rood = luchtalarm, wit = voorbij.",
+      "voorbereiden": "Zet noodmeldingen aan in je telefoon. Op een oud toestel met toetsen: activeer kanaal 578.",
+      "url": "https://lt72.lt/telefono-nustatymai-aktyvinti-perspejimo-funkcija-telefonuose-kad-gautumete-perspejimo-pranesimus-2/",
+      "bron": "https://lt72.lt/kaip-elgtis-gavus-perspejimo-pranesima/"
+    },
+    {
+      "naam": "LT72",
+      "soort": "officiële website",
+      "wat": "Officiële website en app over noodsituaties, met kaarten van schuilplaatsen.",
+      "voorbereiden": "Installeer de app LT72 en bewaar de schuilplaatsen bij huis en werk.",
+      "url": "https://lt72.lt/",
+      "bron": "https://lt72.lt/kaip-elgtis-gavus-perspejimo-pranesima/"
+    },
+    {
+      "naam": "LRT radio en televisie",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep geeft na een alarm de informatie en de instructies.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van LRT bij jou.",
+      "url": "https://lt72.lt/kaip-elgtis-gavus-perspejimo-pranesima/",
+      "bron": "https://lt72.lt/techniniai-pavojai-2/"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Sirenes met gesproken signaal, bijvoorbeeld bij chemisch of stralingsgevaar of overstroming. Luister wat er gezegd wordt en zet radio of tv aan.",
+      "voorbereiden": "Ga na of je bij huis de sirene hoort.",
+      "url": "https://lt72.lt/civilines-saugos-signalai-kaip-elgtis-juos-isgirdus/",
+      "bron": "https://lt72.lt/civilines-saugos-signalai-kaip-elgtis-juos-isgirdus/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Lees het waarschuwingsbericht en luister naar LRT. Moet je binnen blijven: sluit ramen, deuren, ventilatie en schoorsteen, plak kieren dicht, ga in de kelder of het midden van het gebouw. Neem kaliumjodide alleen als de overheid dat zegt.",
+    "bron": "https://lt72.lt/techniniai-pavojai-2/",
+    "uitbreidingszone_km": 100,
+    "opmerking": "Binnen 30 km van Astravets (Belarus) of Ignalina: bereid je voor op evacuatie; binnen 5 km word je meteen geëvacueerd. Op 30 tot 100 km kan tijdelijk verhuizen nodig zijn. Ignalina is stilgelegd.",
+    "coordinaten_status": "uit Wikipedia en OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "astravets",
+        "naam": "Astravets",
+        "soort": "Kerncentrale",
+        "land": "BY",
+        "lat": 54.7611,
+        "lon": 26.0892,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": 5
+      },
+      {
+        "id": "visaginas",
+        "naam": "Ignalina (Visaginas)",
+        "soort": "Kerncentrale (stilgelegd)",
+        "land": "LT",
+        "lat": 55.6011,
+        "lon": 26.5747,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": 5
+      }
+    ],
+    "zones_bron": "https://lt72.lt/techniniai-pavojai-2/"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Bij een rood luchtalarm: meteen naar de dichtstbijzijnde schuilplek. Een priedanga (geel vierkant met PRIEDANGA) is voor enkele uren. Geen in de buurt: kelder of binnenkamer zonder ramen, met twee muren tussen jou en buiten; niet op de bovenste verdieping, geen lift. Voor een langer verblijf zijn er gemeentelijke opvanggebouwen (blauwe driehoek in oranje vierkant), vaak scholen of sporthallen. Noteer nu de adressen.",
+    "bron": "https://lt72.lt/rekomendacijos-oro-pavojaus-atveju/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 2,
+    "water_bron": "LT72: eten en water voor minstens 72 uur; 6 liter water per persoon voor 72 uur",
+    "water_status": "officiële waarde, omgerekend per dag",
+    "advies_uren": 72,
+    "advies_bron": "https://lt72.lt/maisto-atsargos-3/"
+  }
+}

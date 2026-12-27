@@ -1,0 +1,158 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Pompiers et ambulance (aussi le 18)",
+      "18": "Pompiers et ambulance",
+      "17": "Police",
+      "97 98 97 69": "Urgences du Centre hospitalier Princesse Grace"
+    },
+    "kanalen": {
+      "Sirenes (nationaal alarmsignaal)": {
+        "naam": "Sirènes (signal national d’alerte)",
+        "soort": "signal",
+        "wat": "Son montant et descendant, trois séquences de 1 minute séparées par 5 secondes : mettez-vous à l’abri. Fin d’alerte : son continu de 30 secondes. Essai le premier mercredi de chaque mois à 12.00, avec un signal partiel.",
+        "voorbereiden": "Apprenez le signal. En cas d’alerte : rentrez, fermez portes et fenêtres, coupez la ventilation, allumez radio ou télévision. N’allez pas chercher les enfants à l’école.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Après le signal, la radio et la télévision indiquent la nature du danger, l’évolution et les consignes. Les stations françaises voisines se captent aussi.",
+        "voorbereiden": "Gardez une radio à piles.",
+        "url": null,
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Sms en e-mail van de regering": {
+        "naam": "SMS et e-mail du Gouvernement",
+        "soort": "alerte sur le téléphone",
+        "wat": "Le Gouvernement alerte par SMS et e-mail en cas de risque majeur (tempête, inondation), avec les mesures à prendre. Inscription préalable nécessaire.",
+        "voorbereiden": "Inscrivez-vous dès maintenant sur monservicepublic.gouv.mc.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "À la sirène : abritez-vous immédiatement dans le bâtiment le plus proche. Fermez portes et fenêtres, coupez et bouchez la ventilation, allumez radio ou télévision. Ne partez pas en voiture. N’allez pas chercher les enfants à l’école. Ne téléphonez pas, laissez les lignes libres.",
+      "opmerking": "Aucune centrale nucléaire à Monaco ni à moins de 100 km. Il n’y a donc pas de zones. Le signal d’alerte sert aussi en cas d’accident nucléaire.",
+      "coordinaten_status": "sans objet : aucun site",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. Les autorités disent : abritez-vous dans le bâtiment le plus proche, même si vous êtes en voiture (moteur coupé). Si des vitres sont brisées, allez dans une pièce sans fenêtres ou aux vitres intactes.",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    },
+    "voorraad": {
+      "water_bron": "Aucune quantité d’eau ni durée officielle monégasque trouvée",
+      "water_status": "non confirmé",
+      "advies_bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Feuerwehr und Rettungsdienst (auch 18)",
+      "18": "Feuerwehr und Rettungsdienst",
+      "17": "Polizei",
+      "97 98 97 69": "Notaufnahme des Krankenhauses Princesse Grace"
+    },
+    "kanalen": {
+      "Sirenes (nationaal alarmsignaal)": {
+        "naam": "Sirenen (nationales Warnsignal)",
+        "soort": "Signal",
+        "wat": "An- und abschwellender Ton, dreimal 1 Minute mit je 5 Sekunden Pause: sofort hinein. Entwarnung: Dauerton von 30 Sekunden. Probe jeden ersten Mittwoch im Monat um 12.00 Uhr mit verkürztem Signal.",
+        "voorbereiden": "Lernen Sie das Signal. Bei Alarm: hinein, Türen und Fenster zu, Lüftung aus, Radio oder TV an. Kinder nicht aus der Schule holen.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Nach dem Signal nennen Radio und Fernsehen die Art der Gefahr, die Lage und die Sicherheitsanweisungen. Auch die französischen Nachbarsender sind empfangbar.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit.",
+        "url": null,
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Sms en e-mail van de regering": {
+        "naam": "SMS und E-Mail der Regierung",
+        "soort": "Warnung aufs Telefon",
+        "wat": "Die Regierung warnt per SMS und E-Mail vor großen Risiken wie Sturm und Überschwemmung, mit Verhaltensregeln. Vorherige Anmeldung nötig.",
+        "voorbereiden": "Melden Sie sich jetzt über monservicepublic.gouv.mc an.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Wenn die Sirene ertönt: sofort im nächsten Gebäude Schutz suchen. Türen und Fenster schließen, Lüftung ausschalten und abdichten, Radio oder TV einschalten. Nicht mit dem Auto wegfahren. Kinder nicht aus der Schule holen. Nicht telefonieren, Leitungen freihalten.",
+      "opmerking": "Kein Kernkraftwerk in Monaco oder innerhalb von 100 km. Daher gibt es keine Zonen. Das Warnsignal gilt auch bei einem Nuklearunfall.",
+      "coordinaten_status": "entfällt: keine Standorte",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Die Behörden sagen: im nächsten Gebäude Schutz suchen, auch aus dem Auto heraus (Motor aus). Bei zerbrochenen Scheiben in einen Raum ohne Fenster oder mit intakten Fenstern.",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    },
+    "voorraad": {
+      "water_bron": "Keine monegassische Wassermenge oder Dauer gefunden",
+      "water_status": "nicht bestätigt",
+      "advies_bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Fire brigade and ambulance (also 18)",
+      "18": "Fire brigade and ambulance",
+      "17": "Police",
+      "97 98 97 69": "Emergency department of Princess Grace Hospital"
+    },
+    "kanalen": {
+      "Sirenes (nationaal alarmsignaal)": {
+        "naam": "Sirens (national emergency signal)",
+        "soort": "signal",
+        "wat": "Rising and falling tone, three times 1 minute with 5 seconds between: get inside at once. All clear: a steady tone of 30 seconds. Tested on the first Wednesday of each month at 12:00, with a partial signal.",
+        "voorbereiden": "Learn the signal. When it sounds: go in, close doors and windows, turn off ventilation, switch on radio or TV. Do not collect children from school.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Radio en tv": {
+        "naam": "Radio and TV",
+        "soort": "radio and TV",
+        "wat": "After the signal, radio and TV give the nature of the danger, developments and safety instructions. Neighbouring French stations can be received too.",
+        "voorbereiden": "Keep a battery radio.",
+        "url": null,
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+      },
+      "Sms en e-mail van de regering": {
+        "naam": "Government SMS and e-mail alerts",
+        "soort": "phone alert",
+        "wat": "The government warns by SMS and e-mail of major risks such as storms and floods, with what to do. You must sign up first.",
+        "voorbereiden": "Sign up now at monservicepublic.gouv.mc.",
+        "url": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages",
+        "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/receiving-public-alert-messages"
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "When you hear the siren: shelter at once in the nearest building. Close doors and windows, switch off and block ventilation, turn on radio or TV. Do not drive away. Do not collect children from school. Do not phone, keep lines free.",
+      "opmerking": "No nuclear power plant in Monaco or within 100 km. So there are no zones. The warning signal is also used for a nuclear accident.",
+      "coordinaten_status": "not applicable: no sites",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. The authorities say: shelter in the nearest building, also if you are in a car (engine off). If windows are broken, go to a room without windows or with intact ones.",
+      "bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    },
+    "voorraad": {
+      "water_bron": "No Monegasque water amount or duration found",
+      "water_status": "not confirmed",
+      "advies_bron": "https://monservicepublic.gouv.mc/en/thematiques/securite-et-prevention/risques-majeurs/alerte/national-emergency-signal"
+    }
+  }
+}

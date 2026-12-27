@@ -127,6 +127,21 @@ def lees_land(landcode):
         return json.load(f)
 
 
+# Deze landen staan volledig in de repository. De kaartlagen van de andere landen staan in R2
+# (te groot voor git); in de repository komt daarvan alleen meta.json, met de controlesommen.
+KERNLANDEN = {"be", "nl", "lu", "fr", "de"}
+
+
+def lagenmap(landcode):
+    """Map voor de geojson-lagen van een land."""
+    from pathlib import Path
+    wortel = Path(__file__).resolve().parent.parent
+    c = landcode.lower()
+    m = wortel / "site" / "public" / "data" / c if c in KERNLANDEN else wortel / "pipeline" / "out" / "lagen" / c
+    m.mkdir(parents=True, exist_ok=True)
+    return m
+
+
 def in_bbox(lat, lon, bbox):
     """bbox = [west, zuid, oost, noord]; None = alles."""
     if not bbox:

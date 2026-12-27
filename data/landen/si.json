@@ -1,0 +1,126 @@
+{
+  "code": "SI",
+  "naam": {
+    "nl": "Slovenië",
+    "fr": "Slovénie",
+    "de": "Slowenien",
+    "en": "Slovenia"
+  },
+  "talen": [
+    "sl"
+  ],
+  "bbox": [
+    13.38,
+    45.42,
+    16.61,
+    46.88
+  ],
+  "centrum": [
+    14.82,
+    46.12
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer: ambulance, brandweer en civiele bescherming",
+      "dringend": true,
+      "bron": "https://www.gov.si/podrocja/obramba-varnost-in-javni-red/varstvo-pred-naravnimi-in-drugimi-nesrecami/"
+    },
+    {
+      "nummer": "113",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.policija.si/kontakti/nujni-klici-113"
+    },
+    {
+      "nummer": "116 123",
+      "wat": "Vertrouwenstelefoon bij psychische nood, gratis, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.telefon-samarijan.si"
+    },
+    {
+      "nummer": "01 520 99 00",
+      "wat": "Telefoon bij psychische nood, elke dag van 19 tot 7 uur",
+      "dringend": false,
+      "bron": "https://nijz.si/wp-content/uploads/2022/06/osnovni_viri_pomoci_za_osebe_v_dusevni_stiski.pdf"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "TOM: hulplijn voor kinderen en jongeren, gratis, elke dag van 12 tot 20 uur",
+      "dringend": false,
+      "bron": "https://www.e-tom.si/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "SI-ALARM",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingsbericht van de civiele bescherming op alle mobiele telefoons in het bedreigde gebied, via de zendmasten.",
+      "voorbereiden": "Zet noodmeldingen op je telefoon aan; gemiste berichten staan vaak in de meldingsgeschiedenis.",
+      "url": "https://www.gov.si/si-alarm",
+      "bron": "https://www.gov.si/novice/2026-03-26-pojasnilo-glede-aktivacije-sistema-si-alarm-zaradi-mocnega-vetra/"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Waarschuwing: 2 minuten aanhoudende toon. Onmiddellijk gevaar: 1 minuut golvende toon. Einde gevaar: 30 seconden aanhoudend. Proef: elke eerste zaterdag van de maand om 12 uur, 30 seconden aanhoudend.",
+      "voorbereiden": "Bij een waarschuwing of gevaarsignaal: zet radio of tv aan en volg de instructies.",
+      "url": "https://pgdtm.si/preventiva/splosni-alarmni-znaki",
+      "bron": "https://pgdtm.si/preventiva/splosni-alarmni-znaki"
+    },
+    {
+      "naam": "Radio en televisie",
+      "soort": "radio en tv",
+      "wat": "Bij een kernongeval sturen de overheidsdiensten dringende berichten naar de media, die ze volgens de wet uitzenden.",
+      "voorbereiden": "Houd een radio op batterijen met reservebatterijen klaar.",
+      "url": "https://www.gov.si/assets/organi-v-sestavi/URSZR/Datoteke/Drzavni-nacrti/dn_jedrska_radioloska_2023.pdf",
+      "bron": "https://www.gov.si/assets/organi-v-sestavi/URSZR/Datoteke/Drzavni-nacrti/dn_jedrska_radioloska_2023.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Blijf binnen: gewoon een gebouw met gesloten ramen en uitgeschakelde ventilatie, of een schuilkelder; dat duurt hoogstens 24 uur. Neem jodiumtabletten als de overheid dat vraagt. Eet alleen verpakt of beschermd voedsel en water, was je en houd dieren binnen. Volg radio en tv.",
+    "bron": "https://www.gov.si/assets/organi-v-sestavi/URSZR/Datoteke/Drzavni-nacrti/dn_jedrska_radioloska_2023.pdf",
+    "uitbreidingszone_km": 25,
+    "opmerking": "Rond Krško: 3 km (preventief evacueren), 10 km (schuilen, jodiumtabletten, daarna evacuatie) en 25 km (schuilen en stralingsbescherming). Gemeenten binnen 10 km verdelen vooraf jodiumtabletten.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "krško",
+        "naam": "Krško",
+        "soort": "Kerncentrale",
+        "land": "SI",
+        "lat": 45.9382,
+        "lon": 15.5159,
+        "schuilen_km": 25,
+        "jodium_km": 10,
+        "evacuatie_km": 10
+      },
+      {
+        "id": "brinje",
+        "naam": "Brinje (TRIGA, Ljubljana)",
+        "soort": "Onderzoeksreactor",
+        "land": "SI",
+        "lat": 46.0942,
+        "lon": 14.5968,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.gov.si/assets/organi-v-sestavi/URSZR/Datoteke/Drzavni-nacrti/dn_jedrska_radioloska_2023.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Volgens de overheid zijn er 2244 schuilkelders met samen 348.537 plaatsen, vooral in de steden. Gemeenten houden het register bij met de adressen: noteer vooraf de dichtstbijzijnde. Anders: een gewoon gebouw met gesloten ramen.",
+    "bron": "https://www.gov.si/teme/zaklonisca/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 7.5,
+    "water_bron": "NIJZ (nationaal instituut voor volksgezondheid): in uitzonderlijke omstandigheden minstens 7,5 liter per persoon per dag voor drinken, koken en basishygiëne; voorraad voor minstens drie dagen",
+    "water_status": "bevestigd door het Sloveense instituut voor volksgezondheid",
+    "advies_uren": 72,
+    "advies_bron": "https://nijz.si/moje-okolje/pitna-voda/pogosta-vprasanja-o-pitni-vodi/"
+  }
+}

@@ -22,6 +22,8 @@ const nl = {
     bron: 'bron',
   },
   landen: {
+    toonLand: 'Toon land',
+    nietGeladen: 'De gegevens van dit land zijn niet geladen. Probeer opnieuw met verbinding.',
     welke: (href: string) => `Welke landen hier staan, kies je in <a href="${href}">Instellingen</a>.`,
     titel: 'Landen',
     uitleg: 'Kies voor welke landen de app noodnummers, officiële kanalen, nucleaire zones en kaartlagen toont. Je kunt meerdere landen kiezen, bijvoorbeeld als je in een grensstreek woont of op reis gaat. Het hoofdland bepaalt de waarde in de voorraadplanner.',
@@ -422,6 +424,8 @@ const fr: Teksten = {
     bron: 'source',
   },
   landen: {
+    toonLand: 'Pays affiché',
+    nietGeladen: 'Les informations de ce pays ne sont pas chargées. Réessayez avec une connexion.',
     welke: (href: string) => `Choisissez les pays affichés ici dans les <a href="${href}">Réglages</a>.`,
     titel: 'Pays',
     uitleg: 'Choisissez pour quels pays l’application affiche les numéros d’urgence, les canaux officiels, les zones nucléaires et les couches de la carte. Vous pouvez choisir plusieurs pays, par exemple si vous habitez près d’une frontière ou si vous voyagez. Le pays principal détermine la valeur du planificateur de réserves.',
@@ -819,6 +823,8 @@ const de: Teksten = {
     bron: 'Quelle',
   },
   landen: {
+    toonLand: 'Land anzeigen',
+    nietGeladen: 'Die Informationen zu diesem Land sind nicht geladen. Versuchen Sie es mit Verbindung erneut.',
     welke: (href: string) => `Welche Länder hier stehen, wählen Sie in den <a href="${href}">Einstellungen</a>.`,
     titel: 'Länder',
     uitleg: 'Wählen Sie, für welche Länder die App Notrufnummern, offizielle Kanäle, nukleare Zonen und Kartenebenen zeigt. Sie können mehrere Länder wählen, zum Beispiel wenn Sie in einer Grenzregion wohnen oder reisen. Das Hauptland bestimmt den Wert im Vorratsplaner.',
@@ -1219,6 +1225,8 @@ const en: Teksten = {
     bron: 'source',
   },
   landen: {
+    toonLand: 'Show country',
+    nietGeladen: 'The information for this country is not loaded. Try again with a connection.',
     welke: (href: string) => `Choose which countries appear here in <a href="${href}">Settings</a>.`,
     titel: 'Countries',
     uitleg: 'Choose for which countries the app shows emergency numbers, official channels, nuclear zones and map layers. You can choose several countries, for example if you live near a border or are travelling. The main country sets the value in the supply planner.',

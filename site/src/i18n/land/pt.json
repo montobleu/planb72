@@ -1,0 +1,161 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général : ambulance, pompiers, police",
+      "800 250 250": "Intoxication : centre antipoison (CIAV), gratuit, 24 heures par jour",
+      "808 24 24 24": "SNS 24 : conseil médical et orientation, pas pour un danger vital",
+      "1411": "Détresse psychique et idées suicidaires : psychologues et infirmiers",
+      "116 111": "SOS Criança : ligne d’aide pour les enfants"
+    },
+    "kanalen": {
+      "Sms van de civiele bescherming (AvisoPROCIV)": {
+        "naam": "SMS de la protection civile (AvisoPROCIV)",
+        "soort": "alerte sur le téléphone",
+        "wat": "En cas de danger extrême, l’ANEPC envoie un SMS gratuit à tous les téléphones de la zone menacée, sans inscription. L’expéditeur est toujours AvisoPROCIV. C’est exceptionnel.",
+        "voorbereiden": "Ignorez les messages d’un autre expéditeur. N’attendez pas un SMS si vous voyez vous-même le danger.",
+        "url": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/",
+        "bron": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/"
+      },
+      "ANEPC (prociv.gov.pt)": {
+        "soort": "site officiel",
+        "wat": "Site officiel de la protection civile avec les avis à la population et les communiqués.",
+        "voorbereiden": "Notez le 112 et les adresses des pompiers (bombeiros) et de la police près de chez vous.",
+        "url": "https://prociv.gov.pt",
+        "bron": "https://prociv.gov.pt"
+      },
+      "Radio (Antena 1 en lokale zenders)": {
+        "soort": "radio et télévision",
+        "wat": "La protection civile dit : après un séisme, allumez la radio et suivez les recommandations. Antena 1 est la radio publique.",
+        "voorbereiden": "Gardez une radio à piles, une lampe de poche et un sifflet.",
+        "url": null,
+        "bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Restez à l’intérieur (chez vous, à l’école, au travail ou dans un lieu désigné) tant que les autorités le demandent : c’est une protection simple et très efficace. Évacuez si les autorités l’ordonnent. Ne prenez de l’iode stable que sur leur indication.",
+      "opmerking": "Le Portugal n’a pas de centrale nucléaire. La centrale espagnole d’Almaraz, sur le Tage, est à environ 100 km de la frontière. Aucune zone de planification portugaise en km n’a été trouvée. Les zones espagnoles (10 et 30 km) restent en Espagne. L’agence portugaise de l’environnement ne s’attend pas à devoir recourir à l’iode ni à l’évacuation au Portugal.",
+      "coordinaten_status": "d’après OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics n’a été trouvée. On se met à l’abri dans un bâtiment, chez soi ou dans un lieu désigné par les autorités. Si le téléphone ne marche pas, allez si possible chez les pompiers (bombeiros) ou à la police.",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao"
+    },
+    "voorraad": {
+      "water_bron": "ANEPC (dépliant séismes) : eau et conserves pour deux à trois jours, sans quantité par personne",
+      "water_status": "quantité d’eau non précisée",
+      "advies_bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: Rettungsdienst, Feuerwehr, Polizei",
+      "800 250 250": "Vergiftung: Giftnotruf (CIAV), kostenlos, 24 Stunden am Tag",
+      "808 24 24 24": "SNS 24: medizinische Beratung und Weiterleitung, nicht bei Lebensgefahr",
+      "1411": "Seelische Not und Suizidgedanken: Psychologen und Pflegekräfte",
+      "116 111": "SOS Criança: Hilfstelefon für Kinder"
+    },
+    "kanalen": {
+      "Sms van de civiele bescherming (AvisoPROCIV)": {
+        "naam": "SMS des Zivilschutzes (AvisoPROCIV)",
+        "soort": "Warnung aufs Telefon",
+        "wat": "Bei extremer Gefahr schickt die ANEPC eine kostenlose SMS an alle Geräte im bedrohten Gebiet, ohne Anmeldung. Absender ist immer AvisoPROCIV. Das geschieht nur ausnahmsweise.",
+        "voorbereiden": "Ignorieren Sie Nachrichten anderer Absender. Warten Sie nicht auf eine SMS, wenn Sie selbst Gefahr sehen.",
+        "url": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/",
+        "bron": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/"
+      },
+      "ANEPC (prociv.gov.pt)": {
+        "soort": "offizielle Website",
+        "wat": "Offizielle Website des Zivilschutzes mit Warnhinweisen und Pressemitteilungen.",
+        "voorbereiden": "Notieren Sie 112 und die Adressen von Feuerwehr (bombeiros) und Polizei in Ihrer Nähe.",
+        "url": "https://prociv.gov.pt",
+        "bron": "https://prociv.gov.pt"
+      },
+      "Radio (Antena 1 en lokale zenders)": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der Zivilschutz sagt: nach einem Erdbeben das Radio einschalten und den Empfehlungen folgen. Antena 1 ist das öffentliche Radio.",
+        "voorbereiden": "Halten Sie ein Batterieradio, eine Taschenlampe und eine Pfeife bereit.",
+        "url": null,
+        "bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Bleiben Sie drinnen (zu Hause, in der Schule, am Arbeitsplatz oder an einem ausgewiesenen Ort), solange die Behörden es verlangen: ein einfacher und sehr wirksamer Schutz. Evakuieren Sie, wenn die Behörden es anordnen. Stabiles Jod nur auf deren Anweisung.",
+      "opmerking": "Portugal hat kein Kernkraftwerk. Das spanische Kraftwerk Almaraz am Tejo liegt etwa 100 km von der Grenze entfernt. Portugiesische Planungszonen in km wurden nicht gefunden. Die spanischen Zonen (10 und 30 km) bleiben in Spanien. Die portugiesische Umweltagentur rechnet nicht damit, dass Jod und Evakuierung in Portugal nötig werden.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen wurden keine Informationen gefunden. Schutz sucht man in einem Gebäude, zu Hause oder an einem von den Behörden genannten Ort. Geht das Telefon nicht, gehen Sie wenn möglich zur Feuerwehr (bombeiros) oder Polizei.",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao"
+    },
+    "voorraad": {
+      "water_bron": "ANEPC (Erdbeben-Faltblatt): Wasser und Konserven für zwei bis drei Tage, ohne Menge pro Person",
+      "water_status": "Wassermenge nicht genannt",
+      "advies_bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: ambulance, fire, police",
+      "800 250 250": "Poisoning: poison centre (CIAV), free, 24 hours a day",
+      "808 24 24 24": "SNS 24: medical advice and referral, not for life-threatening cases",
+      "1411": "Mental distress and suicidal thoughts: psychologists and nurses",
+      "116 111": "SOS Criança: helpline for children"
+    },
+    "kanalen": {
+      "Sms van de civiele bescherming (AvisoPROCIV)": {
+        "naam": "Civil protection SMS (AvisoPROCIV)",
+        "soort": "phone alert",
+        "wat": "In extreme danger ANEPC sends a free text to all phones in the threatened area, no sign-up. The sender is always AvisoPROCIV. It is used only exceptionally.",
+        "voorbereiden": "Ignore messages from other senders. Do not wait for a text if you see danger yourself.",
+        "url": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/",
+        "bron": "https://prociv.gov.pt/en/prevention-and-preparedness/warning-to-the-public/"
+      },
+      "ANEPC (prociv.gov.pt)": {
+        "soort": "official website",
+        "wat": "Official civil protection website with public warnings and press releases.",
+        "voorbereiden": "Write down 112 and the addresses of nearby fire brigade (bombeiros) and police.",
+        "url": "https://prociv.gov.pt",
+        "bron": "https://prociv.gov.pt"
+      },
+      "Radio (Antena 1 en lokale zenders)": {
+        "soort": "radio and TV",
+        "wat": "Civil protection says: after an earthquake, turn on the radio and follow the advice. Antena 1 is the public radio.",
+        "voorbereiden": "Keep a battery radio, a torch and a whistle ready.",
+        "url": null,
+        "bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Stay indoors (at home, school, work or a place named by authorities) as long as they ask: it is a simple and very effective protection. Evacuate if the authorities order it. Take stable iodine only when they tell you.",
+      "opmerking": "Portugal has no nuclear power plant. The Spanish Almaraz plant on the Tagus is about 100 km from the border. No Portuguese planning zones in km were found. The Spanish zones (10 and 30 km) stay within Spain. The Portuguese Environment Agency does not expect iodine or evacuation to be needed in Portugal.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao",
+      "zones_bron": null
+    },
+    "schuilen": {
+      "advies": "No information on public shelters was found. Shelter in a building, at home or in a place named by the authorities. If calls fail, go to the fire brigade (bombeiros) or police if you can.",
+      "bron": "https://apambiente.pt/prevencao-e-gestao-de-riscos/potenciais-medidas-de-mitigacaoacoes-de-protecao"
+    },
+    "voorraad": {
+      "water_bron": "ANEPC (earthquake leaflet): water and tinned food for two to three days, no amount per person",
+      "water_status": "water amount not stated",
+      "advies_bron": "https://prociv.gov.pt/media/ovjbpe1c/sismos-prepare-se-e-proteja-se.pdf"
+    }
+  }
+}

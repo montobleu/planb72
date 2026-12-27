@@ -1,0 +1,92 @@
+{
+  "code": "VA",
+  "naam": {
+    "nl": "Vaticaanstad",
+    "fr": "Cité du Vatican",
+    "de": "Vatikanstadt",
+    "en": "Vatican City"
+  },
+  "talen": [
+    "it",
+    "la"
+  ],
+  "bbox": [
+    12.445,
+    41.9,
+    12.459,
+    41.908
+  ],
+  "centrum": [
+    12.453,
+    41.903
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "06 698112",
+      "wat": "Noodnummer van gendarmerie en brandweer van Vaticaanstad. Vanuit het buitenland +39 06 698112.",
+      "dringend": true,
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    },
+    {
+      "nummer": "112",
+      "wat": "Italiaans noodnummer, voor hulp in Rome rond Vaticaanstad",
+      "dringend": true,
+      "bron": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza"
+    },
+    {
+      "nummer": "06 69883811",
+      "wat": "Brandweer van Vaticaanstad, niet voor noodgevallen",
+      "dringend": false,
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-dei-vigili-del-fuoco.html"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio Vaticana",
+      "soort": "radio en tv",
+      "wat": "Radio Vaticana Italia is in Rome en omgeving te horen op 103.8 FM, ook via DAB+. Luister bij nood ook naar de Italiaanse zenders.",
+      "voorbereiden": "Hou een radio op batterijen klaar.",
+      "url": null,
+      "bron": "https://www.vaticannews.va/it/mondo/news/2018-02/pregare-rosario-con-papa-francesco-radio-vaticana-italia.html"
+    },
+    {
+      "naam": "Gendarmerie (meldkamer)",
+      "soort": "telefoon",
+      "wat": "De meldkamer van de gendarmerie neemt de noodoproepen aan.",
+      "voorbereiden": "Sla 06 698112 op. Zonder telefoon spreek je een gendarme of brandweerman aan.",
+      "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    },
+    {
+      "naam": "Vaticaanstad (vaticanstate.va)",
+      "soort": "officiële website",
+      "wat": "Officiële site van het bestuur van Vaticaanstad, met de contactgegevens van gendarmerie en brandweer.",
+      "voorbereiden": "Noteer de nummers op papier.",
+      "url": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+      "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Er is geen apart overheidsadvies bij een kernongeval gevonden. Volg de autoriteiten en de radio; ook de Italiaanse civiele bescherming en zenders geven informatie.",
+    "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html",
+    "uitbreidingszone_km": null,
+    "opmerking": "Geen kerncentrale in Vaticaanstad en geen binnen 100 km. Daarom zijn er geen zones.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilplaatsen. Volg de aanwijzingen van gendarmerie en brandweer. Als bellen niet lukt, spreek ze ter plaatse aan.",
+    "bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen hoeveelheid van de overheid van Vaticaanstad gevonden. Zie Italië voor vergelijkbaar advies.",
+    "water_status": "niet bevestigd",
+    "advies_uren": null,
+    "advies_bron": "https://www.vaticanstate.va/it/le-direzioni/direzione-dei-servizi-di-sicurezza-e-protezione-civile/corpo-della-gendarmeria.html"
+  }
+}

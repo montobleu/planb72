@@ -1,0 +1,157 @@
+{
+  "code": "SE",
+  "naam": {
+    "nl": "Zweden",
+    "fr": "Suède",
+    "de": "Schweden",
+    "en": "Sweden"
+  },
+  "talen": [
+    "sv"
+  ],
+  "bbox": [
+    10.9,
+    55.3,
+    24.2,
+    69.1
+  ],
+  "centrum": [
+    16.3,
+    62.5
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Levensgevaar: ambulance, brandweer, politie, redding op zee en in de bergen",
+      "dringend": true,
+      "bron": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/viktiga-nummer/112/"
+    },
+    {
+      "nummer": "113 13",
+      "wat": "Informatie bij grote ongevallen en crisissen",
+      "dringend": false,
+      "bron": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/viktiga-nummer/112/"
+    },
+    {
+      "nummer": "1177",
+      "wat": "Medisch advies door een verpleegkundige",
+      "dringend": false,
+      "bron": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/viktiga-nummer/112/"
+    },
+    {
+      "nummer": "114 14",
+      "wat": "Politie, niet dringend",
+      "dringend": false,
+      "bron": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/viktiga-nummer/112/"
+    },
+    {
+      "nummer": "010-456 67 00",
+      "wat": "Antigifcentrum als het niet dringend is; bij spoed 112",
+      "dringend": false,
+      "bron": "https://giftinformation.se/kontakta-oss/"
+    },
+    {
+      "nummer": "90101",
+      "wat": "Zelfmoordlijn (Självmordslinjen), dag en nacht",
+      "dringend": false,
+      "bron": "https://boden.se/en/emergency-help"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "BRIS: hulplijn voor kinderen, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.bris.se/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "VMA-sirene (buitenalarm)",
+      "soort": "signaal",
+      "wat": "7 seconden geluid, 14 seconden stil, 2 minuten lang: ga naar binnen, sluit ramen, deuren en ventilatie, zet P4 op. Korte stoten 2 minuten lang: luchtalarm, zoek meteen beschutting. 30 seconden aan één stuk: gevaar voorbij.",
+      "voorbereiden": "Leer de signalen. Test: de eerste maandag (geen feestdag) van maart, juni, september en december om 15:00.",
+      "url": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/",
+      "bron": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/"
+    },
+    {
+      "naam": "Sveriges Radio P4",
+      "soort": "radio en tv",
+      "wat": "De noodzender: blijft uitzenden bij crisis en oorlog, met berichten over je streek, waar water is en of er geëvacueerd wordt.",
+      "voorbereiden": "Houd een radio op batterijen, zon of slinger klaar, of gebruik de autoradio. Noteer de P4-frequentie bij jou.",
+      "url": "https://www.mcf.se/en/advice-for-individuals/home-preparedness--prepping-for-at-least-a-week/access-to-communication-during-a-crisis/",
+      "bron": "https://www.mcf.se/en/advice-for-individuals/home-preparedness--prepping-for-at-least-a-week/access-to-communication-during-a-crisis/"
+    },
+    {
+      "naam": "SE-Alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Bericht op je telefoon met scherp signaal en trillen als je in het gevarengebied bent. In het begin alleen in het Zweeds.",
+      "voorbereiden": "Werk de software van je telefoon bij. Je hoeft je niet in te schrijven.",
+      "url": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/",
+      "bron": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/"
+    },
+    {
+      "naam": "Krisinformation.se",
+      "soort": "officiële website",
+      "wat": "Officiële informatie van de Zweedse overheid bij crisissen, ook in het Engels.",
+      "voorbereiden": "Zet de site als bladwijzer; er is ook een app.",
+      "url": "https://www.krisinformation.se/en/",
+      "bron": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/public-service-announcement-and-other-varnings/about-the-warning--and-information-systems/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen, sluit ramen, deuren en ventilatie en luister naar Radio P4. Neem jodiumtabletten alleen als het provinciebestuur het zegt.",
+    "bron": "https://www.stralsakerhetsmyndigheten.se/contentassets/5b694bc00fe74dd7b1c23aa9b415d5f9/in-case-of-an--alarm-from--forsmarks--nuclear-power--plant--what-you-need-to-know.pdf",
+    "uitbreidingszone_km": 100,
+    "opmerking": "Rond Forsmark, Oskarshamn en Ringhals ligt een binnenzone van ongeveer 5 km en een buitenzone van ongeveer 25 km: daar zijn evacuatie, schuilen en jodium voorbereid. Tot ongeveer 100 km (planningszone) is schuilen voorzien, evacuatie op basis van stralingsmetingen en beperkt extra uitdelen van jodium.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026): terrein van de centrale",
+    "sites": [
+      {
+        "id": "forsmark",
+        "naam": "Forsmark",
+        "soort": "Kerncentrale",
+        "land": "SE",
+        "lat": 60.4035,
+        "lon": 18.1667,
+        "schuilen_km": 25,
+        "jodium_km": 25,
+        "evacuatie_km": 25
+      },
+      {
+        "id": "ringhals",
+        "naam": "Ringhals",
+        "soort": "Kerncentrale",
+        "land": "SE",
+        "lat": 57.2614,
+        "lon": 12.1106,
+        "schuilen_km": 25,
+        "jodium_km": 25,
+        "evacuatie_km": 25
+      },
+      {
+        "id": "oskarshamn",
+        "naam": "Oskarshamn",
+        "soort": "Kerncentrale",
+        "land": "SE",
+        "lat": 57.4146,
+        "lon": 16.67,
+        "schuilen_km": 25,
+        "jodium_km": 25,
+        "evacuatie_km": 25
+      }
+    ],
+    "zones_bron": "https://www.stralsakerhetsmyndigheten.se/omraden/krisberedskap-och-civilt-forsvar/karnenergiberedskap-vid-karnteknisk-olycka-i-sverige/beredskaps--och-planeringszoner/"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Zweden heeft ongeveer 64.000 schuilkelders voor ongeveer zeven miljoen mensen, herkenbaar aan een speciaal bord. Ken de dichtstbijzijnde bij huis, werk en school; je krijgt er geen toegewezen. Bij luchtalarm: meteen naar een schuilkelder, kelder, garage of metrostation. Neem eten en hygiënespullen mee.",
+    "bron": "https://www.mcf.se/en/advice-for-individuals/civil-defence-shelters-evacuation-and-warning-systems/good-to-know-about-civil-defence-shelters/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "3 tot 5 liter water per volwassene per dag, om te drinken, koken en voor hygiëne",
+    "water_status": "Officieel advies van MCF: voorraad voor minstens een week",
+    "advies_uren": 168,
+    "advies_bron": "https://www.mcf.se/en/advice-for-individuals/home-preparedness--prepping-for-at-least-a-week/basics-of-home-emergency-preparedness/"
+  }
+}

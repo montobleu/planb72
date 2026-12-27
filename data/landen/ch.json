@@ -1,0 +1,188 @@
+{
+  "code": "CH",
+  "naam": {
+    "nl": "Zwitserland",
+    "fr": "Suisse",
+    "de": "Schweiz",
+    "en": "Switzerland"
+  },
+  "talen": [
+    "de",
+    "fr",
+    "it",
+    "rm"
+  ],
+  "bbox": [
+    5.96,
+    45.82,
+    10.49,
+    47.81
+  ],
+  "centrum": [
+    8.23,
+    46.8
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer (alarmcentrale van de politie). Werkt ook met een buitenlandse simkaart of zonder beltegoed.",
+      "dringend": true,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "117",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "118",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "144",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "1414",
+      "wat": "Rega, reddingshelikopter",
+      "dringend": true,
+      "bron": "https://www.landespolizei.li/en/about-us/contact-person/rescue-and-relief-organizations"
+    },
+    {
+      "nummer": "145",
+      "wat": "Antigifcentrum (vergiftiging)",
+      "dringend": false,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "143",
+      "wat": "De Dargebotene Hand: gesprek bij psychische nood (20 tot 70 Rappen per gesprek)",
+      "dringend": false,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "nummer": "147",
+      "wat": "Hulplijn voor kinderen en jongeren (Pro Juventute)",
+      "dringend": false,
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Alertswiss",
+      "soort": "alarmering op de telefoon",
+      "wat": "Alarmen, waarschuwingen en instructies van de overheid via app en website, voor de plek waar je bent.",
+      "voorbereiden": "Installeer de app en kies je kantons als favoriet.",
+      "url": "https://www.alert.swiss/de/home.html",
+      "bron": "https://www.babs.admin.ch/de/alarmierung"
+    },
+    {
+      "naam": "Radio: SRG-zenders",
+      "soort": "radio en tv",
+      "wat": "Na een alarm verspreiden de SRG-zenders en veel privéradio's de instructies. Ontvangst via DAB+; de SRG zendt ook weer uit op FM, op dezelfde frequenties als vroeger (ongeveer 80% van de bevolking).",
+      "voorbereiden": "Houd een radio op batterijen met reservebatterijen klaar, liefst met FM en DAB+. De autoradio werkt ook zonder stroomnet. Noteer je FM-frequentie.",
+      "url": "https://www.srf.ch/news/schweiz/nicht-nur-digitales-radio-srf-sender-sind-wieder-auf-ukw-empfangbar",
+      "bron": "https://www.srf.ch/news/schweiz/nicht-nur-digitales-radio-srf-sender-sind-wieder-auf-ukw-empfangbar"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Algemeen alarm: op- en afgaande toon van 1 minuut, herhaald binnen 5 minuten: radio aan, instructies volgen, buren verwittigen. Wateralarm (12 lage tonen van 20 seconden, onder stuwdammen): meteen weg naar hoger gelegen terrein. Test op de eerste woensdag van februari.",
+      "voorbereiden": "Woon je onder een stuwdam, ken dan de vluchtweg naar boven.",
+      "url": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/",
+      "bron": "https://www.ch.ch/de/sicherheit-und-recht/gefahren-und-notfalle/"
+    },
+    {
+      "naam": "Noodontmoetingspunten",
+      "soort": "officiële website",
+      "wat": "Als de overheid ze opent, krijg je er informatie en kun je een noodoproep doen wanneer telefoon en internet niet werken.",
+      "voorbereiden": "Zoek vooraf het punt van je gemeente op (kaart op map.geo.admin.ch) en noteer het.",
+      "url": "https://www.babs.admin.ch/de/ntp",
+      "bron": "https://www.babs.admin.ch/de/ntp"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Zoek beschutting in een gebouw. Sluit buitendeuren en ramen en zet de ventilatie uit. Luister naar radio en tv en volg de instructies. Houd radio, dekens en jodiumtabletten klaar en neem de tabletten alleen op uitdrukkelijk bevel van de overheid.",
+    "bron": "https://www.alert.swiss/de/vorsorge/gefahren-kennen.html",
+    "uitbreidingszone_km": null,
+    "opmerking": "Rond elke kerncentrale liggen twee noodzones: zone 1 met een straal van 3 tot 5 km (snel beschermen, zo mogelijk vooraf evacueren) en zone 2 tot ongeveer 20 km. Binnen 50 km van de Zwitserse centrales liggen jodiumtabletten al in huizen, bedrijven en scholen; daarbuiten deelt het kanton ze binnen 12 uur na het bevel uit. Mühleberg is stilgelegd. De Franse centrale Bugey ligt op ongeveer 80 km van Genève.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein; CROCUS: campus van de EPFL (Wikipedia)",
+    "sites": [
+      {
+        "id": "beznau",
+        "naam": "Beznau",
+        "soort": "Kerncentrale",
+        "land": "CH",
+        "lat": 47.5521,
+        "lon": 8.228,
+        "schuilen_km": 20,
+        "jodium_km": 50,
+        "evacuatie_km": 5
+      },
+      {
+        "id": "gosgen",
+        "naam": "Gösgen",
+        "soort": "Kerncentrale",
+        "land": "CH",
+        "lat": 47.365,
+        "lon": 7.968,
+        "schuilen_km": 20,
+        "jodium_km": 50,
+        "evacuatie_km": 5
+      },
+      {
+        "id": "leibstadt",
+        "naam": "Leibstadt",
+        "soort": "Kerncentrale",
+        "land": "CH",
+        "lat": 47.6013,
+        "lon": 8.1828,
+        "schuilen_km": 20,
+        "jodium_km": 50,
+        "evacuatie_km": 5
+      },
+      {
+        "id": "lausanne",
+        "naam": "CROCUS (EPFL Lausanne)",
+        "soort": "Onderzoeksreactor",
+        "land": "CH",
+        "lat": 46.5203,
+        "lon": 6.5656,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "saint-vulbas",
+        "naam": "Bugey",
+        "soort": "Kerncentrale",
+        "land": "FR",
+        "lat": 45.7994,
+        "lon": 5.2673,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.babs.admin.ch/dam/de/sd-web/XVzFHrILlZlL/22-KKW-Unfall-GD-de.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Zwitserland heeft ongeveer 370'000 privé- en openbare schuilplaatsen, met in principe een plaats voor elke inwoner (1 per inwoner); plaatselijk zijn er tekorten. Je schuilplaats ligt meestal binnen 2 km van je huis, vaak in de kelder. De toewijzing wordt pas bekendgemaakt als de veiligheidssituatie dat vraagt; vraag het vooraf aan de civiele bescherming van je gemeente of kanton. Neem een radio mee en reken niet op plaats voor huisdieren.",
+    "bron": "https://www.babs.admin.ch/de/schutzraeume"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Kluger Rat (BWL): 9 liter water per persoon, genoeg om 3 dagen te drinken en te koken, plus eten voor ongeveer een week",
+    "water_status": "bevestigd door de Zwitserse overheid",
+    "advies_uren": 168,
+    "advies_bron": "https://www.bwl.admin.ch/de/kluger-rat-notvorrat"
+  }
+}

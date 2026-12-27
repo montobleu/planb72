@@ -1,0 +1,172 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général et pompiers",
+      "113": "Ambulance",
+      "110": "Police",
+      "116123": "Ligne de crise en cas de détresse psychique, jour et nuit",
+      "116111": "Ligne de confiance pour enfants et adolescents"
+    },
+    "kanalen": {
+      "Cell broadcast": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte sur tous les téléphones d’une zone. Pour un message orange de danger aérien, rejoignez l’abri ou un endroit sûr.",
+        "voorbereiden": "Activez les alertes d’urgence dans les réglages du téléphone."
+      },
+      "App 112 Latvija": {
+        "naam": "Application 112 Latvija",
+        "soort": "application",
+        "wat": "Alertes officielles et carte des abris ; aussi sur 112.lv.",
+        "voorbereiden": "Installez l’application et repérez les abris près de chez vous et du travail."
+      },
+      "Latvijas Radio en Latvijas Televīzija": {
+        "naam": "Latvijas Radio et Latvijas Televīzija",
+        "soort": "radio et télévision",
+        "wat": "L’audiovisuel public diffuse les informations des autorités, aussi sur lsm.lv.",
+        "voorbereiden": "Gardez une radio portable et notez la fréquence de Latvijas Radio chez vous."
+      },
+      "Alarmsirenes": {
+        "naam": "Sirènes d’alerte",
+        "soort": "signal",
+        "wat": "Si vous entendez les sirènes ou des haut-parleurs : allumez la télévision ou la radio et consultez lsm.lv.",
+        "voorbereiden": "Convenez en famille de ce que vous ferez quand la sirène retentit."
+      },
+      "VUGD (brandweer en redding)": {
+        "naam": "VUGD (incendie et secours)",
+        "soort": "site officiel",
+        "wat": "Explications officielles sur la mise à l’abri et les dangers sur vugd.gov.lv.",
+        "voorbereiden": "Lisez à l’avance les conseils de mise à l’abri."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez, fermez portes et fenêtres, coupez la ventilation et bouchez les fentes. Consommez des aliments et de l’eau emballés. Si vous avez été sous la pluie, douchez-vous. Ne ressortez que lorsque les services l’autorisent.",
+      "opmerking": "La Lettonie n’a pas de centrale nucléaire. La centrale à l’arrêt d’Ignalina (Lituanie) est tout près de la frontière ; Astravets (Biélorussie) à un peu plus de 100 km. Les services ne donnent pas de zones en km.",
+      "coordinaten_status": "d’après Wikipedia et OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale (stilgelegd)": "Centrale nucléaire (à l’arrêt)",
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "En cas de danger aérien : restez dans le bâtiment et rejoignez son abri. S’il n’y en a pas : un endroit avec au moins deux murs entre vous et l’extérieur (couloir, salle de bain sans fenêtre, cave). Dehors : allez à un abri public seulement s’il est sûr et à moins de 300 mètres ; sinon le bâtiment le plus proche, un fossé ou un tunnel. Les abris sont signalés par un panneau ; la carte est dans l’application 112 Latvija."
+    },
+    "voorraad": {
+      "water_bron": "Brochure « 72 heures » du ministère de la Défense : 3 litres d’eau par jour pour un adulte (4 litres par temps chaud)",
+      "water_status": "valeur officielle"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf und Feuerwehr",
+      "113": "Rettungsdienst",
+      "110": "Polizei",
+      "116123": "Krisentelefon bei seelischer Not, Tag und Nacht",
+      "116111": "Vertrauenstelefon für Kinder und Jugendliche"
+    },
+    "kanalen": {
+      "Cell broadcast": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Warnung auf alle Telefone in einem Gebiet. Bei einer orangen Meldung zu Luftgefahr in den Schutzraum oder an einen sicheren Ort gehen.",
+        "voorbereiden": "Aktivieren Sie die Notfallwarnungen in den Telefoneinstellungen."
+      },
+      "App 112 Latvija": {
+        "soort": "App",
+        "wat": "Amtliche Notfallmeldungen und eine Karte der Schutzräume; auch auf 112.lv.",
+        "voorbereiden": "Installieren Sie die App und suchen Sie Schutzräume bei Wohnung und Arbeit."
+      },
+      "Latvijas Radio en Latvijas Televīzija": {
+        "naam": "Latvijas Radio und Latvijas Televīzija",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk verbreitet die Informationen der Behörden, auch auf lsm.lv.",
+        "voorbereiden": "Halten Sie ein tragbares Radio bereit und notieren Sie die Frequenz von Latvijas Radio an Ihrem Ort."
+      },
+      "Alarmsirenes": {
+        "naam": "Warnsirenen",
+        "soort": "Signal",
+        "wat": "Bei Sirenen oder Lautsprecherdurchsagen: Fernsehen oder Radio einschalten und lsm.lv lesen.",
+        "voorbereiden": "Besprechen Sie in der Familie, was Sie bei Sirenenalarm tun."
+      },
+      "VUGD (brandweer en redding)": {
+        "naam": "VUGD (Feuerwehr und Rettung)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Hinweise zu Schutz und Gefahren auf vugd.gov.lv.",
+        "voorbereiden": "Lesen Sie die Schutzhinweise vorab."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie hinein, schließen Sie Fenster und Türen, schalten Sie die Lüftung aus und dichten Sie Ritzen ab. Nur abgepackte Lebensmittel und Wasser verwenden. Waren Sie im Regen: duschen. Erst wieder hinausgehen, wenn die Dienste es erlauben.",
+      "opmerking": "Lettland hat kein Kernkraftwerk. Das stillgelegte Kraftwerk Ignalina (Litauen) liegt nahe der Grenze; Astravets (Belarus) etwas über 100 km entfernt. Die Behörden nennen keine Zonen in km.",
+      "coordinaten_status": "aus Wikipedia und OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale (stilgelegd)": "Kernkraftwerk (stillgelegt)",
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei Luftgefahr: im Gebäude bleiben und dort den Schutzraum aufsuchen. Gibt es keinen: ein Platz mit mindestens zwei Wänden zwischen Ihnen und draußen (Flur, Bad ohne Fenster, Keller). Im Freien: nur dann zu einem öffentlichen Schutzraum, wenn er sicher und höchstens 300 Meter entfernt ist; sonst nächstes Gebäude, Graben oder Tunnel. Schutzräume haben ein Schild; die Karte steht in der App 112 Latvija."
+    },
+    "voorraad": {
+      "water_bron": "Broschüre „72 Stunden“ des Verteidigungsministeriums: 3 Liter Wasser pro Tag für Erwachsene (4 Liter bei Hitze)",
+      "water_status": "offizieller Wert"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number and fire service",
+      "113": "Ambulance",
+      "110": "Police",
+      "116123": "Crisis line for mental distress, day and night",
+      "116111": "Helpline for children and teenagers"
+    },
+    "kanalen": {
+      "Cell broadcast": {
+        "soort": "alerts on your phone",
+        "wat": "Alert to all phones in an area. On an orange air-threat message, go to the shelter or a safe place.",
+        "voorbereiden": "Turn on emergency alerts in your phone settings."
+      },
+      "App 112 Latvija": {
+        "naam": "112 Latvija app",
+        "soort": "app",
+        "wat": "Official emergency messages and a shelter map; also on 112.lv.",
+        "voorbereiden": "Install the app and find the shelters near home and work."
+      },
+      "Latvijas Radio en Latvijas Televīzija": {
+        "naam": "Latvijas Radio and Latvijas Televīzija",
+        "soort": "radio and TV",
+        "wat": "The public broadcaster passes on official information, also at lsm.lv.",
+        "voorbereiden": "Keep a portable radio and note the Latvijas Radio frequency where you live."
+      },
+      "Alarmsirenes": {
+        "naam": "Warning sirens",
+        "soort": "signal",
+        "wat": "If you hear sirens or loudspeakers: switch on TV or radio and check lsm.lv.",
+        "voorbereiden": "Agree with your household what you will do when the siren sounds."
+      },
+      "VUGD (brandweer en redding)": {
+        "naam": "VUGD (fire and rescue)",
+        "soort": "official website",
+        "wat": "Official guidance on sheltering and hazards at vugd.gov.lv.",
+        "voorbereiden": "Read the sheltering advice in advance."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Go indoors, close windows and doors, switch off ventilation and seal gaps. Use packaged food and water. If you were out in the rain, take a shower. Go out again only when the services allow it.",
+      "opmerking": "Latvia has no nuclear power plant. The shut-down Ignalina plant (Lithuania) is close to the border; Astravets (Belarus) is just over 100 km away. The services give no zones in km.",
+      "coordinaten_status": "from Wikipedia and OpenStreetMap (27-12-2026)",
+      "soorten": {
+        "Kerncentrale (stilgelegd)": "Nuclear power plant (shut down)",
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "In an air threat: stay in the building and go to its shelter. If there is none: a spot with at least two walls between you and outside (corridor, windowless bathroom, basement). Outdoors: go to a public shelter only if it is safe and within 300 metres; otherwise the nearest building, a ditch or a tunnel. Shelters carry a sign; the map is in the 112 Latvija app."
+    },
+    "voorraad": {
+      "water_bron": "Defence Ministry “72 hours” booklet: 3 litres of water per day for an adult (4 litres in hot weather)",
+      "water_status": "official value"
+    }
+  }
+}

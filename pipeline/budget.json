@@ -89,6 +89,873 @@
         "dierenarts": 1500000,
         "apotheken": 2400000
       }
+    },
+    "MC": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "LI": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "AD": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "FO": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "MT": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "CY": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "XK": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "ME": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "IS": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "MD": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "MK": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "AL": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "AM": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "AZ": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "EE": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "LV": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "LT": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "GE": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "BA": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "HR": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "SI": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "RS": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "TN": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "BG": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "IE": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "MA": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "HU": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "SK": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "DZ": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "BY": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "KZ": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "GR": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "DK": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "CH": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "RO": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "PT": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "TR": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "FI": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "SE": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "AT": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "NO": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "CZ": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "UA": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "ES": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "GB": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "PL": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "IT": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "SM": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "VA": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "GI": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
+    },
+    "RU": {
+      "bron": "geofabrik",
+      "plaats": "dichtstbij",
+      "lagen": {
+        "ziekenhuizen": 60000000,
+        "medisch": 60000000,
+        "politie": 60000000,
+        "brandweer": 60000000,
+        "apotheken": 60000000,
+        "aed": 60000000,
+        "drinkwater": 60000000,
+        "overheid": 60000000,
+        "dierenarts": 60000000,
+        "schuilplekken": 60000000,
+        "nucleair": 60000000
+      }
     }
   }
 }

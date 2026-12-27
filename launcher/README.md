@@ -14,14 +14,18 @@ met `--berichten-bewaren` vraagt, de berichten van het baken.
 Zet het startprogramma op de USB-stick naast de map met de site:
 
 ```
-USB-stick/
+PlanB72/
 ├── planb72/                      <- de site (met index.html)
-├── planb72-start-windows-amd64.exe
-├── planb72-start-mac-arm64
-└── planb72-start-linux-amd64
+├── programma/                    <- de startprogramma's voor alle systemen
+├── start-windows.bat
+├── start-mac.command
+├── start-linux.sh                <- ook Raspberry Pi en FreeBSD
+├── LEESMIJ.txt
+└── planb72-pakketten.json        <- je keuze van de website (optioneel)
 ```
 
-Dubbelklik op het bestand voor jouw systeem. PlanB72 opent in de browser. Sluit
+`./bundel.sh` maakt dit als `dist/planb72-computer.zip`. De startbestanden kiezen zelf het programma voor de
+processor. Dubbelklik op het bestand voor jouw systeem (Linux: `sh start-linux.sh`). PlanB72 opent in de browser. Sluit
 het venster (of druk op Ctrl+C) om te stoppen.
 
 De map met de site wordt gezocht in deze volgorde: `--map`, een map `planb72`
@@ -75,7 +79,8 @@ verbindingen, sta die toe voor het netwerk waarop je het baken gebruikt.
 
 Op de website (planb72.org/download/) kies je welke kaarten en gegevens je
 offline wilt hebben. De website maakt daarvan een manifest,
-`planb72-pakketten.json`. Geef dat aan het startprogramma:
+`planb72-pakketten.json`. Leg dat naast het startbestand: het programma haalt bij de start op wat nog
+ontbreekt. Of geef het zelf op:
 
 ```
 planb72-start --pakketten planb72-pakketten.json
@@ -85,8 +90,8 @@ Het startprogramma haalt de bestanden op naar `<site>/data/` (dezelfde map die
 het anders serveert, of `--map`), toont per bestand en in totaal hoeveel MB
 binnen is, en start daarna PlanB72 zoals gewoonlijk. Met `--alleen-ophalen`
 stopt het na het ophalen. Het gebruikte manifest komt in
-`<site>/data/pakketten.json`, zodat te zien is wat er lokaal staat (de app leest
-dat nog niet; zie `docs/downloaden.md`).
+`<site>/data/pakketten.json`, zodat te zien is wat er lokaal staat (zie
+`docs/downloaden.md`).
 
 - Bestanden die al bestaan met de juiste grootte (en sha256) worden overgeslagen.
 - Een download gaat eerst naar `<bestand>.deel`. Na Ctrl+C, een netwerkfout of
@@ -105,8 +110,9 @@ dat nog niet; zie `docs/downloaden.md`).
 ```
 
 Bouwt met `CGO_ENABLED=0 -trimpath -ldflags "-s -w"` naar `dist/` voor
-linux/amd64, linux/arm64 (Raspberry Pi), mac amd64/arm64 en windows
-amd64/arm64, en meldt de groottes. Testen: `go vet ./... && go test -race ./...`.
+linux amd64, arm64, arm (ARMv6, dus elke Raspberry Pi met een 32-bits systeem), 386 en riscv64, freebsd amd64,
+mac amd64/arm64 en windows amd64, 386 en arm64, en meldt de groottes. Uitgeprobeerd op een Mac; de andere
+zijn alleen gebouwd, nog niet op een echt toestel gestart. Testen: `go vet ./... && go test -race ./...`.
 `testdata/qr.json` is de gedeelde referentie met de QR-generator van de website
 (`site/src/lib/qr.ts`); bijwerken met `MAAK=1 node --test tests/nabij-qr-go.test.ts` in `site/`.
 

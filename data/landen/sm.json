@@ -1,0 +1,103 @@
+{
+  "code": "SM",
+  "naam": {
+    "nl": "San Marino",
+    "fr": "Saint-Marin",
+    "de": "San Marino",
+    "en": "San Marino"
+  },
+  "talen": [
+    "it"
+  ],
+  "bbox": [
+    12.4,
+    43.89,
+    12.52,
+    43.99
+  ],
+  "centrum": [
+    12.457,
+    43.94
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Noodnummer van de gezamenlijke meldkamer (politie)",
+      "dringend": true,
+      "bron": "https://gov.sm/pub1/GovSM/dam/jcr:400e13d4-5bb2-4f23-8776-826b5d5f1096/20260509%20CARTA%20SERVIZI%20POLIZIA%20CIVILE.pdf"
+    },
+    {
+      "nummer": "113",
+      "wat": "Politie, via de gezamenlijke meldkamer",
+      "dringend": true,
+      "bron": "https://gov.sm/pub1/GovSM/dam/jcr:400e13d4-5bb2-4f23-8776-826b5d5f1096/20260509%20CARTA%20SERVIZI%20POLIZIA%20CIVILE.pdf"
+    },
+    {
+      "nummer": "115",
+      "wat": "Brandweer, via de gezamenlijke meldkamer",
+      "dringend": true,
+      "bron": "https://gov.sm/pub1/GovSM/dam/jcr:400e13d4-5bb2-4f23-8776-826b5d5f1096/20260509%20CARTA%20SERVIZI%20POLIZIA%20CIVILE.pdf"
+    },
+    {
+      "nummer": "118",
+      "wat": "Ambulance en spoedgevallen van het ziekenhuis",
+      "dringend": true,
+      "bron": "https://gov.sm/pub1/GovSM/dam/jcr:3f035eb1-3ead-43ad-bbed-37d2aac34cc6/PIANO%20NEVE%202025_2026_web.pdf"
+    },
+    {
+      "nummer": "0549 888888",
+      "wat": "Gezamenlijke meldkamer, ook voor de civiele bescherming, dag en nacht",
+      "dringend": true,
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio San Marino",
+      "soort": "radio en tv",
+      "wat": "De publieke radio op FM 102.7 en FM 103.2 (Classic). De civiele bescherming informeert de bevolking via de lokale radio.",
+      "voorbereiden": "Stel je radio op batterijen nu al in op FM 102.7.",
+      "url": "https://www.sanmarinortv.sm/radio",
+      "bron": "https://gov.sm/pub1/GovSM/dam/jcr:3f035eb1-3ead-43ad-bbed-37d2aac34cc6/PIANO%20NEVE%202025_2026_web.pdf"
+    },
+    {
+      "naam": "Protezione Civile San Marino",
+      "soort": "officiële website",
+      "wat": "De civiele bescherming verspreidt weerwaarschuwingen en berichten over noodsituaties, ook via haar sociale media.",
+      "voorbereiden": "Noteer 0549 887088 voor vragen en 0549 888888 voor noodgevallen.",
+      "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    },
+    {
+      "naam": "Meldkamer 0549 888888",
+      "soort": "telefoon",
+      "wat": "Dag en nacht bereikbaar voor noodgevallen, ook voor de civiele bescherming.",
+      "voorbereiden": "Sla 0549 888888 op.",
+      "url": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+      "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Er is geen apart overheidsadvies bij een kernongeval gevonden. Volg de autoriteiten en de radio; ook de Italiaanse civiele bescherming en zenders geven informatie.",
+    "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Geen kerncentrale in San Marino en geen binnen 100 km. Daarom zijn er geen zones.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilplaatsen. Volg de instructies van de autoriteiten en de radio. Werkt bellen niet, ga dan als het kan naar de politie, de gendarmerie of het ziekenhuis.",
+    "bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen hoeveelheid van de overheid van San Marino gevonden. Zie Italië voor vergelijkbaar advies.",
+    "water_status": "niet bevestigd",
+    "advies_uren": null,
+    "advies_bron": "https://www.gov.sm/pub2/GovSM/dam/jcr:093f9ac5-00e0-48d2-907f-5d99d2dca654/Carta%20dei%20servizi_SPC_rev_DGFP_spc1.pdf"
+  }
+}

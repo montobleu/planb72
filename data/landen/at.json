@@ -1,0 +1,224 @@
+{
+  "code": "AT",
+  "naam": {
+    "nl": "Oostenrijk",
+    "fr": "Autriche",
+    "de": "Österreich",
+    "en": "Austria"
+  },
+  "talen": [
+    "de"
+  ],
+  "bbox": [
+    9.53,
+    46.37,
+    17.16,
+    49.02
+  ],
+  "centrum": [
+    14.14,
+    47.59
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer. Gratis, ook zonder pincode op een vergrendelde telefoon.",
+      "dringend": true,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "122",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "133",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "144",
+      "wat": "Ambulance (Rettung)",
+      "dringend": true,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "141",
+      "wat": "Dokter van wacht (Ärztenotdienst)",
+      "dringend": false,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "1450",
+      "wat": "Gezondheidslijn: medisch advies als het niet levensbedreigend is",
+      "dringend": false,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "01 406 43 43",
+      "wat": "Antigifcentrum, dag en nacht",
+      "dringend": false,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "142",
+      "wat": "Telefonseelsorge: iemand om mee te praten bij psychische nood",
+      "dringend": false,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    },
+    {
+      "nummer": "147",
+      "wat": "Noodlijn voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "AT-Alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwing van de overheid via cell broadcast naar elke geschikte mobiele telefoon in het getroffen gebied. Geen app of inschrijving nodig.",
+      "voorbereiden": "Controleer in de instellingen van je telefoon dat noodmeldingen aan staan.",
+      "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311",
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311"
+    },
+    {
+      "naam": "ORF: radio en tv",
+      "soort": "radio en tv",
+      "wat": "Instructies van de overheid komen via de ORF (radio, tv, orf.at). Hitradio Ö3 heeft dag en nacht een nieuwsredactie.",
+      "voorbereiden": "Houd een radio op batterijen klaar en noteer de frequentie van Ö3 bij jou.",
+      "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321",
+      "bron": "https://www.noe.gv.at/noe/Katastrophenschutz/Warn_und_Alarmsignale.html"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Warnung (3 minuten aanhoudende toon): radio of tv aanzetten. Alarm (1 minuut op- en afgaand): schuilen en ORF volgen. Entwarnung (1 minuut aanhoudend): gevaar voorbij. Test op de eerste zaterdag van oktober tussen 12 en 13 uur.",
+      "voorbereiden": "Drie keer 15 seconden is het signaal voor de brandweer, niet voor jou. Buiten Wenen klinkt elke zaterdag om 12 uur een proefsignaal.",
+      "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311",
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500311"
+    },
+    {
+      "naam": "notfallschutz.gv.at",
+      "soort": "officiële website",
+      "wat": "Officiële noodwebsite bij een radiologisch ongeval: maatregelen en telefoonnummers van informatiepunten. Ook teletekst ORF pagina 623.",
+      "voorbereiden": "Bewaar notfallschutz.gv.at als bladwijzer. Zonder internet: radio of tv van de ORF.",
+      "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500313",
+      "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/2/Seite.29500313"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Informeer je via de ORF en volg de overheid. Ga bij alarm meteen naar binnen, ver van de ramen, en blijf daar tot de eindmelding (meestal hoogstens 2 dagen). Sluit ramen en deuren en zet ventilatie en airco uit; kieren dichtplakken hoeft niet. Neem kaliumjodidetabletten pas als de overheid het zegt. Leidingwater is veilig; eet niets vers uit de tuin.",
+    "bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500321",
+    "uitbreidingszone_km": 100,
+    "opmerking": "Oostenrijk heeft geen kerncentrale; de enige kerninstallatie in gebruik is de kleine onderzoeksreactor in Wenen. Afstand tot de Oostenrijkse grens: Dukovany 30 km, Temelín en Bohunice 50 km, Krško 80 km, Mochovce en Beznau 100 km, Leibstadt 105 km. Evacuatie is in Oostenrijk niet nodig; in het ergste geval kunnen binnen blijven en jodiumtabletten nodig zijn tot 100 km van de centrale. Vanaf 40 jaar worden de tabletten afgeraden. Ze zijn te halen bij de apotheek en bij door de overheid aangewezen punten.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27), middelpunt van het terrein; Mochovce uit Wikipedia",
+    "sites": [
+      {
+        "id": "wien",
+        "naam": "Atominstitut Wien (TRIGA)",
+        "soort": "Onderzoeksreactor",
+        "land": "AT",
+        "lat": 48.1968,
+        "lon": 16.4127,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "dukovany",
+        "naam": "Dukovany",
+        "soort": "Kerncentrale",
+        "land": "CZ",
+        "lat": 49.084,
+        "lon": 16.1504,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "temelin",
+        "naam": "Temelín",
+        "soort": "Kerncentrale",
+        "land": "CZ",
+        "lat": 49.1797,
+        "lon": 14.3777,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "bohunice",
+        "naam": "Bohunice",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.4932,
+        "lon": 17.6758,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "mochovce",
+        "naam": "Mochovce",
+        "soort": "Kerncentrale",
+        "land": "SK",
+        "lat": 48.2639,
+        "lon": 18.4569,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "krsko",
+        "naam": "Krško",
+        "soort": "Kerncentrale",
+        "land": "SI",
+        "lat": 45.9382,
+        "lon": 15.5159,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "beznau",
+        "naam": "Beznau",
+        "soort": "Kerncentrale",
+        "land": "CH",
+        "lat": 47.5521,
+        "lon": 8.228,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "leibstadt",
+        "naam": "Leibstadt",
+        "soort": "Kerncentrale",
+        "land": "CH",
+        "lat": 47.6013,
+        "lon": 8.1828,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.bmluk.gv.at/dam/jcr:063c9f03-4ab3-41a5-b13a-a88f1ab97285/Gesamtstaatlicher_Notfallplan_Ereignisse_KKW_11062025-Homepage_.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Reken niet op een openbare schuilplaats: er is geen verplichting meer om schuilplaatsen te bouwen en de federale overheid publiceert geen overzicht. Schuil thuis of in het dichtstbijzijnde gebouw, zo ver mogelijk naar binnen en weg van de ramen.",
+    "bron": "https://www.parlament.gv.at/dokument/XXVIII/AB/285/imfname_1668491.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 2.5,
+    "water_bron": "oesterreich.gv.at: richtwaarde 2,5 liter water per persoon per dag; water en voedsel voor minstens 10 tot 14 dagen",
+    "water_status": "bevestigd door de Oostenrijkse overheid",
+    "advies_uren": 240,
+    "advies_bron": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329"
+  }
+}

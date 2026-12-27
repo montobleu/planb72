@@ -1,0 +1,113 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "15": "Pompiers et aide médicale urgente",
+      "19": "Police (en ville)",
+      "177": "Gendarmerie royale (hors des villes)",
+      "141": "Urgences médicales"
+    },
+    "kanalen": {
+      "SNRT radio en tv": {
+        "naam": "Radio et télévision SNRT",
+        "soort": "radio et télévision",
+        "wat": "Service public audiovisuel du Maroc.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre région."
+      },
+      "Maroc Météo": {
+        "soort": "site officiel",
+        "wat": "Alertes météo officielles (carte de vigilance) en cas de phénomènes dangereux.",
+        "voorbereiden": "Consultez la carte en cas de tempête, canicule ou fortes pluies, tant que vous avez une connexion."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Réacteur de recherche"
+      },
+      "kernboodschap": "Suivez les annonces officielles à la radio et à la télévision.",
+      "opmerking": "Le Maroc n'a pas de centrale nucléaire, mais un réacteur de recherche dans la Maâmora. Nous n'avons trouvé ni conseil officiel spécifique pour un accident nucléaire ni zones.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) ; centre de la forêt de la Maâmora, pas du réacteur"
+    },
+    "schuilen": {
+      "advies": "Nous n'avons pas trouvé d'information sur des abris publics. Suivez les annonces officielles à la radio et à la télévision."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Nous n'avons pas trouvé de conseil officiel sur les réserves."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "15": "Feuerwehr und schnelle medizinische Hilfe",
+      "19": "Polizei (in der Stadt)",
+      "177": "Königliche Gendarmerie (außerhalb der Städte)",
+      "141": "Medizinischer Notdienst"
+    },
+    "kanalen": {
+      "SNRT radio en tv": {
+        "naam": "SNRT Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentlich-rechtlicher Rundfunk Marokkos.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie Ihre Frequenz."
+      },
+      "Maroc Météo": {
+        "soort": "offizielle Website",
+        "wat": "Amtliche Wetterwarnungen (Warnkarte) bei gefährlichem Wetter.",
+        "voorbereiden": "Prüfen Sie die Karte bei Sturm, Hitze oder Starkregen, solange Sie Verbindung haben."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Forschungsreaktor"
+      },
+      "kernboodschap": "Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen.",
+      "opmerking": "Marokko hat kein Kernkraftwerk, aber einen Forschungsreaktor im Maâmora-Gebiet. Wir haben keinen eigenen Behördenrat für einen Kernunfall und keine Zonen gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026); Mitte des Maâmora-Waldes, nicht der Reaktor"
+    },
+    "schuilen": {
+      "advies": "Wir haben keine Angaben zu öffentlichen Schutzräumen gefunden. Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Wir haben keine amtliche Vorratsempfehlung gefunden."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "15": "Fire service and urgent medical help",
+      "19": "Police (in towns)",
+      "177": "Royal Gendarmerie (outside towns)",
+      "141": "Medical emergencies"
+    },
+    "kanalen": {
+      "SNRT radio en tv": {
+        "naam": "SNRT radio and TV",
+        "soort": "radio and TV",
+        "wat": "Public broadcaster of Morocco.",
+        "voorbereiden": "Keep a battery radio and write down your local frequency."
+      },
+      "Maroc Météo": {
+        "soort": "official website",
+        "wat": "Official weather warnings (vigilance map) for dangerous weather.",
+        "voorbereiden": "Check the map in storms, heat or heavy rain while you still have a connection."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Onderzoeksreactor": "Research reactor"
+      },
+      "kernboodschap": "Follow official announcements on radio and TV.",
+      "opmerking": "Morocco has no nuclear power plant, but a research reactor in the Maâmora area. We found no specific government advice for a nuclear accident and no zones.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026); centre of the Maâmora forest, not the reactor"
+    },
+    "schuilen": {
+      "advies": "We found no information on public shelters. Follow official announcements on radio and TV."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "We found no official advice on emergency supplies."
+    }
+  }
+}

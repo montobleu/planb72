@@ -1,0 +1,185 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d’urgence général pour toutes les urgences. Gratuit, fonctionne même sans carte SIM.",
+      "091": "Police nationale (Policía Nacional)",
+      "062": "Guardia Civil, jour et nuit",
+      "91 562 04 20": "Intoxication : service d’information toxicologique, 24 heures par jour",
+      "024": "Idées suicidaires : ligne gratuite, 24 heures par jour. En danger immédiat, le 112.",
+      "900 20 20 10": "Enfants et adolescents : ligne d’aide gratuite ANAR"
+    },
+    "kanalen": {
+      "ES-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte de la protection civile envoyée automatiquement à tous les mobiles de la zone touchée. Aucune inscription. Nécessite le réseau mobile.",
+        "voorbereiden": "Activez les alertes d’urgence et gardez le téléphone chargé.",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/",
+        "bron": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/"
+      },
+      "Radio": {
+        "soort": "radio et télévision",
+        "wat": "En cas d’urgence nucléaire, l’information officielle passe par les stations de radio. Écoutez attentivement et suivez les consignes.",
+        "voorbereiden": "Gardez une radio à piles et des piles de rechange. Sachez quelle station vous captez chez vous.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      },
+      "Protección Civil": {
+        "soort": "site officiel",
+        "wat": "Site de la protection civile nationale avec les alertes et des conseils par risque.",
+        "voorbereiden": "Préparez votre plan familial et notez sur papier le point de rencontre et les numéros.",
+        "url": "https://www.proteccioncivil.es",
+        "bron": "https://www.proteccioncivil.es"
+      },
+      "Luidsprekers bij kerncentrales": {
+        "naam": "Haut-parleurs près des centrales",
+        "soort": "signal",
+        "wat": "Dans un rayon de 10 km autour d’une centrale, des haut-parleurs annoncent aux habitants les mesures à prendre.",
+        "voorbereiden": "Si vous habitez à moins de 10 km : à l’annonce, rentrez et allumez la radio.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Écoutez la radio et suivez les autorités. Restez à l’intérieur : fermez portes, fenêtres et ouvertures, couvrez les fentes avec des linges humides, coupez ventilation et climatisation. Ne prenez l’iodure de potassium que si les services de santé le demandent. En cas d’évacuation : emportez documents et médicaments, coupez l’eau et le gaz.",
+      "opmerking": "Le plan national d’urgence nucléaire (PLABEN) fixe autour de chaque centrale la zone I, un cercle de 10 km pour les mesures urgentes (mise à l’abri, iode, évacuation), et la zone II de 10 à 30 km pour les mesures à plus long terme. Aucune centrale étrangère ne se trouve à moins de 100 km de la frontière. La centrale de Santa María de Garoña (Burgos) est à l’arrêt et ne figure pas dans la liste.",
+      "coordinaten_status": "d’après OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear",
+      "zones_bron": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-13061"
+    },
+    "schuilen": {
+      "advies": "Aucune information sur des abris publics en Espagne n’a été trouvée. On se met à l’abri chez soi ou dans un bâtiment fermé : portes et fenêtres closes, ventilation coupée, radio allumée. Si le téléphone ne marche pas, rendez-vous si possible à un poste de police, de la Guardia Civil ou des pompiers.",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+    },
+    "voorraad": {
+      "water_bron": "La protection civile demande un kit de 72 heures avec de l’eau en bouteille, sans quantité par personne",
+      "water_status": "quantité d’eau non précisée",
+      "advies_bron": "https://ficheros.proteccioncivil.es/unidadesFormativas/Plan_Familiar_Emergencias_Creacion_propia_UnidadPsicologiaDGPCYE.pdf"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf für alle Notfälle. Kostenlos, funktioniert auch ohne SIM-Karte.",
+      "091": "Nationalpolizei (Policía Nacional)",
+      "062": "Guardia Civil, Tag und Nacht",
+      "91 562 04 20": "Vergiftung: toxikologischer Informationsdienst, 24 Stunden am Tag",
+      "024": "Suizidgedanken: kostenlose Leitung, 24 Stunden am Tag. Bei akuter Gefahr 112.",
+      "900 20 20 10": "Kinder und Jugendliche: kostenloses Hilfstelefon ANAR"
+    },
+    "kanalen": {
+      "ES-Alert": {
+        "soort": "Warnung aufs Telefon",
+        "wat": "Warnung des Zivilschutzes, die automatisch an alle Handys im betroffenen Gebiet geht. Keine Anmeldung nötig. Nur mit Mobilfunkempfang.",
+        "voorbereiden": "Aktivieren Sie Notfallwarnungen und halten Sie das Handy geladen.",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/",
+        "bron": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/"
+      },
+      "Radio": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei einem nuklearen Notfall kommen die amtlichen Informationen über die Radiosender. Hören Sie genau zu und folgen Sie den Anweisungen.",
+        "voorbereiden": "Halten Sie ein Batterieradio und Ersatzbatterien bereit. Wissen Sie, welchen Sender Sie empfangen.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      },
+      "Protección Civil": {
+        "soort": "offizielle Website",
+        "wat": "Website des nationalen Zivilschutzes mit Warnungen und Rat je Risiko.",
+        "voorbereiden": "Erstellen Sie jetzt Ihren Familienplan und notieren Sie Treffpunkt und Nummern auf Papier.",
+        "url": "https://www.proteccioncivil.es",
+        "bron": "https://www.proteccioncivil.es"
+      },
+      "Luidsprekers bij kerncentrales": {
+        "naam": "Lautsprecher bei Kernkraftwerken",
+        "soort": "Signal",
+        "wat": "Im Umkreis von 10 km um ein Kernkraftwerk geben Lautsprecher den Anwohnern die Maßnahmen durch.",
+        "voorbereiden": "Wohnen Sie innerhalb von 10 km: Bei einer Durchsage hineingehen und Radio einschalten.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Hören Sie Radio und folgen Sie den Behörden. Bleiben Sie drinnen: Türen, Fenster und Öffnungen schließen, Ritzen mit feuchten Tüchern abdichten, Lüftung und Klimaanlage ausschalten. Kaliumiodid nur auf Anweisung der Gesundheitsbehörden einnehmen. Bei Evakuierung: Dokumente und Medikamente mitnehmen, Wasser und Gas abstellen.",
+      "opmerking": "Der nationale Nuklear-Notfallplan (PLABEN) legt um jedes Kernkraftwerk Zone I fest, einen Kreis von 10 km für dringende Maßnahmen (Aufenthalt im Haus, Jod, Evakuierung), und Zone II von 10 bis 30 km für längerfristige Maßnahmen. Kein ausländisches Kernkraftwerk liegt näher als 100 km an der Grenze. Das Kraftwerk Santa María de Garoña (Burgos) ist außer Betrieb und nicht aufgeführt.",
+      "coordinaten_status": "aus OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear",
+      "zones_bron": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-13061"
+    },
+    "schuilen": {
+      "advies": "Zu öffentlichen Schutzräumen in Spanien wurden keine Informationen gefunden. Schutz sucht man zu Hause oder in einem geschlossenen Gebäude: Türen und Fenster zu, Lüftung aus, Radio an. Geht das Telefon nicht, gehen Sie wenn möglich zu einer Wache von Polizei, Guardia Civil oder Feuerwehr.",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+    },
+    "voorraad": {
+      "water_bron": "Der Zivilschutz empfiehlt ein Notfallpaket für 72 Stunden mit Flaschenwasser, ohne Menge pro Person",
+      "water_status": "Wassermenge nicht genannt",
+      "advies_bron": "https://ficheros.proteccioncivil.es/unidadesFormativas/Plan_Familiar_Emergencias_Creacion_propia_UnidadPsicologiaDGPCYE.pdf"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number for all emergencies. Free, works even without a SIM card.",
+      "091": "National police (Policía Nacional)",
+      "062": "Guardia Civil, day and night",
+      "91 562 04 20": "Poisoning: toxicology information service, 24 hours a day",
+      "024": "Suicidal thoughts: free line, 24 hours a day. In immediate danger call 112.",
+      "900 20 20 10": "Children and teenagers: free ANAR helpline"
+    },
+    "kanalen": {
+      "ES-Alert": {
+        "soort": "phone alert",
+        "wat": "Civil protection warning sent automatically to all mobiles in the affected area. No sign-up. Needs mobile coverage.",
+        "voorbereiden": "Turn on emergency alerts and keep your phone charged.",
+        "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/",
+        "bron": "https://www.interior.gob.es/opencms/es/detalle/articulo/El-sistema-de-avisos-a-la-poblacion-ante-emergencias-estara-operativo-desde-manana-en-toda-Espana/"
+      },
+      "Radio": {
+        "soort": "radio and TV",
+        "wat": "In a nuclear emergency, official information is broadcast by radio stations. Listen carefully and follow instructions.",
+        "voorbereiden": "Keep a battery radio and spare batteries. Know which station you can receive.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      },
+      "Protección Civil": {
+        "soort": "official website",
+        "wat": "National civil protection website with warnings and advice for each risk.",
+        "voorbereiden": "Make your family plan now and write down the meeting point and numbers on paper.",
+        "url": "https://www.proteccioncivil.es",
+        "bron": "https://www.proteccioncivil.es"
+      },
+      "Luidsprekers bij kerncentrales": {
+        "naam": "Loudspeakers near nuclear plants",
+        "soort": "signal",
+        "wat": "Within 10 km of a nuclear plant, loudspeakers tell residents which measures to take.",
+        "voorbereiden": "If you live within 10 km: when you hear an announcement, go inside and turn on the radio.",
+        "url": null,
+        "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Listen to the radio and follow the authorities. Stay indoors: close doors, windows and openings, cover gaps with damp cloths, turn off ventilation and air conditioning. Take potassium iodide only when health authorities tell you. If evacuating: take documents and medicines and shut off water and gas.",
+      "opmerking": "The national nuclear emergency plan (PLABEN) sets zone I around each plant, a 10 km circle for urgent measures (sheltering, iodine, evacuation), and zone II from 10 to 30 km for longer-term measures. No foreign nuclear power plant is within 100 km of the border. The Santa María de Garoña plant (Burgos) is out of operation and is not listed.",
+      "coordinaten_status": "from OpenStreetMap (Nominatim, 2026-12-27)",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear",
+      "zones_bron": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-13061"
+    },
+    "schuilen": {
+      "advies": "No information on public shelters in Spain was found. Shelter at home or in a closed building: doors and windows shut, ventilation off, radio on. If calls fail, go to a police, Guardia Civil or fire station if you can.",
+      "bron": "https://www.proteccioncivil.es/coordinacion/gestion-de-riesgos/tecnologicos/riesgo-nuclear"
+    },
+    "voorraad": {
+      "water_bron": "Civil protection asks for a 72-hour kit with bottled water, without an amount per person",
+      "water_status": "water amount not stated",
+      "advies_bron": "https://ficheros.proteccioncivil.es/unidadesFormativas/Plan_Familiar_Emergencias_Creacion_propia_UnidadPsicologiaDGPCYE.pdf"
+    }
+  }
+}

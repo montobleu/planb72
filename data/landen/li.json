@@ -1,0 +1,135 @@
+{
+  "code": "LI",
+  "naam": {
+    "nl": "Liechtenstein",
+    "fr": "Liechtenstein",
+    "de": "Liechtenstein",
+    "en": "Liechtenstein"
+  },
+  "talen": [
+    "de"
+  ],
+  "bbox": [
+    9.47,
+    47.05,
+    9.64,
+    47.27
+  ],
+  "centrum": [
+    9.55,
+    47.16
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer",
+      "dringend": true,
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/rettungs--hilfsorganisationen/notrufnummern"
+    },
+    {
+      "nummer": "117",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/rettungs--hilfsorganisationen/notrufnummern"
+    },
+    {
+      "nummer": "118",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/rettungs--hilfsorganisationen/notrufnummern"
+    },
+    {
+      "nummer": "144",
+      "wat": "Ambulance (Rettung)",
+      "dringend": true,
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/rettungs--hilfsorganisationen/notrufnummern"
+    },
+    {
+      "nummer": "145",
+      "wat": "Vergiftiging: antigiflijn",
+      "dringend": false,
+      "bron": "https://www.integration.li/en/life/health"
+    },
+    {
+      "nummer": "230 30 30",
+      "wat": "Dokter van wacht",
+      "dringend": false,
+      "bron": "https://www.integration.li/en/life/health"
+    },
+    {
+      "nummer": "232 9000",
+      "wat": "Hotline van de overheid bij een noodsituatie, ook voor vermiste personen. Alleen actief als dat nodig is.",
+      "dringend": false,
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/rettungs--hilfsorganisationen/hotline"
+    },
+    {
+      "nummer": "143",
+      "wat": "De Dargebotene Hand: iemand om mee te praten bij psychische nood",
+      "dringend": false,
+      "bron": "https://www.integration.li/en/life/health"
+    },
+    {
+      "nummer": "147",
+      "wat": "Hulplijn voor kinderen en jongeren",
+      "dringend": false,
+      "bron": "https://www.integration.li/en/life/health"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Alertswiss",
+      "soort": "alarmering op de telefoon",
+      "wat": "App van de Zwitserse en Liechtensteinse overheid met alarmen, waarschuwingen en instructies voor je streek.",
+      "voorbereiden": "Installeer de app, zet pushberichten aan en kies je gemeente of Liechtenstein als favoriet.",
+      "url": "https://www.landespolizei.li/en/latest-news/alertswiss-app",
+      "bron": "https://www.landespolizei.li/en/latest-news/alertswiss-app"
+    },
+    {
+      "naam": "Radio SRF 1 en SRF 3",
+      "soort": "radio en tv",
+      "wat": "De eigen landszender is in 2025 gestopt. Instructies van de Liechtensteinse overheid komen nu dag en nacht via Radio SRF 1 en SRF 3.",
+      "voorbereiden": "Houd een radio met batterijen klaar. De autoradio kan ook.",
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/warnung-und-alarmierung/notfallradio",
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/warnung-und-alarmierung/notfallradio"
+    },
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Algemeen alarm: een regelmatig op- en afgaande toon. Zet de radio aan en volg de instructies. Jaarlijkse test op de eerste woensdag van februari, in 2027 op 3 februari van 13.30 tot 14.00 uur.",
+      "voorbereiden": "Waarschuw bij alarm ook je buren. Het Zwitserse wateralarm (12 lage tonen) geldt niet voor Liechtenstein.",
+      "url": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/warnung-und-alarmierung/sirenen",
+      "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/warnung-und-alarmierung/sirenen/sirenentest"
+    },
+    {
+      "naam": "Noodontmoetingspunt en landeskanaal",
+      "soort": "officiële website",
+      "wat": "In elke gemeente is er een Notfalltreffpunkt: daar krijg je bij een ramp informatie en hulp als de overheid het opent. Online en op tv: het landeskanaal (landeskanal.li).",
+      "voorbereiden": "Zoek vooraf op notfalltreffpunkt.li waar het punt van je gemeente is en noteer het.",
+      "url": "https://www.notfalltreffpunkt.li",
+      "bron": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-bevoelkerungsschutz/sicher-informiert-im-notfall_mai-2026.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga bij een kernongeval in een gebouw schuilen. Sluit deuren en ramen en zet de ventilatie uit. Luister naar Radio SRF 1 of SRF 3 en volg de instructies van de overheid. Houd radio, dekens en jodiumtabletten klaar en neem tabletten alleen als de overheid het zegt.",
+    "bron": "https://www.alert.swiss/de/vorsorge/gefahren-kennen.html",
+    "uitbreidingszone_km": null,
+    "opmerking": "Liechtenstein heeft geen kerncentrale en er ligt er geen binnen ongeveer 100 km; de Zwitserse centrales Leibstadt en Beznau liggen verder weg. Voor jodiumtabletten zorgt het Amt für Gesundheit, samen met het Amt für Bevölkerungsschutz en Zwitserland.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": "https://www.gesetze.li/konso/pdf/2010369000?version=1"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Er zijn ongeveer 13'000 schuilplaatsen, in gebouwen van gemeenten en land en in privékelders: genoeg voor ongeveer een derde van de inwoners. Er worden geen nieuwe gebouwd en niemand heeft vooraf een plaats toegewezen. Vraag vooraf bij je gemeente waar je terecht kunt en volg bij alarm de radio.",
+    "bron": "https://www.llv.li/de/landesverwaltung/amt-fuer-bevoelkerungsschutz/katastrophen-notlagen/schutzraeume"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Notfalltreffpunkt: minstens 9 liter water per persoon (voor 3-4 dagen); Kluger Rat: genoeg om 3 dagen te drinken en te koken. Voedsel en noodapotheek voor ongeveer een week.",
+    "water_status": "bevestigd door de Liechtensteinse overheid; dagwaarde afgeleid van de Zwitserse brochure",
+    "advies_uren": 168,
+    "advies_bron": "https://www.notfalltreffpunkt.li"
+  }
+}

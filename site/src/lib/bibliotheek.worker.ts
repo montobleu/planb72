@@ -1,4 +1,5 @@
 // Web Worker: leest de geopende ZIM-bestanden, zodat uitpakken en zoeken de pagina niet ophouden.
+import { alsBlob, type SchijfDeel } from './schijf.ts';
 import { BlobBron, normaliseer, Zim, ZimFout, type Ingang } from './zim.ts';
 import { leesDocumenten, type Document } from './bibliotheek.ts';
 
@@ -10,7 +11,7 @@ export type Treffer = { titel: string; pad: string; /** Titel van het artikel, a
 export type Inhoud = { pad: string; titel: string; mime: string; data: ArrayBuffer };
 
 export type Vragen = {
-  open: { v: { sleutel: string; delen: Blob[] }; a: Info };
+  open: { v: { sleutel: string; delen: (Blob | SchijfDeel)[] }; a: Info };
   sluit: { v: { sleutel: string }; a: null };
   zoek: { v: { sleutel: string; tekst: string; max: number }; a: Treffer[] | null };
   lees: { v: { sleutel: string; pad: string }; a: Inhoud | null };
@@ -23,8 +24,8 @@ type Geopend = { zim: Zim; info: Info };
 const open = new Map<string, Promise<Geopend>>();
 let laatsteZoek = 0;
 
-async function maak(delen: Blob[]): Promise<Geopend> {
-  const zim = await Zim.open(new BlobBron(delen));
+async function maak(delen: (Blob | SchijfDeel)[]): Promise<Geopend> {
+  const zim = await Zim.open(new BlobBron(delen.map(alsBlob)));
   const m = async (n: string) => (await zim.metadata(n).catch(() => null)) ?? '';
   const [titel, uitleg, taal, bron, maker, datum, licentie] = await Promise.all(['Title', 'Description', 'Language', 'Source', 'Creator', 'Date', 'License'].map(m));
   const hoofd = await zim.hoofdpagina().catch(() => null);

@@ -156,7 +156,7 @@ async function volgende() {
       // De vorige versie mag nu weg, en halve downloads van dit pakket ook.
       staten = await opToestel();
       await sluitBoek(taak.pakket);
-      for (const oud of staten) if (oud.pakket === taak.pakket && oud.id !== taak.id) await verwijder(oud.id).catch(() => {});
+      for (const oud of staten) if (oud.pakket === taak.pakket && oud.id !== taak.id && !oud.schijf) await verwijder(oud.id).catch(() => {});
       if (vanSchijf.delete(taak.pakket)) { /* de kopie op het toestel neemt het over */ }
       melding(t.klaar(taak.naam));
       break;
@@ -308,7 +308,7 @@ function teken() {
       details: [[grootte(s.bytes), datum ? t.versie(maand(datum)) : ''].filter(Boolean).join(' · ')],
       acties: [knop(t.openen, () => naar(s.pakket), 'knop hoofd', naam),
         ...(nieuwer ? [knop(t.bijwerken(maand(p.datum)), () => void plan(versieTaak(p, p)), 'knop', naam)] : []),
-        knop(t.verwijderen, () => void vraagVerwijder(s, naam), 'knop', naam)],
+        ...(s.schijf ? [] : [knop(t.verwijderen, () => void vraagVerwijder(s, naam), 'knop', naam)])],
     }));
   }
   $('bib-toestel').replaceChildren(...toestel);

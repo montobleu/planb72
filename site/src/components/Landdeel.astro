@@ -1,0 +1,10 @@
+---
+// Plaats voor landinfo in een pagina: België staat er al, een ander land komt er in de plaats.
+import LandBlok from './LandBlok.astro';
+import type { Taal } from '../i18n/talen';
+import type { Deel } from '../lib/landinfo';
+import { STANDAARD_LAND } from '../lib/data';
+interface Props { taal: Taal; deel: Deel; als?: 'div' | 'span' }
+const { taal, deel, als: Tag = 'div' } = Astro.props;
+---
+<Tag data-landdeel={deel}><LandBlok taal={taal} code={STANDAARD_LAND} deel={deel} /></Tag>

@@ -1,0 +1,195 @@
+{
+  "code": "UA",
+  "naam": {
+    "nl": "Oekraïne",
+    "fr": "Ukraine",
+    "de": "Ukraine",
+    "en": "Ukraine"
+  },
+  "talen": [
+    "uk"
+  ],
+  "bbox": [
+    22.14,
+    44.38,
+    40.23,
+    52.38
+  ],
+  "centrum": [
+    31.2,
+    49.0
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer; zonder mobiel bereik via wifi met de app 112 Ukraine",
+      "dringend": true,
+      "bron": "https://mvs.gov.ua/news/vmikai-bezpeku-pamiatka-pid-cas-vidkliucennia-energo-ta-vodopostacannia"
+    },
+    {
+      "nummer": "101",
+      "wat": "Brandweer en reddingsdienst",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/ukraine/getting-help"
+    },
+    {
+      "nummer": "102",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/ukraine/getting-help"
+    },
+    {
+      "nummer": "103",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/ukraine/getting-help"
+    },
+    {
+      "nummer": "7333",
+      "wat": "Lifeline Ukraine: bij zelfmoordgedachten of crisis, dag en nacht",
+      "dringend": false,
+      "bron": "https://lifelineukraine.com/"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Hulplijn voor kinderen (vanaf mobiel)",
+      "dringend": false,
+      "bron": "https://la-strada.org.ua/garyachi-liniyi"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "App Повітряна тривога (luchtalarm)",
+      "soort": "app",
+      "wat": "Meldt begin en einde van luchtalarm en andere alarmen voor je regio, ook als de telefoon op stil staat.",
+      "voorbereiden": "Installeer de app, sta meldingen toe en kies je regio. Geen registratie nodig.",
+      "url": "https://www.ukrainealarm.com/",
+      "bron": "https://www.ukrainealarm.com/"
+    },
+    {
+      "naam": "Sirenes: «Увага всім!»",
+      "soort": "signaal",
+      "wat": "Huilende sirenes of stoten van fabrieken en voertuigen betekenen “Aandacht allen!”. Zet radio of tv aan; de boodschap volgt meestal binnen 5 minuten. Bij luchtalarm: schuilen tot het sein veilig.",
+      "voorbereiden": "Weet waar je heen gaat en zet een tas klaar.",
+      "url": "https://vin.gov.ua/news/ostanni-novyny/51178-dii-naselennia-pid-chas-opovishchennia-syhnalu-uvaha-vsim-povitriana-tryvoha",
+      "bron": "https://vin.gov.ua/news/ostanni-novyny/51178-dii-naselennia-pid-chas-opovishchennia-syhnalu-uvaha-vsim-povitriana-tryvoha"
+    },
+    {
+      "naam": "Українське Радіо (publieke radio)",
+      "soort": "radio en tv",
+      "wat": "Blijft bruikbaar zonder stroom en mobiel net. In Kyiv op 105 FM; in elke regio een andere frequentie, soms ook op de middengolf.",
+      "voorbereiden": "Hou een radio op batterijen klaar en schrijf de frequentie van je regio erop.",
+      "url": "https://www.ukrinform.ua/rubric-regions/3666513-mkip-nadalo-spisok-onovlenih-radiocastot-dla-regioniv-ukraini.html",
+      "bron": "https://www.ukrinform.ua/rubric-regions/3666513-mkip-nadalo-spisok-onovlenih-radiocastot-dla-regioniv-ukraini.html"
+    },
+    {
+      "naam": "Dienst 112",
+      "soort": "telefoon",
+      "wat": "Voor hulp en advies, ook tijdens uitval van stroom en water.",
+      "voorbereiden": "Installeer de app 112 Ukraine voor als je alleen wifi hebt.",
+      "url": "https://mvs.gov.ua/news/vmikai-bezpeku-pamiatka-pid-cas-vidkliucennia-energo-ta-vodopostacannia",
+      "bron": "https://mvs.gov.ua/news/vmikai-bezpeku-pamiatka-pid-cas-vidkliucennia-energo-ta-vodopostacannia"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga schuilen, sluit ramen en deuren goed en lucht niet. Dek eten af en leg schoon water opzij. Blijf binnen tot de autoriteiten iets anders melden. Neem kaliumjodide alleen na een officiële oproep.",
+    "bron": "https://moz.gov.ua/uk/jodna-profilaktika-u-razi-radiacijnoi-avarii",
+    "uitbreidingszone_km": null,
+    "opmerking": "Vijf kerncentrales in het land (waaronder Tsjornobyl, stilgelegd) en een onderzoeksreactor in Kyiv. Kursk (Rusland) ligt op minder dan ongeveer 100 km van de grens. Het ministerie van Gezondheid noemt geen zones in km.",
+    "coordinaten_status": "uit Wikipedia en OpenStreetMap (27-12-2026)",
+    "sites": [
+      {
+        "id": "enerhodar",
+        "naam": "Zaporizja (Enerhodar)",
+        "soort": "Kerncentrale",
+        "land": "UA",
+        "lat": 47.5083,
+        "lon": 34.5844,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "varasj",
+        "naam": "Rivne (Varasj)",
+        "soort": "Kerncentrale",
+        "land": "UA",
+        "lat": 51.3278,
+        "lon": 25.8917,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "netisjyn",
+        "naam": "Chmelnytsky (Netisjyn)",
+        "soort": "Kerncentrale",
+        "land": "UA",
+        "lat": 50.3014,
+        "lon": 26.6497,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "joezjnooekrajinsk",
+        "naam": "Pivdennoukrajinsk (Zuid-Oekraïne)",
+        "soort": "Kerncentrale",
+        "land": "UA",
+        "lat": 47.8167,
+        "lon": 31.2167,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "tsjornobyl",
+        "naam": "Tsjornobyl",
+        "soort": "Kerncentrale (stilgelegd)",
+        "land": "UA",
+        "lat": 51.3892,
+        "lon": 30.0994,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "kyiv",
+        "naam": "Kyiv (onderzoeksreactor)",
+        "soort": "Onderzoeksreactor",
+        "land": "UA",
+        "lat": 50.3861,
+        "lon": 30.5358,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "koertsjatov",
+        "naam": "Kursk (Koertsjatov)",
+        "soort": "Kerncentrale",
+        "land": "RU",
+        "lat": 51.6764,
+        "lon": 35.6064,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://moz.gov.ua/uk/jodna-profilaktika-u-razi-radiacijnoi-avarii"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Bij luchtalarm: meteen naar de dichtstbijzijnde schuilplaats en blijven tot het sein veilig. Onderweg geen lift. Kan het niet: een ruimte zonder ramen, weg van buitenmuren, met minstens twee muren tussen jou en de straat. Buiten: ondergrondse doorgang of metrostation. Zoek nu de schuilplaatsen bij huis, werk en onderweg en onthoud de route.",
+    "bron": "https://armyinform.com.ua/2026/10/15/povitryana-tryvoga-zastala-vdoma-na-roboti-chy-na-vulyczi-yak-diyaty/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": 3,
+    "water_bron": "Ministerie van Binnenlandse Zaken: minstens 3 liter drinkwater en 11–12 liter ander water per persoon per dag; ДСНС-advies: voorraad voor minstens 72 uur",
+    "water_status": "officiële waarde",
+    "advies_uren": 72,
+    "advies_bron": "https://brada.gov.ua/dsns/pamiatky/dsns16/"
+  }
+}

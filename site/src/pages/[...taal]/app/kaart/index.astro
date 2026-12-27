@@ -126,21 +126,19 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   import * as maplibregl from 'maplibre-gl';
   // De worker als eigen bestand meeleveren; MapLibre zoekt hem anders naast een bestand dat niet bestaat.
   import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-  import { Protocol, PMTiles, FileSource } from 'pmtiles';
-  import { volgStraatniveau } from '../../../../lib/straatniveau';
-  import { overzicht, opToestel, kiesZichtbaar } from '../../../../lib/kaarten';
+  import { maakKaartbron, landenIn, NIVEAU_IDS } from '../../../../lib/kaartbron';
+  import { overzicht, opToestel, lokaleNamen } from '../../../../lib/kaarten';
   import { gekozenLanden } from '../../../../lib/landkeuze';
-  import { pakketLagen, smaakVan } from '../../../../lib/kaartstijl';
+  import { smaakVan } from '../../../../lib/kaartstijl';
   import { maakBeeldlagen, ankers, type Modus } from '../../../../lib/beeldlagen';
   import { SATELLIET } from '../../../../i18n/tools/satelliet';
   import type { FeatureCollection, Point } from 'geojson';
   import { LAGEN, SCHUIL_LABEL } from '../../../../lib/lagen';
   import { lees, bewaar, positie, afstandKm, richting, km } from '../../../../lib/app';
   import { getekendSchema, volgWijzigingen } from '../../../../lib/kleurschema';
-  import { klant, locale, paginaTaal, appPad, pakketTekst } from '../../../../i18n/klant';
+  import { klant, locale, paginaTaal, appPad } from '../../../../i18n/klant';
   const taal = paginaTaal();
   const tk = klant().kaart;
-  const naamVan = (p: { id: string; naam: string; omschrijving: string }) => pakketTekst(p)[0];
   const laagNaam = (l: (typeof LAGEN)[number]) => l.naam[taal];
 
   // De lagen van alle gekozen landen komen samen op één kaart.
@@ -150,42 +148,23 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   document.addEventListener('pb72-landen', () => location.reload());
   const status = document.getElementById('kaart-status')!;
   maplibregl.setWorkerUrl(workerUrl);
-  const protocol = new Protocol();
-  maplibregl.addProtocol('pmtiles', protocol.tile);
-
   const licht = getekendSchema() === 'light';
   // Een andere stijl vraagt een nieuwe kaart; herladen is eenvoudig en betrouwbaar.
   document.addEventListener('pb72-kleurschema', () => location.reload());
   volgWijzigingen();
-  // Basiskaart: stapel de kaartpakketten van grof naar fijn (Europa, de gekozen landen, regio's).
-  // Op het toestel bewaarde pakketten gaan voor; met verbinding vullen we aan van de server.
+  // Basiskaart: alle pakketten samen, eerst van het toestel en met verbinding aangevuld (lib/kaartbron.ts).
   const pakketten = await overzicht();
   const lokaal = await opToestel();
-  const zichtbaar = kiesZichtbaar(pakketten, lokaal, LANDEN);
-
-  const bronnen: Record<string, maplibregl.SourceSpecification> = {};
-  const basislagen: maplibregl.LayerSpecification[] = [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } }];
-  for (const p of zichtbaar) {
-    const bestand = lokaal.get(p.id);
-    let url = `pmtiles://${location.origin}${p.pad}`;
-    if (bestand instanceof File) {
-      const pm = new PMTiles(new FileSource(bestand));
-      protocol.add(pm);
-      url = `pmtiles://${bestand.name}`;
-    }
-    // bounds: tegels buiten het pakket worden niet gevraagd.
-    bronnen[p.id] = { type: 'vector', url, bounds: p.bbox, attribution: '© <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://protomaps.com">Protomaps</a>' };
-    basislagen.push(...pakketLagen(p.id, licht, taal));
-  }
-  if (zichtbaar.length === 0) status.textContent = tk.geenKaart;
-  else if (!navigator.onLine) document.getElementById('kaart-offline')!.textContent = tk.offline(zichtbaar.map(naamVan).join(', '));
+  const basis = maakKaartbron(pakketten, lokaal, licht, taal);
+  if (!basis.iets) status.textContent = tk.geenKaart;
+  else if (!navigator.onLine) document.getElementById('kaart-offline')!.textContent = tk.offline(lokaleNamen(basis.lokaal, LANDEN));
 
   const stijl: maplibregl.StyleSpecification = {
     version: 8,
     glyphs: `${location.origin}/kaart/fonts/{fontstack}/{range}.pbf`,
     sprite: `${location.origin}/kaart/sprites/${licht ? 'light' : 'dark'}`,
-    sources: bronnen,
-    layers: [...basislagen, ...ankers],
+    sources: basis.bronnen,
+    layers: [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } }, ...basis.lagen, ...ankers],
   };
 
   const bewaardBeeld = lees<{ c: [number, number]; z: number } | null>('kaartbeeld', null);
@@ -201,9 +180,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     fadeDuration: 0,
   });
   (window as any).__kaart = kaart; // handig bij het nakijken in de browserconsole
-  // Met verbinding: regio's op straatniveau (met straatnamen) laden zodra ze in beeld komen.
-  const aanwezig = new Set(zichtbaar.map((p) => p.id));
-  volgStraatniveau(kaart, { pakketten, aanwezig, licht, taal, gewijzigd: (id, erbij) => beeld.basisGewijzigd(id, erbij) });
+  const aanwezig = new Set(NIVEAU_IDS);
 
   // ---------- Satellietbeeld en hoogte (lib/beeldlagen.ts) ----------
   const ts = SATELLIET[taal];
@@ -319,15 +296,22 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     return metas.get(c)!;
   }
 
-  // Welke landen in beeld zijn. Ver uitgezoomd (heel Europa) blijven we bij de gekozen landen,
-  // anders zouden we de lagen van alle landen tegelijk ophalen.
+  // Welke landen in beeld zijn. Ver uitgezoomd blijven we bij de gekozen landen, anders zouden we de
+  // lagen van tientallen landen tegelijk ophalen.
   type Kader = [number, number, number, number];
-  const landenOp = (b: Kader) => Object.keys(kaders).filter((c) => {
-    const k = kaders[c].bbox;
-    return k[0] <= b[2] && k[2] >= b[0] && k[1] <= b[3] && k[3] >= b[1];
-  });
+  // De kaartpakketten volgen de landsgrens veel nauwer dan het kader van een land (Rusland, Noorwegen).
+  const landenOp = (b: Kader) => {
+    const uit = landenIn(pakketten, b);
+    return uit.length ? uit : Object.keys(kaders).filter((c) => {
+      const k = kaders[c].bbox;
+      return k[0] <= b[2] && k[2] >= b[0] && k[1] <= b[3] && k[3] >= b[1];
+    });
+  };
+  // Bij enkele gekozen landen staan hun lagen er altijd; bij veel landen (heel Europa) alleen het eigen land
+  // en wat in beeld komt. Alles tegelijk past niet in het geheugen van een telefoon.
+  const VAST = LANDEN.length <= 4 ? LANDEN : LANDEN.slice(0, 1);
   function landenInBeeld(): string[] {
-    if (kaart.getZoom() < 5) return [];
+    if (kaart.getZoom() < 7) return [];
     const b = kaart.getBounds();
     return landenOp([b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]);
   }
@@ -362,7 +346,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
 
   const landenPerLaag = new Map<string, string[]>();
   async function laad(id: string, extra: string[] = []) {
-    const landen = [...new Set([...LANDEN, ...extra])];
+    const landen = [...new Set([...VAST, ...extra])];
     const vorige = landenPerLaag.get(id);
     if (geladen.has(id) && vorige && landen.every((c) => vorige.includes(c))) return geladen.get(id)!;
     const opgehaald = await Promise.all(landen.map((c) => haalLand(id, c)));

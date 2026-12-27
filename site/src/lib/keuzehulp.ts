@@ -8,6 +8,7 @@ import { bewaar, lees, vraagBlijvendeOpslag } from './app';
 import { mb } from './kaarten';
 import { kiesLanden } from './landkeuze';
 import * as S from './selectie';
+import { opSchijf } from './schijf';
 import { klant } from '../i18n/klant';
 import { aanwezigheid, laadCatalogus, verouderd, verwijderBlok, verwijderOud, volledig, Wachtrij, zetTalen, type Aanwezig, type Oud } from './downloaden';
 
@@ -25,11 +26,22 @@ async function catalogusOnline(): Promise<S.Catalogus | null> {
   }
 }
 
+function bewaarAls(naam: string, inhoud: string, type: string) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([inhoud], { type }));
+  a.download = naam;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+}
+
 export async function startKeuzehulp(root: HTMLElement) {
   const modus = (root.dataset.modus ?? 'app') as Modus;
   const taal: Taal = isTaal(root.dataset.taal) ? root.dataset.taal : 'nl';
   const t = KEUZE[taal];
   const app = modus !== 'site';
+  /** Via het startprogramma: bestanden komen niet in de browser maar naast de site op schijf. */
+  const schijf = app && !!(await opSchijf());
+  const inApp = (b: S.Blok[]) => (app && !schijf ? S.voorBrowser(cat, b) : b);
   const $ = <T extends HTMLElement = HTMLElement>(id: string) => root.querySelector<T>(`#${id}`);
   const laden = $('kh-laden')!;
   const form = $<HTMLFormElement>('kh-form')!;
@@ -75,6 +87,10 @@ export async function startKeuzehulp(root: HTMLElement) {
   $('kh-europa-mb')!.textContent = eu7 ? mb(eu7.bytes) : '';
 
   const open = new Set<string>([keuze.eigen]);
+  /** Boven dit aantal landen staan de instellingen per land dicht: het eigen land blijft zichtbaar. */
+  const VEEL = 6;
+  let allesOpen = false;
+  const talenLijst = (l: string[]) => new Intl.ListFormat(taal).format(l.map((c) => new Intl.DisplayNames([taal], { type: 'language' }).of(c) ?? c));
   let resultaat: ReturnType<typeof siteResultaat> | null = null;
 
   function synchroniseer() {
@@ -83,6 +99,16 @@ export async function startKeuzehulp(root: HTMLElement) {
     const buren = cat.landen.find((l) => l.code === keuze.eigen)?.buren ?? [];
     $('kh-v-buren-uitleg')!.textContent = buren.length ? `${t.voorstellen.buren[1]} ${t.burenZijn(buren.map(landnaam).join(', '))}` : t.voorstellen.buren[1];
     $<HTMLInputElement>('kh-europa')!.checked = keuze.europa;
+    form.querySelectorAll<HTMLInputElement>('input[name="wiki"]').forEach((r) => (r.checked = r.value === keuze.wiki));
+    form.querySelectorAll<HTMLInputElement>('input[name="wikitaal"]').forEach((c) => (c.checked = keuze.wikiTalen.includes(c.value)));
+    root.querySelectorAll<HTMLElement>('[data-wiki-mb]').forEach((el) => {
+      const o = el.dataset.wikiMb as S.Omvang | 'geen';
+      el.textContent = o === 'geen' ? '' : mb(keuze.wikiTalen.reduce((s, l) => s + (S.wikiBlok(cat, l, o)?.bytes ?? 0), 0));
+    });
+    $('kh-wiki')!.hidden = !S.heeftWiki(cat);
+    $('kh-wiki-talen')!.hidden = keuze.wiki === 'geen';
+    const groot = keuze.wiki === 'geen' ? [] : keuze.wikiTalen.filter((l) => S.wikiBlok(cat, l, keuze.wiki as S.Omvang)?.extern);
+    $('kh-wiki-extern')!.textContent = app && !schijf && groot.length ? t.wikiExtern(talenLijst(groot)) : '';
     form.querySelectorAll<HTMLInputElement>('input[name="taal"]').forEach((c) => {
       c.checked = keuze.talen.includes(c.value);
       c.disabled = app && c.value === taal;
@@ -115,7 +141,7 @@ export async function startKeuzehulp(root: HTMLElement) {
         <summary><strong>${esc(landnaam(c))}</strong>${c === keuze.eigen ? ` <span class="klein">${esc(t.eigenLabel)}</span>` : ''}
           <span class="klein">${esc(opties)}</span> <span class="kh-mb">${mb(bytes)}</span></summary>
         <div>
-          <fieldset><legend>${esc(t.detailTitel)}</legend>${S.DETAILS.map(radio).join('')}</fieldset>
+          <fieldset><legend>${esc(t.detailTitel)}</legend>${S.DETAILS.filter((d) => d === 'overzicht' || d === l.detail || S.heeftDetail(cat, c, d)).map(radio).join('')}</fieldset>
           ${vink('lagen', t.lagenUitleg, blokBytes('lagen'))}
           ${heeft('routes') ? vink('routes', t.routesUitleg, blokBytes('routes')) : ''}
           ${heeft('satelliet') ? vink('satelliet', t.satellietUitleg, blokBytes('satelliet')) : ''}
@@ -127,21 +153,49 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   function toonLanden() {
     const houder = $('kh-landen')!;
-    const kies = keuze.voorstel === 'kies'
-      ? `<fieldset><legend>${esc(t.landenTitel)}</legend>${cat.landen.map((l) => `
+    const zoek = houder.querySelector<HTMLInputElement>('#kh-zoek')?.value ?? '';
+    const opNaam = (l: S.CatLand[]) => [...l].sort((a, b) => landnaam(a.code).localeCompare(landnaam(b.code), taal));
+    const vink = (l: S.CatLand) => `
           <div class="kh-optie">
             <input type="checkbox" id="kh-land-${l.code}" data-k="land" value="${l.code}"${keuze.landen.some((x) => x.code === l.code) ? ' checked' : ''}${l.code === keuze.eigen ? ' disabled' : ''}>
             <label for="kh-land-${l.code}">${esc(landnaam(l.code))}${l.code === keuze.eigen ? ` <span class="klein">${esc(t.eigenLabel)}</span>` : ''}</label>
-          </div>`).join('')}</fieldset>`
+          </div>`;
+    const kies = keuze.voorstel === 'kies'
+      ? `<fieldset><legend>${esc(t.landenTitel)}</legend>
+          <label for="kh-zoek" class="sr-only">${esc(t.zoekLand)}</label>
+          <input type="search" id="kh-zoek" placeholder="${esc(t.zoekLand)}" autocomplete="off" value="${esc(zoek)}">
+          <div class="kh-landlijst">${opNaam(cat.landen.filter((l) => !l.rand)).map(vink).join('')}
+            <h4 data-rand>${esc(t.randTitel)}</h4>${opNaam(cat.landen.filter((l) => l.rand)).map(vink).join('')}</div>
+          <p class="klein" id="kh-geen" role="status" hidden>${esc(t.geenLand)}</p></fieldset>`
       : '';
-    houder.innerHTML = kies + keuze.landen.map(landBlok).join('');
+    const [eerste, ...rest] = keuze.landen;
+    houder.innerHTML = kies + (keuze.landen.length <= VEEL
+      ? keuze.landen.map(landBlok).join('')
+      // Bij veel landen worden de instellingen pas getekend als iemand ze opent.
+      : `${landBlok(eerste)}<details class="kh-veel"${allesOpen ? ' open' : ''}><summary>${esc(t.perLand(rest.length))}</summary><div>${allesOpen ? rest.map(landBlok).join('') : ''}</div></details>`);
+    houder.querySelector<HTMLDetailsElement>('.kh-veel')?.addEventListener('toggle', (e) => {
+      const nu = (e.target as HTMLDetailsElement).open;
+      if (nu !== allesOpen) { allesOpen = nu; toonLanden(); }
+    });
+    const filter = () => {
+      const plat = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+      const q = plat(houder.querySelector<HTMLInputElement>('#kh-zoek')?.value.trim() ?? '');
+      let n = 0;
+      houder.querySelectorAll<HTMLElement>('.kh-landlijst .kh-optie').forEach((o) => { o.hidden = !plat(o.textContent ?? '').includes(q); if (!o.hidden) n++; });
+      const kop = houder.querySelector<HTMLElement>('[data-rand]');
+      if (kop) kop.hidden = !!q;
+      const geen = houder.querySelector<HTMLElement>('#kh-geen');
+      if (geen) geen.hidden = n > 0;
+    };
+    houder.querySelector('#kh-zoek')?.addEventListener('input', filter);
+    if (zoek) filter();
     houder.querySelectorAll<HTMLDetailsElement>('details[data-land]').forEach((d) =>
       d.addEventListener('toggle', () => (d.open ? open.add(d.dataset.land!) : open.delete(d.dataset.land!))));
   }
 
   // ---------- Samenvatting ----------
   function rekening() {
-    const blokken = S.blokkenVoor(cat, keuze);
+    const blokken = inApp(S.blokkenVoor(cat, keuze));
     const p = S.plan(blokken, volledig(aanwezig), cat);
     // Van een gedeeltelijk binnengehaald blok telt alleen wat nog ontbreekt.
     const te = p.toevoegen.reduce((s, b) => s + b.bytes - (aanwezig.get(b.id)?.bytes ?? 0), 0);
@@ -150,7 +204,7 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   function toonSamen() {
     const r = rekening();
-    const oordeel = S.beoordeel(app ? r.te : r.totaal, app ? opslag : { quota: undefined }, app ? S.leesVerbinding() : {});
+    const oordeel = S.beoordeel(app ? r.te : r.totaal, app && !schijf ? opslag : { quota: undefined }, app && !schijf ? S.leesVerbinding() : {});
     const regels: string[] = [];
     if (app) {
       regels.push(r.plan.toevoegen.length ? t.teDownloaden(mb(r.te), r.plan.toevoegen.length) : t.niets);
@@ -188,13 +242,18 @@ export async function startKeuzehulp(root: HTMLElement) {
     else if (k === 'detail') keuze = S.wijzigLand(keuze, el.dataset.land!, { detail: el.value as S.Detail });
     else if ((S.ONDERDELEN as readonly string[]).includes(k ?? '')) keuze = S.wijzigLand(keuze, el.dataset.land!, { [k!]: el.checked });
     else if (el.name === 'europa') keuze = { ...keuze, europa: el.checked };
-    else if (el.name === 'taal') {
+    else if (el.name === 'wiki') keuze = { ...keuze, wiki: el.value as S.Keuze['wiki'] };
+    else if (el.name === 'wikitaal') {
+      const talen = cat.talen.filter((x) => (x === el.value ? el.checked : keuze.wikiTalen.includes(x)));
+      if (!talen.length) { el.checked = true; return; }
+      keuze = { ...keuze, wikiTalen: talen };
+    } else if (el.name === 'taal') {
       const talen = el.checked ? [...keuze.talen, el.value] : keuze.talen.filter((x) => x !== el.value);
       if (!talen.length) { el.checked = true; return; }
       keuze = { ...keuze, talen: cat.talen.filter((x) => talen.includes(x)) };
     } else return;
     // "Alles" aanpassen is niet meer alles.
-    if (was === 'alles' && el.name !== 'voorstel' && el.name !== 'eigen') keuze = { ...keuze, voorstel: 'kies' };
+    if ((was === 'alles' || (was === 'europa' && k === 'detail')) && el.name !== 'voorstel' && el.name !== 'eigen') keuze = { ...keuze, voorstel: 'kies' };
     toonAlles();
   });
 
@@ -202,6 +261,7 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   // ---------- App: bewaren en downloaden ----------
   const melding = $('kh-melding')!;
+  if (schijf) $('kh-download')!.textContent = t.site.manifest;
   const pauze = $<HTMLButtonElement>('kh-pauze')!;
   let rij: Wachtrij | null = null;
   const voortgang = new Map<string, number>();
@@ -223,6 +283,15 @@ export async function startKeuzehulp(root: HTMLElement) {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const s = toonSamen();
+    if (schijf) {
+      await bewaarKeuze();
+      if (!s.plan.toevoegen.length) { melding.textContent = t.bewaard; return; }
+      bewaarAls('planb72-pakketten.json', JSON.stringify(S.maakManifest(cat, keuze), null, 2), 'application/json');
+      melding.textContent = t.opSchijf;
+      $('kh-toestel')!.hidden = false;
+      melding.scrollIntoView({ block: 'center' });
+      return;
+    }
     if (!s.oordeel.past) { $('kh-samen')!.querySelector<HTMLElement>('[data-w="te-weinig"]')?.scrollIntoView({ block: 'center' }); return; }
     if (s.plan.toevoegen.length && !navigator.onLine) { melding.textContent = t.geenVerbinding; $('kh-toestel')!.hidden = false; return; }
     const zwaar = s.oordeel.waarschuwingen.filter((w) => w === 'groot' || w === 'mobiel');
@@ -283,6 +352,7 @@ export async function startKeuzehulp(root: HTMLElement) {
   // ---------- App: wat staat er op dit toestel ----------
   function bloknaam(b: S.Blok, metLand = false) {
     const land = b.land && metLand ? `${landnaam(b.land)}: ` : '';
+    if (b.soort === 'naslag') return `${t.wikiTitel} (${TAALNAMEN[b.taal as Taal] ?? b.taal}): ${t.wiki[b.omvang!][0]}`;
     if (b.soort === 'inhoud') return TAALNAMEN[b.taal as Taal] ?? b.taal!;
     if (b.niveau === 'europa') return b.zak ? `${t.europaGroep}: ${detailNaam('overzicht')}` : t.europa;
     if (b.soort === 'lagen') return land + t.lagen;
@@ -303,7 +373,7 @@ export async function startKeuzehulp(root: HTMLElement) {
     else if (a) staat = t.delen(a.delen, a.van), label = 'onbevestigd';
     else staat = t.staat.mist, label = 'onbevestigd';
     const naam = bloknaam(b, metLand);
-    const knop = !b.kern && a && !bezig
+    const knop = !b.kern && a && !a.schijf && !bezig
       ? `<button type="button" class="knop gevaar" data-verwijder="${b.id}" aria-label="${esc(`${t.verwijderen}: ${bloknaam(b, true)}`)}">${esc(t.verwijderen)}</button>` : '';
     const balk = bezig || (inKeuze && rij?.staat === 'gepauzeerd' && rij.resterend.includes(b))
       ? `<progress max="1" value="${Math.min(1, (voortgang.get(b.id) ?? a?.bytes ?? 0) / (b.bytes || 1))}" data-blok="${b.id}" aria-label="${esc(bloknaam(b, true))}"></progress>` : '';
@@ -313,19 +383,23 @@ export async function startKeuzehulp(root: HTMLElement) {
 
   function toonToestel() {
     const sectie = $('kh-toestel')!;
-    const gewenst = S.blokkenVoor(cat, keuze);
+    const gewenst = inApp(S.blokkenVoor(cat, keuze));
     const ids = new Set(gewenst.map((b) => b.id));
     const extra = cat.blokken.filter((b) => !b.kern && aanwezig.has(b.id) && !ids.has(b.id));
     sectie.hidden = !bewaard && !rij && !aanwezig.size && !oud.length && !lees('keuze', null);
     const groepen: [string, S.Blok[]][] = [
       [t.europaGroep, gewenst.filter((b) => b.niveau === 'europa')],
       ...keuze.landen.map((l): [string, S.Blok[]] => [landnaam(l.code), gewenst.filter((b) => b.land === l.code)]),
+      [t.wikiTitel, gewenst.filter((b) => b.soort === 'naslag')],
       [t.talenGroep, gewenst.filter((b) => b.kern)],
     ];
     $('kh-blokken')!.innerHTML = groepen.filter(([, l]) => l.length).map(([titel, lijst]) => {
       const op = lijst.filter((b) => b.kern || volledig(aanwezig).has(b.id));
       const som = lijst.every((b) => b.kern) ? `${op.length}/${lijst.length}` : t.groep(op.length, lijst.length, mb(S.downloadBytes(lijst)));
-      return `<h3>${esc(titel)} <span class="kh-mb">${esc(som)}</span></h3>${lijst.map((b) => blokRij(b, true)).join('')}`;
+      const rijen = lijst.map((b) => blokRij(b, true)).join('');
+      // Bij veel landen per groep dicht, behalve waar nu iets binnenkomt.
+      if (keuze.landen.length > VEEL) return `<details class="kh-veel"${lijst.some((b) => rij?.huidigBlok?.id === b.id) ? ' open' : ''}><summary>${esc(titel)} <span class="kh-mb">${esc(som)}</span></summary>${rijen}</details>`;
+      return `<h3>${esc(titel)} <span class="kh-mb">${esc(som)}</span></h3>${rijen}`;
     }).join('');
     const bytesExtra = extra.reduce((s, b) => s + (aanwezig.get(b.id)?.bytes ?? 0), 0);
     $('kh-extra')!.innerHTML = extra.length
@@ -374,18 +448,11 @@ export async function startKeuzehulp(root: HTMLElement) {
   // ---------- Website: meenemen naar de app, of manifest voor het startprogramma ----------
   function toonResultaat() { resultaat = siteResultaat(root, cat, keuze, taal); }
   function verbindSite() {
-    const bewaarBestand = (naam: string, inhoud: string, type: string) => {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([inhoud], { type }));
-      a.download = naam;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
-    };
     $('kh-manifest')!.addEventListener('click', () => {
-      if (resultaat) bewaarBestand('planb72-pakketten.json', JSON.stringify(resultaat.manifest, null, 2), 'application/json');
+      if (resultaat) bewaarAls('planb72-pakketten.json', JSON.stringify(resultaat.manifest, null, 2), 'application/json');
     });
     $('kh-links-txt')!.addEventListener('click', () => {
-      if (resultaat) bewaarBestand('planb72-links.txt', resultaat.manifest.bestanden.map((f) => `${f.url}\t${f.pad}`).join('\n') + '\n', 'text/plain');
+      if (resultaat) bewaarAls('planb72-links.txt', resultaat.manifest.bestanden.map((f) => `${f.url}\t${f.pad}`).join('\n') + '\n', 'text/plain');
     });
     $('kh-kopieer')!.addEventListener('click', async () => {
       if (!resultaat) return;

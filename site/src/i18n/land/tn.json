@@ -1,0 +1,107 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "190": "Ambulance (SAMU)",
+      "198": "Protection civile : incendies et accidents de la route",
+      "197": "Police (en ville)",
+      "193": "Garde nationale (zones rurales)"
+    },
+    "kanalen": {
+      "Radio Tunisienne": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique tunisienne.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre région."
+      },
+      "Meteorologisch instituut (INM)": {
+        "naam": "Institut de la météorologie (INM)",
+        "soort": "site officiel",
+        "wat": "Alertes météo officielles (carte de vigilance) en cas de phénomènes dangereux.",
+        "voorbereiden": "Consultez la carte en cas de tempête, canicule ou fortes pluies, tant que vous avez une connexion."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Suivez les annonces officielles à la radio et à la télévision.",
+      "opmerking": "La Tunisie n'a pas de centrale nucléaire et nous n'avons trouvé aucune centrale étrangère à moins de 100 km.",
+      "coordinaten_status": "aucun site"
+    },
+    "schuilen": {
+      "advies": "Nous n'avons pas trouvé d'information sur des abris publics. Suivez les annonces officielles à la radio et à la télévision."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Nous n'avons pas trouvé de conseil officiel sur les réserves."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "190": "Rettungsdienst (SAMU)",
+      "198": "Zivilschutz: Brände und Verkehrsunfälle",
+      "197": "Polizei (in Städten)",
+      "193": "Nationalgarde (ländliche Gebiete)"
+    },
+    "kanalen": {
+      "Radio Tunisienne": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Radio Tunesiens.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie Ihre Frequenz."
+      },
+      "Meteorologisch instituut (INM)": {
+        "naam": "Meteorologisches Institut (INM)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Wetterwarnungen (Warnkarte) bei gefährlichem Wetter.",
+        "voorbereiden": "Prüfen Sie die Karte bei Sturm, Hitze oder Starkregen, solange Sie Verbindung haben."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen.",
+      "opmerking": "Tunesien hat kein Kernkraftwerk, und wir haben kein ausländisches Kraftwerk im Umkreis von 100 km gefunden.",
+      "coordinaten_status": "keine Standorte"
+    },
+    "schuilen": {
+      "advies": "Wir haben keine Angaben zu öffentlichen Schutzräumen gefunden. Verfolgen Sie die amtlichen Meldungen in Radio und Fernsehen."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Wir haben keine amtliche Vorratsempfehlung gefunden."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "190": "Ambulance (SAMU)",
+      "198": "Civil protection: fires and road accidents",
+      "197": "Police (in towns and cities)",
+      "193": "National Guard (rural areas)"
+    },
+    "kanalen": {
+      "Radio Tunisienne": {
+        "soort": "radio and TV",
+        "wat": "Tunisian public radio.",
+        "voorbereiden": "Keep a battery radio and write down your local frequency."
+      },
+      "Meteorologisch instituut (INM)": {
+        "naam": "Meteorology institute (INM)",
+        "soort": "official website",
+        "wat": "Official weather warnings (vigilance map) for dangerous weather.",
+        "voorbereiden": "Check the map in storms, heat or heavy rain while you still have a connection."
+      }
+    },
+    "nucleair": {
+      "soorten": {},
+      "kernboodschap": "Follow official announcements on radio and TV.",
+      "opmerking": "Tunisia has no nuclear power plant, and we found no foreign plant within 100 km.",
+      "coordinaten_status": "no sites"
+    },
+    "schuilen": {
+      "advies": "We found no information on public shelters. Follow official announcements on radio and TV."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "We found no official advice on emergency supplies."
+    }
+  }
+}

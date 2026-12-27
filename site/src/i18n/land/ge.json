@@ -1,0 +1,134 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, pompiers, secours et ambulance. Jour et nuit.",
+      "111": "Ligne enfance : signaler un abus, une négligence ou une violence envers un enfant",
+      "116 006": "Violence envers les femmes, violence domestique et sexuelle. Gratuit, jour et nuit.",
+      "1505": "Ligne d'information sur les services médicaux de l'État"
+    },
+    "kanalen": {
+      "Waarschuwing via je gsm": {
+        "naam": "Alerte sur le mobile",
+        "soort": "alerte sur le téléphone",
+        "wat": "Selon la loi, en cas de danger, les opérateurs mobiles transmettent alertes et consignes à la demande du service de gestion des urgences.",
+        "voorbereiden": "Gardez votre téléphone chargé et les alertes activées."
+      },
+      "Publieke omroep": {
+        "naam": "Radiodiffuseur public",
+        "soort": "radio et télévision",
+        "wat": "Le radiodiffuseur public doit diffuser les alertes en cas de danger, à la demande du service de gestion des urgences.",
+        "voorbereiden": "Gardez une radio à piles et cherchez dès maintenant la fréquence de la radio publique chez vous."
+      },
+      "Dienst voor noodbeheer": {
+        "naam": "Service de gestion des urgences",
+        "soort": "site officiel",
+        "wat": "Service officiel d'incendie, de secours et de protection de la population, au sein du ministère de l'Intérieur.",
+        "voorbereiden": "Enregistrez es.gov.ge dans vos favoris."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Suivez les alertes et les consignes des autorités via le radiodiffuseur public et votre téléphone.",
+      "opmerking": "La Géorgie n'a pas de centrale nucléaire. La centrale arménienne de Metsamor se trouve à environ 100 km de la frontière sud. Nous n'avons trouvé ni conseil officiel spécifique pour un accident nucléaire ni zones.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "La loi prévoit des abris : stations de métro, tunnels, bunkers, grottes et sous-sols adaptés des bâtiments. Nous n'avons pas trouvé de liste publique. Repérez dès maintenant une cave ou une station de métro près de chez vous."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Nous n'avons pas trouvé de conseil officiel sur les réserves."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Polizei, Feuerwehr, Rettung und Krankenwagen. Rund um die Uhr.",
+      "111": "Kinderhilfetelefon: Missbrauch, Vernachlässigung oder Gewalt gegen ein Kind melden",
+      "116 006": "Gewalt gegen Frauen, häusliche und sexuelle Gewalt. Kostenlos, rund um die Uhr.",
+      "1505": "Infoleitung zu staatlichen medizinischen Leistungen"
+    },
+    "kanalen": {
+      "Waarschuwing via je gsm": {
+        "naam": "Warnung aufs Handy",
+        "soort": "Warnung aufs Handy",
+        "wat": "Laut Gesetz leiten die Mobilfunkanbieter bei Gefahr auf Anforderung des Notfalldienstes Warnungen und Verhaltensregeln weiter.",
+        "voorbereiden": "Halten Sie Ihr Handy geladen und Warnungen eingeschaltet."
+      },
+      "Publieke omroep": {
+        "naam": "Öffentlicher Rundfunk",
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk muss bei Gefahr auf Anforderung des Notfalldienstes Warnungen senden.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und suchen Sie jetzt die Frequenz des öffentlichen Radios bei Ihnen."
+      },
+      "Dienst voor noodbeheer": {
+        "naam": "Notfalldienst (Katastrophenschutz)",
+        "soort": "offizielle Website",
+        "wat": "Amtlicher Dienst für Feuerwehr, Rettung und Bevölkerungsschutz beim Innenministerium.",
+        "voorbereiden": "Speichern Sie es.gov.ge als Lesezeichen."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Befolgen Sie die Warnungen und Verhaltensregeln der Behörden über den öffentlichen Rundfunk und Ihr Handy.",
+      "opmerking": "Georgien hat kein Kernkraftwerk. Das armenische Kraftwerk Metsamor liegt etwa 100 km von der Südgrenze entfernt. Wir haben keinen eigenen Behördenrat für einen Kernunfall und keine Zonen gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Das Gesetz sieht Schutzräume vor: U-Bahn-Anlagen, Tunnel, Bunker, Höhlen und geeignete Kellergeschosse. Eine öffentliche Liste haben wir nicht gefunden. Suchen Sie sich jetzt einen Keller oder eine U-Bahn-Station in der Nähe."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Wir haben keine amtliche Vorratsempfehlung gefunden."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Police, fire, rescue and ambulance. Day and night.",
+      "111": "Child helpline: report abuse, neglect or violence against a child",
+      "116 006": "Violence against women, domestic and sexual violence. Free, day and night.",
+      "1505": "Information line on state medical services"
+    },
+    "kanalen": {
+      "Waarschuwing via je gsm": {
+        "naam": "Mobile phone warning",
+        "soort": "phone alert",
+        "wat": "By law, in an emergency mobile operators pass on warnings and instructions at the request of the Emergency Management Service.",
+        "voorbereiden": "Keep your phone charged and alerts switched on."
+      },
+      "Publieke omroep": {
+        "naam": "Public Broadcaster",
+        "soort": "radio and TV",
+        "wat": "The Public Broadcaster must broadcast warnings in an emergency at the request of the Emergency Management Service.",
+        "voorbereiden": "Keep a battery radio and find the local frequency of public radio now."
+      },
+      "Dienst voor noodbeheer": {
+        "naam": "Emergency Management Service",
+        "soort": "official website",
+        "wat": "Official fire, rescue and civil protection service under the Ministry of Internal Affairs.",
+        "voorbereiden": "Bookmark es.gov.ge."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Follow the warnings and instructions of the authorities via the Public Broadcaster and your phone.",
+      "opmerking": "Georgia has no nuclear power plant. Armenia's Metsamor plant is about 100 km from the southern border. We found no specific government advice for a nuclear accident and no zones.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "The law provides for shelters: underground railway structures, tunnels, bunkers, caves and suitable lower floors of buildings. We found no public list. Choose a basement or metro station near you now."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "We found no official advice on emergency supplies."
+    }
+  }
+}

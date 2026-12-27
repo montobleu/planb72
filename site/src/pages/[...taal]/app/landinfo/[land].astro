@@ -1,0 +1,24 @@
+---
+// Landinfo van één land, in stukken die de pagina's zelf invoegen (lib/landinfo.ts). Geen pagina op zich:
+// niet in de zoekindex of de sitemap, wel in de offline kern van de app.
+import LandBlok from '../../../../components/LandBlok.astro';
+import { landcodes, landVoor, STANDAARD_LAND } from '../../../../lib/data';
+import { bronTitel } from '../../../../lib/register';
+import { DELEN } from '../../../../lib/landinfo';
+import { taalPaden, taalVan } from '../../../../i18n/talen';
+export const partial = true;
+export const getStaticPaths = () => taalPaden().flatMap((p) => landcodes.filter((c) => c !== STANDAARD_LAND).map((land) => ({ params: { ...p.params, land } })));
+const taal = taalVan(Astro.params);
+const code = Astro.params.land!;
+const l = landVoor(taal, code);
+const uniek = (urls: (string | null | undefined)[]) => [...new Set(urls.filter((u): u is string => !!u && /^https?:/.test(u)))];
+const bronnen: Record<string, string[]> = {
+  nummers: uniek(l.noodnummers.map((n) => n.bron)),
+  info: uniek(l.kanalen.map((k) => k.bron)),
+  nucleair: uniek([l.nucleair.bron, l.nucleair.zones_bron, l.nucleair.jodium_bron]),
+  schuilen: uniek([l.schuilen.bron, l.schuilen.netwerk_bron]),
+};
+---
+<title>{l.naam}</title><meta name="robots" content="noindex">
+{DELEN.map((deel) => <template data-deel={deel}><LandBlok taal={taal} code={code} deel={deel} /></template>)}
+{Object.entries(bronnen).map(([s, urls]) => <template data-deel={`bronnen-${s}`}>{urls.map((u) => <li><a href={u}>{bronTitel(u)}</a></li>)}</template>)}

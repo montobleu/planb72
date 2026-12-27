@@ -1,0 +1,137 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Tous les secours : ambulance, pompiers, police, gendarmerie, feux de forêt et catastrophes",
+      "114": "Centre antipoison national, jour et nuit",
+      "184": "SABİM : ligne d'information du ministère de la Santé",
+      "183": "Ligne d'aide sociale pour la famille, les femmes, les enfants et les personnes handicapées : violence, abus, soutien. Jour et nuit, gratuit. En danger de mort : 112."
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Son continu de 3 minutes : attaque aérienne possible, coupez gaz, électricité et eau. Son modulé de 3 minutes : attaque aérienne imminente, abritez-vous immédiatement. Son intermittent de 3 minutes : danger chimique, biologique ou radioactif. La fin d'alerte est annoncée par radio, télévision ou haut-parleurs.",
+        "voorbereiden": "Apprenez les trois signaux et choisissez dès maintenant un abri dans votre immeuble."
+      },
+      "TRT radio en tv": {
+        "naam": "Radio et télévision TRT",
+        "soort": "radio et télévision",
+        "wat": "Service public. Le type de danger et la fin du danger sont annoncés à la radio et à la télévision.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de TRT Radyo 1 chez vous."
+      },
+      "AFAD": {
+        "soort": "site officiel",
+        "wat": "Agence turque de gestion des catastrophes : annonces et conseils en cas de séisme, d'inondation et d'autres catastrophes.",
+        "voorbereiden": "Repérez à l'avance le point de rassemblement de votre quartier et convenez avec votre famille d'un lieu de rencontre."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale (in opstart)": "Centrale nucléaire (en démarrage)",
+        "Onderzoeksreactor": "Réacteur de recherche",
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Suivez les annonces à la télévision et à la radio. Entrez dans le bâtiment solide le plus proche, fermez portes et fenêtres, coupez la ventilation et la climatisation. Ne prenez des comprimés d'iode que si les autorités le demandent.",
+      "opmerking": "Nous n'avons pas trouvé de zones officielles en km. La centrale d'Akkuyu (Mersin) est en phase de démarrage ; selon la presse, la première électricité suivra en 2027. Istanbul abrite un petit réacteur de recherche. La centrale arménienne de Metsamor est tout près de la frontière est.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) ; Istanbul : centre approximatif du campus universitaire"
+    },
+    "schuilen": {
+      "advies": "L'AFAD mentionne des abris publics, mais nous n'avons trouvé ni liste ni carte. En cas d'alerte aérienne, rejoignez un abri, une cave, un passage souterrain ou une galerie solide. Emportez eau, nourriture, médicaments, radio et lampe et attendez l'annonce de la fin du danger. Après un séisme : rejoignez le point de rassemblement de votre quartier."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "L'AFAD demande assez d'eau potable pour chaque membre de la famille dans le sac d'urgence, sans nombre de litres."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Alle Notdienste: Rettung, Feuerwehr, Polizei, Gendarmerie, Waldbrand und Katastrophen",
+      "114": "Nationale Giftzentrale, rund um die Uhr",
+      "184": "SABİM: Infoleitung des Gesundheitsministeriums",
+      "183": "Soziales Hilfetelefon für Familie, Frauen, Kinder und Menschen mit Behinderung: Gewalt, Missbrauch, Unterstützung. Rund um die Uhr, kostenlos. Bei Lebensgefahr: 112."
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Dauerton 3 Minuten: Luftangriff möglich, Gas, Strom und Wasser abstellen. Auf- und abschwellender Ton 3 Minuten: Luftangriff droht, sofort Schutz suchen. Unterbrochener Ton 3 Minuten: chemische, biologische oder radioaktive Gefahr. Die Entwarnung kommt über Radio, Fernsehen oder Lautsprecher.",
+        "voorbereiden": "Lernen Sie die drei Signale und wählen Sie jetzt einen Schutzplatz in Ihrem Gebäude."
+      },
+      "TRT radio en tv": {
+        "naam": "TRT Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentlicher Rundfunk. Art der Gefahr und Entwarnung werden über Radio und Fernsehen gemeldet.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz von TRT Radyo 1 bei Ihnen."
+      },
+      "AFAD": {
+        "soort": "offizielle Website",
+        "wat": "Türkische Katastrophenschutzbehörde: Meldungen und Rat bei Erdbeben, Überschwemmungen und anderen Katastrophen.",
+        "voorbereiden": "Suchen Sie vorab den Sammelplatz in Ihrer Nähe und vereinbaren Sie mit der Familie einen Treffpunkt."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale (in opstart)": "Kernkraftwerk (in Inbetriebnahme)",
+        "Onderzoeksreactor": "Forschungsreaktor",
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Verfolgen Sie die Meldungen in Fernsehen und Radio. Gehen Sie ins nächste feste Gebäude, schließen Sie Türen und Fenster, schalten Sie Lüftung und Klimaanlage aus. Nehmen Sie Jodtabletten nur, wenn die Behörden es sagen.",
+      "opmerking": "Wir haben keine amtlichen Zonen in km gefunden. Das Kraftwerk Akkuyu (Mersin) ist in der Inbetriebnahme; laut Berichten folgt der erste Strom 2027. In Istanbul steht ein kleiner Forschungsreaktor. Das armenische Kraftwerk Metsamor liegt nahe der Ostgrenze.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026); Istanbul: ungefähre Mitte des Universitätscampus"
+    },
+    "schuilen": {
+      "advies": "AFAD spricht von öffentlichen Schutzräumen, doch wir haben keine Liste oder Karte gefunden. Bei Luftalarm in einen Schutzraum, Keller, eine Unterführung oder eine feste Passage gehen. Nehmen Sie Wasser, Essen, Medikamente, Radio und Taschenlampe mit und warten Sie auf die Entwarnung. Nach einem Erdbeben: zum Sammelplatz Ihres Viertels gehen."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "AFAD verlangt genug Trinkwasser für jedes Familienmitglied im Notfallrucksack, ohne Literangabe."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "All emergency services: ambulance, fire, police, gendarmerie, forest fire and disasters",
+      "114": "National poison information centre, day and night",
+      "184": "SABİM: Ministry of Health information line",
+      "183": "Social support line for families, women, children and people with disabilities: violence, abuse, support. Day and night, free. If life is in danger: 112."
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Steady tone for 3 minutes: air attack possible, turn off gas, electricity and water. Wavering tone for 3 minutes: air attack imminent, take shelter at once. Intermittent tone for 3 minutes: chemical, biological or radioactive danger. The all-clear comes by radio, TV or loudspeakers.",
+        "voorbereiden": "Learn the three signals and choose a shelter spot in your building now."
+      },
+      "TRT radio en tv": {
+        "naam": "TRT radio and TV",
+        "soort": "radio and TV",
+        "wat": "Public broadcaster. The type of danger and the all-clear are announced on radio and TV.",
+        "voorbereiden": "Keep a battery radio and note the local frequency of TRT Radyo 1."
+      },
+      "AFAD": {
+        "soort": "official website",
+        "wat": "Turkish disaster agency: notices and advice for earthquakes, floods and other disasters.",
+        "voorbereiden": "Find your local assembly point in advance and agree with your family where to meet."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale (in opstart)": "Nuclear power plant (commissioning)",
+        "Onderzoeksreactor": "Research reactor",
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Follow the announcements on TV and radio. Go into the nearest solid building, close doors and windows and switch off ventilation and air conditioning. Take iodine tablets only when the authorities say so.",
+      "opmerking": "We found no official zones in km. The Akkuyu plant (Mersin) is being commissioned; reports say first power follows in 2027. Istanbul has a small research reactor. Armenia's Metsamor plant is close to the eastern border.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026); Istanbul: approximate centre of the university campus"
+    },
+    "schuilen": {
+      "advies": "AFAD refers to public shelters, but we found no list or map. In an air raid alarm go to a shelter, a basement, an underpass or a solid arcade. Take water, food, medicines, radio and torch and wait until the all-clear is announced. After an earthquake: go to your neighbourhood assembly point."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "AFAD asks for enough drinking water for each family member in the emergency bag, without a number of litres."
+    }
+  }
+}

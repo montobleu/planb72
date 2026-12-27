@@ -13,5 +13,12 @@ export type BronStatus = {
 const ruw = Object.values(registerBestanden)[0] as unknown;
 export const register: Bron[] = Array.isArray(ruw) ? (ruw as Bron[]) : ((ruw as { bronnen?: Bron[] })?.bronnen ?? []);
 
+/** Titel van een bron: de naam uit het register, anders de domeinnaam. */
+export function bronTitel(url: string): string {
+  const r = register.find((b) => b.url === url);
+  if (r) return r.naam;
+  try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; }
+}
+
 const ruweStatus = Object.values(statusBestanden)[0] as any;
 export const status: Record<string, BronStatus> = ruweStatus?.bronnen ?? ruweStatus ?? {};

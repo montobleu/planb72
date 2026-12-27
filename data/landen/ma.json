@@ -1,0 +1,101 @@
+{
+  "code": "MA",
+  "naam": {
+    "nl": "Marokko",
+    "fr": "Maroc",
+    "de": "Marokko",
+    "en": "Morocco"
+  },
+  "talen": [
+    "ar"
+  ],
+  "bbox": [
+    -13.2,
+    27.6,
+    -0.99,
+    35.93
+  ],
+  "centrum": [
+    -6.5,
+    32.0
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "15",
+      "wat": "Brandweer en snelle medische hulp",
+      "dringend": true,
+      "bron": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/maroko/cestovani/health_care.html"
+    },
+    {
+      "nummer": "19",
+      "wat": "Politie (in de stad)",
+      "dringend": true,
+      "bron": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/maroko/cestovani/health_care.html"
+    },
+    {
+      "nummer": "177",
+      "wat": "Koninklijke gendarmerie (buiten de stad)",
+      "dringend": true,
+      "bron": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/maroko/cestovani/health_care.html"
+    },
+    {
+      "nummer": "141",
+      "wat": "Medische noodhulp",
+      "dringend": true,
+      "bron": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/maroko/cestovani/health_care.html"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "SNRT radio en tv",
+      "soort": "radio en tv",
+      "wat": "Publieke omroep van Marokko.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie bij jou.",
+      "url": "https://www.snrt.ma/fr",
+      "bron": "https://www.snrt.ma/fr"
+    },
+    {
+      "naam": "Maroc Météo",
+      "soort": "officiële website",
+      "wat": "Officiële weerwaarschuwingen (vigilantiekaart) bij gevaarlijk weer.",
+      "voorbereiden": "Bekijk de kaart bij storm, hitte of zware regen, zolang je verbinding hebt.",
+      "url": "https://www.marocmeteo.ma/",
+      "bron": "https://www.marocmeteo.ma/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de officiële berichten via radio en tv.",
+    "bron": "https://www.snrt.ma/fr",
+    "uitbreidingszone_km": null,
+    "opmerking": "Marokko heeft geen kerncentrale, wel een onderzoeksreactor in het Maâmora-gebied. We vonden geen apart overheidsadvies voor een kernongeval en geen zones.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026); middelpunt van het Maâmora-bos, niet van de reactor",
+    "sites": [
+      {
+        "id": "maâmora",
+        "naam": "Maâmora (TRIGA)",
+        "soort": "Onderzoeksreactor",
+        "land": "MA",
+        "lat": 34.1801,
+        "lon": -6.576,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://lanouvelletribune.info/2026/08/cooperation-nucleaire-le-maroc-a-mene-18-missions-dexperts-avec-laiea-en-2025/"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "We vonden geen informatie over openbare schuilplaatsen. Volg de officiële berichten via radio en tv.",
+    "bron": "https://www.snrt.ma/fr"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "We vonden geen officieel voorraadadvies.",
+    "advies_uren": null,
+    "advies_bron": "https://www.snrt.ma/fr"
+  }
+}

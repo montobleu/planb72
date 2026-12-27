@@ -1,0 +1,123 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ambulance, pompiers, police, secours à terre et en mer",
+      "114": "Police, non urgent",
+      "1870": "Médecin en dehors des heures de bureau",
+      "116 111": "Barnabati : ligne pour les enfants et les jeunes, tous les jours de 20 h à 24 h"
+    },
+    "kanalen": {
+      "KVF Útvarp (FM)": {
+        "soort": "radio et télévision",
+        "wat": "La radiotélévision publique Kringvarp Føroya diffuse en cas de crise les messages des autorités en FM, à la télévision et en ligne.",
+        "voorbereiden": "Gardez une radio FM à piles, à manivelle ou solaire, ou utilisez l'autoradio."
+      },
+      "KVF online": {
+        "naam": "KVF en ligne",
+        "soort": "site officiel",
+        "wat": "Site et réseaux sociaux de la radiotélévision, utilisés aussi par les autorités.",
+        "voorbereiden": "Ajoutez kvf.fo à vos favoris."
+      },
+      "Vørn: advies voor huishoudens": {
+        "naam": "Vørn : conseils aux foyers",
+        "soort": "site officiel",
+        "wat": "Conseils officiels pour tenir 3 jours, avec une liste de contrôle (en féroïen).",
+        "voorbereiden": "Imprimez le dépliant et gardez-le chez vous."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Suivez les messages des autorités via Kringvarp Føroya (radio, télévision, site).",
+      "opmerking": "Il n'y a pas de centrale nucléaire sur les îles ni à proximité. Les comprimés d'iode ne font pas partie des conseils aux foyers : la pharmacie publique peut en produire et les distribuer rapidement en cas de besoin.",
+      "coordinaten_status": "aucun site",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Soyez prêt à tenir 3 jours chez vous. Si le chauffage tombe en panne, restez le plus possible ensemble dans une seule pièce et utilisez couvertures, matelas et vêtements chauds. Les conseils ne mentionnent pas d'abris publics."
+    },
+    "voorraad": {
+      "water_bron": "9 litres d'eau par personne pour 3 jours",
+      "water_status": "Conseil officiel : tenir 3 jours"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Rettungsdienst, Feuerwehr, Polizei, Rettung an Land und auf See",
+      "114": "Polizei, nicht dringend",
+      "1870": "Arzt außerhalb der Sprechzeiten",
+      "116 111": "Barnabati: Hilfetelefon für Kinder und Jugendliche, täglich von 20 bis 24 Uhr"
+    },
+    "kanalen": {
+      "KVF Útvarp (FM)": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Der öffentliche Rundfunk Kringvarp Føroya sendet in der Krise die Meldungen der Behörden auf UKW, im Fernsehen und online.",
+        "voorbereiden": "Halten Sie ein UKW-Radio mit Batterien, Kurbel oder Solar bereit, oder nutzen Sie das Autoradio."
+      },
+      "KVF online": {
+        "soort": "offizielle Website",
+        "wat": "Website und soziale Medien des Senders, über die auch die Behörden informieren.",
+        "voorbereiden": "Speichern Sie kvf.fo als Lesezeichen."
+      },
+      "Vørn: advies voor huishoudens": {
+        "naam": "Vørn: Rat für Haushalte",
+        "soort": "offizielle Website",
+        "wat": "Amtlicher Rat, um 3 Tage zurechtzukommen, mit Checkliste (auf Färöisch).",
+        "voorbereiden": "Drucken Sie das Faltblatt aus und bewahren Sie es zu Hause auf."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Verfolgen Sie die Meldungen der Behörden über Kringvarp Føroya (Radio, Fernsehen, Website).",
+      "opmerking": "Auf oder bei den Inseln gibt es keine Kernkraftwerke. Jodtabletten gehören nicht zur Haushaltsempfehlung: Die staatliche Apotheke kann sie bei Bedarf rasch herstellen und verteilen.",
+      "coordinaten_status": "keine Standorte",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Stellen Sie sich darauf ein, zu Hause 3 Tage durchzuhalten. Fällt die Heizung aus, bleiben Sie möglichst gemeinsam in einem Raum und nutzen Sie Decken, Matratzen und warme Kleidung. Öffentliche Schutzräume nennt die Empfehlung nicht."
+    },
+    "voorraad": {
+      "water_bron": "9 Liter Wasser pro Person für 3 Tage",
+      "water_status": "Amtlicher Rat: 3 Tage selbst zurechtkommen"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ambulance, fire, police, search and rescue on land and at sea",
+      "114": "Police, non-urgent",
+      "1870": "Out-of-hours doctor",
+      "116 111": "Barnabati: helpline for children and young people, every day from 20 to 24 hours"
+    },
+    "kanalen": {
+      "KVF Útvarp (FM)": {
+        "soort": "radio and TV",
+        "wat": "In a crisis the public broadcaster Kringvarp Føroya carries the authorities' messages on FM, TV and online.",
+        "voorbereiden": "Keep a battery, wind-up or solar FM radio, or use the car radio."
+      },
+      "KVF online": {
+        "soort": "official website",
+        "wat": "The broadcaster's website and social media, also used by the authorities.",
+        "voorbereiden": "Bookmark kvf.fo."
+      },
+      "Vørn: advies voor huishoudens": {
+        "naam": "Vørn: household advice",
+        "soort": "official website",
+        "wat": "Official advice for managing for 3 days, with a checklist (in Faroese).",
+        "voorbereiden": "Print the leaflet and keep it at home."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Follow the authorities' messages through Kringvarp Føroya (radio, TV, website).",
+      "opmerking": "There are no nuclear power plants on or near the islands. Iodine tablets are not part of the household advice: the public pharmacy can produce and distribute them quickly if needed.",
+      "coordinaten_status": "no sites",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Be ready to manage at home for 3 days. If heating fails, stay together in one room as much as possible and use blankets, mattresses and warm clothes. The advice mentions no public shelters."
+    },
+    "voorraad": {
+      "water_bron": "9 litres of water per person for 3 days",
+      "water_status": "Official advice: manage for 3 days"
+    }
+  }
+}

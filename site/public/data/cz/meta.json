@@ -1,0 +1,12 @@
+{
+  "land": "CZ",
+  "lagen": {
+    "nucleair": {
+      "naam": "Nucleaire sites en zones",
+      "aantal": 6,
+      "zones": 4,
+      "bytes": 6993,
+      "bron": "data/landen/cz.json"
+    }
+  }
+}

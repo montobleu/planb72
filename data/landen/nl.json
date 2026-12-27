@@ -80,7 +80,7 @@
     "bron": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/straling/hoe-kan-ik-mezelf-beschermen-bij-een-kernongeval",
     "jodium_bron": "https://www.rijksoverheid.nl/onderwerpen/straling/jodiumtabletten",
     "uitbreidingszone_km": 100,
-    "opmerking": "De zones zijn de preparatiezones uit het Landelijk Crisisplan Straling (2021): gebieden waar de overheid maatregelen vooraf voorbereidt. Evacuatie: rond Borssele en Doel tot 10 km, de binnenste 5 km eerst. Schuilen: het gebied waar mensen binnen blijven. jodium_km is de zone voor jodiumtabletten voor volwassenen van 18 tot en met 40 jaar. De uitbreidingszone van 100 km rond kerncentrales is de zone voor jodiumtabletten voor kinderen tot 18 jaar en zwangere vrouwen. Rond Petten (3 km) en Delft (0,5 km) staat die zone als eigen uitbreidingszone. Rond Tihange geldt in Nederland alleen die zone van 100 km. Bij een echt ongeval kan het gebied kleiner of groter zijn. Kerncentrale Emsland is sinds 15 april 2023 buiten bedrijf. Volgens de Rijksoverheid zijn daardoor in een aantal regio's geen jodiumtabletten meer nodig. Voor Urenco, COVRA, Lingen en Gronau noemt het plan geen zones.",
+    "opmerking": "De zones zijn de preparatiezones uit het Landelijk Crisisplan Straling (2021): gebieden waar de overheid maatregelen vooraf voorbereidt. Evacuatie: rond Borssele en Doel tot 10 km, de binnenste 5 km eerst. Schuilen: het gebied waar mensen binnen blijven. De afstand bij jodium is de zone voor jodiumtabletten voor volwassenen van 18 tot en met 40 jaar. De uitbreidingszone van 100 km rond kerncentrales is de zone voor jodiumtabletten voor kinderen tot 18 jaar en zwangere vrouwen. Rond Petten (3 km) en Delft (0,5 km) is die zone kleiner: de afstand tussen haakjes. Rond Tihange geldt in Nederland alleen die zone van 100 km. Bij een echt ongeval kan het gebied kleiner of groter zijn. Kerncentrale Emsland is sinds 15 april 2023 buiten bedrijf. Volgens de Rijksoverheid zijn daardoor in een aantal regio's geen jodiumtabletten meer nodig. Voor Urenco, COVRA, Lingen en Gronau noemt het plan geen zones.",
     "coordinaten_status": "uit OpenStreetMap (Nominatim en Overpass, 17-11-2026): middelpunt van het terrein of gebouw van de installatie",
     "sites": [
       { "id": "borssele", "naam": "Borssele", "soort": "Kerncentrale", "land": "NL", "lat": 51.4314, "lon": 3.7200, "schuilen_km": 20, "jodium_km": 20, "evacuatie_km": 10 },
@@ -105,7 +105,7 @@
   },
   "voorraad": {
     "water_liter_pp_per_dag": 3,
-    "water_bron": "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen",
+    "water_bron": "Denk vooruit (Rijksoverheid): pagina over het samenstellen van een noodpakket",
     "water_status": "bevestigd op denkvooruit.nl: 3 liter per persoon per dag; de pagina noemt geen aantal dagen voor water",
     "advies_uren": 72,
     "advies_bron": "https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen"

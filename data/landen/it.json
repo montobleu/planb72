@@ -1,0 +1,138 @@
+{
+  "code": "IT",
+  "naam": {
+    "nl": "Italië",
+    "fr": "Italie",
+    "de": "Italien",
+    "en": "Italy"
+  },
+  "talen": [
+    "it"
+  ],
+  "bbox": [
+    6.62,
+    35.49,
+    18.53,
+    47.1
+  ],
+  "centrum": [
+    12.5,
+    42.5
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer voor alle nood. Gratis, ook zonder simkaart of beltegoed.",
+      "dringend": true,
+      "bron": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza"
+    },
+    {
+      "nummer": "113",
+      "wat": "Staatspolitie (Polizia di Stato)",
+      "dringend": true,
+      "bron": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza"
+    },
+    {
+      "nummer": "115",
+      "wat": "Brandweer, ook bij noodweer",
+      "dringend": true,
+      "bron": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza"
+    },
+    {
+      "nummer": "118",
+      "wat": "Medische spoedhulp, ook redding in de bergen",
+      "dringend": true,
+      "bron": "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza"
+    },
+    {
+      "nummer": "02 6610 1029",
+      "wat": "Vergiftiging: antigifcentrum Milaan (Niguarda), 24 uur per dag",
+      "dringend": true,
+      "bron": "https://eapcct.org/poison-centres-chart/"
+    },
+    {
+      "nummer": "1.96.96",
+      "wat": "Telefono Azzurro: kinderen, jongeren en volwassenen met zorgen over een kind",
+      "dringend": false,
+      "bron": "https://azzurro.it/"
+    },
+    {
+      "nummer": "02 2327 2327",
+      "wat": "Telefono Amico: luisterlijn bij nood, elke dag, 24 uur per dag",
+      "dringend": false,
+      "bron": "https://www.telefonoamico.it/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "IT-alert",
+      "soort": "alarmering op de telefoon",
+      "wat": "Nationaal alarm dat via cell broadcast op elke aangeschakelde gsm in het getroffen gebied komt. Werkt bij een kernongeval of stralingsgevaar, een zwaar industrieel ongeval, een dambreuk en bij de Campi Flegrei, de Vesuvius en Vulcano.",
+      "voorbereiden": "Hou je gsm aan en opgeladen. Volg de instructie in het bericht.",
+      "url": "https://www.it-alert.gov.it/it/faq/",
+      "bron": "https://www.it-alert.gov.it/it/faq/"
+    },
+    {
+      "naam": "Radio en tv (nationale en lokale zenders)",
+      "soort": "radio en tv",
+      "wat": "Bij een nucleair of radiologisch ongeval houdt de civiele bescherming je op de hoogte via nationale en lokale media.",
+      "voorbereiden": "Hou een radio op batterijen of met slinger klaar, met reservebatterijen.",
+      "url": null,
+      "bron": "https://iononrischio.protezionecivile.gov.it/it/preparati/nucleare/cosa-fare/"
+    },
+    {
+      "naam": "Protezione Civile",
+      "soort": "officiële website",
+      "wat": "Officiële site van de civiele bescherming met waarschuwingen en gedragsregels per risico.",
+      "voorbereiden": "Zet nu een noodrugzak klaar en weet waar je gemeentelijk noodplan je naartoe stuurt.",
+      "url": "https://www.protezionecivile.gov.it/it/",
+      "bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga naar binnen en blijf daar: sluit deuren en ramen, zet airco en luchtaanvoer uit, ga als het kan naar een kelder. Schuilen duurt van enkele uren tot 48 uur. Eet niets uit tuin of moestuin. Haal je kinderen niet van school. Neem jodiumtabletten alleen als de overheid het zegt. Volg radio en tv.",
+    "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Italië heeft geen werkende kerncentrale. De oude centrales worden ontmanteld. Geen buitenlandse centrale ligt binnen 100 km, maar het nationale plan noemt Krško (Slovenië), Saint-Alban (Frankrijk) en Gösgen (Zwitserland) als dichtstbijzijnde. Bij een zwaar ongeval binnen 200 km van de grens voorziet het plan schuilen en, voor bepaalde groepen, jodium in de getroffen provincies.",
+    "coordinaten_status": "uit OpenStreetMap (Nominatim, 2026-12-27); Pavia op het adres van het LENA",
+    "sites": [
+      {
+        "id": "casaccia",
+        "naam": "ENEA Casaccia (TRIGA RC1 en TAPIRO)",
+        "soort": "Onderzoeksreactor",
+        "land": "IT",
+        "lat": 42.0401,
+        "lon": 12.302,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "pavia",
+        "naam": "LENA, Universiteit van Pavia",
+        "soort": "Onderzoeksreactor",
+        "land": "IT",
+        "lat": 45.1965,
+        "lon": 9.1424,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.protezionecivile.gov.it/static/da3c780d38a2f1abe6d0cf618c93a467/piano-nazionale-gestione-emergenze-radiologiche-nucleari-20220309-21_1.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilkelders. Schuilen doe je thuis of in een gesloten gebouw, liefst in een kelder, met deuren en ramen dicht. Werkt bellen niet, ga dan als het kan naar de brandweer, de carabinieri of de politie.",
+    "bron": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Protezione Civile: houd thuis een watervoorraad van minstens 2-3 liter per persoon, huisdieren inbegrepen. In de noodrugzak minstens een liter per persoon.",
+    "water_status": "niet per dag aangegeven",
+    "advies_uren": null,
+    "advies_bron": "https://www.protezionecivile.gov.it/it/approfondimento/sai-come-prepararti-unemergenza/"
+  }
+}

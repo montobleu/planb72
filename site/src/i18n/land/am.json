@@ -1,0 +1,152 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "911": "Numéro d'urgence général. Gratuit, jour et nuit, même sans carte SIM ni crédit.",
+      "101": "Pompiers (doit être remplacé plus tard par le 112)",
+      "102": "Police",
+      "103": "Ambulance"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Alerte aérienne : sirène modulée et intermittente de 2 à 3 minutes, abritez-vous immédiatement. Le signal « Attention à tous » annonce une urgence, une attaque armée ou la fin de l'alerte aérienne. Il y a des sirènes dans la plupart des localités et autour de la centrale nucléaire.",
+        "voorbereiden": "Apprenez le signal et choisissez dès maintenant un abri."
+      },
+      "Sms bij luchtalarm": {
+        "naam": "SMS en cas d'alerte aérienne",
+        "soort": "alerte sur le téléphone",
+        "wat": "En cas d'alerte aérienne, votre mobile reçoit un court message vous demandant de vous abriter.",
+        "voorbereiden": "Gardez votre téléphone chargé et prévoyez une batterie de secours."
+      },
+      "Radio en televisie": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "En cas d'incident grave, les autorités informent par la radio et la télévision, notamment le service public.",
+        "voorbereiden": "Gardez une radio à piles, solaire ou à manivelle."
+      },
+      "Reddingsdienst": {
+        "naam": "Service de secours",
+        "soort": "site officiel",
+        "wat": "Site officiel avec les nouvelles sur les accidents, séismes, la météo et les routes.",
+        "voorbereiden": "Enregistrez rescue.mia.gov.am et téléchargez le guide citoyen."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Si vous entendez « rentrez, fermez fenêtres, portes et ventilation et écoutez les informations », faites-le immédiatement. Suivez les autorités à la radio et à la télévision.",
+      "opmerking": "La centrale nucléaire de Metsamor se trouve en Arménie, avec des sirènes aux alentours. Nous n'avons trouvé ni zones officielles en km ni conseil sur l'iode.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "En cas d'alerte aérienne, gagnez immédiatement un abri, par exemple un abri antiaérien ou la cave du bâtiment où vous êtes. Notez dès maintenant sur papier où se trouve le plus proche."
+    },
+    "voorraad": {
+      "water_bron": "Guide citoyen du service de secours : au moins 3 litres d'eau potable par adulte et par jour.",
+      "water_status": "Valeur officielle."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "911": "Allgemeiner Notruf. Kostenlos, rund um die Uhr, auch ohne SIM-Karte oder Guthaben.",
+      "101": "Feuerwehr (soll später in der 112 aufgehen)",
+      "102": "Polizei",
+      "103": "Rettungsdienst"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Luftalarm: auf- und abschwellender, unterbrochener Sirenenton von 2 bis 3 Minuten, sofort Schutz suchen. Das Signal „Achtung an alle“ meldet einen Notfall, einen bewaffneten Angriff oder das Ende des Luftalarms. Sirenen stehen in den meisten Orten und rund um das Kernkraftwerk.",
+        "voorbereiden": "Lernen Sie das Signal und wählen Sie jetzt einen Schutzplatz."
+      },
+      "Sms bij luchtalarm": {
+        "naam": "SMS bei Luftalarm",
+        "soort": "Warnung aufs Handy",
+        "wat": "Bei Luftalarm erhält Ihr Handy eine Kurznachricht mit der Aufforderung, Schutz zu suchen.",
+        "voorbereiden": "Halten Sie Ihr Handy geladen und eine Ersatzstromquelle bereit."
+      },
+      "Radio en televisie": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei schweren Ereignissen informieren die Behörden über Radio und Fernsehen, auch den öffentlichen Rundfunk.",
+        "voorbereiden": "Halten Sie ein Radio mit Batterie, Solarzelle oder Kurbel bereit."
+      },
+      "Reddingsdienst": {
+        "naam": "Rettungsdienst (Katastrophenschutz)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Website mit Meldungen zu Unfällen, Erdbeben, Wetter und Straßen.",
+        "voorbereiden": "Speichern Sie rescue.mia.gov.am und laden Sie den Bürgerratgeber herunter."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Hören Sie „Gehen Sie hinein, schließen Sie Fenster, Türen und Lüftung und hören Sie die Informationen“, tun Sie das sofort. Folgen Sie den Behörden über Radio und Fernsehen.",
+      "opmerking": "Das Kernkraftwerk Metsamor liegt in Armenien, mit Sirenen in der Umgebung. Wir haben keine amtlichen Zonen in km und keinen Jodrat gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Gehen Sie bei Luftalarm sofort in einen Schutzraum, etwa einen Luftschutzraum oder den Keller des Gebäudes. Notieren Sie jetzt auf Papier, wo der nächste ist."
+    },
+    "voorraad": {
+      "water_bron": "Bürgerratgeber des Rettungsdienstes: mindestens 3 Liter Trinkwasser pro Erwachsenem und Tag.",
+      "water_status": "Amtlicher Wert."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "911": "General emergency number. Free, day and night, even without a SIM card or credit.",
+      "101": "Fire service (due to be merged into 112 later)",
+      "102": "Police",
+      "103": "Ambulance"
+    },
+    "kanalen": {
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Air raid alarm: wavering, interrupted siren for 2 to 3 minutes, take shelter at once. The \"Attention all\" signal announces an emergency, an armed attack or the end of the air raid. There are sirens in most towns and around the nuclear plant.",
+        "voorbereiden": "Learn the signal and choose a shelter spot now."
+      },
+      "Sms bij luchtalarm": {
+        "naam": "Air raid SMS",
+        "soort": "phone alert",
+        "wat": "In an air raid alarm your mobile receives a short message telling you to take shelter.",
+        "voorbereiden": "Keep your phone charged and have a spare charger."
+      },
+      "Radio en televisie": {
+        "naam": "Radio and television",
+        "soort": "radio and TV",
+        "wat": "In serious incidents the authorities give information on radio and television, including the public broadcaster.",
+        "voorbereiden": "Keep a battery, solar or wind-up radio ready."
+      },
+      "Reddingsdienst": {
+        "naam": "Rescue Service",
+        "soort": "official website",
+        "wat": "Official site with news on accidents, earthquakes, weather and roads.",
+        "voorbereiden": "Bookmark rescue.mia.gov.am and download the citizen guide."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "If you hear \"go inside, close windows, doors and ventilation and listen to the information\", do so at once. Follow the authorities on radio and TV.",
+      "opmerking": "The Metsamor nuclear plant is in Armenia, with sirens around it. We found no official zones in km and no iodine advice.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "In an air raid alarm go to a shelter at once, for example an air raid shelter or the basement of the building you are in. Write down now where the nearest one is."
+    },
+    "voorraad": {
+      "water_bron": "Rescue Service citizen guide: at least 3 litres of drinking water per adult per day.",
+      "water_status": "Official value."
+    }
+  }
+}

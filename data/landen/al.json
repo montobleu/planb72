@@ -1,0 +1,115 @@
+{
+  "code": "AL",
+  "naam": {
+    "nl": "Albanië",
+    "fr": "Albanie",
+    "de": "Albanien",
+    "en": "Albania"
+  },
+  "talen": [
+    "sq"
+  ],
+  "bbox": [
+    19.26,
+    39.64,
+    21.06,
+    42.66
+  ],
+  "centrum": [
+    20.0,
+    41.1
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer",
+      "dringend": true,
+      "bron": "https://akmc.gov.al/"
+    },
+    {
+      "nummer": "129",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+    },
+    {
+      "nummer": "127",
+      "wat": "Ambulance (medische spoedhulp)",
+      "dringend": true,
+      "bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+    },
+    {
+      "nummer": "128",
+      "wat": "Brandweer en redding",
+      "dringend": true,
+      "bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+    },
+    {
+      "nummer": "0800 0911",
+      "wat": "Contactcentrum van de civiele bescherming, gratis, op kantoortijden",
+      "dringend": false,
+      "bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon (ALO 116)",
+      "dringend": false,
+      "bron": "https://childhelplineinternational.org/alo-116-111/"
+    },
+    {
+      "nummer": "116 117",
+      "wat": "Hulplijn voor vrouwen en meisjes, ook bij huiselijk geweld",
+      "dringend": false,
+      "bron": "https://findahelpline.com/countries/al"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Civiele bescherming (AKMC)",
+      "soort": "officiële website",
+      "wat": "Nationaal agentschap voor civiele bescherming: gids per ramp en alarmen in vier kleuren (groen, geel, oranje, rood).",
+      "voorbereiden": "Leer de kleurcodes en bewaar de gids van de AKMC op papier.",
+      "url": "https://akmc.gov.al/",
+      "bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+    },
+    {
+      "naam": "Radio Tirana 1 (RTSH)",
+      "soort": "radio en tv",
+      "wat": "Publieke radio; waarschuwingen gaan via radio en televisie. In Tirana op FM 99,5.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie voor jouw streek.",
+      "url": "https://tuningaradio.com/en/stations/albania/tirana/radio-tirana-1-99-5-fm-tirana-albania/",
+      "bron": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf"
+    },
+    {
+      "naam": "Sms-waarschuwing",
+      "soort": "alarmering op de telefoon",
+      "wat": "Waarschuwingen kunnen per sms komen. Er is geen cell broadcast.",
+      "voorbereiden": "Volg ook radio en tv en waarschuw buren.",
+      "url": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf",
+      "bron": "https://www.itu.int/en/ITU-D/Regional-Presence/Europe/Documents/Events/2025/02.11-13_Regional%20Initiative%20Accelerator%20Workshop/Brief%20on%20Public%20Early%20Warning%20Systems%20in%20the%20Western%20Balkans%20-%2027%20February%20Version.pdf"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen naar binnen. Laat jassen buiten als je lang buiten was en was onbedekte huid. Sluit ramen en deuren, zet airco en ventilatie uit, dicht kieren en blijf binnen, reken op 24 uur. Luister naar radio of tv.",
+    "bron": "https://www.osce.org/files/f/documents/7/a/204061.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Albanië heeft geen kerncentrale en er ligt er geen binnen 100 km van de grens.",
+    "coordinaten_status": "geen locaties opgenomen",
+    "sites": [],
+    "zones_bron": "https://www.osce.org/files/f/documents/7/a/204061.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Over een netwerk van openbare schuilplaatsen is geen officiële informatie gevonden. Bij een stralingsongeval schuil je in huis, flat of schuilplaats. Zoek thuis vooraf de veiligste plek, ook voor een aardbeving.",
+    "bron": "https://www.osce.org/files/f/documents/7/a/204061.pdf"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen hoeveelheid water genoemd. Civiele bescherming (AKMC), bij insneeuwen: voedsel, water en stookhout voor minstens 15 dagen.",
+    "water_status": "geen waarde in liters gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://akmc.gov.al/wp-content/uploads/2025/11/Udhezues-Praktik-per-Mbrojtjen-Civile-1.pdf"
+  }
+}

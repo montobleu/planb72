@@ -1,0 +1,137 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "122": "Police",
+      "123": "Pompiers",
+      "124": "Ambulance (aide médicale urgente)",
+      "121": "Centre opérationnel de la protection civile",
+      "080 05 03 05": "Ligne pour les enfants (Plavi telefon)"
+    },
+    "kanalen": {
+      "Geen 112": {
+        "naam": "Pas de 112",
+        "soort": "téléphone",
+        "wat": "En Bosnie-Herzégovine, le 112 ne fonctionne pas comme numéro d'urgence central : on tombe sur un automate et l'appel n'aboutit pas (situation de 2021). Appelez le 122, 123, 124 ou 121.",
+        "voorbereiden": "Notez 122, 123, 124 et 121 sur papier. Certains téléphones remplacent un appel d'urgence par le 112 : composez le numéro à la main."
+      },
+      "Sirenes (Republika Srpska)": {
+        "naam": "Sirènes (République serbe)",
+        "soort": "signal",
+        "wat": "Règles de la République serbe. Danger approchant : 60 secondes, deux sons continus de 20 secondes séparés par un son modulé de 20 secondes. Danger immédiat : son modulé de 60 secondes. Fin du danger : son continu de 60 secondes. Appel des pompiers : 90 secondes avec pauses. Essai : le 15 de chaque mois à 12.00 avec le signal de fin du danger.",
+        "voorbereiden": "À une sirène modulée ou alternée : allumez la radio ou la télévision."
+      },
+      "Radio en tv (BHRT en lokale zenders)": {
+        "naam": "Radio et télévision (BHRT et stations locales)",
+        "soort": "radio et télévision",
+        "wat": "En cas de danger, les messages et consignes passent par les médias nationaux et locaux. BHRT est le service public de tout le pays.",
+        "voorbereiden": "Gardez une radio à piles et notez la fréquence de votre station locale."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez immédiatement. Lavez la peau découverte et laissez vos vêtements de dessus dehors si vous êtes resté longtemps à l'extérieur. Fermez portes et fenêtres, coupez la ventilation et restez à l'intérieur. Écoutez la radio ou la télévision. Ne buvez que de l'eau en bouteille et l'eau apportée par les secours.",
+      "opmerking": "La Bosnie-Herzégovine n'a pas de centrale nucléaire. Krško (Slovénie) est à moins de 100 km environ du nord-ouest.",
+      "coordinaten_status": "coordonnées d'OpenStreetMap (27-12-2026) : centre du terrain",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle actuelle sur un réseau d'abris publics. En cas d'accident radiologique, abritez-vous dans une maison, un appartement ou un abri. Bouchez les fentes avec du ruban adhésif, des couvertures ou des tissus et couvrez le nez et la bouche avec un masque ou un linge."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "122": "Polizei",
+      "123": "Feuerwehr",
+      "124": "Rettungsdienst (medizinischer Notfall)",
+      "121": "Einsatzzentrale des Zivilschutzes",
+      "080 05 03 05": "Kindertelefon (Plavi telefon)"
+    },
+    "kanalen": {
+      "Geen 112": {
+        "naam": "Keine 112",
+        "soort": "Telefon",
+        "wat": "In Bosnien und Herzegowina funktioniert die 112 nicht als zentraler Notruf: Man erreicht eine Bandansage, und der Anruf kommt nirgends an (Stand 2021). Wählen Sie 122, 123, 124 oder 121.",
+        "voorbereiden": "Notieren Sie 122, 123, 124 und 121 auf Papier. Manche Telefone machen aus einem Notruf selbst die 112: Wählen Sie die Nummer von Hand."
+      },
+      "Sirenes (Republika Srpska)": {
+        "naam": "Sirenen (Republika Srpska)",
+        "soort": "Signal",
+        "wat": "Regeln der Republika Srpska. Herannahende Gefahr: 60 Sekunden, zwei Dauertöne von 20 Sekunden mit einem auf- und abschwellenden Ton von 20 Sekunden dazwischen. Unmittelbare Gefahr: auf- und abschwellender Ton von 60 Sekunden. Entwarnung: Dauerton von 60 Sekunden. Feuerwehralarm: 90 Sekunden mit Pausen. Probe: am 15. jedes Monats um 12.00 Uhr mit dem Entwarnungssignal.",
+        "voorbereiden": "Bei auf- und abschwellender oder wechselnder Sirene: Radio oder Fernseher einschalten."
+      },
+      "Radio en tv (BHRT en lokale zenders)": {
+        "naam": "Radio und Fernsehen (BHRT und Lokalsender)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Bei Gefahr kommen Meldungen und Anweisungen über landesweite und lokale Medien. BHRT ist der öffentlich-rechtliche Sender des ganzen Landes.",
+        "voorbereiden": "Halten Sie ein Batterieradio bereit und notieren Sie die Frequenz Ihres Lokalsenders."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie sofort ins Haus. Waschen Sie unbedeckte Haut und lassen Sie die Oberbekleidung draußen, wenn Sie lange draußen waren. Schließen Sie Fenster und Türen, schalten Sie die Lüftung aus und bleiben Sie drinnen. Hören Sie Radio oder sehen Sie fern. Trinken Sie nur Flaschenwasser und als Hilfe geliefertes Wasser.",
+      "opmerking": "Bosnien und Herzegowina hat kein Kernkraftwerk. Krško (Slowenien) liegt innerhalb von etwa 100 km des Nordwestens.",
+      "coordinaten_status": "Koordinaten aus OpenStreetMap (27-12-2026): Mittelpunkt des Geländes",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Zu einem Netz öffentlicher Schutzräume wurden keine aktuellen amtlichen Angaben gefunden. Bei einem Strahlenunfall suchen Sie Schutz im Haus, in der Wohnung oder in einem Schutzraum. Dichten Sie Ritzen mit Klebeband, Decken oder Tüchern ab und bedecken Sie Nase und Mund mit einer Maske oder einem Tuch."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "122": "Police",
+      "123": "Fire service",
+      "124": "Ambulance (emergency medical help)",
+      "121": "Civil protection operations centre",
+      "080 05 03 05": "Child helpline (Plavi telefon)"
+    },
+    "kanalen": {
+      "Geen 112": {
+        "naam": "No 112",
+        "soort": "telephone",
+        "wat": "In Bosnia and Herzegovina 112 does not work as a central emergency number: you get a machine and the call goes nowhere (as of 2021). Call 122, 123, 124 or 121.",
+        "voorbereiden": "Write 122, 123, 124 and 121 on paper. Some phones turn an emergency call into 112 themselves: dial the number by hand."
+      },
+      "Sirenes (Republika Srpska)": {
+        "naam": "Sirens (Republika Srpska)",
+        "soort": "signal",
+        "wat": "Rules of Republika Srpska. Approaching danger: 60 seconds, two steady tones of 20 seconds with a wailing tone of 20 seconds in between. Immediate danger: wailing tone for 60 seconds. All clear: steady tone for 60 seconds. Fire brigade call: 90 seconds with pauses. Test: on the 15th of every month at 12:00 with the all-clear signal.",
+        "voorbereiden": "At a wailing or alternating siren: turn on the radio or TV."
+      },
+      "Radio en tv (BHRT en lokale zenders)": {
+        "naam": "Radio and TV (BHRT and local stations)",
+        "soort": "radio and TV",
+        "wat": "In danger, messages and instructions come through national and local media. BHRT is the public broadcaster for the whole country.",
+        "voorbereiden": "Keep a battery radio ready and write down the frequency of your local station."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Get indoors immediately. Wash uncovered skin and leave your outer clothes outside if you were out for long. Close windows and doors, switch off ventilation and stay inside. Listen to the radio or TV. Drink only bottled water and water delivered as aid.",
+      "opmerking": "Bosnia and Herzegovina has no nuclear power plant. Krško (Slovenia) is within about 100 km of the north-west.",
+      "coordinaten_status": "coordinates from OpenStreetMap (27-12-2026): centre of the grounds",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "No current official information about a network of public shelters was found. In a radiation accident, shelter in a house, flat or shelter. Seal gaps with tape, blankets or cloth and cover your nose and mouth with a mask or cloth."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

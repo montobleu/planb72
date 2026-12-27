@@ -1,0 +1,131 @@
+{
+  "code": "TR",
+  "naam": {
+    "nl": "Turkije",
+    "fr": "Turquie",
+    "de": "Türkei",
+    "en": "Turkey"
+  },
+  "talen": [
+    "tr"
+  ],
+  "bbox": [
+    25.6,
+    35.8,
+    44.82,
+    42.15
+  ],
+  "centrum": [
+    35.23,
+    39.29
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Alle hulpdiensten: ambulance, brandweer, politie, gendarmerie, bosbrand en rampen",
+      "dringend": true,
+      "bron": "https://www.112.gov.tr/"
+    },
+    {
+      "nummer": "114",
+      "wat": "Nationaal gifinformatiecentrum, dag en nacht",
+      "dringend": false,
+      "bron": "https://gurgentepedh.saglik.gov.tr/TR-1586552/ulusal-zehir-danisma-merkezi-uzem----alo-114.html"
+    },
+    {
+      "nummer": "184",
+      "wat": "SABİM: infolijn van het ministerie van Volksgezondheid",
+      "dringend": false,
+      "bron": "https://www.saglik.gov.tr/"
+    },
+    {
+      "nummer": "183",
+      "wat": "Sociale hulplijn voor gezin, vrouwen, kinderen en mensen met een handicap: geweld, misbruik, steun. Dag en nacht, gratis. Bij levensgevaar: 112.",
+      "dringend": false,
+      "bron": "https://www.aile.gov.tr/chgm/alo-183/"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sirenes",
+      "soort": "signaal",
+      "wat": "Vlakke toon van 3 minuten: luchtaanval mogelijk, sluit gas, elektriciteit en water af. Golvende toon van 3 minuten: luchtaanval dreigt, ga meteen schuilen. Onderbroken toon van 3 minuten: chemisch, biologisch of radioactief gevaar. Gevaar voorbij hoor je via radio, tv of luidsprekers.",
+      "voorbereiden": "Leer de drie signalen en kies nu een schuilplek in je gebouw.",
+      "url": "https://www.afad.gov.tr/ikaz-alarm-isaretleri",
+      "bron": "https://www.afad.gov.tr/ikaz-alarm-isaretleri"
+    },
+    {
+      "naam": "TRT radio en tv",
+      "soort": "radio en tv",
+      "wat": "Publieke omroep. Het soort gevaar en het einde van het gevaar worden via radio en tv gemeld.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie van TRT Radyo 1 bij jou.",
+      "url": "https://www.trt.net.tr/",
+      "bron": "https://www.afad.gov.tr/ikaz-alarm-isaretleri"
+    },
+    {
+      "naam": "AFAD",
+      "soort": "officiële website",
+      "wat": "Turkse rampendienst: meldingen en advies bij aardbevingen, overstromingen en andere rampen.",
+      "voorbereiden": "Zoek vooraf je verzamelplaats in de buurt op en spreek met je gezin af waar jullie elkaar zien.",
+      "url": "https://www.afad.gov.tr/",
+      "bron": "https://www.afad.gov.tr/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de meldingen op tv en radio. Ga in het dichtstbijzijnde stevige gebouw, sluit deuren en ramen en zet ventilatie en airco uit. Neem jodiumtabletten alleen als de overheid dat zegt.",
+    "bron": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/35436/xfiles/Nukleer_Tehlike_Temel_Bilgiler.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "We vonden geen officiële zones in km. De centrale Akkuyu (Mersin) zit in de opstartfase; volgens berichten volgt de eerste stroom in 2027. In Istanbul staat een kleine onderzoeksreactor. De Armeense centrale Metsamor ligt vlak bij de oostgrens.",
+    "coordinaten_status": "uit OpenStreetMap (27-12-2026); Istanbul: middelpunt van de universiteitscampus, bij benadering",
+    "sites": [
+      {
+        "id": "akkuyu",
+        "naam": "Akkuyu",
+        "soort": "Kerncentrale (in opstart)",
+        "land": "TR",
+        "lat": 36.1436,
+        "lon": 33.5348,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "istanbul",
+        "naam": "Istanbul (ITU TRIGA)",
+        "soort": "Onderzoeksreactor",
+        "land": "TR",
+        "lat": 41.104,
+        "lon": 29.024,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "metsamor",
+        "naam": "Metsamor",
+        "soort": "Kerncentrale",
+        "land": "AM",
+        "lat": 40.1803,
+        "lon": 44.1475,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://www.afad.gov.tr/kurumlar/afad.gov.tr/35436/xfiles/Nukleer_Tehlike_Temel_Bilgiler.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "AFAD spreekt van openbare schuilplaatsen, maar we vonden geen lijst of kaart. Ga bij een luchtalarm naar een schuilkelder, een kelder, een ondergrondse doorgang of een stevige passage. Neem water, voedsel, medicijnen, radio en zaklamp mee en wacht tot gemeld wordt dat het gevaar voorbij is. Na een aardbeving: ga naar de verzamelplaats van je buurt.",
+    "bron": "https://www.afad.gov.tr/ikaz-alarm-isaretleri"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "AFAD vraagt genoeg drinkwater per gezinslid in de noodtas, zonder aantal liter.",
+    "advies_uren": 72,
+    "advies_bron": "https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali"
+  }
+}

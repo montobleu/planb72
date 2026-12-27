@@ -1,0 +1,167 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence unique : police, ambulance, pompiers. Aussi par SMS ou via l'application 112 Suomi.",
+      "116117": "Ligne médicale : appelez avant d'aller à la clinique",
+      "0800 147 111": "Centre antipoison, jour et nuit",
+      "09 2525 0111": "Ligne de crise MIELI en finnois, jour et nuit",
+      "09 2525 0116": "Ligne de crise MIELI en anglais",
+      "116 111": "Ligne pour les enfants et les jeunes (MLL)"
+    },
+    "kanalen": {
+      "Algemeen alarmsignaal": {
+        "naam": "Signal d'alerte général",
+        "soort": "signal",
+        "wat": "Son montant et descendant de 1 minute : rentrez immédiatement. Son continu de 1 minute : fin d'alerte.",
+        "voorbereiden": "Apprenez le signal. Essai : le premier lundi du mois (hors jours fériés), un son continu de 7 secondes."
+      },
+      "FI-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Alerte envoyée directement sur les téléphones dans la zone menacée, avec un son de sirène de 10 secondes, même en mode silencieux.",
+        "voorbereiden": "Activez les alertes d'urgence sur votre téléphone."
+      },
+      "112 Suomi": {
+        "soort": "application",
+        "wat": "Toutes les alertes publiques arrivent dans l'application ; votre position est transmise lors d'un appel d'urgence.",
+        "voorbereiden": "Installez l'application à l'avance et autorisez la localisation."
+      },
+      "Yle (radio en tv)": {
+        "naam": "Yle (radio et télévision)",
+        "soort": "radio et télévision",
+        "wat": "Radio-télévision publique. Si le téléphone et internet tombent, les autorités donnent leurs consignes à la radio.",
+        "voorbereiden": "Gardez une radio à piles et des piles de rechange. Notez la fréquence Yle chez vous."
+      },
+      "72tuntia.fi": {
+        "soort": "site officiel",
+        "wat": "Comment se débrouiller seul trois jours : eau, nourriture, coupure de courant, mise à l'abri.",
+        "voorbereiden": "Lisez le site et imprimez la liste."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Rentrez et restez à l'intérieur jusqu'à ce que les autorités disent que c'est sûr. Ne prenez un comprimé d'iode que si elles le demandent. Ne partez pas de votre propre initiative.",
+      "opmerking": "La Finlande a des centrales à Loviisa et à Olkiluoto. Autour d'une centrale : une zone de précaution d'environ 5 km et une zone de planification d'urgence d'environ 20 km. Forsmark (Suède) et la centrale de Leningrad (Russie) sont à environ 100 km ou moins du territoire finlandais. L'iode est recommandé en Finlande jusqu'à 40 ans, aux femmes enceintes et allaitantes.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026) : terrain ou bâtiment de la centrale",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      }
+    },
+    "schuilen": {
+      "advies": "Rester à l'intérieur suffit contre la plupart des dangers. Les abris se trouvent surtout dans les grands immeubles, lieux de travail et écoles, signalés par un triangle bleu sur fond orange ; demandez au gestionnaire ou consultez le plan de secours du bâtiment. Utilisez-les quand les autorités le demandent. Dans les petites maisons, abritez-vous à l'intérieur."
+    },
+    "voorraad": {
+      "water_bron": "Au moins 3 litres d'eau propre par personne et par jour, plus l'eau de cuisine et celle des animaux",
+      "water_status": "Conseil officiel : au moins 72 heures (3 jours)"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Einzige Notrufnummer: Polizei, Rettungsdienst, Feuerwehr. Auch per SMS oder App 112 Suomi.",
+      "116117": "Medizinisches Hilfetelefon: anrufen, bevor Sie in eine Klinik gehen",
+      "0800 147 111": "Giftzentrale, Tag und Nacht",
+      "09 2525 0111": "MIELI-Krisentelefon auf Finnisch, Tag und Nacht",
+      "09 2525 0116": "MIELI-Krisentelefon auf Englisch",
+      "116 111": "Telefon für Kinder und Jugendliche (MLL)"
+    },
+    "kanalen": {
+      "Algemeen alarmsignaal": {
+        "naam": "Allgemeines Warnsignal",
+        "soort": "Signal",
+        "wat": "1 Minute auf- und abschwellender Ton: sofort ins Haus. 1 Minute gleichbleibender Ton: Entwarnung.",
+        "voorbereiden": "Lernen Sie das Signal. Probe: am ersten Montag im Monat (nicht an Feiertagen), ein 7 Sekunden langer Dauerton."
+      },
+      "FI-Alert": {
+        "soort": "Warnung aufs Handy",
+        "wat": "Warnung direkt aufs Handy im gefährdeten Gebiet, mit 10 Sekunden Sirenenton, auch im Lautlosmodus.",
+        "voorbereiden": "Aktivieren Sie die Notfallwarnungen auf Ihrem Handy."
+      },
+      "112 Suomi": {
+        "soort": "App",
+        "wat": "Alle öffentlichen Warnungen kommen in der App an; beim Notruf wird Ihr Standort übermittelt.",
+        "voorbereiden": "Installieren Sie die App vorab und erlauben Sie den Standort."
+      },
+      "Yle (radio en tv)": {
+        "naam": "Yle (Radio und Fernsehen)",
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentlicher Rundfunk. Fallen Telefon und Internet aus, geben die Behörden Anweisungen über das Radio.",
+        "voorbereiden": "Halten Sie ein Batterieradio und Ersatzbatterien bereit. Notieren Sie die Yle-Frequenz bei Ihnen."
+      },
+      "72tuntia.fi": {
+        "soort": "offizielle Website",
+        "wat": "Wie man drei Tage allein zurechtkommt: Wasser, Essen, Stromausfall, Schutzsuchen.",
+        "voorbereiden": "Lesen Sie die Seite und drucken Sie die Liste aus."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Gehen Sie ins Haus und bleiben Sie, bis die Behörden Entwarnung geben. Nehmen Sie eine Jodtablette nur auf Anweisung. Fahren Sie nicht auf eigene Faust weg.",
+      "opmerking": "Finnland hat Kernkraftwerke in Loviisa und Olkiluoto. Um ein Kraftwerk liegen eine Vorsorgezone von etwa 5 km und eine Notfallplanungszone von etwa 20 km. Forsmark (Schweden) und das Kraftwerk Leningrad (Russland) liegen etwa 100 km oder weniger vom finnischen Gebiet entfernt. Jod wird in Finnland bis 40 Jahre sowie Schwangeren und Stillenden empfohlen.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026): Gelände oder Gebäude des Kraftwerks",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      }
+    },
+    "schuilen": {
+      "advies": "Bei den meisten Gefahren genügt es, im Haus zu bleiben. Schutzräume gibt es vor allem in größeren Wohnhäusern, Arbeitsstätten und Schulen, erkennbar am blauen Dreieck auf orangem Grund; fragen Sie die Hausverwaltung oder sehen Sie in den Rettungsplan des Gebäudes. Nutzen Sie sie, wenn die Behörden es sagen. In kleinen Häusern suchen Sie drinnen Schutz."
+    },
+    "voorraad": {
+      "water_bron": "Mindestens 3 Liter sauberes Wasser pro Person und Tag, dazu Wasser zum Kochen und für Haustiere",
+      "water_status": "Amtlicher Rat: mindestens 72 Stunden (3 Tage)"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Single emergency number: police, ambulance, fire. Also by text or the 112 Suomi app.",
+      "116117": "Medical Helpline: call before going to a clinic",
+      "0800 147 111": "Poison Information Center, day and night",
+      "09 2525 0111": "MIELI Crisis Helpline in Finnish, day and night",
+      "09 2525 0116": "MIELI Crisis Helpline in English",
+      "116 111": "Helpline for children and young people (MLL)"
+    },
+    "kanalen": {
+      "Algemeen alarmsignaal": {
+        "naam": "General warning signal",
+        "soort": "signal",
+        "wat": "A rising and falling sound for 1 minute: go indoors at once. A steady sound for 1 minute: all clear.",
+        "voorbereiden": "Learn the signal. Test: the first Monday of each month (not on public holidays), a steady sound of 7 seconds."
+      },
+      "FI-Alert": {
+        "soort": "phone alert",
+        "wat": "Warning straight to phones in the affected area, with a siren sound of 10 seconds, even on silent.",
+        "voorbereiden": "Turn on emergency alerts on your phone."
+      },
+      "112 Suomi": {
+        "soort": "app",
+        "wat": "All public warnings arrive in the app; your location is sent with an emergency call.",
+        "voorbereiden": "Install the app in advance and allow location."
+      },
+      "Yle (radio en tv)": {
+        "naam": "Yle (radio and TV)",
+        "soort": "radio and TV",
+        "wat": "Public broadcaster. If phones and internet fail, the authorities give instructions on the radio.",
+        "voorbereiden": "Keep a battery radio and spare batteries. Note the Yle frequency where you live."
+      },
+      "72tuntia.fi": {
+        "soort": "official website",
+        "wat": "How to manage on your own for three days: water, food, power cuts, sheltering.",
+        "voorbereiden": "Read the site and print the list."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Go indoors and stay until the authorities say it is safe. Take an iodine tablet only if instructed. Do not leave on your own initiative.",
+      "opmerking": "Finland has nuclear power plants at Loviisa and Olkiluoto. Around a plant there is a precautionary action zone of about 5 km and an emergency planning zone of about 20 km. Forsmark (Sweden) and the Leningrad plant (Russia) are about 100 km or less from Finnish territory. In Finland iodine is recommended up to age 40 and for pregnant and breastfeeding women.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026): plant site or building",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      }
+    },
+    "schuilen": {
+      "advies": "Staying indoors is enough for most dangers. Shelters are mostly in larger residential buildings, workplaces and schools, marked with a blue triangle on an orange background; ask the building manager or check the rescue plan of the building. Use them when the authorities say so. In small houses, shelter indoors."
+    },
+    "voorraad": {
+      "water_bron": "At least 3 litres of clean water per person per day, plus water for cooking and pets",
+      "water_status": "Official advice: at least 72 hours (3 days)"
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "_uitleg": "Vertalingen van de teksten in data/landen/fr.json. Sleutels: noodnummers op nummer, kanalen op naam, nucleaire sites op soort. Getallen en nummers blijven gelijk aan het origineel (pipeline/controleer_inhoud.py). Status: automatisch vertaald, nog niet nagelezen.",
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence européen. Vous êtes mis en relation avec le service compétent. Gratuit, jour et nuit. Fonctionne aussi quand votre crédit d'appel est épuisé, tant qu'il y a une carte SIM dans le téléphone.",
+      "15": "SAMU : urgences médicales. Aussi pour un avis médical rapide si votre médecin n'est pas joignable (Service d'accès aux soins).",
+      "17": "Police et gendarmerie (Police secours) : infraction, accident de la route ou trouble à l'ordre public.",
+      "18": "Sapeurs-pompiers : incendie, accident, explosion, fuite de gaz, personne en danger, noyade ou inondation.",
+      "114": "Numéro d'urgence pour les personnes sourdes, malentendantes, sourdaveugles et aphasiques. Par SMS, l'application urgence 114 ou info.urgence114.fr. Aussi si vous devez alerter les secours sans parler à voix haute.",
+      "196": "Secours en mer (CROSS), depuis la côte. En mer, le canal VHF 16 est prioritaire.",
+      "191": "Secours aéronautique : avion en détresse, accident d'avion ou avion disparu.",
+      "197": "Alerte attentat : actif uniquement quand les autorités déclenchent le plan alerte attentat. Appelez si vous avez des informations pour les enquêteurs.",
+      "115": "Samu social : hébergement d'urgence pour les sans-abri. Aussi pour signaler une personne en détresse dans la rue. Jour et nuit.",
+      "119": "Enfance en danger : pour les enfants et les jeunes victimes de violences et pour toute personne inquiète. Gratuit et confidentiel, jour et nuit.",
+      "116 000": "Enfants disparus ou enlevés : aide et information pour la famille, jour et nuit.",
+      "116 117": "Permanence des soins ambulatoires : médecin généraliste de garde. En cas d'urgence médicale, appelez le 15.",
+      "3114": "Prévention du suicide, jour et nuit, gratuit. Aussi si vous vous inquiétez pour quelqu'un.",
+      "3919": "Violences Femmes Info : ligne d'écoute pour les femmes victimes de violences et pour les témoins. Jour et nuit, gratuit et anonyme. Ce n'est pas un numéro d'urgence ; appelez alors le 17.",
+      "0 800 112 112": "Numéro de rappel des services de secours. Il ne permet pas de passer un appel d'urgence. Enregistrez-le sous « Services d'urgence ».",
+      "02 41 48 21 21": "Centre antipoison d'Angers, jour et nuit. Si quelqu'un ne respire pas ou est inconscient, appelez le 15.",
+      "05 56 96 40 80": "Centre antipoison de Bordeaux, jour et nuit",
+      "08 00 59 59 59": "Centre antipoison de Lille, jour et nuit",
+      "04 72 11 69 11": "Centre antipoison de Lyon, jour et nuit",
+      "04 91 75 25 25": "Centre antipoison de Marseille, jour et nuit",
+      "03 83 22 50 50": "Centre antipoison de Nancy, jour et nuit",
+      "01 40 05 48 48": "Centre antipoison de Paris, jour et nuit",
+      "05 61 77 74 47": "Centre antipoison de Toulouse, jour et nuit"
+    },
+    "kanalen": {
+      "FR-Alert": {
+        "soort": "alerte sur le téléphone",
+        "wat": "Notification des autorités sur chaque téléphone portable de la zone de danger, avec un son spécifique, même en mode silencieux et sur un écran verrouillé. Aucune inscription ni application n'est nécessaire. Un téléphone éteint ou en mode avion ne reçoit rien.",
+        "voorbereiden": "En cas de danger, laissez votre téléphone allumé et hors du mode avion. Il n'y a rien à installer."
+      },
+      "Sirenes (SAIP)": {
+        "naam": "Sirènes (SAIP)",
+        "soort": "signal",
+        "wat": "La France compte plus de 5000 sirènes. Alerte : trois signaux de 1 minute et 41 secondes, séparés chaque fois par 5 secondes de silence. Fin de l'alerte : un son continu de 30 secondes. Près des barrages retentit une corne de brume : pendant 2 minutes, 2 secondes de son et 3 secondes de pause.",
+        "voorbereiden": "Les sirènes sont testées chaque premier mercredi du mois. Demandez à votre mairie à quelle heure et où se trouve la sirène la plus proche."
+      },
+      "Radio en tv": {
+        "naam": "Radio et télévision",
+        "soort": "radio et télévision",
+        "wat": "Les autorités font diffuser des messages d'alerte et d'information à la radio et à la télévision, en plus des sirènes, de FR-Alert et des comptes officiels sur les réseaux sociaux.",
+        "voorbereiden": "Gardez à portée de main une radio à piles, avec des piles de rechange."
+      },
+      "Overheid, préfecture en gemeente": {
+        "naam": "Gouvernement, préfecture et mairie",
+        "soort": "site officiel",
+        "wat": "En cas de crise majeure, le gouvernement, la préfecture et la mairie diffusent des messages par leurs canaux officiels. Le portail du gouvernement sur les risques est info.gouv.fr/risques.",
+        "voorbereiden": "Enregistrez info.gouv.fr/risques et les sites de votre préfecture et de votre commune dans vos favoris."
+      },
+      "Géorisques": {
+        "soort": "site officiel",
+        "wat": "Montre les risques naturels et technologiques près de chez vous.",
+        "voorbereiden": "Recherchez votre adresse. Le guide officiel conseille d'établir un plan individuel de mise en sûreté (PIMS) avec les risques autour de votre logement."
+      },
+      "Gids Tous responsables (SGDSN, 2025)": {
+        "naam": "Guide Tous responsables (SGDSN, 2025)",
+        "soort": "brochure",
+        "wat": "Guide officiel des autorités pour se préparer à une crise majeure : kit d'urgence pour 72 heures, signaux d'alerte, numéros d'urgence et conduite à tenir selon le risque.",
+        "voorbereiden": "Téléchargez le guide, imprimez-le et remplissez la page de notes avec vos numéros et l'emplacement de votre kit d'urgence."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Autour de chaque centrale nucléaire française s'applique un PPI (plan particulier d'intervention) du préfet. En cas d'accident à évolution rapide, l'exploitant alerte par des sirènes les habitants jusqu'à 2 km pour qu'ils se mettent à l'abri et écoutent les médias. Le préfet peut faire évacuer immédiatement jusqu'à 5 km et faire mettre à l'abri plus loin, jusqu'à 20 km. Jusqu'à 20 km, des comprimés d'iode sont distribués à l'avance, des mesures pour les aliments et l'eau sont préparées et les habitants reçoivent des informations supplémentaires. La zone est passée de 10 à 20 km ; la distribution supplémentaire d'iode dans la zone de 10 à 20 km a eu lieu de 2019 à 2021. Les 20 km sont une limite de planification, pas une limite au-delà de laquelle aucune mesure n'est jamais nécessaire. Les autres installations ont leur propre PPI avec leur propre rayon. La France n'a pas de zone d'extension fixe. Pour les centrales étrangères, les zones sont celles du pays concerné.",
+      "coordinaten_status": "d'après OpenStreetMap (Overpass, situation au 17 novembre 2026), centre du terrain ; © les contributeurs d'OpenStreetMap",
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire",
+        "Opwerking van splijtstof": "Retraitement du combustible nucléaire",
+        "Onderzoek en industrie (CEA en andere)": "Recherche et industrie (CEA et autres)",
+        "Splijtstofcyclus (Orano)": "Cycle du combustible (Orano)",
+        "Onderzoek (CEA)": "Recherche (CEA)",
+        "Onderzoek en medische isotopen": "Recherche et isotopes médicaux",
+        "Splijtstoffabricage (Framatome)": "Fabrication de combustible (Framatome)"
+      },
+      "kernboodschap": "Entrez dans un bâtiment et restez à l'intérieur. Fermez les portes et les fenêtres, calfeutrez-les et coupez la ventilation. Si vous êtes en voiture, entrez dans un bâtiment. Dehors, ne touchez à rien, pas même aux véhicules. Ne prenez un comprimé d'iode que si le préfet le demande."
+    },
+    "schuilen": {
+      "advies": "À notre connaissance, la France ne dispose pas d'un réseau d'abris publics. Le conseil officiel en cas d'alerte : entrez dans un bâtiment et ne sortez pas sans instruction des autorités. Ne restez pas dans un véhicule. Éloignez-vous des fenêtres et ne les ouvrez pas. Ne faites pas de feu. N'appelez pas si ce n'est pas nécessaire, afin que le réseau reste libre pour les secours. Suivez les instructions à la radio, à la télévision et sur les canaux officiels. N'allez pas chercher vos enfants à l'école : l'école s'occupe d'eux."
+    },
+    "voorraad": {
+      "water_bron": "SGDSN, guide Tous responsables (2025) : 6 litres d'eau en bouteille par personne dans le kit d'urgence pour 72 heures",
+      "water_status": "déduit : le guide mentionne 6 litres par personne pour 72 heures, pas de valeur par jour"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Europäische Notrufnummer. Sie werden mit dem richtigen Dienst verbunden. Kostenlos, Tag und Nacht. Funktioniert auch ohne Guthaben, solange eine SIM-Karte im Telefon ist.",
+      "15": "SAMU: medizinische Notfälle. Auch für schnellen ärztlichen Rat, wenn Ihr Arzt nicht erreichbar ist (Service d'accès aux soins).",
+      "17": "Polizei und Gendarmerie (Police secours): Straftat, Verkehrsunfall oder Störung der öffentlichen Ordnung.",
+      "18": "Feuerwehr (sapeurs-pompiers): Brand, Unfall, Explosion, Gasleck, Person in Gefahr, Ertrinken oder Überschwemmung.",
+      "114": "Notrufnummer für gehörlose, schwerhörige, taubblinde Menschen und Menschen mit Aphasie. Per SMS, über die App urgence 114 oder info.urgence114.fr. Auch wenn Sie die Rettungsdienste alarmieren müssen, ohne laut zu sprechen.",
+      "196": "Seenotrettung (CROSS), von der Küste aus. Auf See hat UKW-Kanal 16 Vorrang.",
+      "191": "Flugrettung: Flugzeug in Not, Flugzeugunfall oder vermisstes Flugzeug.",
+      "197": "Alerte attentat (Anschlagsalarm): nur aktiv, wenn die Behörden den Plan alerte attentat auslösen. Rufen Sie an, wenn Sie Hinweise für die Ermittler haben.",
+      "115": "Samu social: Notunterkunft für Obdachlose. Auch um einen Menschen in Not auf der Straße zu melden. Tag und Nacht.",
+      "119": "Kinder in Gefahr: für Kinder und Jugendliche, die Gewalt erleben, und für alle, die sich Sorgen machen. Kostenlos und vertraulich, Tag und Nacht.",
+      "116 000": "Vermisste oder entführte Kinder: Hilfe und Information für die Familie, Tag und Nacht.",
+      "116 117": "Permanence des soins ambulatoires: hausärztlicher Bereitschaftsdienst. Bei einem medizinischen Notfall rufen Sie die 15 an.",
+      "3114": "Suizidprävention, Tag und Nacht, kostenlos. Auch wenn Sie sich um jemanden sorgen.",
+      "3919": "Violences Femmes Info: Hilfetelefon für Frauen, die Gewalt erleben, und für Zeugen. Tag und Nacht, kostenlos und anonym. Keine Nothilfe; rufen Sie dann die 17 an.",
+      "0 800 112 112": "Rückrufnummer der Rettungsdienste. Sie können damit selbst keinen Notruf absetzen. Speichern Sie sie als „Services d'urgence“.",
+      "02 41 48 21 21": "Giftnotruf Angers, Tag und Nacht. Atmet jemand nicht oder ist jemand bewusstlos, rufen Sie die 15 an.",
+      "05 56 96 40 80": "Giftnotruf Bordeaux, Tag und Nacht",
+      "08 00 59 59 59": "Giftnotruf Lille, Tag und Nacht",
+      "04 72 11 69 11": "Giftnotruf Lyon, Tag und Nacht",
+      "04 91 75 25 25": "Giftnotruf Marseille, Tag und Nacht",
+      "03 83 22 50 50": "Giftnotruf Nancy, Tag und Nacht",
+      "01 40 05 48 48": "Giftnotruf Paris, Tag und Nacht",
+      "05 61 77 74 47": "Giftnotruf Toulouse, Tag und Nacht"
+    },
+    "kanalen": {
+      "FR-Alert": {
+        "soort": "Warnung auf das Telefon",
+        "wat": "Meldung der Behörden auf jedes Mobiltelefon im Gefahrengebiet, mit eigenem Ton, auch im Stummmodus und auf gesperrtem Bildschirm. Sie müssen sich nicht anmelden und keine App installieren. Ein ausgeschaltetes Telefon oder ein Telefon im Flugmodus erhält nichts.",
+        "voorbereiden": "Lassen Sie Ihr Telefon eingeschaltet und nicht im Flugmodus, wenn Gefahr droht. Sie müssen nichts installieren."
+      },
+      "Sirenes (SAIP)": {
+        "naam": "Sirenen (SAIP)",
+        "soort": "Signal",
+        "wat": "Frankreich hat mehr als 5000 Sirenen. Alarm: drei Signale von 1 Minute und 41 Sekunden, jeweils mit 5 Sekunden Pause. Entwarnung: 30 Sekunden Dauerton. An Stauseen ertönt ein Nebelhorn: 2 Minuten lang 2 Sekunden Ton und 3 Sekunden Pause.",
+        "voorbereiden": "Die Sirenen werden am ersten Mittwoch jedes Monats getestet. Fragen Sie bei Ihrer Gemeinde nach, um wie viel Uhr und wo die nächste Sirene steht."
+      },
+      "Radio en tv": {
+        "naam": "Radio und Fernsehen",
+        "soort": "Radio und Fernsehen",
+        "wat": "Die Behörden lassen Warn- und Informationsmeldungen in Radio und Fernsehen senden, zusätzlich zu Sirenen, FR-Alert und den offiziellen Konten in den sozialen Medien.",
+        "voorbereiden": "Halten Sie ein Batterieradio mit Ersatzbatterien bereit."
+      },
+      "Overheid, préfecture en gemeente": {
+        "naam": "Regierung, Präfektur und Gemeinde",
+        "soort": "offizielle Website",
+        "wat": "Bei einer großen Krise verbreiten die Regierung, die Präfektur und die Gemeinde Meldungen über ihre offiziellen Kanäle. Das Risikoportal der Regierung ist info.gouv.fr/risques.",
+        "voorbereiden": "Speichern Sie info.gouv.fr/risques und die Websites Ihrer Präfektur und Gemeinde als Lesezeichen."
+      },
+      "Géorisques": {
+        "soort": "offizielle Website",
+        "wat": "Zeigt die natürlichen und technologischen Risiken in Ihrer Umgebung.",
+        "voorbereiden": "Suchen Sie Ihre Adresse. Der offizielle Leitfaden rät, einen persönlichen Sicherheitsplan (PIMS) mit den Risiken rund um Ihre Wohnung zu erstellen."
+      },
+      "Gids Tous responsables (SGDSN, 2025)": {
+        "naam": "Leitfaden Tous responsables (SGDSN, 2025)",
+        "soort": "Broschüre",
+        "wat": "Offizieller Leitfaden der Behörden zur Vorbereitung auf eine große Krise: Notfallset für 72 Stunden, Warnsignale, Notrufnummern und Verhalten je nach Risiko.",
+        "voorbereiden": "Laden Sie den Leitfaden herunter, drucken Sie ihn aus und tragen Sie auf der Notizseite Ihre Nummern und den Aufbewahrungsort Ihres Notfallsets ein."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Rund um jedes französische Kernkraftwerk gilt ein PPI (plan particulier d'intervention) des Präfekten. Bei einem schnell verlaufenden Unfall warnt der Betreiber mit Sirenen die Bewohner bis 2 km, damit sie Schutz suchen und die Medien verfolgen. Der Präfekt kann bis 5 km sofort evakuieren und weiter bis 20 km Schutz suchen lassen. Bis 20 km werden vorab Jodtabletten verteilt, Maßnahmen für Essen und Trinken liegen bereit und die Bewohner erhalten zusätzliche Informationen. Die Zone wurde von 10 auf 20 km erweitert; die zusätzliche Jodverteilung in der Zone von 10 bis 20 km lief von 2019 bis 2021. Die 20 km sind eine Planungsgrenze, keine Grenze, jenseits derer nie Maßnahmen nötig sind. Andere Anlagen haben einen eigenen PPI mit eigenem Radius. Frankreich kennt keine feste Erweiterungszone. Für die ausländischen Kraftwerke gelten die Zonen des jeweiligen Landes.",
+      "coordinaten_status": "aus OpenStreetMap (Overpass, Stand 17. November 2026), Mittelpunkt des Geländes; © OpenStreetMap-Mitwirkende",
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk",
+        "Opwerking van splijtstof": "Wiederaufarbeitung von Brennstoff",
+        "Onderzoek en industrie (CEA en andere)": "Forschung und Industrie (CEA und andere)",
+        "Splijtstofcyclus (Orano)": "Brennstoffkreislauf (Orano)",
+        "Onderzoek (CEA)": "Forschung (CEA)",
+        "Onderzoek en medische isotopen": "Forschung und medizinische Isotope",
+        "Splijtstoffabricage (Framatome)": "Brennelementefertigung (Framatome)"
+      },
+      "kernboodschap": "Gehen Sie in ein Gebäude und bleiben Sie drinnen. Schließen Sie Türen und Fenster, dichten Sie sie ab und schalten Sie die Lüftung aus. Wenn Sie im Auto sind, gehen Sie in ein Gebäude. Berühren Sie draußen nichts, auch keine Fahrzeuge. Nehmen Sie eine Jodtablette nur, wenn der Präfekt es sagt."
+    },
+    "schuilen": {
+      "advies": "Frankreich hat nach unserem Kenntnisstand kein Netz öffentlicher Schutzräume. Der offizielle Rat bei einem Alarm: Gehen Sie in ein Gebäude und gehen Sie ohne Anweisung der Behörden nicht hinaus. Bleiben Sie nicht in einem Fahrzeug. Halten Sie sich von den Fenstern fern und öffnen Sie sie nicht. Machen Sie kein Feuer. Telefonieren Sie nicht, wenn es nicht nötig ist, damit das Netz für die Rettungsdienste frei bleibt. Befolgen Sie die Anweisungen in Radio, Fernsehen und über die offiziellen Kanäle. Holen Sie Ihre Kinder nicht von der Schule ab: Die Schule kümmert sich um sie."
+    },
+    "voorraad": {
+      "water_bron": "SGDSN, Leitfaden Tous responsables (2025): 6 Liter Flaschenwasser pro Person im Notfallset für 72 Stunden",
+      "water_status": "abgeleitet: Der Leitfaden nennt 6 Liter pro Person für 72 Stunden, keinen Wert pro Tag"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "European emergency number. You are put through to the right service. Free, day and night. Also works when you have run out of call credit, as long as there is a SIM card in the phone.",
+      "15": "SAMU: medical emergencies. Also for quick medical advice if your own doctor cannot be reached (Service d'accès aux soins).",
+      "17": "Police and gendarmerie (Police secours): crime, road accident or public disorder.",
+      "18": "Fire brigade (sapeurs-pompiers): fire, accident, explosion, gas leak, person in danger, drowning or flooding.",
+      "114": "Emergency number for people who are deaf, hard of hearing, deafblind or have aphasia. By text message, the urgence 114 app or info.urgence114.fr. Also if you need to alert the emergency services without speaking aloud.",
+      "196": "Sea rescue (CROSS), from the coast. At sea, VHF channel 16 comes first.",
+      "191": "Aeronautical rescue: aircraft in distress, aircraft accident or missing aircraft.",
+      "197": "Alerte attentat (terror alert): only active when the authorities launch the alerte attentat plan. Call if you have information for investigators.",
+      "115": "Samu social: emergency shelter for homeless people. Also to report someone in distress on the street. Day and night.",
+      "119": "Children in danger: for children and young people suffering violence and for anyone who is worried. Free and confidential, day and night.",
+      "116 000": "Missing or abducted children: help and information for the family, day and night.",
+      "116 117": "Permanence des soins ambulatoires: out-of-hours GP service. In a medical emergency, call 15.",
+      "3114": "Suicide prevention, day and night, free. Also if you are worried about someone.",
+      "3919": "Violences Femmes Info: helpline for women suffering violence and for witnesses. Day and night, free and anonymous. Not an emergency service; call 17 for that.",
+      "0 800 112 112": "Call-back number of the emergency services. You cannot make an emergency call with it. Save it as \"Services d'urgence\".",
+      "02 41 48 21 21": "Angers poison centre, day and night. If someone is not breathing or is unconscious, call 15.",
+      "05 56 96 40 80": "Bordeaux poison centre, day and night",
+      "08 00 59 59 59": "Lille poison centre, day and night",
+      "04 72 11 69 11": "Lyon poison centre, day and night",
+      "04 91 75 25 25": "Marseille poison centre, day and night",
+      "03 83 22 50 50": "Nancy poison centre, day and night",
+      "01 40 05 48 48": "Paris poison centre, day and night",
+      "05 61 77 74 47": "Toulouse poison centre, day and night"
+    },
+    "kanalen": {
+      "FR-Alert": {
+        "soort": "phone alert",
+        "wat": "Notification from the authorities to every mobile phone in the danger area, with its own sound, even in silent mode and on a locked screen. No sign-up and no app needed. A phone that is switched off or in flight mode receives nothing.",
+        "voorbereiden": "When there is danger, leave your phone on and out of flight mode. There is nothing to install."
+      },
+      "Sirenes (SAIP)": {
+        "naam": "Sirens (SAIP)",
+        "soort": "signal",
+        "wat": "France has more than 5000 sirens. Alarm: three signals of 1 minute and 41 seconds, each separated by 5 seconds of silence. All clear: a steady tone for 30 seconds. At dams a foghorn sounds: for 2 minutes, 2 seconds of sound and 3 seconds of pause.",
+        "voorbereiden": "The sirens are tested on the first Wednesday of every month. Ask your town hall at what time and where the nearest siren is."
+      },
+      "Radio en tv": {
+        "naam": "Radio and television",
+        "soort": "radio and television",
+        "wat": "The authorities have warnings and information broadcast on radio and television, in addition to sirens, FR-Alert and official social media accounts.",
+        "voorbereiden": "Keep a battery radio ready, with spare batteries."
+      },
+      "Overheid, préfecture en gemeente": {
+        "naam": "Government, prefecture and town hall",
+        "soort": "official website",
+        "wat": "In a major crisis the government, the prefecture and the town hall issue messages through their official channels. The government's risk portal is info.gouv.fr/risques.",
+        "voorbereiden": "Bookmark info.gouv.fr/risques and your prefecture's and town's websites."
+      },
+      "Géorisques": {
+        "soort": "official website",
+        "wat": "Shows the natural and technological risks in your area.",
+        "voorbereiden": "Look up your address. The official guide advises making a personal safety plan (PIMS) covering the risks around your home."
+      },
+      "Gids Tous responsables (SGDSN, 2025)": {
+        "naam": "Tous responsables guide (SGDSN, 2025)",
+        "soort": "brochure",
+        "wat": "Official government guide on preparing for a major crisis: 72-hour emergency kit, alarm signals, emergency numbers and what to do for each risk.",
+        "voorbereiden": "Download the guide, print it and fill in the notes page with your numbers and where your emergency kit is."
+      }
+    },
+    "nucleair": {
+      "opmerking": "Around each French nuclear power plant there is a PPI (plan particulier d'intervention) of the prefect. In a fast-developing accident the operator uses sirens to warn residents up to 2 km to shelter and follow the media. The prefect can order immediate evacuation up to 5 km and sheltering further out up to 20 km. Up to 20 km, iodine tablets are distributed in advance, measures for food and drink are ready and residents receive extra information. The zone was extended from 10 to 20 km; the extra iodine distribution in the zone from 10 to 20 km ran from 2019 to 2021. The 20 km is a planning limit, not a limit beyond which measures are never needed. Other installations have their own PPI with their own radius. France has no fixed extension zone. For foreign power plants, the zones are those of that country.",
+      "coordinaten_status": "from OpenStreetMap (Overpass, as of 17 November 2026), centre of the site; © OpenStreetMap contributors",
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant",
+        "Opwerking van splijtstof": "Nuclear fuel reprocessing",
+        "Onderzoek en industrie (CEA en andere)": "Research and industry (CEA and others)",
+        "Splijtstofcyclus (Orano)": "Fuel cycle (Orano)",
+        "Onderzoek (CEA)": "Research (CEA)",
+        "Onderzoek en medische isotopen": "Research and medical isotopes",
+        "Splijtstoffabricage (Framatome)": "Fuel fabrication (Framatome)"
+      },
+      "kernboodschap": "Go into a building and stay inside. Close doors and windows, seal them and switch off ventilation. If you are in a car, get into a building. Do not touch anything outside, including vehicles. Only take an iodine tablet if the prefect says so."
+    },
+    "schuilen": {
+      "advies": "As far as we know, France has no network of public shelters. The official advice in an alert: go into a building and do not go out without instructions from the authorities. Do not stay in a vehicle. Keep away from the windows and do not open them. Do not light a fire. Do not phone unless necessary, so that the network stays free for the emergency services. Follow the instructions on radio, television and the official channels. Do not fetch your children from school: the school will look after them."
+    },
+    "voorraad": {
+      "water_bron": "SGDSN, Tous responsables guide (2025): 6 litres of bottled water per person in the 72-hour emergency kit",
+      "water_status": "derived: the guide gives 6 litres per person for 72 hours, not a figure per day"
+    }
+  }
+}

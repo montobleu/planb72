@@ -1,0 +1,89 @@
+{
+  "code": "TN",
+  "naam": {
+    "nl": "Tunesië",
+    "fr": "Tunisie",
+    "de": "Tunesien",
+    "en": "Tunisia"
+  },
+  "talen": [
+    "ar"
+  ],
+  "bbox": [
+    7.5,
+    30.23,
+    11.6,
+    37.56
+  ],
+  "centrum": [
+    9.4,
+    34.0
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "190",
+      "wat": "Ambulance (SAMU)",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
+    },
+    {
+      "nummer": "198",
+      "wat": "Civiele bescherming: brand en verkeersongevallen",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
+    },
+    {
+      "nummer": "197",
+      "wat": "Politie (in steden)",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
+    },
+    {
+      "nummer": "193",
+      "wat": "Nationale Garde (platteland)",
+      "dringend": true,
+      "bron": "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Radio Tunisienne",
+      "soort": "radio en tv",
+      "wat": "Publieke radio van Tunesië.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie bij jou.",
+      "url": "https://www.radiotunisienne.tn/",
+      "bron": "https://www.radiotunisienne.tn/"
+    },
+    {
+      "naam": "Meteorologisch instituut (INM)",
+      "soort": "officiële website",
+      "wat": "Officiële weerwaarschuwingen (vigilantiekaart) bij gevaarlijk weer.",
+      "voorbereiden": "Bekijk de kaart bij storm, hitte of zware regen, zolang je verbinding hebt.",
+      "url": "https://www.meteo.tn/",
+      "bron": "https://www.meteo.tn/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Volg de officiële berichten via radio en tv.",
+    "bron": "https://www.radiotunisienne.tn/",
+    "uitbreidingszone_km": null,
+    "opmerking": "Tunesië heeft geen kerncentrale, en we vonden geen buitenlandse centrale binnen 100 km.",
+    "coordinaten_status": "geen locaties",
+    "sites": [],
+    "zones_bron": "https://www.radiotunisienne.tn/"
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "We vonden geen informatie over openbare schuilplaatsen. Volg de officiële berichten via radio en tv.",
+    "bron": "https://www.radiotunisienne.tn/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "De overheid noemt geen hoeveelheid water.",
+    "water_status": "We vonden geen officieel voorraadadvies.",
+    "advies_uren": null,
+    "advies_bron": "https://www.radiotunisienne.tn/"
+  }
+}

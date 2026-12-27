@@ -1,0 +1,97 @@
+{
+  "code": "AD",
+  "naam": {
+    "nl": "Andorra",
+    "fr": "Andorre",
+    "de": "Andorra",
+    "en": "Andorra"
+  },
+  "talen": [
+    "ca"
+  ],
+  "bbox": [
+    1.41,
+    42.43,
+    1.79,
+    42.66
+  ],
+  "centrum": [
+    1.6,
+    42.54
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "112",
+      "wat": "Algemeen noodnummer en bergredding",
+      "dringend": true,
+      "bron": "https://www.policia.ad"
+    },
+    {
+      "nummer": "110",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.policia.ad"
+    },
+    {
+      "nummer": "116",
+      "wat": "Medische spoeddienst (SUM)",
+      "dringend": true,
+      "bron": "https://www.policia.ad"
+    },
+    {
+      "nummer": "118",
+      "wat": "Brandweer",
+      "dringend": true,
+      "bron": "https://www.policia.ad"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "AD-ALERT",
+      "soort": "alarmering op de telefoon",
+      "wat": "Het officiële alarm van de regering via cell broadcast op alle geschikte gsm’s in een gebied, ook van bezoekers. Geen app, inschrijving of internet nodig.",
+      "voorbereiden": "Werk je telefoon bij (Android 12 of nieuwer, iOS 27 of nieuwer) en controleer dat noodmeldingen aan staan. Lees het hele bericht en volg het.",
+      "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/planificacio-i-emergencies/ad-alert"
+    },
+    {
+      "naam": "Radio en tv (RTVA)",
+      "soort": "radio en tv",
+      "wat": "De publieke omroep van Andorra. De regering vraagt om bij nood via officiële kanalen, tv en radio op de hoogte te blijven.",
+      "voorbereiden": "Hou een radio op batterijen klaar. Bel tijdens een noodsituatie alleen voor noodgevallen, zo blijven de lijnen vrij.",
+      "url": "https://www.andorradifusio.ad",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    },
+    {
+      "naam": "Protecció Civil (govern.ad)",
+      "soort": "officiële website",
+      "wat": "Officiële pagina’s met risico’s en zelfbeschermingsadvies voor thuis, op school en in de auto.",
+      "voorbereiden": "Zet een noodrugzak klaar voor het hele gezin thuis en een in de auto.",
+      "url": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells",
+      "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Er is geen apart overheidsadvies voor een kernongeval gevonden. Blijf kalm, volg de autoriteiten en informeer je via officiële kanalen, tv en radio.",
+    "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics",
+    "uitbreidingszone_km": null,
+    "opmerking": "Geen kerncentrale in Andorra en geen binnen 100 km. Daarom zijn er geen zones.",
+    "coordinaten_status": "niet van toepassing: geen sites",
+    "sites": [],
+    "zones_bron": null
+  },
+  "schuilen": {
+    "officieel_netwerk": null,
+    "advies": "Er is geen informatie gevonden over openbare schuilplaatsen. Volg de instructies in het alarm en op radio en tv. Werkt bellen niet, ga dan als het kan naar een post van politie of brandweer.",
+    "bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen Andorrese hoeveelheid water of aantal dagen gevonden",
+    "water_status": "niet bevestigd",
+    "advies_uren": null,
+    "advies_bron": "https://www.govern.ad/ca/ministeris-i-secretaries-d-estat/ministeri-de-justicia-i-interior/proteccio-civil/prevencio-i-sensibilitzacio/riscos-i-consells/consells-basics"
+  }
+}

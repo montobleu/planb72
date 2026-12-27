@@ -1,0 +1,149 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Numéro d'urgence général : tous les secours, y compris le secours en montagne",
+      "122": "Police",
+      "123": "Pompiers et secours",
+      "124": "Ambulance (aide médicale urgente)",
+      "116 111": "Ligne d'aide pour les enfants",
+      "080 888 888": "Ligne d'aide pour les parents"
+    },
+    "kanalen": {
+      "Radio Crne Gore": {
+        "soort": "radio et télévision",
+        "wat": "Radio publique (première chaîne). FM notamment : Podgorica 95,5, Lovćen 94,9, Bjelasica 92,1, Durmitor 96,1, Nikšić 88,0, Bar 99,8. Après une sirène, l'explication du danger y est diffusée.",
+        "voorbereiden": "Notez la fréquence de votre région et gardez une radio à piles."
+      },
+      "Sirenes": {
+        "naam": "Sirènes",
+        "soort": "signal",
+        "wat": "Danger immédiat : son modulé de 60 secondes. Fin du danger : son continu de 60 secondes. Essai : chaque premier mercredi du mois à 12.00 avec le son continu.",
+        "voorbereiden": "Apprenez les deux sons. Au son modulé : allumez la télévision ou la radio."
+      },
+      "Sms en mobiele waarschuwingen": {
+        "naam": "SMS et alertes mobiles",
+        "soort": "alerte sur le téléphone",
+        "wat": "Un système d'alerte moderne par diffusion cellulaire a été étudié en 2026 mais n'est pas encore en service. Ne comptez pas sur une alerte sur votre téléphone.",
+        "voorbereiden": "Fiez-vous aux sirènes, à la radio et à la télévision et convenez avec vos voisins de vous prévenir."
+      },
+      "Weerdienst (ZHMS)": {
+        "naam": "Service météo (ZHMS)",
+        "soort": "site officiel",
+        "wat": "Prévisions et avertissements officiels.",
+        "voorbereiden": "Enregistrez meteo.co.me et consultez-le en cas de mauvais temps annoncé."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Au signal de sirène de danger immédiat : allumez la télévision ou la radio, écoutez l'annonce sur la nature du danger et suivez les mesures.",
+      "opmerking": "Le Monténégro n'a pas de centrale nucléaire et il n'y en a aucune à moins de 100 km de la frontière. Aucun conseil public spécifique à un accident nucléaire n'a été trouvé.",
+      "coordinaten_status": "aucun site repris",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Aucune information officielle sur un réseau d'abris publics. En cas de feu de forêt près de la maison : restez à l'intérieur seulement si vous n'êtes pas sûr de pouvoir partir en sécurité. Faites rentrer tout le monde et les animaux, fermez portes et fenêtres et bouchez les ouvertures avec des linges humides."
+    },
+    "voorraad": {
+      "water_bron": "Aucune valeur officielle trouvée",
+      "water_status": "non renseigné : aucune source des autorités du pays trouvée"
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Allgemeiner Notruf: alle Rettungsdienste, auch Bergrettung",
+      "122": "Polizei",
+      "123": "Feuerwehr und Rettung",
+      "124": "Rettungsdienst (medizinischer Notfall)",
+      "116 111": "Hilfetelefon für Kinder",
+      "080 888 888": "Hilfetelefon für Eltern"
+    },
+    "kanalen": {
+      "Radio Crne Gore": {
+        "soort": "Radio und Fernsehen",
+        "wat": "Öffentliches Radio (erstes Programm). UKW unter anderem: Podgorica 95,5, Lovćen 94,9, Bjelasica 92,1, Durmitor 96,1, Nikšić 88,0, Bar 99,8. Nach einem Sirenensignal wird hier die Gefahr erklärt.",
+        "voorbereiden": "Notieren Sie die Frequenz Ihrer Region und halten Sie ein Batterieradio bereit."
+      },
+      "Sirenes": {
+        "naam": "Sirenen",
+        "soort": "Signal",
+        "wat": "Unmittelbare Gefahr: auf- und abschwellender Ton von 60 Sekunden. Entwarnung: Dauerton von 60 Sekunden. Probe: jeden ersten Mittwoch im Monat um 12.00 Uhr mit dem Dauerton.",
+        "voorbereiden": "Prägen Sie sich die beiden Töne ein. Beim auf- und abschwellenden Ton: Fernseher oder Radio einschalten."
+      },
+      "Sms en mobiele waarschuwingen": {
+        "naam": "SMS und Mobilfunkwarnungen",
+        "soort": "Warnung auf das Telefon",
+        "wat": "Ein modernes Warnsystem über Cell Broadcast wurde 2026 untersucht, ist aber noch nicht in Betrieb. Verlassen Sie sich nicht auf eine Warnung auf dem Telefon.",
+        "voorbereiden": "Verlassen Sie sich auf Sirenen, Radio und Fernsehen und vereinbaren Sie mit Nachbarn, sich gegenseitig zu warnen."
+      },
+      "Weerdienst (ZHMS)": {
+        "naam": "Wetterdienst (ZHMS)",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Wettervorhersagen und Warnungen.",
+        "voorbereiden": "Speichern Sie meteo.co.me und schauen Sie bei drohendem Unwetter nach."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "Beim Sirenensignal für unmittelbare Gefahr: Schalten Sie Fernseher oder Radio ein, hören Sie die Mitteilung zur Art der Gefahr und befolgen Sie die Maßnahmen.",
+      "opmerking": "Montenegro hat kein Kernkraftwerk, und es gibt keines innerhalb von 100 km der Grenze. Ein öffentlicher Rat speziell für einen Nuklearunfall wurde nicht gefunden.",
+      "coordinaten_status": "keine Standorte aufgenommen",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "Zu einem Netz öffentlicher Schutzräume wurden keine amtlichen Angaben gefunden. Bei Waldbrand nahe am Haus: Bleiben Sie nur drinnen, wenn Sie nicht sicher sind, gefahrlos wegzukommen. Holen Sie alle und die Haustiere herein, schließen Sie Fenster und Türen und dichten Sie Öffnungen mit nassen Tüchern ab."
+    },
+    "voorraad": {
+      "water_bron": "Kein offizieller Wert gefunden",
+      "water_status": "nicht ausgefüllt: keine Quelle der Behörden des Landes gefunden"
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "General emergency number: all emergency services, including mountain rescue",
+      "122": "Police",
+      "123": "Fire and rescue service",
+      "124": "Ambulance (emergency medical help)",
+      "116 111": "Child helpline",
+      "080 888 888": "Parent helpline"
+    },
+    "kanalen": {
+      "Radio Crne Gore": {
+        "soort": "radio and TV",
+        "wat": "Public radio (first programme). FM includes: Podgorica 95.5, Lovćen 94.9, Bjelasica 92.1, Durmitor 96.1, Nikšić 88.0, Bar 99.8. After a siren, the danger is explained here.",
+        "voorbereiden": "Write down the frequency for your area and keep a battery radio ready."
+      },
+      "Sirenes": {
+        "naam": "Sirens",
+        "soort": "signal",
+        "wat": "Immediate danger: wailing tone for 60 seconds. All clear: steady tone for 60 seconds. Test: every first Wednesday of the month at 12:00 with the steady tone.",
+        "voorbereiden": "Learn the two tones. At the wailing tone: turn on the TV or radio."
+      },
+      "Sms en mobiele waarschuwingen": {
+        "naam": "SMS and mobile alerts",
+        "soort": "alerts on your phone",
+        "wat": "A modern cell broadcast warning system was studied in 2026 but is not yet in use. Do not count on an alert on your phone.",
+        "voorbereiden": "Rely on sirens, radio and TV and agree with neighbours to warn each other."
+      },
+      "Weerdienst (ZHMS)": {
+        "naam": "Weather service (ZHMS)",
+        "soort": "official website",
+        "wat": "Official forecasts and warnings.",
+        "voorbereiden": "Bookmark meteo.co.me and check it when severe weather threatens."
+      }
+    },
+    "nucleair": {
+      "kernboodschap": "At the siren signal for immediate danger: turn on the TV or radio, listen to the announcement about the type of danger and follow the measures.",
+      "opmerking": "Montenegro has no nuclear power plant and there is none within 100 km of the border. No public advice specifically for a nuclear accident was found.",
+      "coordinaten_status": "no sites listed",
+      "soorten": {}
+    },
+    "schuilen": {
+      "advies": "No official information about a network of public shelters was found. With a forest fire close to the house: stay inside only if you are not sure you can leave safely. Bring everyone and the pets in, close windows and doors and block openings with wet cloths."
+    },
+    "voorraad": {
+      "water_bron": "No official value found",
+      "water_status": "left empty: no source from the country's own authorities found"
+    }
+  }
+}

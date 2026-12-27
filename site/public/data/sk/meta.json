@@ -1,0 +1,12 @@
+{
+  "land": "SK",
+  "lagen": {
+    "nucleair": {
+      "naam": "Nucleaire sites en zones",
+      "aantal": 3,
+      "zones": 2,
+      "bytes": 3649,
+      "bron": "data/landen/sk.json"
+    }
+  }
+}

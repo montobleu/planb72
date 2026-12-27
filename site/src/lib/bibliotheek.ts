@@ -2,6 +2,7 @@
 // Hier staat wat niet aan de pagina of een worker hangt. Zie docs/bibliotheek.md.
 import catalogus from '../../../data/bibliotheek.json' with { type: 'json' };
 import type { Taal } from '../i18n/talen';
+import { opSchijf, schijfDeel, type SchijfDeel } from './schijf.ts';
 
 export type Versie = { bestand: string; bytes: number; sha256: string };
 export type Soort =
@@ -35,6 +36,8 @@ export type Staat = Versie & {
   binnen: number; som?: { h: number[]; n: number };
   /** Eigen bestand, gekopieerd van schijf of USB-stick. */
   eigen?: { naam: string };
+  /** Staat naast de site op schijf (startprogramma): lezen kan, verwijderen doe je in de map zelf. */
+  schijf?: boolean;
 };
 
 const naamGoed = /^[a-z0-9][a-z0-9._-]*$/i;
@@ -58,11 +61,23 @@ async function leesStaat(map: FileSystemDirectoryHandle, id: string): Promise<St
 
 export const opslagId = (v: Versie) => v.bestand.replace(/\.zim$/, '');
 
+async function opSchijfStaan(): Promise<Staat[]> {
+  const uit: Staat[] = [];
+  for (const [pad, bytes] of (await opSchijf()) ?? []) {
+    const bestand = /^zim\/([^/]+\.zim)$/.exec(pad)?.[1];
+    if (!bestand) continue;
+    const p = PAKKETTEN.find((x) => x.bestand === bestand);
+    const id = bestand.replace(/\.zim$/, '');
+    uit.push({ id, pakket: p?.id ?? id, bestand, bytes, sha256: p?.sha256 ?? '', klaar: true, gezet: '', binnen: bytes, schijf: true, ...(p ? {} : { eigen: { naam: bestand } }) });
+  }
+  return uit;
+}
+
 /** Alles wat (geheel of gedeeltelijk) op dit toestel staat. */
 export async function opToestel(): Promise<Staat[]> {
+  const uit: Staat[] = await opSchijfStaan();
   const map = await opslagMap();
-  if (!map) return [];
-  const uit: Staat[] = [];
+  if (!map) return uit;
   for await (const naam of (map as any).keys() as AsyncIterable<string>) {
     if (!naam.endsWith('.json')) continue;
     const s = await leesStaat(map, naam.slice(0, -5));
@@ -72,8 +87,10 @@ export async function opToestel(): Promise<Staat[]> {
   return uit.sort((a, b) => b.id.localeCompare(a.id));
 }
 
-export async function bestandVan(id: string): Promise<File | null> {
+export async function bestandVan(id: string): Promise<File | SchijfDeel | null> {
   if (!naamGoed.test(id)) return null;
+  const bytes = (await opSchijf())?.get(`zim/${id}.zim`);
+  if (bytes) return schijfDeel(`zim/${id}.zim`, bytes);
   const map = await opslagMap();
   if (!map || !(await leesStaat(map, id))?.klaar) return null;
   try { return await (await map.getFileHandle(`${id}.zim`)).getFile(); } catch { return null; }

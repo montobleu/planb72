@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","bron":"https://rescue.mia.gov.am/api/assets/62fb6edc-f5e6-4712-ab51-d800af1ae1a1","coordinaten_status":"uit OpenStreetMap (27-12-2026)","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[44.1475,40.1803]},"properties":{"site":"metsamor","naam":"Metsamor","soort":"Kerncentrale","land":"AM"}}]}

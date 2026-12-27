@@ -18,7 +18,7 @@ const stand = (s: string) => (s === 'beschikbaar' ? d.beschikbaar : s === 'opbou
     {d.vormen.map(([t, u, s, link]) => (
       <tr>
         <th scope="row" style="width:16rem">{t}</th>
-        <td>{u}{link && <> <a href={pad(taal, link)}>{d.verder}</a></>}</td>
+        <td>{u}{link && <> {link === 'ZIP' ? <a href="/data/programma/planb72-computer.zip" download>{d.zip}</a> : <a href={pad(taal, link)}>{d.verder}</a>}</>}</td>
         <td style="width:9rem"><span class={`label ${s === 'beschikbaar' ? 'officieel' : ''}`}>{stand(s)}</span></td>
       </tr>
     ))}
@@ -27,7 +27,7 @@ const stand = (s: string) => (s === 'beschikbaar' ? d.beschikbaar : s === 'opbou
 <h2>{d.groottesTitel}</h2>
 <div class="tabel-wrap"><table>
   <thead><tr>{d.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
-  <tbody>{d.pakketten.map(([p, v, i, s]) => <tr><th scope="row">{p}</th><td>{v}</td><td>{i}</td><td>{stand(s)}</td></tr>)}</tbody>
+  <tbody>{d.pakketten.map(([p, v, i]) => <tr><th scope="row">{p}</th><td>{v}</td><td>{i}</td></tr>)}</tbody>
 </table></div>
 <h2>{d.echtTitel}</h2>
 <p>{d.echt}</p>

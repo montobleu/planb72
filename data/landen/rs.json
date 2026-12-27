@@ -1,0 +1,155 @@
+{
+  "code": "RS",
+  "naam": {
+    "nl": "Servië",
+    "fr": "Serbie",
+    "de": "Serbien",
+    "en": "Serbia"
+  },
+  "talen": [
+    "sr"
+  ],
+  "bbox": [
+    18.81,
+    42.23,
+    23.01,
+    46.19
+  ],
+  "centrum": [
+    20.9,
+    44.2
+  ],
+  "bijgewerkt": "2026-12-27",
+  "status": "concept",
+  "noodnummers": [
+    {
+      "nummer": "192",
+      "wat": "Politie",
+      "dringend": true,
+      "bron": "https://www.ratel.rs/uploads/documents/empire_plugin/672f179be81e2.pdf"
+    },
+    {
+      "nummer": "193",
+      "wat": "Brandweer en redding",
+      "dringend": true,
+      "bron": "https://www.ratel.rs/uploads/documents/empire_plugin/672f179be81e2.pdf"
+    },
+    {
+      "nummer": "194",
+      "wat": "Ambulance",
+      "dringend": true,
+      "bron": "https://www.ratel.rs/uploads/documents/empire_plugin/672f179be81e2.pdf"
+    },
+    {
+      "nummer": "112",
+      "wat": "Europees noodnummer, doorgeschakeld naar een alarmcentrale. Het 112-systeem is nog in opbouw: bel liefst rechtstreeks 192, 193 of 194.",
+      "dringend": true,
+      "bron": "https://www.ratel.rs/uploads/documents/empire_plugin/672f179be81e2.pdf"
+    },
+    {
+      "nummer": "1985",
+      "wat": "Meldcentrum voor waarschuwing en alarmering",
+      "dringend": false,
+      "bron": "https://www.ratel.rs/uploads/documents/empire_plugin/672f179be81e2.pdf"
+    },
+    {
+      "nummer": "011 3608 440",
+      "wat": "Gifcentrum van de Militaire Medische Academie (vanaf 14 jaar)",
+      "dringend": false,
+      "bron": "https://static.beograd.rs/Binary/11902/Spisak-dezurnih-zdravstvenih-ustanova-septembar-2026.pdf"
+    },
+    {
+      "nummer": "0800 309 309",
+      "wat": "Zelfmoordpreventielijn (keuze 1), dag en nacht",
+      "dringend": false,
+      "bron": "https://www.unicef.org/serbia/sve-je-ok-kada-tra%C5%BEi%C5%A1-pomo%C4%87"
+    },
+    {
+      "nummer": "116 111",
+      "wat": "Kindertelefoon (NADEL)",
+      "dringend": false,
+      "bron": "https://www.unicef.org/serbia/sve-je-ok-kada-tra%C5%BEi%C5%A1-pomo%C4%87"
+    }
+  ],
+  "kanalen": [
+    {
+      "naam": "Sms-waarschuwing (MUP)",
+      "soort": "alarmering op de telefoon",
+      "wat": "Sinds 2024 stuurt de dienst voor noodsituaties sms-berichten bij direct gevaar, naar wie in het bedreigde district of de gemeente is.",
+      "voorbereiden": "Lees zulke sms'en meteen en waarschuw buren zonder telefoon.",
+      "url": "https://vreme.com/drustvo/srbija-uvela-sistem-za-brza-upozorenja-sms-poruke-o-neposrednoj-opasnosti/",
+      "bron": "https://vreme.com/drustvo/srbija-uvela-sistem-za-brza-upozorenja-sms-poruke-o-neposrednoj-opasnosti/"
+    },
+    {
+      "naam": "Radio Beograd 1 (RTS)",
+      "soort": "radio en tv",
+      "wat": "Openbare omroep. Bij een noodsituatie komen instructies via radio en tv. FM vanaf de Avala bij Belgrado: 95,3.",
+      "voorbereiden": "Hou een radio op batterijen klaar en noteer de frequentie voor jouw streek.",
+      "url": "https://direct.igorfuna.com/transmitting-sites/serbia/avala-tower",
+      "bron": "https://prezentacije.mup.gov.rs/svs/HTML/Vanredne%20situacije%20latinica_Final.pdf"
+    },
+    {
+      "naam": "Sector voor noodsituaties (MUP)",
+      "soort": "officiële website",
+      "wat": "Advies per ramp en de gezinshandleiding van het ministerie van Binnenlandse Zaken.",
+      "voorbereiden": "Download de gezinshandleiding en bewaar ze op papier.",
+      "url": "https://prezentacije.mup.gov.rs/svs/",
+      "bron": "https://prezentacije.mup.gov.rs/svs/"
+    }
+  ],
+  "nucleair": {
+    "kernboodschap": "Ga meteen naar binnen. Laat bovenkleding buiten als je lang buiten was. Sluit ramen en deuren, zet de ventilatie uit, dicht kieren en blijf binnen tot nader bericht, reken op 24 uur. Luister naar radio of tv.",
+    "bron": "https://prezentacije.mup.gov.rs/svs/HTML/Vanredne%20situacije%20latinica_Final.pdf",
+    "uitbreidingszone_km": null,
+    "opmerking": "Servië heeft geen kerncentrale. In Vinča bij Belgrado staan een stilgelegde onderzoeksreactor en opslag van radioactief afval. Paks (Hongarije) en Kozloduy (Bulgarije) liggen op ongeveer 100 km of minder van de grens.",
+    "coordinaten_status": "coördinaten uit OpenStreetMap (27-12-2026): middelpunt van het terrein",
+    "sites": [
+      {
+        "id": "vinča",
+        "naam": "Vinča",
+        "soort": "Onderzoeksreactor",
+        "land": "RS",
+        "lat": 44.7585,
+        "lon": 20.5987,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "paks",
+        "naam": "Paks",
+        "soort": "Kerncentrale",
+        "land": "HU",
+        "lat": 46.5776,
+        "lon": 18.8487,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      },
+      {
+        "id": "kozloduy",
+        "naam": "Kozloduy",
+        "soort": "Kerncentrale",
+        "land": "BG",
+        "lat": 43.75,
+        "lon": 23.77,
+        "schuilen_km": null,
+        "jodium_km": null,
+        "evacuatie_km": null
+      }
+    ],
+    "zones_bron": "https://prezentacije.mup.gov.rs/svs/HTML/Vanredne%20situacije%20latinica_Final.pdf"
+  },
+  "schuilen": {
+    "officieel_netwerk": true,
+    "advies": "Servië heeft openbare en blokschuilkelders: het staatsbedrijf voor schuilplaatsen beheert er 1442 in 48 gemeenten. Ga na waar de dichtstbijzijnde is. Kun je er niet heen, schuil dan in huis.",
+    "bron": "https://www.sklonista.co.rs/"
+  },
+  "voorraad": {
+    "water_liter_pp_per_dag": null,
+    "water_bron": "Geen officiële waarde gevonden",
+    "water_status": "niet ingevuld: geen bron van de eigen overheid gevonden",
+    "advies_uren": null,
+    "advies_bron": "https://prezentacije.mup.gov.rs/svs/HTML/Vanredne%20situacije%20latinica_Final.pdf"
+  }
+}

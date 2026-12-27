@@ -1,0 +1,140 @@
+{
+  "fr": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ministère des Situations d'urgence : incendie, catastrophe, matières dangereuses, ou si le 102 ou le 103 ne répond pas. Gratuit, jour et nuit.",
+      "101": "Pompiers",
+      "102": "Police",
+      "103": "Ambulance",
+      "104": "Service du gaz, en cas de fuite",
+      "116111": "Ligne d'aide pour les enfants, jour et nuit"
+    },
+    "kanalen": {
+      "Sirenes en luidsprekers": {
+        "naam": "Sirènes et haut-parleurs",
+        "soort": "signal",
+        "wat": "Le signal « danger de radiation » dure 2 à 3 minutes par sirènes, haut-parleurs, radio et télévision. Suivez alors immédiatement les consignes.",
+        "voorbereiden": "Si vous entendez une longue sirène, allumez la radio ou la télévision."
+      },
+      "AzTV en publieke radio": {
+        "naam": "AzTV et radio publique",
+        "soort": "radio et télévision",
+        "wat": "Les signaux d'alerte et les informations officielles passent par la radio et la télévision.",
+        "voorbereiden": "Gardez une radio à piles et des piles de rechange."
+      },
+      "Ministerie van Noodsituaties": {
+        "naam": "Ministère des Situations d'urgence",
+        "soort": "site officiel",
+        "wat": "Annonces officielles sur les incendies, catastrophes et la météo, et consignes.",
+        "voorbereiden": "Enregistrez fhn.gov.az dans vos favoris."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Centrale nucléaire"
+      },
+      "kernboodschap": "Fermez bien portes, fenêtres et ventilation et restez à l'intérieur ou dans un abri souterrain. Suivez les informations officielles. Ne partez ou ne revenez que si les autorités le disent.",
+      "opmerking": "L'Azerbaïdjan n'a pas de centrale nucléaire. La centrale arménienne de Metsamor se trouve à moins de 100 km du Nakhitchevan. Nous n'avons trouvé ni zones officielles en km ni conseil sur l'iode.",
+      "coordinaten_status": "d'après OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "En cas de radiation ou d'explosion nucléaire : gagnez au plus vite un local fermé ou un abri souterrain. Nous n'avons pas trouvé de liste publique d'abris."
+    },
+    "voorraad": {
+      "water_bron": "Les autorités n'indiquent pas de quantité d'eau.",
+      "water_status": "Le ministère demande un sac d'urgence avec aliments secs et eau pour au moins 3 jours, sans nombre de litres."
+    }
+  },
+  "de": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Katastrophenschutzministerium: Brand, Katastrophe, Gefahrstoffe, oder wenn 102 oder 103 nicht erreichbar sind. Kostenlos, rund um die Uhr.",
+      "101": "Feuerwehr",
+      "102": "Polizei",
+      "103": "Rettungsdienst",
+      "104": "Gasversorger, bei Gasleck",
+      "116111": "Kinderhilfetelefon, rund um die Uhr"
+    },
+    "kanalen": {
+      "Sirenes en luidsprekers": {
+        "naam": "Sirenen und Lautsprecher",
+        "soort": "Signal",
+        "wat": "Das Signal „Strahlengefahr“ ertönt 2 bis 3 Minuten über Sirenen, Lautsprecher, Radio und Fernsehen. Dann sofort die Anweisungen befolgen.",
+        "voorbereiden": "Bei langem Sirenenton Radio oder Fernseher einschalten."
+      },
+      "AzTV en publieke radio": {
+        "naam": "AzTV und öffentliches Radio",
+        "soort": "Radio und Fernsehen",
+        "wat": "Alarmsignale und amtliche Informationen kommen über Radio und Fernsehen.",
+        "voorbereiden": "Halten Sie ein Batterieradio und Ersatzbatterien bereit."
+      },
+      "Ministerie van Noodsituaties": {
+        "naam": "Katastrophenschutzministerium",
+        "soort": "offizielle Website",
+        "wat": "Amtliche Meldungen zu Bränden, Katastrophen und Wetter sowie Verhaltensregeln.",
+        "voorbereiden": "Speichern Sie fhn.gov.az als Lesezeichen."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Kernkraftwerk"
+      },
+      "kernboodschap": "Türen, Fenster und Lüftung dicht schließen und drinnen oder in einem unterirdischen Schutzraum bleiben. Folgen Sie den amtlichen Informationen. Nur weggehen oder zurückkehren, wenn die Behörden es sagen.",
+      "opmerking": "Aserbaidschan hat kein Kernkraftwerk. Das armenische Kraftwerk Metsamor liegt weniger als 100 km von Nachitschewan entfernt. Wir haben keine amtlichen Zonen in km und keinen Jodrat gefunden.",
+      "coordinaten_status": "aus OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "Bei Strahlung oder Kernexplosion: so schnell wie möglich einen geschlossenen Raum oder unterirdischen Schutzraum aufsuchen. Eine öffentliche Liste haben wir nicht gefunden."
+    },
+    "voorraad": {
+      "water_bron": "Die Behörden nennen keine Wassermenge.",
+      "water_status": "Das Ministerium verlangt einen Notfallrucksack mit Trockennahrung und Wasser für mindestens 3 Tage, ohne Literangabe."
+    }
+  },
+  "en": {
+    "vertaling": "machine",
+    "noodnummers": {
+      "112": "Ministry of Emergency Situations: fire, disaster, hazardous substances, or if 102 or 103 cannot be reached. Free, day and night.",
+      "101": "Fire service",
+      "102": "Police",
+      "103": "Ambulance",
+      "104": "Gas supplier, for a gas leak",
+      "116111": "Child helpline, day and night"
+    },
+    "kanalen": {
+      "Sirenes en luidsprekers": {
+        "naam": "Sirens and loudspeakers",
+        "soort": "signal",
+        "wat": "The \"radiation danger\" signal lasts 2 to 3 minutes via sirens, loudspeakers, radio and TV. Then follow the instructions at once.",
+        "voorbereiden": "If you hear a long siren, turn on the radio or TV."
+      },
+      "AzTV en publieke radio": {
+        "naam": "AzTV and public radio",
+        "soort": "radio and TV",
+        "wat": "Alarm signals and official information are broadcast on radio and TV.",
+        "voorbereiden": "Keep a battery radio and spare batteries ready."
+      },
+      "Ministerie van Noodsituaties": {
+        "naam": "Ministry of Emergency Situations",
+        "soort": "official website",
+        "wat": "Official notices on fires, disasters and weather, and safety rules.",
+        "voorbereiden": "Bookmark fhn.gov.az."
+      }
+    },
+    "nucleair": {
+      "soorten": {
+        "Kerncentrale": "Nuclear power plant"
+      },
+      "kernboodschap": "Close doors, windows and ventilation tightly and stay indoors or in an underground shelter. Follow official information. Only leave or return when the authorities say so.",
+      "opmerking": "Azerbaijan has no nuclear power plant. Armenia's Metsamor plant is less than 100 km from Nakhchivan. We found no official zones in km and no iodine advice.",
+      "coordinaten_status": "from OpenStreetMap (27-12-2026)"
+    },
+    "schuilen": {
+      "advies": "In case of radiation or a nuclear explosion: get into an enclosed space or underground shelter as fast as possible. We found no public list of shelters."
+    },
+    "voorraad": {
+      "water_bron": "The government does not state an amount of water.",
+      "water_status": "The ministry asks for an emergency bag with dry food and water for at least 3 days, without a number of litres."
+    }
+  }
+}
