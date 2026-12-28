@@ -121,7 +121,13 @@ Het script voegt samen met wijzigingen die intussen in git gebeurden, draait `pi
 
 **Teksten die je rechtstreeks in git wijzigt**, komen in de geschiedenis als je `geschiedenis-vullen.mjs` opnieuw draait. Doe dat na elke grotere wijziging: anders werken bijdragers op een oude tekst. Opnieuw draaien kan geen kwaad.
 
-**Alleen teksten.** Noodnummers (`data/landen/`), kaartlagen en code lopen via GitHub.
+**Kaartpunten** (ziekenhuizen, apotheken, kranen, schuilplekken …) lopen langs dezelfde weg als teksten: voorstellen, twee goedkeuringen, aanvaarden, geschiedenis. Noodnummers (`data/landen/`) en code lopen via GitHub.
+
+- Schermen: `/bijdragen/plekken/` (kaart en lijst) en `/bijdragen/plek/` (verbeteren, als gesloten melden, toevoegen). Vanaf de kaart in de app gaat een link rechtstreeks naar de plek.
+- Een plek heet in de databank `plekken/<land>/<laag>/<id op de kaart>`; de inhoud is JSON in vaste volgorde (`public/bijdragen/plek.js`). Pas bij het eerste voorstel legt de Worker vast wat er op de kaart stond.
+- De kaart zelf is de pagina `/punt/` van planb72.org, als kader in de schermen. Ze geeft alleen coördinaten en gegevens van plekken door. Alleen `https://beheer.planb72.org` mag haar insluiten (`public/_headers`).
+- Bij een kaartpunt vraagt Claude geen advies.
+- `node scripts/bijdragen-ophalen.mjs` zet aanvaarde plekken in `data/eigen/<land>/<laag>.json`. Na een uitrol staan ze op de kaart: `/data/eigen.json` past ze toe op de kaartlagen, ook op die in R2 (`src/lib/eigen.ts`).
 
 ## Kopie van het logboek
 

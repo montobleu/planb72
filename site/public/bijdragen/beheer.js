@@ -3,6 +3,7 @@
 import { api, bezig, datum, ga, h, keuze, label, mag, meld, pad, param, redenVeld, select, stroom, t, tijd, toestand, veld, venster, vervang, wie, zetTitel } from './gemeen.js';
 import { voorstelRij } from './voorstel.js';
 import { badges } from './badges.js';
+import { kenmerk } from './plekdelen.js';
 
 const TABS = [['wachtrij', 'Wachtrij'], ['aanvragen', 'Aanvragen'], ['meldingen', 'Meldingen'], ['gebruikers', 'Gebruikers'], ['logboek', 'Logboek'], ['instellingen', 'Instellingen'], ['cijfers', 'Cijfers']];
 const naar = (/** @type {string} */ tab, extra = '') => `${pad('beheer/')}?tab=${tab}${extra}`;
@@ -40,9 +41,9 @@ async function wachtrij(/** @type {HTMLElement} */ vlak, /** @type {any} */ o) {
     blok('Nieuw, nog niet nagekeken', nieuw, 'Geen nieuwe voorstellen.'),
     blok('In nazicht', bezigMet, 'Geen voorstellen in nazicht.'),
     h('h2', null, `Aanvaard, nog niet gepubliceerd (${o.wachtOpPublicatie.length})`),
-    h('p', { class: 'klein' }, 'Deze teksten gaan online met ', h('code', null, 'node scripts/bijdragen-ophalen.mjs'), ' en een uitrol van de site. Zie docs/bijdragen.md.'),
+    h('p', { class: 'klein' }, 'Dit gaat online met ', h('code', null, 'node scripts/bijdragen-ophalen.mjs'), ' en een uitrol van de site. Zie docs/bijdragen.md.'),
     o.wachtOpPublicatie.length ? h('ul', { class: 'lijst' }, o.wachtOpPublicatie.map((/** @type {any} */ v) => h('li', null,
-      h('a', { class: 'titel', href: `${pad('geschiedenis/')}?tekst=${v.tekst}` }, v.titel), h('span', { class: 'meta' }, `${v.taal.toUpperCase()} · versie ${v.nr}`, v.voorstel && ` · voorstel ${v.voorstel}`, ' · ', tijd(v.tijd))))) : leeg('Alles is gepubliceerd.'),
+      h('a', { class: 'titel', href: `${pad('geschiedenis/')}?tekst=${encodeURIComponent(v.tekst)}` }, v.titel), h('span', { class: 'meta' }, `${kenmerk(v.tekst, v.taal)} · versie ${v.nr}`, v.voorstel && ` · voorstel ${v.voorstel}`, ' · ', tijd(v.tijd))))) : leeg('Alles is gepubliceerd.'),
     h('h2', null, `Vertalingen na te kijken (${o.vertalingen.length})`),
     o.vertalingen.length ? h('details', null, h('summary', null, 'Lijst tonen'), h('ul', { class: 'lijst' }, o.vertalingen.map((/** @type {any} */ v) => h('li', null,
       h('a', { class: 'titel', lang: v.taal, href: `${pad('bewerken/')}?tekst=${v.id}` }, v.titel), h('span', { class: 'meta' }, `${v.taal.toUpperCase()} · sinds `, tijd(v.na_te_kijken)))))) : leeg('Geen.'));
@@ -219,7 +220,7 @@ async function kopie(/** @type {HTMLElement} */ stand) {
 /* ---------- Instellingen ---------- */
 
 const NAMEN = /** @type {Record<string, [string, string]>} */ ({
-  nodig_kritiek: ['Goedkeuringen voor kritieke teksten', 'Eerste hulp, noodscenario’s, nucleair, water, gezondheid (docs/nazicht.md).'],
+  nodig_kritiek: ['Goedkeuringen voor kritieke teksten en kaartpunten', 'Eerste hulp, noodscenario’s, nucleair, water, gezondheid (docs/nazicht.md).'],
   nodig_gewoon: ['Goedkeuringen voor andere teksten', ''],
   deskundige_vereist: ['Deskundige verplicht', 'Zet dit pas uit als er geen deskundigen zijn, en vermeld waarom.'],
   ervaren_aantal: ['Ervaren bijdrager: aanvaarde voorstellen', ''],

@@ -396,8 +396,8 @@ const nl = {
     noot: 'De kaart toont locaties, niet of een voorziening open of beschikbaar is.',
     herkomst: 'Herkomst van een punt',
     herkomstUitleg: { officieel: 'uit een officiële lijst van locaties (bv. ziekenhuiscampussen)', nagekeken: 'aangevuld en nagekeken door PlanB72', osm: 'uit OpenStreetMap, niet apart nagekeken' } as Record<string, string>,
-    melden: 'Plek ontbreekt of klopt niet',
-    meldenUitleg: 'Je melding blijft op dit toestel tot je ze verstuurt. Versturen gaat via een vooraf ingevuld GitHub-issue dat je zelf nakijkt; daarvoor heb je een GitHub-account nodig. Persoonsgegevens zijn niet nodig. Twee mensen kijken elke melding na voor ze op de kaart komt.',
+    melden: 'Plek toevoegen of verbeteren',
+    meldenUitleg: 'Je melding blijft op dit toestel tot je ze verstuurt. Versturen opent het formulier op planb72.org, vooraf ingevuld; je kijkt het na en dient het in, ook zonder account. Persoonsgegevens zijn niet nodig. Twee mensen kijken elke wijziging na voor ze op de kaart komt.',
     formulier: {
       wat: 'Wat is er?', ontbreekt: 'Deze plek ontbreekt op de kaart', kloptNiet: 'Naam, adres of punt klopt niet', gesloten: 'Deze plek bestaat niet meer',
       soort: 'Soort plek', naam: 'Naam', adres: 'Adres', adresHint: 'Straat, huisnummer, postcode en gemeente.', punt: 'Punt op de kaart', kiesPunt: 'Kies op de kaart', geenPunt: 'Nog geen punt gekozen.',
@@ -796,8 +796,8 @@ const fr: Teksten = {
     noot: "La carte montre des emplacements, pas si un service est ouvert ou disponible.",
     herkomst: "Origine d'un point",
     herkomstUitleg: { officieel: "d'une liste officielle de lieux (p. ex. sites hospitaliers)", nagekeken: 'ajouté et vérifié par PlanB72', osm: "d'OpenStreetMap, sans vérification séparée" } as Record<string, string>,
-    melden: 'Lieu manquant ou incorrect',
-    meldenUitleg: "Votre signalement reste sur cet appareil jusqu'à ce que vous l'envoyiez. L'envoi passe par une issue GitHub préremplie que vous vérifiez vous-même ; il faut un compte GitHub. Aucune donnée personnelle n'est nécessaire. Deux personnes vérifient chaque signalement avant qu'il n'apparaisse sur la carte.",
+    melden: 'Ajouter ou corriger un lieu',
+    meldenUitleg: "Votre signalement reste sur cet appareil jusqu'à ce que vous l'envoyiez. L'envoi ouvre le formulaire prérempli sur planb72.org ; vous le vérifiez et le soumettez, même sans compte. Aucune donnée personnelle n'est nécessaire. Deux personnes vérifient chaque modification avant qu'elle n'apparaisse sur la carte.",
     formulier: {
       wat: "De quoi s'agit-il ?", ontbreekt: 'Ce lieu manque sur la carte', kloptNiet: "Le nom, l'adresse ou le point est incorrect", gesloten: "Ce lieu n'existe plus",
       soort: 'Type de lieu', naam: 'Nom', adres: 'Adresse', adresHint: 'Rue, numéro, code postal et commune.', punt: 'Point sur la carte', kiesPunt: 'Choisir sur la carte', geenPunt: 'Aucun point choisi.',
@@ -1197,8 +1197,8 @@ const de: Teksten = {
     noot: 'Die Karte zeigt Standorte, nicht ob eine Einrichtung geöffnet oder verfügbar ist.',
     herkomst: 'Herkunft eines Punktes',
     herkomstUitleg: { officieel: 'aus einer amtlichen Liste von Standorten (z. B. Krankenhausstandorte)', nagekeken: 'von PlanB72 ergänzt und geprüft', osm: 'aus OpenStreetMap, nicht gesondert geprüft' } as Record<string, string>,
-    melden: 'Ort fehlt oder stimmt nicht',
-    meldenUitleg: 'Ihre Meldung bleibt auf diesem Gerät, bis Sie sie senden. Gesendet wird über ein vorausgefülltes GitHub-Issue, das Sie selbst prüfen; dafür brauchen Sie ein GitHub-Konto. Persönliche Daten sind nicht nötig. Zwei Personen prüfen jede Meldung, bevor sie auf die Karte kommt.',
+    melden: 'Ort hinzufügen oder verbessern',
+    meldenUitleg: 'Ihre Meldung bleibt auf diesem Gerät, bis Sie sie senden. Beim Senden öffnet sich das vorausgefüllte Formular auf planb72.org; Sie prüfen es und reichen es ein, auch ohne Konto. Persönliche Daten sind nicht nötig. Zwei Personen prüfen jede Änderung, bevor sie auf die Karte kommt.',
     formulier: {
       wat: 'Worum geht es?', ontbreekt: 'Dieser Ort fehlt auf der Karte', kloptNiet: 'Name, Adresse oder Punkt stimmt nicht', gesloten: 'Diesen Ort gibt es nicht mehr',
       soort: 'Art des Ortes', naam: 'Name', adres: 'Adresse', adresHint: 'Straße, Hausnummer, Postleitzahl und Gemeinde.', punt: 'Punkt auf der Karte', kiesPunt: 'Auf der Karte wählen', geenPunt: 'Noch kein Punkt gewählt.',
@@ -1595,8 +1595,8 @@ const en: Teksten = {
     noot: 'The map shows locations, not whether a facility is open or available.',
     herkomst: 'Origin of a point',
     herkomstUitleg: { officieel: 'from an official list of locations (e.g. hospital sites)', nagekeken: 'added and checked by PlanB72', osm: 'from OpenStreetMap, not checked separately' } as Record<string, string>,
-    melden: 'Place missing or wrong',
-    meldenUitleg: 'Your report stays on this device until you send it. Sending opens a pre-filled GitHub issue that you check yourself; you need a GitHub account for that. No personal data is needed. Two people check every report before it appears on the map.',
+    melden: 'Add or correct a place',
+    meldenUitleg: 'Your report stays on this device until you send it. Sending opens the pre-filled form on planb72.org; you check it and submit it, no account needed. No personal data is needed. Two people check every change before it appears on the map.',
     formulier: {
       wat: 'What is it about?', ontbreekt: 'This place is missing from the map', kloptNiet: 'The name, address or point is wrong', gesloten: 'This place no longer exists',
       soort: 'Type of place', naam: 'Name', adres: 'Address', adresHint: 'Street, number, postcode and municipality.', punt: 'Point on the map', kiesPunt: 'Choose on the map', geenPunt: 'No point chosen yet.',

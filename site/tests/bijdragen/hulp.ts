@@ -1,6 +1,6 @@
 // Hulp voor de tests: een D1-namaak op node:sqlite, een namaak-authenticator en een browser met cookies.
 import { DatabaseSync } from 'node:sqlite';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { bijdragen } from '../../worker/bijdragen/index.js';
 import { b64url, vanB64url } from '../../worker/bijdragen/webauthn.js';
 import { maakVersie } from '../../worker/bijdragen/keten.js';
@@ -11,7 +11,7 @@ export const ORIGIN = 'https://bijdragen.test';
 export function maakD1() {
   const db = new DatabaseSync(':memory:');
   db.exec('PRAGMA foreign_keys = ON');
-  db.exec(readFileSync('migraties/0001_bijdragen.sql', 'utf8'));
+  for (const m of readdirSync('migraties').sort()) db.exec(readFileSync(`migraties/${m}`, 'utf8'));
   const stmt = (sql: string, args: any[] = []) => {
     const doe = () => {
       const s = db.prepare(sql);
@@ -136,6 +136,21 @@ Bewaar het koel.
 Bron: [CDC](https://www.cdc.gov/x)
 `;
 
+/** Een stukje kaart, geschreven zoals de pijplijn het doet. Een test mag `KAART` tijdelijk wijzigen. */
+export const KAART: Record<string, any[]> = {
+  'be/apotheken': [
+    { id: 'node/1', naam: 'Apotheek Een', soort: 'apotheek', openingsuren: 'Mo-Fr 09:00-18:00', adres: 'Dorpsstraat 1, Beringen', betrouwbaarheid: 'osm', punt: [5.29693, 51.06119] },
+    { id: 'node/11', naam: 'Apotheek "Elf" },{', soort: 'apotheek', adres: 'Dorpsstraat 11, Beringen', betrouwbaarheid: 'officieel', punt: [5.3, 51.1] },
+  ],
+};
+function bestand(pad: string) {
+  if (pad === '/bijdragen/domeinen.json') return new Response(JSON.stringify(['cdc.gov']));
+  if (pad === '/bijdragen/landen.json') return new Response(JSON.stringify({ be: { bbox: [2.54, 49.49, 6.41, 51.51], centrum: [4.5, 50.6] } }));
+  const lijst = KAART[/^\/data\/(.+)\.geojson$/.exec(pad)?.[1] ?? ''];
+  if (!lijst) return new Response('', { status: 404 });
+  return new Response(JSON.stringify({ type: 'FeatureCollection', features: lijst.map(({ punt, ...p }) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: punt }, properties: p })) }));
+}
+
 export async function maakOmgeving(teksten: Record<string, string> = { 'gidsen/water': VOORBEELD, 'gidsen/fr/water': VOORBEELD.replace('"Water"', '"Eau"').replace('status: concept', 'status: concept\nvertaling: machine\norigineel_datum: "2026-11-01"'), 'gidsen/tuin': VOORBEELD.replace('module: water', 'module: voedsel') }) {
   const D1 = maakD1();
   for (const [id, inhoud] of Object.entries(teksten)) {
@@ -145,7 +160,7 @@ export async function maakOmgeving(teksten: Record<string, string> = { 'gidsen/w
     const taal = /\/(fr|de|en)\//.exec(id)?.[1] ?? 'nl';
     D1.db.prepare('INSERT INTO teksten (id, origineel, soort, taal, titel, versie) VALUES (?, ?, ?, ?, ?, (SELECT id FROM versies WHERE hash = ?))').run(id, id.replace(/\/(fr|de|en)\//, '/'), id.split('/')[0], taal, ontleed(inhoud).titel, v.hash);
   }
-  const env: any = { BIJDRAGEN: D1, ASSETS: { fetch: async () => new Response(JSON.stringify(['cdc.gov'])) } };
+  const env: any = { BIJDRAGEN: D1, ASSETS: { fetch: async (r: Request) => bestand(new URL(r.url).pathname) } };
   let n = 0;
   /** Nieuw account met een bepaalde rang, rechtstreeks in de databank gezet. */
   const mens = async (naam: string, rang = 'bijdrager', vak: string[] = []) => {

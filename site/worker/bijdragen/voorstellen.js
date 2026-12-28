@@ -4,6 +4,8 @@ import { maakVersie, sha256 } from './keten.js';
 import { mag, niveau, ontleedId, telNazicht, vereisten } from './rechten.js';
 import { werkBij } from './onderscheidingen.js';
 import { eisVers, kort } from './account.js';
+import { isPlek, legStandVast, leesPlekVoorstel, nieuweSleutel, plek, plekStand, plekTerug, titelVan, zetPlekOver } from './plekken.js';
+import { leesPlek, schrijfPlek } from '../../public/bijdragen/plek.js';
 import { controleer, kenmerken, leesVeld, naWijziging, netjes, ontleed, samenstel, toonTekeningen, verbergTekeningen, zetOver, GRENZEN } from '../../public/bijdragen/tekst.js';
 
 /* ---------- Teksten en geschiedenis (openbaar) ---------- */
@@ -11,7 +13,7 @@ import { controleer, kenmerken, leesVeld, naWijziging, netjes, ontleed, samenste
 export async function teksten(env) {
   return alle(env, `SELECT t.id, t.titel, t.soort, t.taal, t.na_te_kijken,
     (SELECT COUNT(*) FROM voorstellen v WHERE v.tekst = t.id AND v.status = 'open' AND v.verborgen = 0) AS open
-    FROM teksten t ORDER BY t.soort, t.titel`);
+    FROM teksten t WHERE t.soort <> 'plekken' ORDER BY t.soort, t.titel`);
 }
 
 async function tekstRij(env, id) {
@@ -22,7 +24,8 @@ async function tekstRij(env, id) {
 }
 export const versieRij = (env, id) => een(env, 'SELECT * FROM versies WHERE id = ?', id);
 
-export async function tekst(env, id) {
+export async function tekst(env, url, id) {
+  if (isPlek(id ?? '')) return plek(env, url, id, vereisten(id, undefined, await instellingen(env)));
   const t = await tekstRij(env, id);
   const v = await versieRij(env, t.versie);
   const w = verbergTekeningen(ontleed(v.inhoud).tekst);
@@ -87,6 +90,11 @@ function bouw(basis, velden) {
  * zonder keuze, dan krijgt de indiener het conflict te zien en beslist die zelf.
  */
 async function leesVoorstel(env, url, body, t) {
+  const tekstVan = { bron: kort(body.bron, GRENZEN.bron), motivatie: kort(body.motivatie, GRENZEN.motivatie) };
+  if (isPlek(t.id)) {
+    const v = await leesPlekVoorstel(env, t.plek, body, tekstVan);
+    return { ...v, basis: t.plek.laatste };
+  }
   const basis = await versieRij(env, Number(body.basis));
   eis(basis && basis.tekst === t.id, 400, 'basis_onbekend');
   let nieuw = bouw(basis, body.velden), op = basis, samengevoegd = false;
@@ -99,18 +107,27 @@ async function leesVoorstel(env, url, body, t) {
     nieuw = r.bestand; op = huidig; samengevoegd = true;
   }
   const soort = SOORTEN.includes(body.soort) ? body.soort : 'inhoud';
-  const bron = kort(body.bron, GRENZEN.bron), motivatie = kort(body.motivatie, GRENZEN.motivatie);
+  const { bron, motivatie } = tekstVan;
   const r = controleer({ oud: op.inhoud, nieuw, taal: t.taal, soort, bron, domeinen: await domeinen(env, url) });
   return { basis: op, nieuw, soort, bron, motivatie, ...r, samengevoegd };
+}
+
+/** De rij van een tekst; bij een plek hoort daar de toestand op de kaart bij, want die staat er misschien nog niet in. */
+async function vindTekst(env, url, id) {
+  if (!isPlek(String(id ?? ''))) return tekstRij(env, id);
+  const s = await plekStand(env, url, id);
+  return { ...(s.rij ?? { id, taal: 'nl', versie: null }), plek: s };
 }
 
 /** Proef: de automatische controle zonder iets te bewaren. */
 export async function proef(request, env, url, body) {
   await rem(request, env, 'proef');
-  const t = await tekstRij(env, body.tekst);
+  const t = await vindTekst(env, url, body.tekst);
   const v = await leesVoorstel(env, url, body, t);
-  return { fouten: v.fouten, opmerkingen: v.opmerkingen, nieuw: v.nieuw, oud: v.basis.inhoud, samengevoegd: v.samengevoegd };
+  return { fouten: v.fouten, opmerkingen: v.opmerkingen, nieuw: v.nieuw, oud: v.oud ?? v.basis.inhoud, ...(t.plek ? { basis: t.plek.hash } : {}), samengevoegd: v.samengevoegd };
 }
+
+const metSleutel = (inhoud, id) => schrijfPlek({ ...leesPlek(inhoud), id });
 
 async function voorstelVersie(voorstel, nr, v, door) {
   return {
@@ -129,9 +146,10 @@ export async function dienIn(request, env, url, body, ik) {
     eis(!body.website, 400, 'geen_recht');
   }
   const volg = ik ? null : willekeurig(24);
+  const nieuwId = isPlek(String(body.tekst ?? '')) && String(body.tekst).endsWith('/nieuw') ? nieuweSleutel(...String(body.tekst).split('/').slice(1, 3)) : null;
   let geteld = false;
   const nr = await doe(env, async () => {
-    const t = await tekstRij(env, body.tekst);
+    const t = await vindTekst(env, url, body.tekst);
     const v = await leesVoorstel(env, url, body, t);
     eis(v.motivatie.length >= 5, 400, 'motivatie_nodig');
     eis(!v.fouten.length, 400, 'controle', { fouten: v.fouten });
@@ -144,8 +162,15 @@ export async function dienIn(request, env, url, body, ik) {
       geteld = true;
     }
     const nieuwNr = ((await een(env, 'SELECT MAX(nr) AS n FROM voorstellen')).n ?? 0) + 1;
+    let vooraf = [];
+    if (t.plek) {
+      const vast = await legStandVast(env, t.plek, nieuwId);
+      vooraf = vast.stappen; v.basis = vast.basis; t.id = vast.tekst;
+      if (nieuwId) v.nieuw = metSleutel(v.nieuw, nieuwId);
+    }
     return {
       stappen: [
+        ...vooraf,
         voegIn(env, 'voorstellen', { nr: nieuwNr, tekst: t.id, auteur: ik?.id ?? null, volgsleutel: volg && (await sha256(volg)), gemaakt: nu(), gewijzigd: nu() }),
         voegIn(env, 'voorstel_versies', await voorstelVersie(nieuwNr, 1, v, ik?.id ?? null)),
       ],
@@ -203,7 +228,7 @@ export async function voorstel(env, nr, ik, volg) {
   return {
     nr: v.nr, tekst: v.tekst, titel: t.titel, taal: t.taal, status: v.status, versie: v.versie, verborgen: Boolean(v.verborgen), reden: v.reden,
     gemaakt: v.gemaakt, gewijzigd: v.gewijzigd, auteur: wie(v.auteur), naamloos: !v.auteur, eigen,
-    oud: basis.inhoud, nieuw: nuVersie.nieuw, basis: { id: basis.id, nr: basis.nr }, soort: nuVersie.soort, motivatie: nuVersie.motivatie, bron: nuVersie.bron,
+    oud: basis.inhoud, nieuw: nuVersie.nieuw, basis: { id: basis.id, nr: basis.nr, hash: basis.inhoud_hash }, soort: nuVersie.soort, motivatie: nuVersie.motivatie, bron: nuVersie.bron,
     controle: JSON.parse(nuVersie.controle),
     revisies: revisies.map((r) => ({ nr: r.nr, tijd: r.tijd, door: wie(r.door), motivatie: r.motivatie, nieuw: r.nieuw })),
     // Wie geen account heeft, ziet bij een aanvaard voorstel de tekst en het verloop, niet de reacties van mensen.
@@ -216,7 +241,7 @@ export async function voorstel(env, nr, ik, volg) {
       nakijken: anders && mag(ik, 'nazicht.geven'), reageren: open && mag(ik, 'voorstel.reageren'),
       aanvaarden: open && !verouderd && telling.klaar && mag(ik, 'voorstel.aanvaarden'), beheerder: mag(ik, 'voorstel.aanvaarden'),
       weigeren: anders && mag(ik, 'voorstel.weigeren'), verbergen: mod,
-      claude: open && Boolean(env.ANTHROPIC_API_KEY) && inst.claude_per_dag > 0 && mag(ik, 'claude.vragen'), melden: !eigen && mag(ik, 'melding.maken'),
+      claude: open && !isPlek(v.tekst) && Boolean(env.ANTHROPIC_API_KEY) && inst.claude_per_dag > 0 && mag(ik, 'claude.vragen'), melden: !eigen && mag(ik, 'melding.maken'),
     },
   };
 }
@@ -228,7 +253,8 @@ export async function lijst(env, ik, filter) {
   const mod = mag(ik, 'voorstel.verbergen');
   const waar = ['v.status = ?'], args = [status];
   if (filter.auteur) { waar.push('v.auteur = ?'); args.push(filter.auteur); }
-  if (filter.taal) { waar.push('t.taal = ?'); args.push(filter.taal); }
+  if (filter.taal) { waar.push("t.taal = ? AND t.soort <> 'plekken'"); args.push(filter.taal); }
+  if (filter.soort) waar.push(filter.soort === 'plekken' ? "t.soort = 'plekken'" : "t.soort <> 'plekken'");
   if (filter.tekst) { waar.push('v.tekst = ?'); args.push(filter.tekst); }
   if (!mod) { waar.push('(v.verborgen = 0 OR v.auteur = ?)'); args.push(ik.id); }
   const rijen = await alle(env, `SELECT v.nr, v.tekst, v.auteur, v.status, v.versie, v.verborgen, v.gemaakt, v.gewijzigd, t.titel, t.taal, t.versie AS huidig,
@@ -256,11 +282,12 @@ export async function lijst(env, ik, filter) {
 
 const opVersie = (env, v) => poort(env, "EXISTS (SELECT 1 FROM voorstellen WHERE nr = ? AND status = 'open' AND versie = ?)", v.nr, v.versie);
 
-async function nieuweRevisie(env, v, inhoud, door, handeling) {
+async function nieuweRevisie(env, v, inhoud, door, handeling, vooraf = []) {
   const nr = v.versie + 1;
   return {
     stappen: [
       opVersie(env, v),
+      ...vooraf,
       voegIn(env, 'voorstel_versies', await voorstelVersie(v.nr, nr, inhoud, door)),
       stap(env, 'UPDATE voorstellen SET versie = ?, gewijzigd = ? WHERE nr = ?', nr, nu(), v.nr),
     ],
@@ -276,10 +303,13 @@ export async function wijzig(request, env, url, nr, body, ik, volg) {
     eis(eigen, 403, 'geen_recht');
     eis(v.status === 'open', 409, 'niet_open');
     eis(v.versie < 100, 429, 'te_vaak');
-    const inhoud = await leesVoorstel(env, url, body, await tekstRij(env, v.tekst));
+    const t = await vindTekst(env, url, v.tekst);
+    const inhoud = await leesVoorstel(env, url, body, t);
+    let vooraf = [];
+    if (t.plek) ({ basis: inhoud.basis, stappen: vooraf } = await legStandVast(env, t.plek));
     eis(inhoud.motivatie.length >= 5, 400, 'motivatie_nodig');
     eis(!inhoud.fouten.length, 400, 'controle', { fouten: inhoud.fouten });
-    return nieuweRevisie(env, v, inhoud, ik?.id ?? null, 'gewijzigd');
+    return nieuweRevisie(env, v, inhoud, ik?.id ?? null, 'gewijzigd', vooraf);
   });
   return { ok: true };
 }
@@ -294,6 +324,12 @@ export async function werkVoorstelBij(env, url, nr, ik, volg) {
     const p = await een(env, 'SELECT * FROM voorstel_versies WHERE voorstel = ? AND nr = ?', nr, v.versie);
     eis(p.basis !== t.versie, 409, 'al_bij');
     const [oud, huidig] = await Promise.all([versieRij(env, p.basis), versieRij(env, t.versie)]);
+    if (isPlek(t.id)) {
+      const c = zetPlekOver({ ...(await plekStand(env, url, t.id)), inhoud: huidig.inhoud }, oud.inhoud, p.nieuw, p.bron);
+      eis(!c.conflicten.length, 409, 'conflict', { conflicten: c.conflicten });
+      eis(!c.fouten.length, 400, 'controle', { fouten: c.fouten });
+      return nieuweRevisie(env, v, { basis: huidig, nieuw: c.nieuw, soort: p.soort, motivatie: p.motivatie, bron: p.bron, opmerkingen: c.opmerkingen }, ik?.id ?? null, 'bijgewerkt');
+    }
     const r = zetOver(oud.inhoud, p.nieuw, huidig.inhoud);
     eis(!r.conflicten.length, 409, 'conflict', { conflicten: r.conflicten });
     const c = controleer({ oud: huidig.inhoud, nieuw: r.bestand, taal: t.taal, soort: p.soort, bron: p.bron, domeinen: await domeinen(env, url) });
@@ -372,13 +408,15 @@ const vandaag = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Bruss
 /** De stappen om een nieuwe versie van een tekst vast te leggen en vertalingen te markeren. */
 async function legVast(env, t, basis, inhoud, extra, { bijgewerkt }) {
   const nl = t.taal === 'nl' ? null : await een(env, 'SELECT v.inhoud FROM teksten t JOIN versies v ON v.id = t.versie WHERE t.id = ?', t.origineel);
-  const tekst_ = naWijziging(inhoud, { datum: vandaag(), origineelDatum: bijgewerkt && nl ? leesVeld(nl.inhoud, 'datum') : undefined });
+  const plek_ = isPlek(t.id);
+  const tekst_ = plek_ ? inhoud : naWijziging(inhoud, { datum: vandaag(), origineelDatum: bijgewerkt && nl ? leesVeld(nl.inhoud, 'datum') : undefined });
   const v = await maakVersie({ tekst: t.id, nr: basis.nr + 1, inhoud: tekst_, tijd: nu(), vorige_hash: basis.hash, ...extra });
   const stappen = [
     poort(env, 'EXISTS (SELECT 1 FROM teksten WHERE id = ? AND versie = ?)', t.id, basis.id),
     voegIn(env, 'versies', v),
-    stap(env, 'UPDATE teksten SET versie = (SELECT id FROM versies WHERE hash = ?), titel = ? WHERE id = ?', v.hash, ontleed(tekst_).titel, t.id),
+    stap(env, 'UPDATE teksten SET versie = (SELECT id FROM versies WHERE hash = ?), titel = ? WHERE id = ?', v.hash, plek_ ? titelVan(leesPlek(tekst_)) : ontleed(tekst_).titel, t.id),
   ];
+  if (plek_) return { stappen, versie: v };
   if (t.taal === 'nl') stappen.push(stap(env, "UPDATE teksten SET na_te_kijken = ? WHERE origineel = ? AND taal <> 'nl'", nu(), t.id));
   else if (bijgewerkt) stappen.push(stap(env, 'UPDATE teksten SET na_te_kijken = NULL WHERE id = ?', t.id));
   return { stappen, versie: v };
@@ -397,7 +435,7 @@ export async function aanvaard(env, nr, body, ik) {
     const basis = await versieRij(env, p.basis);
     const { telling } = await stand(env, v, basis.inhoud, await instellingen(env));
     eis(telling.klaar, 409, 'nazicht_nodig');
-    const ken = { ...kenmerken(basis.inhoud, p.nieuw), noodnummer: Boolean(body.noodnummer) };
+    const ken = { ...(isPlek(t.id) ? { bron: false } : kenmerken(basis.inhoud, p.nieuw)), noodnummer: Boolean(body.noodnummer) };
     const { stappen, versie: nieuw } = await legVast(env, t, basis, p.nieuw, {
       auteur: v.auteur, herkomst: p.soort === 'terugdraaien' ? 'terugdraaien' : 'voorstel', voorstel: nr, aanvaard_door: ik.id, nakijkers: JSON.stringify(telling.goed), toelichting: p.motivatie,
     }, { bijgewerkt: Boolean(body.bijgewerkt) });
@@ -428,7 +466,8 @@ export async function draaiTerug(request, env, url, body, ik) {
     const t = await tekstRij(env, doel.tekst);
     const basis = await versieRij(env, t.versie);
     // Alleen de tekst gaat terug; de huidige frontmatter (bronnen, status) blijft.
-    const nieuw = samenstel(basis.inhoud, ontleed(doel.inhoud));
+    const terug = isPlek(t.id) ? plekTerug(basis.inhoud, doel.inhoud) : null;
+    const nieuw = terug ? terug.nieuw : samenstel(basis.inhoud, ontleed(doel.inhoud));
     eis(nieuw !== basis.inhoud, 400, 'controle', { fouten: [{ code: 'geen_wijziging' }] });
     if (direct) {
       const { stappen, versie: v } = await legVast(env, t, basis, nieuw, { auteur: ik.id, herkomst: 'terugdraaien', aanvaard_door: ik.id, toelichting: motivatie }, { bijgewerkt: false });
@@ -437,7 +476,7 @@ export async function draaiTerug(request, env, url, body, ik) {
     const inst = await instellingen(env);
     const open = await een(env, "SELECT COUNT(*) AS n FROM voorstellen WHERE auteur = ? AND status = 'open'", ik.id);
     eis(open.n < (niveau(ik.rang) >= niveau('ervaren') ? inst.open_per_ervaren : inst.open_per_bijdrager), 429, 'te_veel_open');
-    const c = controleer({ oud: basis.inhoud, nieuw, taal: t.taal, soort: 'terugdraaien', bron: '', domeinen: await domeinen(env, url) });
+    const c = terug ?? controleer({ oud: basis.inhoud, nieuw, taal: t.taal, soort: 'terugdraaien', bron: '', domeinen: await domeinen(env, url) });
     // Een oude versie kan een tekening bevatten die nu weg is; die komt uit onze eigen geschiedenis en is dus veilig.
     const fouten = c.fouten.filter((f) => f.code !== 'html' && f.code !== 'dosering');
     eis(!fouten.length, 400, 'controle', { fouten });

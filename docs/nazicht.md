@@ -35,7 +35,7 @@ De auteur van een wijziging telt nooit mee als nalezer.
 
 ## Voorstellen via de website
 
-Voor voorstellen onder `/bijdragen/` gelden dezelfde aantallen; de Worker telt ze (`site/worker/bijdragen/rechten.js`). Alleen teksten kunnen zo gewijzigd worden: scenario's, gidsen en eerste hulp, in vier talen.
+Voor voorstellen onder `/bijdragen/` gelden dezelfde aantallen; de Worker telt ze (`site/worker/bijdragen/rechten.js`). Zo kunnen teksten gewijzigd worden (scenario's, gidsen en eerste hulp) en plekken op de kaart. Elke wijziging aan een plek vraagt twee goedkeuringen; een deskundige is daarvoor niet nodig.
 
 - De indiener telt nooit mee. Een goedkeuring geldt voor één versie van het voorstel en vervalt als het voorstel wijzigt.
 - Eerste hulp, gezondheid, water en nucleair vragen minstens één goedkeuring van een deskundige met een bevestigd vakgebied. Een vertaling vraagt een goedkeurder met die taal als vakgebied.

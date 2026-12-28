@@ -2,13 +2,14 @@
 // Een tekst verbeteren in twee stappen: bewerken zoals ze op de site staat, en daarna controleren en indienen.
 // De visuele tekstbewerker zelf staat in editor.js (bron: src/tekstbewerker/).
 import { api, ApiFout, bevindingen, bezig, ga, h, keuze, kopieer, meld, pad, param, t, taal, toonFout, vakken, veld, venster, vervang, wisMelding, zetTitel } from './gemeen.js';
+import { isPlek } from './plek.js';
 import { ontleed, verbergTekeningen } from './tekst.js';
 import { vergelijking } from './vergelijking.js';
 
 /* ---------- Volgsleutels van voorstellen zonder account ---------- */
 
-const leesOpslag = (/** @type {string} */ k) => { try { return JSON.parse(localStorage.getItem(k) ?? 'null'); } catch { return null; } };
-const zetOpslag = (/** @type {string} */ k, /** @type {any} */ v) => { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch { /* vol of niet toegelaten */ } };
+export const leesOpslag = (/** @type {string} */ k) => { try { return JSON.parse(localStorage.getItem(k) ?? 'null'); } catch { return null; } };
+export const zetOpslag = (/** @type {string} */ k, /** @type {any} */ v) => { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch { /* vol of niet toegelaten */ } };
 
 /** De sleutel staat in de link achter # of op dit toestel. */
 export function volgVan(/** @type {string} */ nr) {
@@ -16,6 +17,18 @@ export function volgVan(/** @type {string} */ nr) {
   const alle = leesOpslag('pb72-volg') ?? {};
   if (uit && alle[nr] !== uit) zetOpslag('pb72-volg', { ...alle, [nr]: uit });
   return uit ?? alle[nr] ?? '';
+}
+
+/** Na het indienen: naar het voorstel, of zonder account de volglink tonen (die komt maar één keer). */
+export function naIndienen(/** @type {HTMLElement} */ doel, /** @type {{ nr: number, volg?: string }} */ r) {
+  if (!r.volg) return ga(`${pad('voorstel/')}?nr=${r.nr}`, t('ingediend', r.nr));
+  zetOpslag('pb72-volg', { ...(leesOpslag('pb72-volg') ?? {}), [r.nr]: r.volg });
+  const link = `${location.origin}${pad('voorstel/')}?nr=${r.nr}#volg=${r.volg}`;
+  zetTitel(t('volg_titel'));
+  vervang(doel, h('p', { class: 'lead' }, t('ingediend', r.nr)), h('p', null, t('volg_uit')),
+    h('p', { class: 'mono' }, link),
+    h('div', { class: 'knoppen' }, h('button', { class: 'knop hoofd', type: 'button', onclick: (/** @type {any} */ e) => kopieer(e.currentTarget, link) }, t('kopieren')), h('a', { class: 'knop', href: link }, t('bekijk_voorstel'))));
+  wisMelding();
 }
 
 /** De velden van een bestand; de tekeningen krijgen het nummer dat ze in de basisversie hebben. */
@@ -31,6 +44,7 @@ export async function bewerken(/** @type {HTMLElement} */ doel, /** @type {any} 
   const vs = nr ? await api('voorstel/' + nr, undefined, { volg }) : null;
   const id = vs?.tekst ?? param('tekst');
   if (!id) return ga(pad('teksten/'));
+  if (isPlek(id)) return location.replace(pad('plek/') + location.search + location.hash);
   const [tekst, { maakEditor, maakPunten }] = await Promise.all([api('tekst?id=' + encodeURIComponent(id)), import('./editor.js')]);
   zetTitel(vs ? `${t('wijzig')} ${nr}` : `${t('verbeter')}: ${tekst.titel}`);
 
@@ -185,14 +199,7 @@ export async function bewerken(/** @type {HTMLElement} */ doel, /** @type {any} 
     const r = await api('voorstel', body);
     zetOpslag(sleutel, null);
     bewaarNu = () => {};
-    if (!r.volg) return ga(`${pad('voorstel/')}?nr=${r.nr}`, t('ingediend', r.nr));
-    zetOpslag('pb72-volg', { ...(leesOpslag('pb72-volg') ?? {}), [r.nr]: r.volg });
-    const link = `${location.origin}${pad('voorstel/')}?nr=${r.nr}#volg=${r.volg}`;
-    zetTitel(t('volg_titel'));
-    vervang(doel, h('p', { class: 'lead' }, t('ingediend', r.nr)), h('p', null, t('volg_uit')),
-      h('p', { class: 'mono' }, link),
-      h('div', { class: 'knoppen' }, h('button', { class: 'knop hoofd', type: 'button', onclick: (/** @type {any} */ e) => kopieer(e.currentTarget, link) }, t('kopieren')), h('a', { class: 'knop', href: link }, t('bekijk_voorstel'))));
-    wisMelding();
+    naIndienen(doel, r);
   };
 
   const eisen = tekst.vereisten;

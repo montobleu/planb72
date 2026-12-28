@@ -11,6 +11,8 @@ const SCHERMEN = {
   rangen: () => import('./schermen.js').then((m) => m.rangen),
   dank: () => import('./schermen.js').then((m) => m.dank),
   bewerken: () => import('./bewerken.js').then((m) => m.bewerken),
+  plekken: () => import('./plekken.js').then((m) => m.plekken),
+  plek: () => import('./plekvorm.js').then((m) => m.plekvorm),
   voorstellen: () => import('./voorstel.js').then((m) => m.voorstellen),
   voorstel: () => import('./voorstel.js').then((m) => m.voorstel),
   geschiedenis: () => import('./geschiedenis.js').then((m) => m.geschiedenis),

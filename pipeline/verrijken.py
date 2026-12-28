@@ -475,7 +475,7 @@ def verrijk_laag(land, laag, osm, records, items, verschillen, open_records=()):
         if actie == "toevoegen":
             doel = zoek_doel({**item, "doel": None}, uit, laag)
             if doel is not None and uit[doel]["properties"].get("betrouwbaarheid") == "officieel":
-                meld("eigen_al_officieel", f=uit[doel], item=item, uitleg="eigen aanvulling staat al in een officiële bron")
+                meld("eigen_al_officieel", f=uit[doel], item=item, uitleg="staat al in een officiële bron: haal de aanvulling uit data/eigen")
                 continue
             nieuw = eigen_feature(laag, item, uit[doel]["properties"] if doel is not None else {})
             if doel is not None:
@@ -491,8 +491,8 @@ def verrijk_laag(land, laag, osm, records, items, verschillen, open_records=()):
             meld("eigen_doel_niet_gevonden", item=item, uitleg=f"{actie}: geen plek gevonden (doel {item.get('doel') or 'via punt en naam'})")
             continue
         p = uit[doel]["properties"]
-        if p.get("betrouwbaarheid") == "officieel":
-            # De officiële bron gaat voor; het verschil gaat naar de beheerder van die bron.
+        if p.get("betrouwbaarheid") == "officieel" and not eigen_geldig(uit[doel], item):
+            # Zonder 'was', of als de bron zelf intussen iets wijzigde, gaat de officiële bron voor.
             meld("eigen_conflict_officieel", f=uit[doel], item=item,
                  uitleg=f"{actie} niet toegepast: de officiële bron gaat voor; aan de bron melden")
             telling["eigen_conflict"] += 1
@@ -549,22 +549,42 @@ def open_feature(laag, rec):
     return op.feature(rec["lat"], rec["lon"], props)
 
 
+def eigen_geldig(f, item):
+    """Een nagekeken correctie van een officieel punt geldt zolang de bron nog zegt wat er toen stond ('was')."""
+    was = item.get("was")
+    if not was:
+        return False
+    p = f["properties"]
+    for k, v in was.items():
+        if k == "punt":
+            lat, lon = (float(x) for x in v.split(","))
+            lon_nu, lat_nu = punt(f)
+            if abs(lat - lat_nu) > 2e-5 or abs(lon - lon_nu) > 2e-5:
+                return False
+        elif str((p.get("adres") or p.get("plaats") if k == "adres" else p.get(k)) or "") != v:
+            return False
+    return True
+
+
 def eigen_feature(laag, item, oud_props, basis=None):
     props = dict(oud_props)
-    props.pop("bron", None)
+    for k in ("bron", "herkomst", "zekerheid", "register", "bewijs"):
+        props.pop(k, None)
     if basis is None:
         props = {k: v for k, v in props.items() if k in OSM_AANVULLEND}
         if oud_props.get("id") and "/" in str(oud_props.get("id")):
             props["osm"] = oud_props["id"]
-    elif "/" in str(oud_props.get("id", "")):
-        props["osm"] = oud_props["id"]
-    props["id"] = f"eigen:{item['id']}"
+        props["id"] = f"eigen:{item['id']}"
+    # Een gecorrigeerde plek houdt haar eigen id, zodat een volgend voorstel over dezelfde plek gaat.
     for k in ("naam", "adres", "soort"):
         if item.get(k):
             props[k] = item[k]
     props.setdefault("soort", STANDAARD_SOORT[laag])
     for k, v in (item.get("velden") or {}).items():
-        props[k] = v
+        if v == "":
+            props.pop(k, None)
+        else:
+            props[k] = v
     props["betrouwbaarheid"] = "nagekeken"
     props["datum"] = item["datum"]
     if item.get("bron", {}).get("url"):

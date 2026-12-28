@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { versiesUitGit } from '../../scripts/geschiedenis-vullen.mjs';
-import { commitBericht, gevaarlijk, maakPlan } from '../../scripts/bijdragen-ophalen.mjs';
+import { commitBericht, gevaarlijk, maakPlan, plekInBestand } from '../../scripts/bijdragen-ophalen.mjs';
 import { maakUitnodiging } from '../../scripts/beheerder-uitnodigen.mjs';
 import { rekenNa } from '../../scripts/logboek-exporteren.mjs';
 import { opties, q } from '../../scripts/bijdragen/d1.mjs';
@@ -86,4 +86,24 @@ test('elk scherm en elke foutcode heeft tekst in vier talen', async () => {
   for (const m of tekst.matchAll(/code: '([a-z_]+)'/g)) assert.ok(W[`bev_${m[1]}`], `bev_${m[1]}`);
   const schermen = ['account', 'app', 'beheer', 'bewerken', 'gemeen', 'geschiedenis', 'passkey', 'schermen', 'vergelijking', 'voorstel'].map((f) => readFileSync(new URL(`../../public/bijdragen/${f}.js`, import.meta.url), 'utf8')).join('\n');
   for (const m of schermen.matchAll(/\bt\('([a-z_0-9]+)'(?! \+)/g)) assert.ok(W[m[1]], m[1]);
+});
+
+test('ophalen: een plek wordt een item dat de pijplijn aanvaardt', async () => {
+  const { leegPlek, schrijfPlek } = await import('../../public/bijdragen/plek.js');
+  const kaart = schrijfPlek({ land: 'be', laag: 'apotheken', id: 'node/1', status: 'open', naam: 'Een', soort: 'apotheek', adres: 'Dorp 1', lat: 51, lon: 5, telefoon: '011 11 11 11', herkomst: 'officieel' });
+  const nieuw = schrijfPlek({ ...JSON.parse(kaart), telefoon: '011 22 22 22' });
+  const v = { tekst: 'plekken/be/apotheken/node/1', nr: 2, tijd: '2026-12-01T10:00:00.000Z', kaart, basis: kaart, inhoud: nieuw, bron: 'website: https://een.example/', auteur: null, nakijkers: ['Berk', 'Eik'] };
+  const { bestand, fouten } = plekInBestand(null, v);
+  assert.deepEqual(fouten, []);
+  const [item] = bestand.items;
+  assert.deepEqual([item.actie, item.doel, item.velden, item.was], ['corrigeren', 'node/1', { telefoon: '011 22 22 22' }, { telefoon: '011 11 11 11' }]);
+  assert.deepEqual([item.ingediend_door, item.nagekeken_door, item.datum], ['iemand zonder account', 'Berk, Eik', '2026-12-01']);
+  // Dezelfde versie nog eens geeft hetzelfde; terug naar de kaart haalt het item weg.
+  assert.deepEqual(plekInBestand(bestand, v).bestand, bestand);
+  assert.equal(plekInBestand(bestand, { ...v, nr: 3, basis: nieuw, inhoud: kaart, bron: null, nakijkers: [], auteur: 'a', auteur_naam: 'Eik' }).bestand.items.length, 0);
+  // Een inhoud met de id van een andere plek komt er niet in.
+  assert.equal(plekInBestand(null, { ...v, inhoud: schrijfPlek({ ...JSON.parse(nieuw), id: 'node/2' }) }).fouten.length, 1);
+  const leeg = schrijfPlek(leegPlek('be', 'aed', 'eigen:be-aed-abcd2345'));
+  const toe = plekInBestand(null, { ...v, tekst: 'plekken/be/aed/eigen:be-aed-abcd2345', kaart: leeg, basis: leeg, inhoud: schrijfPlek({ ...JSON.parse(leeg), status: 'open', soort: 'AED', lat: 51, lon: 5 }) });
+  assert.deepEqual([toe.fouten, toe.bestand.items[0].actie, toe.bestand.items[0].id], [[], 'toevoegen', 'be-aed-abcd2345']);
 });

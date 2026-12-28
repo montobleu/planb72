@@ -36,6 +36,8 @@ const hoortBijKern = (rel) =>
   rel === 'favicon.svg' ||
   rel === 'data/kaarten.json' ||
   rel === 'data/routes.json' ||
+  // Eigen, nagekeken aanvullingen en correcties op de kaartlagen (lib/eigen.ts).
+  rel === 'data/eigen.json' ||
   // Licentieteksten van de open bronnen in de kaartlagen (CDLA, Apache, NOTICE van Foursquare): gaan mee met de data.
   rel.startsWith('data/licenties/') ||
   // Per land de metadata en de nucleaire zones (klein); de andere lagen zitten in het basispakket.

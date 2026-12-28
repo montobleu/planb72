@@ -32,6 +32,7 @@ export async function startscherm(/** @type {HTMLElement} */ doel, /** @type {an
     h('p', { class: 'lead' }, t('start_lead')),
     h('div', { class: 'kiezer' },
       tegel(pad('teksten/'), t('start_verbeter'), t('start_verbeter_uit')),
+      tegel(pad('plekken/'), t('start_plek'), t('start_plek_uit')),
       ik ? tegel(pad('voorstellen/'), t('start_nakijken'), t('start_nakijken_uit')) : tegel(pad('aanmelden/'), t('start_account'), t('start_account_uit'))),
     ik && [
       h('div', { class: 'naast' }, h('section', null, h('h2', null, t('berichten')),

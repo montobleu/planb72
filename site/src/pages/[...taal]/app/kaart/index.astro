@@ -62,6 +62,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
         </ul>
         <div class="knoppen" style="margin:.5rem 0 0">
           <button class="knop" type="button" id="melden-open">{t.melden}</button>
+          <a class="knop" id="melden-online" target="_blank" rel="noopener" hidden>{t.melden}</a>
         </div>
         <section id="wachtrij" aria-labelledby="wachtrij-kop" hidden>
           <h2 id="wachtrij-kop" class="klein" style="margin:.6rem 0 .2rem">{t.wachtrij}</h2>
@@ -98,7 +99,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
       </fieldset>
       <label for="meld-laag">{t.formulier.soort}</label>
       <select id="meld-laag" name="laag" required>
-        {LAGEN.filter((l) => l.id !== 'schuilplekken').map((l) => <option value={l.id}>{l.naam[taal]}</option>)}
+        {LAGEN.map((l) => <option value={l.id}>{l.naam[taal]}</option>)}
       </select>
       <label for="meld-naam">{t.formulier.naam}</label>
       <input type="text" id="meld-naam" name="naam" maxlength="200" autocomplete="off" />
@@ -134,6 +135,8 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   import { SATELLIET } from '../../../../i18n/tools/satelliet';
   import type { FeatureCollection, Point } from 'geojson';
   import { LAGEN, SCHUIL_LABEL } from '../../../../lib/lagen';
+  import { eigenLijst, pasEigenToe } from '../../../../lib/eigen';
+  import { schil, webAdres } from '../../../../lib/schil';
   import { lees, bewaar, positie, afstandKm, richting, km } from '../../../../lib/app';
   import { getekendSchema, volgWijzigingen } from '../../../../lib/kleurschema';
   import { klant, locale, paginaTaal, appPad } from '../../../../i18n/klant';
@@ -329,8 +332,8 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
           if (!r.ok) return null;
           await meta(c);
           // Het land onthouden voor de herkomst in de pop-up; gesloten plekken horen niet op de kaart.
-          return ((await r.json()) as FeatureCollection).features
-            .filter((f) => !(f.properties as Record<string, any> | null)?.gesloten)
+          const ruw = ((await r.json()) as FeatureCollection).features.filter((f) => !(f.properties as Record<string, any> | null)?.gesloten);
+          return pasEigenToe(id, ruw, (await eigenLijst())[c]?.[id])
             .map((f) => ({ ...f, properties: { ...f.properties, land: c } }));
         } catch {
           return null;
@@ -507,7 +510,9 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
       `<a class="knop hoofd popup-route" href="${appPad('/app/route/')}?naar=${(f.geometry as Point).coordinates[1]},${(f.geometry as Point).coordinates[0]}&naam=${encodeURIComponent(p.naam || laagNaam)}">${esc(({ nl: 'Route hierheen', fr: 'Itinéraire jusqu’ici', de: 'Route hierher', en: 'Route here' } as Record<string, string>)[taal])}</a>`,
       `<span class="herkomst">${herkomst(p)}</span>`,
       osmId && navigator.onLine && `<a class="klein" href="https://www.openstreetmap.org/${osmType}/${osmId}">${esc(tk.bekijk)}</a>`,
-      id !== 'schuilplekken' && `<button type="button" class="link klein" data-melden>${esc(tk.meldKnop)}</button>`,
+      rechtstreeks()
+        ? `<a class="klein" href="${esc(bijdraag(`plek/?tekst=${encodeURIComponent(`plekken/${p.land}/${id}/${p.id}`)}`))}" target="_blank" rel="noopener">${esc(tk.meldKnop)}</a>`
+        : `<button type="button" class="link klein" data-melden>${esc(tk.meldKnop)}</button>`,
     ].filter(Boolean);
     new maplibregl.Popup({ maxWidth: '280px' }).setLngLat((f.geometry as Point).coordinates as [number, number]).setHTML(regels.join('<br>')).addTo(kaart);
   }
@@ -595,11 +600,14 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   });
 
   // ---------- Melden: plek ontbreekt of klopt niet ----------
-  // Een melding blijft op het toestel (localStorage) tot ze verstuurd is. Versturen opent een vooraf
-  // ingevuld GitHub-issue (.github/ISSUE_TEMPLATE/plek-melden.yml): geen server, geen account bij ons,
-  // geen tracking. Twee mensen kijken de melding na voor ze in data/eigen/ komt (docs/kaartdata.md).
+  // Op de website met verbinding gaat het rechtstreeks naar het formulier onder /bijdragen/ (docs/bijdragen.md).
+  // Zonder verbinding, in de apps en via het startprogramma blijft een melding op het toestel (localStorage)
+  // tot ze verstuurd is; versturen opent hetzelfde formulier, vooraf ingevuld. Wat achter # staat, gaat pas
+  // naar de server als de gebruiker het voorstel zelf indient.
   type Melding = { id: string; wat: string; laag: string; land: string; naam: string; adres: string; lat?: number; lon?: number; plek?: string; opmerking: string; bron: string; datum: string };
-  const ISSUES = 'https://github.com/montobleu/planb72/issues/new';
+  const rechtstreeks = () => location.protocol === 'https:' && !schil() && navigator.onLine;
+  const bijdraag = (pad: string, vul?: unknown) =>
+    `${location.protocol === 'https:' ? webAdres() : 'https://planb72.org'}${taal === 'nl' ? '' : `/${taal}`}/bijdragen/${pad}${vul ? `#vul=${encodeURIComponent(JSON.stringify(vul))}` : ''}`;
   const dialoog = document.getElementById('melden') as HTMLDialogElement;
   const formulier = document.getElementById('melden-form') as HTMLFormElement;
   const puntTekst = document.getElementById('meld-punt')!;
@@ -638,10 +646,20 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     dialoog.showModal();
   }
 
-  document.getElementById('melden-open')!.addEventListener('click', () => {
-    const laag = vinkjes.find((v) => v.checked && v.dataset.laag !== 'nucleair' && v.dataset.laag !== 'schuilplekken')?.dataset.laag ?? 'ziekenhuizen';
-    openMelden({ wat: 'ontbreekt', laag });
-  });
+  const eersteLaag = () => vinkjes.find((v) => v.checked && v.dataset.laag !== 'nucleair')?.dataset.laag ?? 'apotheken';
+  const meldOpen = document.getElementById('melden-open')!;
+  const meldOnline = document.getElementById('melden-online') as HTMLAnchorElement;
+  meldOpen.addEventListener('click', () => openMelden({ wat: 'ontbreekt', laag: eersteLaag() }));
+  // De link neemt mee waar de kaart nu staat; daarom pas bij het gebruik ingevuld.
+  const vulLink = () => {
+    const c = kaart.getCenter();
+    const naar = kaart.getZoom() >= 9 ? { naar: [Number(c.lng.toFixed(5)), Number(c.lat.toFixed(5))], zoom: Math.round(kaart.getZoom()) } : undefined;
+    meldOnline.href = bijdraag(`plekken/?laag=${eersteLaag()}&land=${landVan(c.lng, c.lat)}`, naar);
+  };
+  for (const s of ['pointerdown', 'focus', 'click']) meldOnline.addEventListener(s, vulLink);
+  const zetMelden = () => { meldOpen.hidden = rechtstreeks(); meldOnline.hidden = !rechtstreeks(); };
+  vulLink();
+  zetMelden();
   // De knop in een pop-up: vooraf ingevuld met de gegevens van dat punt.
   document.addEventListener('click', (e) => {
     if (!(e.target as Element).closest?.('[data-melden]') || !laatstePunt) return;
@@ -698,16 +716,12 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
   });
   dialoog.addEventListener('close', () => { dialoog.returnValue = ''; });
 
-  function issueLink(m: Melding): string {
-    const laag = LAGEN.find((l) => l.id === m.laag);
-    const punt = m.lat !== undefined ? `${m.lat}, ${m.lon}` : '';
-    const q = new URLSearchParams({
-      template: 'plek-melden.yml',
-      title: `[${m.land.toUpperCase()}] ${laag?.naam.nl ?? m.laag}: ${m.naam || m.adres || punt} (${tk.wat[m.wat] ?? m.wat})`,
-      land: m.land.toUpperCase(), laag: m.laag, wat: m.wat, naam: m.naam, adres: m.adres, punt,
-      plek: m.plek ?? '', opmerking: m.opmerking, bron: m.bron, datum: m.datum,
-    });
-    return `${ISSUES}?${q}`;
+  function meldLink(m: Melding): string {
+    const punt = m.lat === undefined ? undefined : [m.lon, m.lat];
+    const vul = { wat: m.wat, naam: m.naam, adres: m.adres, punt, opmerking: m.opmerking, bron: m.bron };
+    if (m.wat === 'ontbreekt' || m.plek) return bijdraag(`plek/?tekst=${encodeURIComponent(`plekken/${m.land}/${m.laag}/${m.wat === 'ontbreekt' ? 'nieuw' : m.plek}`)}`, vul);
+    // Een bestaande plek zonder id: eerst op de kaart aanwijzen.
+    return bijdraag(`plekken/?laag=${m.laag}&land=${m.land}`, { ...vul, naar: punt });
   }
 
   function toonWachtrij() {
@@ -719,7 +733,7 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
       const laag = LAGEN.find((l) => l.id === m.laag);
       const wat = `${laag ? laagNaam(laag) : m.laag}: ${m.naam || m.adres || `${m.lat}, ${m.lon}`} (${tk.wat[m.wat] ?? m.wat})`;
       const versturen = online
-        ? `<a class="knop hoofd" href="${esc(issueLink(m))}" target="_blank" rel="noopener" data-verstuur="${esc(m.id)}">${esc(tk.versturen)}</a>`
+        ? `<a class="knop hoofd" href="${esc(meldLink(m))}" target="_blank" rel="noopener" data-verstuur="${esc(m.id)}">${esc(tk.versturen)}</a>`
         : `<span>${esc(tk.wachtOpVerbinding)}</span>`;
       return `<li>${esc(wat)}<div class="knoppen">${versturen}<button class="knop" type="button" data-wis="${esc(m.id)}">${esc(tk.verwijderen)}</button></div></li>`;
     }).join('');
@@ -728,11 +742,10 @@ const groepen = [...new Set(LAGEN.map((l) => l.groep))];
     const el = (e.target as Element).closest('[data-verstuur],[data-wis]') as HTMLElement | null;
     if (!el) return;
     const id = el.dataset.verstuur ?? el.dataset.wis;
-    // Na het openen van het issue is de melding uit handen gegeven: ze verdwijnt van het toestel.
+    // Na het openen van het formulier is de melding uit handen gegeven: ze verdwijnt van het toestel.
     bewaar('meldingen', lees<Melding[]>('meldingen', []).filter((m) => m.id !== id));
     setTimeout(toonWachtrij, 0);
   });
-  addEventListener('online', toonWachtrij);
-  addEventListener('offline', toonWachtrij);
+  for (const s of ['online', 'offline']) addEventListener(s, () => { toonWachtrij(); zetMelden(); });
   toonWachtrij();
 </script>

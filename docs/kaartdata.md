@@ -227,9 +227,9 @@ Na een positief antwoord: bewaar het antwoord (zonder persoonsgegevens) bij het 
 
 ## Eigen aanvullingen en correcties
 
-Een plek die ontbreekt of niet klopt en die in geen officiële bron staat, kan PlanB72 zelf toevoegen of corrigeren. Dat gebeurt in `data/eigen/<land>/<laag>.json`, met een pull request, en valt onder het nazicht (`docs/nazicht.md`): twee goedkeuringen, en `pipeline/controleer_inhoud.py` weigert een item zonder bron, datum, indiener of tweede nalezer.
+Een plek die ontbreekt of niet klopt en die in geen officiële bron staat, kan PlanB72 zelf toevoegen of corrigeren. Dat gebeurt in `data/eigen/<land>/<laag>.json`, via `/bijdragen/` (docs/bijdragen.md) of met een pull request, en valt onder het nazicht (`docs/nazicht.md`): twee goedkeuringen, en `pipeline/controleer_inhoud.py` weigert een item zonder bron, datum, indiener of tweede nalezer.
 
-Lagen: `ziekenhuizen`, `medisch`, `politie`, `brandweer`, `apotheken`, `aed`, `drinkwater`, `overheid`, `dierenarts`. Landen: `be`, `nl`, `lu`, `fr`, `de`.
+Lagen: `ziekenhuizen`, `medisch`, `politie`, `brandweer`, `apotheken`, `aed`, `drinkwater`, `overheid`, `dierenarts`, `schuilplekken`. Landen: alle landen in `data/landen/`.
 
 Elk item heeft:
 
@@ -237,16 +237,17 @@ Elk item heeft:
 | --- | --- | --- |
 | `actie` | ja | `toevoegen`, `corrigeren` of `gesloten` |
 | `id` | ja | vaste sleutel, uniek in het bestand, bv. `be-dierenarts-0001` |
-| `naam`, `adres` | bij toevoegen | adres als "Straat 12, 1234 Gemeente" |
+| `naam`, `adres` | bij toevoegen, behalve bij AED, drinkwater en schuilplekken | adres als "Straat 12, 1234 Gemeente" |
 | `lat`, `lon` | bij toevoegen; anders zonder `doel` | WGS84, vijf decimalen (rechtsklik in OpenStreetMap of een andere kaart, "coördinaten tonen") |
 | `doel` | bij corrigeren of gesloten | de id van de plek op de kaart (`node/123`, of een officiële id); de app vult die in bij een melding vanuit een pop-up |
-| `velden` | bij corrigeren | wat verandert, bv. `{"openingsuren": "Mo-Fr 08:00-18:00"}` |
+| `velden` | bij corrigeren | wat verandert, bv. `{"openingsuren": "Mo-Fr 08:00-18:00"}`; een lege waarde wist het veld |
+| `was` | bij een officieel punt | wat er stond, bv. `{"telefoon": "011 …"}` (`punt` als "lat, lon") |
 | `bron` | ja | `{"soort": "website", "url": "https://...", "omschrijving": "..."}`; soorten: website, gemeentelijke lijst, officiële lijst, foto, ter plaatse, telefoon, andere |
 | `datum` | ja | datum van de controle, JJJJ-MM-DD |
 | `ingediend_door` | ja | wie het voorstelt (naam of GitHub-gebruiker) |
 | `nagekeken_door` | ja | wie de bron zelf nakeek; nooit dezelfde persoon |
 
-Een correctie of sluiting van een **officieel** punt wordt niet toegepast: de officiële bron gaat voor. De pijplijn zet het als `eigen_conflict_officieel` in de verschillenlijst, zodat iemand het aan de bron meldt.
+Een correctie van een **officieel** punt geldt alleen zolang de officiële bron nog toont wat in `was` staat. Verandert de bron dat zelf, dan gaat die weer voor. Zonder `was` past de pijplijn de correctie niet toe en zet ze als `eigen_conflict_officieel` in de verschillenlijst. Meld de fout in elk geval ook aan de bron.
 
 ### Voorbeeld: een dierenarts die ontbreekt
 
@@ -280,12 +281,11 @@ Daarna komt in `data/eigen/be/dierenarts.json` een item zoals dit (de waarden tu
 
 ## Melden vanuit de app
 
-Op de kaart staat de knop **Plek ontbreekt of klopt niet**, en in elke pop-up **Klopt niet of gesloten?** (vooraf ingevuld met naam, adres, punt en id). Het formulier vraagt wat er is, de soort plek, naam, adres of een punt op de kaart, een opmerking en een bron. Niets daarvan is een persoonsgegeven en niets is verplicht behalve de soort en een adres of punt.
+Op de kaart staat de knop **Plek toevoegen of verbeteren**, en in elke pop-up **Verbeteren of als gesloten melden**.
 
-- De melding blijft op het toestel (`localStorage`, sleutel `meldingen`) tot ze verstuurd wordt; dat werkt ook zonder verbinding.
-- Met verbinding toont het paneel "Meldingen op dit toestel" met per melding de knop **Versturen via GitHub**. Die opent een vooraf ingevuld issue volgens `.github/ISSUE_TEMPLATE/plek-melden.yml`; de melder kijkt het na en dient het in. Daarna verdwijnt de melding van het toestel.
-- Er is geen server, geen sleutel en geen tracking: de app stuurt zelf niets. Daarvoor is wel een GitHub-account nodig. Een eindpunt in de beheermodule (`site/worker/beheer/`, pull request 5) kan later meldingen zonder account aannemen; dan blijft dit formulier hetzelfde en verandert alleen de knop.
-- Een nalezer zet een bevestigde melding om in een item in `data/eigen/` (pull request, twee goedkeuringen).
+- Op planb72.org met verbinding opent dat het formulier onder `/bijdragen/`, bij die plek of op die plaats van de kaart. Een account is niet nodig.
+- Zonder verbinding, in de apps en via het startprogramma vult de gebruiker een kort formulier in. De melding blijft op het toestel (`localStorage`, sleutel `meldingen`) tot ze verstuurd wordt. **Versturen** opent hetzelfde formulier op planb72.org, vooraf ingevuld. De gegevens staan achter `#` in de link en gaan pas naar de server als de gebruiker het voorstel indient.
+- Het sjabloon `.github/ISSUE_TEMPLATE/plek-melden.yml` blijft bestaan voor wie liever via GitHub meldt.
 
 ## Teruggeven aan OpenStreetMap
 

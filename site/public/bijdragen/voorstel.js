@@ -3,6 +3,7 @@
 import { api, ApiFout, bevindingen, bezig, ga, h, keuze, label, meld, pad, param, redenVeld, select, standLijst, stroom, t, tijd, veld, venster, vervang, wie, zetTitel, zijpaneel } from './gemeen.js';
 import { vergelijking } from './vergelijking.js';
 import { volgVan } from './bewerken.js';
+import { isPlek, kenmerk, plekVergelijking, taalVan } from './plekdelen.js';
 
 const STATUS_SOORT = /** @type {Record<string, string>} */ ({ open: 'bezig', aanvaard: 'ok', geweigerd: 'fout', ingetrokken: '' });
 
@@ -10,14 +11,14 @@ const STATUS_SOORT = /** @type {Record<string, string>} */ ({ open: 'bezig', aan
 export function voorstelRij(/** @type {any} */ v) {
   const s = v.telling;
   return h('li', null,
-    h('a', { class: 'titel', href: `${pad('voorstel/')}?nr=${v.nr}` }, `${v.nr}. `, h('span', { lang: v.taal }, v.titel)),
+    h('a', { class: 'titel', href: `${pad('voorstel/')}?nr=${v.nr}` }, `${v.nr}. `, h('span', { lang: taalVan(v.tekst, v.taal) }, v.titel)),
     h('span', { class: 'statussen' },
       v.status !== 'open' && label(t('st_' + v.status), STATUS_SOORT[v.status]),
       v.status === 'open' && s && (s.klaar ? label(t('klaar'), 'ok') : label(t('goed_n', s.goed, s.nodig), 'bezig')),
       v.status === 'open' && s?.wijzigen > 0 && label(t('wijziging_gevraagd'), 'fout'),
-      v.aandacht && label(t('let_op'), 'fout'), v.verouderd && label(t('verouderd')), v.verborgen && label(t('verborgen')), v.zelf && label(t('zelf_gedaan'))),
+      v.aandacht && label(t(isPlek(v.tekst) ? 'plk_let_op' : 'let_op'), 'fout'), v.verouderd && label(t('verouderd')), v.verborgen && label(t('verborgen')), v.zelf && label(t('zelf_gedaan'))),
     v.motivatie && h('p', null, v.motivatie),
-    h('p', { class: 'meta' }, v.taal.toUpperCase(), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gewijzigd)));
+    h('p', { class: 'meta' }, kenmerk(v.tekst, v.taal), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gewijzigd)));
 }
 
 /* ---------- Lijst ---------- */
@@ -27,8 +28,12 @@ export async function voorstellen(/** @type {HTMLElement} */ doel, /** @type {an
   const lijst = h('div', { 'aria-live': 'polite' });
   const status = /** @type {HTMLSelectElement} */ (select({ name: 'status' }, ['open', 'aanvaard', 'geweigerd', 'ingetrokken'].map((x) => [x, t('st_' + x)]), param('status') || 'open'));
   const taalKeuze = /** @type {HTMLSelectElement} */ (select({ name: 'taal' }, [['', t('alle_talen')], ['nl', 'Nederlands'], ['fr', 'Français'], ['de', 'Deutsch'], ['en', 'English']], param('taal')));
+  const waarover = /** @type {HTMLSelectElement} */ (select({ name: 'soort' }, [['', t('plk_alles')], ['teksten', t('nav_teksten')], ['plekken', t('nav_plekken')]], param('soort')));
+  const taalVeld = veld(t('taal_tekst'), taalKeuze);
   const toon = async () => {
-    const q = new URLSearchParams({ status: status.value, taal: taalKeuze.value, tekst: param('tekst') });
+    // Een plek heeft geen taal.
+    taalVeld.hidden = waarover.value === 'plekken';
+    const q = new URLSearchParams({ status: status.value, soort: waarover.value, taal: taalVeld.hidden ? '' : taalKeuze.value, tekst: param('tekst') });
     for (const [k, v] of [...q]) if (!v) q.delete(k);
     history.replaceState(null, '', '?' + q);
     const rijen = await api('voorstellen?' + q);
@@ -37,8 +42,9 @@ export async function voorstellen(/** @type {HTMLElement} */ doel, /** @type {an
   const opnieuw = () => toon().catch((e) => meld(e.message, 'gevaar'));
   status.addEventListener('change', opnieuw);
   taalKeuze.addEventListener('change', opnieuw);
+  waarover.addEventListener('change', opnieuw);
   await toon();
-  vervang(doel, h('p', { class: 'lead' }, t('vst_lead')), h('div', { class: 'rij formulier' }, veld(t('filter_status'), status), veld(t('taal_tekst'), taalKeuze)), lijst);
+  vervang(doel, h('p', { class: 'lead' }, t('vst_lead')), h('div', { class: 'rij formulier' }, veld(t('filter_status'), status), !param('tekst') && veld(t('plk_over_wat'), waarover), !param('tekst') && taalVeld), lijst);
 }
 
 /* ---------- Advies van Claude ---------- */
@@ -85,7 +91,7 @@ export async function voorstel(/** @type {HTMLElement} */ doel) {
   if (location.hash.startsWith('#volg=')) history.replaceState(null, '', location.pathname + location.search);
   const v = await api('voorstel/' + nr, undefined, { volg });
   zetTitel(t('voorstel_n', nr));
-  const m = v.mag;
+  const m = v.mag, plek = isPlek(v.tekst);
   const klaar = (/** @type {string} */ zin) => ga(location.href, zin);
   const post = (/** @type {string} */ actie, /** @type {any} */ body) => api(`voorstel/${nr}/${actie}`, body, { volg });
   const metReden = (/** @type {string} */ actie, /** @type {string} */ titel, /** @type {string} */ uitleg, gevaar = false) => async () => {
@@ -107,7 +113,7 @@ export async function voorstel(/** @type {HTMLElement} */ doel) {
 
   /* ---- Aanvaarden ---- */
   const aanvaard = async () => {
-    const heeftNummer = v.controle.some((/** @type {any} */ c) => c.code === 'telefoon');
+    const heeftNummer = !plek && v.controle.some((/** @type {any} */ c) => c.code === 'telefoon');
     if (await venster({
       titel: t('aanvaarden'), knop: t('aanvaarden'),
       inhoud: [h('p', null, t('aanvaarden_uit')),
@@ -132,17 +138,17 @@ export async function voorstel(/** @type {HTMLElement} */ doel) {
       m.weigeren && h('button', { class: 'knop', type: 'button', onclick: metReden('weiger', t('weigeren'), t('weigeren_uit')) }, t('weigeren'))));
 
   vervang(doel,
-    h('p', { class: 'lead' }, h('span', { lang: v.taal }, v.titel)),
+    h('p', { class: 'lead' }, h('span', { lang: taalVan(v.tekst, v.taal) }, v.titel)),
     h('p', { class: 'statussen' }, label(t('st_' + v.status), STATUS_SOORT[v.status]), v.verborgen && label(t('verborgen'), 'fout'), v.verouderd && label(t('verouderd'), 'bezig'),
-      h('span', { class: 'klein' }, t('soort_' + v.soort), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gemaakt), ' · ',
-      h('a', { href: `${pad('geschiedenis/')}?tekst=${v.tekst}` }, t('geschiedenis')))),
+      h('span', { class: 'klein' }, plek && v.soort !== 'terugdraaien' ? kenmerk(v.tekst, v.taal) : t('soort_' + v.soort), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gemaakt), ' · ',
+      h('a', { href: `${pad('geschiedenis/')}?tekst=${encodeURIComponent(v.tekst)}` }, t('geschiedenis')))),
     v.reden && h('div', { class: 'melding' + (v.status === 'geweigerd' ? ' waarschuwing' : '') }, h('p', null, h('strong', null, t('beslissing') + ': '), h('span', { class: 'citaat' }, v.reden))),
     v.verouderd && m.bijwerken && h('div', { class: 'melding waarschuwing' }, h('p', null, t('bijwerken_uit')),
       h('div', { class: 'knoppen' }, h('button', { class: 'knop', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await post('bijwerken', {}); klaar(t('opgeslagen')); }) }, t('bijwerken')))),
     h('div', { class: 'metzij' },
       h('div', { class: 'blad' },
         h('h2', null, t(v.eigen ? 'jouw_wijziging' : 'de_wijziging')),
-        h('div', { lang: v.taal }, vergelijking(v.oud, v.nieuw)),
+        plek ? plekVergelijking(v.oud, v.nieuw) : h('div', { lang: v.taal }, vergelijking(v.oud, v.nieuw)),
         claudeBlok(v),
         h('section', null, h('h2', null, t('verloop')), h('ol', { class: 'tijdlijn' }, verloop.map((x) => h('li', null,
           h('p', null, x.wie, x.rang && h('span', { class: 'dempen' }, ` (${t('rang_' + x.rang).toLowerCase()})`), ' ', x.wat, h('span', { class: 'dempen' }, ` · ${t('versie_n', x.versie)}`, x.oud && ` · ${t('telt_niet')}`)),
@@ -153,7 +159,7 @@ export async function voorstel(/** @type {HTMLElement} */ doel) {
           v.status === 'open' && [h('h2', null, t('stand')), standLijst(v.telling), v.telling.klaar && h('p', null, t('klaar') + '.')],
           v.controle.length > 0 && [h('h2', null, t('controle_titel')), bevindingen(v.controle)],
           (m.wijzigen || m.intrekken) && h('div', { class: 'knoppen' },
-            m.wijzigen && h('a', { class: 'knop', href: `${pad('bewerken/')}?voorstel=${nr}` }, t('wijzig')),
+            m.wijzigen && h('a', { class: 'knop', href: `${pad(plek ? 'plek/' : 'bewerken/')}?voorstel=${nr}` }, t('wijzig')),
             m.intrekken && h('button', { class: 'knop gevaar', type: 'button', onclick: async () => {
               if (await venster({ titel: t('intrekken'), knop: t('intrekken'), gevaar: true, inhoud: h('p', null, t('intrekken_vraag')), actie: () => post('intrekken', {}) })) klaar(t('opgeslagen'));
             } }, t('intrekken')))),

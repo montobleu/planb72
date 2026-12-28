@@ -1,0 +1,240 @@
+---
+// Kaart om een plek te kiezen of een punt te zetten, voor de schermen onder /bijdragen/ (docs/bijdragen.md).
+// Die staan op een andere hostnaam, waar geen kaart en geen extra scripts draaien. Deze pagina staat er als
+// kader in en geeft alleen coördinaten en id's door. Alleen de beheeromgeving mag haar insluiten (public/_headers).
+import '../../../styles/global.css';
+import { taalPaden, taalVan } from '../../../i18n/talen';
+import { landen } from '../../../lib/data';
+export const getStaticPaths = taalPaden;
+const taal = taalVan(Astro.params);
+const T = {
+  nl: { titel: 'Punt op de kaart', zoek: 'Zoek een gemeente, straat of naam', los: 'Deze kaart hoort bij het bijdragen aan PlanB72.', naar: 'Naar Bijdragen', niets: 'Niets gevonden.' },
+  fr: { titel: 'Point sur la carte', zoek: 'Chercher une commune, une rue ou un nom', los: 'Cette carte fait partie des contributions à PlanB72.', naar: 'Vers Contributions', niets: 'Rien trouvé.' },
+  de: { titel: 'Punkt auf der Karte', zoek: 'Gemeinde, Straße oder Namen suchen', los: 'Diese Karte gehört zur Mitarbeit an PlanB72.', naar: 'Zur Mitarbeit', niets: 'Nichts gefunden.' },
+  en: { titel: 'Point on the map', zoek: 'Search a municipality, street or name', los: 'This map is part of contributing to PlanB72.', naar: 'Go to Contribute', niets: 'Nothing found.' },
+}[taal];
+const kaders = Object.fromEntries(landen.map((l) => [l.code.toLowerCase(), l.bbox]));
+---
+<!doctype html>
+<html lang={taal}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{T.titel} · PlanB72</title>
+</head>
+<body class="punt" data-ouder="https://beheer.planb72.org" data-kaders={JSON.stringify(kaders)}>
+  <main>
+    <h1 class="sr-only">{T.titel}</h1>
+    <p class="los" hidden>{T.los} <a href={`${taal === 'nl' ? '' : '/' + taal}/bijdragen/plekken/`}>{T.naar}</a></p>
+    <div id="kaart" role="region" aria-label={T.titel}></div>
+    <span class="speld" aria-hidden="true" hidden><svg viewBox="0 0 32 44" width="32" height="44"><path d="M16 43C16 43 30 26 30 15A14 14 0 1 0 2 15C2 26 16 43 16 43Z" fill="#2f7de1" stroke="#fff" stroke-width="2"/><circle cx="16" cy="15" r="5" fill="#fff"/></svg></span>
+    <form class="zoek" role="search" hidden>
+      <input type="search" aria-label={T.zoek} placeholder={T.zoek} autocomplete="off" />
+      <ul class="treffers" hidden></ul>
+      <p class="niets" role="status" data-tekst={T.niets}></p>
+    </form>
+  </main>
+</body>
+</html>
+<style is:global>
+  body.punt { margin: 0; block-size: 100dvh; overflow: hidden; }
+  .punt main { position: relative; block-size: 100%; inline-size: 100%; max-inline-size: none; margin: 0; padding: 0; }
+  .punt #kaart { position: absolute; inset: 0; }
+  .punt .los { position: absolute; inset: 0; z-index: 5; margin: 0; padding: 2rem; background: var(--bg); }
+  .punt .speld { position: absolute; inset-block-start: calc(50% - 44px); inset-inline-start: calc(50% - 16px); z-index: 2; block-size: 44px; pointer-events: none; filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.5)); }
+  .punt .zoek { position: absolute; z-index: 3; inset-block-start: 10px; inset-inline: 10px 54px; max-inline-size: 24rem; margin: 0; }
+  .punt .zoek input { inline-size: 100%; min-block-size: 44px; padding: 0 12px; font: inherit; font-size: 1rem; color: var(--tekst); background: var(--bg-2); border: 1px solid var(--rand-sterk); border-radius: var(--radius); box-shadow: 0 2px 8px rgb(0 0 0 / 0.25); }
+  .punt .treffers { list-style: none; margin: 4px 0 0; padding: 4px; max-block-size: min(16rem, 55dvh); overflow: auto; background: var(--bg-2); border: 1px solid var(--rand-sterk); border-radius: var(--radius); box-shadow: 0 8px 28px rgb(0 0 0 / 0.3); }
+  .punt .treffers li { margin: 0; }
+  .punt .treffers button { display: grid; inline-size: 100%; min-block-size: 44px; padding: 6px 10px; text-align: start; font: inherit; font-size: 0.95rem; color: inherit; background: none; border: 0; border-radius: 7px; cursor: pointer; }
+  .punt .treffers button:is(:hover, :focus-visible) { background: var(--bg-3); }
+  .punt .treffers span { font-size: 0.85rem; color: var(--tekst-2); }
+  .punt .niets { margin: 4px 0 0; }
+  .punt .niets:empty { display: none; }
+  .punt .niets { padding: 8px 12px; background: var(--bg-2); border-radius: var(--radius); }
+</style>
+<script>
+  import 'maplibre-gl/dist/maplibre-gl.css';
+  import * as maplibregl from 'maplibre-gl';
+  import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+  import type { Feature, Point } from 'geojson';
+  import { maakKaartbron } from '../../../lib/kaartbron';
+  import { opToestel, overzicht } from '../../../lib/kaarten';
+  import { smaakVan } from '../../../lib/kaartstijl';
+  import { LAGEN } from '../../../lib/lagen';
+  import { eigenLijst, pasEigenToe } from '../../../lib/eigen';
+  import { PLAATSEN } from '../../../lib/plaatsen-data';
+
+  type Paar = [number, number]; // lon, lat
+  type Start = { modus: 'punt' | 'plek' | 'toon'; land: string; laag: string; id?: string; punt?: Paar | null; oud?: Paar | null; schema?: string; naar?: Paar; zoom?: number };
+  const OUDER = document.body.dataset.ouder!;
+  const kaders: Record<string, [number, number, number, number]> = JSON.parse(document.body.dataset.kaders!);
+  const taal = document.documentElement.lang;
+  const $ = <E extends Element>(s: string) => document.querySelector<E>(s)!;
+
+  /** Volledige herkomst vergelijken, nooit een deel ervan. */
+  function vanOuder(e: MessageEvent): boolean {
+    if (e.source !== parent) return false;
+    if ('Origin' in globalThis) {
+      try { return (globalThis as any).Origin.from(e).isSameOrigin((globalThis as any).Origin.from(OUDER)); } catch { return false; }
+    }
+    try { const o = new URL(e.origin).origin; return o !== 'null' && o === new URL(OUDER).origin; } catch { return false; }
+  }
+  const stuur = (bericht: Record<string, unknown>) => parent.postMessage({ pb72: 1, ...bericht }, OUDER);
+
+  if (parent === window) $<HTMLElement>('.los').hidden = false;
+  else {
+    addEventListener('message', (e) => {
+      if (!vanOuder(e) || e.data?.pb72 !== 1) return;
+      if (e.data.start) begin(e.data.start);
+      else if (e.data.zet) zet?.(e.data.zet);
+    });
+    stuur({ klaar: true });
+  }
+
+  let zet: ((p: Paar) => void) | null = null;
+  let bezig = false;
+
+  async function begin(s: Start) {
+    if (bezig || !kaders[s.land] || !LAGEN.some((l) => l.id === s.laag)) return;
+    bezig = true;
+    const licht = s.schema === 'light';
+    $<HTMLMetaElement>('meta[name="color-scheme"]').content = licht ? 'light' : 'dark';
+    maplibregl.setWorkerUrl(workerUrl);
+    const basis = maakKaartbron(await overzicht(), await opToestel(), licht, taal);
+    const b = kaders[s.land];
+    const midden = s.punt ?? s.naar;
+    const kaart = new maplibregl.Map({
+      container: 'kaart',
+      style: {
+        version: 8, glyphs: `${location.origin}/kaart/fonts/{fontstack}/{range}.pbf`, sprite: `${location.origin}/kaart/sprites/${licht ? 'light' : 'dark'}`,
+        sources: basis.bronnen, layers: [{ id: 'achtergrond', type: 'background', paint: { 'background-color': licht ? '#e9ecef' : smaakVan(false).earth } }, ...basis.lagen],
+      },
+      ...(midden ? { center: midden, zoom: s.punt ? 17 : Math.min(Math.max(s.zoom ?? 15, 9), 17) } : { bounds: b, fitBoundsOptions: { padding: 10 } }),
+      maxZoom: 19, attributionControl: { compact: true }, fadeDuration: 0, dragRotate: false, pitchWithRotate: false,
+      // In een pagina die zelf schuift: met één vinger de pagina, met twee de kaart. Bij het zetten van een punt is de kaart het werk.
+      cooperativeGestures: s.modus === 'toon',
+    });
+    (window as any).__kaart = kaart;
+    kaart.touchZoomRotate.disableRotation();
+    kaart.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+    if (s.modus !== 'toon') kaart.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: false }), 'top-right');
+    const animate = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (s.modus === 'toon') {
+      const p = [s.oud, s.punt].filter(Boolean) as Paar[];
+      if (s.oud) new maplibregl.Marker({ color: '#8a8f94' }).setLngLat(s.oud).addTo(kaart);
+      if (s.punt) new maplibregl.Marker({ color: '#2f7de1' }).setLngLat(s.punt).addTo(kaart);
+      if (p.length > 1) kaart.fitBounds(new maplibregl.LngLatBounds(p[0], p[0]).extend(p[1]), { padding: 70, maxZoom: 17, animate: false });
+    }
+
+    /* ---- Bestaande plekken van deze laag ---- */
+    let features: Feature<Point>[] = [];
+    const laden = (async () => {
+      const [r, eigen] = await Promise.all([fetch(`/data/${s.land}/${s.laag}.geojson`), eigenLijst()]);
+      const ruw = r.ok ? ((await r.json()).features as Feature[]).filter((f) => !f.properties?.gesloten) : [];
+      features = pasEigenToe(s.laag, ruw, eigen[s.land]?.[s.laag]) as Feature<Point>[];
+    })().catch(() => {});
+    const naamVan = (f: Feature) => String(f.properties!.naam || f.properties!.soort || LAGEN.find((l) => l.id === s.laag)!.naam[taal as 'nl']);
+    const adresVan = (f: Feature) => String(f.properties!.adres || f.properties!.plaats || '');
+    const kort = (f: Feature<Point>, m?: number) => ({ id: String(f.properties!.id), naam: naamVan(f), adres: adresVan(f), m });
+    const dichtbij = (lon: number, lat: number, straal: number, n: number) => features
+      .map((f) => ({ f, m: Math.hypot((f.geometry.coordinates[0] - lon) * Math.cos((lat * Math.PI) / 180), f.geometry.coordinates[1] - lat) * 111_195 }))
+      .filter((x) => x.m <= straal && x.f.properties!.id !== s.id).sort((a, c) => a.m - c.m).slice(0, n).map((x) => kort(x.f, Math.round(x.m)));
+
+    const melden = () => {
+      const c = kaart.getCenter(), z = kaart.getZoom();
+      const lon = Number(c.lng.toFixed(5)), lat = Number(c.lat.toFixed(5));
+      if (s.modus === 'plek') {
+        const w = kaart.getBounds(), straal = c.distanceTo(new maplibregl.LngLat(w.getEast(), c.lat));
+        stuur({ beeld: { lon, lat, ver: z < 9, lijst: z < 9 ? [] : dichtbij(lon, lat, straal, 12) } });
+      } else if (z < 14) stuur({ punt: null });
+      else stuur({ punt: [lon, lat], dichtbij: dichtbij(lon, lat, 150, 3) });
+    };
+
+    kaart.once('style.load', async () => {
+      await laden;
+      const def = LAGEN.find((l) => l.id === s.laag)!;
+      kaart.addSource('plekken', { type: 'geojson', data: { type: 'FeatureCollection', features } });
+      kaart.addLayer({
+        id: 'plekken', type: 'circle', source: 'plekken', minzoom: s.modus === 'plek' ? 7 : 12, filter: ['!=', ['get', 'id'], s.modus === 'plek' ? '' : s.id ?? ''],
+        paint: { 'circle-color': def.kleur, 'circle-radius': ['interpolate', ['linear'], ['zoom'], 7, 3, 12, 7, 16, 11], 'circle-stroke-color': licht ? '#ffffff' : '#000000', 'circle-stroke-width': 1.5 },
+      });
+      if (s.modus === 'plek') {
+        kaart.on('click', (e) => {
+          const r = matchMedia('(pointer: coarse)').matches ? 16 : 8;
+          const f = kaart.queryRenderedFeatures([[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]], { layers: ['plekken'] })[0];
+          if (f) stuur({ plek: kort(f as unknown as Feature<Point>) });
+        });
+        kaart.on('mouseenter', 'plekken', () => { kaart.getCanvas().style.cursor = 'pointer'; });
+        kaart.on('mouseleave', 'plekken', () => { kaart.getCanvas().style.cursor = ''; });
+      }
+      if (s.modus !== 'toon') { stuur({ geladen: features.length }); if (s.modus === 'plek' || !s.punt) melden(); }
+    });
+
+    if (s.modus === 'punt') {
+      $<HTMLElement>('.speld').hidden = false;
+      if (s.oud) new maplibregl.Marker({ color: '#8a8f94', scale: 0.8 }).setLngLat(s.oud).addTo(kaart);
+      // Een klik haalt die plaats onder de speld.
+      kaart.on('click', (e) => kaart.easeTo({ center: e.lngLat, animate }));
+    }
+    // Alleen wat de gebruiker zelf verschuift telt; het punt dat al goed stond, wijzigt niet door het openen.
+    let stil = false;
+    if (s.modus !== 'toon') kaart.on('moveend', () => { if (stil) stil = false; else melden(); });
+    zet = (p) => {
+      if (!Array.isArray(p) || !p.every(Number.isFinite)) return;
+      stil = s.modus === 'punt';
+      kaart.jumpTo({ center: p, zoom: Math.max(kaart.getZoom(), 16) });
+      if (s.modus === 'punt') stuur({ dichtbij: dichtbij(p[0], p[1], 150, 3) });
+    };
+
+    /* ---- Zoeken op gemeente, straat of naam ---- */
+    if (s.modus === 'toon') return;
+    const zoek = $<HTMLFormElement>('.zoek'), veld = $<HTMLInputElement>('.zoek input'), lijst = $<HTMLUListElement>('.treffers'), niets = $<HTMLElement>('.niets');
+    zoek.hidden = false;
+    const schoon = (x: string) => x.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+    const n = { nl: 1, fr: 2, de: 3, en: 4 }[taal as 'nl'] as 1;
+    const steden = PLAATSEN.filter((r) => r[0].toLowerCase() === s.land).map((r) => ({ titel: r[n], onder: '', punt: [r[6], r[5]] as Paar, zoom: 12 }));
+    const toonTreffers = () => {
+      const woorden = schoon(veld.value).split(/\s+/).filter(Boolean);
+      const past = (x: string) => { const k = ` ${schoon(x).replace(/[^\p{L}\p{N}]+/gu, ' ')}`; return woorden.every((w) => k.includes(` ${w}`)); };
+      const uit = veld.value.trim().length < 2 ? [] : [
+        ...steden.filter((x) => past(x.titel)),
+        ...gemeenten().filter((x) => past(x.titel)),
+        ...features.filter((f) => past(`${naamVan(f)} ${adresVan(f)}`)).map((f) => ({ titel: naamVan(f), onder: adresVan(f), punt: f.geometry.coordinates as Paar, zoom: 17 })),
+      ].slice(0, 8);
+      lijst.replaceChildren(...uit.map((x) => {
+        const li = document.createElement('li'), k = document.createElement('button'), onder = document.createElement('span');
+        k.type = 'button'; k.textContent = x.titel; onder.textContent = x.onder;
+        if (x.onder) k.append(onder);
+        k.addEventListener('click', () => { lijst.hidden = true; kaart.jumpTo({ center: x.punt, zoom: x.zoom }); kaart.getCanvas().focus(); });
+        li.append(k);
+        return li;
+      }));
+      lijst.hidden = !uit.length;
+      niets.textContent = veld.value.trim().length > 2 && !uit.length ? niets.dataset.tekst! : '';
+    };
+    // Gemeenten halen we uit de adressen van de laag zelf ("Straat 1, 3580 Beringen"): zo werkt zoeken in elk land.
+    let bewaard: { titel: string; onder: string; punt: Paar; zoom: number }[] | null = null;
+    const gemeenten = () => {
+      if (bewaard) return bewaard;
+      const m = new Map<string, Paar[]>();
+      for (const f of features) {
+        const delen = adresVan(f).split(', ');
+        const g = delen.length > 1 ? delen.at(-1)!.replace(/^[\d-]+[A-Z]{0,2}\s+/, '').trim() : '';
+        if (g && !/\d/.test(g)) (m.get(g) ?? m.set(g, []).get(g)!).push(f.geometry.coordinates as Paar);
+      }
+      const bekend = new Set(steden.map((x) => schoon(x.titel)));
+      const mid = (l: number[]) => l.sort((a, c) => a - c)[Math.floor(l.length / 2)];
+      return (bewaard = [...m].filter(([g]) => !bekend.has(schoon(g))).map(([g, p]) => ({ titel: g, onder: '', punt: [mid(p.map((x) => x[0])), mid(p.map((x) => x[1]))] as Paar, zoom: 14 })));
+    };
+    veld.addEventListener('input', toonTreffers);
+    veld.addEventListener('focus', toonTreffers);
+    zoek.addEventListener('submit', (e) => { e.preventDefault(); lijst.querySelector('button')?.click(); });
+    zoek.addEventListener('keydown', (e) => { if (e.key === 'Escape') { lijst.hidden = true; veld.focus(); } });
+    kaart.on('mousedown', () => { lijst.hidden = true; });
+    kaart.on('touchstart', () => { lijst.hidden = true; });
+  }
+</script>

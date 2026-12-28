@@ -1,6 +1,7 @@
 // Rangen en rechten van bijdragers. Dit is de enige plaats waar staat wie wat mag; de schermen
 // krijgen de uitkomst van de Worker en beslissen zelf niets.
 import { beoordeel } from '../../public/beheer/verschil.js';
+import { isPlek, ontleedPlekId } from '../../public/bijdragen/plek.js';
 
 /** Van laag naar hoog. "lezer" is iemand zonder account. */
 export const RANGEN = ['lezer', 'bijdrager', 'ervaren', 'nakijker', 'deskundige', 'moderator', 'beheerder'];
@@ -88,6 +89,8 @@ const MODULE_VAK = { nucleair: ['nucleair', 'noodplanning'], water: ['medisch', 
 
 export const TEKST_ID = /^(scenarios|gidsen|eerstehulp)\/(?:(fr|de|en)\/)?([a-z0-9][a-z0-9-]{0,99})$/;
 export function ontleedId(id) {
+  // Een plek op de kaart hoort bij geen taal; ze staat als Nederlands en is haar eigen origineel.
+  if (isPlek(id || '')) return ontleedPlekId(id) && { soort: 'plekken', taal: 'nl', naam: id.slice(8), origineel: id };
   const m = TEKST_ID.exec(id || '');
   return m ? { soort: m[1], taal: m[2] || 'nl', naam: m[3], origineel: `${m[1]}/${m[3]}` } : null;
 }
@@ -98,6 +101,8 @@ export const padVan = (id) => `site/src/content/${id}.md`;
  * lijsten: uit elke lijst moet minstens één goedkeurder een bevestigd vakgebied hebben.
  */
 export function vereisten(id, module, inst) {
+  // Kaartgegevens: altijd twee goedkeuringen, geen vakgebied (docs/nazicht.md).
+  if (isPlek(id)) return { nodig: inst.nodig_kritiek, kritiek: true, groepen: [] };
   const { soort, taal, naam } = ontleedId(id);
   const kritiek = beoordeel([padVan(id)]).kritiek;
   const vak = soort === 'eerstehulp' ? ['medisch'] : soort === 'scenarios' ? SCENARIO_VAK[naam] : MODULE_VAK[module];

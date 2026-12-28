@@ -29,6 +29,8 @@ const zoek = Astro.props.pagina === undefined || pagina === '/status/' ? {} : {
   <meta name="theme-color" content="#131415" />
   <title>{volledigeTitel}</title>
   <meta name="description" content={omschrijving} />
+  <meta name="tdm-reservation" content="1" />
+  <meta name="tdm-policy" content="https://planb72.org/llms.txt" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href={pad(taal, '/app/manifest.webmanifest')} />
   <!-- Cookieloze bezoekersstatistiek (Nvivio). Zie /privacy/. -->

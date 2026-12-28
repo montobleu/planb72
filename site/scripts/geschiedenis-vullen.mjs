@@ -68,7 +68,7 @@ async function main() {
   const ids = git(['ls-tree', '-r', '--name-only', 'HEAD', '--', MAP]).split('\n').filter((p) => p.endsWith('.md'))
     .map((p) => p.slice(MAP.length, -3)).filter(ontleedId);
   const bestaand = new Map(db.lees(`SELECT t.id, v.nr, v.hash, v.inhoud_hash, v.herkomst, p.versie AS gepubliceerd FROM teksten t
-    JOIN versies v ON v.id = t.versie LEFT JOIN publicaties p ON p.versie = v.id`).map((r) => [r.id, r]));
+    JOIN versies v ON v.id = t.versie LEFT JOIN publicaties p ON p.versie = v.id WHERE t.soort <> 'plekken'`).map((r) => [r.id, r]));
 
   const log = versiesUitGit(ids.map((id) => `${MAP}${id}.md`));
   const perTekst = ids.map((id) => ({ id, versies: log.get(`${MAP}${id}.md`) }));

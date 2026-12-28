@@ -7,6 +7,7 @@
 import { Fout, eis, een, instellingen } from './db.js';
 import * as acc from './account.js';
 import * as vst from './voorstellen.js';
+import { plekken } from './plekken.js';
 import * as beh from './beheer.js';
 import { RANGEN, RECHTEN, VAKGEBIEDEN, isGeblokkeerd, mag } from './rechten.js';
 
@@ -23,6 +24,16 @@ export const BEVEILIGING = {
   'Cross-Origin-Resource-Policy': 'same-origin',
   'Strict-Transport-Security': 'max-age=31536000',
   'Permissions-Policy': 'geolocation=(), camera=(), microphone=(), interest-cohort=(), publickey-credentials-get=(self), publickey-credentials-create=(self)',
+};
+
+/** De kaart (pagina /punt/) staat op de publieke site en komt als kader in de schermen over plekken. */
+export const beveiliging = (site) => {
+  const kaart = site ? new URL(site).origin : "'self'";
+  return {
+    ...BEVEILIGING,
+    'Content-Security-Policy': `${BEVEILIGING['Content-Security-Policy']}; frame-src ${kaart}`,
+    'Permissions-Policy': BEVEILIGING['Permissions-Policy'].replace('geolocation=()', `geolocation=(self${site ? ` "${kaart}"` : ''})`),
+  };
 };
 
 /** Hoort dit pad bij de bijdragen? Ook gebruikt door de publieke Worker om door te sturen. */
@@ -119,11 +130,12 @@ async function api(request, env, ctx, url) {
     switch (id ? `${wat}/*` : wat) {
       case 'status': return json(await status(env, ik, url));
       case 'teksten': return json(await vst.teksten(env));
-      case 'tekst': return json(await vst.tekst(env, q.get('id')));
+      case 'tekst': return json(await vst.tekst(env, url, q.get('id')));
+      case 'plekken': return json(await plekken(env));
       case 'geschiedenis': return json(await vst.geschiedenis(env, q.get('id')));
       case 'versie/*': eis(nr, 404, 'niet_gevonden'); return json(await vst.versie(env, nr));
       case 'voorstel/*': eis(nr, 404, 'niet_gevonden'); return json(await vst.voorstel(env, nr, ik, volg));
-      case 'voorstellen': aangemeld(); return json(await vst.lijst(env, ik, { status: q.get('status'), taal: q.get('taal'), tekst: q.get('tekst'), auteur: q.get('van') === 'mij' ? ik.id : q.get('van') }));
+      case 'voorstellen': aangemeld(); return json(await vst.lijst(env, ik, { status: q.get('status'), taal: q.get('taal'), soort: q.get('soort'), tekst: q.get('tekst'), auteur: q.get('van') === 'mij' ? ik.id : q.get('van') }));
       case 'dank': return json(await beh.dank(env));
       case 'profiel/*': return json(await beh.profiel(env, id, ik));
       case 'ik': aangemeld(); return json({ ...(await acc.mijnAccount(env, ik)), aanvragen: await beh.mijnAanvragen(env, ik) });
@@ -208,6 +220,6 @@ export async function bijdragen(request, env, ctx) {
   if (request.method !== 'GET' && request.method !== 'HEAD') return json({ fout: 'ongeldig' }, 405);
   const r = await env.ASSETS.fetch(request);
   const uit = new Response(r.body, r);
-  for (const [k, v] of Object.entries(BEVEILIGING)) uit.headers.set(k, v);
+  for (const [k, v] of Object.entries(beveiliging(env.SITE_URL))) uit.headers.set(k, v);
   return uit;
 }

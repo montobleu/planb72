@@ -13,7 +13,7 @@ const LOCALE = { nl: 'nl-BE', fr: 'fr-BE', de: 'de-BE', en: 'en-GB' }[taal] ?? '
 export const pad = (/** @type {string} */ p) => `${taal === 'nl' ? '' : '/' + taal}/bijdragen/${p}`;
 export const param = (/** @type {string} */ k) => new URLSearchParams(location.search).get(k) ?? '';
 /** Alleen eigen paden als bestemming na het aanmelden. */
-export const veiligTerug = (/** @type {string} */ p) => (/^\/(?:(?:fr|de|en)\/)?bijdragen\/(?:[a-z]+\/)?(?:\?[\w=&/-]*)?$/.test(p) ? p : '');
+export const veiligTerug = (/** @type {string} */ p) => (/^\/(?:(?:fr|de|en)\/)?bijdragen\/(?:[a-z]+\/)?(?:\?[\w=&/.:%-]*)?$/.test(p) ? p : '');
 
 /* ---------- API ---------- */
 

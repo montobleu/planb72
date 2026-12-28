@@ -2,6 +2,7 @@
 import { vraagClaude, haalBron, genummerd } from '../beheer/claude.js';
 import { eis, nu, een, voegIn, doe, begrens, instellingen } from './db.js';
 import { mag, padVan } from './rechten.js';
+import { isPlek } from './plekken.js';
 import { bronnenUit, bronnenVerschil, unifiedDiff } from '../../public/beheer/verschil.js';
 
 /** Schrijfwijzer en nazichtregels zitten in de Worker, dus een voorstel kan ze niet versoepelen. */
@@ -15,6 +16,7 @@ export async function vraagAdvies(request, env, nr, body, ik, meld, { vraag = vr
   eis(env.ANTHROPIC_API_KEY, 503, 'claude_uit');
   const v = await een(env, 'SELECT * FROM voorstellen WHERE nr = ?', nr);
   eis(v && (!v.verborgen || mag(ik, 'voorstel.verbergen')), 404, 'niet_gevonden');
+  eis(!isPlek(v.tekst), 400, 'ongeldig');
   eis(v.status === 'open', 409, 'niet_open');
   eis(v.versie === Number(body.versie), 409, 'gewijzigd_intussen');
   const inst = await instellingen(env);

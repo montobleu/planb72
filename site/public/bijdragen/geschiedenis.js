@@ -1,11 +1,13 @@
 // @ts-check
 // Alle versies van een tekst: lijst, twee versies vergelijken en terugdraaien.
 import { api, bezig, ga, h, keuze, label, mag, pad, param, redenVeld, select, t, tijd, veld, venster, vervang, wie, zetTitel } from './gemeen.js';
+import { bewerkPad, isPlek, plekVergelijking } from './plekdelen.js';
 import { vergelijking } from './vergelijking.js';
 
 export async function geschiedenis(/** @type {HTMLElement} */ doel, /** @type {any} */ s) {
   const id = param('tekst');
   if (!id) return ga(pad('teksten/'));
+  const plek = isPlek(id);
   const g = await api('geschiedenis?id=' + encodeURIComponent(id));
   zetTitel(`${t('ges_titel')}: ${g.titel}`);
   /** @type {Map<string, any>} */ const bewaard = new Map();
@@ -20,8 +22,8 @@ export async function geschiedenis(/** @type {HTMLElement} */ doel, /** @type {a
   const vergelijk = async () => {
     const [a, b] = await Promise.all([haal(van.value), haal(naar.value)]);
     const [oud, nieuw] = a.nr <= b.nr ? [a, b] : [b, a];
-    history.replaceState(null, '', `?tekst=${encodeURI(id)}&van=${oud.id}&naar=${nieuw.id}`);
-    vervang(beeld, h('h2', null, `${t('versie_n', oud.nr)} → ${t('versie_n', nieuw.nr)}`), h('div', { lang: g.taal }, vergelijking(oud.inhoud, nieuw.inhoud)));
+    history.replaceState(null, '', `?tekst=${encodeURIComponent(id)}&van=${oud.id}&naar=${nieuw.id}`);
+    vervang(beeld, h('h2', null, `${t('versie_n', oud.nr)} → ${t('versie_n', nieuw.nr)}`), plek ? plekVergelijking(oud.inhoud, nieuw.inhoud) : h('div', { lang: g.taal }, vergelijking(oud.inhoud, nieuw.inhoud)));
   };
   const toonVersie = async (/** @type {string} */ v1, /** @type {string} */ v2) => { van.value = v1; naar.value = v2; await vergelijk(); beeld.scrollIntoView({ block: 'start' }); beeld.focus({ preventScroll: true }); };
 
@@ -34,14 +36,14 @@ export async function geschiedenis(/** @type {HTMLElement} */ doel, /** @type {a
     });
     if (!gelukt) return;
     if (uit.nr) ga(`${pad('voorstel/')}?nr=${uit.nr}`, t('ingediend', uit.nr));
-    else ga(`${pad('geschiedenis/')}?tekst=${id}`, t('teruggedraaid'));
+    else ga(`${pad('geschiedenis/')}?tekst=${encodeURIComponent(id)}`, t('teruggedraaid'));
   };
 
   const knop = h('button', { class: 'knop', type: 'submit' }, t('vergelijk'));
   vervang(doel,
-    h('p', { class: 'lead' }, t('ges_lead')),
-    h('div', { class: 'knoppen' }, h('a', { class: 'knop', href: `${pad('bewerken/')}?tekst=${id}` }, t('verbeter')),
-      s.ik && h('a', { class: 'knop', href: `${pad('voorstellen/')}?tekst=${id}` }, t('nav_voorstellen'))),
+    h('p', { class: 'lead' }, t(plek ? 'plk_ges_lead' : 'ges_lead')),
+    h('div', { class: 'knoppen' }, h('a', { class: 'knop', href: pad(bewerkPad(id)) }, t('verbeter')),
+      s.ik && h('a', { class: 'knop', href: `${pad('voorstellen/')}?tekst=${encodeURIComponent(id)}` }, t('nav_voorstellen'))),
     g.versies.length > 1 && h('form', { class: 'rij formulier', onsubmit: (/** @type {Event} */ e) => { e.preventDefault(); bezig(knop, vergelijk); } }, veld(t('van'), van), veld(t('naar'), naar), knop),
     beeld,
     h('h2', null, t('ges_titel')),
@@ -51,7 +53,7 @@ export async function geschiedenis(/** @type {HTMLElement} */ doel, /** @type {a
       return h('li', null,
         h('span', { class: 'titel' }, t('versie_n', v.nr).replace(/^./, (c) => c.toUpperCase()), ' ', v.id === g.huidig && label(t('huidig'), 'ok'), ' ', !v.gepubliceerd && label(t('nog_niet_online'), 'bezig'), ' ', v.herkomst === 'terugdraaien' && label(t('her_terugdraaien'))),
         v.toelichting && h('p', null, v.toelichting),
-        h('p', { class: 'meta' }, tijd(v.tijd), ' · ', git ? t('uit_git') : v.auteur ? wie(v.auteur) : t('zonder_naam'),
+        h('p', { class: 'meta' }, tijd(v.tijd), ' · ', git ? t(plek ? 'plk_kaartgegevens' : 'uit_git') : v.auteur ? wie(v.auteur) : t('zonder_naam'),
           !git && v.nakijkers.length > 0 && [' · ', ...metNamen(t('nagekeken_door', '\u0001'), v.nakijkers)],
           !git && v.aanvaard_door && [' · ', ...metNamen(t('aanvaard_door', '\u0001'), [v.aanvaard_door])],
           v.voorstel && [' · ', h('a', { href: `${pad('voorstel/')}?nr=${v.voorstel}` }, t('voorstel_n', v.voorstel))]),

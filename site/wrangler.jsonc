@@ -46,6 +46,8 @@
         "database_id": "5ba734e0-11c7-42db-8ba1-0c20784c8be1",
         "migrations_dir": "migraties"
       }],
+      // Kaartlagen van landen buiten de repository, om te lezen wat er nu over een plek op de kaart staat.
+      "r2_buckets": [{ "binding": "PAKKETTEN", "bucket_name": "planb72-pakketten" }],
       // Rem per minuut en per bezoeker op schrijven; bewaart niets in de databank.
       "ratelimits": [{ "name": "BIJDRAGEN_REM", "namespace_id": "7201", "simple": { "limit": 20, "period": 60 } }],
       // Stuurt alleen door naar BEHEER_HOST: passkeys en sessies horen bij één hostnaam.

@@ -190,6 +190,34 @@
 .conflict h3 { margin: 0 0 4px; font-size: 0.95rem; }
 .conflict p { white-space: pre-wrap; margin: 0; }
 
+/* ---------- Plekken op de kaart ---------- */
+
+.kaartkader { position: relative; block-size: clamp(20rem, 62dvh, 40rem); margin: 0.75rem 0; border: 1px solid var(--rand-sterk); border-radius: var(--radius-groot); overflow: clip; background: var(--bg-2); }
+.kaartkader.laag { block-size: 20rem; }
+.kaartkader iframe { display: block; inline-size: 100%; block-size: 100%; border: 0; }
+.kaartkader:focus-within { outline: 3px solid var(--merk); outline-offset: 2px; }
+.kaart-weg { position: absolute; inset: auto 12px 12px; margin: 0; padding: 12px 16px; background: var(--bg); border: 1px solid var(--rand-sterk); border-radius: var(--radius); }
+.bijdragen .blad > fieldset { max-width: none; }
+.bijdragen fieldset.kaal { border: 0; margin: 0; padding: 0; background: none; min-inline-size: 0; }
+.bijdragen .puntblok { background: none; border: 0; padding: 0; margin: 1.5rem 0 0; min-inline-size: 0; }
+.puntblok legend { font-size: 1.15rem; font-weight: 650; padding: 0; margin-block-end: 6px; }
+.puntblok .melding { margin: 0.75rem 0; }
+.puntblok .melding ul { margin: 0; }
+.puntblok > .klein:empty, .plekvelden .klein:empty { display: none; }
+.puntblok .kaartkader { block-size: clamp(18rem, 52dvh, 30rem); }
+.plekvelden { align-items: end; }
+.puntblok > div:last-child { max-width: 24rem; }
+.plekverschil table { inline-size: 100%; margin: 0.75rem 0 1.25rem; table-layout: fixed; }
+.plekverschil :is(td, th) { overflow-wrap: anywhere; vertical-align: top; }
+.plekverschil del { background: var(--weg-bg); color: light-dark(#8f1a10, #ffb0a8); text-decoration-thickness: 2px; }
+.plekverschil ins { background: var(--bij-bg); color: light-dark(#14532f, #a5e3bb); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+@media (max-width: 700px) {
+  .plekverschil :is(table, tbody, tr, td, th) { display: block; inline-size: auto; }
+  .plekverschil thead { display: none; }
+  .plekverschil td { border: 0; padding-block: 2px 8px; }
+  .plekverschil td::before { content: attr(data-kop); display: block; font-size: 0.8rem; font-weight: 650; color: var(--tekst-2); }
+}
+
 /* ---------- Verschil ---------- */
 
 .bijdragen .modi { display: inline-flex; border: 0; max-width: 100%; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 0.5rem 0; background: var(--bg-3); border-radius: var(--radius); }

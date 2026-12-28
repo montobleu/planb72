@@ -7,6 +7,7 @@ import { bereken, maakGeheugen, maakRaster, type Geheugen, type Modus, type Punt
 import { AANWIJZINGEN } from '../i18n/tools/route-aanwijzingen';
 import type { Taal } from '../i18n/talen';
 import { alsBlob, type SchijfDeel } from './schijf';
+import { eigenLijst, pasEigenToe } from './eigen';
 
 export type Vraag =
   // De taal van de pagina, als eerste bericht.
@@ -49,13 +50,14 @@ async function laadZoekdelen() {
 async function laadPunten() {
   if (punten) return punten;
   const uit: Kaartpunt[] = [];
+  const eigen = await eigenLijst();
   for (const laag of LAGEN) {
     const algemeen = t.lagen[laag];
     try {
       const r = await fetch(`/data/be/${laag}.geojson`);
       if (!r.ok) continue;
       const fc = await r.json();
-      for (const f of fc.features ?? []) {
+      for (const f of pasEigenToe(laag, fc.features ?? [], eigen.be?.[laag]) as any[]) {
         const p = f.properties ?? {};
         const [lon, lat] = f.geometry?.coordinates ?? [];
         if (typeof lon !== 'number') continue;
