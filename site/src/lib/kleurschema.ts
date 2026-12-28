@@ -38,8 +38,27 @@ function pasToe(keuze: Keuze) {
   document.dispatchEvent(new CustomEvent('pb72-kleurschema', { detail: keuze }));
 }
 
-/** Blijf synchroon met andere tabbladen. */
+/**
+ * Bijdragen en beheer staan op beheer.planb72.org, waar de opslag van planb72.org niet leesbaar is (en omgekeerd).
+ * Een link daarheen neemt de keuze mee; Thema.astro en public/beheer/thema.js lezen ze.
+ */
+const APART = /^\/(?:[a-z]{2}\/)?(?:bijdragen|beheer)(?:\/|$)/;
+export function metSchema(href: string, hier: Location | URL = location, keuze: Keuze = getekendSchema()): string {
+  const u = new URL(href, hier.href);
+  const eigen = u.hostname === 'planb72.org' || u.hostname.endsWith('.planb72.org');
+  if (u.hostname === hier.hostname ? !APART.test(u.pathname) || APART.test(hier.pathname) : !eigen) return href;
+  u.searchParams.set('schema', keuze);
+  return u.href;
+}
+const neemMee = (e: Event) => {
+  const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href]');
+  if (a && /^https?:$/.test(a.protocol)) { const naar = metSchema(a.href); if (naar !== a.href) a.href = naar; }
+};
+
+/** Blijf synchroon met andere tabbladen, en met de andere hostnaam. */
 export function volgWijzigingen() {
+  // Bij de klik zelf, zodat de laatste keuze telt; ook voor een nieuw tabblad via het contextmenu of de middelste knop.
+  for (const s of ['click', 'auxclick', 'contextmenu']) document.addEventListener(s, neemMee, true);
   addEventListener('storage', (e) => {
     if (e.key === SLEUTEL) pasToe(huidigeKeuze());
   });
