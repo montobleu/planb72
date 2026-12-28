@@ -110,7 +110,7 @@ const nl = {
     principes: [
       ['Offline is de norm', 'Na het downloaden heeft niets nog een server nodig.'],
       ['Zuinig met batterij', 'Geen animaties, geen video, tekst eerst.'],
-      ['Alleen erkende bronnen', 'Elke pagina toont bron, datum en licentie. Medische en nucleaire teksten worden nooit herschreven.'],
+      ['Alleen erkende bronnen', 'Alle bronnen staan met hun licentie op de pagina Bronnen. Medische en nucleaire teksten worden nooit herschreven.'],
       ['Eerlijk over betrouwbaarheid', 'Elk punt op de kaart draagt een label: officieel, uit OpenStreetMap, of onbevestigd.'],
       ['Neutraal', 'Geen reclame, geen affiliate-links, geen account nodig om te lezen. Alleen anonieme, cookieloze bezoekersstatistiek.'],
       ['Open', 'Open broncode, reproduceerbare builds, inhoud met behoud van de licentie van de bron.'],
@@ -257,7 +257,7 @@ const fr: Teksten = {
     principes: [
       ['Hors ligne par défaut', 'Après le téléchargement, plus rien n\'a besoin d\'un serveur.'],
       ['Économe en batterie', 'Pas d\'animations, pas de vidéo, le texte d\'abord.'],
-      ['Uniquement des sources reconnues', 'Chaque page indique la source, la date et la licence. Les textes médicaux et nucléaires ne sont jamais réécrits.'],
+      ['Uniquement des sources reconnues', 'Toutes les sources figurent avec leur licence sur la page Sources. Les textes médicaux et nucléaires ne sont jamais réécrits.'],
       ['Honnête sur la fiabilité', 'Chaque point de la carte porte une étiquette : officiel, OpenStreetMap ou non confirmé.'],
       ['Neutre', 'Pas de publicité, pas de liens d\'affiliation, pas de compte nécessaire pour lire. Uniquement des statistiques de visite anonymes, sans cookies.'],
       ['Ouvert', 'Code source ouvert, builds reproductibles, contenu sous la licence de sa source.'],
@@ -402,7 +402,7 @@ const de: Teksten = {
     principes: [
       ['Offline ist die Regel', 'Nach dem Herunterladen braucht nichts mehr einen Server.'],
       ['Sparsam mit dem Akku', 'Keine Animationen, kein Video, Text zuerst.'],
-      ['Nur anerkannte Quellen', 'Jede Seite zeigt Quelle, Datum und Lizenz. Medizinische und nukleare Texte werden nie umgeschrieben.'],
+      ['Nur anerkannte Quellen', 'Alle Quellen stehen mit ihrer Lizenz auf der Seite Quellen. Medizinische und nukleare Texte werden nie umgeschrieben.'],
       ['Ehrlich zur Verlässlichkeit', 'Jeder Punkt auf der Karte trägt eine Kennzeichnung: offiziell, aus OpenStreetMap oder unbestätigt.'],
       ['Neutral', 'Keine Werbung, keine Affiliate-Links, zum Lesen kein Konto nötig. Nur anonyme Besucherstatistik ohne Cookies.'],
       ['Offen', 'Offener Quellcode, reproduzierbare Builds, Inhalte unter der Lizenz ihrer Quelle.'],
@@ -547,7 +547,7 @@ const en: Teksten = {
     principes: [
       ['Offline by default', 'After downloading, nothing needs a server any more.'],
       ['Easy on the battery', 'No animations, no video, text first.'],
-      ['Recognised sources only', 'Every page shows source, date and licence. Medical and nuclear texts are never rewritten.'],
+      ['Recognised sources only', 'All sources are listed with their licence on the Sources page. Medical and nuclear texts are never rewritten.'],
       ['Honest about reliability', 'Every point on the map carries a label: official, from OpenStreetMap, or unconfirmed.'],
       ['Neutral', 'No ads, no affiliate links, no account needed to read. Only anonymous, cookieless visitor statistics.'],
       ['Open', 'Open source code, reproducible builds, content under the licence of its source.'],
