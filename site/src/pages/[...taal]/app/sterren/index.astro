@@ -2,7 +2,6 @@
 import App from '../../../../layouts/App.astro';
 import PlaatsKeuze from '../../../../components/PlaatsKeuze.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { STERREN_T } from '../../../../i18n/tools/sterren';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
@@ -58,7 +57,6 @@ const t = STERREN_T[taal], uur = { nl: 'u', fr: 'h', de: 'Std.', en: 'h' }[taal]
   </div>
   <p class="klein">{t.planeetTip} {t.marge}</p>
   <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'buiten-overleven']} />
-  <Bronnenlijst taal={taal} bronnen={['https://codeberg.org/astronexus/hyg', 'https://github.com/ofrohn/d3-celestial', 'https://ssd.jpl.nasa.gov/horizons/', 'https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation', 'https://www.naturalearthdata.com/']} />
 </App>
 <style>
   .hemel { max-width: 640px; margin: 1rem auto 0; text-align: center; }

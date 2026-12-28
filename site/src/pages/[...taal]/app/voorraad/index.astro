@@ -3,7 +3,6 @@ import App from '../../../../layouts/App.astro';
 import Uitleg from '../../../../components/Uitleg.astro';
 import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { landVoor } from '../../../../lib/data';
 import { APP } from '../../../../i18n/app';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
@@ -29,7 +28,6 @@ const landen = ['be', 'nl', 'lu', 'fr', 'de'].map((c) => landVoor(taal, c));
   <p class="klein">{t.dierenNoot}</p>
   <p set:html={t.meer(pad(taal, '/app/checklists/'))} />
   <GidsLinks taal={taal} ids={['noodvoorraad', 'water', 'voedsel-zonder-stroom', 'medicatie-en-zorg']} />
-  <Bronnenlijst taal={taal} bronnen={landen.flatMap((x) => [x.voorraad.water_bron.tekst, x.voorraad.advies_bron])} />
 </App>
 <script>
   import { lees, bewaar } from '../../../../lib/app';

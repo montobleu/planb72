@@ -1,6 +1,5 @@
 ---
 import App from '../../../../layouts/App.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Landdeel from '../../../../components/Landdeel.astro';
 import Landkiezer from '../../../../components/Landkiezer.astro';
@@ -30,5 +29,4 @@ const be = landVoor(taal);
   <ol>{t.oproep.map((r) => <li>{r}</li>)}</ol>
   <div class="knoppen niet-afdrukken"><button class="knop" type="button" onclick="print()">{APP[taal].algemeen.afdrukken}</button></div>
   <GidsLinks taal={taal} ids={['noodoproep']} />
-  <Bronnenlijst taal={taal} bronnen={[...be.noodnummers.map((n) => ({ url: n.bron, land: be.code })), 'https://www.112.be', ...t.nietLuktBronnen.map((b) => b.url)]} />
 </App>

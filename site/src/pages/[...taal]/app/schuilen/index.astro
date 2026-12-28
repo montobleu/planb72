@@ -1,6 +1,5 @@
 ---
 import App from '../../../../layouts/App.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import GidsLijst from '../../../../components/GidsLijst.astro';
 import Landdeel from '../../../../components/Landdeel.astro';
 import Landkiezer from '../../../../components/Landkiezer.astro';
@@ -42,7 +41,6 @@ const be = landVoor(taal);
   <p>{t.labelUitleg} <em>{SCHUIL_LABEL[taal]}</em></p>
   <div class="knoppen"><a class="knop" href={pad(taal, '/app/kaart/?laag=schuilplekken')}>{t.toonKaart}</a></div>
   <p class="klein">{t.aanvullen}</p>
-  <Bronnenlijst taal={taal} bronnen={[{ url: be.schuilen.bron, land: be.code }, { url: be.schuilen.netwerk_bron, land: be.code }, 'https://www.berlin.de/ba-tempelhof-schoeneberg/service/bevoelkerungsschutz/artikel.1656638.php']} />
 </App>
 <script>
   import { vinklijsten } from '../../../../lib/app';

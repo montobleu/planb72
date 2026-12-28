@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { FLUIT } from '../../../../i18n/tools/fluit';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import type { Klank, Ritme } from '../../../../lib/geluidssignaal';
@@ -39,11 +38,6 @@ const ritmes: Ritme[] = ['drie', 'alpen', 'sos', 'antwoord'], klanken: Klank[] =
   <p>{t.batterijUitleg}</p>
   <p class="knoppen"><a class="knop" href={pad(taal, '/app/signalen/')}>{t.licht}</a></p>
   <GidsLinks taal={taal} ids={['signalen-en-noodcodes', 'noodoproep', 'buiten-overleven']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://www.alpenverein.de/artikel/so-geht-das-notfall-alpin_62bc1334-e9c7-4d8b-8a02-89dd681cbb83',
-    'https://www.nps.gov/subjects/healthandsafety/upload/NPS-Outdoor-Emergency-Plan-508c.pdf',
-    'https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1677-1-200910-I!!PDF-E.pdf',
-  ]} />
 </App>
 <style>
   .stand { text-align: center; min-height: 2.4em; }

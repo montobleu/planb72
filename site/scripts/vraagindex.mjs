@@ -5,7 +5,6 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fromHtml } from 'hast-util-from-html';
-import { BRONKOP } from '../src/lib/vraag/blokken.ts';
 import { MODULES_VRIJ, SCENARIOS_VRIJ, isGevoelig, maakIndex } from '../src/lib/vraag/index.ts';
 
 const DIST = path.resolve('dist');
@@ -30,10 +29,7 @@ function blokkenVan(boom) {
   for (const kind of tekst?.children.filter((n) => isEl(n)) ?? []) {
     if ((isEl(kind, 'p') && klassen(kind).includes('lead')) || klassen(kind).includes('eerste-stappen')) uit.push(kind);
     else if (isEl(kind, 'article') && klassen(kind).includes('inhoud')) {
-      for (const blok of kind.children.filter((n) => isEl(n))) {
-        if (zoek(blok, (n) => n.properties?.id === BRONKOP)) break;
-        uit.push(blok);
-      }
+      uit.push(...kind.children.filter((n) => isEl(n)));
     }
   }
   return uit;

@@ -42,7 +42,6 @@ html:has(dialog.venster[open]) { overflow: hidden; }
 @media print {
   .alleen-afdruk { display: block; }
   main.wrap { padding: 0; max-width: none; }
-  .bronvermelding { display: none; }
 }
 @media (forced-colors: active) {
   .knop[aria-pressed="true"], .keuzes label:has(input:checked) { outline: 2px solid Highlight; }

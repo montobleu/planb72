@@ -1,28 +1,62 @@
 ---
+// Eén lijst met alle bronnen; de andere pagina's vermelden er geen (lib/alle-bronnen.ts).
 import { pad, type Taal } from '../i18n/talen';
 import { SITE } from '../i18n/site';
-import { register } from '../lib/register';
+import { alleBronnen, type Vermelding } from '../lib/alle-bronnen';
 interface Props { taal: Taal }
 const { taal } = Astro.props;
 const b = SITE[taal].bronnen;
-const klasse = (t?: string) => (t === 'vrij' || t === 'verkregen' ? 'officieel' : '');
+const { teksten, landen, kaarten, naslag } = await alleBronnen(taal);
+const getal = (n: number) => n.toLocaleString(taal);
+const [t1, t2, t3, t4] = b.delen;
+const delen = [
+  { id: 'teksten', titel: t1, aantal: teksten.length, groepen: [{ kop: '', bronnen: teksten }] },
+  { id: 'landen', titel: t2, aantal: landen.reduce((n, l) => n + l.bronnen.length, 0), groepen: landen.map((l) => ({ kop: l.land, bronnen: l.bronnen })) },
+  { id: 'kaarten', titel: t3, aantal: kaarten.length, groepen: [{ kop: '', bronnen: kaarten }] },
+  { id: 'naslag', titel: t4, aantal: naslag.length, groepen: [{ kop: '', bronnen: naslag }] },
+] as { id: string; titel: string; aantal: number; groepen: { kop: string; bronnen: Vermelding[] }[] }[];
 ---
 <h1>{b.titel}</h1>
 <p class="lead">{b.lead}</p>
-<p><a href={pad(taal, '/status/')}>{b.statusLink}</a></p>
-{register.length === 0 ? <p>{b.leeg}</p> : (
-  <div class="tabel-wrap"><table>
-    <thead><tr>{b.kop.map((k) => <th scope="col">{k}</th>)}</tr></thead>
-    <tbody>
-      {register.map((r) => (
-        <tr>
-          <td><a href={r.url}>{r.naam}</a>{r.eigenaar && <div class="klein">{r.eigenaar}</div>}</td>
-          <td class="klein">{r.licentie ?? '—'}</td>
-          <td><span class={`label ${klasse(r.toestemming)}`}>{r.toestemming ?? '—'}</span></td>
-          <td class="klein">{r.gebruikt_in?.join(', ') ?? '—'}</td>
-        </tr>
+
+<search class="filter">
+  <label class="sr-only" for="filter">{b.filter}</label>
+  <input id="filter" type="search" placeholder={b.filter} autocomplete="off" spellcheck="false" enterkeyhint="search" data-filter />
+</search>
+<p role="status" data-filter-leeg hidden>{b.niets}</p>
+<ul class="bronnen-delen">
+  {delen.map((d) => <li><a href={`#${d.id}`}>{d.titel}</a> ({getal(d.aantal)})</li>)}
+</ul>
+
+{delen.map((d) => (
+  <section class="bronnen-deel" data-filterdeel>
+    <h2 id={d.id}>{d.titel}</h2>
+    <div class="bronnen-kolommen">
+      {d.groepen.map((g) => (
+        <div data-groep={g.kop}>
+          {g.kop && <h3>{g.kop}</h3>}
+          <ul>
+            {g.bronnen.map((r) => <li class="tegel-bron"><a href={r.url}>{r.naam}</a>{r.adres && <span> ({r.adres})</span>}{r.licentie && <span>, {r.licentie}</span>}</li>)}
+          </ul>
+        </div>
       ))}
-    </tbody>
-  </table></div>
-)}
+    </div>
+  </section>
+))}
+
 <p class="klein">{b.noot}</p>
+<p class="klein"><a href={pad(taal, '/status/')}>{b.statusLink}</a></p>
+
+<style>
+  .bronnen-delen { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin: 1rem 0 0; }
+  .bronnen-kolommen { columns: 2 20rem; column-gap: 2.5rem; font-size: 0.875rem; line-height: 1.45; }
+  .bronnen-kolommen h3 { font-size: 0.95rem; margin: 0 0 0.25rem; break-after: avoid; }
+  .bronnen-kolommen ul { list-style: none; padding: 0; margin: 0 0 1.25rem; max-width: none; }
+  .bronnen-kolommen li { margin: 0 0 0.35rem; break-inside: avoid; color: var(--tekst-2); overflow-wrap: anywhere; }
+  /* Lange lijst: wat nog niet in beeld is, tekent de browser later. Het eerste deel staat meteen in beeld. */
+  .bronnen-deel:not(:first-of-type) { content-visibility: auto; contain-intrinsic-size: auto none auto 60rem; }
+</style>
+<script>
+  import { startFilter } from '../lib/filter';
+  startFilter();
+</script>

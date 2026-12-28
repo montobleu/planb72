@@ -11,7 +11,7 @@ export default defineConfig({
   build: { format: 'directory', inlineStylesheets: 'auto' },
   // Geen externe lettertypes, geen telemetrie, niets van buiten laden.
   devToolbar: { enabled: false },
-  // Eerst de bronvermelding, dan de functionele links (kaartknoppen, hulpmiddelen, telefoonnummers).
+  // Eerst de bronregels uit de tekst, dan de functionele links (kaartknoppen, hulpmiddelen, telefoonnummers).
   markdown: { rehypePlugins: [rehypeBron, rehypeFunctioneel] },
   vite: {
     build: { assetsInlineLimit: 0 },

@@ -2,7 +2,6 @@
 import App from '../../../../layouts/App.astro';
 import PlaatsKeuze from '../../../../components/PlaatsKeuze.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { ZON } from '../../../../i18n/tools/zon-en-maan';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
@@ -73,7 +72,6 @@ const t = ZON[taal];
   </div>
   <div class="knoppen"><button class="knop" type="button" id="afdrukken">{t.afdrukken}</button></div>
   <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'licht-en-energie', 'weer-en-terrein']} />
-  <Bronnenlijst taal={taal} bronnen={['https://gml.noaa.gov/grad/solcalc/calcdetails.html', 'https://aa.usno.navy.mil/faq/RST_defs', 'https://www.naturalearthdata.com/']} />
 </App>
 <style>
   .datumrij { display: grid; grid-template-columns: 48px minmax(0, 14rem) 48px auto; gap: 8px; align-items: center; justify-content: start; margin: 1rem 0 0; }

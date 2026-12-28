@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { ONWEER } from '../../../../i18n/tools/onweer';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
@@ -38,7 +37,6 @@ const t = ONWEER[taal];
   <div class="knoppen dicht"><button class="knop" type="button" id="wis" hidden>{t.wis}</button></div>
   <p class="klein">{t.reken}</p>
   <GidsLinks taal={taal} ids={['weer-en-terrein', 'gevaren-in-de-natuur']} />
-  <Bronnenlijst taal={taal} bronnen={['https://www.meteo.be/nl/info/veelgestelde-vragen/hoe-je-beschermen-tegen-gevaarlijk-weer/hoe-bescherm-ik-me-tegen-bliksem', 'https://www.nps.gov/grca/planyourvisit/lightning-danger.htm', 'https://cdn.knmi.nl/knmi/pdf/bibliotheek/weerbrochures/FS_Onweer.pdf']} />
 </App>
 <style>
   .teller { text-align: center; }

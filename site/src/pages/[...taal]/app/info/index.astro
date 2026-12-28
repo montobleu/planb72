@@ -1,5 +1,4 @@
 ---
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
 import Landdeel from '../../../../components/Landdeel.astro';
@@ -19,7 +18,6 @@ const be = landVoor(taal);
   <Landdeel taal={taal} deel="info" />
   <p class="klein">{t.tijdelijk}</p>
   <GidsLinks taal={taal} ids={['communicatie-en-alarmering', 'noodoproep']} />
-  <Bronnenlijst taal={taal} bronnen={be.kanalen.map((k) => ({ url: k.bron, land: be.code }))} />
 </App>
 <script>
   import { vinklijsten } from '../../../../lib/app';

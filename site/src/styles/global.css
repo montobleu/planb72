@@ -266,8 +266,8 @@ main > p, main > ul, main > ol, main > dl, main section > p, .lead { max-width: 
 /* Herkomst van een kaartpunt: officieel (groen), nagekeken door PlanB72 (blauw), OpenStreetMap en open bron (grijs). */
 .label.nagekeken { color: var(--info); background: var(--info-bg); }
 
-.bron { font-size: 0.85rem; color: var(--tekst-2); border-top: 1px solid var(--rand); margin-top: 2rem; padding-top: 0.9rem; }
-.bron a { color: var(--tekst-2); }
+.tekst-stand { font-size: 0.85rem; color: var(--tekst-2); border-top: 1px solid var(--rand); margin-top: 2rem; padding-top: 0.9rem; }
+.tekst-stand a { color: var(--tekst-2); }
 
 /* ---------- Tabellen ---------- */
 
@@ -498,7 +498,6 @@ main.wrap { padding-top: 1.75rem; }
   .inhoud td, .inhoud th { min-width: 4.5rem; }
 }
 .inhoud blockquote { margin: 1rem 0; padding: 12px 18px; border-radius: var(--radius); background: var(--bg-2); }
-.bron ul { margin: 0.25rem 0 0.75rem; padding-left: 1.2rem; }
 
 /* "Op deze pagina": opengeklapt naast de tekst op een breed scherm, een dichte regel boven de tekst op een smal. */
 .inhoudstafel { margin: 1.25rem 0; }
@@ -537,14 +536,6 @@ main.wrap { padding-top: 1.75rem; }
 .taalkeuze-lijst a[aria-current]::after { content: ' ✓'; font-weight: 400; }
 
 /* Bronvermelding: één lijst onderaan de pagina. */
-/* Zoals Wikipedia: kleiner lettertype, twee kolommen (één op een smal scherm). */
-.bronvermelding { margin-top: 2.5rem; border-top: 1px solid var(--rand); padding-top: 0.5rem; font-size: 0.8125rem; line-height: 1.45; color: var(--tekst-2); }
-.bronvermelding h2 { font-size: 1.05rem; border-top: 0; padding-top: 0; margin-top: 0.75rem; color: var(--tekst); }
-.bronvermelding ol { max-width: none; padding-left: 1.6rem; columns: 2 18rem; column-gap: 2.5rem; }
-.bronvermelding li { margin: 0 0 0.15rem; break-inside: avoid; scroll-margin-top: 80px; }
-.bronvermelding li:target { background: var(--bg-2); outline: 2px solid var(--merk); outline-offset: 2px; }
-.bronvermelding a { color: var(--tekst-2); overflow-wrap: anywhere; }
-
 /* Teksten functioneel: knoppen naar de kaart, links naar hulpmiddelen, aantikbare nummers. */
 .op-kaart { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0.75rem 0 1.25rem; font-size: 0.9rem; }
 .op-kaart-label { color: var(--tekst-2); font-weight: 600; }

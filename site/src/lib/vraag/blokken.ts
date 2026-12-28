@@ -2,9 +2,6 @@
 // beide volgen deze afspraak. Verandert de opbouw van InhoudPagina.astro, dan moet dat hier mee.
 //
 //   #tekst > p.lead, .eerste-stappen, en alle kinderen van article.inhoud
-//
-// De bronnenlijst (kop #bronnen-kop en wat erna komt) hoort er niet bij.
-export const BRONKOP = 'bronnen-kop';
 
 /** In de browser: de blokken van een opgehaalde pagina, in dezelfde volgorde als bij het bouwen. */
 export function blokkenVan(doc: ParentNode): Element[] {
@@ -14,10 +11,7 @@ export function blokkenVan(doc: ParentNode): Element[] {
   for (const kind of tekst.children) {
     if (kind.matches('p.lead, .eerste-stappen')) uit.push(kind);
     else if (kind.matches('article.inhoud')) {
-      for (const blok of kind.children) {
-        if (blok.id === BRONKOP || blok.querySelector(`#${BRONKOP}`)) break;
-        uit.push(blok);
-      }
+      uit.push(...kind.children);
     }
   }
   return uit;

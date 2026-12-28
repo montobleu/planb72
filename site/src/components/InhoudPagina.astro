@@ -4,14 +4,12 @@
 // melding als er (nog) geen vertaling is.
 import { render } from 'astro:content';
 import Inhoudstafel from './Inhoudstafel.astro';
-import Brondoos from './Brondoos.astro';
-import MetBijlage from './MetBijlage.astro';
 import Tegels from './Tegels.astro';
 import { MENU, type Tegel } from '../i18n/menu';
 import { APP } from '../i18n/app';
 import { pad, type Taal } from '../i18n/talen';
 import type { Item } from '../lib/inhoud';
-interface Props { taal: Taal; item: Item; terug: string; terugTekst: string; /** Planners en lijsten, na de tekst en voor de bronnen. */ hulpmiddelen?: Tegel[] }
+interface Props { taal: Taal; item: Item; terug: string; terugTekst: string; /** Planners en lijsten, na de tekst. */ hulpmiddelen?: Tegel[] }
 const { taal, item, terug, terugTekst, hulpmiddelen = [] } = Astro.props;
 const bijGids = MENU[taal].lijsten.bijGids;
 const A = APP[taal];
@@ -35,10 +33,6 @@ const eerst = vorm === 'vertaald' ? { d: dV!, R: RV!, lang: taal } : { d: dO, R,
 // Bij 'ontbreekt' wordt de Nederlandse tekst in de browser opgehaald (zie het script onderaan).
 const langAttr = (l: Taal) => (l !== taal ? l : undefined);
 const nagekeken = dV?.vertaling === 'nagekeken' && dV.vertaling_nagekeken_door;
-// Eerste hulp: ook de erkende hulporganisatie in de taal van de gebruiker, als die nog niet bij de bronnen staat.
-const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
-  ? A.eerstehulp.officieel.filter((b) => !dV!.bronnen.some((x) => x.url === b.url))
-  : [];
 ---
 <p class="terug niet-afdrukken"><a href={pad(taal, terug)}>{terugTekst}</a></p>
 <h1 lang={langAttr(dV ? taal : 'nl')}>{dV?.titel ?? dO.titel}</h1>
@@ -64,17 +58,15 @@ const officieel = vorm === 'vertaald' && item.soort === 'eerstehulp'
   {hulpmiddelen.length > 0 && <p class="niet-afdrukken"><a href="#hulpmiddelen">{bijGids}</a></p>}
   <Inhoudstafel taal={taal} koppen={eerst.R.headings} extra={hulpmiddelen.length > 0 ? ['hulpmiddelen', bijGids] : undefined} />
   <article class="inhoud">
-    <MetBijlage>
-      <eerst.R.Content />
-      {hulpmiddelen.length > 0 && <section slot="bijlage" class="niet-afdrukken"><h2 id="hulpmiddelen">{bijGids}</h2><Tegels taal={taal} items={hulpmiddelen} /></section>}
-    </MetBijlage>
+    <eerst.R.Content />
+    {hulpmiddelen.length > 0 && <section class="niet-afdrukken"><h2 id="hulpmiddelen">{bijGids}</h2><Tegels taal={taal} items={hulpmiddelen} /></section>}
   </article>
-  <Brondoos taal={taal} bronnen={eerst.d.bronnen} tekst={(vorm === 'vertaald' ? v : o)?.body ?? ''} datum={eerst.d.datum} status={eerst.d.status} nagekeken_door={eerst.d.nagekeken_door}>
-    {officieel.length > 0 && <p>{t.officieelInTaal} {officieel.map((b, i) => <>{i > 0 && ' · '}<a href={b.url} hreflang={taal}>{b.naam}</a></>)}</p>}
+  <footer class="tekst-stand">
+    <p>{t.datum}: {eerst.d.datum}{t.statussen[eerst.d.status] && ` · ${t.status}: ${t.statussen[eerst.d.status]}`}{eerst.d.nagekeken_door && ` · ${t.nagekekenDoor} ${eerst.d.nagekeken_door}`}</p>
     {vorm === 'vertaald' && (
       <p>{t.vertaaldVan(dV!.origineel_datum)}{nagekeken && ` ${t.nagekekenVertaling(nagekeken)}`} <a href={origineelUrl} hreflang="nl" lang="nl">{t.origineel}</a></p>
     )}
-  </Brondoos>
+  </footer>
 </div>
 )}
 

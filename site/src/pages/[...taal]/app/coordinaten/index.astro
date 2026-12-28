@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { COORD } from '../../../../i18n/tools/coordinaten';
 import { taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
@@ -57,13 +56,6 @@ const t = COORD[taal];
     <form method="dialog"><button class="knop hoofd">{t.sluit}</button></form>
   </dialog>
   <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'signalen-en-noodcodes', 'noodoproep']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://www.vlaanderen.be/digitaal-vlaanderen/van-lambert-1972-naar-lambert-2008/omzettingsmethoden',
-    'https://orbi.uliege.be/bitstream/2268/131003/1/BEREF',
-    'https://www.vlaanderen.be/datavindplaats/catalogus/testdata-transformatie-lambert-72-naar-lambert-2008-coordinaten',
-    'https://www.nsgi.nl/coordinatenstelsels-en-transformaties/coordinatentransformaties/rdnap-etrs89-rdnaptrans',
-    'https://earth-info.nga.mil/',
-  ]} />
 </App>
 <style>
   #punt, #twee { font-size: 1.15rem; font-variant-numeric: tabular-nums; }

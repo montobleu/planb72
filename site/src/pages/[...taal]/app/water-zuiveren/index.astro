@@ -2,7 +2,6 @@
 import App from '../../../../layouts/App.astro';
 import Uitleg from '../../../../components/Uitleg.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
 import { WATERTEKST } from '../../../../i18n/tools/water-zuiveren';
 import { MIDDELEN, SOORTEN, bleekmiddel } from '../../../../lib/waterzuiveren';
@@ -47,14 +46,6 @@ const druppels = (l: number, p: number) => { const d = bleekmiddel(l, p, false);
   <ul>{t.nooitLijst.map((p) => <li>{p}</li>)}</ul>
   <p>{t.gebruik}</p>
   <GidsLinks taal={taal} ids={['water', 'noodvoorraad', 'na-de-wolk']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://www.cdc.gov/water-emergency/about/index.html',
-    'https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water',
-    'https://www.ready.gov/water',
-    'https://fema.gov/node/what-are-emergency-water-sources-if-im-running-out-clean-water',
-    'https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_ALL.pdf',
-    'https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html',
-  ]} />
 </App>
 <style is:global>
   #advies .methode { background: var(--bg-2); border-radius: var(--radius-groot); padding: 16px 20px; margin: 1.25rem 0; }

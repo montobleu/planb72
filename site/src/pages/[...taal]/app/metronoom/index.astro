@@ -1,6 +1,5 @@
 ---
 import App from '../../../../layouts/App.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
 import { METRONOOM } from '../../../../i18n/tools/metronoom';
 import { pad, taalPaden, taalVan } from '../../../../i18n/talen';
@@ -46,12 +45,6 @@ const t = METRONOOM[taal];
   <ul class="kern" data-wie="kind" hidden>{t.punten.kind.map((p) => <li>{p}</li>)}</ul>
   <p><a href={pad(taal, '/app/eerste-hulp/02-reanimatie-en-aed/')}>{t.stappen}</a></p>
   <p class="klein">{t.stil}</p>
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://www.erc.edu/media/p5ymaeej/gl2025_layperson_book_ipdf-v11-e.pdf',
-    'https://www.gezondheidenwetenschap.be/richtlijnen/reanimatie-cardiopulmonale-resuscitatie-of-cpr',
-    'https://www.rodekruis.be/storage/main/2026-affiche-reanimeren-en-defibrilleren.pdf',
-    'https://www.resus.org.uk/node/36439',
-  ]} />
 </App>
 <style>
   .ritme-titel { margin: 0.25rem 0 0.5rem; font-size: 1.4rem; }

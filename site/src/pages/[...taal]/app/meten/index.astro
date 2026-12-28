@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { METEN } from '../../../../i18n/tools/meten';
 import { LOCALE, pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import '../../../../styles/tools.css';
@@ -124,13 +123,6 @@ const n = (x: number) => x.toLocaleString(LOCALE[taal]);
   <p>{t.looptijd.kinderen} <a href={pad(taal, '/app/zon-en-maan/')}>{t.looptijd.licht}</a></p>
 
   <GidsLinks taal={taal} ids={['navigatie-zonder-gps', 'buiten-overleven', 'weer-en-terrein']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://archive.org/details/milmanual-fm-3-25.26-map-reading-and-land-navigation',
-    'https://www.almanac.com/how-estimate-distance-your-thumb',
-    'https://www.ordnancesurvey.co.uk/blog/why-were-adjusting-naismiths-rule',
-    'https://www.alpenverein.de/artikel/tourenplanung-so-planst-du-deine-bergwanderung_33b4c02b-bb81-492e-be09-8213b2d00649',
-    'https://arxiv.org/abs/2303.16065', 'https://www.iso.org/standard/70483.html',
-  ]} />
 </App>
 <style>
   .kort { max-width: 14rem; }

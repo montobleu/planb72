@@ -1,8 +1,0 @@
----
-// Zet de bijlage na de tekst, maar voor de bronnenlijst die lib/rehype-bron.mjs onderaan de tekst zet.
-const tekst = await Astro.slots.render('default');
-const bijlage = Astro.slots.has('bijlage') ? await Astro.slots.render('bijlage') : '';
-const i = tekst.lastIndexOf('<section class="bronvermelding"');
-const plek = i < 0 ? tekst.length : i;
----
-<Fragment set:html={tekst.slice(0, plek) + bijlage + tekst.slice(plek)} />

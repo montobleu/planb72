@@ -1,14 +1,11 @@
-// Bronvermelding zoals op Wikipedia.
+// Bronnen uit de lopende tekst halen.
 // In de Markdown sluit elke sectie af met een regel "Bron: [naam](url) · [naam](url)"
 // (of "Source :", "Quelle:", "Source:"). Die regel blijft in het bronbestand staan, zodat de
-// inhoudscontrole elke bewering aan een bron kan koppelen. Bij het bouwen:
-//   - verdwijnt de regel uit de lopende tekst (geen verwijsnummers in de tekst);
-//   - verdwijnt in tabellen een kolom "Bron"/"Source"/"Quelle";
-//   - komt onderaan één lijst met alle bronnen, in volgorde van eerste vermelding.
-// Keuze van de redactie: de tekst blijft rustig leesbaar; de bronnen staan samen onderaan.
+// inhoudscontrole en de nakijkers elke bewering aan een bron kunnen koppelen. Bij het bouwen verdwijnen
+// die regels, en in tabellen de kolom "Bron"/"Source"/"Quelle". Er komt geen lijst onder de tekst:
+// alle bronnen staan samen op de pagina Bronnen (lib/alle-bronnen.ts).
 
 const BRONREGEL = /^\s*(Bron(nen)?|Sources?|Quellen?)\s*:\s*/;
-const TITEL = { nl: 'Bronnen', fr: 'Sources', de: 'Quellen', en: 'Sources' };
 
 const isElement = (n, tag) => n && n.type === 'element' && (!tag || n.tagName === tag);
 
@@ -21,17 +18,6 @@ function isBronregel(n) {
 function tekstVan(n) {
   if (n.type === 'text') return n.value;
   return (n.children || []).map(tekstVan).join('');
-}
-
-function links(n, uit = []) {
-  if (isElement(n, 'a') && n.properties?.href) uit.push({ url: String(n.properties.href), naam: tekstVan(n).trim() });
-  (n.children || []).forEach((c) => links(c, uit));
-  return uit;
-}
-
-function taalVan(file) {
-  const pad = String(file?.path ?? file?.history?.[0] ?? '').replace(/\\/g, '/');
-  return /\/content\/[^/]+\/(fr|de|en)\//.exec(pad)?.[1] ?? 'nl';
 }
 
 const BRONKOP = /^\s*(Bron(nen)?|Sources?|Quellen?)\s*$/i;
@@ -56,51 +42,30 @@ function verwijderBronkolommen(n) {
   (n.children || []).forEach(verwijderBronkolommen);
 }
 
-export default function rehypeBron() {
-  return (tree, file) => {
-    const taal = taalVan(file);
-    const lijst = [];
-    const index = new Map();
-    const nummer = ({ url, naam }) => {
-      if (!index.has(url)) {
-        lijst.push({ url, naam });
-        index.set(url, lijst.length);
-      }
-      return index.get(url);
-    };
+/** De bronnen in een Markdown-tekst: links in de bronregels en in tabellen met een kolom "Bron". Voor lib/alle-bronnen.ts. */
+export function bronnenUitTekst(md) {
+  const uit = [];
+  let kolom = -1;
+  const pak = (s) => { for (const m of s.matchAll(/\[([^\]]+)\]\(<?(https?:\/\/(?:[^\s()<>]|\([^\s()]*\))+)>?\)/g)) uit.push({ naam: m[1].trim(), url: m[2] }); };
+  for (const regel of md.split('\n')) {
+    if (BRONREGEL.test(regel)) pak(regel);
+    if (!regel.trimStart().startsWith('|')) { kolom = -1; continue; }
+    const cellen = regel.trim().replace(/^\||\|$/g, '').split('|');
+    const kop = cellen.findIndex((c) => BRONKOP.test(c));
+    if (kop >= 0) kolom = kop;
+    else if (kolom >= 0) pak(cellen[kolom] ?? '');
+  }
+  return uit;
+}
 
+export default function rehypeBron() {
+  return (tree) => {
     const verwerk = (ouder) => {
-      const kids = ouder.children;
-      if (!kids) return;
-      for (let i = 0; i < kids.length; i++) {
-        const n = kids[i];
-        if (isBronregel(n)) {
-          links(n).forEach(nummer);
-          kids.splice(i, 1);
-          i--;
-        } else if (n.type === 'element') {
-          verwerk(n);
-        }
-      }
+      if (!ouder.children) return;
+      ouder.children = ouder.children.filter((n) => !isBronregel(n));
+      ouder.children.forEach(verwerk);
     };
     verwerk(tree);
     verwijderBronkolommen(tree);
-
-    if (!lijst.length) return;
-    tree.children.push({
-      type: 'element', tagName: 'section',
-      // Niet in de zoekindex: de bronnenlijst staat op elke pagina en maakt de offline kern groter.
-      properties: { className: ['bronvermelding'], ariaLabelledby: 'bronnen-kop', dataPagefindIgnore: '' },
-      children: [
-        { type: 'element', tagName: 'h2', properties: { id: 'bronnen-kop' }, children: [{ type: 'text', value: TITEL[taal] }] },
-        {
-          type: 'element', tagName: 'ol', properties: {},
-          children: lijst.map((b, i) => ({
-            type: 'element', tagName: 'li', properties: { id: `bron-${i + 1}` },
-            children: [{ type: 'element', tagName: 'a', properties: { href: b.url }, children: [{ type: 'text', value: b.naam || b.url }] }],
-          })),
-        },
-      ],
-    });
   };
 }

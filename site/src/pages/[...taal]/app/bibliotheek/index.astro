@@ -3,7 +3,6 @@
 // De lijst en de lezer worden in de browser opgebouwd (lib/bibliotheek-pagina.ts): alles hangt af van wat er
 // op dit toestel staat. Het adres #/<pakket>/<artikel> bepaalt wat er te zien is.
 import App from '../../../../layouts/App.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { TALEN, TAALNAMEN, taalPaden, taalVan } from '../../../../i18n/talen';
 import { BIBLIOTHEEK } from '../../../../i18n/tools/bibliotheek';
 export const getStaticPaths = taalPaden;
@@ -38,7 +37,6 @@ const l = t.lezer;
 
     <h2 class="sectiekop">{t.herkomst}</h2>
     <p>{t.herkomstUitleg}</p>
-    <Bronnenlijst taal={taal} bronnen={['https://library.kiwix.org/', 'https://download.kiwix.org/zim/', 'https://wiki.openzim.org/wiki/ZIM_file_format']} />
   </div>
 
   <div id="bib-lezer" hidden>
@@ -75,7 +73,7 @@ const l = t.lezer;
       <article id="bib-artikel"></article>
       <div id="bib-anders"></div>
     </div>
-    <footer id="bib-voet" class="bron"></footer>
+    <footer id="bib-voet" class="tekst-stand"></footer>
   </div>
 
   <dialog id="bib-verwijder" class="melden" aria-labelledby="bib-verwijder-kop">

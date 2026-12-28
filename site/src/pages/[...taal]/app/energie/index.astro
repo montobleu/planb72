@@ -3,7 +3,6 @@ import App from '../../../../layouts/App.astro';
 import Uitleg from '../../../../components/Uitleg.astro';
 import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
 import { ENERGIE } from '../../../../i18n/tools/energie';
 import { GEMEEN } from '../../../../i18n/tools/gemeen';
@@ -63,11 +62,6 @@ const maanden = Array.from({ length: 12 }, (_, i) => new Date(Date.UTC(2026, i, 
   <p>{t.medisch}</p>
   <details><summary>{GEMEEN[taal].rekenvoorbeeld}</summary><ul>{t.formules.map((f) => <li>{f}</li>)}</ul></details>
   <GidsLinks taal={taal} ids={['licht-en-energie', 'voedsel-zonder-stroom', 'medicatie-en-zorg']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://power.larc.nasa.gov/',
-    'https://www.ready.gov/power-outages',
-    'https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/stromausfall-vorsorge-selbsthilfe.pdf?__blob=publicationFile&v=17',
-  ]} />
 </App>
 <style is:global>
   .erbij > div { display: flex; gap: 8px; flex-wrap: wrap; }

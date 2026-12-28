@@ -8,7 +8,7 @@ export function startFilter() {
   const leeg = document.querySelector<HTMLElement>('[data-filter-leeg]')!;
   const groepen = [...document.querySelectorAll<HTMLElement>('[data-groep]')].map((el) => ({
     el,
-    regels: [...el.querySelectorAll<HTMLElement>('.tegel')].map((r) => ({ r, tekst: plat(`${r.textContent} ${r.dataset.zoek ?? ''} ${el.dataset.groep}`) })),
+    regels: [...el.querySelectorAll<HTMLElement>('.tegel, .tegel-bron')].map((r) => ({ r, tekst: plat(`${r.textContent} ${r.dataset.zoek ?? ''} ${el.dataset.groep}`) })),
   }));
   let open: Element[] | null = null;
   const pas = () => {
@@ -26,6 +26,8 @@ export function startFilter() {
     }
     if (!woorden.length && open) { onderwerpen.forEach((d) => (d.open = open!.includes(d))); open = null; }
     leeg.hidden = totaal > 0;
+    // Een deel zonder overgebleven groepen (pagina Bronnen) verdwijnt met zijn kop.
+    document.querySelectorAll<HTMLElement>('[data-filterdeel]').forEach((d) => { d.hidden = !d.querySelector('[data-groep]:not([hidden])'); });
   };
   veld.addEventListener('input', pas);
   if (veld.value) pas(); // teruggekeerd met de terugknop

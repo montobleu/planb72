@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { GEVOEL } from '../../../../i18n/tools/gevoelstemperatuur';
 import { LOCALE, pad, taalPaden, taalVan } from '../../../../i18n/talen';
 import { BEAUFORT, beaufortWind, hitteIndex, hitteklasse, kouklasse, windkou, HITTE_MAX } from '../../../../lib/weer';
@@ -55,12 +54,6 @@ const th = [26, 28, 30, 32, 34, 36, 38, 40], rh = [30, 40, 50, 60, 70, 80];
     <ul class="legende">{(['voorzichtig', 'zeervoorzichtig', 'gevaar', 'extreem'] as const).map((k) => <li><span data-n={NIVEAU[k]}></span>{t.warmKlassen[k][0]}</li>)}</ul>
   </section>
   <GidsLinks taal={taal} ids={['warmte-en-koelte', 'weer-en-terrein', 'buiten-overleven']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://cdn.knmi.nl/system/data_center_publications/files/000/068/402/original/TR309.pdf',
-    'https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html',
-    'https://www.wpc.ncep.noaa.gov/html/heatindex_equation.shtml', 'https://www.weather.gov/ama/heatindex',
-    'https://www.meteo.be/nl/info/weerwoorden/beaufortschaal',
-  ]} />
 </App>
 <style>
   .rooster td, .rooster th { text-align: right; }

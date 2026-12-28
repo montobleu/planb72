@@ -1,7 +1,6 @@
 ---
 import App from '../../../../layouts/App.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import { OMREKEN } from '../../../../i18n/tools/omrekenen';
 import { LOCALE, taalPaden, taalVan } from '../../../../i18n/talen';
 import { EENHEDEN, huishoud, DICHTHEID, type Grootheid, type Ingredient } from '../../../../lib/omrekenen';
@@ -52,7 +51,6 @@ const ingredienten = Object.keys(DICHTHEID) as Ingredient[];
   <h3>{t.zonder}</h3>
   <ul>{t.zonderTips.map((x) => <li>{x}</li>)}</ul>
   <GidsLinks taal={taal} ids={['voedsel-zonder-stroom', 'water', 'licht-en-energie']} />
-  <Bronnenlijst taal={taal} bronnen={['https://www.nist.gov/pml/special-publication-811', 'https://fdc.nal.usda.gov/', 'https://www.rivm.nl/documenten/huishoudelijke-maten-portie-online']} />
 </App>
 <script>
   import { OMREKEN } from '../../../../i18n/tools/omrekenen';

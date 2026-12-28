@@ -3,7 +3,6 @@ import App from '../../../../layouts/App.astro';
 import Uitleg from '../../../../components/Uitleg.astro';
 import GeenVoorraad from '../../../../components/GeenVoorraad.astro';
 import GidsLinks from '../../../../components/GidsLinks.astro';
-import Bronnenlijst from '../../../../components/Bronnenlijst.astro';
 import '../../../../styles/hulpmiddel.css';
 import { VOEDSEL } from '../../../../i18n/tools/voedsel';
 import { GEMEEN } from '../../../../i18n/tools/gemeen';
@@ -56,13 +55,6 @@ const gesorteerd = [...PRODUCTEN].sort((a, b) => t.producten[a[0]].localeCompare
   <ul class="klein">{t.noten.map((x) => <li>{x}</li>)}</ul>
   <details><summary>{GEMEEN[taal].rekenvoorbeeld}</summary><p>{t.formule}</p></details>
   <GidsLinks taal={taal} ids={['noodvoorraad', 'voedsel-zonder-stroom', 'water']} />
-  <Bronnenlijst taal={taal} bronnen={[
-    'https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf',
-    'https://emergency.unhcr.org/sites/default/files/2024-05/SphereFS%2BN.pdf',
-    'https://fdc.nal.usda.gov/',
-    'https://crisiscentrum.be/nl/risicos-belgie/maatschappelijke-risicos/verstoring-van-elektriciteit',
-    'https://www.ready.gov/food',
-  ]} />
 </App>
 <style is:global>
   .personen label { margin: 0; font-weight: 400; }

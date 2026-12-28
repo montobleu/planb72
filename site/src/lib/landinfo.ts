@@ -27,7 +27,6 @@ async function toon(code: string) {
   const html = document.documentElement;
   html.dataset.toonLand = code;
   const plaatsen = [...document.querySelectorAll<HTMLElement>('[data-landdeel]')];
-  const lijst = document.querySelector<HTMLElement>('.bronvermelding');
   const mist = document.getElementById('land-mist');
   if (mist) mist.hidden = true;
   const weg = () => document.querySelectorAll('[data-land-extern]').forEach((e) => e.remove());
@@ -40,16 +39,6 @@ async function toon(code: string) {
     const stuk = (deel: string) => [...(doc.querySelector<HTMLTemplateElement>(`template[data-deel="${deel}"]`)?.content.children ?? [])]
       .map((e) => { const k = document.importNode(e, true) as HTMLElement; k.dataset.landExtern = ''; return k; });
     for (const p of plaatsen) p.append(...stuk(p.dataset.landdeel!));
-    // Bronnen onderaan: alleen die van de delen op deze pagina, en geen dubbels.
-    const ol = lijst?.querySelector('ol');
-    if (ol) {
-      const er = new Set([...ol.querySelectorAll<HTMLElement>('li')].filter((li) => !li.dataset.landen).map((li) => li.querySelector('a')?.href));
-      const soorten = new Set(plaatsen.map((p) => p.dataset.landdeel!.split('-')[0]));
-      for (const s of soorten) for (const li of stuk(`bronnen-${s}`)) {
-        const href = li.querySelector('a')?.href;
-        if (!er.has(href)) { er.add(href); ol.append(li); }
-      }
-    }
   }
   document.dispatchEvent(new CustomEvent('pb72-landinfo', { detail: code }));
 }

@@ -94,7 +94,7 @@ function linkInTekst(ouder, re, maakLink, eenmalig, gedaan) {
     const n = ouder.children[i];
     if (n.type === 'element') {
       if (/^h[1-6]$/.test(n.tagName) || ['a', 'sup', 'code', 'pre', 'button'].includes(n.tagName)) continue;
-      if (klassen(n).some((k) => ['bronvermelding', 'op-kaart'].includes(k))) continue;
+      if (klassen(n).some((k) => k === 'op-kaart')) continue;
       linkInTekst(n, re, maakLink, eenmalig, gedaan);
       if (eenmalig && gedaan.klaar) return;
       continue;
@@ -127,11 +127,10 @@ export default function rehypeFunctioneel() {
     let begin = 0;
     const secties = [];
     for (let i = 0; i <= kids.length; i++) {
-      const isGrens = i === kids.length || isElement(kids[i], 'h2') || (isElement(kids[i], 'section') && klassen(kids[i]).includes('bronvermelding'));
+      const isGrens = i === kids.length || isElement(kids[i], 'h2');
       if (isGrens) {
         if (i > begin) secties.push([begin, i]);
         begin = i + 1;
-        if (i < kids.length && isElement(kids[i], 'section')) break;
       }
     }
     for (const [van, tot] of secties.reverse()) {
