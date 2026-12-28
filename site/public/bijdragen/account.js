@@ -61,10 +61,10 @@ export async function aanmelden(/** @type {HTMLElement} */ doel, /** @type {any}
   vervang(doel,
     uitnodiging && h('div', { class: 'melding' }, h('p', null, t('acc_uitnodiging'))),
     h('p', { class: 'lead' }, t('aan_lead')),
-    kan() ? [h('p', null, t('aan_passkey_uit')), h('div', { class: 'knoppen' }, h('button', { class: 'knop hoofd', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await meldAan(); await na(); }) }, t('aan_passkey')))]
+    h('div', { class: 'naast' }, h('section', null, h('h2', null, t('aanmelden')), kan() ? [h('p', null, t('aan_passkey_uit')), h('div', { class: 'knoppen' }, h('button', { class: 'knop hoofd', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await meldAan(); await na(); }) }, t('aan_passkey')))]
       : h('div', { class: 'melding waarschuwing' }, h('p', null, t('geen_passkeys'))),
-    kan() && [h('h2', null, t('acc_titel')), s.registratie || uitnodiging ? maak : h('p', null, t('acc_dicht'))],
-    h('h2', null, t('herstel_titel')), code);
+      h('h3', null, t('herstel_titel')), code),
+    kan() && h('section', { class: 'zij-velden' }, h('h2', null, t('acc_titel')), s.registratie || uitnodiging ? maak : h('p', null, t('acc_dicht')))));
 }
 
 /* ---------- Profiel ---------- */
@@ -97,9 +97,9 @@ function instellingen(/** @type {HTMLElement} */ doel, /** @type {any} */ ik, /*
     veld(t('acc_vak'), h('input', { type: 'text', name: 'achtergrond', maxlength: 200, value: ik.achtergrond, autocomplete: 'off' }), { hulp: t('acc_vak_hulp') }),
     keuze('checkbox', 'dank', 'ja', t('acc_dank'), { checked: ik.dank }),
     h('div', { class: 'knoppen' }, opslaan)));
-  return [
-    h('h2', null, t('pro_inst')), form,
-    h('h2', null, t('pk_titel')), h('p', null, t('pk_uit')),
+  return h('div', { class: 'naast' },
+    h('section', null, h('h2', null, t('pro_inst')), form),
+    h('section', null, h('h2', null, t('pk_titel')), h('p', null, t('pk_uit')),
     h('ul', { class: 'lijst met-acties' }, mij.passkeys.map((/** @type {any} */ k) => h('li', null,
       h('span', { class: 'titel' }, k.naam || t('pk_zonder')),
       h('span', { class: 'meta' }, [t('pk_gemaakt', datum(k.gemaakt)), k.gebruikt && t('pk_gebruikt', datum(k.gebruikt))].filter(Boolean).join(' · ')),
@@ -111,14 +111,13 @@ function instellingen(/** @type {HTMLElement} */ doel, /** @type {any} */ ik, /*
       } }, t('pk_weg')))))),
     kan() && h('div', { class: 'knoppen' }, h('button', { class: 'knop', type: 'button', onclick: async () => {
       if (await venster({ titel: t('pk_bij'), inhoud: veld(t('pk_naam'), h('input', { type: 'text', name: 'toestel', maxlength: 60, autocomplete: 'off' })), knop: t('pk_bij'), actie: (d) => voegToe(String(d.get('toestel') ?? '')) })) ga(location.href, t('opgeslagen'));
-    } }, t('pk_bij'))),
-    h('h3', null, t('herstel_code')), h('p', null, t('codes_over', mij.codesOver), ' ', t('codes_nieuw_uit')),
+    } }, t('pk_bij')))),
+    h('section', null, h('h2', null, t('herstel_code')), h('p', null, t('codes_over', mij.codesOver), ' ', t('codes_nieuw_uit')),
     h('div', { class: 'knoppen' },
       h('button', { class: 'knop', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { const r = await api('herstelcodes', {}); codesScherm(doel, r.codes, pad('profiel/'), ''); }) }, t('codes_nieuw')),
-      h('button', { class: 'knop', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await api('afmelden', { overal: true }); ga(pad('')); }) }, t('sessies_weg'))),
-    h('h2', null, t('wis_titel')), h('p', null, t('wis_uit')),
+      h('button', { class: 'knop', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await api('afmelden', { overal: true }); ga(pad('')); }) }, t('sessies_weg')))),
+    h('section', null, h('h2', null, t('wis_titel')), h('p', null, t('wis_uit')),
     h('div', { class: 'knoppen' }, h('button', { class: 'knop gevaar', type: 'button', onclick: async () => {
       if (await venster({ titel: t('wis_titel'), inhoud: h('p', null, t('wis_uit')), knop: t('wis_knop'), gevaar: true, actie: () => api('account/wis', {}) })) { await meldGeldige([]); ga(pad(''), t('gewist')); }
-    } }, t('wis_titel'))),
-  ];
+    } }, t('wis_titel')))));
 }

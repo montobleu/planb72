@@ -10,8 +10,10 @@ import * as vst from './voorstellen.js';
 import * as beh from './beheer.js';
 import { RANGEN, RECHTEN, VAKGEBIEDEN, isGeblokkeerd, mag } from './rechten.js';
 
-const BEVEILIGING = {
-  'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'; trusted-types 'none'",
+// ProseMirrorClipboard: de tekstbewerker leest geplakte tekst in een los document en houdt alleen over wat het
+// schema toelaat (src/tekstbewerker/schema.js); er komt nooit HTML in de pagina zelf.
+export const BEVEILIGING = {
+  'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'; trusted-types ProseMirrorClipboard",
   'X-Robots-Tag': 'noindex, nofollow, noarchive',
   'Referrer-Policy': 'no-referrer',
   'X-Content-Type-Options': 'nosniff',

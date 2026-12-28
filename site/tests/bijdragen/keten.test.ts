@@ -98,8 +98,9 @@ test('verouderd voorstel: bijwerken zonder conflict, anders een duidelijk confli
   assert.match((await an.vraag(`voorstel/${nr}`)).data.nieuw, /koel en donker/);
   oudeBasis.velden.tekst = oudeBasis.velden.tekst.replace('koel', 'fris');
   const r = is(await an.vraag('voorstel', oudeBasis), 409, 'conflict');
-  assert.match(r.velden.tekst, /fris/);
+  assert.match(r.nieuw, /fris/);
   assert.equal(r.huidig.nr, 2);
+  assert.match(r.huidig.inhoud, /koel en donker/);
   await ketenKlopt(db);
 });
 

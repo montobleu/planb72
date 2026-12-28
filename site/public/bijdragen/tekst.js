@@ -85,9 +85,17 @@ export function samenstel(/** @type {string} */ basis, /** @type {Velden} */ nie
 const SVG = /<svg\b[\s\S]*?<\/svg>/g;
 const PLAATS = /\[\[tekening (\d+)\]\]/g;
 
-export function verbergTekeningen(/** @type {string} */ tekst) {
-  /** @type {{ svg: string, label: string }[]} */ const tekeningen = [];
+/**
+ * Met `basis` (de tekeningen van de basisversie) krijgt elke tekening haar nummer uit die versie. Zo blijft
+ * het nummer juist als een voorstel een tekening weghaalt of verplaatst.
+ * @param {string} tekst @param {{ svg: string, label: string }[]} [basis]
+ */
+export function verbergTekeningen(tekst, basis = []) {
+  const tekeningen = [...basis];
+  const over = basis.map(() => true);
   const uit = tekst.replace(SVG, (svg) => {
+    const i = basis.findIndex((x, n) => over[n] && x.svg === svg);
+    if (i >= 0) { over[i] = false; return `[[tekening ${i + 1}]]`; }
     tekeningen.push({ svg, label: /aria-label="([^"]*)"/.exec(svg)?.[1] ?? '' });
     return `[[tekening ${tekeningen.length}]]`;
   });

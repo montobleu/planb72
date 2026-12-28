@@ -76,6 +76,10 @@ test('tekeningen: onbekend, dubbel en weggelaten', () => {
   assert.equal(w.tekst, 'a\n[[tekening 1]]\nb');
   assert.deepEqual(toonTekeningen('[[tekening 2]] [[tekening 1]] [[tekening 1]]', w.tekeningen).onbekend, ['[[tekening 2]]', '[[tekening 1]]']);
   assert.deepEqual(toonTekeningen('niets', w.tekeningen).weg, [1]);
+  // Met de basisversie erbij houdt elke tekening haar eigen nummer, ook als er een weg is of ze van plaats wisselen.
+  const a = '<svg aria-label="een"></svg>', b = '<svg aria-label="twee"></svg>', basis = verbergTekeningen(`${a} ${b}`).tekeningen;
+  assert.equal(verbergTekeningen(b, basis).tekst, '[[tekening 2]]');
+  assert.equal(verbergTekeningen(`${b} ${a}`, basis).tekst, '[[tekening 2]] [[tekening 1]]');
 });
 
 test('verschil per woord in één reeks', () => {

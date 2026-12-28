@@ -69,7 +69,7 @@ async function persoon(naam) {
     await u.ga(pad);
     await p.fill('[name=naam]', naam);
     await p.check('[name=dank]');
-    await p.click('form button[type=submit] >> nth=0');
+    await p.click('form:has([name=naam]) button[type=submit]');
     await p.waitForSelector('.codes');
     assert.equal(await p.locator('.codes li').count(), 8);
     await p.click('text=Ik heb de codes bewaard');
@@ -101,15 +101,22 @@ async function foto(u, naam) {
   await u.p.setViewportSize({ width: 1440, height: 900 });
 }
 
+/** Een nieuwe alinea typen achter de eerste alinea na de eerste kop, met een echte cursor in het tekstvlak. */
+async function typNa(u, zin) {
+  await u.p.locator('.vlak').focus();
+  await u.p.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.vlak > h2 ~ p')); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); });
+  await u.p.waitForTimeout(100); // de bewerker neemt de cursor over
+  await u.p.keyboard.press('Enter');
+  await u.p.keyboard.type(zin);
+}
+
 async function verander(u, tekst, zin) {
   await u.ga(`/bijdragen/bewerken/?tekst=${tekst}`);
   await foto(u, 'bewerken');
-  const s = u.p.locator('.sectie').nth(1);
-  await s.locator('summary').click();
-  const t = s.locator('textarea');
-  await t.fill((await t.inputValue()) + `\n\n${zin}`);
-  await u.p.fill('input[maxlength="500"]', 'https://www.who.int/');
-  await u.p.fill('textarea[minlength="5"]', 'Deze uitleg ontbrak.');
+  await typNa(u, zin);
+  await u.p.waitForSelector('.stand-regel >> text=1 onderdeel gewijzigd');
+  await u.p.fill('[name=bron]', 'https://www.who.int/');
+  await u.p.fill('[name=motivatie]', 'Deze uitleg ontbrak.');
 }
 
 try {
@@ -127,7 +134,7 @@ try {
   await tweede.ga(link.slice(BASIS.length));
   await tweede.p.fill('[name=naam]', 'Hulst');
   await foto(tweede, 'aanmelden');
-  await tweede.p.click('form button[type=submit] >> nth=0');
+  await tweede.p.click('form:has([name=naam]) button[type=submit]');
   await tweede.p.waitForSelector('[data-status].gevaar');
   stap('  de link werkt geen tweede keer');
 
@@ -142,8 +149,9 @@ try {
   await linde.p.click('text=Controleren en vergelijken');
   await linde.p.waitForSelector('.melding.gevaar >> text=HTML');
   stap('  HTML wordt geweigerd');
-  const t = linde.p.locator('.sectie').nth(1).locator('textarea');
-  await t.fill((await t.inputValue()).replace(' <b>vet</b>', ''));
+  await linde.p.getByRole('button', { name: /^Ongedaan maken/ }).click();
+  assert.equal(await linde.p.locator('.vlak >> text=<b>vet</b>').count(), 0);
+  await typNa(linde, 'Giet het water om als het troebel is.');
   await linde.p.click('text=Controleren en vergelijken');
   await linde.p.waitForSelector('.vergelijking ins');
   await foto(linde, 'controle');

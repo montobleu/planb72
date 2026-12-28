@@ -6,7 +6,7 @@ Dit staat naast het beheer via GitHub ([beheer.md](beheer.md)), dat blijft werke
 
 ## In het kort
 
-1. Iemand past een tekst aan in gewone tekstvakken, met of zonder account, en vermeldt een bron.
+1. Iemand past een tekst aan in een visuele tekstbewerker, met of zonder account, en vermeldt een bron.
 2. Een automatische controle zonder AI kijkt naar bron, getallen, telefoonnummers, doseringen, links, lengte en de regels van de [schrijfwijzer](schrijfwijzer.md). Fouten houden het voorstel tegen, de rest ziet de nakijker.
 3. Een of twee nakijkers keuren goed, volgens [nazicht.md](nazicht.md). Een nakijker kan Claude om advies vragen; dat telt nooit als goedkeuring.
 4. Een beheerder aanvaardt. De tekst wordt een nieuwe versie in de geschiedenis.
@@ -19,6 +19,7 @@ Dit staat naast het beheer via GitHub ([beheer.md](beheer.md)), dat blijft werke
 | Schermen (vier talen; beheer alleen Nederlands) | `site/src/pages/[...taal]/bijdragen/`, `site/src/layouts/Bijdragen.astro`, `site/public/bijdragen/` |
 | Woorden | `site/public/bijdragen/woorden.js` |
 | Ontleden, vergelijken, samenvoegen, automatische controle | `site/public/bijdragen/tekst.js` (gedeeld door browser, Worker en scripts) |
+| Visuele tekstbewerker | `site/src/tekstbewerker/`, gebouwd tot `site/public/bijdragen/editor.js` |
 | Hashketen | `site/public/bijdragen/keten.js` |
 | API | `site/worker/bijdragen/` |
 | Rechten, drempels, tellen van goedkeuringen | `site/worker/bijdragen/rechten.js` |
@@ -57,7 +58,7 @@ Onderscheidingen worden vanzelf toegekend volgens vaste regels (`site/worker/bij
 - **Acht herstelcodes** voor wie een passkey verliest. In de databank staat alleen de hash.
 - **Sessie** in een cookie met `HttpOnly`, `Secure`, `SameSite=Strict` en het voorvoegsel `__Host-`: 14 dagen, voor moderators en beheerders 12 uur. Gevoelige handelingen vragen de passkey opnieuw als dat langer dan 10 minuten geleden is.
 - **Schrijven** kan alleen vanaf de eigen pagina: eigen kop, juiste `Origin`, JSON.
-- **Voorgestelde tekst** wordt altijd als tekst getoond, nooit als HTML. HTML, vreemde links en verborgen tekens worden geweigerd. Bij het publiceren gebeurt dat nog eens met een echte Markdown-lezer. De pagina's dwingen een strikte Content-Security-Policy en Trusted Types af.
+- **Voorgestelde tekst** wordt altijd als tekst getoond, nooit als HTML. HTML, vreemde links en verborgen tekens worden geweigerd. Bij het publiceren gebeurt dat nog eens met een echte Markdown-lezer. De pagina's dwingen een strikte Content-Security-Policy en Trusted Types af. De enige toegelaten policy, `ProseMirrorClipboard`, dient om geplakte tekst te ontleden in een los document; daarvan blijft alleen over wat het schema van de tekstbewerker toelaat.
 - **Snelheidslimiet** zonder IP-adres in de databank: een hash met een willekeurig zout dat de volgende dag verdwijnt, en daarnaast de Rate Limiting van Cloudflare.
 
 Wat dit niet oplost: iemand kan zonder account een voorstel indienen en het daarna met een nakijkersaccount goedkeuren. Dat is niet te zien, omdat we niets over naamloze indieners bewaren. Daarom beslist altijd nog een beheerder.
@@ -164,4 +165,16 @@ node scripts/beheerder-uitnodigen.mjs --local --config tests/bijdragen/wrangler.
 npx wrangler dev --local --config tests/bijdragen/wrangler.lokaal.jsonc --port 8831
 ```
 
-Tests: `node --test tests/bijdragen/*.test.ts`. De hele keten in een echte Chrome met virtuele passkeys: `node tests/bijdragen/keten.e2e.mjs` (na `npm run build`; met `--beelden <map>` ook schermafbeeldingen).
+## De tekstbewerker
+
+De bewerker toont de tekst zoals ze op de site staat, met knoppen voor koppen, vet, links, lijsten en tabellen. Hij is gemaakt met [ProseMirror](https://prosemirror.net/) (MIT) en wordt alleen op `/bijdragen/bewerken/` geladen.
+
+- `npm run build` en `npm run dev` bouwen hem vanzelf. Alleen de bewerker: `node scripts/tekstbewerker-bouwen.mjs`. Het resultaat en de lijst met licenties staan niet in git.
+- `schema.js` bepaalt welke opmaak bestaat. Plakken uit Word of een website valt terug op die opmaak.
+- `markdown.js` leest en schrijft Markdown. Een blok dat je niet aanraakt, blijft letter voor letter gelijk, zodat het verschil alleen toont wat je wijzigde. `tests/tekstbewerker.test.ts` controleert dat voor elke tekst in `src/content/`.
+- Opmaak die de bewerker niet kent, blijft letterlijk staan en is te wijzigen via de knop Markdown.
+- Een niet-ingediende wijziging wordt bewaard op het toestel zelf (localStorage).
+
+## Tests
+
+`node --test tests/tekstbewerker.test.ts tests/bijdragen/*.test.ts`. De tekstbewerker in een echte Chrome, zonder server: `node tests/bijdragen/editor.e2e.mjs`. De hele keten in een echte Chrome met virtuele passkeys: `node tests/bijdragen/keten.e2e.mjs` (na `npm run build`; met `--beelden <map>` ook schermafbeeldingen).

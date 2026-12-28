@@ -1,6 +1,6 @@
 // @ts-check
 // Lijst van voorstellen, en één voorstel: verschil, nazicht, advies en beslissing.
-import { api, ApiFout, bevindingen, bezig, ga, h, keuze, label, meld, pad, param, redenVeld, select, standLijst, stroom, t, tijd, veld, venster, vervang, wie, zetTitel } from './gemeen.js';
+import { api, ApiFout, bevindingen, bezig, ga, h, keuze, label, meld, pad, param, redenVeld, select, standLijst, stroom, t, tijd, veld, venster, vervang, wie, zetTitel, zijpaneel } from './gemeen.js';
 import { vergelijking } from './vergelijking.js';
 import { volgVan } from './bewerken.js';
 
@@ -124,39 +124,47 @@ export async function voorstel(/** @type {HTMLElement} */ doel) {
     ...v.nazichten.map((/** @type {any} */ n) => ({ tijd: n.tijd, wie: wie(n.wie), rang: n.rang, wat: t('oo_was_' + n.oordeel), versie: n.versie, tekst: n.tekst, oud: n.oordeel !== 'reactie' && !n.telt, soort: n.oordeel })),
   ].sort((a, b) => a.tijd.localeCompare(b.tijd));
 
+  /* ---- Beslissen: bovenaan zodra het voorstel aanvaard kan worden ---- */
+  const beslissen = v.status === 'open' && (m.beheerder || m.weigeren) && h('div', { class: 'zij-velden' }, h('h2', null, t('beslissen')),
+    m.beheerder && !m.aanvaarden && h('p', null, t(v.verouderd ? 'bijwerken_uit' : 'aanvaarden_wacht')),
+    h('div', { class: 'knoppen' },
+      m.aanvaarden && h('button', { class: 'knop hoofd', type: 'button', onclick: aanvaard }, t('aanvaarden')),
+      m.weigeren && h('button', { class: 'knop', type: 'button', onclick: metReden('weiger', t('weigeren'), t('weigeren_uit')) }, t('weigeren'))));
+
   vervang(doel,
     h('p', { class: 'lead' }, h('span', { lang: v.taal }, v.titel)),
-    h('p', { class: 'statussen' }, label(t('st_' + v.status), STATUS_SOORT[v.status]), v.verborgen && label(t('verborgen'), 'fout'), v.verouderd && label(t('verouderd'), 'bezig')),
-    h('p', { class: 'klein' }, t('soort_' + v.soort), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gemaakt), ' · ',
-      h('a', { href: `${pad('geschiedenis/')}?tekst=${v.tekst}` }, t('geschiedenis'))),
+    h('p', { class: 'statussen' }, label(t('st_' + v.status), STATUS_SOORT[v.status]), v.verborgen && label(t('verborgen'), 'fout'), v.verouderd && label(t('verouderd'), 'bezig'),
+      h('span', { class: 'klein' }, t('soort_' + v.soort), ' · ', v.naamloos ? t('zonder_naam') : wie(v.auteur), ' · ', tijd(v.gemaakt), ' · ',
+      h('a', { href: `${pad('geschiedenis/')}?tekst=${v.tekst}` }, t('geschiedenis')))),
     v.reden && h('div', { class: 'melding' + (v.status === 'geweigerd' ? ' waarschuwing' : '') }, h('p', null, h('strong', null, t('beslissing') + ': '), h('span', { class: 'citaat' }, v.reden))),
-    h('dl', { class: 'feiten' }, h('dt', null, t('motivatie')), h('dd', { class: 'citaat' }, v.motivatie), h('dt', null, t('bron')), h('dd', { class: 'citaat' }, bronTekst(v.bron))),
     v.verouderd && m.bijwerken && h('div', { class: 'melding waarschuwing' }, h('p', null, t('bijwerken_uit')),
       h('div', { class: 'knoppen' }, h('button', { class: 'knop', type: 'button', onclick: (/** @type {any} */ e) => bezig(e.currentTarget, async () => { await post('bijwerken', {}); klaar(t('opgeslagen')); }) }, t('bijwerken')))),
-    v.status === 'open' && h('section', null, h('h2', null, t('stand')), standLijst(v.telling), v.telling.klaar && h('p', null, t('klaar') + '.')),
-    v.controle.length > 0 && h('section', null, h('h2', null, t('controle_titel')), h('div', { class: 'melding' }, bevindingen(v.controle))),
-    h('h2', null, t(v.eigen ? 'jouw_wijziging' : 'de_wijziging')),
-    h('div', { lang: v.taal }, vergelijking(v.oud, v.nieuw)),
-    (m.wijzigen || m.intrekken) && h('div', { class: 'knoppen' },
-      m.wijzigen && h('a', { class: 'knop', href: `${pad('bewerken/')}?voorstel=${nr}` }, t('wijzig')),
-      m.intrekken && h('button', { class: 'knop gevaar', type: 'button', onclick: async () => {
-        if (await venster({ titel: t('intrekken'), knop: t('intrekken'), gevaar: true, inhoud: h('p', null, t('intrekken_vraag')), actie: () => post('intrekken', {}) })) klaar(t('opgeslagen'));
-      } }, t('intrekken'))),
-    claudeBlok(v),
-    h('section', null, h('h2', null, t('verloop')), h('ol', { class: 'tijdlijn' }, verloop.map((x) => h('li', null,
-      h('p', null, x.wie, x.rang && h('span', { class: 'dempen' }, ` (${t('rang_' + x.rang).toLowerCase()})`), ' ', x.wat, h('span', { class: 'dempen' }, ` · ${t('versie_n', x.versie)}`, x.oud && ` · ${t('telt_niet')}`)),
-      x.tekst && h('p', { class: 'citaat' }, x.tekst), h('p', { class: 'meta klein' }, tijd(x.tijd)))))),
-    (m.nakijken || m.reageren) && h('section', null, h('h2', null, t(m.nakijken ? 'nazicht_titel' : 'reageren')), m.nakijken && h('p', null, t('nazicht_uit')), form),
-    v.status === 'open' && (m.beheerder || m.weigeren) && h('section', null, h('h2', null, t('beslissen')),
-      m.beheerder && !m.aanvaarden && h('p', null, t(v.verouderd ? 'bijwerken_uit' : 'aanvaarden_wacht')),
-      h('div', { class: 'knoppen' },
-        m.aanvaarden && h('button', { class: 'knop hoofd', type: 'button', onclick: aanvaard }, t('aanvaarden')),
-        m.weigeren && h('button', { class: 'knop', type: 'button', onclick: metReden('weiger', t('weigeren'), t('weigeren_uit')) }, t('weigeren')))),
-    (m.verbergen || m.melden) && h('div', { class: 'knoppen' },
-      m.verbergen && h('button', { class: 'knop', type: 'button', onclick: metReden('verberg', t(v.verborgen ? 'tonen' : 'verbergen'), '') }, t(v.verborgen ? 'tonen' : 'verbergen')),
-      m.melden && !m.verbergen && h('button', { class: 'knop', type: 'button', onclick: async () => {
-        if (await venster({ titel: t('melden'), knop: t('versturen'), inhoud: [h('p', null, t('melden_uit')), redenVeld(t('uitleg'))], actie: (d) => api('melding', { voorstel: v.nr, reden: d.get('reden') }) })) meld(t('gemeld'), 'ok');
-      } }, t('melden'))));
+    h('div', { class: 'metzij' },
+      h('div', { class: 'blad' },
+        h('h2', null, t(v.eigen ? 'jouw_wijziging' : 'de_wijziging')),
+        h('div', { lang: v.taal }, vergelijking(v.oud, v.nieuw)),
+        claudeBlok(v),
+        h('section', null, h('h2', null, t('verloop')), h('ol', { class: 'tijdlijn' }, verloop.map((x) => h('li', null,
+          h('p', null, x.wie, x.rang && h('span', { class: 'dempen' }, ` (${t('rang_' + x.rang).toLowerCase()})`), ' ', x.wat, h('span', { class: 'dempen' }, ` · ${t('versie_n', x.versie)}`, x.oud && ` · ${t('telt_niet')}`)),
+          x.tekst && h('p', { class: 'citaat' }, x.tekst), h('p', { class: 'meta klein' }, tijd(x.tijd))))))),
+      zijpaneel(
+        h('div', { class: 'zij-velden eerst' },
+          h('dl', { class: 'feiten' }, h('dt', null, t('motivatie')), h('dd', { class: 'citaat' }, v.motivatie), h('dt', null, t('bron')), h('dd', { class: 'citaat' }, bronTekst(v.bron))),
+          v.status === 'open' && [h('h2', null, t('stand')), standLijst(v.telling), v.telling.klaar && h('p', null, t('klaar') + '.')],
+          v.controle.length > 0 && [h('h2', null, t('controle_titel')), bevindingen(v.controle)],
+          (m.wijzigen || m.intrekken) && h('div', { class: 'knoppen' },
+            m.wijzigen && h('a', { class: 'knop', href: `${pad('bewerken/')}?voorstel=${nr}` }, t('wijzig')),
+            m.intrekken && h('button', { class: 'knop gevaar', type: 'button', onclick: async () => {
+              if (await venster({ titel: t('intrekken'), knop: t('intrekken'), gevaar: true, inhoud: h('p', null, t('intrekken_vraag')), actie: () => post('intrekken', {}) })) klaar(t('opgeslagen'));
+            } }, t('intrekken')))),
+        m.aanvaarden && beslissen,
+        (m.nakijken || m.reageren) && h('div', { class: 'zij-velden' }, h('h2', null, t(m.nakijken ? 'nazicht_titel' : 'reageren')), m.nakijken && h('p', { class: 'klein' }, t('nazicht_uit')), form),
+        !m.aanvaarden && beslissen,
+        (m.verbergen || m.melden) && h('div', { class: 'knoppen' },
+          m.verbergen && h('button', { class: 'knop', type: 'button', onclick: metReden('verberg', t(v.verborgen ? 'tonen' : 'verbergen'), '') }, t(v.verborgen ? 'tonen' : 'verbergen')),
+          m.melden && !m.verbergen && h('button', { class: 'linkknop', type: 'button', onclick: async () => {
+            if (await venster({ titel: t('melden'), knop: t('versturen'), inhoud: [h('p', null, t('melden_uit')), redenVeld(t('uitleg'))], actie: (d) => api('melding', { voorstel: v.nr, reden: d.get('reden') }) })) meld(t('gemeld'), 'ok');
+          } }, t('melden'))))));
 }
 
 /** Webadressen in de bron klikbaar maken; alleen https. */

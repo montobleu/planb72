@@ -5,6 +5,9 @@ __pycache__/
 # Website en startprogramma
 node_modules/
 site/dist/
+# Gebouwd uit site/src/tekstbewerker/ door npm run build
+site/public/bijdragen/editor.js
+site/public/bijdragen/editor-licenties.txt
 .astro/
 .wrangler/
 # Lokale secrets van de Worker (zie docs/beheer.md)

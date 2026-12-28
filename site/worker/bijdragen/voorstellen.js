@@ -94,8 +94,7 @@ async function leesVoorstel(env, url, body, t) {
     const huidig = await versieRij(env, t.versie);
     const r = zetOver(basis.inhoud, nieuw, huidig.inhoud);
     if (r.conflicten.length) {
-      const w = verbergTekeningen(ontleed(r.bestand).tekst);
-      eis(false, 409, 'conflict', { conflicten: r.conflicten, huidig: { id: huidig.id, nr: huidig.nr }, velden: { ...ontleed(r.bestand), tekst: w.tekst } });
+      eis(false, 409, 'conflict', { conflicten: r.conflicten, huidig: { id: huidig.id, nr: huidig.nr, inhoud: huidig.inhoud }, nieuw: r.bestand });
     }
     nieuw = r.bestand; op = huidig; samengevoegd = true;
   }

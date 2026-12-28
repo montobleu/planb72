@@ -9,11 +9,17 @@ const CONTEXT = 1; // zoveel ongewijzigde alinea's blijven staan rond een wijzig
 
 const kopRegel = (/** @type {string} */ s) => (/^#{1,6} /.test(s) ? ' kop-regel' : '');
 const opgemaakt = (/** @type {string} */ s) => s.replace(/^#{1,6} /, '');
-/**
- * Leesbare weergave van een ongewijzigde alinea: links als naam, vet als vet. In een gewijzigde alinea
- * blijft de opmaak letterlijk staan, zodat ook een ander webadres opvalt. Nooit HTML, alleen https-links.
- */
-const leesbaar = (/** @type {string} */ s) => opgemaakt(s).split(/(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*)/).map((x) => {
+/** De streep onder de kop van een tabel zegt de lezer niets. */
+const isStreep = (/** @type {string} */ s) => /^\|(\s*:?-{3,}:?\s*\|)+$/.test(s.trim());
+/** Een rij van een tabel als cellen, een punt als bolletje, en \* gewoon als *. */
+const zonderTekens = (/** @type {string} */ s) => {
+  const x = opgemaakt(s);
+  return (/^\|.*\|$/.test(x.trim()) ? x.trim().slice(1, -1).split(/(?<!\\)\|/).map((c) => c.trim()).join('  │  ') : x.replace(/^(\s*)[-*] /, '$1• ')).replace(/\\([\\`*_[\]~|#>+.)-])/g, '$1');
+};
+/** Voor een gewijzigde alinea: leesbaar, maar met het webadres erbij, want ook een ander adres moet opvallen. */
+const metAdres = (/** @type {string} */ s) => zonderTekens(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '$1 ($2)').replace(/\*\*([^*]+)\*\*/g, '$1');
+/** Leesbare weergave van een ongewijzigde alinea: links als naam, vet als vet. Nooit HTML, alleen https-links. */
+const leesbaar = (/** @type {string} */ s) => zonderTekens(s).split(/(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*)/).map((x) => {
   const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(x);
   if (link) return link[2].startsWith('https://') ? h('a', { href: link[2], rel: 'noopener noreferrer nofollow', target: '_blank' }, link[1]) : link[1];
   return /^\*\*[^*]+\*\*$/.test(x) ? h('strong', null, x.slice(2, -2)) : x;
@@ -27,9 +33,12 @@ const merkje = (/** @type {string} */ soort) => h('span', { class: 'merkje' }, t
 /** @param {any} r @param {string} modus */
 function toonRij(r, modus) {
   const { soort, oud = '', nieuw = '' } = r;
+  if ((!oud || isStreep(oud)) && (!nieuw || isStreep(nieuw))) return null;
   if (modus === 'nieuw') return soort === 'weg' ? null : regel(nieuw, leesbaar(nieuw));
   if (soort === 'gelijk') return modus === 'naast' ? h('div', { class: 'twee' }, h('div', { 'data-kant': '' }, regel(nieuw, leesbaar(nieuw))), h('div', null, h('div', { class: 'alleen-breed' }, regel(nieuw, leesbaar(nieuw))))) : regel(nieuw, leesbaar(nieuw));
-  const delen = soort === 'anders' ? samenVerschil(opgemaakt(oud), opgemaakt(nieuw)) : [{ soort, tekst: opgemaakt(soort === 'weg' ? oud : nieuw) }];
+  // Verandert alleen de opmaak (vet, kop), dan tonen we de tekens zelf; anders leek er niets gewijzigd.
+  const zelfde = metAdres(oud) === metAdres(nieuw);
+  const delen = soort === 'anders' ? (zelfde ? samenVerschil(oud, nieuw) : samenVerschil(metAdres(oud), metAdres(nieuw))) : [{ soort, tekst: metAdres(soort === 'weg' ? oud : nieuw) }];
   const stuk = (/** @type {any} */ d) => (d.soort === 'weg' ? weg(d.tekst) : d.soort === 'bij' ? bij(d.tekst) : d.tekst);
   if (modus === 'samen') return h('div', { class: 'blok ' + soort }, merkje(soort), regel(oud || nieuw, delen.map(stuk)));
   const links = delen.filter((d) => d.soort !== 'bij'), rechts = delen.filter((d) => d.soort !== 'weg');
@@ -51,7 +60,7 @@ function inklappen(/** @type {any[]} */ rijen, /** @type {string} */ modus) {
     if (stuk.length < 3) uit.push(...stuk.map((r) => toonRij(r, modus)));
     else {
       const knop = h('button', { type: 'button', class: 'inklap', onclick: () => {
-        const nieuw = stuk.map((r) => toonRij(r, modus)).filter((x) => x !== null);
+        const nieuw = /** @type {HTMLElement[]} */ (stuk.map((r) => toonRij(r, modus)).filter((x) => x !== null));
         nieuw[0].setAttribute('tabindex', '-1');
         knop.replaceWith(...nieuw);
         nieuw[0].focus();

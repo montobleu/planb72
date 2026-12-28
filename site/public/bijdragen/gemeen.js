@@ -100,13 +100,13 @@ export function meldVanVorige() {
 
 export const toonFout = (/** @type {any} */ e) => meld(e instanceof ApiFout ? [e.message, bevindingen(e.data?.fouten)] : t('fout_storing'), 'gevaar');
 
-/** Knop die tijdens de actie uitstaat. Fouten komen in de statusmelding. */
-export async function bezig(/** @type {any} */ knop, /** @type {() => Promise<any>} */ actie) {
+/** Knop die tijdens de actie uitstaat. Fouten komen in de statusmelding, of waar `bijFout` ze zet. */
+export async function bezig(/** @type {any} */ knop, /** @type {() => Promise<any>} */ actie, bijFout = toonFout) {
   if (knop.getAttribute('aria-disabled') === 'true') return;
   knop.setAttribute('aria-disabled', 'true');
   knop.setAttribute('aria-busy', 'true');
   wisMelding();
-  try { await actie(); } catch (e) { toonFout(e); } finally {
+  try { await actie(); } catch (e) { bijFout(e); } finally {
     knop.removeAttribute('aria-disabled');
     knop.removeAttribute('aria-busy');
   }
@@ -133,8 +133,8 @@ export function venster({ titel, inhoud, knop = t('bevestigen'), gevaar = false,
     const stop = new AbortController();
     form.addEventListener('submit', async (e) => {
       const wie = /** @type {any} */ (e).submitter;
-      if (wie !== ja) return; // Annuleren sluit gewoon
       e.preventDefault();
+      if (wie !== ja) return;
       if (!form.reportValidity() || ja.getAttribute('aria-disabled') === 'true') return;
       ja.setAttribute('aria-disabled', 'true');
       fout.hidden = true;
@@ -143,6 +143,7 @@ export function venster({ titel, inhoud, knop = t('bevestigen'), gevaar = false,
         fout.hidden = false;
       } finally { ja.removeAttribute('aria-disabled'); }
     }, { signal: stop.signal });
+    /** @type {HTMLElement} */ (d.querySelector('[data-venster-nee]')).addEventListener('click', () => d.close(), { signal: stop.signal });
     d.addEventListener('close', () => { stop.abort(); klaar(gelukt); }, { once: true });
     d.showModal();
     const eerste = /** @type {HTMLElement | null} */ (d.querySelector('[data-venster] :is(textarea, input:not([type=hidden]), select)'));
@@ -215,6 +216,13 @@ export function standLijst(/** @type {any} */ telling) {
     rij(telling.goed >= telling.nodig, t('goed_n', telling.goed, telling.nodig)),
     telling.groepen.map((/** @type {any} */ g) => rij(g.voldaan, g.voldaan ? vakken(g.gebieden) : t('vak_nodig', vakken(g.gebieden)))),
     telling.wijzigen ? rij(false, t('wijziging_gevraagd')) : null);
+}
+
+/** Zijpaneel van een voorstel: geeft zijn hoogte door aan de stijl, zodat ook een lang paneel helemaal in beeld komt. */
+export function zijpaneel(/** @type {any[]} */ ...inhoud) {
+  const el = h('div', { class: 'zij lang' }, inhoud);
+  new ResizeObserver(() => el.style.setProperty('--zij-h', `${el.offsetHeight}px`)).observe(el);
+  return el;
 }
 
 /** Titel van de pagina aanpassen (kop en tabblad). */
