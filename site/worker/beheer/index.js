@@ -20,6 +20,7 @@ const BEVEILIGING = {
   'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://github.com; require-trusted-types-for 'script'; trusted-types 'none'",
   'X-Robots-Tag': 'noindex, nofollow, noarchive',
   'Referrer-Policy': 'no-referrer',
+  'Strict-Transport-Security': 'max-age=31536000',
   'X-Content-Type-Options': 'nosniff',
   'Cache-Control': 'no-store',
   'Cross-Origin-Opener-Policy': 'same-origin',
@@ -389,8 +390,8 @@ const GEDEELD = /^\/(_astro\/[\w.-]+\.(css|js)|favicon\.svg)$/;
  * De publieke site en de app draaien hier niet, zodat er geen andere scripts op deze origin komen.
  */
 export async function alleenBeheer(request, env, ctx, url) {
-  // Passkeys en sessies horen bij één hostnaam: elk ander adres van deze Worker stuurt alleen door.
-  if (env.BEHEER_HOST && url.hostname !== env.BEHEER_HOST) {
+  // Passkeys en sessies horen bij één hostnaam: elk ander adres van deze Worker, en http, stuurt alleen door.
+  if (env.BEHEER_HOST && (url.hostname !== env.BEHEER_HOST || url.protocol !== 'https:')) {
     if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 404 });
     return new Response(null, { status: 302, headers: { Location: `https://${env.BEHEER_HOST}${url.pathname}${url.search}`, ...BEVEILIGING } });
   }
