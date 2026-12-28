@@ -1,12 +1,14 @@
 // De visuele tekstbewerker in een echte Chrome: typen, knoppen, toetsen, plakken, tabel, link, Markdown,
 // concept en de stap naar de controle. De API is nagebootst; de rest van de keten test keten.e2e.mjs.
 //
-//   npm run build && node tests/bijdragen/editor.e2e.mjs [--beelden <map>]
+//   npm run build && node tests/bijdragen/editor.e2e.mjs [--beelden <map>] [--safari]
+//
+// --safari gebruikt WebKit van Playwright (npx playwright install webkit).
 import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { chromium } from 'playwright-core';
+import { chromium, webkit } from 'playwright-core';
 import { controleer, ontleed, samenstel, toonTekeningen, verbergTekeningen } from '../../public/bijdragen/tekst.js';
 import { BEVEILIGING } from '../../worker/bijdragen/index.js';
 
@@ -32,7 +34,7 @@ function api(pad, zoek, body) {
   return null;
 }
 
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const browser = await (process.argv.includes('--safari') ? webkit.launch({ executablePath: process.env.WEBKIT || undefined }) : chromium.launch({ channel: 'chrome', headless: true }));
 const fouten = [];
 async function pagina(opties = {}) {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, ...opties });

@@ -177,4 +177,4 @@ De bewerker toont de tekst zoals ze op de site staat, met knoppen voor koppen, v
 
 ## Tests
 
-`node --test tests/tekstbewerker.test.ts tests/bijdragen/*.test.ts`. De tekstbewerker in een echte Chrome, zonder server: `node tests/bijdragen/editor.e2e.mjs`. De hele keten in een echte Chrome met virtuele passkeys: `node tests/bijdragen/keten.e2e.mjs` (na `npm run build`; met `--beelden <map>` ook schermafbeeldingen).
+`node --test tests/tekstbewerker.test.ts tests/bijdragen/*.test.ts`. De tekstbewerker in een echte Chrome, zonder server: `node tests/bijdragen/editor.e2e.mjs` (met `--safari` in WebKit). De hele keten in een echte Chrome met virtuele passkeys: `node tests/bijdragen/keten.e2e.mjs` (na `npm run build`; met `--beelden <map>` ook schermafbeeldingen).
