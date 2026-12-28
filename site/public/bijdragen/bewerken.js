@@ -141,7 +141,7 @@ export async function bewerken(/** @type {HTMLElement} */ doel, /** @type {any} 
           h('fieldset', null, h('legend', null, t('soort_vraag')), ['inhoud', 'taal'].map((x) => keuze('radio', 'soort', x, t('soort_' + x), { checked: nu.soort === x || (x === 'inhoud' && nu.soort !== 'taal'), onchange: () => { bron.required = x === 'inhoud'; } }))),
           veld(t('bron'), bron, { hulp: t('bron_hulp'), fout: t('bron_fout') }),
           veld(t('motivatie'), motivatie, { fout: t('motivatie_fout') }), valkuil,
-          h('p', { class: 'klein' }, vs && t('wijziging_vervalt') + ' ', eisZin), wieZin && h('p', { class: 'klein' }, wieZin)),
+          h('p', { class: 'klein' }, vs && t('wijziging_vervalt') + ' ', eisZin), h('p', { class: 'klein' }, t('bew_licentie')), wieZin && h('p', { class: 'klein' }, wieZin)),
         fout,
         h('div', { class: 'actiebalk' }, stand, h('div', { class: 'knoppen' }, knop, opnieuw)))));
     vervang(vorm, form);
@@ -176,7 +176,7 @@ export async function bewerken(/** @type {HTMLElement} */ doel, /** @type {any} 
           r.samengevoegd && h('p', null, t('samengevoegd')),
           h('p', null, t('controle_goed')),
           r.opmerkingen.length > 0 && [h('p', null, t('controle_let')), bevindingen(r.opmerkingen)],
-          h('p', { class: 'klein' }, vs && t('wijziging_vervalt') + ' ', eisZin), wieZin && h('p', { class: 'klein' }, wieZin)),
+          h('p', { class: 'klein' }, vs && t('wijziging_vervalt') + ' ', eisZin), h('p', { class: 'klein' }, t('bew_licentie')), wieZin && h('p', { class: 'klein' }, wieZin)),
         h('div', { class: 'actiebalk' }, fout, h('div', { class: 'knoppen' },
           h('button', { class: 'knop hoofd', type: 'button', onclick: (/** @type {any} */ e) => { fout.hidden = true; bezig(e.currentTarget, () => metConflict(() => dienIn(pakket())), (x) => { fout.textContent = x instanceof ApiFout ? x.message : t('fout_storing'); fout.hidden = false; }); } }, t(vs ? 'wijziging_indienen' : 'indienen')),
           h('button', { class: 'knop', type: 'button', onclick: () => history.back() }, t('verder_bewerken')))))));

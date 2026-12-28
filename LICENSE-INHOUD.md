@@ -14,13 +14,21 @@ PlanB72 gebruikt verschillende licenties voor verschillende delen van het projec
 
 **Code (AGPL-3.0).** Je mag de code gebruiken, aanpassen en verspreiden. Wie een aangepaste versie verspreidt of als dienst online aanbiedt, moet de volledige broncode van die versie onder dezelfde licentie openbaar maken.
 
-**Eigen teksten (CC BY-NC-SA 4.0).** Overheden, scholen, hulporganisaties en iedereen die niet commercieel werkt, mag de teksten overnemen en bewerken, op voorwaarde dat:
+**Eigen teksten (CC BY-NC-SA 4.0): niet commercieel.** Overheden, scholen, hulporganisaties en iedereen die niet commercieel werkt, mag de teksten overnemen en bewerken, op voorwaarde dat:
 
 - de bron vermeld wordt: "PlanB72, planb72.org", met de datum en de oorspronkelijke bronnen die bij de tekst staan;
 - het gebruik niet commercieel is;
 - bewerkingen onder dezelfde licentie gedeeld worden.
 
-Voor commercieel gebruik is vooraf schriftelijke toestemming nodig.
+Voor commercieel gebruik is vooraf schriftelijke toestemming nodig. Wie via planb72.org een tekst voorstelt, geeft die onder dezelfde licentie.
+
+## Tekst- en datamining en AI
+
+We behouden de rechten voor tekst- en datamining uitdrukkelijk voor, volgens artikel 4, lid 3 van Richtlijn (EU) 2019/790. Dat geldt voor alles waarvan PlanB72 de rechten heeft: teksten, vertalingen, zoekindexen en vragenlijsten. Voor het trainen of bijstellen van AI-modellen en voor het massaal verzamelen van de inhoud geven we geen toestemming, tenzij de wet het zonder toestemming toelaat of vooraf schriftelijk anders is afgesproken. Een assistent die één vraag van een gebruiker beantwoordt met een verwijzing naar PlanB72 mag dat wel.
+
+Dit voorbehoud staat ook machineleesbaar op de site: [llms.txt](https://planb72.org/llms.txt), [robots.txt](https://planb72.org/robots.txt), [tdmrep.json](https://planb72.org/.well-known/tdmrep.json) en de HTTP-koppen `tdm-reservation` en `tdm-policy`. Het beperkt de rechten niet die mensen en organisaties onder CC BY-NC-SA 4.0 hebben, en geldt niet voor de kaartgegevens onder de ODbL of voor inhoud van derden.
+
+## Kaartgegevens, inhoud van derden
 
 **Kaartgegevens (ODbL).** De kaartlagen zijn een afgeleide databank van OpenStreetMap en blijven daarom vrij onder de ODbL. Vermeld "© OpenStreetMap-bijdragers".
 

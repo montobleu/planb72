@@ -85,6 +85,6 @@ Dat neemt eerst de stijl- en scriptbestanden van de vorige versies mee (`scripts
 ## Licenties
 
 - Code: [AGPL-3.0](LICENSE).
-- Eigen teksten en illustraties: CC BY-NC-SA 4.0 (niet-commercieel, gelijk delen). Zie [LICENSE-INHOUD.md](LICENSE-INHOUD.md).
+- Eigen teksten en illustraties: CC BY-NC-SA 4.0 (niet-commercieel, gelijk delen), met voorbehoud tegen het trainen van AI. Zie [LICENSE-INHOUD.md](LICENSE-INHOUD.md).
 - Overgenomen inhoud behoudt de licentie van de bron (zie `data/bronnen/register.json`).
 - Kaartdata © OpenStreetMap-bijdragers, ODbL.
