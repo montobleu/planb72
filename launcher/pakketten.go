@@ -32,7 +32,7 @@ const (
 	deelAchtervoegsel = ".deel"
 	pakkettenNaam     = "pakketten.json"
 	standaardBron     = "planb72.org"
-	voorlopigeBron    = "planb72.bram-664.workers.dev" // tot planb72.org gekoppeld is
+	voorlopigeBron    = "planb72.bram-664.workers.dev" // keuzebestanden van vóór de koppeling van planb72.org
 	stilteLimiet      = 60 * time.Second
 	meldInterval      = 250 * time.Millisecond
 )

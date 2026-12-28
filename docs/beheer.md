@@ -6,7 +6,7 @@ Voorstellen van bezoekers via de website, met accounts, rangen, nazicht en gesch
 
 De beheeromgeving hoort niet bij de offline app: ze staat niet in de service worker, wordt niet geïndexeerd (`noindex` en `X-Robots-Tag`) en staat niet in `/llms.txt`.
 
-Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, nu `https://planb72-beheer.bram-664.workers.dev/beheer/`, later bijvoorbeeld `beheer.planb72.org`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draaien alleen `/beheer/` en `/bijdragen/` met de stijlen en scripts die ze nodig hebben; al het andere wordt doorgestuurd naar `/bijdragen/`.
+Ze draait als **aparte Worker op een eigen hostnaam**: dezelfde code (`site/worker/`) en dezelfde build, maar uitgerold als omgeving `beheer` in `site/wrangler.jsonc` (Worker `planb72-beheer`, `https://beheer.planb72.org/beheer/`). De publieke site stuurt `/beheer/` daarheen door (`BEHEER_URL`). Waarom apart: de publieke pagina's laden het statistiekscript en laten inline scripts toe. Op dezelfde origin zou zo'n script, als het ooit gekaapt wordt, met de sessie van een aangemelde nalezer kunnen goedkeuren of samenvoegen. Op de beheerhost draaien alleen `/beheer/` en `/bijdragen/` met de stijlen en scripts die ze nodig hebben; al het andere wordt doorgestuurd naar `/bijdragen/`.
 
 ## Wat je ziet
 
@@ -57,12 +57,12 @@ Je hebt drie dingen nodig: een GitHub OAuth App, een Anthropic API-sleutel en de
 1. Ga naar GitHub, **Settings**, **Developer settings**, **OAuth Apps**, **New OAuth App** (op het account `montobleu`).
 2. Vul in:
    - Application name: `PlanB72 beheer`
-   - Homepage URL: `https://planb72.org` (of het workers.dev-adres zolang het domein niet gekoppeld is)
-   - Authorization callback URL: `https://planb72-beheer.bram-664.workers.dev/beheer/terug/` (de hostnaam van de beheer-Worker; later bijvoorbeeld `https://beheer.planb72.org/beheer/terug/`)
+   - Homepage URL: `https://planb72.org`
+   - Authorization callback URL: `https://beheer.planb72.org/beheer/terug/` (de hostnaam van de beheer-Worker)
    - Enable Device Flow: niet aanvinken.
 3. Klik **Register application**, noteer de **Client ID** en maak met **Generate a new client secret** een secret.
 
-Een OAuth App heeft één callback-adres. Verhuist het beheer naar een eigen domein, pas dan het callback-adres aan, en `BEHEER_URL` in `site/wrangler.jsonc`. Voor lokaal testen maak je een tweede app.
+Een OAuth App heeft één callback-adres. Verhuist het beheer naar een ander adres, pas dan het callback-adres aan, en `BEHEER_URL`, `BEHEER_HOST` en `routes` in `site/wrangler.jsonc`. Voor lokaal testen maak je een tweede app.
 
 De beheeromgeving vraagt de scope `public_repo` (de repository is openbaar): nodig om reviews, reacties, labels en samenvoegen te doen. Wordt de repository privé, zet dan `BEHEER_SCOPE` in `site/wrangler.jsonc` op `repo`.
 

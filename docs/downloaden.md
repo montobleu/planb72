@@ -119,10 +119,10 @@ De website maakt met `maakManifest` een `planb72-pakketten.json`:
 
 Ligt `planb72-pakketten.json` naast het startbestand, dan haalt het startprogramma de bestanden vanzelf op
 naar `<site>/data/`, hervat een onderbroken download (Range) en controleert grootte en sha256 (zie
-`launcher/README.md`). Toegestaan zijn `planb72.org` met subdomeinen, het voorlopige adres op workers.dev, en
+`launcher/README.md`). Toegestaan zijn `planb72.org` met subdomeinen, het vroegere adres op workers.dev, en
 `download.kiwix.org` voor bestanden met een controlesom; andere spiegels met `--bron-toestaan`.
-`bron` in de catalogus (`BRON` in `pipeline/catalogus.py`) is het adres waar de bestanden nu staan: zet dat op
-`https://planb72.org` zodra het domein gekoppeld is.
+`bron` in de catalogus (`BRON` in `pipeline/catalogus.py`) is het adres waar de bestanden staan:
+`https://planb72.org`.
 
 Draait de app via het startprogramma, dan zegt `/data/aanwezig.json` wat er op schijf staat
 (`lib/schijf.ts`). Kaarten, routes, lagen en naslagwerken tellen dan als "op dit toestel" en werken zonder

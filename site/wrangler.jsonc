@@ -15,8 +15,11 @@
   },
   // De beheeromgeving draait als aparte Worker (omgeving "beheer" hieronder) op een eigen hostnaam;
   // de publieke site stuurt /beheer/ daarheen door. Zie docs/beheer.md.
-  "vars": { "BEHEER_URL": "https://planb72-beheer.bram-664.workers.dev" },
+  "vars": { "BEHEER_URL": "https://beheer.planb72.org" },
+  // www.planb72.org stuurt door naar planb72.org: zie wrangler.www.jsonc.
+  "routes": [{ "pattern": "planb72.org", "custom_domain": true }],
   "r2_buckets": [{ "binding": "PAKKETTEN", "bucket_name": "planb72-pakketten" }],
+  // Het adres op workers.dev blijft werken: eerdere downloads, computerpakketten en bewaarde apps gebruiken het.
   "workers_dev": true,
   "observability": { "enabled": false },
   // De schrijfwijzer en de nazichtregels gaan als tekst mee in de Worker (advies van Claude).
@@ -34,7 +37,8 @@
         "html_handling": "force-trailing-slash",
         "run_worker_first": true
       },
-      "vars": { "BEHEER_APART": "1", "BEHEER_REPO": "montobleu/planb72", "BEHEER_SCOPE": "public_repo", "SITE_URL": "https://planb72.bram-664.workers.dev" },
+      "vars": { "BEHEER_APART": "1", "BEHEER_HOST": "beheer.planb72.org", "BEHEER_REPO": "montobleu/planb72", "BEHEER_SCOPE": "public_repo", "SITE_URL": "https://planb72.org" },
+      "routes": [{ "pattern": "beheer.planb72.org", "custom_domain": true }],
       // Bijdragen (docs/bijdragen.md): databank met opslag in de EU. Het nummer is geen geheim.
       "d1_databases": [{
         "binding": "BIJDRAGEN",
@@ -44,10 +48,9 @@
       }],
       // Rem per minuut en per bezoeker op schrijven; bewaart niets in de databank.
       "ratelimits": [{ "name": "BIJDRAGEN_REM", "namespace_id": "7201", "simple": { "limit": 20, "period": 60 } }],
+      // Stuurt alleen door naar BEHEER_HOST: passkeys en sessies horen bij één hostnaam.
       "workers_dev": true,
       "observability": { "enabled": false }
     }
   }
-  // Eigen domein (pas na akkoord):
-  // "routes": [{ "pattern": "planb72.org", "custom_domain": true }, { "pattern": "www.planb72.org", "custom_domain": true }]
 }

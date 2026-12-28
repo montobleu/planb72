@@ -66,7 +66,7 @@ Wat dit niet oplost: iemand kan zonder account een voorstel indienen en het daar
 
 **Stand op 27 december 2026:** stap 1 tot 4 zijn gedaan: de databank `planb72-bijdragen` bestaat (opslag in de EU), de tabellen staan erin en de geschiedenis uit git is ingelezen. Stap 5 en 7 tot 9 zijn aan de eigenaar. Zet je alles opnieuw op, doe het dan in deze volgorde; met een onbestaand `database_id` in `site/wrangler.jsonc` mislukt elke uitrol.
 
-**Kies eerst de definitieve hostnaam.** Passkeys zijn aan de hostnaam gebonden. Verhuist de Worker later van `planb72-beheer.bram-664.workers.dev` naar bijvoorbeeld `beheer.planb72.org`, dan werken bestaande passkeys niet meer: iedereen moet zich dan één keer met een herstelcode aanmelden en een nieuwe passkey maken. Pas bij een andere hostnaam `BEHEER_URL` aan. `SITE_URL` (bij `env.beheer`) is het adres van de publieke site.
+**De hostnaam is `beheer.planb72.org`** (sinds 28 december 2026, vóór het eerste account). Passkeys zijn aan de hostnaam gebonden. Verhuist de Worker later naar een ander adres, dan werken bestaande passkeys niet meer: iedereen moet zich dan één keer met een herstelcode aanmelden en een nieuwe passkey maken. Pas bij een andere hostnaam `BEHEER_URL`, `BEHEER_HOST` en `routes` aan. Het adres op workers.dev stuurt alleen door. `SITE_URL` (bij `env.beheer`) is het adres van de publieke site.
 
 Alle commando's in `site/`, na `npm ci`:
 
@@ -97,7 +97,7 @@ Alle commando's in `site/`, na `npm ci`:
 7. Nodig de eerste beheerder uit. De link werkt één keer, 24 uur lang, en staat alleen op je scherm:
 
    ```bash
-   node scripts/beheerder-uitnodigen.mjs --remote --adres https://planb72-beheer.bram-664.workers.dev
+   node scripts/beheerder-uitnodigen.mjs --remote --adres https://beheer.planb72.org
    ```
 
 8. Bewaar je herstelcodes en voeg een passkey op een tweede toestel toe (Mijn profiel).

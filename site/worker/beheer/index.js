@@ -389,6 +389,11 @@ const GEDEELD = /^\/(_astro\/[\w.-]+\.(css|js)|favicon\.svg)$/;
  * De publieke site en de app draaien hier niet, zodat er geen andere scripts op deze origin komen.
  */
 export async function alleenBeheer(request, env, ctx, url) {
+  // Passkeys en sessies horen bij één hostnaam: elk ander adres van deze Worker stuurt alleen door.
+  if (env.BEHEER_HOST && url.hostname !== env.BEHEER_HOST) {
+    if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 404 });
+    return new Response(null, { status: 302, headers: { Location: `https://${env.BEHEER_HOST}${url.pathname}${url.search}`, ...BEVEILIGING } });
+  }
   if (url.pathname === '/beheer' || url.pathname.startsWith('/beheer/')) return beheer(request, env, ctx);
   if (isBijdragen(url.pathname)) return bijdragen(request, env, ctx);
   if ((request.method === 'GET' || request.method === 'HEAD') && GEDEELD.test(url.pathname)) {

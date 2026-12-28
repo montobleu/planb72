@@ -100,7 +100,7 @@ stopt het na het ophalen. Het gebruikte manifest komt in
   het deel weggegooid en meldt de samenvatting dat bestand als mislukt.
 - Veiligheid: alleen paden binnen `data/` (geen `..`, geen absolute paden) en
   alleen `https://planb72.org` of een subdomein. Een spiegel of testomgeving
-  moet je zelf toestaan, bv. `--bron-toestaan planb72.bram-664.workers.dev`.
+  moet je zelf toestaan, bv. `--bron-toestaan spiegel.example.org`.
   Doorverwijzingen naar andere hosts worden niet gevolgd.
 
 ## Bouwen

@@ -54,8 +54,8 @@ RAND = {"tr", "ge", "am", "az", "kz", "ma", "dz", "tn"}
 WIKI = {"kort": ("top", "mini"), "uitgebreid": ("top", "nopic"), "volledig": ("alles", "nopic")}
 
 
-# Waar de bestanden nu staan. Wordt https://planb72.org zodra dat domein gekoppeld is.
-BRON = "https://planb72.bram-664.workers.dev"
+# Waar de bestanden staan.
+BRON = "https://planb72.org"
 
 
 def lees(pad):

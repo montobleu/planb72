@@ -15,7 +15,7 @@
 import { readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
-const SITE = (process.env.PB72_SITE ?? 'https://planb72.bram-664.workers.dev').replace(/\/$/, '');
+const SITE = (process.env.PB72_SITE ?? 'https://planb72.org').replace(/\/$/, '');
 const BEWAREN_DAGEN = 30;
 const DIST = new URL('../dist/', import.meta.url).pathname;
 const MAP = join(DIST, '_astro');

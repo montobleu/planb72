@@ -13,7 +13,7 @@
   const stappen = [
     ['/app/', async () => {
       zeg('offline', !navigator.onLine);
-      const net = await fetch('https://planb72.bram-664.workers.dev/').then((r) => r.status, () => 0);
+      const net = await fetch('https://planb72.org/').then((r) => r.status, () => 0);
       zeg('geen aanvraag buiten de app', net === 0, net);
       klopt('start', tekst('h1'));
     }],

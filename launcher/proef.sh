@@ -12,7 +12,7 @@ cp bundel/* "$b/"; cp dist/planb72-start-* "$b/programma/"
 echo '<!doctype html><title>PlanB72</title>proefpagina' > "$b/planb72/index.html"
 printf '0123456789' > "$b/planb72/data/proef.bin"
 # Een echt keuzebestand met de kleinste kaart (Liechtenstein, overzicht).
-bron=${PB72_BRON:-https://planb72.bram-664.workers.dev}
+bron=${PB72_BRON:-https://planb72.org}
 bytes=$(curl -sfI "$bron/data/li-z9.pmtiles" | tr -d '\r' | awk 'tolower($1)=="content-length:"{print $2}')
 cat > "$b/planb72-pakketten.json" <<J
 {"formaat":"planb72-pakketten","versie":1,"gemaakt":"2026-12-27","bron":"$bron","keuze":"","blokken":[],"bytes":$bytes,

@@ -1,0 +1,11 @@
+{
+  // www.planb72.org stuurt door naar planb72.org, zodat bewaarde kaarten en keuzes altijd bij één adres horen.
+  // Uitrollen: npx wrangler deploy -c wrangler.www.jsonc (alleen nodig als dit bestand of worker/www.js wijzigt).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "planb72-www",
+  "main": "worker/www.js",
+  "compatibility_date": "2026-11-01",
+  "routes": [{ "pattern": "www.planb72.org", "custom_domain": true }],
+  "workers_dev": false,
+  "observability": { "enabled": false }
+}

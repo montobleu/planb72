@@ -36,7 +36,7 @@ Andere opdrachten in `apps/`: `npm run controle` (types en tests) en `npm run ic
 
 ### Adres van de downloads
 
-De app downloadt van het adres in `bron` van `data/catalogus.json`. Nu is dat `https://planb72.bram-664.workers.dev`. Een ander adres geef je mee bij het bouwen:
+De app downloadt van het adres in `bron` van `data/catalogus.json`. Nu is dat `https://planb72.org`. Een ander adres geef je mee bij het bouwen:
 
 ```bash
 PB72_WEB=https://voorbeeld.org npm run sync

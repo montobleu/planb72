@@ -1,7 +1,7 @@
 // Maakt een eenmalige uitnodigingslink, 24 uur geldig. In de databank komt alleen de SHA-256.
 // Zo krijgt PlanB72 zijn eerste beheerder; later kan het ook in het beheer (rang wijzigen).
 //
-//   node scripts/beheerder-uitnodigen.mjs --remote --adres https://planb72-beheer.bram-664.workers.dev
+//   node scripts/beheerder-uitnodigen.mjs --remote --adres https://beheer.planb72.org
 //   met --rang moderator of --rang nakijker voor een andere rang (standaard beheerder)
 //
 // De link staat alleen op dit scherm. Wie hem heeft, krijgt de rang: stuur hem niet door via een
