@@ -155,18 +155,6 @@ try {
   await p.keyboard.press('Tab');
   assert.equal(await p.evaluate(() => document.activeElement.closest('.vlak')), null);
 
-  stap('losse punten');
-  if (await p.locator('#veld-stappen').count()) {
-    const n = await p.locator('#veld-stappen li').count();
-    await p.locator('#veld-stappen').focus();
-    await p.keyboard.press('ControlOrMeta+End');
-    await p.evaluate(() => { const l = document.querySelector('#veld-stappen').lastElementChild, r = document.createRange(); r.selectNodeContents(l); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); });
-    await p.waitForTimeout(80);
-    await p.keyboard.press('Enter');
-    await p.keyboard.type('Nog een stap.');
-    assert.equal(await p.locator('#veld-stappen li').count(), n + 1);
-  }
-
   stap('concept blijft na herladen; daarna controle en terug');
   await p.waitForTimeout(600);
   const voor = await p.md();
@@ -198,6 +186,27 @@ try {
   await p.waitForLoadState();
   await p.waitForSelector('.vlak > *');
   assert.equal(await p.md(), begin);
+
+  stap('losse punten: eerste stappen en niet doen');
+  await p.open('scenarios/aardbeving');
+  for (const veld of ['stappen', 'niet']) {
+    const li = p.locator(`#veld-${veld} li`), n = await li.count();
+    assert.ok(n > 1, veld);
+    await p.locator(`#veld-${veld}`).focus();
+    await p.evaluate((v) => { const r = document.createRange(); r.selectNodeContents(document.querySelector(`#veld-${v}`).lastElementChild); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); }, veld);
+    await p.waitForTimeout(80);
+    await p.keyboard.press('Enter');
+    await p.keyboard.type('- Nog een punt.');
+    assert.equal(await li.count(), n + 1);
+  }
+  await p.waitForFunction(() => /^2 onderdelen gewijzigd/.test(document.querySelector('.stand-regel').textContent));
+  await p.foto('punten');
+  await p.fill('[name=bron]', 'https://www.who.int/');
+  await p.fill('[name=motivatie]', 'Er ontbrak een punt.');
+  await p.click('text=Controleren en vergelijken');
+  await p.waitForSelector('.vergelijking ins, .bij-knop:not([hidden])');
+  assert.equal(laatste.proef.velden.stappen.at(-1), 'Nog een punt.');
+  assert.equal(laatste.proef.velden.niet.at(-1), 'Nog een punt.');
 
   stap('tekst met tekeningen');
   await p.open('gidsen/koken-zonder-stroom');
