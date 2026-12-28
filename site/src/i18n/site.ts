@@ -12,7 +12,7 @@ const nl = {
   voet: {
     over: 'Onafhankelijk open-sourceproject. Geen overheidsdienst en geen vervanging van de hulpdiensten. Bij levensgevaar: bel 112.',
     project: 'Project', meedoen: 'Meedoen',
-    links: { over: 'Over en principes', bronnen: 'Bronnen', privacy: 'Privacy', nazicht: 'Hoe we nakijken', meehelpen: 'Bijdragen', doneren: 'Doneren en kosten', code: 'Broncode' },
+    links: { over: 'Over en principes', bronnen: 'Bronnen', privacy: 'Privacy', nazicht: 'Hoe we nakijken', meehelpen: 'Bijdragen', doneren: 'Doneren', code: 'Broncode' },
   },
   home: {
     titel: 'De gids voor als stroom en internet wegvallen',
@@ -121,14 +121,10 @@ const nl = {
     bestuur: 'PlanB72 start als project van één persoon en groeit naar een kernteam, landbeheerders en een adviesraad met vakmensen. Op termijn worden naam, domein en donaties eigendom van een vzw, zodat het project niet aan één persoon hangt.',
   },
   doneren: {
-    titel: 'Financiering',
-    lead: 'PlanB72 is kosteloos en zonder commercieel doel. De werkingskosten worden gedekt door donaties en subsidies. Reclame, affiliatelinks en betalende functies zijn uitgesloten.',
-    platform: 'Het donatieplatform (Open Collective Europe en GitHub Sponsors) wordt opgezet. Inkomsten en uitgaven worden daar openbaar.',
-    kostenTitel: 'Wat het kost',
-    kop: ['Post', 'Raming'],
-    kosten: [['Opslag van de pakketten', '5 tot 15 euro per maand'], ['Website', '0 tot 5 euro per maand'], ['Bouwserver voor de kaart', '0 tot 30 euro per maand'], ['Domeinnamen', 'ongeveer 30 euro per jaar'], ['Ondertekening startprogramma', 'ongeveer 100 dollar per jaar']],
-    tijd: 'De ramingen zijn indicatief en worden na de eerste werkingsmaanden vervangen door werkelijke cijfers.',
-    nooit: 'In de app wordt nooit om een bijdrage gevraagd.',
+    titel: 'Doneren',
+    lead: 'PlanB72 is kosteloos en heeft geen commercieel doel. Een gift is welkom en helpt om de site, de kaarten en de pakketten beschikbaar te houden.',
+    platform: 'Online doneren kan nog niet. Dat komt er via Open Collective Europe en GitHub Sponsors. Inkomsten en uitgaven worden daar openbaar.',
+    nooit: 'Geven verplicht tot niets: alles blijft kosteloos, voor iedereen. Er komt geen reclame en er zijn geen betalende functies. In de app wordt nooit om een bijdrage gevraagd.',
   },
   privacy: {
     titel: 'Privacy',
@@ -162,7 +158,7 @@ const fr: Teksten = {
   voet: {
     over: 'Projet open source indépendant. Ni service public, ni substitut aux services de secours. En cas de danger de mort : appelez le 112.',
     project: 'Projet', meedoen: 'Participer',
-    links: { over: 'À propos et principes', bronnen: 'Sources', privacy: 'Vie privée', nazicht: 'Notre relecture', meehelpen: 'Contribuer', doneren: 'Dons et coûts', code: 'Code source' },
+    links: { over: 'À propos et principes', bronnen: 'Sources', privacy: 'Vie privée', nazicht: 'Notre relecture', meehelpen: 'Contribuer', doneren: 'Faire un don', code: 'Code source' },
   },
   home: {
     titel: 'Le guide pour quand le courant et internet tombent',
@@ -271,14 +267,10 @@ const fr: Teksten = {
     bestuur: 'PlanB72 démarre comme projet d\'une personne et évolue vers une équipe centrale, des responsables par pays et un conseil de spécialistes. À terme, le nom, le domaine et les dons appartiendront à une ASBL, pour que le projet ne dépende pas d\'une seule personne.',
   },
   doneren: {
-    titel: 'Financement',
-    lead: 'PlanB72 est gratuit et sans but commercial. Les frais de fonctionnement sont couverts par des dons et des subventions. La publicité, les liens d\'affiliation et les fonctions payantes sont exclus.',
-    platform: 'La plateforme de dons (Open Collective Europe et GitHub Sponsors) est en cours de mise en place. Les recettes et dépenses y seront publiques.',
-    kostenTitel: 'Ce que cela coûte',
-    kop: ['Poste', 'Estimation'],
-    kosten: [['Stockage des packs', '5 à 15 euros par mois'], ['Site web', '0 à 5 euros par mois'], ['Serveur de construction de la carte', '0 à 30 euros par mois'], ['Noms de domaine', 'environ 30 euros par an'], ['Signature du programme de démarrage', 'environ 100 dollars par an']],
-    tijd: 'Ces estimations sont indicatives et seront remplacées par les chiffres réels après les premiers mois de fonctionnement.',
-    nooit: 'L\'application ne sollicite jamais de contribution.',
+    titel: 'Faire un don',
+    lead: 'PlanB72 est gratuit et sans but commercial. Un don est bienvenu et aide à maintenir le site, les cartes et les packs disponibles.',
+    platform: 'Les dons en ligne ne sont pas encore possibles. Ils passeront par Open Collective Europe et GitHub Sponsors. Les recettes et les dépenses y seront publiques.',
+    nooit: 'Donner n’engage à rien : tout reste gratuit, pour tout le monde. Il n’y aura ni publicité ni fonctions payantes. L’application ne sollicite jamais de contribution.',
   },
   privacy: {
     titel: 'Vie privée',
@@ -310,7 +302,7 @@ const de: Teksten = {
   voet: {
     over: 'Unabhängiges Open-Source-Projekt. Kein behördlicher Dienst und kein Ersatz für die Rettungsdienste. Bei Lebensgefahr: 112 anrufen.',
     project: 'Projekt', meedoen: 'Mitmachen',
-    links: { over: 'Über und Grundsätze', bronnen: 'Quellen', privacy: 'Datenschutz', nazicht: 'Wie wir prüfen', meehelpen: 'Mitwirken', doneren: 'Spenden und Kosten', code: 'Quellcode' },
+    links: { over: 'Über und Grundsätze', bronnen: 'Quellen', privacy: 'Datenschutz', nazicht: 'Wie wir prüfen', meehelpen: 'Mitwirken', doneren: 'Spenden', code: 'Quellcode' },
   },
   home: {
     titel: 'Der Ratgeber für den Fall, dass Strom und Internet ausfallen',
@@ -419,14 +411,10 @@ const de: Teksten = {
     bestuur: 'PlanB72 beginnt als Projekt einer Person und wächst zu einem Kernteam, Länderverantwortlichen und einem Fachbeirat. Langfristig gehören Name, Domain und Spenden einem gemeinnützigen Verein, damit das Projekt nicht an einer Person hängt.',
   },
   doneren: {
-    titel: 'Finanzierung',
-    lead: 'PlanB72 ist kostenlos und verfolgt keinen kommerziellen Zweck. Die Betriebskosten werden durch Spenden und Fördermittel gedeckt. Werbung, Affiliate-Links und kostenpflichtige Funktionen sind ausgeschlossen.',
-    platform: 'Die Spendenplattform (Open Collective Europe und GitHub Sponsors) wird eingerichtet. Einnahmen und Ausgaben werden dort öffentlich.',
-    kostenTitel: 'Was es kostet',
-    kop: ['Posten', 'Schätzung'],
-    kosten: [['Speicher für die Pakete', '5 bis 15 Euro pro Monat'], ['Website', '0 bis 5 Euro pro Monat'], ['Build-Server für die Karte', '0 bis 30 Euro pro Monat'], ['Domainnamen', 'etwa 30 Euro pro Jahr'], ['Signatur des Startprogramms', 'etwa 100 Dollar pro Jahr']],
-    tijd: 'Die Schätzungen sind vorläufig und werden nach den ersten Betriebsmonaten durch tatsächliche Zahlen ersetzt.',
-    nooit: 'In der App wird nie um einen Beitrag gebeten.',
+    titel: 'Spenden',
+    lead: 'PlanB72 ist kostenlos und verfolgt keinen kommerziellen Zweck. Eine Spende ist willkommen und hilft, die Website, die Karten und die Pakete verfügbar zu halten.',
+    platform: 'Online spenden ist noch nicht möglich. Das wird über Open Collective Europe und GitHub Sponsors laufen. Einnahmen und Ausgaben werden dort öffentlich.',
+    nooit: 'Spenden verpflichtet zu nichts: Alles bleibt kostenlos, für alle. Es gibt keine Werbung und keine kostenpflichtigen Funktionen. In der App wird nie um einen Beitrag gebeten.',
   },
   privacy: {
     titel: 'Datenschutz',
@@ -458,7 +446,7 @@ const en: Teksten = {
   voet: {
     over: 'Independent open-source project. Not a government service and not a substitute for the emergency services. In a life-threatening emergency, call 112.',
     project: 'Project', meedoen: 'Get involved',
-    links: { over: 'About and principles', bronnen: 'Sources', privacy: 'Privacy', nazicht: 'How we review', meehelpen: 'Contribute', doneren: 'Donations and costs', code: 'Source code' },
+    links: { over: 'About and principles', bronnen: 'Sources', privacy: 'Privacy', nazicht: 'How we review', meehelpen: 'Contribute', doneren: 'Donate', code: 'Source code' },
   },
   home: {
     titel: 'The guide for when power and internet fail',
@@ -567,14 +555,10 @@ const en: Teksten = {
     bestuur: 'PlanB72 starts as a one-person project and grows into a core team, country maintainers and an advisory board of professionals. In time, the name, domain and donations will belong to a non-profit, so the project does not depend on one person.',
   },
   doneren: {
-    titel: 'Funding',
-    lead: 'PlanB72 is free of charge and non-commercial. Running costs are covered by donations and grants. Advertising, affiliate links and paid features are excluded.',
-    platform: 'The donation platform (Open Collective Europe and GitHub Sponsors) is being set up. Income and expenses will be public there.',
-    kostenTitel: 'What it costs',
-    kop: ['Item', 'Estimate'],
-    kosten: [['Package storage', '5 to 15 euro per month'], ['Website', '0 to 5 euro per month'], ['Build server for the map', '0 to 30 euro per month'], ['Domain names', 'about 30 euro per year'], ['Launcher code signing', 'about 100 dollars per year']],
-    tijd: 'These estimates are indicative and will be replaced by actual figures after the first months of operation.',
-    nooit: 'The app never asks for a contribution.',
+    titel: 'Donate',
+    lead: 'PlanB72 is free of charge and non-commercial. A donation is welcome and helps keep the site, the maps and the packages available.',
+    platform: 'Donating online is not possible yet. It will run through Open Collective Europe and GitHub Sponsors. Income and expenses will be public there.',
+    nooit: 'Giving commits you to nothing: everything stays free, for everyone. There will be no advertising and no paid features. The app never asks for a contribution.',
   },
   privacy: {
     titel: 'Privacy',
